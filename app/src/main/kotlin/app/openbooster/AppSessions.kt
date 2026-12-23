@@ -180,7 +180,8 @@ class AppSessions(private val context: Context, private val onChange: () -> Unit
         private const val USER_RANGE = 100_000
         private const val NO_ICON = "uid:"
         private const val SESSION = "sessionId:"
-        private val PLAYER = Regex("""AudioPlaybackConfiguration .*?u/pid:(\d+)/(\d+) state:(\w+).*""")
+        /** Android 9 writes "ID:7 -- type:… -- u/pid:1/2 -- state:started", newer ones a configuration. */
+        private val PLAYER = Regex("""(?:AudioPlaybackConfiguration |\bID:\d+ ).*?u/pid:(\d+)/(\d+)[ -]+state:(\w+).*""")
         private val SESSION_ID = Regex("""sessionId:(\d+)""")
         private val SPACES = Regex("\\s+")
 
