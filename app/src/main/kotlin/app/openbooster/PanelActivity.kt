@@ -23,36 +23,36 @@ class PanelActivity : PageActivity() {
         note(page, R.string.panel_hint)
         button(page, { getString(R.string.preview) }) { preview.show(left = false) }
 
-        heading(page, R.string.volume_keys)
-        toggle(page, R.string.key_panel, { Options.keyPanel && KeyService.running != null }) { on ->
+        val keys = group(page, "keys", R.string.volume_keys) { getString(R.string.group_keys_about) }
+        toggle(keys, R.string.key_panel, { Options.keyPanel && KeyService.running != null }) { on ->
             withKeys(on) { Options.keyPanel = on }
         }
-        note(page, R.string.key_panel_hint)
-        toggle(page, R.string.key_shortcuts, { Options.keyShortcuts && KeyService.running != null }) { on ->
+        note(keys, R.string.key_panel_hint)
+        toggle(keys, R.string.key_shortcuts, { Options.keyShortcuts && KeyService.running != null }) { on ->
             withKeys(on) { Options.keyShortcuts = on }
         }
-        note(page, R.string.key_shortcuts_hint)
+        note(keys, R.string.key_shortcuts_hint)
 
-        heading(page, R.string.sliders)
-        note(page, R.string.sliders_hint)
+        val sliders = group(page, "sliders", R.string.sliders) { getString(R.string.group_sliders_about) }
+        note(sliders, R.string.sliders_hint)
         list = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
-        findViewById<ViewGroup>(page).addView(list)
-        toggle(page, R.string.dual, { Options.dualSlider }) { Options.dualSlider = it }
-        note(page, R.string.dual_hint)
-        button(page, { getString(R.string.dnd_access) }, {
+        findViewById<ViewGroup>(sliders).addView(list)
+        toggle(sliders, R.string.dual, { Options.dualSlider }) { Options.dualSlider = it }
+        note(sliders, R.string.dual_hint)
+        button(sliders, { getString(R.string.dnd_access) }, {
             !getSystemService(NotificationManager::class.java).isNotificationPolicyAccessGranted
         }) { openSetting(Settings.ACTION_NOTIFICATION_POLICY_ACCESS_SETTINGS) }
-        note(page, R.string.dnd_hint)
+        note(sliders, R.string.dnd_hint)
 
-        heading(page, R.string.panel_buttons)
-        note(page, R.string.panel_buttons_hint)
+        val buttons = group(page, "buttons", R.string.panel_buttons) { getString(R.string.group_sliders_about) }
+        note(buttons, R.string.panel_buttons_hint)
         buttonList = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
-        findViewById<ViewGroup>(page).addView(buttonList)
+        findViewById<ViewGroup>(buttons).addView(buttonList)
 
-        heading(page, R.string.looks)
+        val looks = group(page, "looks", R.string.looks) { getString(R.string.group_looks_about) }
         fun look(title: Int, names: Int, get: () -> Int, set: (Int) -> Unit) {
             val texts = resources.getStringArray(names)
-            choice(page, title, texts.indices.toList(), get, set) { texts[it] }
+            choice(looks, title, texts.indices.toList(), get, set) { texts[it] }
         }
         look(R.string.look_color, R.array.panel_colors, { Options.panelColor }) { Options.panelColor = it }
         look(R.string.look_light, R.array.panel_lights, { Options.panelLight }) { Options.panelLight = it }

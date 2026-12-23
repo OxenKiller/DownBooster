@@ -267,20 +267,22 @@ class MainActivity : BoostPage() {
             click(R.id.band) { typeGain() }
             click(R.id.eq_presets) { Booster.eqBands?.let(::choosePreset) }
             click(R.id.eq_save) { askName(R.string.save, R.string.save_hint) { Booster.savedCurves += it to shownEq() } }
-            click(R.id.eq_manage) { Booster.eqBands?.let(::manageCurves) }
-            click(R.id.eq_import) { pickFile(Intent.ACTION_OPEN_DOCUMENT, "*/*", IMPORT) }
-            click(R.id.eq_export) {
+            val more = group(R.id.eq_group, "eqMore", R.string.group_eq_more) { getString(R.string.group_eq_more_about) }
+            button(more, { getString(R.string.manage) }) { Booster.eqBands?.let(::manageCurves) }
+            button(more, { getString(R.string.import_file) }) { pickFile(Intent.ACTION_OPEN_DOCUMENT, "*/*", IMPORT) }
+            button(more, { getString(R.string.export_file) }) {
                 if (Booster.savedCurves.isEmpty()) toast(R.string.no_saved)
                 else pickFile(Intent.ACTION_CREATE_DOCUMENT, "application/json", EXPORT)
             }
-            click(R.id.eq_copy) {
+            button(more, { getString(R.string.copy) }) {
                 clipboard().setPrimaryClip(ClipData.newPlainText("GraphicEQ", Eq.format(shownEq(), eqView.bands)))
                 toast(R.string.copied)
             }
-            click(R.id.eq_paste) {
+            button(more, { getString(R.string.paste) }) {
                 val text = clipboard().primaryClip?.takeIf { it.itemCount > 0 }?.getItemAt(0)?.coerceToText(this)
                 Eq.parse(text?.toString().orEmpty(), eqView.bands)?.let(::setEq) ?: toast(R.string.paste_failed)
             }
+            note(more, R.string.paste_hint)
             updates += { showEqualizer() }
         }
         choice(R.id.eq_bands_slot, R.string.eq_bands, Eq.COUNTS + 0, { Options.bands }, Booster::chooseBands) {
@@ -364,65 +366,75 @@ class MainActivity : BoostPage() {
     }
 
     private fun addSettings() {
-        val page = R.id.page_settings
-        button(page, { getString(R.string.apps_title) }) { open(AppsActivity::class.java) }
-        button(page, { getString(R.string.together_title) }) { open(TogetherActivity::class.java) }
-        button(page, { getString(R.string.panel_title) }) { open(PanelActivity::class.java) }
-        button(page, { getString(R.string.voice_title) }) { open(VoiceActivity::class.java) }
-        choice(page, R.string.max_boost, MAX_BOOSTS, { Booster.maxBoost }, { Booster.changeSettings(maxBoost = it) }) {
-            getString(R.string.db, it.toFloat())
-        }
-        toggle(page, R.string.loud_ask, { !Booster.loudAllowed }) { Booster.allowLoud(!it) }
-        choice(page, R.string.timer, TIMERS, { Booster.timerMinutes }, Booster::setTimer, { Booster.on }) {
+        fun card(key: String, title: Int, about: Int) = group(R.id.page_settings, key, title) { getString(about) }
+        fun db(value: Int) = getString(R.string.db, value.toFloat())
+
+        val boosting = card("boost", R.string.group_boost, R.string.group_boost_about)
+        choice(boosting, R.string.max_boost, MAX_BOOSTS, { Booster.maxBoost }, { Booster.changeSettings(maxBoost = it) }, format = ::db)
+        toggle(boosting, R.string.loud_ask, { !Booster.loudAllowed }) { Booster.allowLoud(!it) }
+        choice(boosting, R.string.timer, TIMERS, { Booster.timerMinutes }, Booster::setTimer, { Booster.on }) {
             if (it > 0) getString(R.string.minutes, it) else getString(R.string.off)
         }
+        choice(boosting, R.string.bass_intensity, BASS_LEVELS, { Booster.bassDb }, { Booster.changeSettings(bassDb = it) }, format = ::db)
+        toggle(boosting, R.string.memory, { Booster.memory }) { Booster.changeSettings(memory = it) }
+        note(boosting, R.string.memory_hint)
         choice(
-            page, R.string.engine, Engine.entries.indices.toList(),
+            boosting, R.string.engine, Engine.entries.indices.toList(),
             { Booster.engine.ordinal }, { Booster.changeSettings(engine = Engine.entries[it]) },
         ) { getString(Engine.entries[it].label) }
-        val engineNote = note(page, R.string.engine_hint)
+        val engineNote = note(boosting, R.string.engine_hint)
         updates += {
             val hint = getString(R.string.engine_hint)
             engineNote.text = Booster.activeEngine?.let {
                 hint + " " + getString(R.string.engine_now, getString(it.label))
             } ?: hint
         }
-        toggle(page, R.string.floating, { Booster.floating && FloatingButton.allowed(this) }, ::setFloating)
-        note(page, R.string.floating_hint)
-        choice(page, R.string.boost_step, BOOST_STEPS, { Options.boostStep }, { Options.boostStep = it }) {
+        note(boosting, R.string.outputs_hint)
+
+        val volume = card("volume", R.string.group_volume, R.string.group_volume_about)
+        choice(volume, R.string.volume_step, VOLUME_STEPS, { Options.volumeStep }, { Options.volumeStep = it }) { it.toString() }
+        choice(volume, R.string.boost_step, BOOST_STEPS, { Options.boostStep }, { Options.boostStep = it }) {
             getString(R.string.db, it / 10f)
         }
-        choice(page, R.string.volume_step, VOLUME_STEPS, { Options.volumeStep }, { Options.volumeStep = it }) { it.toString() }
-        note(page, R.string.step_hint)
-        toggle(page, R.string.manner, { Options.manner }) { Options.manner = it }
-        note(page, R.string.manner_hint)
-        toggle(page, R.string.memory, { Booster.memory }) { Booster.changeSettings(memory = it) }
-        note(page, R.string.memory_hint)
-        choice(page, R.string.bass_intensity, BASS_LEVELS, { Booster.bassDb }, { Booster.changeSettings(bassDb = it) }) {
-            getString(R.string.db, it.toFloat())
-        }
-        val strengths = resources.getStringArray(R.array.vibration_levels)
-        button(page, { getString(R.string.vibe_title) }) { open(VibrationActivity::class.java) }
-        choice(page, R.string.vibration, strengths.indices.toList(), { Booster.vibration }, {
-            Booster.changeSettings(vibration = it)
-            tick(boost)
-        }) { strengths[it] }
-        choice(page, R.string.theme, Theme.entries.indices.toList(), { Theme.chosen(this).ordinal }, {
+        note(volume, R.string.step_hint)
+        toggle(volume, R.string.manner, { Options.manner }) { Options.manner = it }
+        note(volume, R.string.manner_hint)
+
+        val tools = card("tools", R.string.group_tools, R.string.group_tools_about)
+        button(tools, { getString(R.string.apps_title) }) { open(AppsActivity::class.java) }
+        button(tools, { getString(R.string.together_title) }) { open(TogetherActivity::class.java) }
+        button(tools, { getString(R.string.voice_title) }) { open(VoiceActivity::class.java) }
+
+        val panel = card("panel", R.string.group_panel, R.string.group_panel_about)
+        toggle(panel, R.string.floating, { Booster.floating && FloatingButton.allowed(this) }, ::setFloating)
+        note(panel, R.string.floating_hint)
+        button(panel, { getString(R.string.panel_title) }) { open(PanelActivity::class.java) }
+
+        val look = card("look", R.string.group_look, R.string.group_look_about)
+        choice(look, R.string.theme, Theme.entries.indices.toList(), { Theme.chosen(this).ordinal }, {
             Theme.choose(this, Theme.entries[it])
             recreate()
         }) { getString(Theme.entries[it].label) }
-        choice(page, R.string.language, Language.ALL.indices.toList(), { Language.ALL.indexOf(Language.chosen(this)) }, {
+        choice(look, R.string.language, Language.ALL.indices.toList(), { Language.ALL.indexOf(Language.chosen(this)) }, {
             if (Language.choose(this, Language.ALL[it])) recreate()
         }) { i -> Language.ALL.getOrNull(i)?.ifEmpty { null }?.let(Language::name) ?: getString(R.string.system_language) }
-        toggle(page, R.string.spectrum, { Booster.spectrum && canListen() }, ::setSpectrum)
-        note(page, R.string.spectrum_hint)
-        note(page, R.string.outputs_hint)
-        button(page, { getString(R.string.report) }) { report() }
-        button(page, { getString(R.string.tips) }) { phoneTips() }
-        button(page, { getString(R.string.faq) }) { message(R.string.faq, pairs(resources.getStringArray(R.array.faq).toList())) }
-        button(page, { getString(R.string.permissions) }) { message(R.string.permissions, permissionList()) }
-        button(page, { getString(R.string.source) }) { openSource() }
-        button(page, { getString(R.string.license) }) {
+        val strengths = resources.getStringArray(R.array.vibration_levels)
+        choice(look, R.string.vibration, strengths.indices.toList(), { Booster.vibration }, {
+            Booster.changeSettings(vibration = it)
+            tick(boost)
+        }) { strengths[it] }
+        button(look, { getString(R.string.vibe_title) }) { open(VibrationActivity::class.java) }
+        button(look, { getString(R.string.customize_boost) }) { open(CustomizeActivity::class.java) }
+        toggle(look, R.string.spectrum, { Booster.spectrum && canListen() }, ::setSpectrum)
+        note(look, R.string.spectrum_hint)
+
+        val help = card("help", R.string.group_help, R.string.group_help_about)
+        button(help, { getString(R.string.report) }) { report() }
+        button(help, { getString(R.string.tips) }) { phoneTips() }
+        button(help, { getString(R.string.faq) }) { message(R.string.faq, pairs(resources.getStringArray(R.array.faq).toList())) }
+        button(help, { getString(R.string.permissions) }) { message(R.string.permissions, permissionList()) }
+        button(help, { getString(R.string.source) }) { openSource() }
+        button(help, { getString(R.string.license) }) {
             message(R.string.license, resources.openRawResource(R.raw.license).bufferedReader().use { it.readText() })
         }
     }

@@ -266,7 +266,6 @@
     <string name="boost_others_hint">For apps without a choice of their own.</string>
     <string name="add_app">Add an app</string>
     <string name="app_playing">Playing now</string>
-    <string name="app_quiet">Not playing now</string>
     <string name="panel_title">Panel and volume keys</string>
     <string name="panel_hint">The panel opens from the floating button, and from the volume keys if you turn that on.</string>
     <string name="preview">Show the panel</string>
@@ -404,4 +403,26 @@
     <string name="effect_blocked">%1$s may not be working: Android is still holding effects from before this app was stopped. Restart the phone, or boost single apps instead.</string>
     <string name="panel_buttons_hint">Add, remove or move them. Without Close, tap anywhere outside the panel to close it.</string>
     <string name="loud_ask">Warn before going above +12 dB</string>
+    <string name="group_boost">Boost</string>
+    <string name="group_boost_about">Maximum, method, sleep timer, bass</string>
+    <string name="group_volume">Volume</string>
+    <string name="group_volume_about">Step sizes, quiet with the phone</string>
+    <string name="group_tools">Apps and tools</string>
+    <string name="group_tools_about">Boost single apps, play together, change your voice</string>
+    <string name="group_panel">Floating button and panel</string>
+    <string name="group_panel_about">Volume keys, sliders, looks</string>
+    <string name="group_look">Look and feel</string>
+    <string name="group_look_about">Theme, language, vibration, spectrum bars</string>
+    <string name="group_help">Help and about</string>
+    <string name="group_help_about">Report an issue, tips, questions, license</string>
+    <string name="group_eq_more">Saved presets and sharing</string>
+    <string name="group_eq_more_about">Manage, import, export, copy, paste</string>
+    <string name="group_sliders_about">Choose and reorder</string>
+    <string name="group_looks_about">Color, light, texture, size, side</string>
+    <string name="group_keys_about">Open the panel, skip tracks</string>
+    <string name="expanded">Expanded</string>
+    <string name="collapsed">Collapsed</string>
+    <string name="add_app_plus">+ Add an app</string>
+    <string name="access_ways">Ways to reach more apps</string>
+    <string name="customize_boost">Customize the Boost page</string>
 </resources>

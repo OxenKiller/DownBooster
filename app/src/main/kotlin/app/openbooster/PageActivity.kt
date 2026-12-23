@@ -18,6 +18,8 @@ import android.os.Handler
 import android.os.Looper
 import android.provider.Settings
 import android.text.InputType
+import android.text.SpannableString
+import android.text.style.ForegroundColorSpan
 import android.util.Log
 import android.view.Gravity
 import android.view.HapticFeedbackConstants
@@ -30,6 +32,7 @@ import android.widget.Button
 import android.widget.EditText
 import android.widget.FrameLayout
 import android.widget.LinearLayout
+import android.widget.PopupMenu
 import android.widget.ProgressBar
 import android.widget.ScrollView
 import android.widget.SeekBar
@@ -136,28 +139,71 @@ abstract class PageActivity : Activity() {
         updates += { switch.isChecked = get() }
     }
 
+    /** A setting with a drop-down menu of its [options]. */
     protected fun choice(
         parent: Int, title: Int, options: List<Int>,
         get: () -> Int, set: (Int) -> Unit, enabled: () -> Boolean = { true }, format: (Int) -> String,
-    ) = button(parent, { getString(R.string.setting, getString(title), format(get())) }, enabled) {
-        AlertDialog.Builder(this)
-            .setTitle(title)
-            .setSingleChoiceItems(options.map(format).toTypedArray(), options.indexOf(get())) { dialog, i ->
-                set(options[i])
-                dialog.dismiss()
+    ) {
+        lateinit var row: Button
+        val text = {
+            val value = format(get())
+            SpannableString(getString(R.string.setting, getString(title), value)).apply {
+                val at = lastIndexOf(value)
+                if (at >= 0) setSpan(ForegroundColorSpan(themeColor(R.attr.obAccent)), at, at + value.length, 0)
             }
-            .setNegativeButton(android.R.string.cancel, null)
-            .show()
+        }
+        row = button(parent, text, enabled) {
+            val menu = PopupMenu(this, row, Gravity.END)
+            options.forEachIndexed { i, option -> menu.menu.add(1, i, i, format(option)) }
+            menu.menu.setGroupCheckable(1, true, true)
+            options.indexOf(get()).takeIf { it >= 0 }?.let { menu.menu.getItem(it).isChecked = true }
+            menu.setOnMenuItemClickListener {
+                set(options[it.itemId])
+                true
+            }
+            menu.show()
+        }
     }
 
-    protected fun button(parent: Int, text: () -> String, enabled: () -> Boolean = { true }, action: () -> Unit) {
-        val button = add(parent, R.layout.setting) as Button
+    protected fun button(parent: Int, text: () -> CharSequence, enabled: () -> Boolean = { true }, action: () -> Unit): Button {
+        val flat = findViewById<View>(parent).tag == GROUP
+        val button = add(parent, if (flat) R.layout.setting_flat else R.layout.setting) as Button
         button.setOnClickListener { action() }
         updates += {
             button.text = text()
             button.isEnabled = enabled()
             button.alpha = if (enabled()) 1f else 0.4f
         }
+        return button
+    }
+
+    /**
+     * A card that opens and closes, and stays that way next time. Returns the id to add controls to.
+     * [key] is how its state is saved.
+     */
+    protected fun group(parent: Int, key: String, title: Int, summary: () -> String): Int {
+        val card = add(parent, R.layout.group)
+        val head = card.findViewById<View>(R.id.group_head)
+        val about = card.findViewById<TextView>(R.id.group_summary)
+        val body = card.findViewById<View>(R.id.group_body)
+        val id = View.generateViewId()
+        body.id = id
+        body.tag = GROUP
+        card.findViewById<TextView>(R.id.group_title).setText(title)
+        head.setOnClickListener {
+            val open = Options.openGroups
+            Options.openGroups = if (key in open) open - key else open + key
+        }
+        updates += {
+            val open = key in Options.openGroups
+            body.visibility = if (open) View.VISIBLE else View.GONE
+            card.findViewById<View>(R.id.group_arrow).rotation = if (open) 180f else 0f
+            about.text = summary()
+            val state = getString(if (open) R.string.expanded else R.string.collapsed)
+            if (Build.VERSION.SDK_INT >= 30) head.stateDescription = state
+            else head.contentDescription = "${getString(title)}, ${about.text}, $state"
+        }
+        return id
     }
 
     protected fun note(parent: Int, text: Int) = (add(parent, R.layout.note) as TextView).apply { setText(text) }
@@ -235,13 +281,6 @@ abstract class PageActivity : Activity() {
             .apply { window?.setSoftInputMode(WindowManager.LayoutParams.SOFT_INPUT_STATE_ALWAYS_VISIBLE) }
             .show()
         field.requestFocus()
-    }
-
-    protected fun heading(page: Int, text: Int) = note(page, text).apply {
-        textSize = 18f
-        setTextColor(themeColor(R.attr.obAccent))
-        isAccessibilityHeading = true
-        (layoutParams as LinearLayout.LayoutParams).topMargin = (28 * resources.displayMetrics.density).toInt()
     }
 
     /**
@@ -369,6 +408,7 @@ abstract class PageActivity : Activity() {
     }
 
     companion object {
+        private const val GROUP = "group"
         private var open = 0
         /** True while one of our own screens is showing, so the floating button can hide. */
         val visible get() = open > 0

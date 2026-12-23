@@ -26,11 +26,17 @@ class AppsActivity : PageActivity() {
             Booster.changeApps(perApp = on)
             if (on && !AppSessions.seesAll(this) && !FrontApp.allowed(this)) access()
         }
-        note(page, R.string.per_app_hint)
-        val reach = note(page, R.string.reach_players)
-        reach.setTextColor(themeColor(R.attr.obText))
-        updates += {
-            reach.setText(
+        val explanation = note(page, R.string.per_app_hint)
+        val others = add(page, R.layout.others_row)
+        val switch = others.findViewById<Switch>(R.id.others)
+        switch.isSaveEnabled = false
+        switch.setOnClickListener { Booster.changeApps(boostOthers = switch.isChecked) }
+        click(R.id.add_app) { addApp() }
+        list = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
+        findViewById<ViewGroup>(page).addView(list)
+
+        val reach = group(page, "reach", R.string.access) {
+            getString(
                 when {
                     AppSessions.seesAll(this) -> R.string.reach_all
                     FrontApp.allowed(this) -> R.string.reach_front
@@ -38,15 +44,16 @@ class AppsActivity : PageActivity() {
                 }
             )
         }
-        button(page, { getString(R.string.access) }) { access() }
-        button(page, { getString(R.string.use_shizuku) }, { Helper.available && !AppSessions.seesAll(this) }) { useShizuku() }
-        val shizuku = findViewById<ViewGroup>(page).run { getChildAt(childCount - 1) }
-        updates += { shizuku.visibility = if (shizuku.isEnabled) View.VISIBLE else View.GONE }
-        toggle(page, R.string.boost_others, { Booster.boostOthers }) { Booster.changeApps(boostOthers = it) }
-        note(page, R.string.boost_others_hint)
-        list = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
-        findViewById<ViewGroup>(page).addView(list)
-        button(page, { getString(R.string.add_app) }) { addApp() }
+        val reachCard = findViewById<View>(reach).parent as View
+        button(reach, { getString(R.string.access_ways) }) { access() }
+        val shizuku = button(reach, { getString(R.string.use_shizuku) }, { Helper.available && !AppSessions.seesAll(this) }) { useShizuku() }
+        note(reach, R.string.boost_others_hint)
+        updates += {
+            switch.isChecked = Booster.boostOthers
+            shizuku.visibility = if (shizuku.isEnabled) View.VISIBLE else View.GONE
+            explanation.visibility = if (Booster.perApp) View.GONE else View.VISIBLE
+            for (part in listOf(others, list, reachCard)) part.visibility = if (Booster.perApp) View.VISIBLE else View.GONE
+        }
     }
 
     override fun onStart() {
@@ -89,15 +96,9 @@ class AppsActivity : PageActivity() {
             switch.isChecked = choice.boost
             bar.progress = choice.volume
             value.text = getString(R.string.percent, choice.volume)
-            state.setText(
-                when {
-                    app in Booster.playing -> R.string.app_playing
-                    app in Booster.apps -> R.string.app_quiet
-                    else -> R.string.app_quiet
-                }
-            )
+            state.setText(R.string.app_playing)
+            state.visibility = if (app in Booster.playing) View.VISIBLE else View.GONE
             remove.visibility = if (app in Booster.apps) View.VISIBLE else View.INVISIBLE
-            row.alpha = if (Booster.perApp) 1f else 0.5f
         }
     }
 

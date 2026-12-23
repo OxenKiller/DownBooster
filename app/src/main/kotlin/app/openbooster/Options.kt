@@ -88,6 +88,11 @@ object Options {
 
     val DEFAULT_SECTIONS = listOf(Section.KNOB, Section.SPECTRUM, Section.QUICK, Section.VOLUME, Section.PLAYER)
 
+    /** Cards left open. */
+    var openGroups: Set<String>
+        get() = prefs.getString("openGroups", null)?.split(",")?.filter { it.isNotEmpty() }?.toSet().orEmpty()
+        set(value) = save { putString("openGroups", value.joinToString(",")) }
+
     val stepDb get() = boostStep / 10f
 
     fun text(key: String) = prefs.getString(key, null)

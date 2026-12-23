@@ -107,19 +107,6 @@
                         <Button android:id="@+id/eq_presets" style="@style/Quick" android:text="@string/presets" />
                         <Button android:id="@+id/eq_save" style="@style/Quick" android:text="@string/save" />
                     </LinearLayout>
-
-                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:baselineAligned="false" android:orientation="horizontal">
-                        <Button android:id="@+id/eq_manage" style="@style/Quick" android:text="@string/manage" />
-                        <Button android:id="@+id/eq_import" style="@style/Quick" android:text="@string/import_file" />
-                        <Button android:id="@+id/eq_export" style="@style/Quick" android:text="@string/export_file" />
-                    </LinearLayout>
-
-                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:baselineAligned="false" android:orientation="horizontal">
-                        <Button android:id="@+id/eq_copy" style="@style/Quick" android:text="@string/copy" />
-                        <Button android:id="@+id/eq_paste" style="@style/Quick" android:text="@string/paste" />
-                    </LinearLayout>
-
-                    <TextView style="@style/Note" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/paste_hint" />
                 </LinearLayout>
             </LinearLayout>
 

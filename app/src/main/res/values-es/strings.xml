@@ -263,7 +263,6 @@
     <string name="boost_others_hint">Para las apps sin una elección propia.</string>
     <string name="add_app">Añadir una app</string>
     <string name="app_playing">Sonando ahora</string>
-    <string name="app_quiet">No suena ahora</string>
     <string name="panel_title">Panel y teclas de volumen</string>
     <string name="panel_hint">El panel se abre desde el botón flotante y, si lo activas, con las teclas de volumen.</string>
     <string name="preview">Mostrar el panel</string>
@@ -401,4 +400,26 @@
     <string name="effect_blocked">Es posible que %1$s no funcione: Android retiene efectos de antes de que se cerrara esta app. Reinicia el teléfono o refuerza apps por separado.</string>
     <string name="panel_buttons_hint">Añádelos, quítalos o muévelos. Sin Cerrar, toca fuera del panel para cerrarlo.</string>
     <string name="loud_ask">Avisar antes de superar +12 dB</string>
+    <string name="group_boost">Refuerzo</string>
+    <string name="group_boost_about">Máximo, método, temporizador, graves</string>
+    <string name="group_volume">Volumen</string>
+    <string name="group_volume_about">Tamaño de los pasos, silencio con el teléfono</string>
+    <string name="group_tools">Apps y herramientas</string>
+    <string name="group_tools_about">Refuerza apps sueltas, suena a la vez, cambia tu voz</string>
+    <string name="group_panel">Botón flotante y panel</string>
+    <string name="group_panel_about">Teclas de volumen, controles, aspecto</string>
+    <string name="group_look">Aspecto y tacto</string>
+    <string name="group_look_about">Tema, idioma, vibración, barras de espectro</string>
+    <string name="group_help">Ayuda e información</string>
+    <string name="group_help_about">Informar de un problema, consejos, preguntas, licencia</string>
+    <string name="group_eq_more">Ajustes guardados y compartir</string>
+    <string name="group_eq_more_about">Gestionar, importar, exportar, copiar, pegar</string>
+    <string name="group_sliders_about">Elige y ordena</string>
+    <string name="group_looks_about">Color, luz, textura, tamaño, lado</string>
+    <string name="group_keys_about">Abrir el panel, cambiar de pista</string>
+    <string name="expanded">Desplegado</string>
+    <string name="collapsed">Plegado</string>
+    <string name="add_app_plus">+ Añadir app</string>
+    <string name="access_ways">Formas de llegar a más apps</string>
+    <string name="customize_boost">Personalizar la página de refuerzo</string>
 </resources>
