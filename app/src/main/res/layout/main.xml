@@ -5,24 +5,20 @@
     android:layout_height="match_parent"
     android:orientation="vertical">
 
-    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:baselineAligned="false" android:orientation="horizontal" android:paddingHorizontal="16dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:baselineAligned="false" android:gravity="center_vertical" android:minHeight="56dp" android:orientation="horizontal" android:paddingHorizontal="12dp">
 
-        <Switch
-            android:id="@+id/power"
-            android:layout_width="0dp"
-            android:layout_height="wrap_content"
-            android:layout_weight="1.6"
-            android:minHeight="56dp"
-            android:switchPadding="12dp"
-            android:textColor="?attr/obText"
-            android:textSize="16sp" />
+        <!-- Both ends are equally wide, so that the switch is in the middle. -->
+        <Button android:id="@+id/compare" style="@style/Quick" android:layout_width="84dp" android:layout_weight="0" android:layout_marginStart="0dp" android:layout_marginEnd="0dp" />
 
-        <Button
-            android:id="@+id/compare"
-            style="@style/Quick"
-            android:layout_marginStart="16dp" />
+        <FrameLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginHorizontal="4dp" android:layout_weight="1">
 
-        <ImageButton android:id="@+id/tab_settings" android:layout_width="48dp" android:layout_height="48dp" android:background="?android:selectableItemBackgroundBorderless" android:contentDescription="@string/settings" android:src="@drawable/ic_gear" android:tint="@color/on_tab" />
+            <Switch android:id="@+id/power" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:gravity="center" android:minHeight="56dp" android:switchPadding="10dp" android:textColor="?attr/obText" android:textSize="16sp" />
+        </FrameLayout>
+
+        <FrameLayout android:layout_width="84dp" android:layout_height="wrap_content">
+
+            <ImageButton android:id="@+id/tab_settings" android:layout_width="48dp" android:layout_height="48dp" android:layout_gravity="end" android:background="?android:selectableItemBackgroundBorderless" android:contentDescription="@string/settings" android:src="@drawable/ic_gear" android:tint="@color/on_tab" />
+        </FrameLayout>
     </LinearLayout>
 
     <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:baselineAligned="false" android:orientation="horizontal" android:paddingHorizontal="16dp">
