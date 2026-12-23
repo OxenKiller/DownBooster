@@ -8,6 +8,7 @@ import android.media.AudioAttributes
 import android.media.AudioDeviceCallback
 import android.media.AudioDeviceInfo
 import android.media.AudioManager
+import android.media.AudioPlaybackConfiguration
 import android.os.Build
 import android.os.Handler
 import android.os.Looper
@@ -22,6 +23,8 @@ import org.json.JSONObject
 @SuppressLint("StaticFieldLeak") // Only the application context is kept.
 object Booster {
     /** Going higher needs the user to accept a warning first. */
+    /** Setting up an output takes a different time on every phone. */
+    private val WAKE_AFTER_MS = listOf(150L, 700L, 2500L)
     const val WARN_ABOVE_DB = 12f
     private const val APP_EFFECTS = "appEffectsSinceBoot"
     private const val BLOCKED = "blockedSinceBoot"
@@ -83,7 +86,6 @@ object Booster {
             return if (silenced(effects.engine)) mapOf(Kind.BOOST to Problem.BLOCKED) + found else found
         }
     val activeEngine get() = effects.engine ?: Engine.DYNAMICS.takeIf { on && perApp }
-    val surroundIdle get() = effects.surroundIdle || appEffects.values.any { it.surroundIdle }
     /** The equalizer's bands: as many as the user chose, or the phone's own. */
     val eqBands: EqBands?
         get() = Eq.bands(Options.bands)
@@ -131,6 +133,7 @@ object Booster {
         output = currentOutput()
         loadSound()
         audio.registerAudioDeviceCallback(deviceCallback, handler)
+        audio.registerAudioPlaybackCallback(playbackCallback, handler)
     }
 
     fun turnOn() = change(sound)
@@ -285,6 +288,22 @@ object Booster {
         override fun onAudioDevicesRemoved(removed: Array<out AudioDeviceInfo>) = devicesChanged()
     }
 
+    private val wakeEffects = Runnable {
+        val playing = audio.isMusicActive
+        val changed = (appEffects.values + effects).map { it.wake(playing) }.any { it }
+        if (changed) apply(stayPaused = true)
+    }
+
+    /** Android switches the virtualizer off again while it sets up the output for a new sound. */
+    private fun wakeSoon() {
+        handler.removeCallbacks(wakeEffects)
+        if (on && !bypassed && sound.surround > 0) for (ms in WAKE_AFTER_MS) handler.postDelayed(wakeEffects, ms)
+    }
+
+    private val playbackCallback = object : AudioManager.AudioPlaybackCallback() {
+        override fun onPlaybackConfigChanged(configs: MutableList<AudioPlaybackConfiguration>?) = wakeSoon()
+    }
+
     private val settleOutput = Runnable {
         switchOutput()
         // Attach afresh, in case the global mix moved to another hardware path.
@@ -397,6 +416,7 @@ object Booster {
             bypassAll(true)
         }
         if (problems != before) changed()
+        wakeSoon()
     }
 
     // Single apps
@@ -450,6 +470,7 @@ object Booster {
         if (on && perApp) {
             applyToApps(onlyNew = true)
             if (bypassed) bypassAll(true)
+            wakeSoon()
         }
         changed()
     }

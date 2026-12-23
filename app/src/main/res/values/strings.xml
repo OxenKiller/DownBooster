@@ -77,7 +77,7 @@
         <item>Large Room</item>
         <item>Hall</item>
     </string-array>
-    <string name="headphone_hint">Many phones apply the virtualizer only to headphones, and Android can silence it while a music app uses its own equalizer. Neither is reported to this app.</string>
+    <string name="headphone_hint">The virtualizer is clearest on headphones. Phone speakers are too small to play sub-bass.</string>
     <string name="eq_missing">This phone doesn\'t offer an equalizer that DownBooster can use.</string>
     <string name="effect_failed">%1$s isn\'t working: this phone refused it.</string>
     <string name="effect_taken">%1$s isn\'t working: another audio app has taken control. Close that app, then turn DownBooster off and on.</string>
@@ -161,10 +161,9 @@
     <string name="help_for">About %1$s</string>
     <string name="bass_help">Makes low notes stronger, such as drums and bass guitar. If the sound crackles, turn it down.</string>
     <string name="sub_bass_help">Lifts only the very deepest notes. Phone speakers can\'t play these, so use good headphones or a large speaker.</string>
-    <string name="surround_help">Makes headphones sound wider, as if the music were around you. Many phones ignore it on the built-in speaker.</string>
+    <string name="surround_help">Makes the sound wider, as if the music were around you. Works on headphones and speakers, and is clearest on headphones.</string>
     <string name="no_surround">Virtualizer is off: this phone doesn\'t have that effect.</string>
-    <string name="no_bass">Bass boost is off: this phone doesn\'t have that effect. Choosing DynamicsProcessing as the boost method in Settings may help.</string>
-    <string name="sub_needs_dynamics">Sub-bass is off: it needs DynamicsProcessing. You can choose it as the boost method in Settings.</string>
+    <string name="no_bass">Bass is off: this phone doesn\'t have that effect.</string>
     <string name="paused">Boost paused</string>
     <string name="turn_on">Turn on</string>
     <string name="stop">Stop</string>
@@ -231,7 +230,6 @@
     <string name="tip_other_apps">No change at all? Choose DynamicsProcessing as the boost method, and close other equalizer or booster apps. Then use the Check page to see whether the boost reaches your speaker.</string>
     <string name="tip_battery">Stops by itself? Many phones close apps to save battery. Open this app\'s settings below and allow unrestricted battery use.</string>
     <string name="tip_bluetooth">Works on the speaker but not on Bluetooth or a USB adapter? Some phones can\'t apply effects to high-resolution sound. Choose a simpler Bluetooth codec, such as SBC, or turn off high-resolution output.</string>
-    <string name="surround_idle">The virtualizer isn\'t doing anything right now: this phone doesn\'t use it on this output. Connect headphones to hear it.</string>
     <string name="panel">Sound panel</string>
     <string name="floating_button">Floating button</string>
     <string name="slot_media">Media</string>
@@ -435,4 +433,5 @@
     <string name="group_timer">Sleep timer and remember boost</string>
     <string name="group_timer_about">Timer: %1$s · Remember boost: %2$s</string>
     <string name="yes_on">On</string>
+    <string name="no_sub_bass">Sub-bass is off: this phone doesn\'t have the effect it needs.</string>
 </resources>

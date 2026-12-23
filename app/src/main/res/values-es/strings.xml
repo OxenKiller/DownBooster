@@ -51,7 +51,7 @@
     <string name="turn_off">Desactivar</string>
     <string name="channel">Controles del refuerzo</string>
     <string name="widget_description">Cambia el refuerzo desde la pantalla de inicio</string>
-    <string name="headphone_hint">Muchos teléfonos aplican el virtualizador solo a los auriculares, y Android puede silenciarlo mientras una app de música usa su propio ecualizador. Esta app no recibe aviso de ninguna de las dos cosas.</string>
+    <string name="headphone_hint">El virtualizador se nota más con auriculares. Los altavoces del teléfono son demasiado pequeños para los subgraves.</string>
     <string name="eq_missing">Este teléfono no ofrece un ecualizador que DownBooster pueda usar.</string>
     <string name="effect_failed">%1$s no funciona: este teléfono lo ha rechazado.</string>
     <string name="effect_taken">%1$s no funciona: otra app de audio tomó el control. Cierra esa app y luego desactiva y activa DownBooster.</string>
@@ -158,10 +158,9 @@
     <string name="help_for">Acerca de %1$s</string>
     <string name="bass_help">Refuerza las notas graves, como la batería y el bajo. Si el sonido cruje, bájalo.</string>
     <string name="sub_bass_help">Realza solo las notas más profundas. Los altavoces de los móviles no pueden reproducirlas: usa buenos auriculares o un altavoz grande.</string>
-    <string name="surround_help">Da más amplitud al sonido en los auriculares, como si la música te rodeara. Muchos teléfonos lo ignoran en el altavoz integrado.</string>
+    <string name="surround_help">Da más amplitud al sonido, como si la música te rodeara. Funciona con auriculares y altavoces, y se nota más con auriculares.</string>
     <string name="no_surround">El virtualizador está desactivado: este teléfono no tiene ese efecto.</string>
-    <string name="no_bass">El refuerzo de graves está desactivado: este teléfono no tiene ese efecto. Elegir DynamicsProcessing como método en Ajustes puede ayudar.</string>
-    <string name="sub_needs_dynamics">Los subgraves están desactivados: necesitan DynamicsProcessing. Puedes elegirlo como método en Ajustes.</string>
+    <string name="no_bass">Los graves están desactivados: este teléfono no tiene ese efecto.</string>
     <string name="paused">Refuerzo en pausa</string>
     <string name="turn_on">Activar</string>
     <string name="stop">Detener</string>
@@ -228,7 +227,6 @@
     <string name="tip_other_apps">¿No cambia nada? Elige DynamicsProcessing como método y cierra otras apps de ecualizador o refuerzo. Luego usa la página Prueba para ver si el refuerzo llega al altavoz.</string>
     <string name="tip_battery">¿Se detiene solo? Muchos teléfonos cierran apps para ahorrar batería. Abre abajo los ajustes de esta app y permite el uso de batería sin restricciones.</string>
     <string name="tip_bluetooth">¿Funciona en el altavoz pero no por Bluetooth o con un adaptador USB? Algunos teléfonos no pueden aplicar efectos al sonido de alta resolución. Elige un códec Bluetooth más simple, como SBC, o desactiva la salida de alta resolución.</string>
-    <string name="surround_idle">El virtualizador no está haciendo nada ahora: este teléfono no lo usa en esta salida. Conecta unos auriculares para oírlo.</string>
     <string name="panel">Panel de sonido</string>
     <string name="floating_button">Botón flotante</string>
     <string name="slot_media">Multimedia</string>
@@ -432,4 +430,5 @@
     <string name="group_timer">Apagado automático y recordar refuerzo</string>
     <string name="group_timer_about">Temporizador: %1$s · Recordar: %2$s</string>
     <string name="yes_on">Activado</string>
+    <string name="no_sub_bass">Los subgraves están desactivados: este teléfono no tiene el efecto necesario.</string>
 </resources>

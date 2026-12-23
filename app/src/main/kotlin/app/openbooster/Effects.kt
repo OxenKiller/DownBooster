@@ -10,8 +10,12 @@ import android.media.audiofx.Equalizer
 import android.media.audiofx.LoudnessEnhancer
 import android.media.audiofx.Virtualizer
 import android.util.Log
+import kotlin.math.PI
 import kotlin.math.abs
+import kotlin.math.cos
+import kotlin.math.log10
 import kotlin.math.pow
+import kotlin.math.sqrt
 
 enum class Kind(val label: Int) {
     BOOST(R.string.boost), EQUALIZER(R.string.equalizer), BASS(R.string.bass), SURROUND(R.string.surround)
@@ -38,7 +42,13 @@ enum class Engine(val label: Int) {
 class Effects(private val session: Int = 0, private val onProblem: () -> Unit) {
     private val active = mutableMapOf<Kind, AudioEffect>()
 
-    private var fineGains: List<Float>? = null
+    private var fineGains: List<List<Float>>? = null
+    /** Whether the phone's own virtualizer does anything, as far as it tells. */
+    private var virtualizes = true
+    /** How much we widen the sound ourselves, in percent. */
+    private var wide = 0
+    /** DynamicsProcessing doesn't work beside LoudnessEnhancer here. */
+    private var toneRefused = false
     private var fineBands = emptyList<FineBand>()
     private var bassDb = 12
     private var hz = emptyList<Float>()
@@ -54,38 +64,69 @@ class Effects(private val session: Int = 0, private val onProblem: () -> Unit) {
             else -> null
         }
 
-    /** True when the virtualizer is on, but Android isn't using it on the current output. */
-    @Suppress("DEPRECATION")
-    val surroundIdle: Boolean
-        get() = try {
-            val fx = active[Kind.SURROUND] as Virtualizer?
-            fx != null && fx.enabled && fx.virtualizationMode == Virtualizer.VIRTUALIZATION_MODE_OFF
-        } catch (e: RuntimeException) {
-            false
-        }
-
     /** [bassDb] is how strong bass and sub-bass are at 100%. [hz] are the frequencies of the equalizer curve. */
     fun apply(wanted: Sound, engine: Engine, bassDb: Int, hz: List<Float>) {
         val sound = if (wanted.eqOn) wanted else Sound(boost = wanted.boost)
         this.bassDb = bassDb
         this.hz = hz
+        use(Kind.BOOST, true) { boost(sound, engine) }
+        use(Kind.SURROUND, sound.surround > 0 && AudioEffect.EFFECT_TYPE_VIRTUALIZER in types) { surround(sound.surround) }
+        wide = when {
+            active[Kind.SURROUND] == null || !virtualizes -> sound.surround
+            // On the global output, Android silences it without a word while a player has effects of its own.
+            session == 0 -> sound.surround / 2
+            else -> 0
+        }
+        // Without a virtualizer of the phone's own, ours does the job, so that is not a problem.
+        if (problems[Kind.SURROUND] == Problem.FAILED) problems.remove(Kind.SURROUND)
+
         // Always on, even at 0 dB, so an unsupported phone is noticed straight away.
         use(Kind.BOOST, true) { boost(sound, engine) }
-        // DynamicsProcessing does these as well. That matters because Android silently suspends
-        // global Equalizer, BassBoost and LoudnessEnhancer effects while a music player has
-        // effects of its own, but never DynamicsProcessing.
+        // DynamicsProcessing does the rest as well. Beside LoudnessEnhancer it gets an effect of its
+        // own. That matters because Android silently suspends global Equalizer, BassBoost and
+        // LoudnessEnhancer effects while a music player has effects of its own.
         val separate = active[Kind.BOOST] !is DynamicsProcessing
+        val shaped = sound.eq.any { it != 0f } || sound.bass > 0 || sound.subBass > 0 || wide > 0
+        if (!toneRefused) use(Kind.EQUALIZER, separate && shaped) { useDynamics(sound.copy(boost = 0f), Kind.EQUALIZER) }
+        if (problems[Kind.EQUALIZER] == Problem.FAILED) toneRefused = true
+        if (!toneRefused) return drop(Kind.BASS)
         use(Kind.EQUALIZER, separate && sound.eq.any { it != 0f }) { equalize(sound.eq) }
         use(Kind.BASS, separate && sound.bass > 0) {
             val fx = active[Kind.BASS] as BassBoost? ?: BassBoost(0, session).also { keep(Kind.BASS, it) }
             fx.setStrength((sound.bass * 10 * bassDb / MAX_BASS_DB).toShort())
             check(fx.roundedStrength > 0) { "Strength ignored" }
         }
-        use(Kind.SURROUND, sound.surround > 0) { surround(sound.surround) }
     }
 
     /** Turns everything off without forgetting it, to hear the original sound. */
-    fun bypass(on: Boolean) = active.values.forEach { it.enabled = !on }
+    fun bypass(on: Boolean) {
+        active.values.forEach { it.enabled = !on }
+    }
+
+    /**
+     * Switches the virtualizer on where Android would leave it out. Android allows it only on
+     * outputs that it knows to be headphones, which many Bluetooth ones are not, and decides again
+     * each time something starts to play. This only works once the effect is running, so only
+     * [judge] the result while something plays. Returns true when [apply] is needed again, because
+     * the phone's virtualizer turned out to work or not.
+     */
+    @Suppress("DEPRECATION")
+    fun wake(judge: Boolean): Boolean {
+        val fx = active[Kind.SURROUND] as Virtualizer? ?: return false
+        val works = try {
+            if (!fx.enabled) return false
+            fx.forceVirtualizationMode(Virtualizer.VIRTUALIZATION_MODE_BINAURAL) ||
+                fx.forceVirtualizationMode(Virtualizer.VIRTUALIZATION_MODE_TRANSAURAL)
+            fx.virtualizationMode != Virtualizer.VIRTUALIZATION_MODE_OFF
+        } catch (e: RuntimeException) {
+            Log.w(TAG, "Virtualizer mode refused", e)
+            false
+        }
+        if (!judge || works == virtualizes) return false
+        Log.i(TAG, "Virtualizer of the phone works on session $session: $works")
+        virtualizes = works
+        return true
+    }
 
     fun release() {
         active.values.forEach { it.release() }
@@ -150,7 +191,7 @@ class Effects(private val session: Int = 0, private val onProblem: () -> Unit) {
                 drop(Kind.BOOST)
             }
         }
-        useDynamics(sound)
+        useDynamics(sound, Kind.BOOST)
     }
 
     private fun boostWithLoudness(db: Float) {
@@ -163,10 +204,11 @@ class Effects(private val session: Int = 0, private val onProblem: () -> Unit) {
     }
 
     /** Boost, equalizer, bass and limiter in one effect. */
-    private fun useDynamics(sound: Sound) {
-        val fx = active[Kind.BOOST] as DynamicsProcessing? ?: newDynamics().also {
+    private fun useDynamics(sound: Sound, kind: Kind) {
+        // There is never more than one, so its state isn't kept per kind.
+        val fx = active[kind] as DynamicsProcessing? ?: newDynamics().also {
             fineGains = null
-            keep(Kind.BOOST, it)
+            keep(kind, it)
         }
         fx.setLimiterAllChannelsTo(
             // It reacts to average loudness, so it needs this much room to keep short peaks from
@@ -177,11 +219,14 @@ class Effects(private val session: Int = 0, private val onProblem: () -> Unit) {
         check(abs(fx.getInputGainByChannelIndex(0) - sound.boost) < 0.1f) { "Gain ignored" }
 
         // Each band is a separate call to the audio server, so send only what changed.
-        val gains = fineGains(sound)
-        gains.forEachIndexed { i, gain ->
-            if (fineGains?.get(i) == gain) return@forEachIndexed
-            fx.setPreEqBandAllChannelsTo(i, DynamicsProcessing.EqBand(true, fineBands[i].cutoff, gain))
-            check(abs(fx.getPreEqBandByChannelIndex(0, i).gain - gain) < 0.1f) { "Band $i ignored" }
+        val both = fineGains(sound)
+        val gains = listOf(both.mapIndexed { i, db -> db + widening(i) }, both.mapIndexed { i, db -> db - widening(i) })
+        gains.forEachIndexed { channel, its ->
+            its.forEachIndexed { i, gain ->
+                if (fineGains?.get(channel)?.get(i) == gain) return@forEachIndexed
+                fx.setPreEqBandByChannelIndex(channel, i, DynamicsProcessing.EqBand(true, fineBands[i].cutoff, gain))
+                check(abs(fx.getPreEqBandByChannelIndex(channel, i).gain - gain) < 0.1f) { "Band $i ignored" }
+            }
         }
         fineGains = gains
     }
@@ -209,6 +254,7 @@ class Effects(private val session: Int = 0, private val onProblem: () -> Unit) {
                     !real.isMbcInUse && !real.isPostEqInUse
                 ) {
                     fineBands = fineBands(real.preferredFrameDuration)
+                    subScale = subScale()
                     return fx
                 }
                 fx.release()
@@ -220,7 +266,19 @@ class Effects(private val session: Int = 0, private val onProblem: () -> Unit) {
         throw failure ?: IllegalStateException("Setup ignored")
     }
 
-    private class FineBand(val low: Float, val high: Float, val cutoff: Float)
+    /**
+     * Spreads the sound without a virtualizer: neighbouring ranges lean to opposite sides. Low
+     * notes stay in the middle, where they belong.
+     */
+    private fun widening(band: Int) =
+        fineBands[band].run { WIDE_EDGES_HZ.count { it < sqrt(low * high) } }.let { range ->
+            if (range == 0) 0f else MAX_WIDE_DB * wide / 100f * if (range % 2 == 0) 1 else -1
+        }
+
+    private class FineBand(val low: Float, val high: Float, val cutoff: Float) {
+        /** Places within it where curves are read. */
+        fun points() = List(POINTS) { low * (high / low).pow((it + 0.5f) / POINTS) }
+    }
 
     /**
      * DynamicsProcessing works in equal frequency steps: about 47 Hz each with 20 ms frames, 94 Hz
@@ -243,16 +301,43 @@ class Effects(private val session: Int = 0, private val onProblem: () -> Unit) {
         }
     }
 
+    private var subScale = 1f
+
+    private fun subShape(band: FineBand) = band.points().sumOf { 1.0 / (1 + (it / SUB_BASS_HZ).pow(6)) }.toFloat() / POINTS
+
+    /**
+     * A deep note always lands on several steps at once, and most of those aren't lifted, so it
+     * would come out weaker than chosen: 8.5 instead of 12 dB with 10 ms frames. Finds how much more to ask for.
+     */
+    private fun subScale(): Float {
+        val shapes = fineBands.map(::subShape)
+        val step = fineBands[0].high * 2 // The first band reaches half a step.
+        fun result(scale: Float): Float {
+            val lift = shapes.take(NEAR).mapIndexed { k, shape ->
+                val x = SUB_TEST_HZ / step
+                // How strongly the note reaches step k, given the sine-shaped window that Android uses.
+                fun reach(d: Float): Double {
+                    val below = 1 - 4 * d * d
+                    val w = if (abs(below) < 1e-4f) PI / 4 else cos(PI * d) / below
+                    return w * w * 8 / (PI * PI)
+                }
+                val weight = if (k == 0) reach(x) else reach(x - k) + reach(x + k)
+                weight * (10.0.pow(shape * scale * TEST_DB / 20.0) - 1)
+            }.sum()
+            return (20 * log10(1 + lift)).toFloat()
+        }
+        return generateSequence(1f) { it + 0.05f }.takeWhile { it <= 2f }.firstOrNull { result(it) >= TEST_DB } ?: 2f
+    }
+
     /** The equalizer curve and the bass boosts together, averaged over each fine band. */
     private fun fineGains(sound: Sound): List<Float> {
         val curve = hz.zip(sound.eq).takeIf { hz.isNotEmpty() && hz.size == sound.eq.size } ?: listOf(1000f to 0f)
         return fineBands.map { band ->
-            val at = List(POINTS) { band.low * (band.high / band.low).pow((it + 0.5f) / POINTS) }
+            val at = band.points()
             val eq = Eq.interpolate(curve, at)
             at.indices.sumOf { i ->
-                eq[i].toDouble() + bassDb * sound.bass / 100f / (1 + (at[i] / BASS_HZ).pow(4)) +
-                    bassDb * sound.subBass / 100f / (1 + (at[i] / SUB_BASS_HZ).pow(6))
-            }.toFloat() / POINTS
+                eq[i].toDouble() + bassDb * sound.bass / 100f / (1 + (at[i] / BASS_HZ).pow(4))
+            }.toFloat() / POINTS + bassDb * sound.subBass / 100f * subScale * subShape(band)
         }
     }
 
@@ -269,13 +354,10 @@ class Effects(private val session: Int = 0, private val onProblem: () -> Unit) {
         }
     }
 
+    /** [wake] makes it heard, once it is enabled. */
     @Suppress("DEPRECATION") // Spatializer, the replacement, can't process other apps' audio.
     private fun surround(percent: Int) {
         val fx = active[Kind.SURROUND] as Virtualizer? ?: Virtualizer(0, session).also { keep(Kind.SURROUND, it) }
-        // Some phones have a mode for their own speakers; the rest work only with headphones.
-        if (!fx.forceVirtualizationMode(Virtualizer.VIRTUALIZATION_MODE_AUTO)) {
-            fx.forceVirtualizationMode(Virtualizer.VIRTUALIZATION_MODE_TRANSAURAL)
-        }
         fx.setStrength((percent * 10).toShort())
         check(fx.roundedStrength > 0) { "Strength ignored" }
     }
@@ -285,6 +367,14 @@ class Effects(private val session: Int = 0, private val onProblem: () -> Unit) {
         const val MAX_BASS_DB = 24
         private const val BASS_HZ = 120f
         private const val SUB_BASS_HZ = 55f
+        /** The note at which sub-bass gives exactly what was chosen. */
+        private const val SUB_TEST_HZ = 40f
+        private const val TEST_DB = 12f
+        /** Steps that a deep note can reach. */
+        private const val NEAR = 6
+        private const val MAX_WIDE_DB = 6f
+        /** Uneven, so that notes an octave apart don't all lean the same way. */
+        private val WIDE_EDGES_HZ = listOf(300f, 560f, 900f, 1500f, 2400f, 3700f, 5600f, 8500f, 12500f)
 
         private val types by lazy {
             try {
@@ -295,12 +385,16 @@ class Effects(private val session: Int = 0, private val onProblem: () -> Unit) {
         }
 
         /** Why this phone can't do an effect, as a text to show, or null when it can. */
-        fun missing(kind: Kind, dynamics: Boolean): Int? = when {
+        fun missing(kind: Kind): Int? = when {
+            kind == Kind.EQUALIZER -> R.string.eq_missing.takeIf { bands == null }
+            AudioEffect.EFFECT_TYPE_DYNAMICS_PROCESSING in types -> null // It can do them all.
             kind == Kind.SURROUND && AudioEffect.EFFECT_TYPE_VIRTUALIZER !in types -> R.string.no_surround
-            kind == Kind.BASS && !dynamics && AudioEffect.EFFECT_TYPE_BASS_BOOST !in types -> R.string.no_bass
-            kind == Kind.EQUALIZER && bands == null -> R.string.eq_missing
+            kind == Kind.BASS && AudioEffect.EFFECT_TYPE_BASS_BOOST !in types -> R.string.no_bass
             else -> null
         }
+
+        /** Sub-bass has no effect of its own in Android. */
+        fun subBassMissing() = R.string.no_sub_bass.takeIf { AudioEffect.EFFECT_TYPE_DYNAMICS_PROCESSING !in types }
 
         /** Longer frames separate low notes better but delay the sound more. */
         private val FRAMES_MS = listOf(20f, 10f, 5f)

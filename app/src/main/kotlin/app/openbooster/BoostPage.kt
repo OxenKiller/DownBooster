@@ -99,23 +99,20 @@ abstract class BoostPage : PageActivity() {
         val reasons = note(page, R.string.headphone_hint)
         val missing = listOf(
             knob(row, R.string.bass, R.string.bass_help, { Booster.sound.bass }, { Booster.sound.copy(bass = it) }) {
-                Effects.missing(Kind.BASS, usesDynamics())
+                Effects.missing(Kind.BASS)
             },
             knob(row, R.string.sub_bass, R.string.sub_bass_help, { Booster.sound.subBass }, { Booster.sound.copy(subBass = it) }) {
-                if (usesDynamics()) null else R.string.sub_needs_dynamics
+                Effects.subBassMissing()
             },
             knob(row, R.string.surround, R.string.surround_help, { Booster.sound.surround }, { Booster.sound.copy(surround = it) }) {
-                Effects.missing(Kind.SURROUND, usesDynamics())
+                Effects.missing(Kind.SURROUND)
             },
         )
         updates += {
-            val idle = R.string.surround_idle.takeIf { Booster.surroundIdle }
-            reasons.text = (missing.mapNotNull { it() } + listOfNotNull(idle)).joinToString("\n\n") { getString(it) }
+            reasons.text = missing.mapNotNull { it() }.joinToString("\n\n") { getString(it) }
             reasons.visibility = if (reasons.text.isEmpty()) View.GONE else View.VISIBLE
         }
     }
-
-    protected fun usesDynamics() = (Booster.activeEngine ?: Booster.engine) == Engine.DYNAMICS
 
     /** Adds a knob from 0 to 100%. Returns why the phone can't do it, or null, like [missing]. */
     private fun knob(
