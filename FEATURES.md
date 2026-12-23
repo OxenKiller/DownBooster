@@ -78,7 +78,7 @@ Status: **DONE** works, with a test or real-phone check as proof. **PARTLY** som
 | R2 | No INTERNET permission | DONE | Checked in the final APK |
 | R3 | No ads, trackers, accounts or paywalls | DONE | No such libraries; the only one is the Shizuku client |
 | R4 | Stays on in the background, releases effects on stop | DONE | Phone |
-| R5 | Failures are always shown | PARTLY | Code exists; not every failure was provoked |
+| R5 | Failures are always shown | DONE | Emulator, provoked: effects missing, effect taken by another app, blocked after being killed, no overlay permission; each is shown |
 | R6 | TalkBack | PARTLY | No unlabelled controls found; not used with TalkBack itself |
 | R7 | Large text | DONE | Emulator at 200% |
 | R8 | Works on other makers' phones | PARTLY | Pixel, and emulators with Android 9, 13 and 17 only |
