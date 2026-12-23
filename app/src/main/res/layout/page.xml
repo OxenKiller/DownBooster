@@ -9,7 +9,7 @@
 
         <Button android:id="@+id/back" style="@style/Nudge" android:contentDescription="@string/back" android:text="‹" />
 
-        <TextView android:id="@+id/heading" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:accessibilityHeading="true" android:minHeight="56dp" android:gravity="center_vertical" android:paddingHorizontal="8dp" android:textColor="?attr/obText" android:textSize="20sp" />
+        <TextView android:id="@+id/heading" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:accessibilityHeading="true" android:minHeight="56dp" android:gravity="center_vertical" android:paddingHorizontal="8dp" android:textColor="?attr/obText" android:fontFamily="sans-serif-medium" android:textSize="26sp" />
     </LinearLayout>
 
     <ScrollView android:id="@+id/scroll" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">

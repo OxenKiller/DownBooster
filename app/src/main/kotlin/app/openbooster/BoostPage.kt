@@ -8,13 +8,14 @@ import android.view.View
 import android.view.ViewGroup
 import android.widget.Button
 import android.widget.LinearLayout
+import android.widget.ScrollView
 import android.widget.Switch
 import android.widget.TextView
 
 /** The Boost page, shared by the main screen and the preview in [CustomizeActivity]. */
 abstract class BoostPage : PageActivity() {
     protected val power by lazy { findViewById<Switch>(R.id.power) }
-    protected val boost by lazy { findViewById<KnobView>(R.id.boost) }
+    protected val boost by lazy { findViewById<LevelBar>(R.id.boost) }
     private val limitNote by lazy { findViewById<View>(R.id.limit_note) }
 
     /** Fills the sections that aren't complete in the layout, and keeps them in the user's order. */
@@ -38,6 +39,20 @@ abstract class BoostPage : PageActivity() {
 
     protected fun canListen() =
         checkSelfPermission(Manifest.permission.RECORD_AUDIO) == PackageManager.PERMISSION_GRANTED
+
+    protected fun spectrumOn() = Booster.spectrum && canListen()
+
+    /** Shows a small live copy of a page of the main screen above this one. */
+    protected fun pinCopy(tab: Tab = Tab.BOOST, spectrum: () -> Boolean): Pair<ScrollView, Miniature> {
+        val copy = layoutInflater.inflate(R.layout.main, null)
+        for (other in Tab.entries - tab) copy.findViewById<View>(other.page).visibility = View.GONE
+        copy.findViewById<View>(tab.button).isSelected = true
+        copy.findViewById<SpectrumView>(R.id.spectrum).apply {
+            showExample()
+            updates += { visibility = if (spectrum()) View.VISIBLE else View.GONE }
+        }
+        return pinPreview(copy, 0.5f, fullWidth = true)
+    }
 
     private var arranged: List<Section>? = null
 
@@ -82,19 +97,23 @@ abstract class BoostPage : PageActivity() {
             setText(if (Booster.bypassed) R.string.hear_boosted else R.string.hear_original)
         }
 
+        boost.form = LevelBar.Form.HUGE
         boost.max = Booster.maxBoost * 2
         boost.value = Math.round(sound.boost * 2)
         boost.text = getString(R.string.db, sound.boost)
         boost.smallText = getString(R.string.percent, 100 + Math.round(sound.boost * 100 / Booster.maxBoost))
         boost.lit = Booster.on && !Booster.bypassed
         limitNote.visibility =
-            if (Booster.on && sound.boost > Booster.WARN_ABOVE_DB) View.VISIBLE else View.INVISIBLE
+            if (Booster.on && sound.boost > Booster.WARN_ABOVE_DB) View.VISIBLE else View.GONE
         super.show()
     }
 
-    /** Bass, sub-bass and virtualizer, with the reason when one can't be used. */
-    protected fun bassKnobs(page: Int) {
-        val row = LinearLayout(this)
+    /** Bass, sub-bass and virtualizer, as [dials] or bars, with the reason when one can't be used. */
+    protected fun bassKnobs(page: Int, dials: Boolean = false) {
+        val row = LinearLayout(this).apply {
+            orientation = if (dials) LinearLayout.HORIZONTAL else LinearLayout.VERTICAL
+            isBaselineAligned = false
+        }
         findViewById<ViewGroup>(page).addView(row)
         val reasons = note(page, R.string.headphone_hint)
         val missing = listOf(
@@ -114,20 +133,22 @@ abstract class BoostPage : PageActivity() {
         }
     }
 
-    /** Adds a knob from 0 to 100%. Returns why the phone can't do it, or null, like [missing]. */
+    /** Adds a bar from 0 to 100%. Returns why the phone can't do it, or null, like [missing]. */
     private fun knob(
         row: LinearLayout, label: Int, help: Int, get: () -> Int, with: (Int) -> Sound, missing: () -> Int?,
     ): () -> Int? {
+        if (row.orientation == LinearLayout.HORIZONTAL) return dial(row, label, help, get, with, missing)
         val view = layoutInflater.inflate(R.layout.knob, row, false).also(row::addView)
-        val knob = view.findViewById<KnobView>(R.id.knob)
+        val knob = view.findViewById<LevelBar>(R.id.knob)
+        knob.form = LevelBar.Form.WIDE
+        knob.name = getString(label)
         knob.contentDescription = getString(label)
         knob.max = 20
-        knob.onTurn = {
+        knob.onSlide = {
             tick(knob)
             set(with(it * 5))
         }
         view.findViewById<Button>(R.id.help).apply {
-            text = getString(R.string.help_label, getString(label))
             contentDescription = getString(R.string.help_for, getString(label))
             setOnClickListener { message(label, getString(help)) }
         }
@@ -139,5 +160,120 @@ abstract class BoostPage : PageActivity() {
             knob.text = getString(R.string.percent, get())
         }
         return missing
+    }
+
+    /** The same as a round dial. Its name below opens the explanation. */
+    private fun dial(
+        row: LinearLayout, label: Int, help: Int, get: () -> Int, with: (Int) -> Sound, missing: () -> Int?,
+    ): () -> Int? {
+        val view = layoutInflater.inflate(R.layout.dial, row, false).also(row::addView)
+        val knob = view.findViewById<KnobView>(R.id.knob)
+        knob.contentDescription = getString(label)
+        knob.max = 20
+        knob.onTurn = {
+            tick(knob)
+            set(with(it * 5))
+        }
+        view.findViewById<Button>(R.id.help).apply {
+            text = getString(label)
+            contentDescription = getString(R.string.help_for, getString(label))
+            setOnClickListener { message(label, getString(help)) }
+        }
+        updates += {
+            knob.isEnabled = missing() == null && Booster.sound.eqOn
+            knob.alpha = if (knob.isEnabled) 1f else 0.4f
+            knob.lit = get() > 0
+            knob.value = get() / 5
+            knob.text = getString(R.string.percent, get())
+        }
+        return missing
+    }
+
+    // Equalizer page, below the presets and the switch
+
+    protected val eqView by lazy { findViewById<EqView>(R.id.eq) }
+    private val bandText by lazy { findViewById<TextView>(R.id.band) }
+
+    /** Fills the Equalizer page as far as its preview needs it. */
+    protected open fun addEqualizer() {
+        val parts = EqPart.entries.associateWith { findViewById<ViewGroup>(it.view) }
+        val curve = listOf(EqPart.BANDS, EqPart.FINE).map(parts::getValue)
+        val some = Booster.eqBands != null
+        findViewById<View>(R.id.eq_missing).visibility = if (some) View.GONE else View.VISIBLE
+        for (id in listOf(R.id.eq_presets, R.id.eq_save)) findViewById<View>(id).visibility = if (some) View.VISIBLE else View.INVISIBLE
+        for (part in curve) part.visibility = if (some) View.VISIBLE else View.GONE
+
+        val dials = LinearLayout(this).apply { id = View.generateViewId(); orientation = LinearLayout.VERTICAL }
+        val bars = LinearLayout(this).apply { id = View.generateViewId(); orientation = LinearLayout.VERTICAL }
+        for (kind in listOf(dials, bars)) parts.getValue(EqPart.DIALS).addView(kind)
+        bassKnobs(dials.id, dials = true)
+        bassKnobs(bars.id)
+
+        val name = findViewById<TextView>(R.id.eq_presets)
+        val switch = findViewById<Switch>(R.id.eq_on)
+        switch.isSaveEnabled = false
+        val holder = findViewById<ViewGroup>(R.id.eq_parts)
+        var arranged: List<EqPart>? = null
+        updates += {
+            if (Options.eqParts != arranged) {
+                arranged = Options.eqParts
+                holder.removeAllViews()
+                Options.eqParts.forEach { holder.addView(parts.getValue(it)) }
+            }
+            dials.visibility = if (Options.eqBars) View.GONE else View.VISIBLE
+            bars.visibility = if (Options.eqBars) View.VISIBLE else View.GONE
+            val screen = resources.displayMetrics
+            val height = minOf(EQ_HEIGHTS[Options.eqSize.coerceIn(EQ_HEIGHTS.indices)] * screen.density, screen.heightPixels * 0.5f).toInt()
+            if (eqView.layoutParams.height != height) eqView.layoutParams = eqView.layoutParams.also { it.height = height }
+            val on = Booster.sound.eqOn
+            switch.isChecked = on
+            for (part in curve) {
+                enable(part, on)
+                part.alpha = if (on) 1f else 0.4f
+            }
+            Booster.eqBands?.let { showEqualizer(it) }
+            name.text = presets().firstOrNull { it.second == shownEq() }?.first ?: getString(R.string.preset_custom)
+        }
+    }
+
+    protected fun bandCount(parent: Int) = choice(parent, R.string.eq_bands, Eq.COUNTS + 0, { Options.bands }, Booster::chooseBands) {
+        if (it > 0) it.toString() else getString(R.string.eq_bands_phone, Effects.bands?.hz?.size ?: 0)
+    }
+
+    private fun enable(view: View, on: Boolean) {
+        view.isEnabled = on
+        if (view is ViewGroup) for (i in 0 until view.childCount) enable(view.getChildAt(i), on)
+    }
+
+    /** The current gains, with a flat curve filled in. */
+    protected fun shownEq(): List<Float> {
+        val count = Booster.eqBands?.hz?.size ?: 0
+        return Booster.sound.eq.takeIf { it.size == count } ?: List(count) { 0f }
+    }
+
+    /** Names and curves: the user's own first, then ours. */
+    protected fun presets(): List<Pair<String, List<Float>>> {
+        val bands = Booster.eqBands ?: return emptyList()
+        val saved = Booster.savedCurves.mapValues { Eq.adapt(it.value, bands) }.filterValues { it.isNotEmpty() }.toList()
+        return saved + resources.getStringArray(R.array.eq_presets).mapIndexed { i, name -> name to Eq.preset(i, bands) }
+    }
+
+    private fun showEqualizer(bands: EqBands) {
+        if (eqView.bands.hz != bands.hz) eqView.bands = bands
+        val eq = shownEq()
+        if (eqView.gains != eq) eqView.gains = eq
+        val hz = eqView.bands.hz[eqView.selected]
+        bandText.text = getString(
+            R.string.setting,
+            if (hz >= 1000) getString(R.string.khz, short(hz / 1000)) else getString(R.string.hz, short(hz)),
+            getString(R.string.db, eq[eqView.selected]),
+        )
+    }
+
+    protected fun short(value: Float) = if (value % 1 == 0f) value.toInt().toString() else value.toString()
+
+    private companion object {
+        /** In dp. */
+        val EQ_HEIGHTS = listOf(160, 230, 310)
     }
 }

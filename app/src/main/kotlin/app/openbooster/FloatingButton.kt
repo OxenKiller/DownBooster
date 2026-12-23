@@ -9,7 +9,6 @@ import android.os.Handler
 import android.os.Looper
 import android.provider.Settings
 import android.util.Log
-import android.view.ContextThemeWrapper
 import android.view.Gravity
 import android.view.HapticFeedbackConstants
 import android.view.MotionEvent
@@ -31,7 +30,7 @@ class FloatingButton(private val base: Context) {
     private val prefs = base.getSharedPreferences("floating", Context.MODE_PRIVATE)
     private val handler = Handler(Looper.getMainLooper())
     private val panel = Panel(base, WindowManager.LayoutParams.TYPE_APPLICATION_OVERLAY) { refresh() }
-    private var look = emptyList<Int>()
+    private var look = emptyList<Any>()
     private var view: TextView? = null
     private var guide: LevelBar? = null
     private val fade = Runnable { view?.animate()?.alpha(0.6f)?.setDuration(300)?.start() }
@@ -54,11 +53,11 @@ class FloatingButton(private val base: Context) {
             return removeButton()
         }
         if (panel.showing) return removeButton()
-        val wanted = listOf(Theme.style(base), Options.panelColor)
+        val wanted = listOf(Theme.key(base), Options.panelColor)
         if (wanted != look) { // The colours were changed: build it again.
             removeButton()
             look = wanted
-            context = ContextThemeWrapper(base, Theme.style(base))
+            context = Theme.wrap(base)
         }
         val shown = view ?: create() ?: return
         val boost = Booster.sound.boost

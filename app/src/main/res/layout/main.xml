@@ -23,14 +23,6 @@
             android:layout_marginStart="16dp" />
     </LinearLayout>
 
-    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:baselineAligned="false" android:orientation="horizontal" android:paddingHorizontal="12dp">
-
-        <Button android:id="@+id/tab_boost" style="@style/Tab" android:text="@string/boost" />
-        <Button android:id="@+id/tab_eq" style="@style/Tab" android:text="@string/equalizer" />
-        <Button android:id="@+id/tab_check" style="@style/Tab" android:text="@string/check" />
-        <Button android:id="@+id/tab_settings" style="@style/Tab" android:text="@string/settings" />
-    </LinearLayout>
-
     <TextView
         android:id="@+id/problems"
         android:layout_width="match_parent"
@@ -49,7 +41,7 @@
 
             <LinearLayout android:id="@+id/page_boost" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
                 <LinearLayout android:id="@+id/section_knob" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
-                <app.openbooster.KnobView android:id="@+id/boost" android:layout_width="match_parent" android:layout_height="280dp" android:layout_marginTop="8dp" android:contentDescription="@string/boost" />
+                <app.openbooster.LevelBar android:id="@+id/boost" android:layout_width="match_parent" android:layout_height="@dimen/boost_height" android:layout_marginTop="8dp" android:contentDescription="@string/boost" />
                 <TextView android:id="@+id/limit_note" style="@style/Note" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/limit_note" />
                 </LinearLayout>
                 <app.openbooster.SpectrumView android:id="@+id/spectrum" android:layout_width="match_parent" android:layout_height="64dp" android:importantForAccessibility="no" android:visibility="gone" />
@@ -68,7 +60,7 @@
                     <Button android:id="@+id/q200" style="@style/Quick" android:text="@string/max" />
                 </LinearLayout>
                 </LinearLayout>
-                <LinearLayout android:orientation="vertical" android:id="@+id/volume_slot" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24dp" />
+                <LinearLayout android:orientation="vertical" android:id="@+id/volume_slot" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" />
                 <LinearLayout android:id="@+id/section_player" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:baselineAligned="false" android:orientation="horizontal">
                     <ImageButton android:id="@+id/previous" style="@style/Preset" android:src="@drawable/ic_previous" android:contentDescription="@string/previous" />
                     <ImageButton android:id="@+id/play" style="@style/Preset" android:src="@drawable/ic_play" android:contentDescription="@string/play" />
@@ -84,30 +76,41 @@
             </LinearLayout>
 
             <LinearLayout android:id="@+id/page_eq" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
-                <Switch android:id="@+id/eq_on" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="56dp" android:paddingHorizontal="12dp" android:text="@string/eq_switch" android:textColor="?attr/obText" android:textSize="16sp" />
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:minHeight="56dp" android:baselineAligned="false" android:orientation="horizontal">
+                    <Button android:id="@+id/eq_presets" style="@style/Quick" android:layout_width="0dp" android:layout_weight="1" android:drawableEnd="@drawable/ic_expand" android:drawableTint="?attr/obTextDim" android:gravity="start|center_vertical" android:paddingStart="18dp" android:paddingEnd="10dp" android:autoSizeMaxTextSize="16sp" android:text="@string/presets" />
+                    <ImageButton android:id="@+id/eq_save" style="@style/Preset" android:layout_width="52dp" android:layout_height="48dp" android:layout_weight="0" android:contentDescription="@string/save_preset" android:src="@drawable/ic_saved" android:tint="?attr/obText" />
+                    <Switch android:id="@+id/eq_on" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="12dp" android:minHeight="48dp" android:contentDescription="@string/eq_switch" />
+                </LinearLayout>
 
                 <TextView android:id="@+id/eq_missing" style="@style/Note" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/eq_missing" />
 
-                <LinearLayout android:id="@+id/eq_bands_slot" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+                <LinearLayout android:id="@+id/eq_parts" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
 
-                <LinearLayout android:id="@+id/eq_group" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+                    <LinearLayout android:id="@+id/eq_dials" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
 
-                    <app.openbooster.EqView android:id="@+id/eq" android:layout_width="match_parent" android:layout_height="260dp" android:layout_marginTop="16dp" />
+                    <LinearLayout android:id="@+id/eq_bands" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+                        <app.openbooster.EqView android:id="@+id/eq" android:layout_width="match_parent" android:layout_height="230dp" android:layout_marginTop="12dp" />
+                    </LinearLayout>
 
-                    <TextView android:id="@+id/band" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:background="?android:selectableItemBackground" android:layout_marginTop="8dp" android:accessibilityLiveRegion="polite" android:gravity="center" android:textColor="?attr/obText" android:textSize="18sp" />
-
-                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:baselineAligned="false" android:orientation="horizontal">
+                    <LinearLayout android:id="@+id/eq_fine" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:baselineAligned="false" android:orientation="horizontal">
                         <Button android:id="@+id/band_previous" style="@style/Preset" android:text="◀" android:contentDescription="@string/band_previous" />
                         <Button android:id="@+id/band_down" style="@style/Preset" android:text="−" android:contentDescription="@string/band_down" />
+                        <Button android:id="@+id/band" style="@style/Quick" android:layout_weight="2.6" android:accessibilityLiveRegion="polite" />
                         <Button android:id="@+id/band_up" style="@style/Preset" android:text="+" android:contentDescription="@string/band_up" />
                         <Button android:id="@+id/band_next" style="@style/Preset" android:text="▶" android:contentDescription="@string/band_next" />
                     </LinearLayout>
 
-                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24dp" android:baselineAligned="false" android:orientation="horizontal">
-                        <Button android:id="@+id/eq_presets" style="@style/Quick" android:text="@string/presets" />
-                        <Button android:id="@+id/eq_save" style="@style/Quick" android:text="@string/save" />
+                    <LinearLayout android:id="@+id/eq_player" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:baselineAligned="false" android:orientation="horizontal">
+                        <ImageButton android:id="@+id/eq_previous" style="@style/Preset" android:src="@drawable/ic_previous" android:contentDescription="@string/previous" />
+                        <ImageButton android:id="@+id/eq_play" style="@style/Preset" android:src="@drawable/ic_play" android:contentDescription="@string/play" />
+                        <ImageButton android:id="@+id/eq_next" style="@style/Preset" android:src="@drawable/ic_next" android:contentDescription="@string/next" />
                     </LinearLayout>
                 </LinearLayout>
+
+                <LinearLayout android:id="@+id/eq_more" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+
+                <Button android:id="@+id/eq_customize" style="@style/Quick" android:layout_width="match_parent" android:layout_weight="0" android:layout_marginTop="12dp" android:background="?android:selectableItemBackground" android:text="@string/customize" android:textColor="?attr/obTextDim" />
             </LinearLayout>
 
             <LinearLayout android:id="@+id/page_check" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
@@ -115,4 +118,12 @@
             <LinearLayout android:id="@+id/page_settings" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
         </FrameLayout>
     </ScrollView>
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:baselineAligned="false" android:orientation="horizontal" android:layout_marginHorizontal="12dp" android:layout_marginVertical="8dp" android:background="@drawable/card" android:padding="6dp">
+
+        <Button android:id="@+id/tab_boost" style="@style/Tab" android:text="@string/boost" />
+        <Button android:id="@+id/tab_eq" style="@style/Tab" android:text="@string/equalizer" />
+        <Button android:id="@+id/tab_check" style="@style/Tab" android:text="@string/check" />
+        <Button android:id="@+id/tab_settings" style="@style/Tab" android:text="@string/settings" />
+    </LinearLayout>
 </LinearLayout>

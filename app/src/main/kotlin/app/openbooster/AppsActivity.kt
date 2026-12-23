@@ -9,7 +9,6 @@ import android.view.View
 import android.view.ViewGroup
 import android.widget.ImageView
 import android.widget.LinearLayout
-import android.widget.SeekBar
 import android.widget.Switch
 import android.widget.TextView
 import kotlin.concurrent.thread
@@ -35,7 +34,7 @@ class AppsActivity : PageActivity() {
         list = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
         findViewById<ViewGroup>(page).addView(list)
 
-        val reach = group(page, "reach", R.string.access) {
+        val reach = group(page, "reach", R.string.access, R.drawable.ic_apps) {
             getString(
                 when {
                     AppSessions.seesAll(this) -> R.string.reach_all
@@ -78,24 +77,27 @@ class AppsActivity : PageActivity() {
         val name = Apps.name(this, app)
         row.findViewById<ImageView>(R.id.icon).setImageDrawable(Apps.icon(this, app))
         val switch = row.findViewById<Switch>(R.id.app_boost)
-        val bar = row.findViewById<SeekBar>(R.id.app_volume)
-        val value = row.findViewById<TextView>(R.id.app_percent)
+        val bar = row.findViewById<LevelBar>(R.id.app_volume)
+        bar.form = LevelBar.Form.WIDE
+        bar.name = getString(R.string.volume)
         val state = row.findViewById<TextView>(R.id.app_state)
         val remove = row.findViewById<View>(R.id.app_remove)
         switch.isSaveEnabled = false
-        bar.isSaveEnabled = false
         switch.text = name
         switch.contentDescription = getString(R.string.boost_app, name)
         bar.contentDescription = getString(R.string.volume_of, name)
         remove.contentDescription = getString(R.string.remove_app, name)
         switch.setOnClickListener { Booster.choose(app, Booster.choiceFor(app).copy(boost = switch.isChecked)) }
-        bar.onUserChange { Booster.choose(app, Booster.choiceFor(app).copy(volume = it)) }
+        bar.onSlide = {
+            tick(bar)
+            Booster.choose(app, Booster.choiceFor(app).copy(volume = it))
+        }
         remove.setOnClickListener { Booster.changeApps(apps = Booster.apps - app) }
         rows[app] = {
             val choice = Booster.choiceFor(app)
             switch.isChecked = choice.boost
-            bar.progress = choice.volume
-            value.text = getString(R.string.percent, choice.volume)
+            bar.value = choice.volume
+            bar.text = getString(R.string.percent, choice.volume)
             state.setText(R.string.app_playing)
             state.visibility = if (app in Booster.playing) View.VISIBLE else View.GONE
             remove.visibility = if (app in Booster.apps) View.VISIBLE else View.INVISIBLE

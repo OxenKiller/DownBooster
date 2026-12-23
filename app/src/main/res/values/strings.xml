@@ -114,7 +114,7 @@
     <string name="check_noisy">The room is louder than the phone, so this can\'t be measured. Turn the media volume up or find a quieter place, then check again.</string>
     <string name="check_privacy">Only loudness is measured. No sound is recorded or saved, and this app has no internet access. Levels are relative, not a calibrated sound meter.</string>
     <!-- "owner/name" of the project on GitHub. Reports can only be copied while this is empty. -->
-    <string name="github_project" translatable="false">OxenKilled/DownBooster</string>
+    <string name="github_project" translatable="false">OxenKiller/DownBooster</string>
     <string name="thanks">Okay, thank you!</string>
     <string name="method_switched">Switched to another method</string>
     <string name="method_switched_message">The boost is back at 0 dB. Now raise it to %1$s and listen again.</string>
@@ -157,7 +157,6 @@
     <string name="exported">Presets exported</string>
     <string name="imported">Presets imported: %1$d</string>
     <string name="sub_bass">Sub-bass</string>
-    <string name="help_label">%1$s ⓘ</string>
     <string name="help_for">About %1$s</string>
     <string name="bass_help">Makes low notes stronger, such as drums and bass guitar. If the sound crackles, turn it down.</string>
     <string name="sub_bass_help">Lifts only the very deepest notes. Phone speakers can\'t play these, so use good headphones or a large speaker.</string>
@@ -374,7 +373,7 @@
     <string name="customize">Customize</string>
     <string name="customize_hint">The small copy shows how it will look. The on/off switch always stays at the top.</string>
     <string name="customize_reset">Back to the original layout</string>
-    <string name="section_knob">Boost knob</string>
+    <string name="section_knob">Boost bar</string>
     <string name="section_quick">Quick buttons</string>
     <string name="section_player">Player buttons</string>
     <string name="section_bass">Bass and virtualizer</string>
@@ -413,8 +412,8 @@
     <string name="group_look_about">Language, theme, vibration</string>
     <string name="group_help">Help and about</string>
     <string name="group_help_about">Report an issue, tips, questions, license</string>
-    <string name="group_eq_more">Saved presets and sharing</string>
-    <string name="group_eq_more_about">Manage, import, export, copy, paste</string>
+    <string name="group_eq_more">Bands and sharing</string>
+    <string name="group_eq_more_about">Number of bands, saved presets, import, copy</string>
     <string name="group_sliders_about">Choose and reorder</string>
     <string name="group_looks_about">Color, light, texture, size, side</string>
     <string name="group_keys_about">Open the panel, skip tracks</string>
@@ -434,4 +433,42 @@
     <string name="group_timer_about">Timer: %1$s · Remember boost: %2$s</string>
     <string name="yes_on">On</string>
     <string name="no_sub_bass">Sub-bass is off: this phone doesn\'t have the effect it needs.</string>
+    <string name="volume">Volume</string>
+    <string name="theme_amoled">AMOLED black</string>
+    <string name="theme_phone">Phone\'s colors</string>
+    <string name="theme_midnight">Midnight</string>
+    <string name="theme_forest">Forest</string>
+    <string name="theme_plum">Plum</string>
+    <string name="theme_sunset">Sunset</string>
+    <string name="theme_cream">Cream</string>
+    <string name="theme_own">Your own</string>
+    <string name="theme_own_about">Pick the background and the color</string>
+    <string name="background">Background</string>
+    <string name="back_amoled">AMOLED black</string>
+    <string name="back_black">Black with gray cards</string>
+    <string name="back_dark">Dark gray</string>
+    <string name="back_midnight">Midnight blue</string>
+    <string name="back_forest">Forest green</string>
+    <string name="back_plum">Plum</string>
+    <string name="back_coffee">Coffee</string>
+    <string name="back_light">Light</string>
+    <string name="back_cream">Cream</string>
+    <string name="back_phone_dark">Phone\'s colors, dark</string>
+    <string name="back_phone_light">Phone\'s colors, light</string>
+    <string name="accent">Color</string>
+    <string name="accent_shade">Lighter or darker</string>
+    <string name="accent_hint">If a color would be hard to read on the background, the nearest readable shade is used.</string>
+    <string-array name="eq_dial_styles">
+        <item>Dials</item>
+        <item>Bars</item>
+    </string-array>
+    <string name="save_preset">Save as preset</string>
+    <string name="preset_custom">Your curve</string>
+    <string name="eq_part_bands">Equalizer bars</string>
+    <string name="eq_part_fine">Fine-tune one band</string>
+    <string name="eq_size">Size of the equalizer bars</string>
+    <string name="customize_eq">Customize the Equalizer page</string>
+    <string name="customize_eq_hint">The small copy shows how it will look. The presets and the switch always stay at the top.</string>
+    <string name="customize_eq_parts">Parts of the page</string>
+    <string name="customize_eq_parts_about">Move them, hide them or bring them back</string>
 </resources>

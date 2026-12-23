@@ -8,6 +8,7 @@ import android.content.ClipboardManager
 import android.content.ActivityNotFoundException
 import android.content.Context
 import android.content.Intent
+import android.graphics.drawable.ColorDrawable
 import android.net.Uri
 import android.content.pm.PackageManager
 import android.database.ContentObserver
@@ -31,11 +32,10 @@ import android.view.WindowManager
 import android.widget.Button
 import android.widget.EditText
 import android.widget.FrameLayout
+import android.widget.ImageView
 import android.widget.LinearLayout
 import android.widget.PopupMenu
-import android.widget.ProgressBar
 import android.widget.ScrollView
-import android.widget.SeekBar
 import android.widget.Switch
 import android.widget.TextView
 import android.widget.Toast
@@ -60,8 +60,11 @@ abstract class PageActivity : Activity() {
     override fun attachBaseContext(base: Context) = super.attachBaseContext(Language.wrap(base))
 
     override fun onCreate(savedInstanceState: Bundle?) {
-        setTheme(Theme.style(this))
+        Theme.apply(this)
+        look = Theme.key(this)
         super.onCreate(savedInstanceState)
+        // Android 9 ignores a plain color as the window background of a theme.
+        window.setBackgroundDrawable(ColorDrawable(themeColor(R.attr.obBackground)))
         Booster.init(this)
         volumeControlStream = AudioManager.STREAM_MUSIC
     }
@@ -76,8 +79,12 @@ abstract class PageActivity : Activity() {
         return R.id.page
     }
 
+    /** The theme that this screen was made with. */
+    private var look = ""
+
     override fun onStart() {
         super.onStart()
+        if (look != Theme.key(this)) recreate() // Changed on another screen.
         started = true
         open++
         Booster.listeners += listener
@@ -102,12 +109,15 @@ abstract class PageActivity : Activity() {
         get: () -> Int, set: (Int) -> Unit, press: () -> Int = { step }, name: String = getString(label), format: (Int) -> String,
     ) {
         val row = add(parent, R.layout.slider)
-        val bar = row.findViewById<SeekBar>(R.id.bar)
-        row.findViewById<TextView>(R.id.name).text = name
-        bar.isSaveEnabled = false // Every row shares one id, so restoring would mix them up.
+        val bar = row.findViewById<LevelBar>(R.id.bar)
+        bar.form = LevelBar.Form.WIDE
+        bar.name = name
         bar.contentDescription = name
         bar.max = (range.last - range.first) / step
-        bar.onUserChange { set(range.first + it * step) }
+        bar.onSlide = {
+            tick(bar)
+            set(range.first + it * step)
+        }
         fun nudge(id: Int, by: Int, description: Int) = row.findViewById<View>(id).run {
             contentDescription = getString(description, name)
             setOnClickListener { set((get() + by * press()).coerceIn(range)) }
@@ -115,19 +125,22 @@ abstract class PageActivity : Activity() {
         nudge(R.id.less, -1, R.string.less)
         nudge(R.id.more, +1, R.string.more)
         updates += {
-            bar.progress = (get() - range.first) / step
-            row.findViewById<TextView>(R.id.value).text = format(get())
+            bar.value = (get() - range.first) / step
+            bar.text = format(get())
         }
     }
 
     /** Adds a level bar and returns the function that updates it. */
     protected fun level(parent: Int, label: Int): (Float?) -> Unit {
-        val row = add(parent, R.layout.level)
-        row.findViewById<TextView>(R.id.name).setText(label)
-        row.findViewById<View>(R.id.bar).isSaveEnabled = false // It shares its id with the sliders.
+        val bar = add(parent, R.layout.level) as LevelBar
+        bar.form = LevelBar.Form.WIDE
+        bar.readOnly = true
+        bar.name = getString(label)
+        bar.contentDescription = bar.name
+        bar.max = 90
         return { db ->
-            row.findViewById<TextView>(R.id.value).text = if (db == null) "–" else getString(R.string.db, db)
-            row.findViewById<ProgressBar>(R.id.bar).progress = if (db == null) 0 else (db + 90).toInt().coerceIn(0, 90)
+            bar.text = if (db == null) "–" else getString(R.string.db, db)
+            bar.value = if (db == null) 0 else (db + 90).toInt().coerceIn(0, 90)
         }
     }
 
@@ -139,6 +152,12 @@ abstract class PageActivity : Activity() {
         updates += { switch.isChecked = get() }
     }
 
+    /** "Name: value", with the value in color. */
+    protected fun setting(title: Int, value: String) = SpannableString(getString(R.string.setting, getString(title), value)).apply {
+        val at = lastIndexOf(value)
+        if (at >= 0) setSpan(ForegroundColorSpan(themeColor(R.attr.obAccent)), at, at + value.length, 0)
+    }
+
     /** A setting with a drop-down menu of its [options]. */
     protected fun choice(
         parent: Int, title: Int, options: List<Int>,
@@ -146,11 +165,7 @@ abstract class PageActivity : Activity() {
     ) {
         lateinit var row: Button
         val text = {
-            val value = format(get())
-            SpannableString(getString(R.string.setting, getString(title), value)).apply {
-                val at = lastIndexOf(value)
-                if (at >= 0) setSpan(ForegroundColorSpan(themeColor(R.attr.obAccent)), at, at + value.length, 0)
-            }
+            setting(title, format(get()))
         }
         row = button(parent, text, enabled) {
             val menu = PopupMenu(this, row, Gravity.END)
@@ -181,7 +196,7 @@ abstract class PageActivity : Activity() {
      * A card that opens and closes, and stays that way next time. Returns the id to add controls to.
      * [key] is how its state is saved.
      */
-    protected fun group(parent: Int, key: String, title: Int, summary: () -> String): Int {
+    protected fun group(parent: Int, key: String, title: Int, icon: Int, summary: () -> String): Int {
         val card = add(parent, R.layout.group)
         val head = card.findViewById<View>(R.id.group_head)
         val about = card.findViewById<TextView>(R.id.group_summary)
@@ -190,6 +205,7 @@ abstract class PageActivity : Activity() {
         body.id = id
         body.tag = GROUP
         card.findViewById<TextView>(R.id.group_title).setText(title)
+        card.findViewById<ImageView>(R.id.group_icon).setImageResource(icon)
         head.setOnClickListener {
             val open = Options.openGroups
             Options.openGroups = if (key in open) open - key else open + key
@@ -235,17 +251,6 @@ abstract class PageActivity : Activity() {
         }
         view.performHapticFeedback(strength)
     }
-
-    protected fun SeekBar.onUserChange(onRelease: () -> Unit = {}, action: (Int) -> Unit) =
-        setOnSeekBarChangeListener(object : SeekBar.OnSeekBarChangeListener {
-            override fun onProgressChanged(bar: SeekBar, value: Int, fromUser: Boolean) {
-                if (!fromUser) return
-                tick(bar)
-                action(value)
-            }
-            override fun onStartTrackingTouch(bar: SeekBar) = Unit
-            override fun onStopTrackingTouch(bar: SeekBar) = onRelease()
-        })
 
     protected fun message(title: Int, text: CharSequence) {
         AlertDialog.Builder(this).setTitle(title).setMessage(text).setPositiveButton(android.R.string.ok, null).show()

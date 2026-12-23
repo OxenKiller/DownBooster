@@ -74,6 +74,7 @@
                 android:resource="@xml/keys" />
         </service>
 
+        <activity android:name=".ThemeActivity" android:exported="false" android:label="@string/theme" />
         <activity android:name=".AppsActivity" android:exported="false" android:label="@string/apps_title" />
         <activity android:name=".VibrationActivity" android:exported="false" android:label="@string/vibe_title" />
         <activity android:name=".VoiceActivity" android:exported="false" android:label="@string/voice_title" />

@@ -42,14 +42,13 @@ class KnobView(context: Context, attrs: AttributeSet?) : View(context, attrs) {
             if (Build.VERSION.SDK_INT >= 30) stateDescription = new
             invalidate()
         }
-    var smallText = ""
-        set(new) { field = new; invalidate() }
     var lit = true
         set(new) { field = new; invalidate() }
     var onTurn: (Int) -> Unit = {}
     var onRelease: () -> Unit = {}
 
     private val ring = Paint(Paint.ANTI_ALIAS_FLAG).apply { style = Paint.Style.STROKE; strokeCap = Paint.Cap.ROUND }
+    private val body = Paint(Paint.ANTI_ALIAS_FLAG)
     private val letters = Paint(Paint.ANTI_ALIAS_FLAG).apply { textAlign = Paint.Align.CENTER }
     private var lastAngle = 0f
     private var position = 0f
@@ -63,34 +62,44 @@ class KnobView(context: Context, attrs: AttributeSet?) : View(context, attrs) {
         isClickable = true
     }
 
-    private val radius get() = min(width - paddingLeft - paddingRight, height - paddingTop - paddingBottom) / 2f * 0.88f
+    private val radius get() = min(width - paddingLeft - paddingRight, height - paddingTop - paddingBottom) / 2f * 0.95f
 
     override fun onDraw(canvas: Canvas) {
         val x = width / 2f
         val y = height / 2f
         val r = radius
-        val color = context.themeColor(if (lit && isEnabled) R.attr.obAccent else R.attr.obTextDim)
-        val turned = if (max == 0) 0f else SWEEP * value / max
-        ring.strokeWidth = r * 0.12f
-        ring.color = context.themeColor(R.attr.obSurface)
-        canvas.drawArc(x - r, y - r, x + r, y + r, START, SWEEP, false, ring)
-        ring.color = color
-        if (turned > 0) canvas.drawArc(x - r, y - r, x + r, y + r, START, turned, false, ring)
-        val angle = Math.toRadians((START + turned).toDouble())
-        val (dx, dy) = cos(angle).toFloat() to sin(angle).toFloat()
-        ring.strokeWidth = r * 0.06f
-        canvas.drawLine(x + dx * r * 0.68f, y + dy * r * 0.68f, x + dx * r * 0.84f, y + dy * r * 0.84f, ring)
-        letters.color = color
-        letters.textSize = r * 0.34f
-        letters.textSize *= min(1f, r * 1.25f / letters.measureText(text).coerceAtLeast(1f))
-        canvas.drawText(text, x, y + letters.textSize * 0.35f, letters)
-        letters.color = context.themeColor(R.attr.obTextDim)
-        letters.textSize = r * 0.17f
-        canvas.drawText(smallText, x, y + r * 0.5f, letters)
-        if (isFocused) {
-            ring.strokeWidth = r * 0.02f
-            canvas.drawCircle(x, y, r * 1.1f, ring)
+        val on = lit && isEnabled
+        val color = context.themeColor(if (on) R.attr.obAccent else R.attr.obTextDim)
+        val part = if (max == 0) 0f else value.toFloat() / max
+        val track = context.themeColor(R.attr.obTrack)
+        ring.strokeWidth = r * 0.055f
+        for (i in 0..MARKS) {
+            ring.color = if (on && i > 0 && i <= part * MARKS + 0.01f) color else track
+            line(canvas, START + SWEEP * i / MARKS, r * 0.9f, r * 1.02f)
         }
+        body.color = track
+        canvas.drawCircle(x, y, r * 0.74f, body)
+        ring.color = color
+        ring.strokeWidth = r * 0.09f
+        line(canvas, START + SWEEP * part, r * 0.5f, r * 0.63f)
+        letters.color = context.themeColor(if (on) R.attr.obText else R.attr.obTextDim)
+        letters.textSize = r * 0.3f
+        letters.textSize *= min(1f, r * 0.85f / letters.measureText(text).coerceAtLeast(1f))
+        canvas.drawText(text, x, y - (letters.ascent() + letters.descent()) / 2, letters)
+        if (isFocused && !isInTouchMode) {
+            ring.strokeWidth = r * 0.04f
+            ring.color = context.themeColor(R.attr.obText)
+            ring.style = Paint.Style.STROKE
+            canvas.drawCircle(x, y, r * 0.8f, ring)
+        }
+    }
+
+    /** A line pointing away from the middle, at an angle in degrees. */
+    private fun line(canvas: Canvas, angle: Float, from: Float, to: Float) {
+        val turned = Math.toRadians(angle.toDouble())
+        val (dx, dy) = cos(turned).toFloat() to sin(turned).toFloat()
+        val (x, y) = width / 2f to height / 2f
+        canvas.drawLine(x + dx * from, y + dy * from, x + dx * to, y + dy * to, ring)
     }
 
     @SuppressLint("ClickableViewAccessibility") // Screen readers use the actions below.
@@ -203,5 +212,6 @@ class KnobView(context: Context, attrs: AttributeSet?) : View(context, attrs) {
     private companion object {
         const val START = 135f
         const val SWEEP = 270f
+        const val MARKS = 24
     }
 }

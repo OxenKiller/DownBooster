@@ -23,7 +23,7 @@ class PanelActivity : PageActivity() {
         note(page, R.string.panel_hint)
         button(page, { getString(R.string.preview) }) { preview.show(left = false) }
 
-        val keys = group(page, "keys", R.string.volume_keys) { getString(R.string.group_keys_about) }
+        val keys = group(page, "keys", R.string.volume_keys, R.drawable.ic_volume) { getString(R.string.group_keys_about) }
         toggle(keys, R.string.key_panel, { Options.keyPanel && KeyService.running != null }) { on ->
             withKeys(on) { Options.keyPanel = on }
         }
@@ -35,7 +35,7 @@ class PanelActivity : PageActivity() {
         }
         note(keys, R.string.key_shortcuts_hint)
 
-        val sliders = group(page, "sliders", R.string.sliders) { getString(R.string.group_sliders_about) }
+        val sliders = group(page, "sliders", R.string.sliders, R.drawable.ic_panel) { getString(R.string.group_sliders_about) }
         note(sliders, R.string.sliders_hint)
         list = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
         findViewById<ViewGroup>(sliders).addView(list)
@@ -46,12 +46,12 @@ class PanelActivity : PageActivity() {
         }) { openSetting(Settings.ACTION_NOTIFICATION_POLICY_ACCESS_SETTINGS) }
         note(sliders, R.string.dnd_hint)
 
-        val buttons = group(page, "buttons", R.string.panel_buttons) { getString(R.string.group_sliders_about) }
+        val buttons = group(page, "buttons", R.string.panel_buttons, R.drawable.ic_tabs) { getString(R.string.group_sliders_about) }
         note(buttons, R.string.panel_buttons_hint)
         buttonList = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
         findViewById<ViewGroup>(buttons).addView(buttonList)
 
-        val looks = group(page, "looks", R.string.looks) { getString(R.string.group_looks_about) }
+        val looks = group(page, "looks", R.string.looks, R.drawable.ic_look) { getString(R.string.group_looks_about) }
         fun look(title: Int, names: Int, get: () -> Int, set: (Int) -> Unit) {
             val texts = resources.getStringArray(names)
             choice(looks, title, texts.indices.toList(), get, set) { texts[it] }

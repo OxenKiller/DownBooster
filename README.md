@@ -88,7 +88,7 @@ of them. The app shows the exact command.
 - Don't run two booster or equalizer apps at once: they compete for the same effects.
 
 So far it has been tested on a Pixel 10a and on emulators with Android 9, 13 and 17.
-Reports from other phones are welcome: [open an issue](https://github.com/OxenKilled/DownBooster/issues).
+Reports from other phones are welcome: [open an issue](https://github.com/OxenKiller/DownBooster/issues).
 
 ## Build
 

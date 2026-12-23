@@ -1,0 +1,1534 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by tools/themes.py -->
+<resources>
+    <style name="BlackTheme" parent="android:Theme.Material.NoActionBar">
+        <item name="obBackground">#000000</item>
+        <item name="obSurface">#171717</item>
+        <item name="obTrack">#272727</item>
+        <item name="obLine">#00000000</item>
+        <item name="obText">#E2E2E2</item>
+        <item name="obTextDim">#A0A0A0</item>
+        <item name="obDark">true</item>
+        <item name="android:windowBackground">#000000</item>
+        <item name="android:statusBarColor">#000000</item>
+        <item name="android:navigationBarColor">#000000</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:textColorPrimary">#E2E2E2</item>
+        <item name="android:textColorSecondary">#A0A0A0</item>
+        <item name="android:switchStyle">@style/ThickSwitch</item>
+        <item name="android:colorBackgroundFloating">#171717</item>
+        <item name="obAccent">#FF3B3B</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#FF3B3B</item>
+    </style>
+    <style name="AmoledTheme" parent="android:Theme.Material.NoActionBar">
+        <item name="obBackground">#000000</item>
+        <item name="obSurface">#000000</item>
+        <item name="obTrack">#1A1A1A</item>
+        <item name="obLine">#333333</item>
+        <item name="obText">#E2E2E2</item>
+        <item name="obTextDim">#A0A0A0</item>
+        <item name="obDark">true</item>
+        <item name="android:windowBackground">#000000</item>
+        <item name="android:statusBarColor">#000000</item>
+        <item name="android:navigationBarColor">#000000</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:textColorPrimary">#E2E2E2</item>
+        <item name="android:textColorSecondary">#A0A0A0</item>
+        <item name="android:switchStyle">@style/ThickSwitch</item>
+        <item name="android:colorBackgroundFloating">#141414</item>
+        <item name="obAccent">#FF3B3B</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#FF3B3B</item>
+    </style>
+    <style name="DarkTheme" parent="android:Theme.Material.NoActionBar">
+        <item name="obBackground">#1C1C1E</item>
+        <item name="obSurface">#29292C</item>
+        <item name="obTrack">#3A3A3E</item>
+        <item name="obLine">#00000000</item>
+        <item name="obText">#E8E8E8</item>
+        <item name="obTextDim">#B4B4B4</item>
+        <item name="obDark">true</item>
+        <item name="android:windowBackground">#1C1C1E</item>
+        <item name="android:statusBarColor">#1C1C1E</item>
+        <item name="android:navigationBarColor">#1C1C1E</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:textColorPrimary">#E8E8E8</item>
+        <item name="android:textColorSecondary">#B4B4B4</item>
+        <item name="android:switchStyle">@style/ThickSwitch</item>
+        <item name="android:colorBackgroundFloating">#29292C</item>
+        <item name="obAccent">#FF3B3B</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#FF3B3B</item>
+    </style>
+    <style name="MidnightTheme" parent="android:Theme.Material.NoActionBar">
+        <item name="obBackground">#070B18</item>
+        <item name="obSurface">#111A30</item>
+        <item name="obTrack">#1F2B49</item>
+        <item name="obLine">#00000000</item>
+        <item name="obText">#DEE6F7</item>
+        <item name="obTextDim">#9DABC8</item>
+        <item name="obDark">true</item>
+        <item name="android:windowBackground">#070B18</item>
+        <item name="android:statusBarColor">#070B18</item>
+        <item name="android:navigationBarColor">#070B18</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:textColorPrimary">#DEE6F7</item>
+        <item name="android:textColorSecondary">#9DABC8</item>
+        <item name="android:switchStyle">@style/ThickSwitch</item>
+        <item name="android:colorBackgroundFloating">#111A30</item>
+        <item name="obAccent">#FF3B3B</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#FF3B3B</item>
+    </style>
+    <style name="ForestTheme" parent="android:Theme.Material.NoActionBar">
+        <item name="obBackground">#06100B</item>
+        <item name="obSurface">#10201A</item>
+        <item name="obTrack">#1E342A</item>
+        <item name="obLine">#00000000</item>
+        <item name="obText">#DDEDE4</item>
+        <item name="obTextDim">#9CB5A8</item>
+        <item name="obDark">true</item>
+        <item name="android:windowBackground">#06100B</item>
+        <item name="android:statusBarColor">#06100B</item>
+        <item name="android:navigationBarColor">#06100B</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:textColorPrimary">#DDEDE4</item>
+        <item name="android:textColorSecondary">#9CB5A8</item>
+        <item name="android:switchStyle">@style/ThickSwitch</item>
+        <item name="android:colorBackgroundFloating">#10201A</item>
+        <item name="obAccent">#FF3B3B</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#FF3B3B</item>
+    </style>
+    <style name="PlumTheme" parent="android:Theme.Material.NoActionBar">
+        <item name="obBackground">#110816</item>
+        <item name="obSurface">#20122A</item>
+        <item name="obTrack">#342043</item>
+        <item name="obLine">#00000000</item>
+        <item name="obText">#EFE2F5</item>
+        <item name="obTextDim">#B8A3C4</item>
+        <item name="obDark">true</item>
+        <item name="android:windowBackground">#110816</item>
+        <item name="android:statusBarColor">#110816</item>
+        <item name="android:navigationBarColor">#110816</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:textColorPrimary">#EFE2F5</item>
+        <item name="android:textColorSecondary">#B8A3C4</item>
+        <item name="android:switchStyle">@style/ThickSwitch</item>
+        <item name="android:colorBackgroundFloating">#20122A</item>
+        <item name="obAccent">#FF3B3B</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#FF3B3B</item>
+    </style>
+    <style name="CoffeeTheme" parent="android:Theme.Material.NoActionBar">
+        <item name="obBackground">#120C08</item>
+        <item name="obSurface">#231A13</item>
+        <item name="obTrack">#392B21</item>
+        <item name="obLine">#00000000</item>
+        <item name="obText">#F1E6DD</item>
+        <item name="obTextDim">#BDAA9B</item>
+        <item name="obDark">true</item>
+        <item name="android:windowBackground">#120C08</item>
+        <item name="android:statusBarColor">#120C08</item>
+        <item name="android:navigationBarColor">#120C08</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:textColorPrimary">#F1E6DD</item>
+        <item name="android:textColorSecondary">#BDAA9B</item>
+        <item name="android:switchStyle">@style/ThickSwitch</item>
+        <item name="android:colorBackgroundFloating">#231A13</item>
+        <item name="obAccent">#FF3B3B</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#FF3B3B</item>
+    </style>
+    <style name="LightTheme" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="obBackground">#F6F6F7</item>
+        <item name="obSurface">#FFFFFF</item>
+        <item name="obTrack">#E2E2E5</item>
+        <item name="obLine">#00000000</item>
+        <item name="obText">#1A1A1A</item>
+        <item name="obTextDim">#565656</item>
+        <item name="obDark">false</item>
+        <item name="android:windowBackground">#F6F6F7</item>
+        <item name="android:statusBarColor">#F6F6F7</item>
+        <item name="android:navigationBarColor">#F6F6F7</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:textColorPrimary">#1A1A1A</item>
+        <item name="android:textColorSecondary">#565656</item>
+        <item name="android:switchStyle">@style/ThickSwitch</item>
+        <item name="android:colorBackgroundFloating">#FFFFFF</item>
+        <item name="obAccent">#FF3B3B</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#FF3B3B</item>
+    </style>
+    <style name="CreamTheme" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="obBackground">#FBF5E9</item>
+        <item name="obSurface">#FFFDF7</item>
+        <item name="obTrack">#ECE2CE</item>
+        <item name="obLine">#00000000</item>
+        <item name="obText">#2A2318</item>
+        <item name="obTextDim">#655A47</item>
+        <item name="obDark">false</item>
+        <item name="android:windowBackground">#FBF5E9</item>
+        <item name="android:statusBarColor">#FBF5E9</item>
+        <item name="android:navigationBarColor">#FBF5E9</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:textColorPrimary">#2A2318</item>
+        <item name="android:textColorSecondary">#655A47</item>
+        <item name="android:switchStyle">@style/ThickSwitch</item>
+        <item name="android:colorBackgroundFloating">#FFFDF7</item>
+        <item name="obAccent">#FF3B3B</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#FF3B3B</item>
+    </style>
+    <style name="PhoneDarkTheme" parent="android:Theme.Material.NoActionBar">
+        <item name="obBackground">#1C1C1E</item>
+        <item name="obSurface">#29292C</item>
+        <item name="obTrack">#3A3A3E</item>
+        <item name="obLine">#00000000</item>
+        <item name="obText">#E8E8E8</item>
+        <item name="obTextDim">#B4B4B4</item>
+        <item name="obDark">true</item>
+        <item name="android:windowBackground">#1C1C1E</item>
+        <item name="android:statusBarColor">#1C1C1E</item>
+        <item name="android:navigationBarColor">#1C1C1E</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:textColorPrimary">#E8E8E8</item>
+        <item name="android:textColorSecondary">#B4B4B4</item>
+        <item name="android:switchStyle">@style/ThickSwitch</item>
+        <item name="android:colorBackgroundFloating">#29292C</item>
+        <item name="obAccent">#FF3B3B</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#FF3B3B</item>
+    </style>
+    <style name="PhoneLightTheme" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="obBackground">#F6F6F7</item>
+        <item name="obSurface">#FFFFFF</item>
+        <item name="obTrack">#E2E2E5</item>
+        <item name="obLine">#00000000</item>
+        <item name="obText">#1A1A1A</item>
+        <item name="obTextDim">#565656</item>
+        <item name="obDark">false</item>
+        <item name="android:windowBackground">#F6F6F7</item>
+        <item name="android:statusBarColor">#F6F6F7</item>
+        <item name="android:navigationBarColor">#F6F6F7</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:textColorPrimary">#1A1A1A</item>
+        <item name="android:textColorSecondary">#565656</item>
+        <item name="android:switchStyle">@style/ThickSwitch</item>
+        <item name="android:colorBackgroundFloating">#FFFFFF</item>
+        <item name="obAccent">#E40C0C</item>
+        <item name="obOnAccent">#FFFFFF</item>
+        <item name="android:colorAccent">#E40C0C</item>
+    </style>
+    <style name="Accent0">
+        <item name="obAccent">#FF9999</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#FF9999</item>
+    </style>
+    <style name="Accent1">
+        <item name="obAccent">#FF6666</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#FF6666</item>
+    </style>
+    <style name="Accent2">
+        <item name="obAccent">#FF3B3B</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#FF3B3B</item>
+    </style>
+    <style name="Accent3">
+        <item name="obAccent">#E40C0C</item>
+        <item name="obOnAccent">#FFFFFF</item>
+        <item name="android:colorAccent">#E40C0C</item>
+    </style>
+    <style name="Accent4">
+        <item name="obAccent">#AE0909</item>
+        <item name="obOnAccent">#FFFFFF</item>
+        <item name="android:colorAccent">#AE0909</item>
+    </style>
+    <style name="Accent5">
+        <item name="obAccent">#FFAA99</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#FFAA99</item>
+    </style>
+    <style name="Accent6">
+        <item name="obAccent">#FF7F66</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#FF7F66</item>
+    </style>
+    <style name="Accent7">
+        <item name="obAccent">#FF5B3B</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#FF5B3B</item>
+    </style>
+    <style name="Accent8">
+        <item name="obAccent">#E4300C</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#E4300C</item>
+    </style>
+    <style name="Accent9">
+        <item name="obAccent">#AE2509</item>
+        <item name="obOnAccent">#FFFFFF</item>
+        <item name="android:colorAccent">#AE2509</item>
+    </style>
+    <style name="Accent10">
+        <item name="obAccent">#FFBB99</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#FFBB99</item>
+    </style>
+    <style name="Accent11">
+        <item name="obAccent">#FF9966</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#FF9966</item>
+    </style>
+    <style name="Accent12">
+        <item name="obAccent">#FF7C3B</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#FF7C3B</item>
+    </style>
+    <style name="Accent13">
+        <item name="obAccent">#E4540C</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#E4540C</item>
+    </style>
+    <style name="Accent14">
+        <item name="obAccent">#AE4009</item>
+        <item name="obOnAccent">#FFFFFF</item>
+        <item name="android:colorAccent">#AE4009</item>
+    </style>
+    <style name="Accent15">
+        <item name="obAccent">#FFCC99</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#FFCC99</item>
+    </style>
+    <style name="Accent16">
+        <item name="obAccent">#FFB266</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#FFB266</item>
+    </style>
+    <style name="Accent17">
+        <item name="obAccent">#FF9D3B</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#FF9D3B</item>
+    </style>
+    <style name="Accent18">
+        <item name="obAccent">#E4780C</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#E4780C</item>
+    </style>
+    <style name="Accent19">
+        <item name="obAccent">#AE5C09</item>
+        <item name="obOnAccent">#FFFFFF</item>
+        <item name="android:colorAccent">#AE5C09</item>
+    </style>
+    <style name="Accent20">
+        <item name="obAccent">#FFDD99</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#FFDD99</item>
+    </style>
+    <style name="Accent21">
+        <item name="obAccent">#FFCC66</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#FFCC66</item>
+    </style>
+    <style name="Accent22">
+        <item name="obAccent">#FFBE3B</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#FFBE3B</item>
+    </style>
+    <style name="Accent23">
+        <item name="obAccent">#E49C0C</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#E49C0C</item>
+    </style>
+    <style name="Accent24">
+        <item name="obAccent">#AE7709</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#AE7709</item>
+    </style>
+    <style name="Accent25">
+        <item name="obAccent">#FFEE99</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#FFEE99</item>
+    </style>
+    <style name="Accent26">
+        <item name="obAccent">#FFE566</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#FFE566</item>
+    </style>
+    <style name="Accent27">
+        <item name="obAccent">#FFDE3B</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#FFDE3B</item>
+    </style>
+    <style name="Accent28">
+        <item name="obAccent">#E4C00C</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#E4C00C</item>
+    </style>
+    <style name="Accent29">
+        <item name="obAccent">#AE9309</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#AE9309</item>
+    </style>
+    <style name="Accent30">
+        <item name="obAccent">#FFFF99</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#FFFF99</item>
+    </style>
+    <style name="Accent31">
+        <item name="obAccent">#FFFF66</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#FFFF66</item>
+    </style>
+    <style name="Accent32">
+        <item name="obAccent">#FFFF3B</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#FFFF3B</item>
+    </style>
+    <style name="Accent33">
+        <item name="obAccent">#E4E40C</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#E4E40C</item>
+    </style>
+    <style name="Accent34">
+        <item name="obAccent">#AEAE09</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#AEAE09</item>
+    </style>
+    <style name="Accent35">
+        <item name="obAccent">#EEFF99</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#EEFF99</item>
+    </style>
+    <style name="Accent36">
+        <item name="obAccent">#E5FF66</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#E5FF66</item>
+    </style>
+    <style name="Accent37">
+        <item name="obAccent">#DEFF3B</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#DEFF3B</item>
+    </style>
+    <style name="Accent38">
+        <item name="obAccent">#C0E40C</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#C0E40C</item>
+    </style>
+    <style name="Accent39">
+        <item name="obAccent">#93AE09</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#93AE09</item>
+    </style>
+    <style name="Accent40">
+        <item name="obAccent">#DDFF99</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#DDFF99</item>
+    </style>
+    <style name="Accent41">
+        <item name="obAccent">#CCFF66</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#CCFF66</item>
+    </style>
+    <style name="Accent42">
+        <item name="obAccent">#BEFF3B</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#BEFF3B</item>
+    </style>
+    <style name="Accent43">
+        <item name="obAccent">#9CE40C</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#9CE40C</item>
+    </style>
+    <style name="Accent44">
+        <item name="obAccent">#77AE09</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#77AE09</item>
+    </style>
+    <style name="Accent45">
+        <item name="obAccent">#CCFF99</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#CCFF99</item>
+    </style>
+    <style name="Accent46">
+        <item name="obAccent">#B3FF66</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#B3FF66</item>
+    </style>
+    <style name="Accent47">
+        <item name="obAccent">#9DFF3B</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#9DFF3B</item>
+    </style>
+    <style name="Accent48">
+        <item name="obAccent">#78E40C</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#78E40C</item>
+    </style>
+    <style name="Accent49">
+        <item name="obAccent">#5CAE09</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#5CAE09</item>
+    </style>
+    <style name="Accent50">
+        <item name="obAccent">#BBFF99</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#BBFF99</item>
+    </style>
+    <style name="Accent51">
+        <item name="obAccent">#99FF66</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#99FF66</item>
+    </style>
+    <style name="Accent52">
+        <item name="obAccent">#7CFF3B</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#7CFF3B</item>
+    </style>
+    <style name="Accent53">
+        <item name="obAccent">#54E40C</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#54E40C</item>
+    </style>
+    <style name="Accent54">
+        <item name="obAccent">#40AE09</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#40AE09</item>
+    </style>
+    <style name="Accent55">
+        <item name="obAccent">#AAFF99</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#AAFF99</item>
+    </style>
+    <style name="Accent56">
+        <item name="obAccent">#80FF66</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#80FF66</item>
+    </style>
+    <style name="Accent57">
+        <item name="obAccent">#5BFF3B</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#5BFF3B</item>
+    </style>
+    <style name="Accent58">
+        <item name="obAccent">#30E40C</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#30E40C</item>
+    </style>
+    <style name="Accent59">
+        <item name="obAccent">#25AE09</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#25AE09</item>
+    </style>
+    <style name="Accent60">
+        <item name="obAccent">#99FF99</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#99FF99</item>
+    </style>
+    <style name="Accent61">
+        <item name="obAccent">#66FF66</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#66FF66</item>
+    </style>
+    <style name="Accent62">
+        <item name="obAccent">#3BFF3B</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#3BFF3B</item>
+    </style>
+    <style name="Accent63">
+        <item name="obAccent">#0CE40C</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#0CE40C</item>
+    </style>
+    <style name="Accent64">
+        <item name="obAccent">#09AE09</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#09AE09</item>
+    </style>
+    <style name="Accent65">
+        <item name="obAccent">#99FFAA</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#99FFAA</item>
+    </style>
+    <style name="Accent66">
+        <item name="obAccent">#66FF80</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#66FF80</item>
+    </style>
+    <style name="Accent67">
+        <item name="obAccent">#3BFF5B</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#3BFF5B</item>
+    </style>
+    <style name="Accent68">
+        <item name="obAccent">#0CE430</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#0CE430</item>
+    </style>
+    <style name="Accent69">
+        <item name="obAccent">#09AE25</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#09AE25</item>
+    </style>
+    <style name="Accent70">
+        <item name="obAccent">#99FFBB</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#99FFBB</item>
+    </style>
+    <style name="Accent71">
+        <item name="obAccent">#66FF99</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#66FF99</item>
+    </style>
+    <style name="Accent72">
+        <item name="obAccent">#3BFF7C</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#3BFF7C</item>
+    </style>
+    <style name="Accent73">
+        <item name="obAccent">#0CE454</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#0CE454</item>
+    </style>
+    <style name="Accent74">
+        <item name="obAccent">#09AE40</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#09AE40</item>
+    </style>
+    <style name="Accent75">
+        <item name="obAccent">#99FFCC</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#99FFCC</item>
+    </style>
+    <style name="Accent76">
+        <item name="obAccent">#66FFB3</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#66FFB3</item>
+    </style>
+    <style name="Accent77">
+        <item name="obAccent">#3BFF9D</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#3BFF9D</item>
+    </style>
+    <style name="Accent78">
+        <item name="obAccent">#0CE478</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#0CE478</item>
+    </style>
+    <style name="Accent79">
+        <item name="obAccent">#09AE5C</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#09AE5C</item>
+    </style>
+    <style name="Accent80">
+        <item name="obAccent">#99FFDD</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#99FFDD</item>
+    </style>
+    <style name="Accent81">
+        <item name="obAccent">#66FFCC</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#66FFCC</item>
+    </style>
+    <style name="Accent82">
+        <item name="obAccent">#3BFFBE</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#3BFFBE</item>
+    </style>
+    <style name="Accent83">
+        <item name="obAccent">#0CE49C</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#0CE49C</item>
+    </style>
+    <style name="Accent84">
+        <item name="obAccent">#09AE77</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#09AE77</item>
+    </style>
+    <style name="Accent85">
+        <item name="obAccent">#99FFEE</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#99FFEE</item>
+    </style>
+    <style name="Accent86">
+        <item name="obAccent">#66FFE5</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#66FFE5</item>
+    </style>
+    <style name="Accent87">
+        <item name="obAccent">#3BFFDE</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#3BFFDE</item>
+    </style>
+    <style name="Accent88">
+        <item name="obAccent">#0CE4C0</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#0CE4C0</item>
+    </style>
+    <style name="Accent89">
+        <item name="obAccent">#09AE93</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#09AE93</item>
+    </style>
+    <style name="Accent90">
+        <item name="obAccent">#99FFFF</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#99FFFF</item>
+    </style>
+    <style name="Accent91">
+        <item name="obAccent">#66FFFF</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#66FFFF</item>
+    </style>
+    <style name="Accent92">
+        <item name="obAccent">#3BFFFF</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#3BFFFF</item>
+    </style>
+    <style name="Accent93">
+        <item name="obAccent">#0CE4E4</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#0CE4E4</item>
+    </style>
+    <style name="Accent94">
+        <item name="obAccent">#09AEAE</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#09AEAE</item>
+    </style>
+    <style name="Accent95">
+        <item name="obAccent">#99EEFF</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#99EEFF</item>
+    </style>
+    <style name="Accent96">
+        <item name="obAccent">#66E5FF</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#66E5FF</item>
+    </style>
+    <style name="Accent97">
+        <item name="obAccent">#3BDEFF</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#3BDEFF</item>
+    </style>
+    <style name="Accent98">
+        <item name="obAccent">#0CC0E4</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#0CC0E4</item>
+    </style>
+    <style name="Accent99">
+        <item name="obAccent">#0993AE</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#0993AE</item>
+    </style>
+    <style name="Accent100">
+        <item name="obAccent">#99DDFF</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#99DDFF</item>
+    </style>
+    <style name="Accent101">
+        <item name="obAccent">#66CCFF</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#66CCFF</item>
+    </style>
+    <style name="Accent102">
+        <item name="obAccent">#3BBEFF</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#3BBEFF</item>
+    </style>
+    <style name="Accent103">
+        <item name="obAccent">#0C9CE4</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#0C9CE4</item>
+    </style>
+    <style name="Accent104">
+        <item name="obAccent">#0977AE</item>
+        <item name="obOnAccent">#FFFFFF</item>
+        <item name="android:colorAccent">#0977AE</item>
+    </style>
+    <style name="Accent105">
+        <item name="obAccent">#99CCFF</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#99CCFF</item>
+    </style>
+    <style name="Accent106">
+        <item name="obAccent">#66B2FF</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#66B2FF</item>
+    </style>
+    <style name="Accent107">
+        <item name="obAccent">#3B9DFF</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#3B9DFF</item>
+    </style>
+    <style name="Accent108">
+        <item name="obAccent">#0C78E4</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#0C78E4</item>
+    </style>
+    <style name="Accent109">
+        <item name="obAccent">#095CAE</item>
+        <item name="obOnAccent">#FFFFFF</item>
+        <item name="android:colorAccent">#095CAE</item>
+    </style>
+    <style name="Accent110">
+        <item name="obAccent">#99BBFF</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#99BBFF</item>
+    </style>
+    <style name="Accent111">
+        <item name="obAccent">#6699FF</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#6699FF</item>
+    </style>
+    <style name="Accent112">
+        <item name="obAccent">#3B7CFF</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#3B7CFF</item>
+    </style>
+    <style name="Accent113">
+        <item name="obAccent">#0C54E4</item>
+        <item name="obOnAccent">#FFFFFF</item>
+        <item name="android:colorAccent">#0C54E4</item>
+    </style>
+    <style name="Accent114">
+        <item name="obAccent">#0940AE</item>
+        <item name="obOnAccent">#FFFFFF</item>
+        <item name="android:colorAccent">#0940AE</item>
+    </style>
+    <style name="Accent115">
+        <item name="obAccent">#99AAFF</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#99AAFF</item>
+    </style>
+    <style name="Accent116">
+        <item name="obAccent">#6680FF</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#6680FF</item>
+    </style>
+    <style name="Accent117">
+        <item name="obAccent">#3B5BFF</item>
+        <item name="obOnAccent">#FFFFFF</item>
+        <item name="android:colorAccent">#3B5BFF</item>
+    </style>
+    <style name="Accent118">
+        <item name="obAccent">#0C30E4</item>
+        <item name="obOnAccent">#FFFFFF</item>
+        <item name="android:colorAccent">#0C30E4</item>
+    </style>
+    <style name="Accent119">
+        <item name="obAccent">#0925AE</item>
+        <item name="obOnAccent">#FFFFFF</item>
+        <item name="android:colorAccent">#0925AE</item>
+    </style>
+    <style name="Accent120">
+        <item name="obAccent">#9999FF</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#9999FF</item>
+    </style>
+    <style name="Accent121">
+        <item name="obAccent">#6666FF</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#6666FF</item>
+    </style>
+    <style name="Accent122">
+        <item name="obAccent">#3B3BFF</item>
+        <item name="obOnAccent">#FFFFFF</item>
+        <item name="android:colorAccent">#3B3BFF</item>
+    </style>
+    <style name="Accent123">
+        <item name="obAccent">#0C0CE4</item>
+        <item name="obOnAccent">#FFFFFF</item>
+        <item name="android:colorAccent">#0C0CE4</item>
+    </style>
+    <style name="Accent124">
+        <item name="obAccent">#0909AE</item>
+        <item name="obOnAccent">#FFFFFF</item>
+        <item name="android:colorAccent">#0909AE</item>
+    </style>
+    <style name="Accent125">
+        <item name="obAccent">#AA99FF</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#AA99FF</item>
+    </style>
+    <style name="Accent126">
+        <item name="obAccent">#7F66FF</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#7F66FF</item>
+    </style>
+    <style name="Accent127">
+        <item name="obAccent">#5B3BFF</item>
+        <item name="obOnAccent">#FFFFFF</item>
+        <item name="android:colorAccent">#5B3BFF</item>
+    </style>
+    <style name="Accent128">
+        <item name="obAccent">#300CE4</item>
+        <item name="obOnAccent">#FFFFFF</item>
+        <item name="android:colorAccent">#300CE4</item>
+    </style>
+    <style name="Accent129">
+        <item name="obAccent">#2509AE</item>
+        <item name="obOnAccent">#FFFFFF</item>
+        <item name="android:colorAccent">#2509AE</item>
+    </style>
+    <style name="Accent130">
+        <item name="obAccent">#BB99FF</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#BB99FF</item>
+    </style>
+    <style name="Accent131">
+        <item name="obAccent">#9966FF</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#9966FF</item>
+    </style>
+    <style name="Accent132">
+        <item name="obAccent">#7C3BFF</item>
+        <item name="obOnAccent">#FFFFFF</item>
+        <item name="android:colorAccent">#7C3BFF</item>
+    </style>
+    <style name="Accent133">
+        <item name="obAccent">#540CE4</item>
+        <item name="obOnAccent">#FFFFFF</item>
+        <item name="android:colorAccent">#540CE4</item>
+    </style>
+    <style name="Accent134">
+        <item name="obAccent">#4009AE</item>
+        <item name="obOnAccent">#FFFFFF</item>
+        <item name="android:colorAccent">#4009AE</item>
+    </style>
+    <style name="Accent135">
+        <item name="obAccent">#CC99FF</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#CC99FF</item>
+    </style>
+    <style name="Accent136">
+        <item name="obAccent">#B266FF</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#B266FF</item>
+    </style>
+    <style name="Accent137">
+        <item name="obAccent">#9D3BFF</item>
+        <item name="obOnAccent">#FFFFFF</item>
+        <item name="android:colorAccent">#9D3BFF</item>
+    </style>
+    <style name="Accent138">
+        <item name="obAccent">#780CE4</item>
+        <item name="obOnAccent">#FFFFFF</item>
+        <item name="android:colorAccent">#780CE4</item>
+    </style>
+    <style name="Accent139">
+        <item name="obAccent">#5C09AE</item>
+        <item name="obOnAccent">#FFFFFF</item>
+        <item name="android:colorAccent">#5C09AE</item>
+    </style>
+    <style name="Accent140">
+        <item name="obAccent">#DD99FF</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#DD99FF</item>
+    </style>
+    <style name="Accent141">
+        <item name="obAccent">#CC66FF</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#CC66FF</item>
+    </style>
+    <style name="Accent142">
+        <item name="obAccent">#BE3BFF</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#BE3BFF</item>
+    </style>
+    <style name="Accent143">
+        <item name="obAccent">#9C0CE4</item>
+        <item name="obOnAccent">#FFFFFF</item>
+        <item name="android:colorAccent">#9C0CE4</item>
+    </style>
+    <style name="Accent144">
+        <item name="obAccent">#7709AE</item>
+        <item name="obOnAccent">#FFFFFF</item>
+        <item name="android:colorAccent">#7709AE</item>
+    </style>
+    <style name="Accent145">
+        <item name="obAccent">#EE99FF</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#EE99FF</item>
+    </style>
+    <style name="Accent146">
+        <item name="obAccent">#E566FF</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#E566FF</item>
+    </style>
+    <style name="Accent147">
+        <item name="obAccent">#DE3BFF</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#DE3BFF</item>
+    </style>
+    <style name="Accent148">
+        <item name="obAccent">#C00CE4</item>
+        <item name="obOnAccent">#FFFFFF</item>
+        <item name="android:colorAccent">#C00CE4</item>
+    </style>
+    <style name="Accent149">
+        <item name="obAccent">#9309AE</item>
+        <item name="obOnAccent">#FFFFFF</item>
+        <item name="android:colorAccent">#9309AE</item>
+    </style>
+    <style name="Accent150">
+        <item name="obAccent">#FF99FF</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#FF99FF</item>
+    </style>
+    <style name="Accent151">
+        <item name="obAccent">#FF66FF</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#FF66FF</item>
+    </style>
+    <style name="Accent152">
+        <item name="obAccent">#FF3BFF</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#FF3BFF</item>
+    </style>
+    <style name="Accent153">
+        <item name="obAccent">#E40CE4</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#E40CE4</item>
+    </style>
+    <style name="Accent154">
+        <item name="obAccent">#AE09AE</item>
+        <item name="obOnAccent">#FFFFFF</item>
+        <item name="android:colorAccent">#AE09AE</item>
+    </style>
+    <style name="Accent155">
+        <item name="obAccent">#FF99EE</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#FF99EE</item>
+    </style>
+    <style name="Accent156">
+        <item name="obAccent">#FF66E5</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#FF66E5</item>
+    </style>
+    <style name="Accent157">
+        <item name="obAccent">#FF3BDE</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#FF3BDE</item>
+    </style>
+    <style name="Accent158">
+        <item name="obAccent">#E40CC0</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#E40CC0</item>
+    </style>
+    <style name="Accent159">
+        <item name="obAccent">#AE0993</item>
+        <item name="obOnAccent">#FFFFFF</item>
+        <item name="android:colorAccent">#AE0993</item>
+    </style>
+    <style name="Accent160">
+        <item name="obAccent">#FF99DD</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#FF99DD</item>
+    </style>
+    <style name="Accent161">
+        <item name="obAccent">#FF66CC</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#FF66CC</item>
+    </style>
+    <style name="Accent162">
+        <item name="obAccent">#FF3BBE</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#FF3BBE</item>
+    </style>
+    <style name="Accent163">
+        <item name="obAccent">#E40C9C</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#E40C9C</item>
+    </style>
+    <style name="Accent164">
+        <item name="obAccent">#AE0977</item>
+        <item name="obOnAccent">#FFFFFF</item>
+        <item name="android:colorAccent">#AE0977</item>
+    </style>
+    <style name="Accent165">
+        <item name="obAccent">#FF99CC</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#FF99CC</item>
+    </style>
+    <style name="Accent166">
+        <item name="obAccent">#FF66B3</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#FF66B3</item>
+    </style>
+    <style name="Accent167">
+        <item name="obAccent">#FF3B9D</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#FF3B9D</item>
+    </style>
+    <style name="Accent168">
+        <item name="obAccent">#E40C78</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#E40C78</item>
+    </style>
+    <style name="Accent169">
+        <item name="obAccent">#AE095C</item>
+        <item name="obOnAccent">#FFFFFF</item>
+        <item name="android:colorAccent">#AE095C</item>
+    </style>
+    <style name="Accent170">
+        <item name="obAccent">#FF99BB</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#FF99BB</item>
+    </style>
+    <style name="Accent171">
+        <item name="obAccent">#FF6699</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#FF6699</item>
+    </style>
+    <style name="Accent172">
+        <item name="obAccent">#FF3B7C</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#FF3B7C</item>
+    </style>
+    <style name="Accent173">
+        <item name="obAccent">#E40C54</item>
+        <item name="obOnAccent">#FFFFFF</item>
+        <item name="android:colorAccent">#E40C54</item>
+    </style>
+    <style name="Accent174">
+        <item name="obAccent">#AE0940</item>
+        <item name="obOnAccent">#FFFFFF</item>
+        <item name="android:colorAccent">#AE0940</item>
+    </style>
+    <style name="Accent175">
+        <item name="obAccent">#FF99AA</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#FF99AA</item>
+    </style>
+    <style name="Accent176">
+        <item name="obAccent">#FF6680</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#FF6680</item>
+    </style>
+    <style name="Accent177">
+        <item name="obAccent">#FF3B5B</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#FF3B5B</item>
+    </style>
+    <style name="Accent178">
+        <item name="obAccent">#E40C30</item>
+        <item name="obOnAccent">#FFFFFF</item>
+        <item name="android:colorAccent">#E40C30</item>
+    </style>
+    <style name="Accent179">
+        <item name="obAccent">#AE0925</item>
+        <item name="obOnAccent">#FFFFFF</item>
+        <item name="android:colorAccent">#AE0925</item>
+    </style>
+    <style name="Accent180">
+        <item name="obAccent">#FFFFFF</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#FFFFFF</item>
+    </style>
+    <style name="Accent181">
+        <item name="obAccent">#D0D0D0</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#D0D0D0</item>
+    </style>
+    <style name="Accent182">
+        <item name="obAccent">#A8A8A8</item>
+        <item name="obOnAccent">#000000</item>
+        <item name="android:colorAccent">#A8A8A8</item>
+    </style>
+    <style name="Accent183">
+        <item name="obAccent">#5C5C5C</item>
+        <item name="obOnAccent">#FFFFFF</item>
+        <item name="android:colorAccent">#5C5C5C</item>
+    </style>
+    <style name="Accent184">
+        <item name="obAccent">#303030</item>
+        <item name="obOnAccent">#FFFFFF</item>
+        <item name="android:colorAccent">#303030</item>
+    </style>
+    <array name="accents">
+        <item>@style/Accent0</item>
+        <item>@style/Accent1</item>
+        <item>@style/Accent2</item>
+        <item>@style/Accent3</item>
+        <item>@style/Accent4</item>
+        <item>@style/Accent5</item>
+        <item>@style/Accent6</item>
+        <item>@style/Accent7</item>
+        <item>@style/Accent8</item>
+        <item>@style/Accent9</item>
+        <item>@style/Accent10</item>
+        <item>@style/Accent11</item>
+        <item>@style/Accent12</item>
+        <item>@style/Accent13</item>
+        <item>@style/Accent14</item>
+        <item>@style/Accent15</item>
+        <item>@style/Accent16</item>
+        <item>@style/Accent17</item>
+        <item>@style/Accent18</item>
+        <item>@style/Accent19</item>
+        <item>@style/Accent20</item>
+        <item>@style/Accent21</item>
+        <item>@style/Accent22</item>
+        <item>@style/Accent23</item>
+        <item>@style/Accent24</item>
+        <item>@style/Accent25</item>
+        <item>@style/Accent26</item>
+        <item>@style/Accent27</item>
+        <item>@style/Accent28</item>
+        <item>@style/Accent29</item>
+        <item>@style/Accent30</item>
+        <item>@style/Accent31</item>
+        <item>@style/Accent32</item>
+        <item>@style/Accent33</item>
+        <item>@style/Accent34</item>
+        <item>@style/Accent35</item>
+        <item>@style/Accent36</item>
+        <item>@style/Accent37</item>
+        <item>@style/Accent38</item>
+        <item>@style/Accent39</item>
+        <item>@style/Accent40</item>
+        <item>@style/Accent41</item>
+        <item>@style/Accent42</item>
+        <item>@style/Accent43</item>
+        <item>@style/Accent44</item>
+        <item>@style/Accent45</item>
+        <item>@style/Accent46</item>
+        <item>@style/Accent47</item>
+        <item>@style/Accent48</item>
+        <item>@style/Accent49</item>
+        <item>@style/Accent50</item>
+        <item>@style/Accent51</item>
+        <item>@style/Accent52</item>
+        <item>@style/Accent53</item>
+        <item>@style/Accent54</item>
+        <item>@style/Accent55</item>
+        <item>@style/Accent56</item>
+        <item>@style/Accent57</item>
+        <item>@style/Accent58</item>
+        <item>@style/Accent59</item>
+        <item>@style/Accent60</item>
+        <item>@style/Accent61</item>
+        <item>@style/Accent62</item>
+        <item>@style/Accent63</item>
+        <item>@style/Accent64</item>
+        <item>@style/Accent65</item>
+        <item>@style/Accent66</item>
+        <item>@style/Accent67</item>
+        <item>@style/Accent68</item>
+        <item>@style/Accent69</item>
+        <item>@style/Accent70</item>
+        <item>@style/Accent71</item>
+        <item>@style/Accent72</item>
+        <item>@style/Accent73</item>
+        <item>@style/Accent74</item>
+        <item>@style/Accent75</item>
+        <item>@style/Accent76</item>
+        <item>@style/Accent77</item>
+        <item>@style/Accent78</item>
+        <item>@style/Accent79</item>
+        <item>@style/Accent80</item>
+        <item>@style/Accent81</item>
+        <item>@style/Accent82</item>
+        <item>@style/Accent83</item>
+        <item>@style/Accent84</item>
+        <item>@style/Accent85</item>
+        <item>@style/Accent86</item>
+        <item>@style/Accent87</item>
+        <item>@style/Accent88</item>
+        <item>@style/Accent89</item>
+        <item>@style/Accent90</item>
+        <item>@style/Accent91</item>
+        <item>@style/Accent92</item>
+        <item>@style/Accent93</item>
+        <item>@style/Accent94</item>
+        <item>@style/Accent95</item>
+        <item>@style/Accent96</item>
+        <item>@style/Accent97</item>
+        <item>@style/Accent98</item>
+        <item>@style/Accent99</item>
+        <item>@style/Accent100</item>
+        <item>@style/Accent101</item>
+        <item>@style/Accent102</item>
+        <item>@style/Accent103</item>
+        <item>@style/Accent104</item>
+        <item>@style/Accent105</item>
+        <item>@style/Accent106</item>
+        <item>@style/Accent107</item>
+        <item>@style/Accent108</item>
+        <item>@style/Accent109</item>
+        <item>@style/Accent110</item>
+        <item>@style/Accent111</item>
+        <item>@style/Accent112</item>
+        <item>@style/Accent113</item>
+        <item>@style/Accent114</item>
+        <item>@style/Accent115</item>
+        <item>@style/Accent116</item>
+        <item>@style/Accent117</item>
+        <item>@style/Accent118</item>
+        <item>@style/Accent119</item>
+        <item>@style/Accent120</item>
+        <item>@style/Accent121</item>
+        <item>@style/Accent122</item>
+        <item>@style/Accent123</item>
+        <item>@style/Accent124</item>
+        <item>@style/Accent125</item>
+        <item>@style/Accent126</item>
+        <item>@style/Accent127</item>
+        <item>@style/Accent128</item>
+        <item>@style/Accent129</item>
+        <item>@style/Accent130</item>
+        <item>@style/Accent131</item>
+        <item>@style/Accent132</item>
+        <item>@style/Accent133</item>
+        <item>@style/Accent134</item>
+        <item>@style/Accent135</item>
+        <item>@style/Accent136</item>
+        <item>@style/Accent137</item>
+        <item>@style/Accent138</item>
+        <item>@style/Accent139</item>
+        <item>@style/Accent140</item>
+        <item>@style/Accent141</item>
+        <item>@style/Accent142</item>
+        <item>@style/Accent143</item>
+        <item>@style/Accent144</item>
+        <item>@style/Accent145</item>
+        <item>@style/Accent146</item>
+        <item>@style/Accent147</item>
+        <item>@style/Accent148</item>
+        <item>@style/Accent149</item>
+        <item>@style/Accent150</item>
+        <item>@style/Accent151</item>
+        <item>@style/Accent152</item>
+        <item>@style/Accent153</item>
+        <item>@style/Accent154</item>
+        <item>@style/Accent155</item>
+        <item>@style/Accent156</item>
+        <item>@style/Accent157</item>
+        <item>@style/Accent158</item>
+        <item>@style/Accent159</item>
+        <item>@style/Accent160</item>
+        <item>@style/Accent161</item>
+        <item>@style/Accent162</item>
+        <item>@style/Accent163</item>
+        <item>@style/Accent164</item>
+        <item>@style/Accent165</item>
+        <item>@style/Accent166</item>
+        <item>@style/Accent167</item>
+        <item>@style/Accent168</item>
+        <item>@style/Accent169</item>
+        <item>@style/Accent170</item>
+        <item>@style/Accent171</item>
+        <item>@style/Accent172</item>
+        <item>@style/Accent173</item>
+        <item>@style/Accent174</item>
+        <item>@style/Accent175</item>
+        <item>@style/Accent176</item>
+        <item>@style/Accent177</item>
+        <item>@style/Accent178</item>
+        <item>@style/Accent179</item>
+        <item>@style/Accent180</item>
+        <item>@style/Accent181</item>
+        <item>@style/Accent182</item>
+        <item>@style/Accent183</item>
+        <item>@style/Accent184</item>
+    </array>
+    <integer-array name="accent_colors">
+        <item>0xFFFF9999</item>
+        <item>0xFFFF6666</item>
+        <item>0xFFFF3B3B</item>
+        <item>0xFFE40C0C</item>
+        <item>0xFFAE0909</item>
+        <item>0xFFFFAA99</item>
+        <item>0xFFFF7F66</item>
+        <item>0xFFFF5B3B</item>
+        <item>0xFFE4300C</item>
+        <item>0xFFAE2509</item>
+        <item>0xFFFFBB99</item>
+        <item>0xFFFF9966</item>
+        <item>0xFFFF7C3B</item>
+        <item>0xFFE4540C</item>
+        <item>0xFFAE4009</item>
+        <item>0xFFFFCC99</item>
+        <item>0xFFFFB266</item>
+        <item>0xFFFF9D3B</item>
+        <item>0xFFE4780C</item>
+        <item>0xFFAE5C09</item>
+        <item>0xFFFFDD99</item>
+        <item>0xFFFFCC66</item>
+        <item>0xFFFFBE3B</item>
+        <item>0xFFE49C0C</item>
+        <item>0xFFAE7709</item>
+        <item>0xFFFFEE99</item>
+        <item>0xFFFFE566</item>
+        <item>0xFFFFDE3B</item>
+        <item>0xFFE4C00C</item>
+        <item>0xFFAE9309</item>
+        <item>0xFFFFFF99</item>
+        <item>0xFFFFFF66</item>
+        <item>0xFFFFFF3B</item>
+        <item>0xFFE4E40C</item>
+        <item>0xFFAEAE09</item>
+        <item>0xFFEEFF99</item>
+        <item>0xFFE5FF66</item>
+        <item>0xFFDEFF3B</item>
+        <item>0xFFC0E40C</item>
+        <item>0xFF93AE09</item>
+        <item>0xFFDDFF99</item>
+        <item>0xFFCCFF66</item>
+        <item>0xFFBEFF3B</item>
+        <item>0xFF9CE40C</item>
+        <item>0xFF77AE09</item>
+        <item>0xFFCCFF99</item>
+        <item>0xFFB3FF66</item>
+        <item>0xFF9DFF3B</item>
+        <item>0xFF78E40C</item>
+        <item>0xFF5CAE09</item>
+        <item>0xFFBBFF99</item>
+        <item>0xFF99FF66</item>
+        <item>0xFF7CFF3B</item>
+        <item>0xFF54E40C</item>
+        <item>0xFF40AE09</item>
+        <item>0xFFAAFF99</item>
+        <item>0xFF80FF66</item>
+        <item>0xFF5BFF3B</item>
+        <item>0xFF30E40C</item>
+        <item>0xFF25AE09</item>
+        <item>0xFF99FF99</item>
+        <item>0xFF66FF66</item>
+        <item>0xFF3BFF3B</item>
+        <item>0xFF0CE40C</item>
+        <item>0xFF09AE09</item>
+        <item>0xFF99FFAA</item>
+        <item>0xFF66FF80</item>
+        <item>0xFF3BFF5B</item>
+        <item>0xFF0CE430</item>
+        <item>0xFF09AE25</item>
+        <item>0xFF99FFBB</item>
+        <item>0xFF66FF99</item>
+        <item>0xFF3BFF7C</item>
+        <item>0xFF0CE454</item>
+        <item>0xFF09AE40</item>
+        <item>0xFF99FFCC</item>
+        <item>0xFF66FFB3</item>
+        <item>0xFF3BFF9D</item>
+        <item>0xFF0CE478</item>
+        <item>0xFF09AE5C</item>
+        <item>0xFF99FFDD</item>
+        <item>0xFF66FFCC</item>
+        <item>0xFF3BFFBE</item>
+        <item>0xFF0CE49C</item>
+        <item>0xFF09AE77</item>
+        <item>0xFF99FFEE</item>
+        <item>0xFF66FFE5</item>
+        <item>0xFF3BFFDE</item>
+        <item>0xFF0CE4C0</item>
+        <item>0xFF09AE93</item>
+        <item>0xFF99FFFF</item>
+        <item>0xFF66FFFF</item>
+        <item>0xFF3BFFFF</item>
+        <item>0xFF0CE4E4</item>
+        <item>0xFF09AEAE</item>
+        <item>0xFF99EEFF</item>
+        <item>0xFF66E5FF</item>
+        <item>0xFF3BDEFF</item>
+        <item>0xFF0CC0E4</item>
+        <item>0xFF0993AE</item>
+        <item>0xFF99DDFF</item>
+        <item>0xFF66CCFF</item>
+        <item>0xFF3BBEFF</item>
+        <item>0xFF0C9CE4</item>
+        <item>0xFF0977AE</item>
+        <item>0xFF99CCFF</item>
+        <item>0xFF66B2FF</item>
+        <item>0xFF3B9DFF</item>
+        <item>0xFF0C78E4</item>
+        <item>0xFF095CAE</item>
+        <item>0xFF99BBFF</item>
+        <item>0xFF6699FF</item>
+        <item>0xFF3B7CFF</item>
+        <item>0xFF0C54E4</item>
+        <item>0xFF0940AE</item>
+        <item>0xFF99AAFF</item>
+        <item>0xFF6680FF</item>
+        <item>0xFF3B5BFF</item>
+        <item>0xFF0C30E4</item>
+        <item>0xFF0925AE</item>
+        <item>0xFF9999FF</item>
+        <item>0xFF6666FF</item>
+        <item>0xFF3B3BFF</item>
+        <item>0xFF0C0CE4</item>
+        <item>0xFF0909AE</item>
+        <item>0xFFAA99FF</item>
+        <item>0xFF7F66FF</item>
+        <item>0xFF5B3BFF</item>
+        <item>0xFF300CE4</item>
+        <item>0xFF2509AE</item>
+        <item>0xFFBB99FF</item>
+        <item>0xFF9966FF</item>
+        <item>0xFF7C3BFF</item>
+        <item>0xFF540CE4</item>
+        <item>0xFF4009AE</item>
+        <item>0xFFCC99FF</item>
+        <item>0xFFB266FF</item>
+        <item>0xFF9D3BFF</item>
+        <item>0xFF780CE4</item>
+        <item>0xFF5C09AE</item>
+        <item>0xFFDD99FF</item>
+        <item>0xFFCC66FF</item>
+        <item>0xFFBE3BFF</item>
+        <item>0xFF9C0CE4</item>
+        <item>0xFF7709AE</item>
+        <item>0xFFEE99FF</item>
+        <item>0xFFE566FF</item>
+        <item>0xFFDE3BFF</item>
+        <item>0xFFC00CE4</item>
+        <item>0xFF9309AE</item>
+        <item>0xFFFF99FF</item>
+        <item>0xFFFF66FF</item>
+        <item>0xFFFF3BFF</item>
+        <item>0xFFE40CE4</item>
+        <item>0xFFAE09AE</item>
+        <item>0xFFFF99EE</item>
+        <item>0xFFFF66E5</item>
+        <item>0xFFFF3BDE</item>
+        <item>0xFFE40CC0</item>
+        <item>0xFFAE0993</item>
+        <item>0xFFFF99DD</item>
+        <item>0xFFFF66CC</item>
+        <item>0xFFFF3BBE</item>
+        <item>0xFFE40C9C</item>
+        <item>0xFFAE0977</item>
+        <item>0xFFFF99CC</item>
+        <item>0xFFFF66B3</item>
+        <item>0xFFFF3B9D</item>
+        <item>0xFFE40C78</item>
+        <item>0xFFAE095C</item>
+        <item>0xFFFF99BB</item>
+        <item>0xFFFF6699</item>
+        <item>0xFFFF3B7C</item>
+        <item>0xFFE40C54</item>
+        <item>0xFFAE0940</item>
+        <item>0xFFFF99AA</item>
+        <item>0xFFFF6680</item>
+        <item>0xFFFF3B5B</item>
+        <item>0xFFE40C30</item>
+        <item>0xFFAE0925</item>
+        <item>0xFFFFFFFF</item>
+        <item>0xFFD0D0D0</item>
+        <item>0xFFA8A8A8</item>
+        <item>0xFF5C5C5C</item>
+        <item>0xFF303030</item>
+    </integer-array>
+</resources>

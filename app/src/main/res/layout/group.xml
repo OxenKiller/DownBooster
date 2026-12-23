@@ -7,16 +7,18 @@
     android:clipToOutline="true"
     android:orientation="vertical">
 
-    <LinearLayout android:id="@+id/group_head" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="?android:selectableItemBackground" android:gravity="center_vertical" android:minHeight="64dp" android:orientation="horizontal" android:paddingHorizontal="16dp" android:paddingVertical="10dp">
+    <LinearLayout android:id="@+id/group_head" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="?android:selectableItemBackground" android:gravity="center_vertical" android:minHeight="76dp" android:orientation="horizontal" android:paddingHorizontal="16dp" android:paddingVertical="10dp">
+
+        <ImageView android:id="@+id/group_icon" android:layout_width="44dp" android:layout_height="44dp" android:layout_marginEnd="14dp" android:background="@drawable/icon_back" android:importantForAccessibility="no" android:padding="10dp" android:tint="?attr/obAccent" />
 
         <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
 
-            <TextView android:id="@+id/group_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="?attr/obText" android:textSize="17sp" />
+            <TextView android:id="@+id/group_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:fontFamily="sans-serif-medium" android:textColor="?attr/obText" android:textSize="17sp" />
 
             <TextView android:id="@+id/group_summary" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:textColor="?attr/obTextDim" android:textSize="13sp" />
         </LinearLayout>
 
-        <ImageView android:id="@+id/group_arrow" android:layout_width="28dp" android:layout_height="28dp" android:layout_marginStart="12dp" android:importantForAccessibility="no" android:src="@drawable/ic_expand" android:tint="?attr/obAccent" />
+        <ImageView android:id="@+id/group_arrow" android:layout_width="28dp" android:layout_height="28dp" android:layout_marginStart="12dp" android:importantForAccessibility="no" android:src="@drawable/ic_expand" android:tint="?attr/obTextDim" />
     </LinearLayout>
 
     <LinearLayout android:id="@+id/group_body" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingHorizontal="4dp" android:paddingBottom="12dp" android:visibility="gone" />

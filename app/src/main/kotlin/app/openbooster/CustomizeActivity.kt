@@ -7,11 +7,10 @@ import android.content.pm.PackageManager
 import android.os.Bundle
 import android.view.View
 import android.view.ViewGroup
-import android.widget.Button
 import android.widget.LinearLayout
 import android.widget.ScrollView
 
-/** Arranges the tabs and the parts of the Boost page, with a small live copy above. */
+/** Arranges the tabs and the parts of the Boost or the Equalizer page, with a small live copy above. */
 class CustomizeActivity : BoostPage() {
     private lateinit var list: LinearLayout
     private lateinit var preview: ScrollView
@@ -23,12 +22,13 @@ class CustomizeActivity : BoostPage() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         val page = openPage(R.string.customize)
+        if (intent.getStringExtra(TAB) == Tab.EQUALIZER.name) return arrangeEqualizer(page)
         note(page, R.string.customize_hint)
-        val tabs = group(page, "tabs", R.string.tabs) { getString(R.string.tabs_about) }
+        val tabs = group(page, "tabs", R.string.tabs, R.drawable.ic_tabs) { getString(R.string.tabs_about) }
         note(tabs, R.string.tabs_hint)
         tabList = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
         findViewById<ViewGroup>(tabs).addView(tabList)
-        val parts = group(page, "parts", R.string.parts) { getString(R.string.parts_about) }
+        val parts = group(page, "parts", R.string.parts, R.drawable.ic_boost) { getString(R.string.parts_about) }
         toggle(parts, R.string.spectrum, ::spectrumOn, ::setSpectrum)
         note(parts, R.string.spectrum_hint)
         list = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
@@ -38,21 +38,45 @@ class CustomizeActivity : BoostPage() {
             Options.tabs = Tab.entries
         }
 
-        val copy = layoutInflater.inflate(R.layout.main, null)
-        for (other in listOf(R.id.page_eq, R.id.page_check, R.id.page_settings)) copy.findViewById<View>(other).visibility = View.GONE
-        copy.findViewById<Button>(R.id.tab_boost).setTextColor(themeColor(R.attr.obAccent))
-        copy.findViewById<SpectrumView>(R.id.spectrum).apply {
-            showExample()
-            updates += { visibility = if (spectrumOn()) View.VISIBLE else View.GONE }
-        }
-        pinPreview(copy, 0.5f, fullWidth = true).let { (scroller, picture) ->
+        pinCopy(spectrum = ::spectrumOn).let { (scroller, picture) ->
             preview = scroller
             small = picture
         }
         addSections {}
     }
 
+    private var eqList: LinearLayout? = null
+    private var listedEq: List<EqPart>? = null
+
+    private fun arrangeEqualizer(page: Int) {
+        note(page, R.string.customize_eq_hint)
+        val parts = group(page, "eqParts", R.string.customize_eq_parts, R.drawable.ic_boost) { getString(R.string.customize_eq_parts_about) }
+        val rows = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
+        findViewById<ViewGroup>(parts).addView(rows)
+        eqList = rows
+        val styles = resources.getStringArray(R.array.eq_dial_styles)
+        choice(page, R.string.section_bass, listOf(0, 1), { if (Options.eqBars) 1 else 0 }, { Options.eqBars = it == 1 }) { styles[it] }
+        val sizes = resources.getStringArray(R.array.panel_sizes)
+        choice(page, R.string.eq_size, sizes.indices.toList(), { Options.eqSize }, { Options.eqSize = it }) { sizes[it] }
+        bandCount(page)
+        button(page, { getString(R.string.customize_reset) }, { Options.eqParts != EqPart.entries || Options.eqBars || Options.eqSize != 1 }) {
+            Options.eqParts = EqPart.entries
+            Options.eqBars = false
+            Options.eqSize = 1
+        }
+        pinCopy(Tab.EQUALIZER, ::spectrumOn)
+        addSections {}
+        addEqualizer()
+    }
+
     override fun show() {
+        eqList?.let { rows ->
+            if (Options.eqParts != listedEq) {
+                listedEq = Options.eqParts
+                order(rows, EqPart.entries, Options.eqParts, { getString(it.label) }, { null }) { Options.eqParts = it }
+            }
+            return super.show()
+        }
         if (Options.tabs != listedTabs) {
             if (listedTabs != null) preview.smoothScrollTo(0, 0)
             listedTabs = Options.tabs
@@ -70,8 +94,6 @@ class CustomizeActivity : BoostPage() {
         super.show()
         if (before != null && now != before) now.withIndex().firstOrNull { (i, s) -> before.getOrNull(i) != s }?.let { reveal(it.value) }
     }
-
-    private fun spectrumOn() = Booster.spectrum && canListen()
 
     /** The spectrum bars are listed only while they are on, so that one switch decides. */
     private fun shown(sections: List<Section>) = sections.filter { it != Section.SPECTRUM || spectrumOn() }
@@ -111,5 +133,10 @@ class CustomizeActivity : BoostPage() {
             part.alpha = 0.2f
             part.animate().alpha(1f).setDuration(500).start()
         }
+    }
+
+    companion object {
+        /** Extra: name of the [Tab] to arrange. */
+        const val TAB = "tab"
     }
 }

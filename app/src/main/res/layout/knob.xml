@@ -1,24 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    android:layout_width="0dp"
+    android:layout_width="match_parent"
     android:layout_height="wrap_content"
-    android:layout_weight="1"
-    android:gravity="center_horizontal"
-    android:orientation="vertical">
+    android:layout_marginTop="10dp"
+    android:gravity="center_vertical"
+    android:orientation="horizontal">
 
-    <app.openbooster.KnobView
-        android:id="@+id/knob"
-        android:layout_width="match_parent"
-        android:layout_height="112dp" />
+    <app.openbooster.LevelBar android:id="@+id/knob" android:layout_width="0dp" android:layout_height="56dp" android:layout_weight="1" />
 
-    <Button
-        android:id="@+id/help"
-        style="@style/Nudge"
-        android:layout_width="match_parent"
-        android:layout_height="48dp"
-        android:autoSizeMaxTextSize="14sp"
-        android:autoSizeMinTextSize="8dp"
-        android:autoSizeTextType="uniform"
-        android:maxLines="1"
-        android:textAllCaps="false" />
+    <Button android:id="@+id/help" style="@style/Nudge" android:text="ⓘ" android:textSize="18sp" />
 </LinearLayout>

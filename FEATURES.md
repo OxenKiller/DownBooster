@@ -28,9 +28,9 @@ Status: **DONE** works, with a test or real-phone check as proof. **PARTLY** som
 |---|---|---|---|
 | E1 | On/off switch | DONE | Phone |
 | E2 | Uses the phone's real bands and range | DONE | Phone; per-note measurement on emulator |
-| E3 | Bass boost knob | DONE | Phone, signal log; steady to about 0.1 dB on emulator |
-| E4 | Virtualizer knob | PARTLY | Phone: runs, but idle on the speaker; needs a headphone test |
-| E5 | Sub-bass control | DONE | Phone, signal log (the small speaker can't play it) |
+| E3 | Bass boost knob | DONE | Emulator 9 and 17: dial or bar on the Equalizer page; steady to about 0.1 dB |
+| E4 | Virtualizer knob | PARTLY | Emulator 9 and 17, measured: sound from one side spreads to the other; not yet listened to on headphones |
+| E5 | Sub-bass control | DONE | Emulator 9 and 17, measured: about +13 dB at 31 Hz, also with the Automatic method |
 | E6 | Adjustable bass intensity | DONE | Emulator, measured at 31 Hz: 6, 12, 18 and 24 dB give +5.9, +11.8, +17.7 and +23.6 |
 | E7 | Short help notes | DONE | Emulator |
 | E8 | Unsupported effects disabled, with the reason | PARTLY | Idle virtualizer message seen on phone; no phone that lacks an effect was tested |
@@ -63,11 +63,11 @@ Status: **DONE** works, with a test or real-phone check as proof. **PARTLY** som
 |---|---|---|---|
 | S1 | Vibration strength, off to strong | PARTLY | Emulator: off sends nothing; light, medium and strong send three different vibrations. How they feel was not compared on phone |
 | S2 | Booster memory, off by default | DONE | Phone: off starts at 0 dB, on starts at the last boost |
-| S3 | Themes: light, dark, system, black with red | DONE | Phone and emulator |
+| S3 | Themes: light, dark, system, black with red | DONE | Emulator 9 and 17: 11 ready-made themes with AMOLED black, and your own background and color, kept after closing |
 | S4 | English and Spanish | DONE | Emulator |
 | S5 | Spectrum bars, off by default, explained first | DONE | Emulator 9 and 17: switched on, removed and moved in Customize this page |
 | S6 | FAQ, license, permission list, phone tips | DONE | Phone |
-| S7 | Source code link and issue reports on GitHub | DONE | Emulator: Source code and Report issue open GitHub; address is OxenKilled/DownBooster |
+| S7 | Source code link and issue reports on GitHub | DONE | Emulator: Source code and Report issue open GitHub; address is OxenKiller/DownBooster |
 | S8 | Sleep timer | DONE | Emulator 9 and 17: set from its card, whose heading shows the time left |
 | S9 | Asks whether the boost is audible, switches method | DONE | Emulator, Android 9 and 13 |
 

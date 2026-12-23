@@ -13,7 +13,6 @@ import android.os.Looper
 import android.provider.Settings
 import android.text.TextUtils
 import android.util.Log
-import android.view.ContextThemeWrapper
 import android.view.Gravity
 import android.view.HapticFeedbackConstants
 import android.view.MotionEvent
@@ -62,7 +61,7 @@ class Panel(private val base: Context, private val type: Int, private val onHide
             refresh()
             return stayOpen()
         }
-        context = ContextThemeWrapper(base, Theme.style(base))
+        context = Theme.wrap(base)
         val onLeft = when (Options.panelSide) { LEFT -> true; RIGHT -> false; else -> left }
         val place = WindowManager.LayoutParams(
             WindowManager.LayoutParams.WRAP_CONTENT, WindowManager.LayoutParams.WRAP_CONTENT, type,

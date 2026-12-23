@@ -3,11 +3,14 @@ package app.openbooster
 
 import android.Manifest
 import android.app.AlertDialog
+import android.app.Dialog
 import android.content.ActivityNotFoundException
 import android.content.ClipData
 import android.content.Intent
 import android.content.pm.PackageManager
+import android.graphics.Color
 import android.graphics.Typeface
+import android.graphics.drawable.ColorDrawable
 import android.media.AudioManager
 import android.net.Uri
 import android.os.Build
@@ -16,9 +19,11 @@ import android.provider.Settings
 import android.text.SpannableStringBuilder
 import android.text.Spanned
 import android.text.style.StyleSpan
+import android.view.Gravity
 import android.view.KeyEvent
 import android.view.View
 import android.view.ViewGroup
+import android.view.Window
 import android.text.InputType
 import android.widget.Button
 import android.widget.EditText
@@ -30,7 +35,6 @@ import java.io.IOException
 
 class MainActivity : BoostPage() {
 
-    private val eqView by lazy { findViewById<EqView>(R.id.eq) }
     private val spectrum by lazy { findViewById<SpectrumView>(R.id.spectrum) }
     /** Percent for each button: up to 100 is media volume, above that is boost. */
     private val quick = mapOf(
@@ -89,6 +93,7 @@ class MainActivity : BoostPage() {
     }
 
     override fun onDestroy() {
+        presetSheet?.dismiss()
         warning?.dismiss()
         super.onDestroy()
     }
@@ -117,10 +122,7 @@ class MainActivity : BoostPage() {
         Tab.entries.forEach {
             val open = it.button == id
             findViewById<View>(it.page).visibility = if (open) View.VISIBLE else View.GONE
-            findViewById<Button>(it.button).apply {
-                isSelected = open
-                setTextColor(themeColor(if (open) R.attr.obAccent else R.attr.obText))
-            }
+            findViewById<View>(it.button).isSelected = open
         }
         showSpectrum()
     }
@@ -128,7 +130,7 @@ class MainActivity : BoostPage() {
     // Pages
 
     private fun addBoost() {
-        boost.onTurn = {
+        boost.onSlide = {
             tick(boost)
             setBoost(it / 2f, dragging = true)
         }
@@ -140,8 +142,9 @@ class MainActivity : BoostPage() {
             R.id.next to KeyEvent.KEYCODE_MEDIA_NEXT,
         ).forEach { (id, key) -> click(id) { pressMediaKey(key) } }
 
-        addSections { Booster.eqBands?.let(::choosePreset) }
-        findViewById<View>(R.id.customize).setOnClickListener { open(CustomizeActivity::class.java) }
+        addSections(::choosePreset)
+        updates += { quick.forEach { (id, percent) -> findViewById<View>(id)?.isSelected = loudnessIs(percent) } }
+        findViewById<View>(R.id.customize).setOnClickListener { openCustomize(Tab.BOOST) }
     }
 
     /** 0 to 100% is the media volume without boost; 200% is full volume with the highest boost. */
@@ -155,6 +158,15 @@ class MainActivity : BoostPage() {
             setBoost(0f, dragging = false)
         }
         show()
+    }
+
+    /** Whether [setLoudness] with this would change nothing. */
+    private fun loudnessIs(percent: Int): Boolean {
+        val full = audio.getStreamMaxVolume(AudioManager.STREAM_MUSIC)
+        val volume = audio.getStreamVolume(AudioManager.STREAM_MUSIC)
+        val boost = if (Booster.on) Booster.sound.boost else 0f
+        return volume == Math.round(full * minOf(percent, 100) / 100f) &&
+            boost == Math.round(Booster.maxBoost * maxOf(0, percent - 100) / 50f) / 2f
     }
 
     private fun setBoost(db: Float, dragging: Boolean) {
@@ -246,20 +258,27 @@ class MainActivity : BoostPage() {
         toast(R.string.report_copied)
     }
 
-    private fun addEqualizer() {
-        val bands = Booster.eqBands
-        findViewById<View>(R.id.eq_group).visibility = if (bands != null) View.VISIBLE else View.GONE
-        findViewById<View>(R.id.eq_missing).visibility = if (bands == null) View.VISIBLE else View.GONE
-        if (bands != null) {
-            eqView.onDraw = ::setEq
-            click(R.id.band_previous) { selectBand(-1) }
-            click(R.id.band_next) { selectBand(+1) }
-            click(R.id.band_down) { nudgeBand(-0.5f) }
-            click(R.id.band_up) { nudgeBand(+0.5f) }
-            click(R.id.band) { typeGain() }
-            click(R.id.eq_presets) { Booster.eqBands?.let(::choosePreset) }
-            click(R.id.eq_save) { askName(R.string.save, R.string.save_hint) { Booster.savedCurves += it to shownEq() } }
-            val more = group(R.id.eq_group, "eqMore", R.string.group_eq_more) { getString(R.string.group_eq_more_about) }
+    override fun addEqualizer() {
+        super.addEqualizer()
+        val switch = findViewById<Switch>(R.id.eq_on)
+        switch.setOnClickListener { set(Booster.sound.copy(eqOn = switch.isChecked)) }
+        for ((id, key) in listOf(
+            R.id.eq_previous to KeyEvent.KEYCODE_MEDIA_PREVIOUS, R.id.eq_play to KeyEvent.KEYCODE_MEDIA_PLAY_PAUSE, R.id.eq_next to KeyEvent.KEYCODE_MEDIA_NEXT,
+        )) click(id) { pressMediaKey(key) }
+        findViewById<View>(R.id.eq_customize).setOnClickListener { openCustomize(Tab.EQUALIZER) }
+        eqView.onDraw = ::setEq
+        click(R.id.band_previous) { selectBand(-1) }
+        click(R.id.band_next) { selectBand(+1) }
+        click(R.id.band_down) { nudgeBand(-0.5f) }
+        click(R.id.band_up) { nudgeBand(+0.5f) }
+        click(R.id.band) { typeGain() }
+        click(R.id.eq_presets) { choosePreset() }
+        click(R.id.eq_save) { savePreset() }
+
+        val more = group(R.id.eq_more, "eqMore", R.string.group_eq_more, R.drawable.ic_saved) { getString(R.string.group_eq_more_about) }
+        bandCount(more)
+        note(more, R.string.eq_bands_hint)
+        if (Booster.eqBands != null) {
             button(more, { getString(R.string.manage) }) { Booster.eqBands?.let(::manageCurves) }
             button(more, { getString(R.string.import_file) }) { pickFile(Intent.ACTION_OPEN_DOCUMENT, "*/*", IMPORT) }
             button(more, { getString(R.string.export_file) }) {
@@ -275,30 +294,13 @@ class MainActivity : BoostPage() {
                 Eq.parse(text?.toString().orEmpty(), eqView.bands)?.let(::setEq) ?: toast(R.string.paste_failed)
             }
             note(more, R.string.paste_hint)
-            updates += { showEqualizer() }
         }
-        choice(R.id.eq_bands_slot, R.string.eq_bands, Eq.COUNTS + 0, { Options.bands }, Booster::chooseBands) {
-            if (it > 0) it.toString() else getString(R.string.eq_bands_phone, Effects.bands?.hz?.size ?: 0)
-        }
-        note(R.id.eq_bands_slot, R.string.eq_bands_hint)
-        val group = findViewById<View>(R.id.eq_group)
-        val switch = findViewById<Switch>(R.id.eq_on)
-        switch.isSaveEnabled = false
-        switch.setOnClickListener { set(Booster.sound.copy(eqOn = switch.isChecked)) }
-        updates += {
-            switch.isChecked = Booster.sound.eqOn
-            enable(group, Booster.sound.eqOn)
-            group.alpha = if (Booster.sound.eqOn) 1f else 0.4f
-        }
-
-        bassKnobs(R.id.page_eq)
-        note(R.id.page_eq, R.string.headphone_hint)
     }
 
-    private fun enable(view: View, on: Boolean) {
-        view.isEnabled = on
-        if (view is ViewGroup) for (i in 0 until view.childCount) enable(view.getChildAt(i), on)
-    }
+    private fun openCustomize(tab: Tab) =
+        startActivity(Intent(this, CustomizeActivity::class.java).putExtra(CustomizeActivity.TAB, tab.name))
+
+    private fun savePreset() = askName(R.string.save, R.string.save_hint) { Booster.savedCurves += it to shownEq() }
 
     private fun addCheck() {
         val page = R.id.page_check
@@ -358,10 +360,10 @@ class MainActivity : BoostPage() {
     }
 
     private fun addSettings() {
-        fun card(key: String, title: Int, about: Int) = group(R.id.page_settings, key, title) { getString(about) }
+        fun card(key: String, title: Int, icon: Int, about: Int) = group(R.id.page_settings, key, title, icon) { getString(about) }
         fun db(value: Int) = getString(R.string.db, value.toFloat())
 
-        val boosting = card("boost", R.string.group_boost, R.string.group_boost_about)
+        val boosting = card("boost", R.string.group_boost, R.drawable.ic_boost, R.string.group_boost_about)
         choice(boosting, R.string.max_boost, MAX_BOOSTS, { Booster.maxBoost }, { Booster.changeSettings(maxBoost = it) }, format = ::db)
         choice(boosting, R.string.bass_intensity, BASS_LEVELS, { Booster.bassDb }, { Booster.changeSettings(bassDb = it) }, format = ::db)
         toggle(boosting, R.string.loud_ask, { !Booster.loudAllowed }) { Booster.allowLoud(!it) }
@@ -380,14 +382,14 @@ class MainActivity : BoostPage() {
 
         // Its heading shows both settings, so they can be found and read without opening it.
         fun timer(minutes: Int) = if (minutes > 0) getString(R.string.minutes, minutes) else getString(R.string.off)
-        val saving = group(R.id.page_settings, "timer", R.string.group_timer) {
+        val saving = group(R.id.page_settings, "timer", R.string.group_timer, R.drawable.ic_timer) {
             getString(R.string.group_timer_about, timer(Booster.timerMinutes), getString(if (Booster.memory) R.string.yes_on else R.string.off))
         }
         choice(saving, R.string.timer, TIMERS, { Booster.timerMinutes }, Booster::setTimer, { Booster.on }, ::timer)
         toggle(saving, R.string.memory, { Booster.memory }) { Booster.changeSettings(memory = it) }
         note(saving, R.string.memory_hint)
 
-        val volume = card("volume", R.string.group_volume, R.string.group_volume_about)
+        val volume = card("volume", R.string.group_volume, R.drawable.ic_volume, R.string.group_volume_about)
         toggle(volume, R.string.manner, { Options.manner }) { Options.manner = it }
         note(volume, R.string.manner_hint)
         choice(volume, R.string.boost_step, BOOST_STEPS, { Options.boostStep }, { Options.boostStep = it }) {
@@ -395,34 +397,32 @@ class MainActivity : BoostPage() {
         }
         choice(volume, R.string.volume_step, VOLUME_STEPS, { Options.volumeStep }, { Options.volumeStep = it }) { it.toString() }
         note(volume, R.string.step_hint)
-        button(volume, { getString(R.string.customize_boost) }) { open(CustomizeActivity::class.java) }
+        button(volume, { getString(R.string.customize_boost) }) { openCustomize(Tab.BOOST) }
+        button(volume, { getString(R.string.customize_eq) }) { openCustomize(Tab.EQUALIZER) }
 
-        val tools = card("tools", R.string.group_tools, R.string.group_tools_about)
+        val tools = card("tools", R.string.group_tools, R.drawable.ic_apps, R.string.group_tools_about)
         button(tools, { getString(R.string.together_title) }) { open(TogetherActivity::class.java) }
         button(tools, { getString(R.string.apps_title) }) { open(AppsActivity::class.java) }
         button(tools, { getString(R.string.voice_title) }) { open(VoiceActivity::class.java) }
 
-        val panel = card("panel", R.string.group_panel, R.string.group_panel_about)
+        val panel = card("panel", R.string.group_panel, R.drawable.ic_panel, R.string.group_panel_about)
         toggle(panel, R.string.floating, { Booster.floating && FloatingButton.allowed(this) }, ::setFloating)
         note(panel, R.string.floating_hint)
         button(panel, { getString(R.string.panel_title) }) { open(PanelActivity::class.java) }
 
-        val look = card("look", R.string.group_look, R.string.group_look_about)
+        val look = card("look", R.string.group_look, R.drawable.ic_look, R.string.group_look_about)
         choice(look, R.string.language, Language.ALL.indices.toList(), { Language.ALL.indexOf(Language.chosen(this)) }, {
             if (Language.choose(this, Language.ALL[it])) recreate()
         }) { i -> Language.ALL.getOrNull(i)?.ifEmpty { null }?.let(Language::name) ?: getString(R.string.system_language) }
-        choice(look, R.string.theme, Theme.entries.indices.toList(), { Theme.chosen(this).ordinal }, {
-            Theme.choose(this, Theme.entries[it])
-            recreate()
-        }) { getString(Theme.entries[it].label) }
-        button(look, { getString(R.string.vibe_title) }) { open(VibrationActivity::class.java) }
+        button(look, { setting(R.string.theme, getString(Theme.chosen(this).label)) }) { open(ThemeActivity::class.java) }
         val strengths = resources.getStringArray(R.array.vibration_levels)
         choice(look, R.string.vibration, strengths.indices.toList(), { Booster.vibration }, {
             Booster.changeSettings(vibration = it)
             tick(boost)
         }) { strengths[it] }
+        button(look, { getString(R.string.vibe_title) }) { open(VibrationActivity::class.java) }
 
-        val help = card("help", R.string.group_help, R.string.group_help_about)
+        val help = card("help", R.string.group_help, R.drawable.ic_help, R.string.group_help_about)
         button(help, { getString(R.string.report) }) { report() }
         button(help, { getString(R.string.tips) }) { phoneTips() }
         button(help, { getString(R.string.faq) }) { message(R.string.faq, pairs(resources.getStringArray(R.array.faq).toList())) }
@@ -513,25 +513,6 @@ class MainActivity : BoostPage() {
 
     private fun setEq(eq: List<Float>) = set(Booster.sound.copy(eq = eq))
 
-    /** The current gains, with a flat curve filled in. */
-    private fun shownEq(): List<Float> {
-        val count = Booster.eqBands?.hz?.size ?: 0
-        return Booster.sound.eq.takeIf { it.size == count } ?: List(count) { 0f }
-    }
-
-    private fun showEqualizer() {
-        val bands = Booster.eqBands ?: return
-        if (eqView.bands.hz != bands.hz) eqView.bands = bands
-        val eq = shownEq()
-        if (eqView.gains != eq) eqView.gains = eq
-        val hz = eqView.bands.hz[eqView.selected]
-        findViewById<TextView>(R.id.band).text = getString(
-            R.string.setting,
-            if (hz >= 1000) getString(R.string.khz, short(hz / 1000)) else getString(R.string.hz, short(hz)),
-            getString(R.string.db, eq[eqView.selected]),
-        )
-    }
-
     private fun selectBand(by: Int) {
         eqView.selected = (eqView.selected + by).coerceIn(eqView.gains.indices)
         show()
@@ -556,18 +537,56 @@ class MainActivity : BoostPage() {
         }
     }
 
-    private fun choosePreset(bands: EqBands) {
-        val saved = Booster.savedCurves.mapValues { Eq.adapt(it.value, bands) }.filterValues { it.isNotEmpty() }
-        val builtIn = resources.getStringArray(R.array.eq_presets)
-        val names = saved.keys.toList() + builtIn
-        AlertDialog.Builder(this)
-            .setTitle(R.string.presets)
-            .setItems(names.toTypedArray()) { _, i ->
-                setEq(if (i < saved.size) saved.getValue(names[i]) else Eq.preset(i - saved.size, bands))
+    /** Stays open, so that presets can be tried one after another. */
+    private fun choosePreset() {
+        val sheet = Dialog(this)
+        val list = layoutInflater.inflate(R.layout.presets, null)
+        val rows = list.findViewById<LinearLayout>(R.id.preset_list)
+        val buttons = mutableListOf<Pair<Button, List<Float>>>()
+        for (pair in presets().chunked(2)) {
+            val row = LinearLayout(this).apply { isBaselineAligned = false }
+            rows.addView(row, LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT).apply {
+                topMargin = (8 * resources.displayMetrics.density).toInt()
+            })
+            for ((name, curve) in pair) row.addView((layoutInflater.inflate(R.layout.theme_button, row, false) as Button).apply {
+                text = name
+                buttons += this to curve
+                setOnClickListener { set(Booster.sound.copy(eq = curve, eqOn = true)) }
+            })
+            if (pair.size == 1) row.addView(View(this), LinearLayout.LayoutParams(0, 1, 1f))
+        }
+        val mark = {
+            val now = shownEq()
+            var found = false // Two presets can have the same curve.
+            for ((button, curve) in buttons) {
+                button.isSelected = !found && curve == now
+                found = found || button.isSelected
             }
-            .setNegativeButton(android.R.string.cancel, null)
-            .show()
+        }
+        mark()
+        Booster.listeners += mark
+        list.findViewById<View>(R.id.preset_save).setOnClickListener {
+            sheet.dismiss()
+            savePreset()
+        }
+        list.findViewById<View>(R.id.preset_close).setOnClickListener { sheet.dismiss() }
+        sheet.requestWindowFeature(Window.FEATURE_NO_TITLE)
+        sheet.setContentView(list)
+        sheet.setOnDismissListener { Booster.listeners -= mark }
+        presetSheet = sheet
+        sheet.window?.apply {
+            setBackgroundDrawable(ColorDrawable(Color.TRANSPARENT))
+            setGravity(Gravity.BOTTOM)
+            val screen = resources.displayMetrics
+            setLayout(ViewGroup.LayoutParams.MATCH_PARENT, screen.heightPixels * 3 / 4)
+        }
+        sheet.show()
+        buttons.firstOrNull { it.first.isSelected }?.let { (button, _) ->
+            button.post { list.findViewById<View>(R.id.preset_scroll).scrollTo(0, (button.parent as View).top) }
+        }
     }
+
+    private var presetSheet: Dialog? = null
 
     private fun manageCurves(bands: EqBands) {
         val names = Booster.savedCurves.keys.toList()
@@ -656,7 +675,6 @@ class MainActivity : BoostPage() {
     }
 
     /** Drops the decimals from whole numbers. */
-    private fun short(value: Float) = if (value % 1 == 0f) value.toInt().toString() else value.toString()
 
     companion object {
         private const val ASK_MICROPHONE = 1

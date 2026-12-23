@@ -154,7 +154,6 @@
     <string name="exported">Ajustes exportados</string>
     <string name="imported">Ajustes importados: %1$d</string>
     <string name="sub_bass">Subgraves</string>
-    <string name="help_label">%1$s ⓘ</string>
     <string name="help_for">Acerca de %1$s</string>
     <string name="bass_help">Refuerza las notas graves, como la batería y el bajo. Si el sonido cruje, bájalo.</string>
     <string name="sub_bass_help">Realza solo las notas más profundas. Los altavoces de los móviles no pueden reproducirlas: usa buenos auriculares o un altavoz grande.</string>
@@ -371,7 +370,7 @@
     <string name="customize">Personalizar</string>
     <string name="customize_hint">La copia pequeña muestra cómo quedará. El interruptor siempre queda arriba.</string>
     <string name="customize_reset">Volver al diseño original</string>
-    <string name="section_knob">Rueda del refuerzo</string>
+    <string name="section_knob">Barra de refuerzo</string>
     <string name="section_quick">Botones rápidos</string>
     <string name="section_player">Botones del reproductor</string>
     <string name="section_bass">Graves y virtualizador</string>
@@ -410,8 +409,8 @@
     <string name="group_look_about">Idioma, tema, vibración</string>
     <string name="group_help">Ayuda e información</string>
     <string name="group_help_about">Informar de un problema, consejos, preguntas, licencia</string>
-    <string name="group_eq_more">Ajustes guardados y compartir</string>
-    <string name="group_eq_more_about">Gestionar, importar, exportar, copiar, pegar</string>
+    <string name="group_eq_more">Bandas y compartir</string>
+    <string name="group_eq_more_about">Número de bandas, preajustes guardados, importar, copiar</string>
     <string name="group_sliders_about">Elige y ordena</string>
     <string name="group_looks_about">Color, luz, textura, tamaño, lado</string>
     <string name="group_keys_about">Abrir el panel, cambiar de pista</string>
@@ -431,4 +430,42 @@
     <string name="group_timer_about">Temporizador: %1$s · Recordar: %2$s</string>
     <string name="yes_on">Activado</string>
     <string name="no_sub_bass">Los subgraves están desactivados: este teléfono no tiene el efecto necesario.</string>
+    <string name="volume">Volumen</string>
+    <string name="theme_amoled">Negro AMOLED</string>
+    <string name="theme_phone">Colores del teléfono</string>
+    <string name="theme_midnight">Medianoche</string>
+    <string name="theme_forest">Bosque</string>
+    <string name="theme_plum">Ciruela</string>
+    <string name="theme_sunset">Atardecer</string>
+    <string name="theme_cream">Crema</string>
+    <string name="theme_own">El tuyo</string>
+    <string name="theme_own_about">Elige el fondo y el color</string>
+    <string name="background">Fondo</string>
+    <string name="back_amoled">Negro AMOLED</string>
+    <string name="back_black">Negro con tarjetas grises</string>
+    <string name="back_dark">Gris oscuro</string>
+    <string name="back_midnight">Azul medianoche</string>
+    <string name="back_forest">Verde bosque</string>
+    <string name="back_plum">Ciruela</string>
+    <string name="back_coffee">Café</string>
+    <string name="back_light">Claro</string>
+    <string name="back_cream">Crema</string>
+    <string name="back_phone_dark">Colores del teléfono, oscuro</string>
+    <string name="back_phone_light">Colores del teléfono, claro</string>
+    <string name="accent">Color</string>
+    <string name="accent_shade">Más claro o más oscuro</string>
+    <string name="accent_hint">Si un color se leyera mal sobre el fondo, se usa el tono legible más cercano.</string>
+    <string-array name="eq_dial_styles">
+        <item>Diales</item>
+        <item>Barras</item>
+    </string-array>
+    <string name="save_preset">Guardar como preajuste</string>
+    <string name="preset_custom">Tu curva</string>
+    <string name="eq_part_bands">Barras del ecualizador</string>
+    <string name="eq_part_fine">Ajuste fino de una banda</string>
+    <string name="eq_size">Tamaño de las barras del ecualizador</string>
+    <string name="customize_eq">Personalizar la página del ecualizador</string>
+    <string name="customize_eq_hint">La copia pequeña muestra cómo quedará. Los preajustes y el interruptor siempre quedan arriba.</string>
+    <string name="customize_eq_parts">Partes de la página</string>
+    <string name="customize_eq_parts_about">Muévelas, ocúltalas o recupéralas</string>
 </resources>

@@ -46,6 +46,14 @@ enum class Section(val label: Int, val view: Int) {
     ALARM(R.string.slot_alarm, R.id.section_alarm),
 }
 
+/** A part of the Equalizer page, below its presets and switch. */
+enum class EqPart(val label: Int, val view: Int) {
+    DIALS(R.string.section_bass, R.id.eq_dials),
+    BANDS(R.string.eq_part_bands, R.id.eq_bands),
+    FINE(R.string.eq_part_fine, R.id.eq_fine),
+    PLAYER(R.string.section_player, R.id.eq_player),
+}
+
 /** Simple settings that need nothing done beyond showing them. Main thread only. */
 @SuppressLint("StaticFieldLeak")
 object Options {
@@ -104,6 +112,16 @@ object Options {
         get() = prefs.getString("sections", null)?.split(",")?.mapNotNull { name -> Section.entries.find { it.name == name } }?.distinct()
             ?: DEFAULT_SECTIONS
         set(value) = save { putString("sections", value.joinToString(",") { it.name }) }
+
+    /** Parts of the Equalizer page, in order. */
+    var eqParts: List<EqPart>
+        get() = prefs.getString("eqParts", null)?.split(",")?.mapNotNull { name -> EqPart.entries.find { it.name == name } }?.distinct()
+            ?: EqPart.entries
+        set(value) = save { putString("eqParts", value.joinToString(",") { it.name }) }
+    /** Bass and virtualizer as bars instead of dials. */
+    var eqBars by switch(false)
+    /** Height of the equalizer: small, medium or large. */
+    var eqSize by number(1)
 
     val DEFAULT_SECTIONS = listOf(Section.KNOB, Section.SPECTRUM, Section.QUICK, Section.VOLUME, Section.PLAYER)
 
