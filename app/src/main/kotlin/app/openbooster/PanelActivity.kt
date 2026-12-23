@@ -16,8 +16,6 @@ class PanelActivity : PageActivity() {
     private lateinit var buttonList: LinearLayout
     private var listedButtons: List<PanelButton>? = null
     private val preview by lazy { Panel(this, WindowManager.LayoutParams.TYPE_APPLICATION) }
-    /** Turned on once the user has allowed the accessibility service. */
-    private var waiting: (() -> Unit)? = null
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -68,11 +66,6 @@ class PanelActivity : PageActivity() {
     }
 
     override fun show() {
-        // Android may connect the service a moment after the user returns.
-        if (KeyService.running != null) waiting?.let {
-            waiting = null
-            it()
-        }
         if (Options.slots != listed) {
             listed = Options.slots
             order(list, Slot.entries, Options.slots, { getString(it.label) }, { it.icon }) { Options.slots = it }
@@ -96,7 +89,7 @@ class PanelActivity : PageActivity() {
             .setTitle(R.string.volume_keys)
             .setMessage(R.string.keys_explanation)
             .setPositiveButton(R.string.go_on) { _, _ ->
-                waiting = change
+                change() // Saved now: the user may not come back here. It works once the service is on.
                 openSetting(Settings.ACTION_ACCESSIBILITY_SETTINGS)
             }
             .setNegativeButton(R.string.not_now, null)
