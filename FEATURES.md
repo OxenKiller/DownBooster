@@ -17,7 +17,7 @@ Status: **DONE** works, with a test or real-phone check as proof. **PARTLY** som
 | V5 | Maximum boost 5 to 30 dB, default 12 | DONE | Emulator, measured: 5, 10, 12, 15, 20, 25 and 30 dB each give exactly that |
 | V6 | Warning above 12 dB | DONE | Phone; emulator: asked once, remembered after off/on and restart, can be switched back on |
 | V7 | Loudness check, before and after | DONE | Phone: +9 dB set, +8.6 to +9.0 dB by microphone |
-| V8 | Boost on wired headphones and Bluetooth | PARTLY | Code exists; never tested on a real device |
+| V8 | Boost on wired headphones and Bluetooth | PARTLY | Phone: used with Bluetooth headphones; not measured, and wired headphones not tried |
 | V9 | Hold and slide on the floating button | DONE | Emulator: half-dB steps both ways, stops at +12 dB |
 | V10 | Move, remove and add sections on the Boost page | DONE | Emulator, Android 9 and 17: moved, removed and added parts, shown live in the preview; kept after restart |
 | V11 | Move and hide the tabs | DONE | Emulator, Android 9: moved, hidden, kept after restart; Boost and Settings cannot be hidden |
@@ -29,7 +29,7 @@ Status: **DONE** works, with a test or real-phone check as proof. **PARTLY** som
 | E1 | On/off switch | DONE | Phone |
 | E2 | Uses the phone's real bands and range | DONE | Phone; per-note measurement on emulator |
 | E3 | Bass boost knob | DONE | Emulator 9 and 17: dial or bar on the Equalizer page; steady to about 0.1 dB |
-| E4 | Virtualizer knob | PARTLY | Emulator 9 and 17, measured: sound from one side spreads to the other; not yet listened to on headphones |
+| E4 | Virtualizer knob | PARTLY | Emulator 9 and 17, measured: sound from one side spreads to the other; on Bluetooth headphones no difference was heard, while another equalizer had it on already |
 | E5 | Sub-bass control | DONE | Emulator 9 and 17, measured: about +13 dB at 31 Hz, also with the Automatic method |
 | E6 | Adjustable bass intensity | DONE | Emulator, measured at 31 Hz: 6, 12, 18 and 24 dB give +5.9, +11.8, +17.7 and +23.6 |
 | E7 | Short help notes | DONE | Emulator |
@@ -65,7 +65,7 @@ Status: **DONE** works, with a test or real-phone check as proof. **PARTLY** som
 | S2 | Booster memory, off by default | DONE | Phone: off starts at 0 dB, on starts at the last boost |
 | S3 | Themes: light, dark, system, black with red | DONE | Emulator 9 and 17: 11 ready-made themes in a drop-down, and any hex color for each part; colors that would hide something are refused |
 | S4 | English and Spanish | DONE | Emulator |
-| S5 | Spectrum bars, off by default, explained first | DONE | Emulator 9 and 17: switched on, removed and moved in Customize this page |
+| S5 | Spectrum bars, off by default, explained first | DONE | Emulator 9 and 17: switched on, removed and moved in Customize this page; smooth at the full frame rate |
 | S6 | FAQ, license, permission list, phone tips | DONE | Phone |
 | S7 | Source code link and issue reports on GitHub | DONE | Emulator: Source code and Report issue open GitHub; address is OxenKiller/DownBooster |
 | S8 | Sleep timer | DONE | Emulator 9 and 17: set from its card, whose heading shows the time left |
@@ -75,10 +75,10 @@ Status: **DONE** works, with a test or real-phone check as proof. **PARTLY** som
 
 | ID | Feature | Status | Proof |
 |---|---|---|---|
-| R1 | AGPL-3.0-or-later, original code and art | DONE | LICENSE and file headers; one optional-use library, the Shizuku client (MIT) |
+| R1 | AGPL-3.0-or-later, original code and art | DONE | LICENSE and file headers; outside code is listed in THIRD_PARTY.md |
 | R2 | No INTERNET permission | DONE | Checked in the final APK |
-| R3 | No ads, trackers, accounts or paywalls | DONE | No such libraries; the only one is the Shizuku client |
-| R4 | Stays on in the background, releases effects on stop | DONE | Phone |
+| R3 | No ads, trackers, accounts or paywalls | DONE | `tools/privacy.sh` finds none in the finished app; libraries are checked by checksum |
+| R4 | Stays on in the background, releases effects on stop | DONE | Phone. Emulator 9 and 17, measured: a boost left by a killed app is removed when the app opens |
 | R5 | Failures are always shown | DONE | Emulator, provoked: effects missing, effect taken by another app, blocked after being killed, no overlay permission; each is shown |
 | R6 | TalkBack | PARTLY | No unlabelled controls found; not used with TalkBack itself |
 | R7 | Large text | DONE | Emulator at 200% |

@@ -1,50 +1,103 @@
 # DownBooster
 
-Make your phone louder without being spied on. A free, open-source volume booster, equalizer and
-sound panel for Android. No ads, trackers, accounts or internet permission.
+Control the sound of your phone without feeling like someone is listening.
 
-**Start low:** high boost can damage speakers or hearing.
+A free, open-source volume booster, equalizer and sound panel for Android. No ads, no trackers, no
+accounts, no paywalls, and no internet permission.
+
+**[Download the latest version](https://github.com/OxenKiller/DownBooster/releases/latest)** · Android 9 or later · English and Spanish
+
+<p>
+  <img src="docs/screenshots/boost.png" width="24%" alt="Boost page with a large dial, media volume and quick buttons">
+  <img src="docs/screenshots/equalizer.png" width="24%" alt="Equalizer page with bass, sub-bass and virtualizer dials and ten bands">
+  <img src="docs/screenshots/panel.png" width="24%" alt="Sound panel open above the home screen">
+  <img src="docs/screenshots/settings.png" width="24%" alt="Settings, grouped into cards">
+</p>
+
+> **Start low.** High boost can damage your hearing and small speakers.
+
+## Contents
+
+[Features](#features) · [Install](#install) · [Check your download](#check-your-download) ·
+[First steps](#first-steps) · [Privacy](#privacy) · [Boost every app](#boost-every-app) ·
+[Problems and limits](#problems-and-limits) · [Build](#build) · [Contribute](#contribute) · [License](#license)
 
 ## Features
 
 **Louder**
-- Boost other apps by up to +30 dB. It starts at 0 dB and warns before the first time above +12 dB
+- Boost by up to +30 dB. It starts at 0 dB and asks before the first time above +12 dB
 - Boost only the apps you choose, and give each app a volume of its own
-- Loudness check that measures the speaker with and without the boost
+- A test that measures your speaker with and without the boost, so you can see whether it works
 
 **Equalizer**
 - 5, 10, 15 or 31 bands, or your phone's own
-- 24 presets; save, rename, import and export yours, or paste a GraphicEQ curve such as those from AutoEq
+- 24 presets. Save, rename, import and export yours, or paste a GraphicEQ curve such as those from AutoEq
 - Bass boost, sub-bass and virtualizer
 - Separate settings for the speaker, wired headphones and Bluetooth
 
-**Controls**
-- Floating button: tap for the panel, drag to move it, or hold and slide to change the boost
-- Panel with sliders for boost, volumes and single apps. Move, add or remove its sliders and buttons
-- Volume keys can open the panel; hold them to skip tracks (both off by default)
+**Controls above other apps**
+- Floating button: tap for the panel, drag to move it, hold and slide to change the boost. Drop it
+  on one circle to hide it for now, or on the other to turn it off
+- Sound panel with sliders for the boost, volumes and single apps
+- Volume keys can open the panel, skip tracks when held, or change only the app you are using
 - Notification, home screen widget and Quick Settings tile
-- Volume keys can change just the app you are using
-- Tabs and Boost page sections that you can move, add or remove
+
+**Make it yours**
+- 11 ready-made themes, and any hex color for every part, the panel and the widget included
+- Move, add or remove tabs, parts of the Boost and Equalizer pages, sliders and buttons, with a live preview
 
 **Extras**
-- Sleep timer, volume step size, and media that goes quiet with the phone
-- Vibration pattern maker
-- Voice changer for recordings made in the app
+- Sleep timer, remembered boost, volume step size, and media that goes quiet with the phone
+- Vibration pattern maker, and a voice changer for recordings made in the app
 - Let chosen apps play at the same time
-- Black with red, light, dark and system themes; English and Spanish
-- Optional spectrum bars and booster memory
+- Optional bars that follow the music
 
 [FEATURES.md](FEATURES.md) lists every feature with its status and how it was tested.
 
 ## Install
 
-Needs Android 9 or later. There is no download yet, so [build it](#build) yourself.
+1. Download the `.apk` file from the [latest release](https://github.com/OxenKiller/DownBooster/releases/latest).
+2. Optional but wise: [check your download](#check-your-download).
+3. Open it on your phone. Android asks once to allow installing apps from your browser or file manager.
+
+To update, install the newer file over the old one. Your settings are kept.
+
+## Check your download
+
+**1. The file is complete and unchanged.** Every release has a `SHA256SUMS` file. Put it in the same
+folder as the app and run:
+
+    sha256sum -c SHA256SUMS                          # Linux
+    shasum -a 256 -c SHA256SUMS                      # macOS
+    Get-FileHash DownBooster-*.apk -Algorithm SHA256 # Windows PowerShell; compare it yourself
+
+**2. It was signed by this project.** This also catches a changed file with a changed checksum. Use
+`apksigner` from the Android SDK build tools:
+
+    apksigner verify --print-certs DownBooster-*.apk
+
+The SHA-256 fingerprint of the certificate must be exactly:
+
+    afcb0ddd2d5cf0d191d74621af8f915ef5473a70b6a4feddc69992ab2c408d96
+
+(The certificate says "Open Booster", the app's first name.) Once the app is installed, Android itself
+refuses updates that are signed by anyone else.
+
+**3. It is private.** From a copy of this repository, look for internet access, known trackers and backups:
+
+    tools/privacy.sh DownBooster-*.apk
+
+## First steps
+
+1. Play something, open DownBooster and turn on the switch at the top.
+2. Turn the dial slowly. 150% is +6 dB, and +10 dB sounds about twice as loud.
+3. No difference? Open **Settings > Boost** and choose the **Advanced** method.
+4. For the floating button, open **Settings > Floating controls**.
 
 ## Privacy
 
-Without the internet permission, the app cannot send anything anywhere itself. Voice recordings
-stay in the app until you share or delete them. Optional permissions are asked for only when you
-turn on the feature that needs them.
+Without the internet permission, Android does not let the app send anything anywhere itself. Optional
+permissions are asked for only when you turn on the feature that needs them.
 
 | Permission | Why |
 | --- | --- |
@@ -60,56 +113,67 @@ turn on the feature that needs them.
 | `moe.shizuku.manager.permission.API_V23` | Talk to Shizuku if you use it (optional) |
 | Accessibility service | Receives the volume keys only. It cannot read the screen (optional) |
 
-Problem reports are never sent by the app. It shows you the report and copies it, then opens an
-empty GitHub form in your browser. Nothing is in the link, so you decide whether to paste it.
+- **Recordings** stay in the app until you share or delete them. The microphone is on only while you
+  record, run the loudness test or watch the spectrum bars, and stops when you leave the page.
+- **Backups:** settings and recordings are left out of cloud backups and of copies to a new phone.
+- **Problem reports** are never sent by the app. It shows and copies the report, then opens an empty
+  GitHub form in your browser. Nothing is in the link, so you decide whether to paste it.
 
-Settings and recordings are left out of cloud backups and of copies to a new phone. To check a
-finished app file for internet access, known trackers and backups, run `tools/privacy.sh app-release.apk`.
-
-## Reaching every app
+## Boost every app
 
 Boosting single apps works straight away for music players that announce their sound to Android.
 To find the others, allow it once from a computer:
 
     adb shell pm grant app.openbooster android.permission.DUMP
 
-If you already use [Shizuku](https://shizuku.rikka.app), a button in the app does the same.
-Neither is needed for anything else, except that playing apps at the same time needs one
-of them. The app shows the exact command.
+If you already use [Shizuku](https://shizuku.rikka.app), a button in the app does the same. Neither is
+needed for anything else, except that playing apps at the same time needs one of them.
 
-## Good to know
+## Problems and limits
 
-- Android silently suspends most global effects while a music player uses effects of its own.
-  If the boost or equalizer makes no difference, choose `DynamicsProcessing` in Settings.
-- Some phones accept an effect but ignore it, which no app can detect. Some audio paths bypass
-  effects, and phone calls are not boosted.
-- The virtualizer often works only with headphones. The app says so when Android isn't using it.
+- **No difference, or odd sound?** Another equalizer may be running on the same sound. Many music
+  apps, Spotify for example, open Android's own equalizer from their settings. Turn it off there, and
+  don't run two booster apps at once.
+- Android can silence the standard boost method while a music app uses effects of its own. The
+  **Advanced (DynamicsProcessing)** method avoids that on most phones.
+- Some phones accept an effect but ignore it. Some sound skips effects, and phone calls are not boosted.
+- The virtualizer is subtle, and meant for headphones.
+- If Android stops the app while it boosts single apps, the playing app keeps that boost until you open
+  DownBooster again. Older Android versions can also block the normal boost until the phone restarts;
+  the app tells you.
 - Changing your voice live in calls or other apps is not possible without root.
-- Loud settings can distort, and can damage hearing and small speakers.
-- If the app is force-stopped while boosting single apps, the app that was playing keeps that boost until its
-  sound restarts. DownBooster repairs what it can and tells you if the phone needs a restart.
-- Don't run two booster or equalizer apps at once: they compete for the same effects.
 
-So far it has been tested on a Pixel 10a and on emulators with Android 9, 13 and 17.
-Reports from other phones are welcome: [open an issue](https://github.com/OxenKiller/DownBooster/issues).
+Tested on a Pixel 10a and on emulators with Android 9, 13 and 17, not yet on phones of other makers.
+[Reports from other phones](https://github.com/OxenKiller/DownBooster/issues) are very welcome.
 
 ## Build
 
-Open the folder in Android Studio, or run:
+You need the Android SDK. Open the folder in Android Studio, or run:
 
     ./gradlew assembleDebug
 
-Release builds are signed if a `keystore.properties` file (not committed) defines
-`storeFile`, `storePassword`, `keyAlias` and `keyPassword`.
+Release builds are signed if a `keystore.properties` file defines `storeFile`, `storePassword`,
+`keyAlias` and `keyPassword`. Never commit that file or the key.
 
-## Add a language
+Gradle checks every library against `gradle/verification-metadata.xml` and stops if one was changed.
+After updating a library on purpose, look at what changed and refresh the checksums:
 
-Translate `res/values/strings.xml` into `res/values-xx/strings.xml`, then add `xx` to `Language.ALL`
-in `Look.kt` and to `res/xml/locales.xml`.
+    ./gradlew --write-verification-metadata sha256 assembleRelease lintRelease
+
+## Contribute
+
+- **Report a problem:** in the app, open **Settings > Help and about > Report a problem**, or
+  [open an issue](https://github.com/OxenKiller/DownBooster/issues). Issues are public, so leave out anything private.
+- **Add a language:** translate `res/values/strings.xml` into `res/values-xx/strings.xml`, then add
+  `xx` to `Language.ALL` in `Look.kt` and to `res/xml/locales.xml`.
+- **Change code:** the rules are no internet permission, no trackers, no ads, and no code or artwork
+  taken from other booster apps. Run `tools/privacy.sh` on the finished app.
 
 ## License
 
-AGPL-3.0-or-later. See [LICENSE](LICENSE).
+Copyright (C) 2026 the DownBooster authors. AGPL-3.0-or-later; see [LICENSE](LICENSE). You may use, change and share it, and shared
+versions must stay open under the same license. It comes without any warranty.
 
-The only outside library is the [Shizuku API](https://github.com/RikkaApps/Shizuku-API) client (MIT).
-This is an independent project that shares no code or artwork with any other booster app.
+Outside code in the app: the optional-use Shizuku client (MIT), and the Kotlin and AndroidX annotation
+libraries (Apache-2.0); see [THIRD_PARTY.md](THIRD_PARTY.md). This is an independent project, not
+affiliated with any other booster app, Spotify or Google.
