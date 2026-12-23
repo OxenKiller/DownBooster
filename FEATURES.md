@@ -85,18 +85,18 @@ Status: **DONE** works, with a test or real-phone check as proof. **PARTLY** som
 
 | ID | Feature | Status | Proof |
 |---|---|---|---|
-| N1 | Volume step size | PARTLY | Built; not tested yet |
-| N2 | Media manner mode | PARTLY | Built; not tested yet |
-| N3 | Vibration pattern maker | MISSING | |
+| N1 | Volume step size | DONE | Emulator: 3-step volume by button and volume key; boost step setting saved and used |
+| N2 | Media manner mode | DONE | Emulator: mutes on silent and vibrate, comes back, respects a manual change |
+| N3 | Vibration pattern maker | PARTLY | Built; not tested yet |
 
 ## 8. New B: overlay and accessibility
 
 | ID | Feature | Status | Proof |
 |---|---|---|---|
-| N4 | Custom volume panel on the volume keys | PARTLY | Emulator: opens, steps and closes; holding, camera rule still being checked |
-| N5 | Choose and reorder sliders | PARTLY | Built; not tested yet |
-| N6 | Panel looks | PARTLY | Built; not tested yet |
-| N7 | Volume key shortcuts for media | PARTLY | Built; being tested |
+| N4 | Custom volume panel on the volume keys | DONE | Emulator, real key events: opens, steps, holding repeats, closes itself; camera and a stopped service fall back to Android's panel |
+| N5 | Choose and reorder sliders | DONE | Emulator: added, removed and reordered |
+| N6 | Panel looks | DONE | Emulator: color, light, texture, size and side |
+| N7 | Volume key shortcuts for media | DONE | Emulator: next, previous and play/pause received by a player; volume untouched |
 
 ## 9. New C: advanced, Shizuku optional
 
@@ -112,5 +112,5 @@ No feature may depend on Shizuku alone: each needs another way to work, and the 
 
 | ID | Feature | Status | Proof |
 |---|---|---|---|
-| N11 | Voice changer for recordings made in the app | MISSING | |
+| N11 | Voice changer for recordings made in the app | PARTLY | Built; not tested yet |
 | N12 | Live voice change in other apps | BLOCKED | Android gives a normal app no way to replace another app's microphone sound; needs root or system access |
