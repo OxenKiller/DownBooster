@@ -4,6 +4,7 @@ package app.openbooster
 import android.annotation.SuppressLint
 import android.content.Context
 import android.graphics.Canvas
+import android.graphics.Color
 import android.graphics.Paint
 import android.util.TypedValue
 import android.view.View
@@ -41,16 +42,27 @@ class DropTarget(context: Context, val kind: Kind, private val size: Int, privat
         val x = width / 2f
         val y = middleY.toFloat()
         val r = size / 2f * (if (lit) GROWN else 1f) - density
+        // Clear grey glass: what is behind stays visible, also with the finger on it.
         paint.style = Paint.Style.FILL
-        paint.color = clear(if (lit) accent else back, if (lit) 0xE6 else 0xA6)
+        paint.color = if (lit) clear(accent, 0x66) else clear(GREY, 0x59)
         canvas.drawCircle(x, y, r, paint)
         paint.style = Paint.Style.STROKE
         paint.strokeWidth = 2 * density
-        paint.color = clear(accent, 0xCC)
+        paint.color = if (lit) clear(accent, 0xFF) else clear(Color.WHITE, 0x80)
         canvas.drawCircle(x, y, r, paint)
 
-        paint.color = if (lit) Colors.strongest(accent) else text
-        paint.strokeWidth = size * 0.05f
+        // White with a dark edge, to see the sign on any wallpaper or icon.
+        val line = size * 0.05f
+        paint.strokeWidth = line + 2 * density
+        paint.color = clear(Color.BLACK, 0x99)
+        drawSign(canvas, x, y)
+        paint.strokeWidth = line
+        paint.color = Color.WHITE
+        drawSign(canvas, x, y)
+        drawName(canvas, x)
+    }
+
+    private fun drawSign(canvas: Canvas, x: Float, y: Float) {
         val part = size * 0.14f
         when (kind) {
             Kind.HIDE -> {
@@ -63,6 +75,9 @@ class DropTarget(context: Context, val kind: Kind, private val size: Int, privat
                 canvas.drawLine(x, y - round * 1.25f, x, y - round * 0.2f, paint)
             }
         }
+    }
+
+    private fun drawName(canvas: Canvas, x: Float) {
         val edge = letters.textSize * 0.55f
         letters.textScaleX = minOf(1f, (width - 2 * edge) / (letters.measureText(name) / letters.textScaleX).coerceAtLeast(1f))
         val line = letters.textSize * 1.25f
@@ -78,5 +93,6 @@ class DropTarget(context: Context, val kind: Kind, private val size: Int, privat
 
     private companion object {
         const val GROWN = 1.25f
+        const val GREY = 0x808080
     }
 }
