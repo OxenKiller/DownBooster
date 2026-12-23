@@ -380,4 +380,22 @@
     <string name="section_bass">Graves y virtualizador</string>
     <string name="section_presets">Ajustes del ecualizador</string>
     <string name="panel_buttons">Botones del panel</string>
+    <string name="together_title">Sonar a la vez</string>
+    <string name="together_hint">Normalmente una app se detiene cuando otra empieza. Las apps elegidas aquí ya no interrumpen a las demás, así que ambas siguen sonando.</string>
+    <string name="together_all">Elegir todas las apps</string>
+    <string name="together_all_sure">Esto elige las %1$d apps. Algunas pueden negarse a sonar. Puedes deshacerlo.</string>
+    <string name="together_apply">Aplicar</string>
+    <string name="together_off">Desactivar y restaurar todo</string>
+    <string name="together_needs">Una app normal no puede cambiar esto. Hace falta conectar una vez un ordenador por USB o, si lo prefieres, la app gratuita Shizuku. Aplicar muestra el comando.</string>
+    <string name="together_shizuku">Shizuku está activo, así que Aplicar funciona directamente.</string>
+    <string name="together_warning">Algunas apps se niegan a sonar así o pierden sus botones multimedia. Si pasa, quita la app y aplica de nuevo. Desactívalo antes de quitar Open Booster, porque el ajuste se queda en Android.</string>
+    <string name="together_active">suena a la vez</string>
+    <string name="together_waiting">sin aplicar</string>
+    <string name="together_undo_waiting">se restaurará</string>
+    <string name="together_done">Hecho</string>
+    <string name="together_failed">No funcionó con todas las apps. Revisa la lista e inténtalo de nuevo.</string>
+    <string name="together_computer">Conecta el teléfono a un ordenador con depuración USB y ejecuta esto allí. Luego vuelve y toca Hecho, para poder deshacerlo más tarde.</string>
+    <string name="together_did_it">Hecho</string>
+    <string name="use_shizuku">Usar Shizuku</string>
+    <string name="why_shizuku">Opcional. Solo si usas la app Shizuku: permite a Open Booster pedirle los cambios que elijas.</string>
 </resources>

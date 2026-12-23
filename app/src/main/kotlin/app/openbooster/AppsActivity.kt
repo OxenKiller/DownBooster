@@ -39,6 +39,9 @@ class AppsActivity : PageActivity() {
             )
         }
         button(page, { getString(R.string.access) }) { access() }
+        button(page, { getString(R.string.use_shizuku) }, { Helper.available && !AppSessions.seesAll(this) }) { useShizuku() }
+        val shizuku = findViewById<ViewGroup>(page).run { getChildAt(childCount - 1) }
+        updates += { shizuku.visibility = if (shizuku.isEnabled) View.VISIBLE else View.GONE }
         toggle(page, R.string.boost_others, { Booster.boostOthers }) { Booster.changeApps(boostOthers = it) }
         note(page, R.string.boost_others_hint)
         list = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
@@ -126,5 +129,12 @@ class AppsActivity : PageActivity() {
             }
             .setNegativeButton(R.string.not_now, null)
             .show()
+    }
+
+    /** With Shizuku no computer is needed. */
+    private fun useShizuku() = Helper.use(this, { it.seeApps(packageName) }) { worked ->
+        toast(if (worked == true) R.string.together_done else R.string.together_failed)
+        Booster.findApps()
+        show()
     }
 }

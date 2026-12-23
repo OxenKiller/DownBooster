@@ -383,4 +383,22 @@
     <string name="section_bass">Bass and virtualizer</string>
     <string name="section_presets">Equalizer presets</string>
     <string name="panel_buttons">Panel buttons</string>
+    <string name="together_title">Play at the same time</string>
+    <string name="together_hint">Normally one app pauses when another starts. Apps chosen here no longer interrupt the others, so both keep playing.</string>
+    <string name="together_all">Choose all apps</string>
+    <string name="together_all_sure">This chooses all %1$d apps. Some may refuse to play. You can undo it.</string>
+    <string name="together_apply">Apply</string>
+    <string name="together_off">Turn off and restore everything</string>
+    <string name="together_needs">A normal app isn\'t allowed to change this. It takes a computer connected once by USB, or the free Shizuku app if you prefer. Apply shows the command.</string>
+    <string name="together_shizuku">Shizuku is running, so Apply works directly.</string>
+    <string name="together_warning">Some apps refuse to play this way, or lose their media buttons. If that happens, remove the app and apply again. Turn this off before removing Open Booster, because the setting stays in Android.</string>
+    <string name="together_active">plays along</string>
+    <string name="together_waiting">not applied yet</string>
+    <string name="together_undo_waiting">will be restored</string>
+    <string name="together_done">Done</string>
+    <string name="together_failed">That didn\'t work for every app. Check the list and try again.</string>
+    <string name="together_computer">Connect the phone to a computer with USB debugging and run this there. Then come back and tap Done, so it can be undone later.</string>
+    <string name="together_did_it">Done</string>
+    <string name="use_shizuku">Use Shizuku</string>
+    <string name="why_shizuku">Optional. Only if you use the Shizuku app: lets Open Booster ask it for the changes you choose.</string>
 </resources>

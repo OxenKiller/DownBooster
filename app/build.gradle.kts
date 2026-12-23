@@ -46,7 +46,13 @@ android {
         includeInBundle = false
     }
 
+    buildFeatures { aidl = true }
+
     lint { warningsAsErrors = false; abortOnError = true }
 }
 
-// Deliberately no dependencies: only the Android framework.
+// Only the Android framework, plus the MIT-licensed Shizuku client for users who have Shizuku.
+dependencies {
+    implementation("dev.rikka.shizuku:api:13.1.5")
+    implementation("dev.rikka.shizuku:provider:13.1.5")
+}

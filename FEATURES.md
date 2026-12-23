@@ -108,7 +108,7 @@ No feature may depend on Shizuku alone: each needs another way to work, and the 
 |---|---|---|---|
 | N8 | Separate volume for each app, add and delete | DONE | Emulator, measured: 50% lowers only that app by 12 dB; add and remove work |
 | N9 | Dual slider for the app's own volume | DONE | Emulator: appears below 100%, follows the app volume, goes away at 100% |
-| N10 | Chosen apps play at the same time, originals restored | MISSING | Needs a one-time computer command, or Shizuku as an option; a normal app can't change this alone |
+| N10 | Chosen apps play at the same time, originals restored | DONE | Emulator, measured: second app normally silences the first; with the setting both play; undo restores it. By computer command and by Shizuku |
 
 ## 10. New D: limited
 
