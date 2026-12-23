@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Open Booster</string>
+    <string name="boost">Boost</string>
+    <string name="equalizer">Equalizer</string>
+    <string name="settings">Settings</string>
+    <string name="speaker">speaker</string>
+    <string name="wired">wired headphones</string>
+    <string name="bluetooth">Bluetooth</string>
+    <string name="on_for">On for %1$s</string>
+    <string name="off_for">Off for %1$s</string>
+    <string name="off">Off</string>
+    <string name="hear_original">Hear original</string>
+    <string name="hear_boosted">Hear boosted</string>
+    <string name="db">%1$+.1f dB</string>
+    <string name="percent">%1$d%%</string>
+    <string name="hz">%1$s Hz</string>
+    <string name="khz">%1$s kHz</string>
+    <string name="media_volume">Media volume</string>
+    <string name="previous">Previous track</string>
+    <string name="play">Play or pause</string>
+    <string name="next">Next track</string>
+    <string name="less">Less %1$s</string>
+    <string name="more">More %1$s</string>
+    <string name="band_previous">Lower band</string>
+    <string name="band_next">Higher band</string>
+    <string name="band_down">Turn band down</string>
+    <string name="band_up">Turn band up</string>
+    <string name="presets">Presets</string>
+    <string name="save">Save</string>
+    <string name="name">Name</string>
+    <string name="save_hint">Saving under an existing name replaces it.</string>
+    <string name="copy">Copy curve</string>
+    <string name="paste">Paste curve</string>
+    <string name="copied">Curve copied</string>
+    <string name="paste_failed">The clipboard has no GraphicEQ curve.</string>
+    <string name="paste_hint">Drag across the bars to draw a curve, or paste a GraphicEQ curve, such as the headphone corrections from the AutoEq project.</string>
+    <string name="bass">Bass boost</string>
+    <string name="surround">Virtualizer</string>
+    <string name="max_boost">Maximum boost</string>
+    <string name="timer">Sleep timer</string>
+    <string name="minutes">%1$d min</string>
+    <string name="outputs_hint">The speaker, wired headphones and Bluetooth each remember their own sound settings.</string>
+    <string name="setting">%1$s: %2$s</string>
+    <string name="boost_off">Boost off</string>
+    <string name="boost_level">Boost %1$+.1f dB</string>
+    <string name="output_timer">%1$s, off in %2$d min</string>
+    <string name="quieter">Quieter</string>
+    <string name="louder">Louder</string>
+    <string name="turn_off">Turn off</string>
+    <string name="channel">Boost controls</string>
+    <string name="widget_description">Change the boost from your home screen</string>
+    <string-array name="eq_presets">
+        <item>Flat</item>
+        <item>Bass</item>
+        <item>Deep</item>
+        <item>Treble</item>
+        <item>Vocals</item>
+        <item>Rock</item>
+        <item>Pop</item>
+        <item>Hip Hop</item>
+        <item>R&amp;B</item>
+        <item>Jazz</item>
+        <item>Blues</item>
+        <item>Classical</item>
+        <item>Piano</item>
+        <item>Acoustic</item>
+        <item>Folk</item>
+        <item>Country</item>
+        <item>Latin</item>
+        <item>Dance</item>
+        <item>Electronic</item>
+        <item>Heavy Metal</item>
+        <item>Lounge</item>
+        <item>Small Room</item>
+        <item>Large Room</item>
+        <item>Hall</item>
+    </string-array>
+    <string name="headphone_hint">Many phones apply the virtualizer only to headphones, and Android can silence it while a music app uses its own equalizer. Neither is reported to this app.</string>
+    <string name="eq_missing">This phone doesn\'t offer an equalizer that Open Booster can use.</string>
+    <string name="effect_failed">%1$s isn\'t working: this phone refused it.</string>
+    <string name="effect_taken">%1$s isn\'t working: another audio app has taken control. Close that app, then turn Open Booster off and on.</string>
+    <string name="engine">Boost method</string>
+    <string name="automatic">Automatic</string>
+    <string name="loudness_enhancer">LoudnessEnhancer</string>
+    <string name="dynamics_processing">DynamicsProcessing</string>
+    <string name="engine_hint">If the boost or equalizer makes no difference, choose DynamicsProcessing. Android can silence the other method while a music app uses its own equalizer. Changing this sets the boost back to 0 dB.</string>
+    <string name="engine_now">In use: %1$s.</string>
+    <string name="audible_title">Can you hear the boost?</string>
+    <string name="audible_message">Android sometimes ignores the boost without telling this app. If it sounds no louder, Open Booster can use another method.</string>
+    <string name="audible_yes">Yes</string>
+    <string name="audible_no">No, switch method</string>
+    <string name="check">Check</string>
+    <string name="check_hint">Measures how loud your speaker really is, with and without the booster. It pauses your music and plays a steady hum for about 15 seconds at your current media volume. Keep the phone still in a quiet room, and don\'t cover the speaker or microphone.</string>
+    <string name="check_start">Start loudness check</string>
+    <string name="check_stop">Stop</string>
+    <string name="check_now">Live level</string>
+    <string name="check_original">Original</string>
+    <string name="check_boosted">Boosted</string>
+    <string name="check_idle">Turn on the boost, then start the check.</string>
+    <string name="check_comparing">Comparing. The hum will switch between original and boosted for about 15 seconds.</string>
+    <string name="check_result">Measured %1$s, boost set to %2$s.</string>
+    <string name="check_works">The boost is working.</string>
+    <string name="check_partly">Louder, but less than set. The speaker may be at its limit, or the room is noisy. Try a lower media volume.</string>
+    <string name="check_switch">The boost isn\'t reaching the speaker. In Settings, change the boost method to DynamicsProcessing, then check again.</string>
+    <string name="check_nothing">No clear difference. The speaker may be at its limit. Lower the media volume and check again.</string>
+    <string name="check_silent">The microphone hears nothing. Check that microphone access is on in your phone\'s quick settings.</string>
+    <string name="check_failed">The microphone or speaker isn\'t available. Another app or a call may be using it.</string>
+    <string name="check_no_permission">The loudness check needs the microphone.</string>
+    <string name="check_needs_boost">Turn the boost up to at least +3 dB first.</string>
+    <string name="check_needs_speaker">This works only with the phone\'s speaker.</string>
+    <string name="check_needs_volume">Turn the media volume up a little first.</string>
+    <string name="check_noisy">The room is louder than the phone, so this can\'t be measured. Turn the media volume up or find a quieter place, then check again.</string>
+    <string name="check_privacy">Only loudness is measured. No sound is recorded or saved, and this app has no internet access. Levels are relative, not a calibrated sound meter.</string>
+    <!-- "owner/name" of the project on GitHub. Reports can only be copied while this is empty. -->
+    <string name="github_project" translatable="false"></string>
+    <string name="thanks">Okay, thank you!</string>
+    <string name="method_switched">Switched to another method</string>
+    <string name="method_switched_message">The boost is back at 0 dB. Now raise it to %1$s and listen again.</string>
+    <string name="set_boost">Set %1$s</string>
+    <string name="do_it_myself">I\'ll do it</string>
+    <string name="sorry">Sorry, this phone needs a fix</string>
+    <string name="sorry_message">Neither method worked. A report with your phone model helps us fix it.</string>
+    <string name="not_now">Not now</string>
+    <string name="report">Report issue</string>
+    <string name="report_public">GitHub reports are public and need a GitHub account. Nothing is sent until you submit it there. This will be filled in:</string>
+    <string name="report_copy_only">Nothing is sent. You can copy this report and share it yourself:</string>
+    <string name="copy_report">Copy</string>
+    <string name="open_github">Open GitHub</string>
+    <string name="report_copied">Report copied</string>
+    <string name="open">Open app</string>
+    <string name="open_for_more">Open the app to go above +12 dB.</string>
+    <string name="floating">Floating button</string>
+    <string name="floating_hint">Shows the boost above other apps while the booster is on. Drag it to move it, or tap it for controls.</string>
+    <string name="floating_permission">Allow Open Booster to display over other apps, then come back.</string>
+    <string name="limit_note">Most music is already near the maximum, so boosting past +12 dB mainly helps quiet audio.</string>
+    <string name="loud_title">Go above +12 dB?</string>
+    <string name="loud_warning">Boosting this much can distort the sound, and can damage your speakers and your hearing. Raise it slowly.</string>
+    <string name="loud_accept">Allow</string>
+    <string name="loud_decline">Stay at +12 dB</string>
+
+    <string name="mute">Mute</string>
+    <string name="max">Max</string>
+    <string name="eq_switch">Equalizer and bass</string>
+    <string name="manage">Saved</string>
+    <string name="import_file">Import</string>
+    <string name="export_file">Export</string>
+    <string name="use_preset">Use</string>
+    <string name="replace_preset">Replace with the current curve</string>
+    <string name="rename">Rename</string>
+    <string name="delete">Delete</string>
+    <string name="no_saved">You have no saved presets yet.</string>
+    <string name="name_taken">Another preset already has that name.</string>
+    <string name="wrong_bands">That preset was made for a different equalizer.</string>
+    <string name="file_failed">That file couldn\'t be used.</string>
+    <string name="exported">Presets exported</string>
+    <string name="imported">Presets imported: %1$d</string>
+    <string name="sub_bass">Sub-bass</string>
+    <string name="help_label">%1$s ⓘ</string>
+    <string name="help_for">About %1$s</string>
+    <string name="bass_help">Makes low notes stronger, such as drums and bass guitar. If the sound crackles, turn it down.</string>
+    <string name="sub_bass_help">Lifts only the very deepest notes. Phone speakers can\'t play these, so use good headphones or a large speaker.</string>
+    <string name="surround_help">Makes headphones sound wider, as if the music were around you. Many phones ignore it on the built-in speaker.</string>
+    <string name="no_surround">Virtualizer is off: this phone doesn\'t have that effect.</string>
+    <string name="no_bass">Bass boost is off: this phone doesn\'t have that effect. Choosing DynamicsProcessing as the boost method in Settings may help.</string>
+    <string name="sub_needs_dynamics">Sub-bass is off: it needs DynamicsProcessing. You can choose it as the boost method in Settings.</string>
+    <string name="paused">Boost paused</string>
+    <string name="turn_on">Turn on</string>
+    <string name="stop">Stop</string>
+    <string name="memory">Remember boost</string>
+    <string name="memory_hint">Off: every start is at 0 dB. On: starts at your last boost, but never above +12 dB.</string>
+    <string name="bass_intensity">Bass intensity</string>
+    <string name="vibration">Vibration</string>
+    <string name="theme">Theme</string>
+    <string name="theme_black_red">Black with red</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_system">Same as phone</string>
+    <string name="language">Language</string>
+    <string name="system_language">Same as phone</string>
+    <string name="spectrum">Spectrum bars</string>
+    <string name="spectrum_hint">Bars on the Boost page that follow the music, measured before the boost.</string>
+    <string name="spectrum_explanation">Android asks for the microphone permission before any app may look at the sound being played. The bars read the music itself, not the microphone. Nothing is recorded or saved, and this app has no internet access.</string>
+    <string name="spectrum_no_permission">The spectrum bars need the microphone permission.</string>
+    <string name="spectrum_failed">This phone doesn\'t allow spectrum bars.</string>
+    <string name="go_on">Continue</string>
+    <string name="faq">Questions and answers</string>
+    <string name="permissions">Permissions</string>
+    <string name="source">Source code</string>
+    <string name="source_unpublished">The source code isn\'t published online yet.</string>
+    <string name="license">License: AGPL-3.0-or-later</string>
+    <string name="why_audio">Applies the boost and equalizer, and changes the media volume.</string>
+    <string name="why_service">Keeps the boost on while you use other apps.</string>
+    <string name="why_notifications">Optional. Shows the boost controls in a notification.</string>
+    <string name="why_overlay">Optional. Only for the floating button.</string>
+    <string name="why_microphone">Optional. Only for the loudness check and the spectrum bars. Nothing is recorded or saved.</string>
+    <string name="why_unknown">Added by Android, not used by this app.</string>
+    <string name="no_internet">Open Booster doesn\'t have the internet permission, so it can\'t send anything anywhere.</string>
+    <string-array name="vibration_levels">
+        <item>Off</item>
+        <item>Light</item>
+        <item>Medium</item>
+        <item>Strong</item>
+    </string-array>
+    <string-array name="faq">
+        <item>Why is it no louder?</item>
+        <item>Some phones ignore the effect Android offers. In Settings, change the boost method to DynamicsProcessing, then use the Check page to measure the difference.</item>
+        <item>Why is there little difference above +12 dB?</item>
+        <item>Most music is already near the maximum, so there is no room left. More boost mainly helps quiet videos and recordings.</item>
+        <item>Is it safe?</item>
+        <item>Loud sound can damage your hearing, and strong boost can damage small speakers. Raise it slowly and turn it down if it crackles.</item>
+        <item>What do the quick buttons do?</item>
+        <item>Up to 100% they set the media volume without boost. Above 100% they set full media volume plus boost, up to your maximum.</item>
+        <item>Why did the equalizer stop?</item>
+        <item>Another audio app may have taken over, or your music app uses its own equalizer. Close the other app, or choose DynamicsProcessing.</item>
+        <item>Does it boost phone calls?</item>
+        <item>No. Android doesn\'t let apps change call sound.</item>
+        <item>Why does the boost start at 0 dB?</item>
+        <item>So a loud setting never surprises you. You can turn on Remember boost in Settings.</item>
+    </string-array>
+    <string name="tips">Tips for this phone</string>
+    <string name="app_settings">App settings</string>
+    <string name="floating_unavailable">This phone doesn\'t allow apps to show floating buttons.</string>
+    <string name="tip_samsung">Samsung: if the boost sounds wrong or does nothing, open Settings &gt; Sounds and vibration &gt; Sound quality and effects. Turn off Dolby Atmos, and if there is a UHQ upscaler, set it to bit upscaling only. The Sound Assistant app can also interfere.</string>
+    <string name="tip_xiaomi">Xiaomi, Redmi and POCO: if the boost or equalizer does nothing, search Settings for Dolby Atmos or sound effects and turn them off. If the booster stops by itself, allow Autostart and set the battery saver for this app to no restrictions.</string>
+    <string name="tip_oppo">OnePlus, OPPO and realme: if the boost or equalizer does nothing, search Settings for Dolby Atmos or OReality and turn it off. If the booster stops by itself, allow background activity for this app in its battery settings.</string>
+    <string name="tip_huawei">Huawei and Honor: if the boost or equalizer does nothing, search Settings for sound effects, such as Histen, and turn them off. If the booster stops by itself, set this app to be managed manually under App launch and allow it to run in the background.</string>
+    <string name="tip_sony">Sony: if the boost or equalizer does nothing, turn off Dolby Atmos, DSEE and similar audio effects in the sound settings.</string>
+    <string name="tip_dolby">If the boost or equalizer does nothing, search Settings for Dolby Atmos, sound effects or audio enhancement and turn them off.</string>
+    <string name="tip_other_apps">No change at all? Choose DynamicsProcessing as the boost method, and close other equalizer or booster apps. Then use the Check page to see whether the boost reaches your speaker.</string>
+    <string name="tip_battery">Stops by itself? Many phones close apps to save battery. Open this app\'s settings below and allow unrestricted battery use.</string>
+    <string name="tip_bluetooth">Works on the speaker but not on Bluetooth or a USB adapter? Some phones can\'t apply effects to high-resolution sound. Choose a simpler Bluetooth codec, such as SBC, or turn off high-resolution output.</string>
+    <string name="surround_idle">The virtualizer isn\'t doing anything right now: this phone doesn\'t use it on this output. Connect headphones to hear it.</string>
+</resources>

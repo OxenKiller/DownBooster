@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:background="@drawable/floating"
+    android:gravity="center_horizontal"
+    android:orientation="vertical">
+
+    <TextView
+        android:id="@+id/float_level"
+        android:layout_width="wrap_content"
+        android:layout_height="48dp"
+        android:gravity="center"
+        android:minWidth="88dp"
+        android:paddingHorizontal="12dp"
+        android:textColor="?attr/obAccent"
+        android:textSize="16sp" />
+
+    <LinearLayout
+        android:id="@+id/float_controls"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:visibility="gone">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button android:id="@+id/float_down" style="@style/Nudge" android:contentDescription="@string/quieter" android:text="−" />
+
+            <Button android:id="@+id/float_up" style="@style/Nudge" android:contentDescription="@string/louder" android:text="+" />
+        </LinearLayout>
+
+        <Button android:id="@+id/float_open" style="@style/FloatAction" android:text="@string/open" />
+
+        <Button android:id="@+id/float_off" style="@style/FloatAction" android:text="@string/turn_off" />
+    </LinearLayout>
+</LinearLayout>

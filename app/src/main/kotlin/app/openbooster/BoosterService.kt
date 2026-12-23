@@ -1,0 +1,170 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+package app.openbooster
+
+import android.app.Notification
+import android.app.NotificationChannel
+import android.app.NotificationManager
+import android.app.PendingIntent
+import android.app.Service
+import android.content.Context
+import android.content.Intent
+import android.content.pm.ServiceInfo
+import android.graphics.drawable.Icon
+import android.os.Build
+import android.os.Handler
+import android.os.Looper
+import android.widget.RemoteViews
+import android.widget.Toast
+
+/** Keeps the process, and so the audio effects, alive while boosting. */
+class BoosterService : Service() {
+
+    private val handler = Handler(Looper.getMainLooper())
+    private val refreshLater = Runnable { refresh() }
+    private val floating by lazy { FloatingButton(this) }
+    private var lastStartId = 0
+    private var stopping = false
+
+    // Dragging a slider causes bursts of changes, and Android drops rapid notification updates.
+    private val listener: () -> Unit = {
+        handler.removeCallbacks(refreshLater)
+        if (Booster.on) handler.postDelayed(refreshLater, 200) else refresh()
+    }
+
+    override fun attachBaseContext(base: Context) = super.attachBaseContext(Language.wrap(base))
+
+    override fun onBind(intent: Intent?) = null
+
+    override fun onCreate() {
+        super.onCreate()
+        Booster.init(this)
+        getSystemService(NotificationManager::class.java).createNotificationChannel(
+            NotificationChannel(CHANNEL, getString(R.string.channel), NotificationManager.IMPORTANCE_LOW)
+                .apply { setShowBadge(false) }
+        )
+    }
+
+    override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int {
+        lastStartId = startId
+        stopping = false
+        Booster.listeners -= listener // Refreshed once below instead.
+        when (intent?.action) {
+            UP -> step(+Booster.STEP_DB)
+            DOWN -> if (Booster.on) step(-Booster.STEP_DB)
+            OFF -> Booster.turnOff()
+            TOGGLE -> if (Booster.on) Booster.turnOff() else Booster.turnOn()
+            KEEP_ALIVE -> Unit
+            PAUSE -> Booster.compare(true)
+            RESUME -> if (Booster.on) Booster.compare(false) else Booster.turnOn()
+            else -> Booster.turnOn() // Restarted by the system.
+        }
+        Booster.listeners += listener
+        // Must always follow startForegroundService(), even when about to stop.
+        val n = notification()
+        if (Build.VERSION.SDK_INT >= 34) {
+            startForeground(ID, n, ServiceInfo.FOREGROUND_SERVICE_TYPE_SPECIAL_USE)
+        } else {
+            startForeground(ID, n)
+        }
+        refresh()
+        return if (Booster.on) START_STICKY else START_NOT_STICKY
+    }
+
+    override fun onDestroy() {
+        handler.removeCallbacks(refreshLater)
+        Booster.listeners -= listener
+        floating.remove()
+        if (!stopping) Booster.turnOff() // Stopped from outside: never leave effects behind.
+        super.onDestroy()
+    }
+
+    /** Stepping up from "off" starts at the first step rather than the remembered level. */
+    private fun step(by: Float) {
+        val from = if (Booster.on) Booster.sound.boost else 0f
+        Booster.change(Booster.sound.copy(boost = from + by))
+        if (from + by > Booster.WARN_ABOVE_DB && !Booster.loudAllowed && Booster.maxBoost > Booster.WARN_ABOVE_DB) {
+            Toast.makeText(this, R.string.open_for_more, Toast.LENGTH_SHORT).show()
+        }
+    }
+
+    private fun refresh() {
+        if (Booster.on) {
+            getSystemService(NotificationManager::class.java).notify(ID, notification())
+        } else {
+            stopping = true
+            stopForeground(STOP_FOREGROUND_REMOVE)
+            // With an id, this is ignored if another start is already on its way.
+            stopSelf(lastStartId)
+        }
+        floating.refresh()
+        BoosterWidget.refresh(this)
+        BoosterTile.refresh(this)
+    }
+
+    private fun notification(): Notification {
+        val open = PendingIntent.getActivity(
+            this, 0, Intent(this, MainActivity::class.java), PendingIntent.FLAG_IMMUTABLE
+        )
+        fun action(label: Int, action: String) = Notification.Action.Builder(
+            null as Icon?, getString(label), pending(this, action)
+        ).build()
+        val output = getString(Booster.output.label)
+        val minutes = Booster.timerMinutes
+        val text = when {
+            Booster.problems.isNotEmpty() -> problemText(this)
+            minutes > 0 -> getString(R.string.output_timer, output, minutes)
+            else -> output
+        }
+        val views = RemoteViews(packageName, R.layout.notification).apply {
+            setTextViewText(R.id.note_title, levelText(this@BoosterService))
+            setTextViewText(R.id.note_text, text)
+            setOnClickPendingIntent(R.id.note_down, pending(this@BoosterService, DOWN))
+            setOnClickPendingIntent(R.id.note_up, pending(this@BoosterService, UP))
+        }
+        return Notification.Builder(this, CHANNEL)
+            .setSmallIcon(R.drawable.ic_boost)
+            .setContentTitle(levelText(this))
+            .setContentText(text)
+            .setCustomContentView(views)
+            .setCustomBigContentView(views)
+            .setStyle(Notification.DecoratedCustomViewStyle())
+            .setContentIntent(open)
+            .setColor(getColor(R.color.accent))
+            .setOngoing(true)
+            .setOnlyAlertOnce(true)
+            .setShowWhen(false)
+            .setVisibility(Notification.VISIBILITY_PUBLIC)
+            .addAction(if (Booster.bypassed) action(R.string.turn_on, RESUME) else action(R.string.turn_off, PAUSE))
+            .addAction(action(R.string.stop, OFF))
+            .build()
+    }
+
+    companion object {
+        const val UP = "app.openbooster.UP"
+        const val DOWN = "app.openbooster.DOWN"
+        const val OFF = "app.openbooster.OFF"
+        const val TOGGLE = "app.openbooster.TOGGLE"
+        const val KEEP_ALIVE = "app.openbooster.KEEP_ALIVE"
+        const val PAUSE = "app.openbooster.PAUSE"
+        const val RESUME = "app.openbooster.RESUME"
+        private const val CHANNEL = "boost"
+        private const val ID = 1
+
+        fun send(c: Context, action: String) {
+            c.startForegroundService(Intent(c, BoosterService::class.java).setAction(action))
+        }
+
+        fun pending(c: Context, action: String): PendingIntent = PendingIntent.getForegroundService(
+            c, 0, Intent(c, BoosterService::class.java).setAction(action), PendingIntent.FLAG_IMMUTABLE
+        )
+
+        fun problemText(c: Context) = Booster.problems.entries.joinToString("\n") { (kind, problem) ->
+            c.getString(problem.text, c.getString(kind.label))
+        }
+
+        fun levelText(c: Context): String =
+            if (Booster.bypassed) c.getString(R.string.paused)
+            else if (Booster.on) c.getString(R.string.boost_level, Booster.sound.boost)
+            else c.getString(R.string.boost_off)
+    }
+}

@@ -1,0 +1,28 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+package app.openbooster
+
+import android.content.ComponentName
+import android.content.Context
+import android.os.Build
+import android.service.quicksettings.Tile
+import android.service.quicksettings.TileService
+
+class BoosterTile : TileService() {
+
+    override fun attachBaseContext(base: Context) = super.attachBaseContext(Language.wrap(base))
+
+    override fun onStartListening() {
+        Booster.init(this)
+        val tile = qsTile ?: return
+        tile.state = if (Booster.on) Tile.STATE_ACTIVE else Tile.STATE_INACTIVE
+        if (Build.VERSION.SDK_INT >= 29) tile.subtitle = BoosterService.levelText(this)
+        tile.updateTile()
+    }
+
+    override fun onClick() = BoosterService.send(this, BoosterService.TOGGLE)
+
+    companion object {
+        fun refresh(c: Context) =
+            requestListeningState(c, ComponentName(c, BoosterTile::class.java))
+    }
+}

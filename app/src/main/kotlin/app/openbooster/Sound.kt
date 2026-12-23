@@ -1,0 +1,151 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+package app.openbooster
+
+import android.content.SharedPreferences
+import org.json.JSONArray
+import org.json.JSONException
+import org.json.JSONObject
+import java.util.Locale
+import kotlin.math.ln
+
+/** Where sound is playing. Each output keeps its own [Sound] settings. */
+enum class Output(val label: Int) {
+    SPEAKER(R.string.speaker), WIRED(R.string.wired), BLUETOOTH(R.string.bluetooth)
+}
+
+/** Everything that shapes the sound. */
+data class Sound(
+    /** In dB. Saved separately, and only with booster memory on: normally every start is at 0 dB. */
+    val boost: Float = 0f,
+    /** One gain in dB per equalizer band of this phone; empty means flat. */
+    val eq: List<Float> = emptyList(),
+    /** Turns [eq], [bass], [subBass] and [surround] on or off together. */
+    val eqOn: Boolean = true,
+    /** In percent, like [subBass] and [surround]. */
+    val bass: Int = 0,
+    val subBass: Int = 0,
+    val surround: Int = 0,
+) {
+    fun save(prefs: SharedPreferences, output: Output) {
+        val json = JSONObject().put("eq", Eq.toJson(eq)).put("bass", bass).put("surround", surround)
+            .put("subBass", subBass).put("eqOn", eqOn)
+        prefs.edit().putString("sound.$output", json.toString()).apply()
+    }
+
+    companion object {
+        fun load(prefs: SharedPreferences, output: Output): Sound {
+            val text = prefs.getString("sound.$output", null) ?: return Sound()
+            return try {
+                val j = JSONObject(text)
+                Sound(eq = Eq.fromJson(j.getJSONArray("eq")), bass = j.getInt("bass"), surround = j.getInt("surround"),
+                    subBass = j.optInt("subBass"), eqOn = j.optBoolean("eqOn", true))
+            } catch (e: JSONException) {
+                Sound()
+            }
+        }
+    }
+}
+
+/** The equalizer this phone really has. */
+class EqBands(val hz: List<Float>, val minDb: Float, val maxDb: Float)
+
+/** Equalizer curves as (Hz, dB) points, which can be fitted to any phone's bands. */
+object Eq {
+    private const val FILE_FORMAT = "open-booster-presets"
+    private val PRESET_HZ = listOf(40f, 100f, 250f, 600f, 1500f, 4000f, 8000f, 14000f)
+
+    /** Gains at [PRESET_HZ], in the order of R.array.eq_presets. */
+    private val PRESETS = listOf(
+        listOf(0, 0, 0, 0, 0, 0, 0, 0), // Flat
+        listOf(6, 5, 3, 0, 0, 0, 0, 0), // Bass
+        listOf(8, 5, 1, -1, -2, -2, -3, -4), // Deep
+        listOf(0, 0, 0, 0, 1, 4, 6, 7), // Treble
+        listOf(-5, -3, 0, 2, 5, 4, 1, -1), // Vocals
+        listOf(4, 4, 1, -2, 0, 3, 4, 4), // Rock
+        listOf(1, 2, 1, 0, 2, 3, 2, 2), // Pop
+        listOf(7, 6, 2, -1, 0, 1, 2, 2), // Hip Hop
+        listOf(5, 6, 3, -1, 1, 2, 2, 3), // R&B
+        listOf(2, 3, 2, 0, -1, 1, 2, 3), // Jazz
+        listOf(2, 3, 3, 1, 1, 2, 0, -1), // Blues
+        listOf(1, 1, 0, 0, 0, 1, 2, 4), // Classical
+        listOf(-1, 1, 2, 1, 2, 3, 2, 1), // Piano
+        listOf(1, 3, 2, 0, 1, 2, 3, 2), // Acoustic
+        listOf(-1, 2, 2, 1, 2, 2, 1, 1), // Folk
+        listOf(1, 3, 1, 0, 2, 4, 3, 1), // Country
+        listOf(3, 4, 0, -1, 1, 3, 5, 4), // Latin
+        listOf(6, 7, 2, -2, 0, 2, 4, 3), // Dance
+        listOf(6, 4, 0, -2, 1, 2, 4, 6), // Electronic
+        listOf(3, 5, 0, -3, 1, 5, 4, 2), // Heavy Metal
+        listOf(1, 2, 3, 2, 0, -2, -3, -3), // Lounge
+        listOf(-3, -1, 2, 3, 1, -1, -3, -5), // Small Room
+        listOf(2, 2, -1, -2, -1, 0, -1, -3), // Large Room
+        listOf(4, 2, -2, -3, -2, -1, -3, -6), // Hall
+    )
+
+    fun preset(index: Int, bands: EqBands) = fit(PRESET_HZ.zip(PRESETS[index].map { it.toFloat() }), bands)
+
+    private fun fit(points: List<Pair<Float, Float>>, bands: EqBands) = interpolate(points, bands.hz).map { db ->
+        (Math.round(db * 2) / 2f).coerceIn(bands.minDb, bands.maxDb)
+    }
+
+    /** The gain at each frequency in [at], interpolated over log frequency. */
+    fun interpolate(points: List<Pair<Float, Float>>, at: List<Float>) = at.map { hz ->
+        val above = points.indexOfFirst { it.first >= hz }
+        when (above) {
+            -1 -> points.last().second
+            0 -> points.first().second
+            else -> {
+                val (lowHz, lowDb) = points[above - 1]
+                val (highHz, highDb) = points[above]
+                lowDb + (highDb - lowDb) * ln(hz / lowHz) / ln(highHz / lowHz)
+            }
+        }
+    }
+
+    /** Reads the "GraphicEQ: 20 -1.5; 21 -1.4; ..." format used by AutoEq and others. */
+    fun parse(text: String, bands: EqBands): List<Float>? {
+        val points = text.substringAfter("GraphicEQ:").split(";", "\n").mapNotNull { entry ->
+            val parts = entry.trim().split(Regex("\\s+"))
+            val hz = parts[0].toFloatOrNull()
+            val db = parts.getOrNull(1)?.toFloatOrNull()
+            if (parts.size == 2 && hz != null && db != null && hz > 0 && hz.isFinite() && db.isFinite()) hz to db
+            else null
+        }.sortedBy { it.first }.distinctBy { it.first }
+        return if (points.size < 2) null else fit(points, bands)
+    }
+
+    fun format(eq: List<Float>, bands: EqBands) = "GraphicEQ: " + bands.hz.zip(eq).joinToString("; ") { (hz, db) ->
+        String.format(Locale.US, "%.0f %.1f", hz, db)
+    }
+
+    /** Saved curves as a file any phone can read, whatever its bands are. */
+    fun toFile(curves: Map<String, List<Float>>, bands: EqBands): String {
+        val presets = JSONObject()
+        for ((name, eq) in curves) {
+            val points = JSONArray()
+            bands.hz.zip(eq).forEach { (hz, db) -> points.put(JSONArray().put(hz.toDouble()).put(db.toDouble())) }
+            presets.put(name, points)
+        }
+        return JSONObject().put("format", FILE_FORMAT).put("version", 1).put("presets", presets).toString(2)
+    }
+
+    /** @throws JSONException when this isn't a preset file. */
+    fun fromFile(text: String, bands: EqBands): Map<String, List<Float>> {
+        val json = JSONObject(text)
+        if (json.optString("format") != FILE_FORMAT) throw JSONException("Not a preset file")
+        val presets = json.getJSONObject("presets")
+        return presets.keys().asSequence().take(500).associate { name ->
+            val list = presets.getJSONArray(name)
+            val points = List(list.length()) {
+                val point = list.getJSONArray(it)
+                point.getDouble(0).toFloat() to point.getDouble(1).toFloat()
+            }.filter { it.first > 0 && it.first.isFinite() && it.second.isFinite() }.sortedBy { it.first }.distinctBy { it.first }
+            if (points.isEmpty()) throw JSONException("Empty preset")
+            name.take(60) to fit(points, bands)
+        }
+    }
+
+    fun toJson(eq: List<Float>) = JSONArray().apply { eq.forEach { put(it.toDouble()) } }
+
+    fun fromJson(json: JSONArray) = List(json.length()) { json.getDouble(it).toFloat() }
+}

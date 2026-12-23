@@ -1,0 +1,116 @@
+# Features
+
+Development tracking only; not part of the app. Run `python3 tools/progress.py` for the progress bars.
+
+Status: **DONE** works, with a test or real-phone check as proof. **PARTLY** some code exists, or not (fully) tested.
+**MISSING** not started. **BLOCKED** impossible without root or Samsung access.
+"Phone" is a Pixel 10a with Android 17. "Emulator" is Android 17 unless another version is named.
+
+## 1. Volume
+
+| ID | Feature | Status | Proof |
+|---|---|---|---|
+| V1 | Large boost knob | DONE | Phone: +9 dB set, +9.0 dB measured in Android's own signal log |
+| V2 | System media volume slider | DONE | Emulator |
+| V3 | Quick buttons: Mute, 30, 60, 100, 125, 150, 175%, Max | DONE | Emulator |
+| V4 | 100% = 0 dB, Max = chosen limit | DONE | Emulator |
+| V5 | Maximum boost 5 to 30 dB, default 12 | PARTLY | All seven limits are in the code; not each one tested |
+| V6 | Warning above 12 dB | DONE | Phone |
+| V7 | Loudness check, before and after | DONE | Phone: +9 dB set, +8.6 to +9.0 dB by microphone |
+| V8 | Boost on wired headphones and Bluetooth | PARTLY | Code exists; never tested on a real device |
+| V9 | Hold and slide on the floating button | MISSING | Today it only has − and + in 2 dB steps |
+
+## 2. Equalizer
+
+| ID | Feature | Status | Proof |
+|---|---|---|---|
+| E1 | On/off switch | DONE | Phone |
+| E2 | Uses the phone's real bands and range | DONE | Phone; per-note measurement on emulator |
+| E3 | Bass boost knob | DONE | Phone, signal log; steady to about 0.1 dB on emulator |
+| E4 | Virtualizer knob | PARTLY | Phone: runs, but idle on the speaker; needs a headphone test |
+| E5 | Sub-bass control | DONE | Phone, signal log (the small speaker can't play it) |
+| E6 | Adjustable bass intensity | PARTLY | Code exists; the levels were not compared by measurement |
+| E7 | Short help notes | DONE | Emulator |
+| E8 | Unsupported effects disabled, with the reason | PARTLY | Idle virtualizer message seen on phone; no phone that lacks an effect was tested |
+| E9 | More control: 10-band equalizer and other band counts | MISSING | Planned earlier |
+
+## 3. Presets
+
+| ID | Feature | Status | Proof |
+|---|---|---|---|
+| P1 | 24 built-in presets with original curves | PARTLY | Phone: Deep, Treble and Vocals measured; the others not |
+| P2 | Save, rename, edit, delete | PARTLY | Phone: save, rename, delete; editing by "Replace" not confirmed |
+| P3 | Import and export as a local file | DONE | Emulator |
+
+## 4. Controls
+
+| ID | Feature | Status | Proof |
+|---|---|---|---|
+| C1 | Notification with level, on/off and stop | DONE | Phone: every button; Stop removes the effect and the service |
+| C2 | Quick Settings tile | DONE | Emulator |
+| C3 | Home screen widget | DONE | Emulator |
+| C4 | Floating button, off by default, asks when turned on | DONE | Phone: asks, shows over other apps, hides in the app; dragging on emulator |
+| C5 | Previous, play/pause, next through media keys | PARTLY | Code exists; no test on record |
+| C6 | Floating panel with sliders, like a sound assistant | MISSING | |
+| C7 | Choose which apps are boosted | PARTLY | Engine code compiles; never run, no screen for it yet |
+
+## 5. Settings
+
+| ID | Feature | Status | Proof |
+|---|---|---|---|
+| S1 | Vibration strength, off to strong | PARTLY | Code exists; strengths not compared on phone |
+| S2 | Booster memory, off by default | DONE | Phone: off starts at 0 dB, on starts at the last boost |
+| S3 | Themes: light, dark, system, black with red | DONE | Phone and emulator |
+| S4 | English and Spanish | DONE | Emulator |
+| S5 | Spectrum bars, off by default, explained first | DONE | Emulator |
+| S6 | FAQ, license, permission list, phone tips | DONE | Phone |
+| S7 | Source code link and issue reports on GitHub | PARTLY | Works by copying; the project has no GitHub address yet |
+| S8 | Sleep timer | DONE | Emulator |
+| S9 | Asks whether the boost is audible, switches method | DONE | Emulator, Android 9 and 13 |
+
+## 6. Rules
+
+| ID | Feature | Status | Proof |
+|---|---|---|---|
+| R1 | AGPL-3.0-or-later, original code and art | DONE | LICENSE and file headers; no third-party libraries |
+| R2 | No INTERNET permission | DONE | Checked in the final APK |
+| R3 | No ads, trackers, accounts or paywalls | DONE | No libraries at all |
+| R4 | Stays on in the background, releases effects on stop | DONE | Phone |
+| R5 | Failures are always shown | PARTLY | Code exists; not every failure was provoked |
+| R6 | TalkBack | PARTLY | No unlabelled controls found; not used with TalkBack itself |
+| R7 | Large text | DONE | Emulator at 200% |
+| R8 | Works on other makers' phones | PARTLY | Pixel, and emulators with Android 9, 13 and 17 only |
+
+## 7. New A: normal permissions
+
+| ID | Feature | Status | Proof |
+|---|---|---|---|
+| N1 | Volume step size | MISSING | |
+| N2 | Media manner mode | MISSING | |
+| N3 | Vibration pattern maker | MISSING | |
+
+## 8. New B: overlay and accessibility
+
+| ID | Feature | Status | Proof |
+|---|---|---|---|
+| N4 | Custom volume panel on the volume keys | MISSING | |
+| N5 | Choose and reorder sliders | MISSING | |
+| N6 | Panel looks | MISSING | |
+| N7 | Volume key shortcuts for media | MISSING | |
+
+## 9. New C: advanced, Shizuku optional
+
+No feature may depend on Shizuku alone: each needs another way to work, and the app must run fully without it.
+
+| ID | Feature | Status | Proof |
+|---|---|---|---|
+| N8 | Separate volume for each app, add and delete | PARTLY | Shares the C7 engine, which compiles but has never run |
+| N9 | Dual slider for the app's own volume | MISSING | |
+| N10 | Chosen apps play at the same time, originals restored | MISSING | Needs a one-time computer command, or Shizuku as an option; a normal app can't change this alone |
+
+## 10. New D: limited
+
+| ID | Feature | Status | Proof |
+|---|---|---|---|
+| N11 | Voice changer for recordings made in the app | MISSING | |
+| N12 | Live voice change in other apps | BLOCKED | Android gives a normal app no way to replace another app's microphone sound; needs root or system access |

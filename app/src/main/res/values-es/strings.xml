@@ -1,0 +1,231 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Open Booster</string>
+    <string name="boost">Refuerzo</string>
+    <string name="equalizer">Ecualizador</string>
+    <string name="settings">Ajustes</string>
+    <string name="speaker">altavoz</string>
+    <string name="wired">auriculares con cable</string>
+    <string name="bluetooth">Bluetooth</string>
+    <string name="on_for">Activado: %1$s</string>
+    <string name="off_for">Desactivado: %1$s</string>
+    <string name="off">Desactivado</string>
+    <string name="hear_original">Oír original</string>
+    <string name="hear_boosted">Oír reforzado</string>
+    <string name="db">%1$+.1f dB</string>
+    <string name="percent">%1$d%%</string>
+    <string name="hz">%1$s Hz</string>
+    <string name="khz">%1$s kHz</string>
+    <string name="media_volume">Volumen multimedia</string>
+    <string name="previous">Pista anterior</string>
+    <string name="play">Reproducir o pausar</string>
+    <string name="next">Pista siguiente</string>
+    <string name="less">Menos: %1$s</string>
+    <string name="more">Más: %1$s</string>
+    <string name="band_previous">Banda inferior</string>
+    <string name="band_next">Banda superior</string>
+    <string name="band_down">Bajar la banda</string>
+    <string name="band_up">Subir la banda</string>
+    <string name="presets">Preajustes</string>
+    <string name="save">Guardar</string>
+    <string name="name">Nombre</string>
+    <string name="save_hint">Si el nombre ya existe, se reemplaza.</string>
+    <string name="copy">Copiar curva</string>
+    <string name="paste">Pegar curva</string>
+    <string name="copied">Curva copiada</string>
+    <string name="paste_failed">El portapapeles no tiene ninguna curva GraphicEQ.</string>
+    <string name="paste_hint">Desliza el dedo por las barras para dibujar una curva, o pega una curva GraphicEQ, como las correcciones para auriculares del proyecto AutoEq.</string>
+    <string name="bass">Graves</string>
+    <string name="surround">Virtualizador</string>
+    <string name="max_boost">Refuerzo máximo</string>
+    <string name="timer">Apagado automático</string>
+    <string name="minutes">%1$d min</string>
+    <string name="outputs_hint">El altavoz, los auriculares con cable y el Bluetooth recuerdan cada uno su propio sonido.</string>
+    <string name="setting">%1$s: %2$s</string>
+    <string name="boost_off">Refuerzo desactivado</string>
+    <string name="boost_level">Refuerzo %1$+.1f dB</string>
+    <string name="output_timer">%1$s, se apaga en %2$d min</string>
+    <string name="quieter">Más bajo</string>
+    <string name="louder">Más fuerte</string>
+    <string name="turn_off">Desactivar</string>
+    <string name="channel">Controles del refuerzo</string>
+    <string name="widget_description">Cambia el refuerzo desde la pantalla de inicio</string>
+    <string name="headphone_hint">Muchos teléfonos aplican el virtualizador solo a los auriculares, y Android puede silenciarlo mientras una app de música usa su propio ecualizador. Esta app no recibe aviso de ninguna de las dos cosas.</string>
+    <string name="eq_missing">Este teléfono no ofrece un ecualizador que Open Booster pueda usar.</string>
+    <string name="effect_failed">%1$s no funciona: este teléfono lo ha rechazado.</string>
+    <string name="effect_taken">%1$s no funciona: otra app de audio tomó el control. Cierra esa app y luego desactiva y activa Open Booster.</string>
+    <string name="engine">Método de refuerzo</string>
+    <string name="automatic">Automático</string>
+    <string name="loudness_enhancer">LoudnessEnhancer</string>
+    <string name="dynamics_processing">DynamicsProcessing</string>
+    <string name="engine_hint">Si el refuerzo o el ecualizador no se notan, elige DynamicsProcessing. Android puede silenciar el otro método mientras una app de música usa su propio ecualizador. Al cambiarlo, el refuerzo vuelve a 0 dB.</string>
+    <string name="engine_now">En uso: %1$s.</string>
+    <string name="audible_title">¿Oyes el refuerzo?</string>
+    <string name="audible_message">A veces Android ignora el refuerzo sin avisar a esta app. Si no suena más fuerte, Open Booster puede usar otro método.</string>
+    <string name="audible_yes">Sí</string>
+    <string name="audible_no">No, cambiar de método</string>
+    <string name="check">Prueba</string>
+    <string name="check_hint">Mide lo fuerte que suena de verdad tu altavoz, con y sin refuerzo. Pausa tu música y reproduce un zumbido constante durante unos 15 segundos al volumen multimedia actual. Deja el teléfono quieto en una habitación silenciosa y no tapes el altavoz ni el micrófono.</string>
+    <string name="check_start">Iniciar prueba de volumen</string>
+    <string name="check_stop">Detener</string>
+    <string name="check_now">Nivel actual</string>
+    <string name="check_original">Original</string>
+    <string name="check_boosted">Reforzado</string>
+    <string name="check_idle">Activa el refuerzo y luego inicia la prueba.</string>
+    <string name="check_comparing">Comparando. El zumbido alternará entre original y reforzado durante unos 15 segundos.</string>
+    <string name="check_result">Medido: %1$s. Refuerzo elegido: %2$s.</string>
+    <string name="check_works">El refuerzo funciona.</string>
+    <string name="check_partly">Suena más fuerte, pero menos de lo elegido. Quizá el altavoz está al límite o hay ruido en la habitación. Prueba a bajar el volumen multimedia.</string>
+    <string name="check_switch">El refuerzo no llega al altavoz. En Ajustes, cambia el método a DynamicsProcessing y repite la prueba.</string>
+    <string name="check_nothing">No hay una diferencia clara. Quizá el altavoz está al límite. Baja el volumen multimedia y repite la prueba.</string>
+    <string name="check_silent">El micrófono no oye nada. Comprueba en los ajustes rápidos del teléfono que el acceso al micrófono está activado.</string>
+    <string name="check_failed">El micrófono o el altavoz no está disponible. Quizá lo usa otra app o una llamada.</string>
+    <string name="check_no_permission">La prueba de volumen necesita el micrófono.</string>
+    <string name="check_needs_boost">Primero sube el refuerzo al menos a +3 dB.</string>
+    <string name="check_needs_speaker">Solo funciona con el altavoz del teléfono.</string>
+    <string name="check_needs_volume">Primero sube un poco el volumen multimedia.</string>
+    <string name="check_noisy">La habitación suena más fuerte que el teléfono, así que no se puede medir. Sube el volumen multimedia o busca un lugar más silencioso y repite la prueba.</string>
+    <string name="check_privacy">Solo se mide el volumen. No se graba ni se guarda ningún sonido, y esta app no tiene acceso a internet. Los niveles son relativos, no los de un sonómetro calibrado.</string>
+    <string name="thanks">¡Vale, gracias!</string>
+    <string name="method_switched">Se cambió de método</string>
+    <string name="method_switched_message">El refuerzo ha vuelto a 0 dB. Ahora súbelo a %1$s y escucha de nuevo.</string>
+    <string name="set_boost">Poner %1$s</string>
+    <string name="do_it_myself">Lo hago yo</string>
+    <string name="sorry">Lo sentimos, hay que corregir algo para este teléfono</string>
+    <string name="sorry_message">Ningún método funcionó. Un informe con el modelo de tu teléfono nos ayuda a corregirlo.</string>
+    <string name="not_now">Ahora no</string>
+    <string name="report">Informar de un problema</string>
+    <string name="report_public">Los informes de GitHub son públicos y necesitan una cuenta de GitHub. No se envía nada hasta que lo publiques allí. Se rellenará esto:</string>
+    <string name="report_copy_only">No se envía nada. Puedes copiar este informe y compartirlo tú:</string>
+    <string name="copy_report">Copiar</string>
+    <string name="open_github">Abrir GitHub</string>
+    <string name="report_copied">Informe copiado</string>
+    <string name="open">Abrir app</string>
+    <string name="open_for_more">Abre la app para pasar de +12 dB.</string>
+    <string name="floating">Botón flotante</string>
+    <string name="floating_hint">Muestra el refuerzo sobre otras apps mientras está activado. Arrástralo para moverlo o tócalo para ver los controles.</string>
+    <string name="floating_permission">Permite que Open Booster se muestre sobre otras apps y luego vuelve.</string>
+    <string name="limit_note">La mayoría de la música ya está cerca del máximo, así que pasar de +12 dB ayuda sobre todo con el audio bajo.</string>
+    <string name="loud_title">¿Pasar de +12 dB?</string>
+    <string name="loud_warning">Un refuerzo tan alto puede distorsionar el sonido y dañar tus altavoces y tu oído. Súbelo despacio.</string>
+    <string name="loud_accept">Permitir</string>
+    <string name="loud_decline">Quedarme en +12 dB</string>
+    <string-array name="eq_presets">
+        <item>Plano</item>
+        <item>Graves</item>
+        <item>Profundo</item>
+        <item>Agudos</item>
+        <item>Voces</item>
+        <item>Rock</item>
+        <item>Pop</item>
+        <item>Hip hop</item>
+        <item>R&amp;B</item>
+        <item>Jazz</item>
+        <item>Blues</item>
+        <item>Clásica</item>
+        <item>Piano</item>
+        <item>Acústico</item>
+        <item>Folk</item>
+        <item>Country</item>
+        <item>Latina</item>
+        <item>Dance</item>
+        <item>Electrónica</item>
+        <item>Heavy metal</item>
+        <item>Lounge</item>
+        <item>Sala pequeña</item>
+        <item>Sala grande</item>
+        <item>Auditorio</item>
+    </string-array>
+    <string name="mute">Silencio</string>
+    <string name="max">Máx.</string>
+    <string name="eq_switch">Ecualizador y graves</string>
+    <string name="manage">Guardados</string>
+    <string name="import_file">Importar</string>
+    <string name="export_file">Exportar</string>
+    <string name="use_preset">Usar</string>
+    <string name="replace_preset">Reemplazar por la curva actual</string>
+    <string name="rename">Cambiar nombre</string>
+    <string name="delete">Eliminar</string>
+    <string name="no_saved">Todavía no tienes ajustes guardados.</string>
+    <string name="name_taken">Ya hay otro ajuste con ese nombre.</string>
+    <string name="wrong_bands">Ese ajuste se creó para otro ecualizador.</string>
+    <string name="file_failed">No se pudo usar ese archivo.</string>
+    <string name="exported">Ajustes exportados</string>
+    <string name="imported">Ajustes importados: %1$d</string>
+    <string name="sub_bass">Subgraves</string>
+    <string name="help_label">%1$s ⓘ</string>
+    <string name="help_for">Acerca de %1$s</string>
+    <string name="bass_help">Refuerza las notas graves, como la batería y el bajo. Si el sonido cruje, bájalo.</string>
+    <string name="sub_bass_help">Realza solo las notas más profundas. Los altavoces de los móviles no pueden reproducirlas: usa buenos auriculares o un altavoz grande.</string>
+    <string name="surround_help">Da más amplitud al sonido en los auriculares, como si la música te rodeara. Muchos teléfonos lo ignoran en el altavoz integrado.</string>
+    <string name="no_surround">El virtualizador está desactivado: este teléfono no tiene ese efecto.</string>
+    <string name="no_bass">El refuerzo de graves está desactivado: este teléfono no tiene ese efecto. Elegir DynamicsProcessing como método en Ajustes puede ayudar.</string>
+    <string name="sub_needs_dynamics">Los subgraves están desactivados: necesitan DynamicsProcessing. Puedes elegirlo como método en Ajustes.</string>
+    <string name="paused">Refuerzo en pausa</string>
+    <string name="turn_on">Activar</string>
+    <string name="stop">Detener</string>
+    <string name="memory">Recordar el refuerzo</string>
+    <string name="memory_hint">Desactivado: siempre empieza en 0 dB. Activado: empieza con tu último refuerzo, pero nunca por encima de +12 dB.</string>
+    <string name="bass_intensity">Intensidad de los graves</string>
+    <string name="vibration">Vibración</string>
+    <string name="theme">Tema</string>
+    <string name="theme_black_red">Negro con rojo</string>
+    <string name="theme_light">Claro</string>
+    <string name="theme_dark">Oscuro</string>
+    <string name="theme_system">Igual que el teléfono</string>
+    <string name="language">Idioma</string>
+    <string name="system_language">Igual que el teléfono</string>
+    <string name="spectrum">Barras de espectro</string>
+    <string name="spectrum_hint">Barras en la página Refuerzo que siguen la música, medida antes del refuerzo.</string>
+    <string name="spectrum_explanation">Android exige el permiso del micrófono antes de que una app pueda analizar el sonido que se reproduce. Las barras leen la música, no el micrófono. No se graba ni se guarda nada, y esta app no tiene acceso a internet.</string>
+    <string name="spectrum_no_permission">Las barras de espectro necesitan el permiso del micrófono.</string>
+    <string name="spectrum_failed">Este teléfono no permite las barras de espectro.</string>
+    <string name="go_on">Continuar</string>
+    <string name="faq">Preguntas y respuestas</string>
+    <string name="permissions">Permisos</string>
+    <string name="source">Código fuente</string>
+    <string name="source_unpublished">El código fuente todavía no está publicado en internet.</string>
+    <string name="license">Licencia: AGPL-3.0-or-later</string>
+    <string name="why_audio">Aplica el refuerzo y el ecualizador, y cambia el volumen multimedia.</string>
+    <string name="why_service">Mantiene el refuerzo mientras usas otras apps.</string>
+    <string name="why_notifications">Opcional. Muestra los controles del refuerzo en una notificación.</string>
+    <string name="why_overlay">Opcional. Solo para el botón flotante.</string>
+    <string name="why_microphone">Opcional. Solo para la prueba de volumen y las barras de espectro. No se graba ni se guarda nada.</string>
+    <string name="why_unknown">Añadido por Android; esta app no lo usa.</string>
+    <string name="no_internet">Open Booster no tiene permiso de internet, así que no puede enviar nada a ningún sitio.</string>
+    <string-array name="vibration_levels">
+        <item>Desactivada</item>
+        <item>Suave</item>
+        <item>Media</item>
+        <item>Fuerte</item>
+    </string-array>
+    <string-array name="faq">
+        <item>¿Por qué no suena más fuerte?</item>
+        <item>Algunos teléfonos ignoran el efecto que ofrece Android. En Ajustes, cambia el método a DynamicsProcessing y mide la diferencia en la página Prueba.</item>
+        <item>¿Por qué hay poca diferencia por encima de +12 dB?</item>
+        <item>La mayoría de la música ya está cerca del máximo y no queda margen. Más refuerzo ayuda sobre todo con vídeos y grabaciones de sonido bajo.</item>
+        <item>¿Es seguro?</item>
+        <item>El sonido fuerte puede dañar tu oído y un refuerzo alto puede dañar los altavoces pequeños. Súbelo despacio y bájalo si cruje.</item>
+        <item>¿Qué hacen los botones rápidos?</item>
+        <item>Hasta el 100% ajustan el volumen multimedia sin refuerzo. Por encima del 100% ponen el volumen multimedia al máximo y añaden refuerzo, hasta tu límite.</item>
+        <item>¿Por qué dejó de funcionar el ecualizador?</item>
+        <item>Quizá otra app de audio tomó el control, o tu app de música usa su propio ecualizador. Cierra la otra app o elige DynamicsProcessing.</item>
+        <item>¿Refuerza las llamadas?</item>
+        <item>No. Android no permite que las apps cambien el sonido de las llamadas.</item>
+        <item>¿Por qué el refuerzo empieza en 0 dB?</item>
+        <item>Para que un volumen alto nunca te sorprenda. Puedes activar Recordar el refuerzo en Ajustes.</item>
+    </string-array>
+    <string name="tips">Consejos para este teléfono</string>
+    <string name="app_settings">Ajustes de la app</string>
+    <string name="floating_unavailable">Este teléfono no permite botones flotantes.</string>
+    <string name="tip_samsung">Samsung: si el refuerzo suena mal o no hace nada, abre Ajustes &gt; Sonidos y vibración &gt; Calidad de sonido y efectos. Desactiva Dolby Atmos y, si hay un escalador UHQ, ponlo solo en escalado de bits. La app Sound Assistant también puede interferir.</string>
+    <string name="tip_xiaomi">Xiaomi, Redmi y POCO: si el refuerzo o el ecualizador no hacen nada, busca Dolby Atmos o efectos de sonido en Ajustes y desactívalos. Si el refuerzo se detiene solo, permite el inicio automático y quita las restricciones de batería de esta app.</string>
+    <string name="tip_oppo">OnePlus, OPPO y realme: si el refuerzo o el ecualizador no hacen nada, busca Dolby Atmos u OReality en Ajustes y desactívalo. Si el refuerzo se detiene solo, permite la actividad en segundo plano en los ajustes de batería de esta app.</string>
+    <string name="tip_huawei">Huawei y Honor: si el refuerzo o el ecualizador no hacen nada, busca efectos de sonido, como Histen, en Ajustes y desactívalos. Si el refuerzo se detiene solo, gestiona esta app manualmente en Inicio de aplicaciones y permite que funcione en segundo plano.</string>
+    <string name="tip_sony">Sony: si el refuerzo o el ecualizador no hacen nada, desactiva Dolby Atmos, DSEE y efectos similares en los ajustes de sonido.</string>
+    <string name="tip_dolby">Si el refuerzo o el ecualizador no hacen nada, busca Dolby Atmos, efectos de sonido o mejora de audio en Ajustes y desactívalos.</string>
+    <string name="tip_other_apps">¿No cambia nada? Elige DynamicsProcessing como método y cierra otras apps de ecualizador o refuerzo. Luego usa la página Prueba para ver si el refuerzo llega al altavoz.</string>
+    <string name="tip_battery">¿Se detiene solo? Muchos teléfonos cierran apps para ahorrar batería. Abre abajo los ajustes de esta app y permite el uso de batería sin restricciones.</string>
+    <string name="tip_bluetooth">¿Funciona en el altavoz pero no por Bluetooth o con un adaptador USB? Algunos teléfonos no pueden aplicar efectos al sonido de alta resolución. Elige un códec Bluetooth más simple, como SBC, o desactiva la salida de alta resolución.</string>
+    <string name="surround_idle">El virtualizador no está haciendo nada ahora: este teléfono no lo usa en esta salida. Conecta unos auriculares para oírlo.</string>
+</resources>
