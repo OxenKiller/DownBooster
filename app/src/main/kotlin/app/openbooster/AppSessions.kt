@@ -119,9 +119,10 @@ class AppSessions(private val context: Context, private val onChange: () -> Unit
 
     private fun show(sessions: Map<Int, String>, nowPlaying: List<String>) {
         val new = if (own > 0) sessions + (own to context.packageName) else sessions
-        if (new == open && nowPlaying == playing) return
+        val heard = nowPlaying.filter { it != context.packageName && !it.startsWith(NO_ICON) }
+        if (new == open && heard == playing) return
         open = new.toMap()
-        playing = nowPlaying - context.packageName
+        playing = heard
         onChange()
     }
 
@@ -151,11 +152,13 @@ class AppSessions(private val context: Context, private val onChange: () -> Unit
             .groupBy({ it[pid].toInt() }, { it[session].toInt() })
     }
 
-    /** Null for system sounds and anything else without an icon of its own. */
+    /** Null for system sounds. */
     private fun appOf(uid: Int): String? {
         if (uid == Process.myUid()) return null // Our test sound tells us itself.
+        if (uid % USER_RANGE < Process.FIRST_APPLICATION_UID) return null
         val packages = context.packageManager.getPackagesForUid(uid).orEmpty()
-        return packages.firstOrNull { context.packageManager.getLaunchIntentForPackage(it) != null }
+        // Without an icon it can't be chosen, but it is still one of "all other apps".
+        return packages.firstOrNull { context.packageManager.getLaunchIntentForPackage(it) != null } ?: "$NO_ICON$uid"
     }
 
     /** What "dumpsys" prints for one system service. */
@@ -174,6 +177,8 @@ class AppSessions(private val context: Context, private val onChange: () -> Unit
         private const val TAG = "OpenBooster"
         /** Phones have room for only so many effects. */
         private const val MOST = 24
+        private const val USER_RANGE = 100_000
+        private const val NO_ICON = "uid:"
         private const val SESSION = "sessionId:"
         private val PLAYER = Regex("""AudioPlaybackConfiguration .*?u/pid:(\d+)/(\d+) state:(\w+).*""")
         private val SESSION_ID = Regex("""sessionId:(\d+)""")
