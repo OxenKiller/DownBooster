@@ -39,7 +39,7 @@ Status: **DONE** works, with a test or real-phone check as proof. **PARTLY** som
 
 | ID | Feature | Status | Proof |
 |---|---|---|---|
-| P1 | 24 built-in presets with original curves | PARTLY | Phone: Deep, Treble and Vocals measured; the others not |
+| P1 | 24 built-in presets with original curves | DONE | Emulator, measured at ten frequencies: all 24 within 0.5 dB of their curves; Deep, Treble and Vocals also on the phone |
 | P2 | Save, rename, edit, delete | PARTLY | Phone: save, rename, delete; editing by "Replace" not confirmed |
 | P3 | Import and export as a local file | DONE | Emulator |
 

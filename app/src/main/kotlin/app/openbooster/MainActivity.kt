@@ -282,7 +282,7 @@ class MainActivity : PageActivity() {
     }
 
     private fun copy(text: String) {
-        clipboard().setPrimaryClip(ClipData.newPlainText("Open Booster report", text))
+        clipboard().setPrimaryClip(ClipData.newPlainText("DownBooster report", text))
         toast(R.string.report_copied)
     }
 
@@ -696,7 +696,7 @@ class MainActivity : PageActivity() {
 
     private fun pickFile(action: String, type: String, code: Int) {
         val intent = Intent(action).addCategory(Intent.CATEGORY_OPENABLE).setType(type)
-        if (code == EXPORT) intent.putExtra(Intent.EXTRA_TITLE, "open-booster-presets.json")
+        if (code == EXPORT) intent.putExtra(Intent.EXTRA_TITLE, "downbooster-presets.json")
         try {
             startActivityForResult(intent, code)
         } catch (e: ActivityNotFoundException) {

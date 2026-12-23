@@ -45,7 +45,7 @@ object Report {
             |- Model: ${Build.MANUFACTURER} ${Build.MODEL} (${Build.DEVICE})
             |- Android: ${Build.VERSION.RELEASE} (API ${Build.VERSION.SDK_INT}), build ${Build.DISPLAY}
             |
-            |**Open Booster $version**
+            |**DownBooster $version**
             |- On: ${Booster.on}, output: ${Booster.output}
             |- Boost method: ${Booster.engine}, in use: ${Booster.activeEngine ?: "none"}
             |- Boost: ${sound.boost} dB of ${Booster.maxBoost} dB

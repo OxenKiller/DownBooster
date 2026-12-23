@@ -22,6 +22,8 @@ enum class Problem(val text: Int) {
     FAILED(R.string.effect_failed),
     /** Another app took control of the effect. */
     TAKEN(R.string.effect_taken),
+    /** Android may ignore global effects until it restarts, without telling us. */
+    BLOCKED(R.string.effect_blocked),
 }
 
 /** Which effect does the boosting. */
@@ -305,6 +307,16 @@ class Effects(private val session: Int = 0, private val onProblem: () -> Unit) {
         private const val FINE_BANDS = 31
         /** Places within a fine band where the curve is read. */
         private const val POINTS = 5
+
+        /** Ends an effect that outlived our process. Attaching to it again is what lets Android free it. */
+        fun removeLeftover(session: Int) = try {
+            DynamicsProcessing(0, session, null).run {
+                enabled = false
+                release()
+            }
+        } catch (e: RuntimeException) { // Most likely that player is gone too.
+            Log.i(TAG, "Nothing left on session $session: $e")
+        }
 
         /** This phone's equalizer, or null without one. */
         val bands by lazy { readBands() }

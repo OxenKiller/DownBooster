@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Open Booster</string>
+    <string name="app_name">DownBooster</string>
     <string name="boost">Refuerzo</string>
     <string name="equalizer">Ecualizador</string>
     <string name="settings">Ajustes</string>
@@ -52,9 +52,9 @@
     <string name="channel">Controles del refuerzo</string>
     <string name="widget_description">Cambia el refuerzo desde la pantalla de inicio</string>
     <string name="headphone_hint">Muchos teléfonos aplican el virtualizador solo a los auriculares, y Android puede silenciarlo mientras una app de música usa su propio ecualizador. Esta app no recibe aviso de ninguna de las dos cosas.</string>
-    <string name="eq_missing">Este teléfono no ofrece un ecualizador que Open Booster pueda usar.</string>
+    <string name="eq_missing">Este teléfono no ofrece un ecualizador que DownBooster pueda usar.</string>
     <string name="effect_failed">%1$s no funciona: este teléfono lo ha rechazado.</string>
-    <string name="effect_taken">%1$s no funciona: otra app de audio tomó el control. Cierra esa app y luego desactiva y activa Open Booster.</string>
+    <string name="effect_taken">%1$s no funciona: otra app de audio tomó el control. Cierra esa app y luego desactiva y activa DownBooster.</string>
     <string name="engine">Método de refuerzo</string>
     <string name="automatic">Automático</string>
     <string name="loudness_enhancer">LoudnessEnhancer</string>
@@ -62,7 +62,7 @@
     <string name="engine_hint">Si el refuerzo o el ecualizador no se notan, elige DynamicsProcessing. Android puede silenciar el otro método mientras una app de música usa su propio ecualizador. Al cambiarlo, el refuerzo vuelve a 0 dB.</string>
     <string name="engine_now">En uso: %1$s.</string>
     <string name="audible_title">¿Oyes el refuerzo?</string>
-    <string name="audible_message">A veces Android ignora el refuerzo sin avisar a esta app. Si no suena más fuerte, Open Booster puede usar otro método.</string>
+    <string name="audible_message">A veces Android ignora el refuerzo sin avisar a esta app. Si no suena más fuerte, DownBooster puede usar otro método.</string>
     <string name="audible_yes">Sí</string>
     <string name="audible_no">No, cambiar de método</string>
     <string name="check">Prueba</string>
@@ -105,7 +105,7 @@
     <string name="open_for_more">Abre la app para pasar de +12 dB.</string>
     <string name="floating">Botón flotante</string>
     <string name="floating_hint">Un pequeño botón sobre otras apps mientras el refuerzo está activado. Tócalo para ver los controles, arrástralo para moverlo, o mantenlo pulsado y desliza arriba o abajo para cambiar el refuerzo.</string>
-    <string name="floating_permission">Permite que Open Booster se muestre sobre otras apps y luego vuelve.</string>
+    <string name="floating_permission">Permite que DownBooster se muestre sobre otras apps y luego vuelve.</string>
     <string name="limit_note">La mayoría de la música ya está cerca del máximo, así que pasar de +12 dB ayuda sobre todo con el audio bajo.</string>
     <string name="loud_title">¿Pasar de +12 dB?</string>
     <string name="loud_warning">Un refuerzo tan alto puede distorsionar el sonido y dañar tus altavoces y tu oído. Súbelo despacio.</string>
@@ -193,7 +193,7 @@
     <string name="why_overlay">Opcional. Solo para el botón flotante.</string>
     <string name="why_microphone">Opcional. Solo para la comprobación de volumen, las barras de espectro y el cambiador de voz. Solo el cambiador de voz guarda sonido, y solo cuando pulsas Grabar.</string>
     <string name="why_unknown">Añadido por Android; esta app no lo usa.</string>
-    <string name="no_internet">Open Booster no tiene permiso de internet, así que no puede enviar nada a ningún sitio.</string>
+    <string name="no_internet">DownBooster no tiene permiso de internet, así que no puede enviar nada a ningún sitio.</string>
     <string-array name="vibration_levels">
         <item>Desactivada</item>
         <item>Suave</item>
@@ -245,9 +245,9 @@
     <string name="volume_of">Volumen de %1$s</string>
     <string name="remove_app">Quitar %1$s</string>
     <string name="needs_dnd">Android protege este volumen. Puedes permitir el acceso a No molestar en Ajustes, Panel y teclas de volumen.</string>
-    <string name="keys_label">Teclas de volumen de Open Booster</string>
-    <string name="keys_description">Permite que las teclas de volumen abran los controles de Open Booster y manejen tu música. Solo usa las teclas de volumen. No puede leer tu pantalla ni envía nada.</string>
-    <string name="keys_explanation">Android solo permite usar las teclas de volumen a un servicio de accesibilidad. Open Booster lo usa para esas teclas y nada más: no puede leer tu pantalla y la app no tiene acceso a internet.\n\nEn la página siguiente, elige Teclas de volumen de Open Booster y actívalo. Si Android dice que es un ajuste restringido, abre la información de la app Open Booster, toca el menú de arriba, elige Permitir ajustes restringidos y vuelve a intentarlo.</string>
+    <string name="keys_label">Teclas de volumen de DownBooster</string>
+    <string name="keys_description">Permite que las teclas de volumen abran los controles de DownBooster y manejen tu música. Solo usa las teclas de volumen. No puede leer tu pantalla ni envía nada.</string>
+    <string name="keys_explanation">Android solo permite usar las teclas de volumen a un servicio de accesibilidad. DownBooster lo usa para esas teclas y nada más: no puede leer tu pantalla y la app no tiene acceso a internet.\n\nEn la página siguiente, elige Teclas de volumen de DownBooster y actívalo. Si Android dice que es un ajuste restringido, abre la información de la app DownBooster, toca el menú de arriba, elige Permitir ajustes restringidos y vuelve a intentarlo.</string>
     <string name="apps_title">Apps que reforzar</string>
     <string name="per_app">Elegir qué apps reforzar</string>
     <string name="per_app_hint">Desactivado: se refuerza todo lo que oyes. Activado: cada app puede reforzarse o no, con su propio volumen. Funciona mientras el refuerzo está activado.</string>
@@ -255,7 +255,7 @@
     <string name="reach_front">Los reproductores que se anuncian se controlan por separado. En las demás apps, tu elección se aplica a todo el sonido mientras esa app está abierta.</string>
     <string name="reach_players">Ahora solo se pueden controlar los reproductores que se anuncian a Android. Toca abajo para llegar a otras apps.</string>
     <string name="access">Llegar a más apps</string>
-    <string name="access_hint">El acceso de uso permite a Open Booster ver qué app está abierta, para aplicar tu elección mientras la usas. No se usa para nada más.\n\nPara controlar cada app por separado, incluso en segundo plano, conecta el teléfono a un ordenador con depuración USB una vez y ejecuta:\n\n%1$s</string>
+    <string name="access_hint">El acceso de uso permite a DownBooster ver qué app está abierta, para aplicar tu elección mientras la usas. No se usa para nada más.\n\nPara controlar cada app por separado, incluso en segundo plano, conecta el teléfono a un ordenador con depuración USB una vez y ejecuta:\n\n%1$s</string>
     <string name="usage_access">Acceso de uso</string>
     <string name="copy_command">Copiar comando</string>
     <string name="command_copied">Comando copiado</string>
@@ -349,7 +349,7 @@
     <string name="when_on">Al activar el refuerzo</string>
     <string name="when_off">Al desactivar el refuerzo</string>
     <string name="when_limit">Al llegar al límite del refuerzo</string>
-    <string name="vibe_scope">Son solo para Open Booster. No cambian tu tono de llamada ni otras apps.</string>
+    <string name="vibe_scope">Son solo para DownBooster. No cambian tu tono de llamada ni otras apps.</string>
     <string name="voice_title">Cambiador de voz</string>
     <string name="voice_hint">Graba tu voz, elige un efecto y luego reprodúcela, guárdala o compártela. Funciona con grabaciones hechas aquí, no en llamadas ni en otras apps: Android no deja que una app cambie su micrófono.</string>
     <string name="voice_record">Grabar</string>
@@ -388,7 +388,7 @@
     <string name="together_off">Desactivar y restaurar todo</string>
     <string name="together_needs">Una app normal no puede cambiar esto. Hace falta conectar una vez un ordenador por USB o, si lo prefieres, la app gratuita Shizuku. Aplicar muestra el comando.</string>
     <string name="together_shizuku">Shizuku está activo, así que Aplicar funciona directamente.</string>
-    <string name="together_warning">Algunas apps se niegan a sonar así o pierden sus botones multimedia. Si pasa, quita la app y aplica de nuevo. Desactívalo antes de quitar Open Booster, porque el ajuste se queda en Android.</string>
+    <string name="together_warning">Algunas apps se niegan a sonar así o pierden sus botones multimedia. Si pasa, quita la app y aplica de nuevo. Desactívalo antes de quitar DownBooster, porque el ajuste se queda en Android.</string>
     <string name="together_active">suena a la vez</string>
     <string name="together_waiting">sin aplicar</string>
     <string name="together_undo_waiting">se restaurará</string>
@@ -397,5 +397,6 @@
     <string name="together_computer">Conecta el teléfono a un ordenador con depuración USB y ejecuta esto allí. Luego vuelve y toca Hecho, para poder deshacerlo más tarde.</string>
     <string name="together_did_it">Hecho</string>
     <string name="use_shizuku">Usar Shizuku</string>
-    <string name="why_shizuku">Opcional. Solo si usas la app Shizuku: permite a Open Booster pedirle los cambios que elijas.</string>
+    <string name="why_shizuku">Opcional. Solo si usas la app Shizuku: permite a DownBooster pedirle los cambios que elijas.</string>
+    <string name="effect_blocked">Es posible que %1$s no funcione: Android retiene efectos de antes de que se cerrara esta app. Reinicia el teléfono o refuerza apps por separado.</string>
 </resources>

@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 package app.openbooster;
 
-/** The only things Open Booster ever asks Shizuku to do. */
+/** The only things DownBooster ever asks Shizuku to do. */
 interface IHelper {
     void destroy() = 16777114; // Fixed by Shizuku.
     /** Lets this app see the audio session of every app. */

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Open Booster</string>
+    <string name="app_name">DownBooster</string>
     <string name="boost">Boost</string>
     <string name="equalizer">Equalizer</string>
     <string name="settings">Settings</string>
@@ -78,9 +78,9 @@
         <item>Hall</item>
     </string-array>
     <string name="headphone_hint">Many phones apply the virtualizer only to headphones, and Android can silence it while a music app uses its own equalizer. Neither is reported to this app.</string>
-    <string name="eq_missing">This phone doesn\'t offer an equalizer that Open Booster can use.</string>
+    <string name="eq_missing">This phone doesn\'t offer an equalizer that DownBooster can use.</string>
     <string name="effect_failed">%1$s isn\'t working: this phone refused it.</string>
-    <string name="effect_taken">%1$s isn\'t working: another audio app has taken control. Close that app, then turn Open Booster off and on.</string>
+    <string name="effect_taken">%1$s isn\'t working: another audio app has taken control. Close that app, then turn DownBooster off and on.</string>
     <string name="engine">Boost method</string>
     <string name="automatic">Automatic</string>
     <string name="loudness_enhancer">LoudnessEnhancer</string>
@@ -88,7 +88,7 @@
     <string name="engine_hint">If the boost or equalizer makes no difference, choose DynamicsProcessing. Android can silence the other method while a music app uses its own equalizer. Changing this sets the boost back to 0 dB.</string>
     <string name="engine_now">In use: %1$s.</string>
     <string name="audible_title">Can you hear the boost?</string>
-    <string name="audible_message">Android sometimes ignores the boost without telling this app. If it sounds no louder, Open Booster can use another method.</string>
+    <string name="audible_message">Android sometimes ignores the boost without telling this app. If it sounds no louder, DownBooster can use another method.</string>
     <string name="audible_yes">Yes</string>
     <string name="audible_no">No, switch method</string>
     <string name="check">Check</string>
@@ -133,7 +133,7 @@
     <string name="open_for_more">Open the app to go above +12 dB.</string>
     <string name="floating">Floating button</string>
     <string name="floating_hint">A small button above other apps while the booster is on. Tap it for sliders, drag it to move it, or hold it and slide up or down to change the boost.</string>
-    <string name="floating_permission">Allow Open Booster to display over other apps, then come back.</string>
+    <string name="floating_permission">Allow DownBooster to display over other apps, then come back.</string>
     <string name="limit_note">Most music is already near the maximum, so boosting past +12 dB mainly helps quiet audio.</string>
     <string name="loud_title">Go above +12 dB?</string>
     <string name="loud_warning">Boosting this much can distort the sound, and can damage your speakers and your hearing. Raise it slowly.</string>
@@ -196,7 +196,7 @@
     <string name="why_overlay">Optional. Only for the floating button.</string>
     <string name="why_microphone">Optional. Only for the loudness check, the spectrum bars and the voice changer. Only the voice changer saves sound, and only when you press Record.</string>
     <string name="why_unknown">Added by Android, not used by this app.</string>
-    <string name="no_internet">Open Booster doesn\'t have the internet permission, so it can\'t send anything anywhere.</string>
+    <string name="no_internet">DownBooster doesn\'t have the internet permission, so it can\'t send anything anywhere.</string>
     <string-array name="vibration_levels">
         <item>Off</item>
         <item>Light</item>
@@ -248,9 +248,9 @@
     <string name="volume_of">Volume of %1$s</string>
     <string name="remove_app">Remove %1$s</string>
     <string name="needs_dnd">Android protects this volume. You can allow Do Not Disturb access under Settings, Panel and volume keys.</string>
-    <string name="keys_label">Open Booster volume keys</string>
-    <string name="keys_description">Lets the volume keys open Open Booster\'s sliders and control your music. It handles only the volume keys. It can\'t read your screen and sends nothing anywhere.</string>
-    <string name="keys_explanation">Android lets only an accessibility service use the volume keys. Open Booster uses it for those keys and nothing else: it can\'t read your screen, and the app has no internet access.\n\nOn the next page, choose Open Booster volume keys and turn it on. If Android says it is a restricted setting, open App info for Open Booster, tap the menu at the top and choose Allow restricted settings, then try again.</string>
+    <string name="keys_label">DownBooster volume keys</string>
+    <string name="keys_description">Lets the volume keys open DownBooster\'s sliders and control your music. It handles only the volume keys. It can\'t read your screen and sends nothing anywhere.</string>
+    <string name="keys_explanation">Android lets only an accessibility service use the volume keys. DownBooster uses it for those keys and nothing else: it can\'t read your screen, and the app has no internet access.\n\nOn the next page, choose DownBooster volume keys and turn it on. If Android says it is a restricted setting, open App info for DownBooster, tap the menu at the top and choose Allow restricted settings, then try again.</string>
     <string name="apps_title">Apps to boost</string>
     <string name="per_app">Choose apps to boost</string>
     <string name="per_app_hint">Off: everything you hear is boosted. On: each app can be boosted or not, with a volume of its own. This works while the booster is on.</string>
@@ -258,7 +258,7 @@
     <string name="reach_front">Music players that announce themselves are controlled separately. For other apps, your choice applies to all sound while that app is open.</string>
     <string name="reach_players">Now only music players that announce themselves to Android can be controlled. Tap below to reach other apps.</string>
     <string name="access">Reach more apps</string>
-    <string name="access_hint">Usage access lets Open Booster see which app is open, so your choice for it applies while you use it. It is used for nothing else.\n\nTo control every app separately, even in the background, connect the phone to a computer with USB debugging once and run:\n\n%1$s</string>
+    <string name="access_hint">Usage access lets DownBooster see which app is open, so your choice for it applies while you use it. It is used for nothing else.\n\nTo control every app separately, even in the background, connect the phone to a computer with USB debugging once and run:\n\n%1$s</string>
     <string name="usage_access">Usage access</string>
     <string name="copy_command">Copy command</string>
     <string name="command_copied">Command copied</string>
@@ -352,7 +352,7 @@
     <string name="when_on">When the booster turns on</string>
     <string name="when_off">When the booster turns off</string>
     <string name="when_limit">When the boost reaches its limit</string>
-    <string name="vibe_scope">These are only for Open Booster. They don\'t change your ringtone or other apps.</string>
+    <string name="vibe_scope">These are only for DownBooster. They don\'t change your ringtone or other apps.</string>
     <string name="voice_title">Voice changer</string>
     <string name="voice_hint">Record your voice, choose an effect, then play, save or share it. It works on recordings made here, not on calls or in other apps: Android doesn\'t let an app change their microphone.</string>
     <string name="voice_record">Record</string>
@@ -391,7 +391,7 @@
     <string name="together_off">Turn off and restore everything</string>
     <string name="together_needs">A normal app isn\'t allowed to change this. It takes a computer connected once by USB, or the free Shizuku app if you prefer. Apply shows the command.</string>
     <string name="together_shizuku">Shizuku is running, so Apply works directly.</string>
-    <string name="together_warning">Some apps refuse to play this way, or lose their media buttons. If that happens, remove the app and apply again. Turn this off before removing Open Booster, because the setting stays in Android.</string>
+    <string name="together_warning">Some apps refuse to play this way, or lose their media buttons. If that happens, remove the app and apply again. Turn this off before removing DownBooster, because the setting stays in Android.</string>
     <string name="together_active">plays along</string>
     <string name="together_waiting">not applied yet</string>
     <string name="together_undo_waiting">will be restored</string>
@@ -400,5 +400,6 @@
     <string name="together_computer">Connect the phone to a computer with USB debugging and run this there. Then come back and tap Done, so it can be undone later.</string>
     <string name="together_did_it">Done</string>
     <string name="use_shizuku">Use Shizuku</string>
-    <string name="why_shizuku">Optional. Only if you use the Shizuku app: lets Open Booster ask it for the changes you choose.</string>
+    <string name="why_shizuku">Optional. Only if you use the Shizuku app: lets DownBooster ask it for the changes you choose.</string>
+    <string name="effect_blocked">%1$s may not be working: Android is still holding effects from before this app was stopped. Restart the phone, or boost single apps instead.</string>
 </resources>

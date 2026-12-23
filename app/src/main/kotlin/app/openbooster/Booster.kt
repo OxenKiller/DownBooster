@@ -12,6 +12,7 @@ import android.os.Build
 import android.os.Handler
 import android.os.Looper
 import android.os.SystemClock
+import android.provider.Settings
 import android.util.Log
 import org.json.JSONArray
 import org.json.JSONException
@@ -22,6 +23,8 @@ import org.json.JSONObject
 object Booster {
     /** Going higher needs the user to accept a warning first. */
     const val WARN_ABOVE_DB = 12f
+    private const val APP_EFFECTS = "appEffectsSinceBoot"
+    private const val BLOCKED = "blockedSinceBoot"
 
     var on = false
         private set
@@ -75,7 +78,10 @@ object Booster {
         get() = if (!perApp || AppSessions.seesAll(context)) null else front.app.takeIf { it !in sessions.open.values }
 
     val problems: Map<Kind, Problem>
-        get() = appEffects.values.fold(effects.problems.toMap()) { all, fx -> all + fx.problems }
+        get() {
+            val found = appEffects.values.fold(effects.problems.toMap()) { all, fx -> all + fx.problems }
+            return if (silenced(effects.engine)) mapOf(Kind.BOOST to Problem.BLOCKED) + found else found
+        }
     val activeEngine get() = effects.engine ?: Engine.DYNAMICS.takeIf { on && perApp }
     val surroundIdle get() = effects.surroundIdle || appEffects.values.any { it.surroundIdle }
     /** The equalizer's bands: as many as the user chose, or the phone's own. */
@@ -92,6 +98,9 @@ object Booster {
     private lateinit var prefs: SharedPreferences
     private lateinit var audio: AudioManager
     private val handler = Handler(Looper.getMainLooper())
+    /** The app was killed while boosting single apps, since the phone started. */
+    private var blocked = false
+    private val boot get() = Settings.Global.getInt(context.contentResolver, Settings.Global.BOOT_COUNT, 0).toString()
     private val effects = Effects(onProblem = ::changed)
     private val sessions by lazy { AppSessions(context, ::sessionsChanged) }
     private val front by lazy { FrontApp(context) { if (on && perApp) apply(stayPaused = true) else changed() } }
@@ -116,6 +125,7 @@ object Booster {
         perApp = prefs.getBoolean("perApp", perApp)
         boostOthers = prefs.getBoolean("boostOthers", boostOthers)
         apps = loadApps()
+        checkLeftovers()
         sessions.listen()
         output = currentOutput()
         loadSound()
@@ -372,7 +382,7 @@ object Booster {
             applyToApps()
         } else {
             releaseApps()
-            effects.apply(sound, engine, bassDb, hz)
+            effects.apply(sound, globalEngine, bassDb, hz)
         }
         if (paused) {
             bypassed = true
@@ -431,8 +441,8 @@ object Booster {
             // This app doesn't tell us its session, so treat everything the way it should be.
             appEffects.values.forEach { it.release() }
             appEffects.clear()
-            soundFor(whole)?.let { effects.apply(it, engine, bassDb, hz) } ?: effects.release()
-            return
+            soundFor(whole)?.let { effects.apply(it, globalEngine, bassDb, hz) } ?: effects.release()
+            return noteAppEffects()
         }
         effects.release()
         (appEffects.keys - sessions.open.keys).forEach { appEffects.remove(it)?.release() }
@@ -444,6 +454,7 @@ object Booster {
             // stays out of their way.
             else appEffects.getOrPut(session) { Effects(session, ::changed) }.apply(wanted, Engine.DYNAMICS, bassDb, hz)
         }
+        noteAppEffects()
     }
 
     /** Null when the app's sound should stay as it is. */
@@ -457,6 +468,31 @@ object Booster {
         }
     }
 
+    /**
+     * Android suspends most global effects while any app's own session has one. If this process dies
+     * meanwhile, its effects live on and the suspension stays until the next restart, although our
+     * global effect looks enabled. So remember the sessions, to notice and clean up afterwards.
+     */
+    private fun checkLeftovers() {
+        val left = Options.text(APP_EFFECTS)?.split(" ").orEmpty()
+        if (left.firstOrNull() == boot) {
+            Options.setText(BLOCKED, boot)
+            left.drop(1).mapNotNull { it.toIntOrNull() }.forEach(Effects::removeLeftover)
+        }
+        Options.setText(APP_EFFECTS, null)
+        blocked = Options.text(BLOCKED) == boot
+    }
+
+    private fun noteAppEffects() {
+        val now = if (appEffects.isEmpty()) null else (listOf(boot) + appEffects.keys).joinToString(" ")
+        if (now != Options.text(APP_EFFECTS)) Options.setText(APP_EFFECTS, now)
+    }
+
+    /** Whether a global effect of this kind may do nothing. Newer Android never suspends DynamicsProcessing. */
+    private fun silenced(engine: Engine?) = blocked && (engine == Engine.LOUDNESS || (engine != null && Build.VERSION.SDK_INT < 33))
+
+    private val globalEngine get() = if (blocked && engine == Engine.AUTO) Engine.DYNAMICS else engine
+
     private fun bypassAll(on: Boolean) {
         effects.bypass(on)
         appEffects.values.forEach { it.bypass(on) }
@@ -467,6 +503,7 @@ object Booster {
         front.stop()
         appEffects.values.forEach { it.release() }
         appEffects.clear()
+        noteAppEffects()
     }
 
     private fun releaseAll() {
