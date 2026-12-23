@@ -1,8 +1,17 @@
+# Build output
 .gradle/
 .kotlin/
 build/
+*.apk
+*.aab
+
+# This computer only
 .idea/
 *.iml
 local.properties
+.DS_Store
+
+# Signing: never publish these
 keystore.properties
 *.jks
+*.keystore

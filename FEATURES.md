@@ -74,9 +74,9 @@ Status: **DONE** works, with a test or real-phone check as proof. **PARTLY** som
 
 | ID | Feature | Status | Proof |
 |---|---|---|---|
-| R1 | AGPL-3.0-or-later, original code and art | DONE | LICENSE and file headers; no third-party libraries |
+| R1 | AGPL-3.0-or-later, original code and art | DONE | LICENSE and file headers; one optional-use library, the Shizuku client (MIT) |
 | R2 | No INTERNET permission | DONE | Checked in the final APK |
-| R3 | No ads, trackers, accounts or paywalls | DONE | No libraries at all |
+| R3 | No ads, trackers, accounts or paywalls | DONE | No such libraries; the only one is the Shizuku client |
 | R4 | Stays on in the background, releases effects on stop | DONE | Phone |
 | R5 | Failures are always shown | PARTLY | Code exists; not every failure was provoked |
 | R6 | TalkBack | PARTLY | No unlabelled controls found; not used with TalkBack itself |
