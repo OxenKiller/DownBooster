@@ -18,8 +18,8 @@ android {
         applicationId = "app.openbooster"
         minSdk = 28
         targetSdk = 37
-        versionCode = 16
-        versionName = "4.3"
+        versionCode = 17
+        versionName = "4.3.1"
     }
 
     signingConfigs {

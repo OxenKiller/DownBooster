@@ -413,8 +413,8 @@ class MainActivity : BoostPage() {
             if (Language.choose(this, Language.ALL[it])) recreate()
         }) { i -> Language.ALL.getOrNull(i)?.ifEmpty { null }?.let(Language::name) ?: getString(R.string.system_language) }
         button(look, { setting(R.string.theme, getString(Theme.chosen(this).label)) }) { open(ThemeActivity::class.java) }
-        button(look, { getString(R.string.customize_boost) }) { openCustomize(Tab.BOOST) }
         button(look, { getString(R.string.customize_eq) }) { openCustomize(Tab.EQUALIZER) }
+        button(look, { getString(R.string.customize_boost) }) { openCustomize(Tab.BOOST) }
         val strengths = resources.getStringArray(R.array.vibration_levels)
         choice(look, R.string.vibration, strengths.indices.toList(), { Booster.vibration }, {
             Booster.changeSettings(vibration = it)
