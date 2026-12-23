@@ -418,6 +418,7 @@ class MainActivity : PageActivity() {
         val page = R.id.page_settings
         button(page, { getString(R.string.apps_title) }) { open(AppsActivity::class.java) }
         button(page, { getString(R.string.panel_title) }) { open(PanelActivity::class.java) }
+        button(page, { getString(R.string.voice_title) }) { open(VoiceActivity::class.java) }
         choice(page, R.string.max_boost, MAX_BOOSTS, { Booster.maxBoost }, { Booster.changeSettings(maxBoost = it) }) {
             getString(R.string.db, it.toFloat())
         }
@@ -450,6 +451,7 @@ class MainActivity : PageActivity() {
             getString(R.string.db, it.toFloat())
         }
         val strengths = resources.getStringArray(R.array.vibration_levels)
+        button(page, { getString(R.string.vibe_title) }) { open(VibrationActivity::class.java) }
         choice(page, R.string.vibration, strengths.indices.toList(), { Booster.vibration }, {
             Booster.changeSettings(vibration = it)
             tick(boost)
@@ -510,6 +512,7 @@ class MainActivity : PageActivity() {
             Manifest.permission.RECORD_AUDIO to R.string.why_microphone,
             Manifest.permission.ACCESS_NOTIFICATION_POLICY to R.string.why_dnd,
             Manifest.permission.PACKAGE_USAGE_STATS to R.string.why_usage,
+            Manifest.permission.VIBRATE to R.string.why_vibrate,
             Manifest.permission.DUMP to R.string.why_dump,
         )
         val list = asked.flatMap { listOf(it.substringAfterLast('.'), getString(reasons[it] ?: R.string.why_unknown)) }

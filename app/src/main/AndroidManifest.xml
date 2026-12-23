@@ -9,10 +9,11 @@
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
     <!-- Optional, for the floating button only. Granted by the user in system settings. -->
     <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
-    <!-- Optional, for the loudness check only. Asked for when the user starts it. -->
+    <!-- Optional, for the loudness check, spectrum bars and voice changer. Asked for when the user starts one. -->
     <uses-permission android:name="android.permission.RECORD_AUDIO" />
     <!-- Optional, to find the audio session of every app. Android lets only a computer grant it. -->
     <uses-permission android:name="android.permission.DUMP" tools:ignore="ProtectedPermissions" />
+    <uses-permission android:name="android.permission.VIBRATE" />
     <!-- Optional, only for the ring and notification sliders: Android protects silence with it. -->
     <uses-permission android:name="android.permission.ACCESS_NOTIFICATION_POLICY" />
     <!-- Optional, to boost the app in front when it can't be controlled by itself. -->
@@ -74,6 +75,16 @@
         </service>
 
         <activity android:name=".AppsActivity" android:exported="false" android:label="@string/apps_title" />
+        <activity android:name=".VibrationActivity" android:exported="false" android:label="@string/vibe_title" />
+        <activity android:name=".VoiceActivity" android:exported="false" android:label="@string/voice_title" />
+
+        <!-- Hands a recording to the app the user shares it with, and nothing else. -->
+        <provider
+            android:name=".ShareProvider"
+            android:authorities="${applicationId}.share"
+            android:exported="false"
+            android:grantUriPermissions="true" />
+
         <activity android:name=".PanelActivity" android:exported="false" android:label="@string/panel_title" />
 
         <service

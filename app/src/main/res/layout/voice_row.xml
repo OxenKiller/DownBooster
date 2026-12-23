@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="16dp"
+    android:orientation="vertical">
+
+    <TextView android:id="@+id/voice_name" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="12dp" android:textColor="?attr/obText" android:textSize="16sp" />
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:baselineAligned="false" android:orientation="horizontal">
+
+        <Button android:id="@+id/voice_play" style="@style/Quick" />
+
+        <Button android:id="@+id/voice_save" style="@style/Quick" android:text="@string/save" />
+
+        <Button android:id="@+id/voice_share" style="@style/Quick" android:text="@string/voice_share" />
+
+        <Button android:id="@+id/voice_delete" style="@style/Quick" android:text="@string/delete" />
+    </LinearLayout>
+</LinearLayout>

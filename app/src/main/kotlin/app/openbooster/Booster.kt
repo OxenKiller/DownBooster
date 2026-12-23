@@ -126,7 +126,10 @@ object Booster {
 
     /** Applies and remembers [new], turning the booster on if needed. */
     fun change(new: Sound) {
+        val before = sound.boost
         sound = limited(new)
+        if (on && new.boost > sound.boost && before < sound.boost) Vibes.happened(context, Vibes.Event.LIMIT)
+        if (!on) Vibes.happened(context, Vibes.Event.ON)
         sound.save(prefs, output)
         boosts[output] = sound.boost
         if (memory) prefs.edit().putFloat("boost.$output", sound.boost).apply()
@@ -155,6 +158,7 @@ object Booster {
 
     /** Releases every effect. The next start is at 0 dB again, unless booster memory is on. */
     fun turnOff() {
+        if (on) Vibes.happened(context, Vibes.Event.OFF)
         on = false
         loudAllowed = false
         boosts.clear()

@@ -194,7 +194,7 @@
     <string name="why_service">Keeps the boost on while you use other apps.</string>
     <string name="why_notifications">Optional. Shows the boost controls in a notification.</string>
     <string name="why_overlay">Optional. Only for the floating button.</string>
-    <string name="why_microphone">Optional. Only for the loudness check and the spectrum bars. Nothing is recorded or saved.</string>
+    <string name="why_microphone">Optional. Only for the loudness check, the spectrum bars and the voice changer. Only the voice changer saves sound, and only when you press Record.</string>
     <string name="why_unknown">Added by Android, not used by this app.</string>
     <string name="no_internet">Open Booster doesn\'t have the internet permission, so it can\'t send anything anywhere.</string>
     <string-array name="vibration_levels">
@@ -334,4 +334,44 @@
         <item>Left</item>
         <item>Right</item>
     </string-array>
+    <string name="vibe_title">Vibration patterns</string>
+    <string name="vibe_hint">Draw on the timeline: left to right is 2 seconds, higher is stronger. Or build it with the buttons, a tenth of a second at a time.</string>
+    <string name="vibe_no_strength">Draw on the timeline: left to right is 2 seconds. This phone can only vibrate at one strength, so low, mid and high feel the same.</string>
+    <string name="vibe_missing">This phone has no vibration motor, so patterns can be drawn but not felt.</string>
+    <string name="vibe_timeline">Vibration timeline</string>
+    <string name="vibe_none">Pause</string>
+    <string name="vibe_low">Low</string>
+    <string name="vibe_mid">Mid</string>
+    <string name="vibe_high">High</string>
+    <string name="vibe_try">Try it</string>
+    <string name="vibe_clear">Clear</string>
+    <string name="vibe_edit">Edit</string>
+    <string name="vibe_full">The pattern is full. It can last 2 seconds.</string>
+    <string name="vibe_empty">Draw something first.</string>
+    <string name="vibe_nothing">You have no saved patterns yet.</string>
+    <string name="when_on">When the booster turns on</string>
+    <string name="when_off">When the booster turns off</string>
+    <string name="when_limit">When the boost reaches its limit</string>
+    <string name="vibe_scope">These are only for Open Booster. They don\'t change your ringtone or other apps.</string>
+    <string name="voice_title">Voice changer</string>
+    <string name="voice_hint">Record your voice, choose an effect, then play, save or share it. It works on recordings made here, not on calls or in other apps: Android doesn\'t let an app change their microphone.</string>
+    <string name="voice_record">Record</string>
+    <string name="voice_stop">Stop recording</string>
+    <string name="voice_effect">Effect</string>
+    <string name="voice_none">None</string>
+    <string name="voice_robot">Robot</string>
+    <string name="voice_deep">Deep</string>
+    <string name="voice_high">High</string>
+    <string name="voice_echo">Echo</string>
+    <string name="voice_lofi">Lo-fi</string>
+    <string name="voice_name">%1$s (%2$d:%3$02d)</string>
+    <string name="voice_play">Play</string>
+    <string name="voice_share">Share</string>
+    <string name="voice_saved">Recording saved</string>
+    <string name="voice_failed">Recording failed. Another app or a call may be using the microphone.</string>
+    <string name="voice_no_microphone">The voice changer needs the microphone.</string>
+    <string name="voice_delete_all">Delete all recordings</string>
+    <string name="voice_delete_sure">This can\'t be undone.</string>
+    <string name="voice_privacy">Recordings stay in this app, up to 3 minutes each, until you delete them or remove the app. The microphone is on only while you record.</string>
+    <string name="why_vibrate">Plays the vibration patterns you make.</string>
 </resources>

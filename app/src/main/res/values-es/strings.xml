@@ -191,7 +191,7 @@
     <string name="why_service">Mantiene el refuerzo mientras usas otras apps.</string>
     <string name="why_notifications">Opcional. Muestra los controles del refuerzo en una notificación.</string>
     <string name="why_overlay">Opcional. Solo para el botón flotante.</string>
-    <string name="why_microphone">Opcional. Solo para la prueba de volumen y las barras de espectro. No se graba ni se guarda nada.</string>
+    <string name="why_microphone">Opcional. Solo para la comprobación de volumen, las barras de espectro y el cambiador de voz. Solo el cambiador de voz guarda sonido, y solo cuando pulsas Grabar.</string>
     <string name="why_unknown">Añadido por Android; esta app no lo usa.</string>
     <string name="no_internet">Open Booster no tiene permiso de internet, así que no puede enviar nada a ningún sitio.</string>
     <string-array name="vibration_levels">
@@ -331,4 +331,44 @@
         <item>Izquierdo</item>
         <item>Derecho</item>
     </string-array>
+    <string name="vibe_title">Patrones de vibración</string>
+    <string name="vibe_hint">Dibuja en la línea de tiempo: de izquierda a derecha son 2 segundos y más alto es más fuerte. O constrúyelo con los botones, una décima de segundo cada vez.</string>
+    <string name="vibe_no_strength">Dibuja en la línea de tiempo: de izquierda a derecha son 2 segundos. Este teléfono solo puede vibrar con una fuerza, así que baja, media y alta se sienten igual.</string>
+    <string name="vibe_missing">Este teléfono no tiene motor de vibración: puedes dibujar patrones, pero no sentirlos.</string>
+    <string name="vibe_timeline">Línea de tiempo de la vibración</string>
+    <string name="vibe_none">Pausa</string>
+    <string name="vibe_low">Baja</string>
+    <string name="vibe_mid">Media</string>
+    <string name="vibe_high">Alta</string>
+    <string name="vibe_try">Probar</string>
+    <string name="vibe_clear">Borrar</string>
+    <string name="vibe_edit">Editar</string>
+    <string name="vibe_full">El patrón está lleno. Puede durar 2 segundos.</string>
+    <string name="vibe_empty">Dibuja algo primero.</string>
+    <string name="vibe_nothing">Aún no tienes patrones guardados.</string>
+    <string name="when_on">Al activar el refuerzo</string>
+    <string name="when_off">Al desactivar el refuerzo</string>
+    <string name="when_limit">Al llegar al límite del refuerzo</string>
+    <string name="vibe_scope">Son solo para Open Booster. No cambian tu tono de llamada ni otras apps.</string>
+    <string name="voice_title">Cambiador de voz</string>
+    <string name="voice_hint">Graba tu voz, elige un efecto y luego reprodúcela, guárdala o compártela. Funciona con grabaciones hechas aquí, no en llamadas ni en otras apps: Android no deja que una app cambie su micrófono.</string>
+    <string name="voice_record">Grabar</string>
+    <string name="voice_stop">Detener la grabación</string>
+    <string name="voice_effect">Efecto</string>
+    <string name="voice_none">Ninguno</string>
+    <string name="voice_robot">Robot</string>
+    <string name="voice_deep">Grave</string>
+    <string name="voice_high">Agudo</string>
+    <string name="voice_echo">Eco</string>
+    <string name="voice_lofi">Lo-fi</string>
+    <string name="voice_name">%1$s (%2$d:%3$02d)</string>
+    <string name="voice_play">Oír</string>
+    <string name="voice_share">Enviar</string>
+    <string name="voice_saved">Grabación guardada</string>
+    <string name="voice_failed">No se pudo grabar. Otra app o una llamada puede estar usando el micrófono.</string>
+    <string name="voice_no_microphone">El cambiador de voz necesita el micrófono.</string>
+    <string name="voice_delete_all">Eliminar todas las grabaciones</string>
+    <string name="voice_delete_sure">No se puede deshacer.</string>
+    <string name="voice_privacy">Las grabaciones se quedan en esta app, hasta 3 minutos cada una, hasta que las elimines o quites la app. El micrófono solo está activo mientras grabas.</string>
+    <string name="why_vibrate">Reproduce los patrones de vibración que creas.</string>
 </resources>

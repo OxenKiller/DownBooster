@@ -58,18 +58,17 @@ class PanelActivity : PageActivity() {
         look(R.string.look_side, R.array.panel_sides, { Options.panelSide }) { Options.panelSide = it }
     }
 
-    override fun onStart() {
-        super.onStart()
-        if (KeyService.running != null) waiting?.invoke()
-        waiting = null
-    }
-
     override fun onStop() {
         preview.hide()
         super.onStop()
     }
 
     override fun show() {
+        // Android may connect the service a moment after the user returns.
+        if (KeyService.running != null) waiting?.let {
+            waiting = null
+            it()
+        }
         if (Options.slots != listed) listSlots()
         super.show()
     }

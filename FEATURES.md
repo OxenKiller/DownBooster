@@ -18,7 +18,7 @@ Status: **DONE** works, with a test or real-phone check as proof. **PARTLY** som
 | V6 | Warning above 12 dB | DONE | Phone |
 | V7 | Loudness check, before and after | DONE | Phone: +9 dB set, +8.6 to +9.0 dB by microphone |
 | V8 | Boost on wired headphones and Bluetooth | PARTLY | Code exists; never tested on a real device |
-| V9 | Hold and slide on the floating button | MISSING | Today it only has − and + in 2 dB steps |
+| V9 | Hold and slide on the floating button | DONE | Emulator: half-dB steps both ways, stops at +12 dB |
 
 ## 2. Equalizer
 
@@ -32,7 +32,7 @@ Status: **DONE** works, with a test or real-phone check as proof. **PARTLY** som
 | E6 | Adjustable bass intensity | PARTLY | Code exists; the levels were not compared by measurement |
 | E7 | Short help notes | DONE | Emulator |
 | E8 | Unsupported effects disabled, with the reason | PARTLY | Idle virtualizer message seen on phone; no phone that lacks an effect was tested |
-| E9 | More control: 10-band equalizer and other band counts | MISSING | Planned earlier |
+| E9 | More control: 10-band equalizer and other band counts | PARTLY | Built; not tested yet |
 
 ## 3. Presets
 
@@ -51,8 +51,8 @@ Status: **DONE** works, with a test or real-phone check as proof. **PARTLY** som
 | C3 | Home screen widget | DONE | Emulator |
 | C4 | Floating button, off by default, asks when turned on | DONE | Phone: asks, shows over other apps, hides in the app; dragging on emulator |
 | C5 | Previous, play/pause, next through media keys | PARTLY | Code exists; no test on record |
-| C6 | Floating panel with sliders, like a sound assistant | MISSING | |
-| C7 | Choose which apps are boosted | PARTLY | Engine code compiles; never run, no screen for it yet |
+| C6 | Floating panel with sliders, like a sound assistant | DONE | Emulator: opens from the button with boost, media and app sliders |
+| C7 | Choose which apps are boosted | DONE | Emulator, measured: one app +6.0 dB while another stays at 0.0; also without computer access, by announced session and by app in front |
 
 ## 5. Settings
 
@@ -85,18 +85,18 @@ Status: **DONE** works, with a test or real-phone check as proof. **PARTLY** som
 
 | ID | Feature | Status | Proof |
 |---|---|---|---|
-| N1 | Volume step size | MISSING | |
-| N2 | Media manner mode | MISSING | |
+| N1 | Volume step size | PARTLY | Built; not tested yet |
+| N2 | Media manner mode | PARTLY | Built; not tested yet |
 | N3 | Vibration pattern maker | MISSING | |
 
 ## 8. New B: overlay and accessibility
 
 | ID | Feature | Status | Proof |
 |---|---|---|---|
-| N4 | Custom volume panel on the volume keys | MISSING | |
-| N5 | Choose and reorder sliders | MISSING | |
-| N6 | Panel looks | MISSING | |
-| N7 | Volume key shortcuts for media | MISSING | |
+| N4 | Custom volume panel on the volume keys | PARTLY | Emulator: opens, steps and closes; holding, camera rule still being checked |
+| N5 | Choose and reorder sliders | PARTLY | Built; not tested yet |
+| N6 | Panel looks | PARTLY | Built; not tested yet |
+| N7 | Volume key shortcuts for media | PARTLY | Built; being tested |
 
 ## 9. New C: advanced, Shizuku optional
 
@@ -104,8 +104,8 @@ No feature may depend on Shizuku alone: each needs another way to work, and the 
 
 | ID | Feature | Status | Proof |
 |---|---|---|---|
-| N8 | Separate volume for each app, add and delete | PARTLY | Shares the C7 engine, which compiles but has never run |
-| N9 | Dual slider for the app's own volume | MISSING | |
+| N8 | Separate volume for each app, add and delete | DONE | Emulator, measured: 50% lowers only that app by 12 dB; add and remove work |
+| N9 | Dual slider for the app's own volume | PARTLY | Built; not tested yet |
 | N10 | Chosen apps play at the same time, originals restored | MISSING | Needs a one-time computer command, or Shizuku as an option; a normal app can't change this alone |
 
 ## 10. New D: limited
