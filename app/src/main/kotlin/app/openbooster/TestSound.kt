@@ -49,6 +49,7 @@ class TestSound(context: Context) {
                 // Takes the same path as music players, which is where effects are applied.
                 .setPerformanceMode(AudioTrack.PERFORMANCE_MODE_POWER_SAVING).build()
             check(track.state == AudioTrack.STATE_INITIALIZED) { "No audio track" }
+            Booster.testSoundPlaying(track.audioSessionId)
             track.play()
             val second = oneSecond()
             var at = 0
@@ -60,6 +61,7 @@ class TestSound(context: Context) {
         } catch (e: RuntimeException) {
             Log.w("OpenBooster", "Test sound failed", e)
         } finally {
+            Booster.testSoundPlaying(0)
             track?.release()
         }
     }

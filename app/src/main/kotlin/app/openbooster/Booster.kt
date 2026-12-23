@@ -60,9 +60,22 @@ object Booster {
     /** Set after switching method, until the user says whether that helped. */
     var askAgain = false
 
-    val problems: Map<Kind, Problem> get() = effects.problems
-    val activeEngine get() = effects.engine
-    val surroundIdle get() = effects.surroundIdle
+    /** Boost only some apps, each through its own audio session, instead of everything together. */
+    var perApp = false
+        private set
+    /** With [perApp], whether apps without a choice of their own are boosted. */
+    var boostOthers = true
+        private set
+    /** Choices by package name. */
+    var apps = emptyMap<String, AppChoice>()
+        private set
+    /** Apps heard now that [perApp] can control. */
+    val playing get() = sessions.playing
+
+    val problems: Map<Kind, Problem>
+        get() = if (perApp) appEffects.values.fold(emptyMap()) { all, fx -> all + fx.problems } else effects.problems
+    val activeEngine get() = if (perApp) appEffects.values.firstNotNullOfOrNull { it.engine } else effects.engine
+    val surroundIdle get() = if (perApp) appEffects.values.any { it.surroundIdle } else effects.surroundIdle
     val eqBands get() = Effects.bands
     /** Whether the user has told us if the automatic boost method can be heard. */
     var methodConfirmed = false
@@ -75,7 +88,9 @@ object Booster {
     private lateinit var prefs: SharedPreferences
     private lateinit var audio: AudioManager
     private val handler = Handler(Looper.getMainLooper())
-    private val effects = Effects(::changed)
+    private val effects = Effects(onProblem = ::changed)
+    private val sessions by lazy { AppSessions(context, ::sessionsChanged) }
+    private val appEffects = mutableMapOf<Int, Effects>()
     /** Boost used on each output since the booster was turned on. */
     private val boosts = mutableMapOf<Output, Float>()
 
@@ -92,6 +107,10 @@ object Booster {
         spectrum = prefs.getBoolean("spectrum", spectrum)
         floating = prefs.getBoolean("floating", false)
         methodConfirmed = prefs.getBoolean("methodConfirmed", false)
+        perApp = prefs.getBoolean("perApp", perApp)
+        boostOthers = prefs.getBoolean("boostOthers", boostOthers)
+        apps = loadApps()
+        sessions.listen()
         output = currentOutput()
         loadSound()
         audio.registerAudioDeviceCallback(deviceCallback, handler)
@@ -123,7 +142,7 @@ object Booster {
         handler.removeCallbacks(timerTick)
         handler.removeCallbacks(applyNow)
         applyPending = false
-        effects.release()
+        releaseAll()
         changed()
     }
 
@@ -134,7 +153,7 @@ object Booster {
     fun compare(original: Boolean) {
         if (!on) return
         bypassed = original
-        effects.bypass(original)
+        bypassAll(original)
         changed()
     }
 
@@ -226,7 +245,7 @@ object Booster {
         switchOutput()
         // Attach afresh, in case the global mix moved to another hardware path.
         if (on) {
-            effects.release()
+            releaseAll()
             apply(stayPaused = true)
         }
         changed()
@@ -305,11 +324,101 @@ object Booster {
         applyPending = false
         bypassed = false
         val before = problems.toMap()
-        effects.apply(sound, engine, bassDb)
+        if (perApp) {
+            effects.release()
+            sessions.start()
+            applyToApps()
+        } else {
+            releaseApps()
+            effects.apply(sound, engine, bassDb)
+        }
         if (paused) {
             bypassed = true
-            effects.bypass(true)
+            bypassAll(true)
         }
         if (problems != before) changed()
+    }
+
+    // Single apps
+
+    fun changeApps(perApp: Boolean = this.perApp, boostOthers: Boolean = this.boostOthers, apps: Map<String, AppChoice> = this.apps) {
+        this.perApp = perApp
+        this.boostOthers = boostOthers
+        this.apps = apps
+        val json = JSONObject()
+        apps.forEach { (app, c) -> json.put(app, JSONObject().put("boost", c.boost).put("volume", c.volume)) }
+        prefs.edit().putBoolean("perApp", perApp).putBoolean("boostOthers", boostOthers).putString("apps", json.toString()).apply()
+        if (on) applySoon()
+        changed()
+    }
+
+    fun choiceFor(app: String) = apps[app] ?: AppChoice(boostOthers)
+
+    fun choose(app: String, choice: AppChoice) = changeApps(apps = apps + (app to choice))
+
+    /** Called with the audio session of our own test sound, or 0 when it ends. Any thread. */
+    fun testSoundPlaying(session: Int) {
+        handler.post { sessions.setOwn(session) }
+    }
+
+    /** Looks for playing apps again, for example after a permission was granted. */
+    fun findApps() {
+        if (on && perApp) sessions.start()
+    }
+
+    private fun loadApps(): Map<String, AppChoice> = try {
+        val json = JSONObject(prefs.getString("apps", null) ?: "{}")
+        json.keys().asSequence().associateWith { app ->
+            json.getJSONObject(app).let { AppChoice(it.getBoolean("boost"), it.getInt("volume").coerceIn(0, 100)) }
+        }
+    } catch (e: JSONException) {
+        emptyMap()
+    }
+
+    private fun sessionsChanged() {
+        if (on && perApp) {
+            applyToApps(onlyNew = true)
+            if (bypassed) bypassAll(true)
+        }
+        changed()
+    }
+
+    private fun applyToApps(onlyNew: Boolean = false) {
+        (appEffects.keys - sessions.open.keys).forEach { appEffects.remove(it)?.release() }
+        for ((session, app) in sessions.open) {
+            if (onlyNew && session in appEffects) continue
+            val wanted = soundFor(app)
+            if (wanted == null) appEffects.remove(session)?.release()
+            // Players often have equalizers of their own in their session. Only DynamicsProcessing
+            // stays out of their way.
+            else appEffects.getOrPut(session) { Effects(session, ::changed) }.apply(wanted, Engine.DYNAMICS, bassDb)
+        }
+    }
+
+    /** Null when the app's sound should stay as it is. */
+    private fun soundFor(app: String): Sound? {
+        if (app == context.packageName) return sound // Our test sound, to check the boost.
+        val choice = choiceFor(app)
+        return when {
+            choice.boost -> sound.copy(boost = sound.boost + choice.volumeDb)
+            choice.volume < 100 -> Sound(boost = choice.volumeDb)
+            else -> null
+        }
+    }
+
+    private fun bypassAll(on: Boolean) {
+        effects.bypass(on)
+        appEffects.values.forEach { it.bypass(on) }
+    }
+
+    private fun releaseApps() {
+        sessions.stop()
+        appEffects.values.forEach { it.release() }
+        appEffects.clear()
+    }
+
+    private fun releaseAll() {
+        effects.release()
+        releaseApps()
     }
 }

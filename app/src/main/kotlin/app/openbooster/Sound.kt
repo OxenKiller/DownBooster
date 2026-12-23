@@ -7,6 +7,7 @@ import org.json.JSONException
 import org.json.JSONObject
 import java.util.Locale
 import kotlin.math.ln
+import kotlin.math.log10
 
 /** Where sound is playing. Each output keeps its own [Sound] settings. */
 enum class Output(val label: Int) {
@@ -43,6 +44,16 @@ data class Sound(
                 Sound()
             }
         }
+    }
+}
+
+/** What the user wants for one app. [volume] is in percent of the phone's media volume. */
+data class AppChoice(val boost: Boolean, val volume: Int = 100) {
+    /** The volume as a change in dB. Squared, so that half way sounds about half as loud. */
+    val volumeDb get() = if (volume <= 0) SILENT_DB else maxOf(SILENT_DB, 40 * log10(volume / 100f))
+
+    private companion object {
+        const val SILENT_DB = -100f
     }
 }
 

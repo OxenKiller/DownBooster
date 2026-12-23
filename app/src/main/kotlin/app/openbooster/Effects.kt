@@ -30,10 +30,10 @@ enum class Engine(val label: Int) {
 }
 
 /**
- * Android's built-in effects on audio session 0: the global output mix, so they
- * affect whatever is playing in any app.
+ * Android's built-in effects on one audio session. Session 0 is the global output mix, so there
+ * they affect whatever is playing in any app.
  */
-class Effects(private val onProblem: () -> Unit) {
+class Effects(private val session: Int = 0, private val onProblem: () -> Unit) {
     private val active = mutableMapOf<Kind, AudioEffect>()
 
     private var fineGains: List<Float>? = null
@@ -73,7 +73,7 @@ class Effects(private val onProblem: () -> Unit) {
         val separate = active[Kind.BOOST] !is DynamicsProcessing
         use(Kind.EQUALIZER, separate && sound.eq.any { it != 0f }) { equalize(sound.eq) }
         use(Kind.BASS, separate && sound.bass > 0) {
-            val fx = active[Kind.BASS] as BassBoost? ?: BassBoost(0, SESSION).also { keep(Kind.BASS, it) }
+            val fx = active[Kind.BASS] as BassBoost? ?: BassBoost(0, session).also { keep(Kind.BASS, it) }
             fx.setStrength((sound.bass * 10 * bassDb / MAX_BASS_DB).toShort())
             check(fx.roundedStrength > 0) { "Strength ignored" }
         }
@@ -151,7 +151,7 @@ class Effects(private val onProblem: () -> Unit) {
 
     private fun boostWithLoudness(db: Float) {
         val fx = active[Kind.BOOST] as LoudnessEnhancer?
-            ?: LoudnessEnhancer(SESSION).also { keep(Kind.BOOST, it) }
+            ?: LoudnessEnhancer(session).also { keep(Kind.BOOST, it) }
         val millibels = (db * 100).toInt()
         fx.setTargetGain(millibels)
         check(abs(fx.targetGain - millibels) < 1) { "Gain ignored" }
@@ -167,7 +167,7 @@ class Effects(private val onProblem: () -> Unit) {
         fx.setLimiterAllChannelsTo(
             // It reacts to average loudness, so it needs this much room to keep short peaks from
             // crackling. Untouched sound skips it.
-            DynamicsProcessing.Limiter(true, sound != Sound(eqOn = sound.eqOn), 0, 1f, 60f, 50f, -6f, 0f)
+            DynamicsProcessing.Limiter(true, sound.copy(boost = maxOf(0f, sound.boost)) != Sound(eqOn = sound.eqOn), 0, 1f, 60f, 50f, -6f, 0f)
         )
         fx.setInputGainAllChannelsTo(sound.boost)
         check(abs(fx.getInputGainByChannelIndex(0) - sound.boost) < 0.1f) { "Gain ignored" }
@@ -196,7 +196,7 @@ class Effects(private val onProblem: () -> Unit) {
                 true, // limiter
             ).setPreferredFrameDuration(frameMs).build()
             try {
-                val fx = DynamicsProcessing(0, SESSION, config)
+                val fx = DynamicsProcessing(0, session, config)
                 val real = fx.config
                 Log.i(TAG, "DynamicsProcessing asked $frameMs ms, got ${real.preferredFrameDuration} ms, " +
                     "bands ${real.preEqBandCount}/${real.mbcBandCount}/${real.postEqBandCount}, " +
@@ -254,7 +254,7 @@ class Effects(private val onProblem: () -> Unit) {
     }
 
     private fun equalize(gains: List<Float>) {
-        val fx = active[Kind.EQUALIZER] as Equalizer? ?: Equalizer(0, SESSION).also { keep(Kind.EQUALIZER, it) }
+        val fx = active[Kind.EQUALIZER] as Equalizer? ?: Equalizer(0, session).also { keep(Kind.EQUALIZER, it) }
         check(fx.numberOfBands.toInt() == gains.size) { "Band count changed" }
         gains.forEachIndexed { i, db ->
             val millibels = (db * 100).toInt()
@@ -265,7 +265,7 @@ class Effects(private val onProblem: () -> Unit) {
 
     @Suppress("DEPRECATION") // Spatializer, the replacement, can't process other apps' audio.
     private fun surround(percent: Int) {
-        val fx = active[Kind.SURROUND] as Virtualizer? ?: Virtualizer(0, SESSION).also { keep(Kind.SURROUND, it) }
+        val fx = active[Kind.SURROUND] as Virtualizer? ?: Virtualizer(0, session).also { keep(Kind.SURROUND, it) }
         // Some phones have a mode for their own speakers; the rest work only with headphones.
         if (!fx.forceVirtualizationMode(Virtualizer.VIRTUALIZATION_MODE_AUTO)) {
             fx.forceVirtualizationMode(Virtualizer.VIRTUALIZATION_MODE_TRANSAURAL)
@@ -276,7 +276,6 @@ class Effects(private val onProblem: () -> Unit) {
 
     companion object {
         private const val TAG = "OpenBooster"
-        private const val SESSION = 0
         const val MAX_BASS_DB = 24
         private const val BASS_HZ = 120f
         private const val SUB_BASS_HZ = 55f
@@ -308,7 +307,7 @@ class Effects(private val onProblem: () -> Unit) {
 
         /** Asks the phone about its equalizer; null when it has none that we can use. */
         private fun readBands(): EqBands? = try {
-            val fx = Equalizer(0, SESSION)
+            val fx = Equalizer(0, 0)
             try {
                 val (min, max) = fx.bandLevelRange.map { it / 100f }
                 EqBands(List(fx.numberOfBands.toInt()) { fx.getCenterFreq(it.toShort()) / 1000f }, min, max)
