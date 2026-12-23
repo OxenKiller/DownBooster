@@ -44,7 +44,7 @@ class DropTarget(context: Context, val kind: Kind, private val size: Int, privat
         val r = size / 2f * (if (lit) GROWN else 1f) - density
         // Clear grey glass: what is behind stays visible, also with the finger on it.
         paint.style = Paint.Style.FILL
-        paint.color = if (lit) clear(accent, 0x66) else clear(GREY, 0x59)
+        paint.color = if (lit) clear(accent, 0x40) else clear(GREY, 0x26)
         canvas.drawCircle(x, y, r, paint)
         paint.style = Paint.Style.STROKE
         paint.strokeWidth = 2 * density
