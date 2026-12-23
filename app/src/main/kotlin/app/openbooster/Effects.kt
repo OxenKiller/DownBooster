@@ -399,17 +399,32 @@ class Effects(private val session: Int = 0, private val onProblem: () -> Unit) {
         /** Longer frames separate low notes better but delay the sound more. */
         private val FRAMES_MS = listOf(20f, 10f, 5f)
         private const val FINE_BANDS = 31
+        private const val LEFTOVER_TRIES = 3
         /** Places within a fine band where the curve is read. */
         private const val POINTS = 5
 
-        /** Ends an effect that outlived our process. Attaching to it again is what lets Android free it. */
-        fun removeLeftover(session: Int) = try {
-            DynamicsProcessing(0, session, null).run {
-                enabled = false
-                release()
+        /**
+         * Ends an effect that outlived our process, by attaching to it again. Android still counts it
+         * as enabled then, although it has just forgotten it: the first try fails on that and puts it
+         * right, so the next one works. Returns false if nothing could be attached.
+         */
+        fun removeLeftover(session: Int): Boolean {
+            repeat(LEFTOVER_TRIES) {
+                try {
+                    val fx = DynamicsProcessing(0, session, null)
+                    try {
+                        fx.setInputGainAllChannelsTo(0f)
+                        fx.enabled = true // Android ignores switching off what this new connection never switched on.
+                        fx.enabled = false
+                    } finally {
+                        fx.release()
+                    }
+                    return true
+                } catch (e: RuntimeException) { // Or that player is gone too.
+                    Log.i(TAG, "Leftover on session $session: $e")
+                }
             }
-        } catch (e: RuntimeException) { // Most likely that player is gone too.
-            Log.i(TAG, "Nothing left on session $session: $e")
+            return false
         }
 
         /** This phone's equalizer, or null without one. */

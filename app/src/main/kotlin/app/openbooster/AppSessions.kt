@@ -44,14 +44,26 @@ class AppSessions(private val context: Context, private val onChange: () -> Unit
 
     private val announcements = object : BroadcastReceiver() {
         override fun onReceive(c: Context, intent: Intent) {
-            val session = intent.getIntExtra(AudioEffect.EXTRA_AUDIO_SESSION, 0)
-            val app = intent.getStringExtra(AudioEffect.EXTRA_PACKAGE_NAME)
-            if (session <= 0) return
+            // Any app can send this, so don't trust what is in it.
+            val (session, app) = try {
+                intent.getIntExtra(AudioEffect.EXTRA_AUDIO_SESSION, 0) to intent.getStringExtra(AudioEffect.EXTRA_PACKAGE_NAME)
+            } catch (e: RuntimeException) { // Made to be unreadable.
+                return
+            }
+            if (session <= 0 || (app != null && !believable(app, if (Build.VERSION.SDK_INT >= 34) sentFromUid else Process.INVALID_UID))) return
             announced.remove(session)
             if (intent.action == AudioEffect.ACTION_OPEN_AUDIO_EFFECT_CONTROL_SESSION && app != null) announced[session] = app
             while (announced.size > MOST) announced.remove(announced.keys.first())
             refresh()
         }
+    }
+
+    /** Whether [app] exists and, where Android tells who sent the announcement, is the one that did. */
+    private fun believable(app: String, sender: Int) = try {
+        val uid = context.packageManager.getApplicationInfo(app, 0).uid
+        sender == Process.INVALID_UID || sender == uid || sender < Process.FIRST_APPLICATION_UID
+    } catch (e: PackageManager.NameNotFoundException) {
+        false
     }
 
     private val players = object : AudioManager.AudioPlaybackCallback() {

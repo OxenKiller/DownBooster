@@ -518,7 +518,7 @@ object Booster {
         val left = Options.text(APP_EFFECTS)?.split(" ").orEmpty()
         if (left.firstOrNull() == boot) {
             Options.setText(BLOCKED, boot)
-            left.drop(1).mapNotNull { it.toIntOrNull() }.forEach(Effects::removeLeftover)
+            left.drop(1).mapNotNull { it.toIntOrNull() }.forEach { Effects.removeLeftover(it) }
         }
         Options.setText(APP_EFFECTS, null)
         blocked = Options.text(BLOCKED) == boot
