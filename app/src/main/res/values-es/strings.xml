@@ -274,7 +274,7 @@
     <string name="sliders">Controles</string>
     <string name="sliders_hint">Añade, quita y ordena lo que muestra el panel. También puedes mantener pulsado un icono o botón del propio panel y arrastrarlo.</string>
     <string name="dual">Control doble</string>
-    <string name="dual_hint">Muestra el volumen propio de una app junto al volumen multimedia cuando está por debajo del 100 %.</string>
+    <string name="dual_hint" formatted="false">Muestra el volumen propio de una app junto al volumen multimedia cuando está por debajo del 100 % y la app no tiene su propio control.</string>
     <string name="dnd_access">Permitir el acceso a No molestar</string>
     <string name="dnd_hint">Solo hace falta para poner en silencio el tono o los avisos.</string>
     <string name="looks">Aspecto</string>
@@ -371,7 +371,7 @@
     <string name="voice_privacy">Las grabaciones se quedan en esta app, hasta 3 minutos cada una, hasta que las elimines o quites la app. El micrófono solo está activo mientras grabas.</string>
     <string name="why_vibrate">Reproduce los patrones de vibración que creas.</string>
     <string name="customize">Personalizar</string>
-    <string name="customize_hint">La copia pequeña muestra cómo quedará. El interruptor siempre queda arriba, y las barras de espectro también deben estar activadas en Ajustes.</string>
+    <string name="customize_hint">La copia pequeña muestra cómo quedará. El interruptor siempre queda arriba.</string>
     <string name="customize_reset">Volver al diseño original</string>
     <string name="section_knob">Rueda del refuerzo</string>
     <string name="section_quick">Botones rápidos</string>
@@ -401,7 +401,7 @@
     <string name="panel_buttons_hint">Añádelos, quítalos o muévelos. Sin Cerrar, toca fuera del panel para cerrarlo.</string>
     <string name="loud_ask">Avisar antes de superar +12 dB</string>
     <string name="group_boost">Refuerzo</string>
-    <string name="group_boost_about">Máximo, graves, método, temporizador</string>
+    <string name="group_boost_about">Máximo, graves, método</string>
     <string name="group_volume">Volumen</string>
     <string name="group_volume_about">Silencio con el teléfono, pasos, personalizar</string>
     <string name="group_tools">Apps y herramientas</string>
@@ -409,7 +409,7 @@
     <string name="group_panel">Botón flotante y panel</string>
     <string name="group_panel_about">Teclas de volumen, controles, aspecto</string>
     <string name="group_look">Aspecto y tacto</string>
-    <string name="group_look_about">Idioma, tema, vibración, barras de espectro</string>
+    <string name="group_look_about">Idioma, tema, vibración</string>
     <string name="group_help">Ayuda e información</string>
     <string name="group_help_about">Informar de un problema, consejos, preguntas, licencia</string>
     <string name="group_eq_more">Ajustes guardados y compartir</string>
@@ -423,10 +423,13 @@
     <string name="access_ways">Formas de llegar a más apps</string>
     <string name="customize_boost">Personalizar pestañas y la página de refuerzo</string>
     <string name="key_app">Las teclas cambian la app abierta</string>
-    <string name="key_app_hint">Mientras una app que controlas está abierta y suena, las teclas cambian su propio volumen y no el multimedia. Al 100% suben el volumen multimedia. Requiere el refuerzo y \"Apps que reforzar\" activados, y funciona mejor con acceso de uso.</string>
+    <string name="key_app_hint" formatted="false">Mientras una app que controlas está abierta y suena, las teclas cambian su propio volumen y no el multimedia. Al 100% suben el volumen multimedia. Requiere el refuerzo y \"Apps que reforzar\" activados, y funciona mejor con acceso de uso.</string>
     <string name="tabs">Pestañas</string>
     <string name="tabs_about">Orden de Refuerzo, Ecualizador, Prueba y Ajustes</string>
     <string name="tabs_hint">La primera se abre al iniciar la app. Refuerzo y Ajustes siempre se quedan.</string>
     <string name="parts">Página de refuerzo</string>
-    <string name="parts_about">Mueve, quita o añade sus partes</string>
+    <string name="parts_about">Barras de espectro y el orden de sus partes</string>
+    <string name="group_timer">Apagado automático y recordar refuerzo</string>
+    <string name="group_timer_about">Temporizador: %1$s · Recordar: %2$s</string>
+    <string name="yes_on">Activado</string>
 </resources>

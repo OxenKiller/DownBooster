@@ -1,6 +1,9 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 package app.openbooster
 
+import android.Manifest
+import android.app.AlertDialog
+import android.content.pm.PackageManager
 import android.os.Bundle
 import android.view.View
 import android.view.ViewGroup
@@ -26,9 +29,11 @@ class CustomizeActivity : BoostPage() {
         tabList = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
         findViewById<ViewGroup>(tabs).addView(tabList)
         val parts = group(page, "parts", R.string.parts) { getString(R.string.parts_about) }
+        toggle(parts, R.string.spectrum, ::spectrumOn, ::setSpectrum)
+        note(parts, R.string.spectrum_hint)
         list = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
         findViewById<ViewGroup>(parts).addView(list)
-        button(page, { getString(R.string.customize_reset) }, { Options.sections != Options.DEFAULT_SECTIONS || Options.tabs != Tab.entries }) {
+        button(page, { getString(R.string.customize_reset) }, { shown(Options.sections) != shown(Options.DEFAULT_SECTIONS) || Options.tabs != Tab.entries }) {
             Options.sections = Options.DEFAULT_SECTIONS
             Options.tabs = Tab.entries
         }
@@ -37,8 +42,8 @@ class CustomizeActivity : BoostPage() {
         for (other in listOf(R.id.page_eq, R.id.page_check, R.id.page_settings)) copy.findViewById<View>(other).visibility = View.GONE
         copy.findViewById<Button>(R.id.tab_boost).setTextColor(themeColor(R.attr.obAccent))
         copy.findViewById<SpectrumView>(R.id.spectrum).apply {
-            visibility = if (Booster.spectrum) View.VISIBLE else View.GONE
             showExample()
+            updates += { visibility = if (spectrumOn()) View.VISIBLE else View.GONE }
         }
         pinPreview(copy, 0.5f, fullWidth = true).let { (scroller, picture) ->
             preview = scroller
@@ -54,13 +59,48 @@ class CustomizeActivity : BoostPage() {
             order(tabList, Tab.entries, Options.tabs, { getString(it.label) }, { null }, canRemove = Tab::canHide) { Options.tabs = it }
         }
         val before = listed
-        val now = Options.sections
+        val now = shown(Options.sections)
         if (now != before) {
             listed = now
-            order(list, Section.entries, now, { getString(it.label) }, { null }) { Options.sections = it }
+            order(list, shown(Section.entries), now, { getString(it.label) }, { null }) {
+                if (spectrumOn() && Section.SPECTRUM !in it) useSpectrum(false) // First, so that its row goes too.
+                Options.sections = it
+            }
         }
         super.show()
         if (before != null && now != before) now.withIndex().firstOrNull { (i, s) -> before.getOrNull(i) != s }?.let { reveal(it.value) }
+    }
+
+    private fun spectrumOn() = Booster.spectrum && canListen()
+
+    /** The spectrum bars are listed only while they are on, so that one switch decides. */
+    private fun shown(sections: List<Section>) = sections.filter { it != Section.SPECTRUM || spectrumOn() }
+
+    private fun useSpectrum(on: Boolean) {
+        Booster.changeSettings(spectrum = on)
+        if (on && Section.SPECTRUM !in Options.sections) {
+            val at = Options.sections.indexOf(Section.KNOB) + 1 // Below the knob, or first without it.
+            Options.sections = Options.sections.toMutableList().apply { add(at, Section.SPECTRUM) }
+        }
+    }
+
+    override fun onRequestPermissionsResult(code: Int, permissions: Array<out String>, results: IntArray) {
+        if (results.firstOrNull() == PackageManager.PERMISSION_GRANTED) return useSpectrum(true)
+        toast(R.string.spectrum_no_permission)
+        show()
+    }
+
+    private fun setSpectrum(on: Boolean) {
+        if (!on || canListen()) return useSpectrum(on)
+        AlertDialog.Builder(this)
+            .setTitle(R.string.spectrum)
+            .setMessage(R.string.spectrum_explanation)
+            .setPositiveButton(R.string.go_on) { _, _ ->
+                requestPermissions(arrayOf(Manifest.permission.RECORD_AUDIO), 0)
+            }
+            .setNegativeButton(R.string.not_now, null)
+            .setOnDismissListener { show() } // Puts the switch back.
+            .show()
     }
 
     /** Brings the part that changed into view and flashes it. */

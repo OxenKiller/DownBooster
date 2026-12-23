@@ -1,6 +1,8 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 package app.openbooster
 
+import android.Manifest
+import android.content.pm.PackageManager
 import android.media.AudioManager
 import android.view.View
 import android.view.ViewGroup
@@ -33,6 +35,9 @@ abstract class BoostPage : PageActivity() {
         updates += ::arrange
         updates += ::arrangeTabs
     }
+
+    protected fun canListen() =
+        checkSelfPermission(Manifest.permission.RECORD_AUDIO) == PackageManager.PERMISSION_GRANTED
 
     private var arranged: List<Section>? = null
 

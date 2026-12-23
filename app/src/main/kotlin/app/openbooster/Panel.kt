@@ -133,7 +133,8 @@ class Panel(private val base: Context, private val type: Int, private val onHide
     fun refresh() {
         val frame = view as Frame? ?: return
         val apps = if (Slot.APPS in Options.slots && Booster.perApp) shownApps() else listOfNotNull(focus)
-        val wanted = listOf(Options.slots, Options.buttons, apps, dualApp() ?: "", Booster.perApp, Options.panelColor, Options.panelSize, focus ?: "")
+        dual = dualApp(apps)
+        val wanted = listOf(Options.slots, Options.buttons, apps, dual ?: "", Booster.perApp, Options.panelColor, Options.panelSize, focus ?: "")
         // Rebuilding would take the slider away from under the finger.
         if (wanted != built && !moving && bars.none { it.held }) {
             built = wanted
@@ -151,8 +152,11 @@ class Panel(private val base: Context, private val type: Int, private val onHide
     private fun shownApps() = (listOfNotNull(focus) + Booster.playing + Booster.apps.filterValues { it.volume < 100 }.keys).distinct().take(8)
 
     /** The app whose own volume is shown beside the media volume. */
-    private fun dualApp() = if (!Options.dualSlider || !Booster.perApp || Slot.MEDIA !in Options.slots) null
-    else Booster.playing.firstOrNull { Booster.choiceFor(it).volume < 100 }
+    private var dual: String? = null
+
+    /** Leaves out [shown], the apps that already have a slider, so that none appears twice. */
+    private fun dualApp(shown: List<String>) = if (!Options.dualSlider || !Booster.perApp || Slot.MEDIA !in Options.slots) null
+    else Booster.playing.firstOrNull { it !in shown && Booster.choiceFor(it).volume < 100 }
 
     private fun build(apps: List<String>): View {
         val row = LinearLayout(context)
@@ -258,9 +262,8 @@ class Panel(private val base: Context, private val type: Int, private val onHide
     }
 
     private fun volume(slot: Slot, stream: Int): View {
-        val dual = if (slot == Slot.MEDIA) dualApp() else null
         return column(
-            context.getString(slot.label), context.getDrawable(slot.icon), true, slim = dual,
+            context.getString(slot.label), context.getDrawable(slot.icon), true, slim = dual.takeIf { slot == Slot.MEDIA },
             onSlide = { setVolume(stream, it) },
         ) { bar ->
             bar.min = audio.getStreamMinVolume(stream)

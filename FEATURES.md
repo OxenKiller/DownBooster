@@ -65,10 +65,10 @@ Status: **DONE** works, with a test or real-phone check as proof. **PARTLY** som
 | S2 | Booster memory, off by default | DONE | Phone: off starts at 0 dB, on starts at the last boost |
 | S3 | Themes: light, dark, system, black with red | DONE | Phone and emulator |
 | S4 | English and Spanish | DONE | Emulator |
-| S5 | Spectrum bars, off by default, explained first | DONE | Emulator |
+| S5 | Spectrum bars, off by default, explained first | DONE | Emulator 9 and 17: switched on, removed and moved in Customize this page |
 | S6 | FAQ, license, permission list, phone tips | DONE | Phone |
 | S7 | Source code link and issue reports on GitHub | DONE | Emulator: Source code and Report issue open GitHub; address is OxenKilled/DownBooster |
-| S8 | Sleep timer | DONE | Emulator |
+| S8 | Sleep timer | DONE | Emulator 9 and 17: set from its card, whose heading shows the time left |
 | S9 | Asks whether the boost is audible, switches method | DONE | Emulator, Android 9 and 13 |
 
 ## 6. Rules
@@ -109,7 +109,7 @@ No feature may depend on Shizuku alone: each needs another way to work, and the 
 | ID | Feature | Status | Proof |
 |---|---|---|---|
 | N8 | Separate volume for each app, add and delete | DONE | Emulator, measured: 50% lowers only that app by 12 dB; add and remove work |
-| N9 | Dual slider for the app's own volume | DONE | Emulator: appears below 100%, follows the app volume, goes away at 100% |
+| N9 | Dual slider for the app's own volume | DONE | Emulator 17: appears below 100%, follows the app volume, left out when the app already has a slider |
 | N10 | Chosen apps play at the same time, originals restored | DONE | Emulator, measured: second app normally silences the first; with the setting both play; undo restores it. By computer command and by Shizuku |
 
 ## 10. New D: limited

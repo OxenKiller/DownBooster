@@ -97,10 +97,6 @@ class MainActivity : BoostPage() {
         val granted = results.firstOrNull() == PackageManager.PERMISSION_GRANTED
         when (code) {
             ASK_MICROPHONE -> if (granted) meter.start() else toast(R.string.check_no_permission)
-            ASK_SPECTRUM -> if (granted) Booster.changeSettings(spectrum = true) else {
-                toast(R.string.spectrum_no_permission)
-                show()
-            }
         }
     }
 
@@ -380,13 +376,16 @@ class MainActivity : BoostPage() {
                 hint + " " + getString(R.string.engine_now, getString(it.label))
             } ?: hint
         }
-        add(boosting, R.layout.divider)
-        toggle(boosting, R.string.memory, { Booster.memory }) { Booster.changeSettings(memory = it) }
-        note(boosting, R.string.memory_hint)
-        choice(boosting, R.string.timer, TIMERS, { Booster.timerMinutes }, Booster::setTimer, { Booster.on }) {
-            if (it > 0) getString(R.string.minutes, it) else getString(R.string.off)
-        }
         note(boosting, R.string.outputs_hint)
+
+        // Its heading shows both settings, so they can be found and read without opening it.
+        fun timer(minutes: Int) = if (minutes > 0) getString(R.string.minutes, minutes) else getString(R.string.off)
+        val saving = group(R.id.page_settings, "timer", R.string.group_timer) {
+            getString(R.string.group_timer_about, timer(Booster.timerMinutes), getString(if (Booster.memory) R.string.yes_on else R.string.off))
+        }
+        choice(saving, R.string.timer, TIMERS, { Booster.timerMinutes }, Booster::setTimer, { Booster.on }, ::timer)
+        toggle(saving, R.string.memory, { Booster.memory }) { Booster.changeSettings(memory = it) }
+        note(saving, R.string.memory_hint)
 
         val volume = card("volume", R.string.group_volume, R.string.group_volume_about)
         toggle(volume, R.string.manner, { Options.manner }) { Options.manner = it }
@@ -422,8 +421,6 @@ class MainActivity : BoostPage() {
             Booster.changeSettings(vibration = it)
             tick(boost)
         }) { strengths[it] }
-        toggle(look, R.string.spectrum, { Booster.spectrum && canListen() }, ::setSpectrum)
-        note(look, R.string.spectrum_hint)
 
         val help = card("help", R.string.group_help, R.string.group_help_about)
         button(help, { getString(R.string.report) }) { report() }
@@ -489,22 +486,6 @@ class MainActivity : BoostPage() {
     }
 
     // Spectrum
-
-    private fun canListen() =
-        checkSelfPermission(Manifest.permission.RECORD_AUDIO) == PackageManager.PERMISSION_GRANTED
-
-    private fun setSpectrum(on: Boolean) {
-        if (!on || canListen()) return Booster.changeSettings(spectrum = on)
-        AlertDialog.Builder(this)
-            .setTitle(R.string.spectrum)
-            .setMessage(R.string.spectrum_explanation)
-            .setPositiveButton(R.string.go_on) { _, _ ->
-                requestPermissions(arrayOf(Manifest.permission.RECORD_AUDIO), ASK_SPECTRUM)
-            }
-            .setNegativeButton(R.string.not_now, null)
-            .setOnDismissListener { show() } // Puts the switch back.
-            .show()
-    }
 
     private fun showSpectrum() {
         val on = Booster.spectrum && canListen()
@@ -679,7 +660,6 @@ class MainActivity : BoostPage() {
 
     companion object {
         private const val ASK_MICROPHONE = 1
-        private const val ASK_SPECTRUM = 2
         private const val EXPORT = 3
         private const val IMPORT = 4
         private const val MAX_FILE = 1_000_000
