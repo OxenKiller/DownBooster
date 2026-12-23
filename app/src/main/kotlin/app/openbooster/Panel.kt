@@ -219,7 +219,10 @@ class Panel(private val base: Context, private val type: Int, private val onHide
             LevelBar(context, PanelLook.accent(context)).apply {
                 contentDescription = label
                 this.onSlide = slide
-                this.onRelease = released
+                this.onRelease = {
+                    released()
+                    refresh() // What had to wait while the finger was down.
+                }
                 layoutParams = LinearLayout.LayoutParams(dp((width * scale).toInt()), height).apply { setMargins(dp(3), 0, dp(3), 0) }
                 bars += this
                 updates += { bring(this) }
@@ -261,7 +264,8 @@ class Panel(private val base: Context, private val type: Int, private val onHide
         return LinearLayout(context).apply {
             orientation = LinearLayout.VERTICAL
             gravity = Gravity.CENTER_HORIZONTAL
-            addView(sliders)
+            // Without this, two sliders side by side are squeezed to the width of the name.
+            addView(sliders, LinearLayout.LayoutParams(LinearLayout.LayoutParams.WRAP_CONTENT, LinearLayout.LayoutParams.WRAP_CONTENT))
             addView(picture)
             addView(label)
         }
