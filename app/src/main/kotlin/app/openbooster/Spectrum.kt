@@ -55,6 +55,12 @@ class SpectrumView(context: Context, attrs: AttributeSet?) : View(context, attrs
         invalidate()
     }
 
+    /** Made-up bars, for a preview without listening. */
+    fun showExample() {
+        for (i in bars.indices) bars[i] = 0.35f + 0.3f * kotlin.math.sin(i * 0.9f)
+        invalidate()
+    }
+
     private fun measure(rate: Int) {
         val hzPerBin = rate.toFloat() / fft.size
         for (i in 0 until BARS) {

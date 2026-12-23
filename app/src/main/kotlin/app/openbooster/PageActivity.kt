@@ -19,6 +19,7 @@ import android.os.Looper
 import android.provider.Settings
 import android.text.InputType
 import android.util.Log
+import android.view.Gravity
 import android.view.HapticFeedbackConstants
 import android.view.KeyEvent
 import android.view.View
@@ -30,6 +31,7 @@ import android.widget.EditText
 import android.widget.FrameLayout
 import android.widget.LinearLayout
 import android.widget.ProgressBar
+import android.widget.ScrollView
 import android.widget.SeekBar
 import android.widget.Switch
 import android.widget.TextView
@@ -242,8 +244,44 @@ abstract class PageActivity : Activity() {
         (layoutParams as LinearLayout.LayoutParams).topMargin = (28 * resources.displayMetrics.density).toInt()
     }
 
+    /**
+     * Keeps a small copy of [content] in view above the page, or beside it when the screen is wide.
+     * Screen readers skip it, because the list below says the same.
+     */
+    protected fun pinPreview(content: View, scale: Float, fullWidth: Boolean): Pair<ScrollView, Miniature> {
+        val root = findViewById<LinearLayout>(R.id.root)
+        val page = findViewById<View>(R.id.scroll)
+        val space = (12 * resources.displayMetrics.density).toInt()
+        val screen = resources.displayMetrics
+        val beside = screen.widthPixels > screen.heightPixels
+        val small = Miniature(this, content, scale, fullWidth)
+        val preview = object : ScrollView(this) {
+            override fun onMeasure(widthSpec: Int, heightSpec: Int) = super.onMeasure(
+                widthSpec, if (beside) heightSpec else MeasureSpec.makeMeasureSpec(screen.heightPixels * 2 / 5, MeasureSpec.AT_MOST),
+            )
+        }
+        preview.importantForAccessibility = View.IMPORTANT_FOR_ACCESSIBILITY_NO_HIDE_DESCENDANTS
+        preview.addView(LinearLayout(this).apply {
+            gravity = Gravity.CENTER_HORIZONTAL
+            setPadding(space, space, space, space)
+            addView(small, LinearLayout.LayoutParams.WRAP_CONTENT, LinearLayout.LayoutParams.WRAP_CONTENT)
+        })
+        preview.setBackgroundColor(themeColor(R.attr.obSurface))
+        if (fullWidth) content.setBackgroundColor(themeColor(R.attr.obBackground))
+        if (beside) {
+            root.removeView(page)
+            val row = LinearLayout(this)
+            row.addView(preview, LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.MATCH_PARENT, 1f))
+            row.addView(page, LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.MATCH_PARENT, 1f))
+            root.addView(row, LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, 0, 1f))
+        } else {
+            root.addView(preview, root.indexOfChild(page), LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT))
+        }
+        return preview to small
+    }
+
     /** Fills [list] with rows to move, remove and add things: the [chosen] ones first, in order. */
-    protected fun <T> order(list: LinearLayout, all: List<T>, chosen: List<T>, name: (T) -> String, icon: (T) -> Int?, set: (List<T>) -> Unit) {
+    protected fun <T> order(list: LinearLayout, all: List<T>, chosen: List<T>, name: (T) -> String, icon: (T) -> Int?, least: Int = 1, set: (List<T>) -> Unit) {
         list.removeAllViews()
         for (item in chosen + (all - chosen.toSet())) {
             val row = layoutInflater.inflate(R.layout.slot_row, list, false)
@@ -264,7 +302,7 @@ abstract class PageActivity : Activity() {
             fun moved(by: Int) = chosen.toMutableList().apply { add(at + by, removeAt(at)) }
             control(R.id.slot_up, R.string.move_up, at > 0) { moved(-1) }
             control(R.id.slot_down, R.string.move_down, at >= 0 && at < chosen.lastIndex) { moved(+1) }
-            control(R.id.slot_toggle, if (at >= 0) R.string.remove_app else R.string.add_slot, at < 0 || chosen.size > 1) {
+            control(R.id.slot_toggle, if (at >= 0) R.string.remove_app else R.string.add_slot, at < 0 || chosen.size > least) {
                 if (at >= 0) chosen - item else chosen + item
             }.text = if (at >= 0) "×" else "+"
         }

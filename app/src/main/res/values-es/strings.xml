@@ -372,7 +372,7 @@
     <string name="voice_privacy">Las grabaciones se quedan en esta app, hasta 3 minutos cada una, hasta que las elimines o quites la app. El micrófono solo está activo mientras grabas.</string>
     <string name="why_vibrate">Reproduce los patrones de vibración que creas.</string>
     <string name="customize">Personalizar esta página</string>
-    <string name="customize_hint">Mueve, quita o añade partes de la página de refuerzo. El interruptor siempre queda arriba, y las barras de espectro también deben estar activadas en Ajustes.</string>
+    <string name="customize_hint">Mueve, quita o añade partes de la página de refuerzo. La copia pequeña muestra cómo quedará. El interruptor siempre queda arriba, y las barras de espectro también deben estar activadas en Ajustes.</string>
     <string name="customize_reset">Volver al diseño original</string>
     <string name="section_knob">Rueda del refuerzo</string>
     <string name="section_quick">Botones rápidos</string>
@@ -399,4 +399,5 @@
     <string name="use_shizuku">Usar Shizuku</string>
     <string name="why_shizuku">Opcional. Solo si usas la app Shizuku: permite a DownBooster pedirle los cambios que elijas.</string>
     <string name="effect_blocked">Es posible que %1$s no funcione: Android retiene efectos de antes de que se cerrara esta app. Reinicia el teléfono o refuerza apps por separado.</string>
+    <string name="panel_buttons_hint">Añádelos, quítalos o muévelos. Sin Cerrar, toca fuera del panel para cerrarlo.</string>
 </resources>

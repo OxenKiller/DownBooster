@@ -14,7 +14,6 @@ import kotlin.math.sin
 
 /** The panel's background, with the texture and light chosen by the user. All drawn, no pictures. */
 class PanelLook(private val c: Context) : Drawable() {
-    private val accent = accent(c)
     private val density = c.resources.displayMetrics.density
     private val paint = Paint(Paint.ANTI_ALIAS_FLAG)
     private val shape = Path()
@@ -61,7 +60,7 @@ class PanelLook(private val c: Context) : Drawable() {
         canvas.restore()
 
         paint.style = Paint.Style.STROKE
-        paint.color = accent
+        paint.color = accent(c)
         val light = Options.panelLight
         if (light != NO_LIGHT) {
             val strength = if (light == BREATHE) 0.65f + 0.35f * sin(SystemClock.uptimeMillis() % 3000 / 3000f * 2 * PI).toFloat() else 1f

@@ -45,6 +45,7 @@ class PanelActivity : PageActivity() {
         note(page, R.string.dnd_hint)
 
         heading(page, R.string.panel_buttons)
+        note(page, R.string.panel_buttons_hint)
         buttonList = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
         findViewById<ViewGroup>(page).addView(buttonList)
 
@@ -58,7 +59,10 @@ class PanelActivity : PageActivity() {
         look(R.string.look_texture, R.array.panel_textures, { Options.panelTexture }) { Options.panelTexture = it }
         look(R.string.look_size, R.array.panel_sizes, { Options.panelSize }) { Options.panelSize = it }
         look(R.string.look_side, R.array.panel_sides, { Options.panelSide }) { Options.panelSide = it }
+        pinPreview(example.embed(), 0.6f, fullWidth = false)
     }
+
+    private val example by lazy { Panel(this, WindowManager.LayoutParams.TYPE_APPLICATION) }
 
     override fun onStop() {
         preview.hide()
@@ -72,8 +76,9 @@ class PanelActivity : PageActivity() {
         }
         if (Options.buttons != listedButtons) {
             listedButtons = Options.buttons
-            order(buttonList, PanelButton.entries, Options.buttons, { getString(it.label) }, { null }) { Options.buttons = it }
+            order(buttonList, PanelButton.entries, Options.buttons, { getString(it.label) }, { null }, least = 0) { Options.buttons = it }
         }
+        example.refresh()
         super.show()
     }
 

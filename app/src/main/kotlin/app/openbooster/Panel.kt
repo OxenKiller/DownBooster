@@ -84,6 +84,14 @@ class Panel(private val base: Context, private val type: Int, private val onHide
         stayOpen()
     }
 
+    /** The panel as a view to place on a page of our own, instead of above other apps. Keep it current with [refresh]. */
+    fun embed(): View {
+        val frame = Frame(context)
+        view = frame
+        refresh()
+        return frame
+    }
+
     fun hide() {
         val old = view ?: return
         view = null
@@ -119,10 +127,10 @@ class Panel(private val base: Context, private val type: Int, private val onHide
         }
     }
 
-    private fun refresh() {
+    fun refresh() {
         val frame = view as Frame? ?: return
         val apps = if (Slot.APPS in Options.slots && Booster.perApp) shownApps() else emptyList()
-        val wanted = listOf(Options.slots, Options.buttons, apps, dualApp() ?: "", Booster.perApp)
+        val wanted = listOf(Options.slots, Options.buttons, apps, dualApp() ?: "", Booster.perApp, Options.panelColor, Options.panelSize)
         // Rebuilding would take the slider away from under the finger.
         if (wanted != built && !moving && bars.none { it.held }) {
             built = wanted
@@ -133,6 +141,7 @@ class Panel(private val base: Context, private val type: Int, private val onHide
             frame.addView(build(apps))
         }
         updates.forEach { it() }
+        frame.invalidate() // The light and texture may have changed.
     }
 
     /** Apps heard now, and those with a volume of their own. */

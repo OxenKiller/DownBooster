@@ -375,7 +375,7 @@
     <string name="voice_privacy">Recordings stay in this app, up to 3 minutes each, until you delete them or remove the app. The microphone is on only while you record.</string>
     <string name="why_vibrate">Plays the vibration patterns you make.</string>
     <string name="customize">Customize this page</string>
-    <string name="customize_hint">Move, remove or add parts of the Boost page. The on/off switch always stays at the top, and spectrum bars also need to be on in Settings.</string>
+    <string name="customize_hint">Move, remove or add parts of the Boost page. The small copy shows how it will look. The on/off switch always stays at the top, and spectrum bars also need to be on in Settings.</string>
     <string name="customize_reset">Back to the original layout</string>
     <string name="section_knob">Boost knob</string>
     <string name="section_quick">Quick buttons</string>
@@ -402,4 +402,5 @@
     <string name="use_shizuku">Use Shizuku</string>
     <string name="why_shizuku">Optional. Only if you use the Shizuku app: lets DownBooster ask it for the changes you choose.</string>
     <string name="effect_blocked">%1$s may not be working: Android is still holding effects from before this app was stopped. Restart the phone, or boost single apps instead.</string>
+    <string name="panel_buttons_hint">Add, remove or move them. Without Close, tap anywhere outside the panel to close it.</string>
 </resources>
