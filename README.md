@@ -1,7 +1,9 @@
-# DownBooster: volume booster & equalizer for Android
+# DownBooster
 
-A free, open-source volume booster, equalizer and sound panel.
-No ads, no tracking, no accounts, and no internet permission.
+Make your phone louder without being spied on. A free, open-source volume booster, equalizer and
+sound panel for Android. No ads, trackers, accounts or internet permission.
+
+**Start low:** high boost can damage speakers or hearing.
 
 ## Features
 
@@ -85,7 +87,7 @@ of them. The app shows the exact command.
 - Don't run two booster or equalizer apps at once: they compete for the same effects.
 
 So far it has been tested on a Pixel 10a and on emulators with Android 9, 13 and 17.
-Reports from other phones are welcome.
+Reports from other phones are welcome: [open an issue](https://github.com/OxenKilled/DownBooster/issues).
 
 ## Build
 

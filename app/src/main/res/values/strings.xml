@@ -114,7 +114,7 @@
     <string name="check_noisy">The room is louder than the phone, so this can\'t be measured. Turn the media volume up or find a quieter place, then check again.</string>
     <string name="check_privacy">Only loudness is measured. No sound is recorded or saved, and this app has no internet access. Levels are relative, not a calibrated sound meter.</string>
     <!-- "owner/name" of the project on GitHub. Reports can only be copied while this is empty. -->
-    <string name="github_project" translatable="false"></string>
+    <string name="github_project" translatable="false">OxenKilled/DownBooster</string>
     <string name="thanks">Okay, thank you!</string>
     <string name="method_switched">Switched to another method</string>
     <string name="method_switched_message">The boost is back at 0 dB. Now raise it to %1$s and listen again.</string>

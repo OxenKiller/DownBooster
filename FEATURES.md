@@ -14,7 +14,7 @@ Status: **DONE** works, with a test or real-phone check as proof. **PARTLY** som
 | V2 | System media volume slider | DONE | Emulator |
 | V3 | Quick buttons: Mute, 30, 60, 100, 125, 150, 175%, Max | DONE | Emulator |
 | V4 | 100% = 0 dB, Max = chosen limit | DONE | Emulator |
-| V5 | Maximum boost 5 to 30 dB, default 12 | PARTLY | All seven limits are in the code; not each one tested |
+| V5 | Maximum boost 5 to 30 dB, default 12 | DONE | Emulator, measured: 5, 10, 12, 15, 20, 25 and 30 dB each give exactly that |
 | V6 | Warning above 12 dB | DONE | Phone; emulator: asked once, remembered after off/on and restart, can be switched back on |
 | V7 | Loudness check, before and after | DONE | Phone: +9 dB set, +8.6 to +9.0 dB by microphone |
 | V8 | Boost on wired headphones and Bluetooth | PARTLY | Code exists; never tested on a real device |
@@ -30,17 +30,17 @@ Status: **DONE** works, with a test or real-phone check as proof. **PARTLY** som
 | E3 | Bass boost knob | DONE | Phone, signal log; steady to about 0.1 dB on emulator |
 | E4 | Virtualizer knob | PARTLY | Phone: runs, but idle on the speaker; needs a headphone test |
 | E5 | Sub-bass control | DONE | Phone, signal log (the small speaker can't play it) |
-| E6 | Adjustable bass intensity | PARTLY | Code exists; the levels were not compared by measurement |
+| E6 | Adjustable bass intensity | DONE | Emulator, measured at 31 Hz: 6, 12, 18 and 24 dB give +5.9, +11.8, +17.7 and +23.6 |
 | E7 | Short help notes | DONE | Emulator |
 | E8 | Unsupported effects disabled, with the reason | PARTLY | Idle virtualizer message seen on phone; no phone that lacks an effect was tested |
-| E9 | More control: 10-band equalizer and other band counts | PARTLY | Built; not tested yet |
+| E9 | More control: 10-band equalizer and other band counts | DONE | Emulator, measured: 5, 10, 15, 31 and the phone's own bands; the curve is kept when switching to finer bands |
 
 ## 3. Presets
 
 | ID | Feature | Status | Proof |
 |---|---|---|---|
 | P1 | 24 built-in presets with original curves | DONE | Emulator, measured at ten frequencies: all 24 within 0.5 dB of their curves; Deep, Treble and Vocals also on the phone |
-| P2 | Save, rename, edit, delete | PARTLY | Phone: save, rename, delete; editing by "Replace" not confirmed |
+| P2 | Save, rename, edit, delete | DONE | Phone: save, rename, delete; emulator: Replace |
 | P3 | Import and export as a local file | DONE | Emulator |
 
 ## 4. Controls
@@ -51,7 +51,7 @@ Status: **DONE** works, with a test or real-phone check as proof. **PARTLY** som
 | C2 | Quick Settings tile | DONE | Emulator |
 | C3 | Home screen widget | DONE | Emulator |
 | C4 | Floating button, off by default, asks when turned on | DONE | Phone: asks, shows over other apps, hides in the app; dragging on emulator |
-| C5 | Previous, play/pause, next through media keys | PARTLY | Code exists; no test on record |
+| C5 | Previous, play/pause, next through media keys | DONE | Emulator: a player received all three keys |
 | C6 | Floating panel with sliders, like a sound assistant | DONE | Emulator: opens from the button with boost, media and app sliders |
 | C7 | Choose which apps are boosted | DONE | Emulator, measured: one app +6.0 dB while another stays at 0.0; also without computer access, by announced session and by app in front |
 | C8 | Drag sliders and buttons to another place in the panel | DONE | Emulator |
@@ -60,13 +60,13 @@ Status: **DONE** works, with a test or real-phone check as proof. **PARTLY** som
 
 | ID | Feature | Status | Proof |
 |---|---|---|---|
-| S1 | Vibration strength, off to strong | PARTLY | Code exists; strengths not compared on phone |
+| S1 | Vibration strength, off to strong | PARTLY | Emulator: off sends nothing; light, medium and strong send three different vibrations. How they feel was not compared on phone |
 | S2 | Booster memory, off by default | DONE | Phone: off starts at 0 dB, on starts at the last boost |
 | S3 | Themes: light, dark, system, black with red | DONE | Phone and emulator |
 | S4 | English and Spanish | DONE | Emulator |
 | S5 | Spectrum bars, off by default, explained first | DONE | Emulator |
 | S6 | FAQ, license, permission list, phone tips | DONE | Phone |
-| S7 | Source code link and issue reports on GitHub | PARTLY | Works by copying; the project has no GitHub address yet |
+| S7 | Source code link and issue reports on GitHub | DONE | Emulator: Source code and Report issue open GitHub; address is OxenKilled/DownBooster |
 | S8 | Sleep timer | DONE | Emulator |
 | S9 | Asks whether the boost is audible, switches method | DONE | Emulator, Android 9 and 13 |
 
