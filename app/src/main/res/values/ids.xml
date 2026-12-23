@@ -3,4 +3,5 @@
     <item name="louder" type="id" />
     <item name="quieter" type="id" />
     <item name="remove" type="id" />
+    <item name="hide" type="id" />
 </resources>

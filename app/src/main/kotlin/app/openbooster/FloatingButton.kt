@@ -4,15 +4,14 @@ package app.openbooster
 import android.annotation.SuppressLint
 import android.content.Context
 import android.graphics.PixelFormat
+import android.graphics.Rect
 import android.graphics.drawable.GradientDrawable
-import android.graphics.drawable.InsetDrawable
 import android.os.Build
 import android.os.Handler
 import android.os.Looper
 import android.provider.Settings
 import android.util.DisplayMetrics
 import android.util.Log
-import android.util.TypedValue
 import android.view.Gravity
 import android.view.HapticFeedbackConstants
 import android.view.MotionEvent
@@ -30,7 +29,7 @@ import kotlin.math.roundToInt
 /**
  * A small round button that stays above other apps while the booster is on.
  * Tap for the panel, drag to move it, or hold and slide up or down to change the boost.
- * Meanwhile a × shows at the bottom; letting go there removes the button.
+ * Meanwhile two circles show at the bottom; letting go there hides the button or turns it off.
  */
 class FloatingButton(private val base: Context) {
     private var context: Context = base
@@ -56,7 +55,8 @@ class FloatingButton(private val base: Context) {
 
     /** Shows, updates or removes the button to match the current state. */
     fun refresh() {
-        if (!Booster.on || !Booster.floating || PageActivity.visible || !allowed(base)) {
+        if (PageActivity.visible) hidden = false
+        if (!Booster.on || !Booster.floating || hidden || PageActivity.visible || !allowed(base)) {
             panel.hide()
             return removeButton()
         }
@@ -83,7 +83,7 @@ class FloatingButton(private val base: Context) {
     private fun removeButton() {
         handler.removeCallbacksAndMessages(null)
         showGuide(false)
-        showBin(false)
+        showTargets(false)
         view?.let(windows::removeView)
         view = null
     }
@@ -109,6 +109,8 @@ class FloatingButton(private val base: Context) {
             }
             setOnTouchListener(Touch())
             accessibilityDelegate = actions
+            // Otherwise a drag from the edge of the screen can turn into Android's back gesture.
+            if (Build.VERSION.SDK_INT >= 29) systemGestureExclusionRects = listOf(Rect(0, 0, size, size))
         }
         return try {
             windows.addView(new, place)
@@ -127,14 +129,16 @@ class FloatingButton(private val base: Context) {
             super.onInitializeAccessibilityNodeInfo(host, info)
             info.addAction(AccessibilityNodeInfo.AccessibilityAction(R.id.louder, context.getString(R.string.louder)))
             info.addAction(AccessibilityNodeInfo.AccessibilityAction(R.id.quieter, context.getString(R.string.quieter)))
-            info.addAction(AccessibilityNodeInfo.AccessibilityAction(R.id.remove, context.getString(R.string.floating_remove)))
+            info.addAction(AccessibilityNodeInfo.AccessibilityAction(R.id.hide, context.getString(R.string.floating_hide)))
+            info.addAction(AccessibilityNodeInfo.AccessibilityAction(R.id.remove, context.getString(R.string.floating_off)))
         }
 
         override fun performAccessibilityAction(host: View, action: Int, args: android.os.Bundle?): Boolean {
             when (action) {
                 R.id.louder -> Booster.setBoost(base, Booster.sound.boost + Options.stepDb)
                 R.id.quieter -> Booster.setBoost(base, Booster.sound.boost - Options.stepDb)
-                R.id.remove -> discard()
+                R.id.hide -> discard(DropTarget.Kind.HIDE)
+                R.id.remove -> discard(DropTarget.Kind.OFF)
                 else -> return super.performAccessibilityAction(host, action, args)
             }
             return true
@@ -174,65 +178,46 @@ class FloatingButton(private val base: Context) {
         }
     }
 
-    private var bin: TextView? = null
-    private var overBin = false
+    private val targets = mutableListOf<DropTarget>()
+    private var over: DropTarget? = null
 
-    /** The × to drop the button on. It never takes touches. */
-    private fun showBin(show: Boolean) {
-        overBin = false
+    /** The circles to drop the button on: one hides it for now, one turns it off. They never take touches. */
+    private fun showTargets(show: Boolean) {
+        over = null
         if (!show) {
-            bin?.let(windows::removeView)
-            bin = null
-            return
+            targets.forEach(windows::removeView)
+            return targets.clear()
         }
-        if (bin != null) return
+        if (targets.isNotEmpty()) return
         val screen = Screen()
-        val size = screen.binSize * 5 / 4 // Room to grow.
-        val new = TextView(context).apply {
-            text = "×"
-            setTextSize(TypedValue.COMPLEX_UNIT_PX, screen.binSize * 0.55f)
-            gravity = Gravity.CENTER
-            includeFontPadding = false
-            importantForAccessibility = View.IMPORTANT_FOR_ACCESSIBILITY_NO // There is an action for it.
-        }
-        val at = params(
-            WindowManager.LayoutParams.FLAG_NOT_FOCUSABLE or WindowManager.LayoutParams.FLAG_NOT_TOUCHABLE or
-                WindowManager.LayoutParams.FLAG_LAYOUT_IN_SCREEN or WindowManager.LayoutParams.FLAG_LAYOUT_NO_LIMITS,
-        ).apply {
-            gravity = Gravity.TOP or Gravity.LEFT
-            width = size
-            height = size
-            x = (screen.width - size) / 2
-            y = screen.binMiddle - size / 2
-            // Measured on the whole screen, whatever bars and cutouts this phone has.
-            if (Build.VERSION.SDK_INT >= 30) {
-                fitInsetsTypes = 0
-                layoutInDisplayCutoutMode = WindowManager.LayoutParams.LAYOUT_IN_DISPLAY_CUTOUT_MODE_ALWAYS
-            } else layoutInDisplayCutoutMode = WindowManager.LayoutParams.LAYOUT_IN_DISPLAY_CUTOUT_MODE_SHORT_EDGES
-        }
-        try {
-            windows.addView(new, at)
-            bin = new
-            light(false)
-        } catch (e: RuntimeException) {
-            Log.w("OpenBooster", "Bin refused", e)
-        }
-    }
-
-    private fun light(on: Boolean) {
-        val shown = bin ?: return
         val accent = Theme.exact(context, Part.FLOAT_EDGE) ?: PanelLook.accent(context)
-        shown.setTextColor(if (on) Colors.strongest(accent) else context.themeColor(R.attr.obText))
-        // The circle has room to grow within its window.
-        shown.background = InsetDrawable(GradientDrawable().apply {
-            shape = GradientDrawable.OVAL
-            // See-through, so that what is below can still be recognized.
-            setColor((if (on) accent else context.themeColor(R.attr.obBackground)) and 0xFFFFFF or ((if (on) 0xE6 else 0xA6) shl 24))
-            setStroke(dp(2), accent and 0xFFFFFF or (0xCC shl 24))
-        }, if (on) 0 else shown.layoutParams.width / 10)
+        DropTarget.Kind.entries.forEachIndexed { i, kind ->
+            val new = DropTarget(context, kind, screen.binSize, accent)
+            val at = params(
+                WindowManager.LayoutParams.FLAG_NOT_FOCUSABLE or WindowManager.LayoutParams.FLAG_NOT_TOUCHABLE or
+                    WindowManager.LayoutParams.FLAG_LAYOUT_IN_SCREEN or WindowManager.LayoutParams.FLAG_LAYOUT_NO_LIMITS,
+            ).apply {
+                gravity = Gravity.TOP or Gravity.LEFT
+                width = new.fullWidth
+                height = new.fullHeight
+                x = screen.width / 2 - if (i == 0) width else 0
+                y = screen.binMiddle - new.middleY
+                // Measured on the whole screen, whatever bars and cutouts this phone has.
+                if (Build.VERSION.SDK_INT >= 30) {
+                    fitInsetsTypes = 0
+                    layoutInDisplayCutoutMode = WindowManager.LayoutParams.LAYOUT_IN_DISPLAY_CUTOUT_MODE_ALWAYS
+                } else layoutInDisplayCutoutMode = WindowManager.LayoutParams.LAYOUT_IN_DISPLAY_CUTOUT_MODE_SHORT_EDGES
+            }
+            try {
+                windows.addView(new, at)
+                targets += new
+            } catch (e: RuntimeException) {
+                Log.w("OpenBooster", "Target refused", e)
+            }
+        }
     }
 
-    /** The whole screen in its current rotation, and where the × fits on it. */
+    /** The whole screen in its current rotation, and where the circles fit on it. */
     private inner class Screen {
         val width: Int
         val height: Int
@@ -265,23 +250,29 @@ class FloatingButton(private val base: Context) {
         val binMiddle = height - maxOf((height * 0.083f).toInt(), bar + dp(8) + binSize / 2)
     }
 
-    /** Whether the finger is on or near the ×, which lights up then. */
-    private fun checkBin(x: Float, y: Float): Boolean {
-        val shown = bin ?: return false
-        val at = IntArray(2).also(shown::getLocationOnScreen)
-        val near = hypot(x - at[0] - shown.width / 2f, y - at[1] - shown.height / 2f) < shown.width * 0.75f
-        if (near != overBin) {
-            overBin = near
-            light(near)
-            if (near) view?.performHapticFeedback(HapticFeedbackConstants.LONG_PRESS)
+    /** Lights up the target that the finger is on or near, and returns it. */
+    private fun findTarget(x: Float, y: Float): DropTarget? {
+        fun distance(target: DropTarget): Float {
+            val at = IntArray(2).also(target::getLocationOnScreen)
+            return hypot(x - at[0] - target.width / 2f, y - at[1] - target.middleY)
+        }
+        val near = targets.minByOrNull(::distance)?.takeIf { distance(it) < it.width * 0.6f }
+        if (near != over) {
+            over = near
+            targets.forEach { it.lit = it == near }
+            if (near != null) view?.performHapticFeedback(HapticFeedbackConstants.LONG_PRESS)
         }
         return near
     }
 
-    /** Takes the button away but leaves the booster on. */
-    private fun discard() {
-        Booster.changeSettings(floating = false)
-        Toast.makeText(context, R.string.floating_removed, Toast.LENGTH_LONG).show()
+    /** Takes the button away, for now or for good. The booster stays on. */
+    private fun discard(kind: DropTarget.Kind) {
+        if (kind == DropTarget.Kind.OFF) Booster.changeSettings(floating = false) else {
+            hidden = true
+            refresh()
+        }
+        val text = if (kind == DropTarget.Kind.OFF) R.string.floating_removed else R.string.floating_hidden
+        Toast.makeText(context, text, Toast.LENGTH_LONG).show()
     }
 
     private fun update(bar: LevelBar) {
@@ -306,7 +297,7 @@ class FloatingButton(private val base: Context) {
             view?.performHapticFeedback(HapticFeedbackConstants.LONG_PRESS)
             handler.removeCallbacks(fade)
             showGuide(true)
-            showBin(true)
+            showTargets(true)
         }
 
         override fun onTouch(v: View, event: MotionEvent): Boolean {
@@ -324,7 +315,7 @@ class FloatingButton(private val base: Context) {
                     handler.postDelayed(hold, HOLD_MS)
                 }
                 MotionEvent.ACTION_MOVE -> when {
-                    sliding -> if (!reached(event)) slide(v, -dy)
+                    sliding -> if (reached(event) == null) slide(v, -dy)
                     dragging -> {
                         reached(event)
                         moveTo(fromX + dx.toInt(), fromY + dy.toInt())
@@ -332,33 +323,33 @@ class FloatingButton(private val base: Context) {
                     abs(dx) > slop || abs(dy) > slop -> {
                         handler.removeCallbacks(hold)
                         dragging = true
-                        showBin(true)
+                        showTargets(true)
                     }
                 }
                 MotionEvent.ACTION_UP, MotionEvent.ACTION_CANCEL -> {
                     handler.removeCallbacks(hold)
                     val tap = !sliding && !dragging && event.actionMasked == MotionEvent.ACTION_UP
                     // After a quick flick this can be the first event there.
-                    val drop = event.actionMasked == MotionEvent.ACTION_UP && reached(event)
+                    val drop = if (event.actionMasked == MotionEvent.ACTION_UP) reached(event)?.kind else null
                     if (sliding) showGuide(false)
-                    showBin(false)
+                    showTargets(false)
                     if (dragging) {
-                        if (drop) moveTo(fromX, fromY) // Where it comes back.
+                        if (drop != null) moveTo(fromX, fromY) // Where it comes back.
                         settle()
                     }
                     sliding = false
                     dragging = false
                     wake()
-                    if (drop) discard() else if (tap) v.performClick()
+                    if (drop != null) discard(drop) else if (tap) v.performClick()
                 }
             }
             return true
         }
 
-        private fun reached(event: MotionEvent): Boolean {
-            val was = overBin
-            val now = checkBin(event.rawX, event.rawY)
-            if (sliding && now && !was) Booster.setBoost(base, fromBoost) // The way to the × was not meant as quieter.
+        private fun reached(event: MotionEvent): DropTarget? {
+            val was = over
+            val now = findTarget(event.rawX, event.rawY)
+            if (sliding && now != null && was == null) Booster.setBoost(base, fromBoost) // The way there was not meant as quieter.
             return now
         }
 
@@ -391,6 +382,8 @@ class FloatingButton(private val base: Context) {
     private fun dp(value: Int) = (value * context.resources.displayMetrics.density).toInt()
 
     companion object {
+        /** Dropped on the ×: stays away until the app is opened again. */
+        private var hidden = false
         private const val SIZE = 52
         private const val HOLD_MS = 300L
         private const val DP_PER_DB = 14

@@ -132,7 +132,7 @@
     <string name="open">Open app</string>
     <string name="open_for_more">Open the app to go above +12 dB.</string>
     <string name="floating">Floating button</string>
-    <string name="floating_hint">A small button above other apps while the booster is on. Tap it for sliders, drag it to move it, or hold it and slide up or down to change the boost. Drop it on the × to remove it.</string>
+    <string name="floating_hint">A small button above other apps while the booster is on. Tap it for sliders, drag it to move it, or hold it and slide up or down to change the boost. Drop it on the × to hide it until you open DownBooster again, or on the power sign to turn it off.</string>
     <string name="floating_permission">Allow DownBooster to display over other apps, then come back.</string>
     <string name="limit_note">Most music is already near the maximum, so boosting past +12 dB mainly helps quiet audio.</string>
     <string name="loud_title">Go above +12 dB?</string>
@@ -502,8 +502,7 @@
     <string name="color_unseen">This can\u2019t be used: something would become invisible.</string>
     <string name="color_hard">Something may be hard to read with this color.</string>
     <string name="color_fine">Easy to read.</string>
-    <string name="floating_remove">Remove the floating button</string>
-    <string name="floating_removed">Floating button removed. The booster stays on. Turn the button on again in Settings.</string>
+    <string name="floating_removed">Floating button turned off. You can turn it on again in Settings.</string>
     <string-array name="boost_shapes">
         <item>Round dial</item>
         <item>Big bar</item>
@@ -515,4 +514,7 @@
     <string name="exact_page_about">Background, cards, buttons and text</string>
     <string name="exact_pieces_about">Boost, bass, equalizer and spectrum</string>
     <string name="exact_windows_about">Sound panel, floating button and widget</string>
+    <string name="floating_hide">Hide for now</string>
+    <string name="floating_off">Turn off</string>
+    <string name="floating_hidden">Floating button hidden. It comes back when you open DownBooster.</string>
 </resources>
