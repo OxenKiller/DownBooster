@@ -48,10 +48,12 @@
         <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="16dp" android:paddingBottom="24dp">
 
             <LinearLayout android:id="@+id/page_boost" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+                <LinearLayout android:id="@+id/section_knob" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
                 <app.openbooster.KnobView android:id="@+id/boost" android:layout_width="match_parent" android:layout_height="280dp" android:layout_marginTop="8dp" android:contentDescription="@string/boost" />
-
+                <TextView android:id="@+id/limit_note" style="@style/Note" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/limit_note" />
+                </LinearLayout>
                 <app.openbooster.SpectrumView android:id="@+id/spectrum" android:layout_width="match_parent" android:layout_height="64dp" android:importantForAccessibility="no" android:visibility="gone" />
-
+                <LinearLayout android:id="@+id/section_quick" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
                 <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:baselineAligned="false" android:orientation="horizontal">
                     <Button android:id="@+id/q0" style="@style/Quick" android:text="@string/mute" />
                     <Button android:id="@+id/q30" style="@style/Quick" android:text="30%" />
@@ -65,16 +67,20 @@
                     <Button android:id="@+id/q175" style="@style/Quick" android:text="175%" />
                     <Button android:id="@+id/q200" style="@style/Quick" android:text="@string/max" />
                 </LinearLayout>
-
-                <TextView android:id="@+id/limit_note" style="@style/Note" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/limit_note" />
-
-                <FrameLayout android:id="@+id/volume_slot" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24dp" />
-
-                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:baselineAligned="false" android:orientation="horizontal">
+                </LinearLayout>
+                <LinearLayout android:orientation="vertical" android:id="@+id/volume_slot" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24dp" />
+                <LinearLayout android:id="@+id/section_player" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:baselineAligned="false" android:orientation="horizontal">
                     <ImageButton android:id="@+id/previous" style="@style/Preset" android:src="@drawable/ic_previous" android:contentDescription="@string/previous" />
                     <ImageButton android:id="@+id/play" style="@style/Preset" android:src="@drawable/ic_play" android:contentDescription="@string/play" />
                     <ImageButton android:id="@+id/next" style="@style/Preset" android:src="@drawable/ic_next" android:contentDescription="@string/next" />
                 </LinearLayout>
+                <LinearLayout android:id="@+id/section_bass" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+                <LinearLayout android:id="@+id/section_ring" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+                <LinearLayout android:id="@+id/section_notification" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+                <LinearLayout android:id="@+id/section_alarm" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+                <LinearLayout android:id="@+id/section_presets" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+
+                <Button android:id="@+id/customize" style="@style/Quick" android:layout_width="match_parent" android:layout_weight="0" android:layout_marginTop="24dp" android:background="?android:selectableItemBackground" android:text="@string/customize" android:textColor="?attr/obTextDim" />
             </LinearLayout>
 
             <LinearLayout android:id="@+id/page_eq" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">

@@ -273,7 +273,7 @@
     <string name="key_shortcuts">Atajos con las teclas de volumen</string>
     <string name="key_shortcuts_hint">Mantén subir volumen para la pista siguiente, bajar volumen para la anterior, o pulsa ambas para reproducir o pausar.</string>
     <string name="sliders">Controles</string>
-    <string name="sliders_hint">Añade, quita y ordena lo que muestra el panel.</string>
+    <string name="sliders_hint">Añade, quita y ordena lo que muestra el panel. También puedes mantener pulsado un icono o botón del propio panel y arrastrarlo.</string>
     <string name="dual">Control doble</string>
     <string name="dual_hint">Muestra el volumen propio de una app junto al volumen multimedia cuando está por debajo del 100 %.</string>
     <string name="dnd_access">Permitir el acceso a No molestar</string>
@@ -371,4 +371,13 @@
     <string name="voice_delete_sure">No se puede deshacer.</string>
     <string name="voice_privacy">Las grabaciones se quedan en esta app, hasta 3 minutos cada una, hasta que las elimines o quites la app. El micrófono solo está activo mientras grabas.</string>
     <string name="why_vibrate">Reproduce los patrones de vibración que creas.</string>
+    <string name="customize">Personalizar esta página</string>
+    <string name="customize_hint">Mueve, quita o añade partes de la página de refuerzo. El interruptor siempre queda arriba, y las barras de espectro también deben estar activadas en Ajustes.</string>
+    <string name="customize_reset">Volver al diseño original</string>
+    <string name="section_knob">Rueda del refuerzo</string>
+    <string name="section_quick">Botones rápidos</string>
+    <string name="section_player">Botones del reproductor</string>
+    <string name="section_bass">Graves y virtualizador</string>
+    <string name="section_presets">Ajustes del ecualizador</string>
+    <string name="panel_buttons">Botones del panel</string>
 </resources>

@@ -32,6 +32,7 @@ class MainActivity : PageActivity() {
 
     private val power by lazy { findViewById<Switch>(R.id.power) }
     private val boost by lazy { findViewById<KnobView>(R.id.boost) }
+    private val limitNote by lazy { findViewById<View>(R.id.limit_note) }
     private val eqView by lazy { findViewById<EqView>(R.id.eq) }
     private val spectrum by lazy { findViewById<SpectrumView>(R.id.spectrum) }
     /** Percent for each button: up to 100 is media volume, above that is boost. */
@@ -146,14 +147,42 @@ class MainActivity : PageActivity() {
         quick.forEach { (id, percent) -> click(id) { setLoudness(percent) } }
         slider(
             R.id.volume_slot, R.string.media_volume, 0..audio.getStreamMaxVolume(AudioManager.STREAM_MUSIC), 1,
-            { audio.getStreamVolume(AudioManager.STREAM_MUSIC) }, ::setVolume, { Options.volumeStep },
+            { audio.getStreamVolume(AudioManager.STREAM_MUSIC) }, { setVolume(it) }, { Options.volumeStep },
         ) { it.toString() }
         mapOf(
             R.id.previous to KeyEvent.KEYCODE_MEDIA_PREVIOUS,
             R.id.play to KeyEvent.KEYCODE_MEDIA_PLAY_PAUSE,
             R.id.next to KeyEvent.KEYCODE_MEDIA_NEXT,
         ).forEach { (id, key) -> click(id) { pressMediaKey(key) } }
+
+        for (section in listOf(Section.RING, Section.NOTIFICATION, Section.ALARM)) {
+            val stream = Slot.valueOf(section.name).stream ?: continue
+            slider(
+                section.view, section.label, audio.getStreamMinVolume(stream)..audio.getStreamMaxVolume(stream), 1,
+                { audio.getStreamVolume(stream) }, { setVolume(it, stream) }, { Options.volumeStep },
+            ) { it.toString() }
+        }
+        button(R.id.section_presets, { getString(R.string.section_presets) }) { Booster.eqBands?.let(::choosePreset) }
+        bassKnobs(R.id.section_bass)
+        updates += ::arrange
+        findViewById<View>(R.id.customize).setOnClickListener { open(CustomizeActivity::class.java) }
     }
+
+    private var arranged: List<Section>? = null
+
+    /** Puts the parts of the page in the user's order and leaves out the rest. */
+    private fun arrange() {
+        val wanted = Options.sections
+        if (wanted == arranged) return
+        arranged = wanted
+        val page = findViewById<ViewGroup>(R.id.page_boost)
+        val views = Section.entries.associateWith { sectionViews.getOrPut(it) { page.findViewById(it.view) } }
+        views.values.forEach(page::removeView)
+        wanted.forEachIndexed { i, section -> page.addView(views.getValue(section), i) }
+    }
+
+    /** Kept here because views left out can't be found on the page any more. */
+    private val sectionViews = mutableMapOf<Section, View>()
 
     /** 0 to 100% is the media volume without boost; 200% is full volume with the highest boost. */
     private fun setLoudness(percent: Int) {
@@ -300,7 +329,12 @@ class MainActivity : PageActivity() {
             group.alpha = if (Booster.sound.eqOn) 1f else 0.4f
         }
 
-        val page = R.id.page_eq
+        bassKnobs(R.id.page_eq)
+        note(R.id.page_eq, R.string.headphone_hint)
+    }
+
+    /** Bass, sub-bass and virtualizer, with the reason when one can't be used. */
+    private fun bassKnobs(page: Int) {
         val row = LinearLayout(this)
         findViewById<ViewGroup>(page).addView(row)
         val reasons = note(page, R.string.headphone_hint)
@@ -320,7 +354,6 @@ class MainActivity : PageActivity() {
             reasons.text = (missing.mapNotNull { it() } + listOfNotNull(idle)).joinToString("\n\n") { getString(it) }
             reasons.visibility = if (reasons.text.isEmpty()) View.GONE else View.VISIBLE
         }
-        note(page, R.string.headphone_hint)
     }
 
     private fun usesDynamics() = (Booster.activeEngine ?: Booster.engine) == Engine.DYNAMICS
@@ -722,7 +755,7 @@ class MainActivity : PageActivity() {
             text = BoosterService.problemText(this@MainActivity)
             visibility = if (Booster.problems.isEmpty()) View.GONE else View.VISIBLE
         }
-        findViewById<View>(R.id.limit_note).visibility =
+        limitNote.visibility =
             if (Booster.on && sound.boost > Booster.WARN_ABOVE_DB) View.VISIBLE else View.INVISIBLE
         showSpectrum()
         super.show()

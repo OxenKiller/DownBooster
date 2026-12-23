@@ -15,6 +15,7 @@ import android.text.TextUtils
 import android.util.Log
 import android.view.ContextThemeWrapper
 import android.view.Gravity
+import android.view.HapticFeedbackConstants
 import android.view.MotionEvent
 import android.view.View
 import android.view.WindowManager
@@ -45,6 +46,9 @@ class Panel(private val base: Context, private val type: Int, private val onHide
     private var autoHide = 0L
     private val bars = mutableListOf<LevelBar>()
     private val updates = mutableListOf<() -> Unit>()
+    private val columns = mutableListOf<Pair<Slot, View>>()
+    /** True while something is being dragged to another place. */
+    private var moving = false
 
     val showing get() = view != null
 
@@ -118,12 +122,13 @@ class Panel(private val base: Context, private val type: Int, private val onHide
     private fun refresh() {
         val frame = view as Frame? ?: return
         val apps = if (Slot.APPS in Options.slots && Booster.perApp) shownApps() else emptyList()
-        val wanted = listOf(Options.slots, apps, dualApp() ?: "", Booster.perApp)
+        val wanted = listOf(Options.slots, Options.buttons, apps, dualApp() ?: "", Booster.perApp)
         // Rebuilding would take the slider away from under the finger.
-        if (wanted != built && bars.none { it.held }) {
+        if (wanted != built && !moving && bars.none { it.held }) {
             built = wanted
             bars.clear()
             updates.clear()
+            columns.clear()
             frame.removeAllViews()
             frame.addView(build(apps))
         }
@@ -140,9 +145,13 @@ class Panel(private val base: Context, private val type: Int, private val onHide
     private fun build(apps: List<String>): View {
         val row = LinearLayout(context)
         for (slot in Options.slots) when (slot) {
-            Slot.BOOST -> row.addView(boost())
-            Slot.APPS -> apps.forEach { row.addView(app(it)) }
-            else -> row.addView(volume(slot, slot.stream ?: continue))
+            Slot.BOOST -> columns += slot to boost()
+            Slot.APPS -> apps.forEach { columns += slot to app(it) }
+            else -> columns += slot to volume(slot, slot.stream ?: continue)
+        }
+        for ((slot, column) in columns) {
+            row.addView(column)
+            movable(column.findViewById(R.id.icon), column, slot, columns, { Options.slots }) { Options.slots = it }
         }
         val all = LinearLayout(context).apply { orientation = LinearLayout.VERTICAL }
         all.addView(HorizontalScrollView(context).apply {
@@ -150,11 +159,67 @@ class Panel(private val base: Context, private val type: Int, private val onHide
             addView(row)
         }, LinearLayout.LayoutParams(LinearLayout.LayoutParams.WRAP_CONTENT, LinearLayout.LayoutParams.WRAP_CONTENT).apply { gravity = Gravity.CENTER_HORIZONTAL })
         val buttons = LinearLayout(context)
-        buttons.addView(action(R.string.apps_short) { open(AppsActivity::class.java) })
-        buttons.addView(action(R.string.open_short) { open(MainActivity::class.java) })
-        buttons.addView(action(R.string.close) { hide() })
+        val choices = Options.buttons.map { button ->
+            button to action(button.label) {
+                when (button) {
+                    PanelButton.APPS -> open(AppsActivity::class.java)
+                    PanelButton.OPEN -> open(MainActivity::class.java)
+                    PanelButton.CLOSE -> hide()
+                    PanelButton.OFF -> {
+                        hide()
+                        Booster.turnOff()
+                    }
+                }
+            }
+        }
+        for ((button, view) in choices) {
+            buttons.addView(view)
+            movable(view, view, button, choices, { Options.buttons }) { Options.buttons = it }
+        }
         all.addView(buttons, LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT).apply { topMargin = dp(8) })
         return all
+    }
+
+    /**
+     * Lets the user hold [handle] and drag [view] sideways to another place among [shown]. The
+     * settings page does the same with buttons, for screen readers.
+     */
+    @SuppressLint("ClickableViewAccessibility")
+    private fun <T> movable(handle: View, view: View, item: T, shown: List<Pair<T, View>>, order: () -> List<T>, set: (List<T>) -> Unit) {
+        var from = 0f
+        var dragging = false
+        handle.setOnLongClickListener {
+            dragging = true
+            moving = true
+            view.alpha = 0.7f
+            view.translationZ = dp(8).toFloat()
+            handle.performHapticFeedback(HapticFeedbackConstants.LONG_PRESS)
+            handle.parent.requestDisallowInterceptTouchEvent(true)
+            true
+        }
+        handle.setOnTouchListener { _, event ->
+            if (event.actionMasked == MotionEvent.ACTION_DOWN) from = event.rawX
+            if (!dragging) return@setOnTouchListener false
+            when (event.actionMasked) {
+                MotionEvent.ACTION_MOVE -> view.translationX = event.rawX - from
+                MotionEvent.ACTION_UP, MotionEvent.ACTION_CANCEL -> {
+                    dragging = false
+                    moving = false
+                    val at = view.x + view.width / 2
+                    // The first one to the right of where it was dropped comes after it.
+                    val next = shown.firstOrNull { (other, its) -> other != item && its.x + its.width / 2 > at }?.first
+                    view.translationX = 0f
+                    view.translationZ = 0f
+                    view.alpha = 1f
+                    handle.isPressed = false
+                    val new = order().toMutableList()
+                    new.remove(item)
+                    new.add(if (next == null) new.size else new.indexOf(next), item)
+                    if (event.actionMasked == MotionEvent.ACTION_UP && new != order()) set(new) else refresh()
+                }
+            }
+            true
+        }
     }
 
     private fun boost(): View {
@@ -237,13 +302,13 @@ class Panel(private val base: Context, private val type: Int, private val onHide
             })
         }
         val picture = ImageButton(context, null, android.R.attr.borderlessButtonStyle).apply {
+            id = R.id.icon
             setImageDrawable(icon?.mutate())
             if (tint) setColorFilter(context.themeColor(R.attr.obText))
             scaleType = android.widget.ImageView.ScaleType.FIT_CENTER
             setPadding(dp(10), dp(10), dp(10), dp(10))
             layoutParams = LinearLayout.LayoutParams(dp(48), dp(48))
             if (onIcon == null) {
-                isClickable = false
                 isFocusable = false
                 importantForAccessibility = View.IMPORTANT_FOR_ACCESSIBILITY_NO
             } else {

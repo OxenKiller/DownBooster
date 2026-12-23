@@ -28,6 +28,7 @@ import android.view.WindowManager
 import android.widget.Button
 import android.widget.EditText
 import android.widget.FrameLayout
+import android.widget.LinearLayout
 import android.widget.ProgressBar
 import android.widget.SeekBar
 import android.widget.Switch
@@ -234,6 +235,41 @@ abstract class PageActivity : Activity() {
         field.requestFocus()
     }
 
+    protected fun heading(page: Int, text: Int) = note(page, text).apply {
+        textSize = 18f
+        setTextColor(themeColor(R.attr.obAccent))
+        isAccessibilityHeading = true
+        (layoutParams as LinearLayout.LayoutParams).topMargin = (28 * resources.displayMetrics.density).toInt()
+    }
+
+    /** Fills [list] with rows to move, remove and add things: the [chosen] ones first, in order. */
+    protected fun <T> order(list: LinearLayout, all: List<T>, chosen: List<T>, name: (T) -> String, icon: (T) -> Int?, set: (List<T>) -> Unit) {
+        list.removeAllViews()
+        for (item in chosen + (all - chosen.toSet())) {
+            val row = layoutInflater.inflate(R.layout.slot_row, list, false)
+            list.addView(row)
+            val at = chosen.indexOf(item)
+            row.findViewById<TextView>(R.id.slot_name).apply {
+                text = name(item)
+                alpha = if (at >= 0) 1f else 0.6f
+                val picture = icon(item)?.let { getDrawable(it) }?.mutate()?.apply { setTint(themeColor(R.attr.obText)) }
+                setCompoundDrawablesRelativeWithIntrinsicBounds(picture, null, null, null)
+            }
+            fun control(id: Int, description: Int, enabled: Boolean, new: () -> List<T>) = row.findViewById<Button>(id).apply {
+                contentDescription = getString(description, name(item))
+                isEnabled = enabled
+                alpha = if (enabled) 1f else 0.25f
+                setOnClickListener { set(new()) }
+            }
+            fun moved(by: Int) = chosen.toMutableList().apply { add(at + by, removeAt(at)) }
+            control(R.id.slot_up, R.string.move_up, at > 0) { moved(-1) }
+            control(R.id.slot_down, R.string.move_down, at >= 0 && at < chosen.lastIndex) { moved(+1) }
+            control(R.id.slot_toggle, if (at >= 0) R.string.remove_app else R.string.add_slot, at < 0 || chosen.size > 1) {
+                if (at >= 0) chosen - item else chosen + item
+            }.text = if (at >= 0) "×" else "+"
+        }
+    }
+
     protected fun open(screen: Class<*>) = startActivity(Intent(this, screen))
 
     /** Opens a page of the phone's settings, or says that it doesn't exist. */
@@ -263,10 +299,11 @@ abstract class PageActivity : Activity() {
         }
     }
 
-    protected fun setVolume(value: Int) {
+    protected fun setVolume(value: Int, stream: Int = AudioManager.STREAM_MUSIC) {
         try {
-            audio.setStreamVolume(AudioManager.STREAM_MUSIC, value, 0)
+            audio.setStreamVolume(stream, value, 0)
         } catch (e: SecurityException) {
+            if (stream != AudioManager.STREAM_MUSIC) toast(R.string.needs_dnd)
             Log.w("OpenBooster", "Volume change refused", e) // Do Not Disturb can forbid it.
         }
         show() // Some devices have a fixed volume, so show what it really is.

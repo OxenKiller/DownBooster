@@ -19,6 +19,25 @@ enum class Slot(val label: Int, val icon: Int, val stream: Int? = null) {
     CALL(R.string.slot_call, R.drawable.ic_call, AudioManager.STREAM_VOICE_CALL),
 }
 
+/** A button at the bottom of the panel. */
+enum class PanelButton(val label: Int) {
+    APPS(R.string.apps_short), OPEN(R.string.open_short), CLOSE(R.string.close), OFF(R.string.turn_off)
+}
+
+/** A part of the Boost page. */
+enum class Section(val label: Int, val view: Int) {
+    KNOB(R.string.section_knob, R.id.section_knob),
+    SPECTRUM(R.string.spectrum, R.id.spectrum),
+    QUICK(R.string.section_quick, R.id.section_quick),
+    VOLUME(R.string.media_volume, R.id.volume_slot),
+    PLAYER(R.string.section_player, R.id.section_player),
+    BASS(R.string.section_bass, R.id.section_bass),
+    PRESETS(R.string.section_presets, R.id.section_presets),
+    RING(R.string.slot_ring, R.id.section_ring),
+    NOTIFICATION(R.string.slot_notification, R.id.section_notification),
+    ALARM(R.string.slot_alarm, R.id.section_alarm),
+}
+
 /** Simple settings that need nothing done beyond showing them. Main thread only. */
 @SuppressLint("StaticFieldLeak")
 object Options {
@@ -54,6 +73,20 @@ object Options {
         get() = (prefs.getString("slots", null) ?: "BOOST,MEDIA,APPS").split(",")
             .mapNotNull { name -> Slot.entries.find { it.name == name } }.distinct()
         set(value) = save { putString("slots", value.joinToString(",") { it.name }) }
+
+    /** Buttons of the panel, in order. */
+    var buttons: List<PanelButton>
+        get() = (prefs.getString("buttons", null) ?: "APPS,OPEN,CLOSE").split(",")
+            .mapNotNull { name -> PanelButton.entries.find { it.name == name } }.distinct()
+        set(value) = save { putString("buttons", value.joinToString(",") { it.name }) }
+
+    /** Parts of the Boost page, in order. */
+    var sections: List<Section>
+        get() = prefs.getString("sections", null)?.split(",")?.mapNotNull { name -> Section.entries.find { it.name == name } }?.distinct()
+            ?: DEFAULT_SECTIONS
+        set(value) = save { putString("sections", value.joinToString(",") { it.name }) }
+
+    val DEFAULT_SECTIONS = listOf(Section.KNOB, Section.SPECTRUM, Section.QUICK, Section.VOLUME, Section.PLAYER)
 
     val stepDb get() = boostStep / 10f
 

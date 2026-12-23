@@ -276,7 +276,7 @@
     <string name="key_shortcuts">Volume key shortcuts</string>
     <string name="key_shortcuts_hint">Hold volume up for the next track, hold volume down for the previous one, or press both to play or pause.</string>
     <string name="sliders">Sliders</string>
-    <string name="sliders_hint">Add, remove and reorder what the panel shows.</string>
+    <string name="sliders_hint">Add, remove and reorder what the panel shows. You can also hold an icon or button in the panel itself and drag it.</string>
     <string name="dual">Dual slider</string>
     <string name="dual_hint">Shows an app\'s own volume beside the media volume when it is below 100%.</string>
     <string name="dnd_access">Allow Do Not Disturb access</string>
@@ -374,4 +374,13 @@
     <string name="voice_delete_sure">This can\'t be undone.</string>
     <string name="voice_privacy">Recordings stay in this app, up to 3 minutes each, until you delete them or remove the app. The microphone is on only while you record.</string>
     <string name="why_vibrate">Plays the vibration patterns you make.</string>
+    <string name="customize">Customize this page</string>
+    <string name="customize_hint">Move, remove or add parts of the Boost page. The on/off switch always stays at the top, and spectrum bars also need to be on in Settings.</string>
+    <string name="customize_reset">Back to the original layout</string>
+    <string name="section_knob">Boost knob</string>
+    <string name="section_quick">Quick buttons</string>
+    <string name="section_player">Player buttons</string>
+    <string name="section_bass">Bass and virtualizer</string>
+    <string name="section_presets">Equalizer presets</string>
+    <string name="panel_buttons">Panel buttons</string>
 </resources>

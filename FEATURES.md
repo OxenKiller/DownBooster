@@ -19,6 +19,7 @@ Status: **DONE** works, with a test or real-phone check as proof. **PARTLY** som
 | V7 | Loudness check, before and after | DONE | Phone: +9 dB set, +8.6 to +9.0 dB by microphone |
 | V8 | Boost on wired headphones and Bluetooth | PARTLY | Code exists; never tested on a real device |
 | V9 | Hold and slide on the floating button | DONE | Emulator: half-dB steps both ways, stops at +12 dB |
+| V10 | Move, remove and add sections on the Boost page | DONE | Emulator: moved, removed and added parts; kept after restart |
 
 ## 2. Equalizer
 
@@ -53,6 +54,7 @@ Status: **DONE** works, with a test or real-phone check as proof. **PARTLY** som
 | C5 | Previous, play/pause, next through media keys | PARTLY | Code exists; no test on record |
 | C6 | Floating panel with sliders, like a sound assistant | DONE | Emulator: opens from the button with boost, media and app sliders |
 | C7 | Choose which apps are boosted | DONE | Emulator, measured: one app +6.0 dB while another stays at 0.0; also without computer access, by announced session and by app in front |
+| C8 | Drag sliders and buttons to another place in the panel | DONE | Emulator |
 
 ## 5. Settings
 
@@ -87,7 +89,7 @@ Status: **DONE** works, with a test or real-phone check as proof. **PARTLY** som
 |---|---|---|---|
 | N1 | Volume step size | DONE | Emulator: 3-step volume by button and volume key; boost step setting saved and used |
 | N2 | Media manner mode | DONE | Emulator: mutes on silent and vibrate, comes back, respects a manual change |
-| N3 | Vibration pattern maker | PARTLY | Built; not tested yet |
+| N3 | Vibration pattern maker | DONE | Emulator: Android's vibration log shows the drawn times and all three strengths |
 
 ## 8. New B: overlay and accessibility
 
@@ -105,12 +107,12 @@ No feature may depend on Shizuku alone: each needs another way to work, and the 
 | ID | Feature | Status | Proof |
 |---|---|---|---|
 | N8 | Separate volume for each app, add and delete | DONE | Emulator, measured: 50% lowers only that app by 12 dB; add and remove work |
-| N9 | Dual slider for the app's own volume | PARTLY | Built; not tested yet |
+| N9 | Dual slider for the app's own volume | DONE | Emulator: appears below 100%, follows the app volume, goes away at 100% |
 | N10 | Chosen apps play at the same time, originals restored | MISSING | Needs a one-time computer command, or Shizuku as an option; a normal app can't change this alone |
 
 ## 10. New D: limited
 
 | ID | Feature | Status | Proof |
 |---|---|---|---|
-| N11 | Voice changer for recordings made in the app | PARTLY | Built; not tested yet |
+| N11 | Voice changer for recordings made in the app | DONE | Every effect measured; recording, play, save, share and delete on emulator |
 | N12 | Live voice change in other apps | BLOCKED | Android gives a normal app no way to replace another app's microphone sound; needs root or system access |

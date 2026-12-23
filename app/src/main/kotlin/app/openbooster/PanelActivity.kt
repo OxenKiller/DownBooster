@@ -7,14 +7,14 @@ import android.os.Bundle
 import android.provider.Settings
 import android.view.ViewGroup
 import android.view.WindowManager
-import android.widget.Button
 import android.widget.LinearLayout
-import android.widget.TextView
 
 /** The panel's sliders and looks, and what the volume keys do. */
 class PanelActivity : PageActivity() {
     private lateinit var list: LinearLayout
     private var listed: List<Slot>? = null
+    private lateinit var buttonList: LinearLayout
+    private var listedButtons: List<PanelButton>? = null
     private val preview by lazy { Panel(this, WindowManager.LayoutParams.TYPE_APPLICATION) }
     /** Turned on once the user has allowed the accessibility service. */
     private var waiting: (() -> Unit)? = null
@@ -46,6 +46,10 @@ class PanelActivity : PageActivity() {
         }) { openSetting(Settings.ACTION_NOTIFICATION_POLICY_ACCESS_SETTINGS) }
         note(page, R.string.dnd_hint)
 
+        heading(page, R.string.panel_buttons)
+        buttonList = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
+        findViewById<ViewGroup>(page).addView(buttonList)
+
         heading(page, R.string.looks)
         fun look(title: Int, names: Int, get: () -> Int, set: (Int) -> Unit) {
             val texts = resources.getStringArray(names)
@@ -69,15 +73,15 @@ class PanelActivity : PageActivity() {
             waiting = null
             it()
         }
-        if (Options.slots != listed) listSlots()
+        if (Options.slots != listed) {
+            listed = Options.slots
+            order(list, Slot.entries, Options.slots, { getString(it.label) }, { it.icon }) { Options.slots = it }
+        }
+        if (Options.buttons != listedButtons) {
+            listedButtons = Options.buttons
+            order(buttonList, PanelButton.entries, Options.buttons, { getString(it.label) }, { null }) { Options.buttons = it }
+        }
         super.show()
-    }
-
-    private fun heading(page: Int, text: Int) = note(page, text).apply {
-        textSize = 18f
-        setTextColor(themeColor(R.attr.obAccent))
-        isAccessibilityHeading = true
-        (layoutParams as LinearLayout.LayoutParams).topMargin = (28 * resources.displayMetrics.density).toInt()
     }
 
     /** Explains the accessibility service before Android asks, and switches it off when unused. */
@@ -98,34 +102,5 @@ class PanelActivity : PageActivity() {
             .setNegativeButton(R.string.not_now, null)
             .setOnDismissListener { show() } // Puts the switch back.
             .show()
-    }
-
-    /** Chosen sliders first, in order, then the others. */
-    private fun listSlots() {
-        val chosen = Options.slots
-        listed = chosen
-        list.removeAllViews()
-        for (slot in chosen + (Slot.entries - chosen.toSet())) {
-            val row = layoutInflater.inflate(R.layout.slot_row, list, false)
-            list.addView(row)
-            val name = getString(slot.label)
-            val at = chosen.indexOf(slot)
-            row.findViewById<TextView>(R.id.slot_name).apply {
-                text = name
-                setCompoundDrawablesRelativeWithIntrinsicBounds(getDrawable(slot.icon)?.mutate()?.apply { setTint(themeColor(R.attr.obText)) }, null, null, null)
-            }
-            fun control(id: Int, description: Int, enabled: Boolean, new: () -> List<Slot>) = row.findViewById<Button>(id).apply {
-                contentDescription = getString(description, name)
-                isEnabled = enabled
-                alpha = if (enabled) 1f else 0.25f
-                setOnClickListener { Options.slots = new() }
-            }
-            fun moved(by: Int) = chosen.toMutableList().apply { add(at + by, removeAt(at)) }
-            control(R.id.slot_up, R.string.move_up, at > 0) { moved(-1) }
-            control(R.id.slot_down, R.string.move_down, at >= 0 && at < chosen.lastIndex) { moved(+1) }
-            control(R.id.slot_toggle, if (at >= 0) R.string.remove_app else R.string.add_slot, at < 0 || chosen.size > 1) {
-                if (at >= 0) chosen - slot else chosen + slot
-            }.text = if (at >= 0) "×" else "+"
-        }
     }
 }

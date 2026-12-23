@@ -85,6 +85,7 @@
             android:exported="false"
             android:grantUriPermissions="true" />
 
+        <activity android:name=".CustomizeActivity" android:exported="false" android:label="@string/customize" />
         <activity android:name=".PanelActivity" android:exported="false" android:label="@string/panel_title" />
 
         <service
