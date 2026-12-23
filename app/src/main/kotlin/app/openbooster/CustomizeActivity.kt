@@ -8,21 +8,29 @@ import android.widget.Button
 import android.widget.LinearLayout
 import android.widget.ScrollView
 
-/** Moves, removes and adds the parts of the Boost page, with a small live copy of it above. */
+/** Arranges the tabs and the parts of the Boost page, with a small live copy above. */
 class CustomizeActivity : BoostPage() {
     private lateinit var list: LinearLayout
     private lateinit var preview: ScrollView
     private lateinit var small: Miniature
     private var listed: List<Section>? = null
+    private lateinit var tabList: LinearLayout
+    private var listedTabs: List<Tab>? = null
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         val page = openPage(R.string.customize)
         note(page, R.string.customize_hint)
+        val tabs = group(page, "tabs", R.string.tabs) { getString(R.string.tabs_about) }
+        note(tabs, R.string.tabs_hint)
+        tabList = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
+        findViewById<ViewGroup>(tabs).addView(tabList)
+        val parts = group(page, "parts", R.string.parts) { getString(R.string.parts_about) }
         list = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
-        findViewById<ViewGroup>(page).addView(list)
-        button(page, { getString(R.string.customize_reset) }, { Options.sections != Options.DEFAULT_SECTIONS }) {
+        findViewById<ViewGroup>(parts).addView(list)
+        button(page, { getString(R.string.customize_reset) }, { Options.sections != Options.DEFAULT_SECTIONS || Options.tabs != Tab.entries }) {
             Options.sections = Options.DEFAULT_SECTIONS
+            Options.tabs = Tab.entries
         }
 
         val copy = layoutInflater.inflate(R.layout.main, null)
@@ -40,6 +48,11 @@ class CustomizeActivity : BoostPage() {
     }
 
     override fun show() {
+        if (Options.tabs != listedTabs) {
+            if (listedTabs != null) preview.smoothScrollTo(0, 0)
+            listedTabs = Options.tabs
+            order(tabList, Tab.entries, Options.tabs, { getString(it.label) }, { null }, canRemove = Tab::canHide) { Options.tabs = it }
+        }
         val before = listed
         val now = Options.sections
         if (now != before) {

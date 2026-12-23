@@ -24,6 +24,14 @@ enum class PanelButton(val label: Int) {
     APPS(R.string.apps_short), OPEN(R.string.open_short), CLOSE(R.string.close), OFF(R.string.turn_off)
 }
 
+/** The pages of the main screen. */
+enum class Tab(val label: Int, val button: Int, val page: Int, val canHide: Boolean) {
+    BOOST(R.string.boost, R.id.tab_boost, R.id.page_boost, false),
+    EQUALIZER(R.string.equalizer, R.id.tab_eq, R.id.page_eq, true),
+    CHECK(R.string.check, R.id.tab_check, R.id.page_check, true),
+    SETTINGS(R.string.settings, R.id.tab_settings, R.id.page_settings, false),
+}
+
 /** A part of the Boost page. */
 enum class Section(val label: Int, val view: Int) {
     KNOB(R.string.section_knob, R.id.section_knob),
@@ -59,6 +67,8 @@ object Options {
     /** Open our panel with the volume keys. */
     var keyPanel by switch(false)
     var keyShortcuts by switch(false)
+    /** The volume keys change the volume of the app on the screen, if we control it. */
+    var keyApp by switch(true)
 
     // Panel looks
     var panelColor by number(0)
@@ -79,6 +89,15 @@ object Options {
         get() = (prefs.getString("buttons", null) ?: "APPS,OPEN,CLOSE").split(",")
             .mapNotNull { name -> PanelButton.entries.find { it.name == name } }.distinct()
         set(value) = save { putString("buttons", value.joinToString(",") { it.name }) }
+
+    /** Tabs shown, in order. Those that can't be hidden are always among them. */
+    var tabs: List<Tab>
+        get() {
+            val saved = prefs.getString("tabs", null)?.split(",") ?: return Tab.entries
+            val chosen = saved.mapNotNull { name -> Tab.entries.find { it.name == name } }.distinct()
+            return chosen + Tab.entries.filter { !it.canHide && it !in chosen }
+        }
+        set(value) = save { putString("tabs", value.joinToString(",") { it.name }) }
 
     /** Parts of the Boost page, in order. */
     var sections: List<Section>

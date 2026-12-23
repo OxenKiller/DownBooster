@@ -28,6 +28,8 @@ class PanelActivity : PageActivity() {
             withKeys(on) { Options.keyPanel = on }
         }
         note(keys, R.string.key_panel_hint)
+        toggle(keys, R.string.key_app, { Options.keyApp }) { Options.keyApp = it }
+        note(keys, R.string.key_app_hint)
         toggle(keys, R.string.key_shortcuts, { Options.keyShortcuts && KeyService.running != null }) { on ->
             withKeys(on) { Options.keyShortcuts = on }
         }

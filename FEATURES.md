@@ -20,6 +20,7 @@ Status: **DONE** works, with a test or real-phone check as proof. **PARTLY** som
 | V8 | Boost on wired headphones and Bluetooth | PARTLY | Code exists; never tested on a real device |
 | V9 | Hold and slide on the floating button | DONE | Emulator: half-dB steps both ways, stops at +12 dB |
 | V10 | Move, remove and add sections on the Boost page | DONE | Emulator, Android 9 and 17: moved, removed and added parts, shown live in the preview; kept after restart |
+| V11 | Move and hide the tabs | DONE | Emulator, Android 9: moved, hidden, kept after restart; Boost and Settings cannot be hidden |
 
 ## 2. Equalizer
 
@@ -99,6 +100,7 @@ Status: **DONE** works, with a test or real-phone check as proof. **PARTLY** som
 | N5 | Choose and reorder sliders | DONE | Emulator, Android 9 and 17: sliders and buttons added, removed and reordered, shown live in the preview |
 | N6 | Panel looks | DONE | Emulator: color, light, texture, size and side |
 | N7 | Volume key shortcuts for media | DONE | Emulator: next, previous and play/pause received by a player; volume untouched |
+| N13 | Volume keys change the volume of the open app | DONE | Emulator, Android 9 and 17, measured: 85% gives -2.8 dB with the media volume unchanged; the home screen changes media as usual |
 
 ## 9. New C: advanced, Shizuku optional
 

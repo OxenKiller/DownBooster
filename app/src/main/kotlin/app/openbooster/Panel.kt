@@ -52,6 +52,9 @@ class Panel(private val base: Context, private val type: Int, private val onHide
 
     val showing get() = view != null
 
+    /** The app that the volume keys are changing. It is always shown, and first. */
+    var focus: String? = null
+
     /** Shows the panel at the chosen side, or at [left] or right if the user left that open. */
     fun show(left: Boolean, hideAfter: Long = 0) {
         autoHide = hideAfter
@@ -129,8 +132,8 @@ class Panel(private val base: Context, private val type: Int, private val onHide
 
     fun refresh() {
         val frame = view as Frame? ?: return
-        val apps = if (Slot.APPS in Options.slots && Booster.perApp) shownApps() else emptyList()
-        val wanted = listOf(Options.slots, Options.buttons, apps, dualApp() ?: "", Booster.perApp, Options.panelColor, Options.panelSize)
+        val apps = if (Slot.APPS in Options.slots && Booster.perApp) shownApps() else listOfNotNull(focus)
+        val wanted = listOf(Options.slots, Options.buttons, apps, dualApp() ?: "", Booster.perApp, Options.panelColor, Options.panelSize, focus ?: "")
         // Rebuilding would take the slider away from under the finger.
         if (wanted != built && !moving && bars.none { it.held }) {
             built = wanted
@@ -145,7 +148,7 @@ class Panel(private val base: Context, private val type: Int, private val onHide
     }
 
     /** Apps heard now, and those with a volume of their own. */
-    private fun shownApps() = (Booster.playing + Booster.apps.filterValues { it.volume < 100 }.keys).distinct().take(8)
+    private fun shownApps() = (listOfNotNull(focus) + Booster.playing + Booster.apps.filterValues { it.volume < 100 }.keys).distinct().take(8)
 
     /** The app whose own volume is shown beside the media volume. */
     private fun dualApp() = if (!Options.dualSlider || !Booster.perApp || Slot.MEDIA !in Options.slots) null
@@ -158,6 +161,7 @@ class Panel(private val base: Context, private val type: Int, private val onHide
             Slot.APPS -> apps.forEach { columns += slot to app(it) }
             else -> columns += slot to volume(slot, slot.stream ?: continue)
         }
+        if (Slot.APPS !in Options.slots) apps.forEach { row.addView(app(it)) }
         for ((slot, column) in columns) {
             row.addView(column)
             movable(column.findViewById(R.id.icon), column, slot, columns, { Options.slots }) { Options.slots = it }

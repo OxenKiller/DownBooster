@@ -32,6 +32,8 @@ class KeyService : AccessibilityService() {
     /** The current press already did something, so releasing it must not. */
     private var done = false
     private var direction = 0
+    /** The app that the current press changes, or null for the media volume. */
+    private var app: String? = null
     private val later = object : Runnable {
         override fun run() {
             if (Options.keyShortcuts) {
@@ -104,6 +106,7 @@ class KeyService : AccessibilityService() {
         }
         done = false
         direction = by
+        app = if (Options.keyApp && Options.keyPanel) Booster.appForKeys() else null
         if (!Options.keyShortcuts) step(by) // Otherwise wait to see whether it becomes a long press.
         handler.postDelayed(later, if (Options.keyShortcuts) LONG_MS else REPEAT_AFTER_MS)
         return true
@@ -118,6 +121,15 @@ class KeyService : AccessibilityService() {
     private fun step(by: Int) {
         if (!Options.keyPanel) return audio.adjustStreamVolume(AudioManager.STREAM_MUSIC, by, AudioManager.FLAG_SHOW_UI)
         val stream = AudioManager.STREAM_MUSIC
+        val target = app
+        panel.focus = target
+        if (target != null) {
+            val choice = Booster.choiceFor(target)
+            if (by < 0 || choice.volume < 100) {
+                Booster.choose(target, choice.copy(volume = (choice.volume + by * APP_STEP * Options.volumeStep).coerceIn(0, 100)))
+                return panel.show(left = false, hideAfter = HIDE_MS)
+            }
+        }
         val new = audio.getStreamVolume(stream) + by * Options.volumeStep
         audio.setStreamVolume(stream, new.coerceIn(audio.getStreamMinVolume(stream), audio.getStreamMaxVolume(stream)), 0)
         panel.show(left = false, hideAfter = HIDE_MS)
@@ -134,6 +146,8 @@ class KeyService : AccessibilityService() {
         private const val LONG_MS = 450L
         private const val REPEAT_AFTER_MS = 400L
         private const val REPEAT_MS = 120L
+        /** Percent of an app's volume for each volume step. */
+        private const val APP_STEP = 5
         private const val HIDE_MS = 3500L
 
         /** The service while Android has it switched on. */

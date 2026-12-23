@@ -386,7 +386,7 @@ object Booster {
         val before = problems.toMap()
         if (perApp) {
             sessions.start()
-            if (AppSessions.seesAll(context)) front.stop() else front.start()
+            front.start()
             applyToApps()
         } else {
             releaseApps()
@@ -413,6 +413,17 @@ object Booster {
     }
 
     fun choiceFor(app: String) = apps[app] ?: AppChoice(boostOthers)
+
+    /**
+     * The app whose own volume the volume keys should change: the one on the screen, if it is
+     * playing and can be controlled. Without usage access, the only app that is playing.
+     */
+    fun appForKeys(): String? {
+        if (!on || !perApp || bypassed) return null
+        if (!FrontApp.allowed(context)) return playing.singleOrNull()
+        front.lookNow()
+        return front.onScreen?.takeIf { it in playing }
+    }
 
     fun choose(app: String, choice: AppChoice) = changeApps(apps = apps + (app to choice))
 
@@ -446,10 +457,11 @@ object Booster {
     private fun applyToApps(onlyNew: Boolean = false) {
         val whole = wholeOutputFor
         if (whole != null && sessions.open.none { it.value == context.packageName }) {
-            // This app doesn't tell us its session, so treat everything the way it should be.
+            // This app doesn't tell us its session, so treat everything the way it should be. Only
+            // DynamicsProcessing can also make sound quieter.
             appEffects.values.forEach { it.release() }
             appEffects.clear()
-            soundFor(whole)?.let { effects.apply(it, globalEngine, bassDb, hz) } ?: effects.release()
+            soundFor(whole)?.let { effects.apply(it, Engine.DYNAMICS, bassDb, hz) } ?: effects.release()
             return noteAppEffects()
         }
         effects.release()

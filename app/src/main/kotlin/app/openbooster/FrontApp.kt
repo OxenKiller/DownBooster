@@ -19,6 +19,10 @@ class FrontApp(private val context: Context, private val onChange: () -> Unit) {
     var app: String? = null
         private set
 
+    /** The app on the screen right now, including home screens and ourselves; null when unknown. */
+    var onScreen: String? = null
+        private set
+
     private val handler = Handler(Looper.getMainLooper())
     private val usage = context.getSystemService(UsageStatsManager::class.java)
     private val audio = context.getSystemService(AudioManager::class.java)
@@ -47,7 +51,13 @@ class FrontApp(private val context: Context, private val onChange: () -> Unit) {
     fun stop() {
         started = false
         app = null
+        onScreen = null
         handler.removeCallbacks(look)
+    }
+
+    /** Looks at once instead of at the next turn. */
+    fun lookNow() {
+        if (started) read()
     }
 
     private fun read() {
@@ -57,7 +67,9 @@ class FrontApp(private val context: Context, private val onChange: () -> Unit) {
         var new = app
         val event = UsageEvents.Event()
         while (events.getNextEvent(event)) {
-            if (event.eventType == UsageEvents.Event.ACTIVITY_RESUMED && counts(event.packageName)) new = event.packageName
+            if (event.eventType != UsageEvents.Event.ACTIVITY_RESUMED) continue
+            onScreen = event.packageName
+            if (counts(event.packageName)) new = event.packageName
         }
         if (new == app) return
         app = new

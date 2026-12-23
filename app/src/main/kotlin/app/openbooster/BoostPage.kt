@@ -31,6 +31,7 @@ abstract class BoostPage : PageActivity() {
         button(R.id.section_presets, { getString(R.string.section_presets) }, action = choosePreset)
         bassKnobs(R.id.section_bass)
         updates += ::arrange
+        updates += ::arrangeTabs
     }
 
     private var arranged: List<Section>? = null
@@ -44,6 +45,21 @@ abstract class BoostPage : PageActivity() {
         val views = Section.entries.associateWith { sectionViews.getOrPut(it) { page.findViewById(it.view) } }
         views.values.forEach(page::removeView)
         wanted.forEachIndexed { i, section -> page.addView(views.getValue(section), i) }
+    }
+
+    private var arrangedTabs: List<Tab>? = null
+
+    /** Hidden tabs stay in the row, unseen, so that they can still be found. */
+    private fun arrangeTabs() {
+        val wanted = Options.tabs
+        if (wanted == arrangedTabs) return
+        arrangedTabs = wanted
+        val buttons = Tab.entries.associateWith { findViewById<View>(it.button) }
+        val row = buttons.getValue(Tab.BOOST).parent as ViewGroup
+        row.removeAllViews()
+        for (tab in wanted + (Tab.entries - wanted.toSet())) row.addView(buttons.getValue(tab).apply {
+            visibility = if (tab in wanted) View.VISIBLE else View.GONE
+        })
     }
 
     protected fun sectionView(section: Section) = sectionViews[section]

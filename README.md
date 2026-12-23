@@ -23,7 +23,8 @@ sound panel for Android. No ads, trackers, accounts or internet permission.
 - Panel with sliders for boost, volumes and single apps. Move, add or remove its sliders and buttons
 - Volume keys can open the panel; hold them to skip tracks (both off by default)
 - Notification, home screen widget and Quick Settings tile
-- Boost page whose sections you can move, add or remove
+- Volume keys can change just the app you are using
+- Tabs and Boost page sections that you can move, add or remove
 
 **Extras**
 - Sleep timer, volume step size, and media that goes quiet with the phone

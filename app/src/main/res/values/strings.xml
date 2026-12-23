@@ -373,8 +373,8 @@
     <string name="voice_delete_sure">This can\'t be undone.</string>
     <string name="voice_privacy">Recordings stay in this app, up to 3 minutes each, until you delete them or remove the app. The microphone is on only while you record.</string>
     <string name="why_vibrate">Plays the vibration patterns you make.</string>
-    <string name="customize">Customize this page</string>
-    <string name="customize_hint">Move, remove or add parts of the Boost page. The small copy shows how it will look. The on/off switch always stays at the top, and spectrum bars also need to be on in Settings.</string>
+    <string name="customize">Customize</string>
+    <string name="customize_hint">The small copy shows how it will look. The on/off switch always stays at the top, and spectrum bars also need to be on in Settings.</string>
     <string name="customize_reset">Back to the original layout</string>
     <string name="section_knob">Boost knob</string>
     <string name="section_quick">Quick buttons</string>
@@ -404,15 +404,15 @@
     <string name="panel_buttons_hint">Add, remove or move them. Without Close, tap anywhere outside the panel to close it.</string>
     <string name="loud_ask">Warn before going above +12 dB</string>
     <string name="group_boost">Boost</string>
-    <string name="group_boost_about">Maximum, method, sleep timer, bass</string>
+    <string name="group_boost_about">Maximum, bass, method, sleep timer</string>
     <string name="group_volume">Volume</string>
-    <string name="group_volume_about">Step sizes, quiet with the phone</string>
+    <string name="group_volume_about">Quiet with the phone, step sizes, customize</string>
     <string name="group_tools">Apps and tools</string>
-    <string name="group_tools_about">Boost single apps, play together, change your voice</string>
+    <string name="group_tools_about">Play together, boost single apps, change your voice</string>
     <string name="group_panel">Floating button and panel</string>
     <string name="group_panel_about">Volume keys, sliders, looks</string>
     <string name="group_look">Look and feel</string>
-    <string name="group_look_about">Theme, language, vibration, spectrum bars</string>
+    <string name="group_look_about">Language, theme, vibration, spectrum bars</string>
     <string name="group_help">Help and about</string>
     <string name="group_help_about">Report an issue, tips, questions, license</string>
     <string name="group_eq_more">Saved presets and sharing</string>
@@ -424,5 +424,12 @@
     <string name="collapsed">Collapsed</string>
     <string name="add_app_plus">+ Add an app</string>
     <string name="access_ways">Ways to reach more apps</string>
-    <string name="customize_boost">Customize the Boost page</string>
+    <string name="customize_boost">Customize tabs and the Boost page</string>
+    <string name="key_app">Volume keys change the open app</string>
+    <string name="key_app_hint">While an app you control is open and playing, the keys change its own volume and leave the media volume alone. At 100% they raise the media volume. Needs the booster and \"Apps to boost\" to be on, and works best with usage access.</string>
+    <string name="tabs">Tabs</string>
+    <string name="tabs_about">Order of Boost, Equalizer, Check and Settings</string>
+    <string name="tabs_hint">The first one opens when you start the app. Boost and Settings always stay.</string>
+    <string name="parts">Boost page</string>
+    <string name="parts_about">Move, remove or add its parts</string>
 </resources>

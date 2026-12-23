@@ -37,13 +37,8 @@ class MainActivity : BoostPage() {
         R.id.q0 to 0, R.id.q30 to 30, R.id.q60 to 60, R.id.q100 to 100,
         R.id.q125 to 125, R.id.q150 to 150, R.id.q175 to 175, R.id.q200 to 200,
     )
-    private val tabs = mapOf(
-        R.id.tab_boost to R.id.page_boost,
-        R.id.tab_eq to R.id.page_eq,
-        R.id.tab_check to R.id.page_check,
-        R.id.tab_settings to R.id.page_settings,
-    )
-    private var tab = R.id.tab_boost
+    /** Its button's id. */
+    private var tab = 0
     private var warning: AlertDialog? = null
     private val askLater = Runnable { askIfAudible() }
     private var waitingForOverlay = false
@@ -62,8 +57,8 @@ class MainActivity : BoostPage() {
             comparing = !Booster.bypassed
             Booster.compare(comparing)
         }
-        tabs.keys.forEach { id -> click(id) { openTab(id) } }
-        openTab(savedInstanceState?.getInt("tab") ?: tab)
+        Tab.entries.forEach { click(it.button) { openTab(it.button) } }
+        openTab(savedInstanceState?.getInt("tab") ?: Options.tabs.first().button)
 
         addBoost()
         addEqualizer()
@@ -123,11 +118,12 @@ class MainActivity : BoostPage() {
         if (id != R.id.tab_check && meter.running) meter.stop()
         if (id != tab) findViewById<View>(R.id.scroll).scrollTo(0, 0)
         tab = id
-        tabs.forEach { (button, page) ->
-            findViewById<View>(page).visibility = if (button == id) View.VISIBLE else View.GONE
-            findViewById<Button>(button).apply {
-                isSelected = button == id
-                setTextColor(themeColor(if (button == id) R.attr.obAccent else R.attr.obText))
+        Tab.entries.forEach {
+            val open = it.button == id
+            findViewById<View>(it.page).visibility = if (open) View.VISIBLE else View.GONE
+            findViewById<Button>(it.button).apply {
+                isSelected = open
+                setTextColor(themeColor(if (open) R.attr.obAccent else R.attr.obText))
             }
         }
         showSpectrum()
@@ -371,13 +367,8 @@ class MainActivity : BoostPage() {
 
         val boosting = card("boost", R.string.group_boost, R.string.group_boost_about)
         choice(boosting, R.string.max_boost, MAX_BOOSTS, { Booster.maxBoost }, { Booster.changeSettings(maxBoost = it) }, format = ::db)
-        toggle(boosting, R.string.loud_ask, { !Booster.loudAllowed }) { Booster.allowLoud(!it) }
-        choice(boosting, R.string.timer, TIMERS, { Booster.timerMinutes }, Booster::setTimer, { Booster.on }) {
-            if (it > 0) getString(R.string.minutes, it) else getString(R.string.off)
-        }
         choice(boosting, R.string.bass_intensity, BASS_LEVELS, { Booster.bassDb }, { Booster.changeSettings(bassDb = it) }, format = ::db)
-        toggle(boosting, R.string.memory, { Booster.memory }) { Booster.changeSettings(memory = it) }
-        note(boosting, R.string.memory_hint)
+        toggle(boosting, R.string.loud_ask, { !Booster.loudAllowed }) { Booster.allowLoud(!it) }
         choice(
             boosting, R.string.engine, Engine.entries.indices.toList(),
             { Booster.engine.ordinal }, { Booster.changeSettings(engine = Engine.entries[it]) },
@@ -389,20 +380,27 @@ class MainActivity : BoostPage() {
                 hint + " " + getString(R.string.engine_now, getString(it.label))
             } ?: hint
         }
+        add(boosting, R.layout.divider)
+        toggle(boosting, R.string.memory, { Booster.memory }) { Booster.changeSettings(memory = it) }
+        note(boosting, R.string.memory_hint)
+        choice(boosting, R.string.timer, TIMERS, { Booster.timerMinutes }, Booster::setTimer, { Booster.on }) {
+            if (it > 0) getString(R.string.minutes, it) else getString(R.string.off)
+        }
         note(boosting, R.string.outputs_hint)
 
         val volume = card("volume", R.string.group_volume, R.string.group_volume_about)
-        choice(volume, R.string.volume_step, VOLUME_STEPS, { Options.volumeStep }, { Options.volumeStep = it }) { it.toString() }
+        toggle(volume, R.string.manner, { Options.manner }) { Options.manner = it }
+        note(volume, R.string.manner_hint)
         choice(volume, R.string.boost_step, BOOST_STEPS, { Options.boostStep }, { Options.boostStep = it }) {
             getString(R.string.db, it / 10f)
         }
+        choice(volume, R.string.volume_step, VOLUME_STEPS, { Options.volumeStep }, { Options.volumeStep = it }) { it.toString() }
         note(volume, R.string.step_hint)
-        toggle(volume, R.string.manner, { Options.manner }) { Options.manner = it }
-        note(volume, R.string.manner_hint)
+        button(volume, { getString(R.string.customize_boost) }) { open(CustomizeActivity::class.java) }
 
         val tools = card("tools", R.string.group_tools, R.string.group_tools_about)
-        button(tools, { getString(R.string.apps_title) }) { open(AppsActivity::class.java) }
         button(tools, { getString(R.string.together_title) }) { open(TogetherActivity::class.java) }
+        button(tools, { getString(R.string.apps_title) }) { open(AppsActivity::class.java) }
         button(tools, { getString(R.string.voice_title) }) { open(VoiceActivity::class.java) }
 
         val panel = card("panel", R.string.group_panel, R.string.group_panel_about)
@@ -411,20 +409,19 @@ class MainActivity : BoostPage() {
         button(panel, { getString(R.string.panel_title) }) { open(PanelActivity::class.java) }
 
         val look = card("look", R.string.group_look, R.string.group_look_about)
+        choice(look, R.string.language, Language.ALL.indices.toList(), { Language.ALL.indexOf(Language.chosen(this)) }, {
+            if (Language.choose(this, Language.ALL[it])) recreate()
+        }) { i -> Language.ALL.getOrNull(i)?.ifEmpty { null }?.let(Language::name) ?: getString(R.string.system_language) }
         choice(look, R.string.theme, Theme.entries.indices.toList(), { Theme.chosen(this).ordinal }, {
             Theme.choose(this, Theme.entries[it])
             recreate()
         }) { getString(Theme.entries[it].label) }
-        choice(look, R.string.language, Language.ALL.indices.toList(), { Language.ALL.indexOf(Language.chosen(this)) }, {
-            if (Language.choose(this, Language.ALL[it])) recreate()
-        }) { i -> Language.ALL.getOrNull(i)?.ifEmpty { null }?.let(Language::name) ?: getString(R.string.system_language) }
+        button(look, { getString(R.string.vibe_title) }) { open(VibrationActivity::class.java) }
         val strengths = resources.getStringArray(R.array.vibration_levels)
         choice(look, R.string.vibration, strengths.indices.toList(), { Booster.vibration }, {
             Booster.changeSettings(vibration = it)
             tick(boost)
         }) { strengths[it] }
-        button(look, { getString(R.string.vibe_title) }) { open(VibrationActivity::class.java) }
-        button(look, { getString(R.string.customize_boost) }) { open(CustomizeActivity::class.java) }
         toggle(look, R.string.spectrum, { Booster.spectrum && canListen() }, ::setSpectrum)
         note(look, R.string.spectrum_hint)
 
@@ -668,6 +665,7 @@ class MainActivity : BoostPage() {
     // Display
 
     override fun show() {
+        if (Options.tabs.none { it.button == tab }) openTab(Options.tabs.first().button) // Hidden just now.
         findViewById<TextView>(R.id.problems).apply {
             text = BoosterService.problemText(this@MainActivity)
             visibility = if (Booster.problems.isEmpty()) View.GONE else View.VISIBLE

@@ -320,7 +320,7 @@ abstract class PageActivity : Activity() {
     }
 
     /** Fills [list] with rows to move, remove and add things: the [chosen] ones first, in order. */
-    protected fun <T> order(list: LinearLayout, all: List<T>, chosen: List<T>, name: (T) -> String, icon: (T) -> Int?, least: Int = 1, set: (List<T>) -> Unit) {
+    protected fun <T> order(list: LinearLayout, all: List<T>, chosen: List<T>, name: (T) -> String, icon: (T) -> Int?, least: Int = 1, canRemove: (T) -> Boolean = { true }, set: (List<T>) -> Unit) {
         list.removeAllViews()
         for (item in chosen + (all - chosen.toSet())) {
             val row = layoutInflater.inflate(R.layout.slot_row, list, false)
@@ -341,7 +341,7 @@ abstract class PageActivity : Activity() {
             fun moved(by: Int) = chosen.toMutableList().apply { add(at + by, removeAt(at)) }
             control(R.id.slot_up, R.string.move_up, at > 0) { moved(-1) }
             control(R.id.slot_down, R.string.move_down, at >= 0 && at < chosen.lastIndex) { moved(+1) }
-            control(R.id.slot_toggle, if (at >= 0) R.string.remove_app else R.string.add_slot, at < 0 || chosen.size > least) {
+            control(R.id.slot_toggle, if (at >= 0) R.string.remove_app else R.string.add_slot, at < 0 || (chosen.size > least && canRemove(item))) {
                 if (at >= 0) chosen - item else chosen + item
             }.text = if (at >= 0) "×" else "+"
         }
