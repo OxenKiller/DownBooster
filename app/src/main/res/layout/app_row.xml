@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="16dp"
+    android:orientation="vertical">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal" android:paddingStart="12dp">
+
+        <ImageView android:id="@+id/icon" android:layout_width="36dp" android:layout_height="36dp" android:importantForAccessibility="no" />
+
+        <Switch android:id="@+id/app_boost" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:minHeight="48dp" android:paddingHorizontal="12dp" android:textColor="?attr/obText" android:textSize="16sp" />
+
+        <Button android:id="@+id/app_remove" style="@style/Nudge" android:text="×" />
+    </LinearLayout>
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal" android:paddingHorizontal="12dp">
+
+        <SeekBar android:id="@+id/app_volume" android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1" android:max="100" />
+
+        <TextView android:id="@+id/app_percent" android:layout_width="56dp" android:layout_height="wrap_content" android:gravity="end" android:textColor="?attr/obAccent" android:textSize="16sp" />
+    </LinearLayout>
+
+    <TextView android:id="@+id/app_state" style="@style/Note" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="0dp" />
+</LinearLayout>

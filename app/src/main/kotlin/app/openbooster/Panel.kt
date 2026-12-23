@@ -1,0 +1,302 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+package app.openbooster
+
+import android.annotation.SuppressLint
+import android.content.Context
+import android.content.Intent
+import android.database.ContentObserver
+import android.graphics.PixelFormat
+import android.graphics.drawable.Drawable
+import android.media.AudioManager
+import android.os.Handler
+import android.os.Looper
+import android.provider.Settings
+import android.text.TextUtils
+import android.util.Log
+import android.view.ContextThemeWrapper
+import android.view.Gravity
+import android.view.MotionEvent
+import android.view.View
+import android.view.WindowManager
+import android.widget.Button
+import android.widget.FrameLayout
+import android.widget.HorizontalScrollView
+import android.widget.ImageButton
+import android.widget.LinearLayout
+import android.widget.TextView
+import android.widget.Toast
+
+/**
+ * The sliders that open above other apps, from the floating button or the volume keys.
+ * [type] is the kind of window that the caller is allowed to show.
+ */
+class Panel(private val base: Context, private val type: Int, private val onHide: () -> Unit = {}) {
+    private val audio = base.getSystemService(AudioManager::class.java)
+    private val windows = base.getSystemService(WindowManager::class.java)
+    private val handler = Handler(Looper.getMainLooper())
+    private val hideLater = Runnable { hide() }
+    private val listener: () -> Unit = { refresh() }
+    private val volumes = object : ContentObserver(handler) {
+        override fun onChange(selfChange: Boolean) = refresh()
+    }
+    private var context: Context = base
+    private var view: View? = null
+    private var built = emptyList<Any>()
+    private var autoHide = 0L
+    private val bars = mutableListOf<LevelBar>()
+    private val updates = mutableListOf<() -> Unit>()
+
+    val showing get() = view != null
+
+    /** Shows the panel at the chosen side, or at [left] or right if the user left that open. */
+    fun show(left: Boolean, hideAfter: Long = 0) {
+        autoHide = hideAfter
+        if (view != null) {
+            refresh()
+            return stayOpen()
+        }
+        context = ContextThemeWrapper(base, Theme.style(base))
+        val onLeft = when (Options.panelSide) { LEFT -> true; RIGHT -> false; else -> left }
+        val place = WindowManager.LayoutParams(
+            WindowManager.LayoutParams.WRAP_CONTENT, WindowManager.LayoutParams.WRAP_CONTENT, type,
+            WindowManager.LayoutParams.FLAG_NOT_FOCUSABLE or WindowManager.LayoutParams.FLAG_WATCH_OUTSIDE_TOUCH,
+            PixelFormat.TRANSLUCENT,
+        ).apply {
+            gravity = Gravity.CENTER_VERTICAL or if (onLeft) Gravity.LEFT else Gravity.RIGHT
+            title = context.getString(R.string.panel)
+        }
+        val frame = Frame(context)
+        try {
+            windows.addView(frame, place)
+        } catch (e: RuntimeException) {
+            Log.w("OpenBooster", "Panel refused", e) // Permission removed just now.
+            return onHide()
+        }
+        view = frame
+        built = emptyList()
+        Booster.listeners += listener
+        base.contentResolver.registerContentObserver(Settings.System.CONTENT_URI, true, volumes)
+        refresh()
+        stayOpen()
+    }
+
+    fun hide() {
+        val old = view ?: return
+        view = null
+        handler.removeCallbacks(hideLater)
+        Booster.listeners -= listener
+        base.contentResolver.unregisterContentObserver(volumes)
+        bars.clear()
+        updates.clear()
+        windows.removeView(old)
+        onHide()
+    }
+
+    private fun stayOpen() {
+        handler.removeCallbacks(hideLater)
+        if (autoHide > 0) handler.postDelayed(hideLater, autoHide)
+    }
+
+    /** Closes the panel on a touch elsewhere, which also reaches the app below. */
+    private inner class Frame(c: Context) : FrameLayout(c) {
+        init {
+            background = PanelLook(c)
+            val space = dp(PanelLook.GLOW + 8)
+            setPadding(space, space, space, space)
+        }
+
+        override fun dispatchTouchEvent(event: MotionEvent): Boolean {
+            if (event.actionMasked == MotionEvent.ACTION_OUTSIDE) {
+                handler.post(hideLater)
+                return true
+            }
+            stayOpen()
+            return super.dispatchTouchEvent(event)
+        }
+    }
+
+    private fun refresh() {
+        val frame = view as Frame? ?: return
+        val apps = if (Slot.APPS in Options.slots && Booster.perApp) shownApps() else emptyList()
+        val wanted = listOf(Options.slots, apps, dualApp() ?: "", Booster.perApp)
+        // Rebuilding would take the slider away from under the finger.
+        if (wanted != built && bars.none { it.held }) {
+            built = wanted
+            bars.clear()
+            updates.clear()
+            frame.removeAllViews()
+            frame.addView(build(apps))
+        }
+        updates.forEach { it() }
+    }
+
+    /** Apps heard now, and those with a volume of their own. */
+    private fun shownApps() = (Booster.playing + Booster.apps.filterValues { it.volume < 100 }.keys).distinct().take(8)
+
+    /** The app whose own volume is shown beside the media volume. */
+    private fun dualApp() = if (!Options.dualSlider || !Booster.perApp || Slot.MEDIA !in Options.slots) null
+    else Booster.playing.firstOrNull { Booster.choiceFor(it).volume < 100 }
+
+    private fun build(apps: List<String>): View {
+        val row = LinearLayout(context)
+        for (slot in Options.slots) when (slot) {
+            Slot.BOOST -> row.addView(boost())
+            Slot.APPS -> apps.forEach { row.addView(app(it)) }
+            else -> row.addView(volume(slot, slot.stream ?: continue))
+        }
+        val all = LinearLayout(context).apply { orientation = LinearLayout.VERTICAL }
+        all.addView(HorizontalScrollView(context).apply {
+            isHorizontalScrollBarEnabled = false
+            addView(row)
+        }, LinearLayout.LayoutParams(LinearLayout.LayoutParams.WRAP_CONTENT, LinearLayout.LayoutParams.WRAP_CONTENT).apply { gravity = Gravity.CENTER_HORIZONTAL })
+        val buttons = LinearLayout(context)
+        buttons.addView(action(R.string.apps_short) { open(AppsActivity::class.java) })
+        buttons.addView(action(R.string.open_short) { open(MainActivity::class.java) })
+        buttons.addView(action(R.string.close) { hide() })
+        all.addView(buttons, LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT).apply { topMargin = dp(8) })
+        return all
+    }
+
+    private fun boost(): View {
+        val max = Booster.maxBoost * 2
+        var wanted = 0
+        return column(
+            context.getString(R.string.boost), context.getDrawable(R.drawable.ic_boost), true,
+            iconHint = context.getString(R.string.pause_boost),
+            onIcon = { if (Booster.on) Booster.compare(!Booster.bypassed) else Booster.start(base) },
+            onRelease = {
+                if (wanted / 2f > Booster.sound.boost) Toast.makeText(context, R.string.open_for_more, Toast.LENGTH_SHORT).show()
+            },
+            onSlide = {
+                wanted = it
+                Booster.setBoost(base, it / 2f)
+            },
+        ) { bar ->
+            bar.max = max
+            bar.value = Math.round(Booster.sound.boost * 2)
+            bar.lit = Booster.on && !Booster.bypassed
+            bar.text = context.getString(R.string.db, Booster.sound.boost)
+        }
+    }
+
+    private fun volume(slot: Slot, stream: Int): View {
+        val dual = if (slot == Slot.MEDIA) dualApp() else null
+        return column(
+            context.getString(slot.label), context.getDrawable(slot.icon), true, slim = dual,
+            onSlide = { setVolume(stream, it) },
+        ) { bar ->
+            bar.min = audio.getStreamMinVolume(stream)
+            bar.max = audio.getStreamMaxVolume(stream)
+            bar.value = audio.getStreamVolume(stream)
+            bar.isEnabled = !audio.isVolumeFixed
+            bar.text = bar.value.toString()
+        }
+    }
+
+    private fun app(app: String): View {
+        val name = Apps.name(context, app)
+        return column(
+            name, Apps.icon(context, app), false,
+            iconHint = context.getString(R.string.boost_app, name),
+            onIcon = { Booster.choiceFor(app).let { Booster.choose(app, it.copy(boost = !it.boost)) } },
+            onSlide = { Booster.choose(app, Booster.choiceFor(app).copy(volume = it)) },
+        ) { bar ->
+            val choice = Booster.choiceFor(app)
+            bar.value = choice.volume
+            bar.lit = choice.boost
+            bar.text = context.getString(R.string.percent, choice.volume)
+        }
+    }
+
+    /** One slider with its icon and name. [slim] is an app whose own volume goes beside it. */
+    private fun column(
+        name: String, icon: Drawable?, tint: Boolean, slim: String? = null, iconHint: String? = null, onIcon: (() -> Unit)? = null,
+        onRelease: () -> Unit = {}, onSlide: (Int) -> Unit, update: (LevelBar) -> Unit,
+    ): View {
+        val scale = SCALES[Options.panelSize.coerceIn(SCALES.indices)]
+        val height = minOf(dp((190 * scale).toInt()), context.resources.displayMetrics.heightPixels - dp(200)).coerceAtLeast(dp(80))
+        fun bar(label: String, width: Int, slide: (Int) -> Unit, released: () -> Unit, bring: (LevelBar) -> Unit) =
+            LevelBar(context, PanelLook.accent(context)).apply {
+                contentDescription = label
+                this.onSlide = slide
+                this.onRelease = released
+                layoutParams = LinearLayout.LayoutParams(dp((width * scale).toInt()), height).apply { setMargins(dp(3), 0, dp(3), 0) }
+                bars += this
+                updates += { bring(this) }
+            }
+        val sliders = LinearLayout(context).apply {
+            gravity = Gravity.CENTER
+            addView(bar(name, 50, onSlide, onRelease, update))
+            if (slim != null) addView(bar(Apps.name(context, slim), 22, { Booster.choose(slim, Booster.choiceFor(slim).copy(volume = it)) }, {}) {
+                val volume = Booster.choiceFor(slim).volume
+                it.value = volume
+                it.text = context.getString(R.string.percent, volume)
+            })
+        }
+        val picture = ImageButton(context, null, android.R.attr.borderlessButtonStyle).apply {
+            setImageDrawable(icon?.mutate())
+            if (tint) setColorFilter(context.themeColor(R.attr.obText))
+            scaleType = android.widget.ImageView.ScaleType.FIT_CENTER
+            setPadding(dp(10), dp(10), dp(10), dp(10))
+            layoutParams = LinearLayout.LayoutParams(dp(48), dp(48))
+            if (onIcon == null) {
+                isClickable = false
+                isFocusable = false
+                importantForAccessibility = View.IMPORTANT_FOR_ACCESSIBILITY_NO
+            } else {
+                contentDescription = iconHint
+                setOnClickListener { onIcon() }
+            }
+        }
+        val label = TextView(context).apply {
+            text = name
+            textSize = 11f
+            gravity = Gravity.CENTER
+            maxLines = 1
+            ellipsize = TextUtils.TruncateAt.END
+            setTextColor(context.themeColor(R.attr.obTextDim))
+            importantForAccessibility = View.IMPORTANT_FOR_ACCESSIBILITY_NO // The slider says it.
+            layoutParams = LinearLayout.LayoutParams(dp(maxOf(56, (56 * scale).toInt())), LinearLayout.LayoutParams.WRAP_CONTENT)
+        }
+        return LinearLayout(context).apply {
+            orientation = LinearLayout.VERTICAL
+            gravity = Gravity.CENTER_HORIZONTAL
+            addView(sliders)
+            addView(picture)
+            addView(label)
+        }
+    }
+
+    private fun action(label: Int, action: () -> Unit) = Button(context, null, 0, R.style.Quick).apply {
+        setText(label)
+        minWidth = 0
+        setOnClickListener { action() }
+        layoutParams = LinearLayout.LayoutParams(0, dp(44), 1f).apply { setMargins(dp(2), 0, dp(2), 0) }
+        minimumWidth = dp(56)
+    }
+
+    private fun open(screen: Class<*>) {
+        hide()
+        context.startActivity(Intent(context, screen).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
+    }
+
+    private fun setVolume(stream: Int, value: Int) {
+        try {
+            audio.setStreamVolume(stream, value, 0)
+        } catch (e: SecurityException) {
+            // Android protects silence and Do Not Disturb.
+            Log.w("OpenBooster", "Volume change refused", e)
+            Toast.makeText(context, R.string.needs_dnd, Toast.LENGTH_LONG).show()
+        }
+        refresh()
+    }
+
+    @SuppressLint("WrongConstant")
+    private fun dp(value: Int) = (value * context.resources.displayMetrics.density).toInt()
+
+    companion object {
+        const val LEFT = 1
+        const val RIGHT = 2
+        private val SCALES = listOf(0.8f, 1f, 1.25f)
+    }
+}

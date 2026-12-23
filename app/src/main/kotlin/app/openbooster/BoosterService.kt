@@ -42,6 +42,7 @@ class BoosterService : Service() {
             NotificationChannel(CHANNEL, getString(R.string.channel), NotificationManager.IMPORTANCE_LOW)
                 .apply { setShowBadge(false) }
         )
+        Manner.start(this)
     }
 
     override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int {
@@ -49,8 +50,8 @@ class BoosterService : Service() {
         stopping = false
         Booster.listeners -= listener // Refreshed once below instead.
         when (intent?.action) {
-            UP -> step(+Booster.STEP_DB)
-            DOWN -> if (Booster.on) step(-Booster.STEP_DB)
+            UP -> step(+Options.stepDb)
+            DOWN -> if (Booster.on) step(-Options.stepDb)
             OFF -> Booster.turnOff()
             TOGGLE -> if (Booster.on) Booster.turnOff() else Booster.turnOn()
             KEEP_ALIVE -> Unit
@@ -74,6 +75,7 @@ class BoosterService : Service() {
         handler.removeCallbacks(refreshLater)
         Booster.listeners -= listener
         floating.remove()
+        Manner.stop()
         if (!stopping) Booster.turnOff() // Stopped from outside: never leave effects behind.
         super.onDestroy()
     }

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="4dp"
+    android:gravity="center_vertical"
+    android:orientation="horizontal">
+
+    <TextView android:id="@+id/slot_name" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:drawablePadding="12dp" android:gravity="center_vertical" android:minHeight="48dp" android:paddingStart="12dp" android:textColor="?attr/obText" android:textSize="16sp" />
+
+    <Button android:id="@+id/slot_up" style="@style/Nudge" android:text="↑" />
+
+    <Button android:id="@+id/slot_down" style="@style/Nudge" android:text="↓" />
+
+    <Button android:id="@+id/slot_toggle" style="@style/Nudge" />
+</LinearLayout>

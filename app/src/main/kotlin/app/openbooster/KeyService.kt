@@ -1,0 +1,143 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+package app.openbooster
+
+import android.accessibilityservice.AccessibilityService
+import android.app.KeyguardManager
+import android.content.Context
+import android.hardware.camera2.CameraManager
+import android.media.AudioManager
+import android.os.Handler
+import android.os.Looper
+import android.util.Log
+import android.view.KeyEvent
+import android.view.WindowManager
+import android.view.accessibility.AccessibilityEvent
+
+/**
+ * Handles the volume keys, and nothing else: it can't read the screen and gets no events from
+ * other apps. Whenever it doesn't handle a key, Android's own volume panel does.
+ */
+class KeyService : AccessibilityService() {
+    private val audio by lazy { getSystemService(AudioManager::class.java) }
+    private val handler = Handler(Looper.getMainLooper())
+    private val panel by lazy { Panel(this, WindowManager.LayoutParams.TYPE_ACCESSIBILITY_OVERLAY) }
+    private val cameras = mutableSetOf<String>()
+    private val camera = object : CameraManager.AvailabilityCallback() {
+        override fun onCameraUnavailable(id: String) { cameras += id }
+        override fun onCameraAvailable(id: String) { cameras -= id }
+    }
+
+    /** Keys whose press we took. Their release belongs to us too. */
+    private val held = mutableSetOf<Int>()
+    /** The current press already did something, so releasing it must not. */
+    private var done = false
+    private var direction = 0
+    private val later = object : Runnable {
+        override fun run() {
+            if (Options.keyShortcuts) {
+                done = true
+                press(if (direction > 0) KeyEvent.KEYCODE_MEDIA_NEXT else KeyEvent.KEYCODE_MEDIA_PREVIOUS)
+            } else {
+                step(direction)
+                handler.postDelayed(this, REPEAT_MS)
+            }
+        }
+    }
+
+    override fun attachBaseContext(base: Context) = super.attachBaseContext(Language.wrap(base))
+
+    override fun onServiceConnected() {
+        Booster.init(this)
+        running = this
+        getSystemService(CameraManager::class.java)?.registerAvailabilityCallback(camera, handler)
+        Manner.start(this)
+        Booster.refresh()
+    }
+
+    override fun onAccessibilityEvent(event: AccessibilityEvent?) = Unit
+
+    override fun onInterrupt() = Unit
+
+    override fun onDestroy() {
+        if (running === this) {
+            running = null
+            Manner.stop()
+        }
+        handler.removeCallbacksAndMessages(null)
+        getSystemService(CameraManager::class.java)?.unregisterAvailabilityCallback(camera)
+        panel.hide()
+        super.onDestroy()
+        Booster.refresh()
+    }
+
+    override fun onKeyEvent(event: KeyEvent): Boolean {
+        val by = when (event.keyCode) {
+            KeyEvent.KEYCODE_VOLUME_UP -> 1
+            KeyEvent.KEYCODE_VOLUME_DOWN -> -1
+            else -> return false
+        }
+        return try {
+            when (event.action) {
+                KeyEvent.ACTION_DOWN -> event.keyCode in held || (wanted() && down(event.keyCode, by))
+                KeyEvent.ACTION_UP -> held.remove(event.keyCode) && up(by)
+                else -> false
+            }
+        } catch (e: RuntimeException) {
+            Log.w("OpenBooster", "Volume key failed", e)
+            held.clear()
+            handler.removeCallbacks(later)
+            false
+        }
+    }
+
+    /** Calls, ringing, the lock screen and the camera's shutter keep the keys as Android has them. */
+    private fun wanted() = (Options.keyPanel || Options.keyShortcuts) && audio.mode == AudioManager.MODE_NORMAL &&
+        cameras.isEmpty() && !audio.isVolumeFixed && !getSystemService(KeyguardManager::class.java).isKeyguardLocked
+
+    private fun down(key: Int, by: Int): Boolean {
+        held += key
+        handler.removeCallbacks(later)
+        if (held.size > 1) { // Both keys together.
+            if (Options.keyShortcuts && !done) press(KeyEvent.KEYCODE_MEDIA_PLAY_PAUSE)
+            done = true
+            return true
+        }
+        done = false
+        direction = by
+        if (!Options.keyShortcuts) step(by) // Otherwise wait to see whether it becomes a long press.
+        handler.postDelayed(later, if (Options.keyShortcuts) LONG_MS else REPEAT_AFTER_MS)
+        return true
+    }
+
+    private fun up(by: Int): Boolean {
+        handler.removeCallbacks(later)
+        if (Options.keyShortcuts && !done && held.isEmpty()) step(by)
+        return true
+    }
+
+    private fun step(by: Int) {
+        if (!Options.keyPanel) return audio.adjustStreamVolume(AudioManager.STREAM_MUSIC, by, AudioManager.FLAG_SHOW_UI)
+        val stream = AudioManager.STREAM_MUSIC
+        val new = audio.getStreamVolume(stream) + by * Options.volumeStep
+        audio.setStreamVolume(stream, new.coerceIn(audio.getStreamMinVolume(stream), audio.getStreamMaxVolume(stream)), 0)
+        panel.show(left = false, hideAfter = HIDE_MS)
+        // Never leave the user without any panel.
+        if (!panel.showing) audio.adjustStreamVolume(stream, AudioManager.ADJUST_SAME, AudioManager.FLAG_SHOW_UI)
+    }
+
+    private fun press(key: Int) {
+        audio.dispatchMediaKeyEvent(KeyEvent(KeyEvent.ACTION_DOWN, key))
+        audio.dispatchMediaKeyEvent(KeyEvent(KeyEvent.ACTION_UP, key))
+    }
+
+    companion object {
+        private const val LONG_MS = 450L
+        private const val REPEAT_AFTER_MS = 400L
+        private const val REPEAT_MS = 120L
+        private const val HIDE_MS = 3500L
+
+        /** The service while Android has it switched on. */
+        var running: KeyService? = null
+            private set
+    }
+}

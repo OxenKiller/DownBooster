@@ -2,50 +2,34 @@
 package app.openbooster
 
 import android.Manifest
-import android.app.Activity
 import android.app.AlertDialog
-import android.content.Context
-import android.content.ClipData
 import android.content.ActivityNotFoundException
-import android.content.ClipboardManager
+import android.content.ClipData
 import android.content.Intent
 import android.content.pm.PackageManager
-import android.database.ContentObserver
+import android.graphics.Typeface
 import android.media.AudioManager
 import android.net.Uri
 import android.os.Build
 import android.os.Bundle
-import android.os.Handler
-import android.os.Looper
 import android.provider.Settings
-import android.graphics.Typeface
 import android.text.SpannableStringBuilder
 import android.text.Spanned
 import android.text.style.StyleSpan
-import android.text.InputType
-import android.util.Log
-import android.view.HapticFeedbackConstants
 import android.view.KeyEvent
 import android.view.View
 import android.view.ViewGroup
-import android.view.WindowInsets
-import android.view.WindowManager
+import android.text.InputType
 import android.widget.Button
 import android.widget.EditText
-import android.widget.FrameLayout
 import android.widget.LinearLayout
-import android.widget.ProgressBar
-import android.widget.SeekBar
 import android.widget.Switch
 import android.widget.TextView
 import android.widget.Toast
-import org.json.JSONException
 import java.io.IOException
-import kotlin.concurrent.thread
 
-class MainActivity : Activity() {
+class MainActivity : PageActivity() {
 
-    private val audio by lazy { getSystemService(AudioManager::class.java) }
     private val power by lazy { findViewById<Switch>(R.id.power) }
     private val boost by lazy { findViewById<KnobView>(R.id.boost) }
     private val eqView by lazy { findViewById<EqView>(R.id.eq) }
@@ -63,30 +47,16 @@ class MainActivity : Activity() {
     )
     private var tab = R.id.tab_boost
     private var warning: AlertDialog? = null
-    private val handler = Handler(Looper.getMainLooper())
     private val askLater = Runnable { askIfAudible() }
     private var waitingForOverlay = false
-    private var started = false
     /** True while this screen, rather than the notification, switched the effects off. */
     private var comparing = false
     private val meter by lazy { Meter(this) { showMeter() } }
     private var showMeter: () -> Unit = {}
 
-    /** Bring one control up to date each. */
-    private val updates = mutableListOf<() -> Unit>()
-    private val listener = ::show
-    private val volumeObserver = object : ContentObserver(Handler(Looper.getMainLooper())) {
-        override fun onChange(selfChange: Boolean) = show()
-    }
-
-    override fun attachBaseContext(base: Context) = super.attachBaseContext(Language.wrap(base))
-
     override fun onCreate(savedInstanceState: Bundle?) {
-        setTheme(Theme.style(this))
         super.onCreate(savedInstanceState)
-        Booster.init(this)
         setContentView(R.layout.main)
-        volumeControlStream = AudioManager.STREAM_MUSIC
         avoidSystemBars()
 
         power.setOnClickListener { if (power.isChecked) set(Booster.sound) else Booster.turnOff() }
@@ -110,15 +80,10 @@ class MainActivity : Activity() {
 
     override fun onStart() {
         super.onStart()
-        started = true
-        inFront(true)
-        Booster.listeners += listener
         if (waitingForOverlay) {
             waitingForOverlay = false
             if (FloatingButton.allowed(this)) Booster.changeSettings(floating = true)
         }
-        contentResolver.registerContentObserver(Settings.System.CONTENT_URI, true, volumeObserver)
-        show()
     }
 
     override fun onStop() {
@@ -126,12 +91,8 @@ class MainActivity : Activity() {
         meter.stop()
         if (comparing) Booster.compare(false) // Don't leave the boost silently bypassed.
         comparing = false
-        started = false
-        spectrum.stop()
-        inFront(false)
-        Booster.listeners -= listener
-        contentResolver.unregisterContentObserver(volumeObserver)
         super.onStop()
+        spectrum.stop()
     }
 
     override fun onDestroy() {
@@ -160,12 +121,6 @@ class MainActivity : Activity() {
         }
     }
 
-    /** The floating button hides while the app itself is open. */
-    private fun inFront(now: Boolean) {
-        visible = now
-        Booster.listeners.toList().forEach { it() }
-    }
-
     private fun openTab(id: Int) {
         if (id != R.id.tab_check && meter.running) meter.stop()
         if (id != tab) findViewById<View>(R.id.scroll).scrollTo(0, 0)
@@ -180,15 +135,6 @@ class MainActivity : Activity() {
         showSpectrum()
     }
 
-    private fun set(sound: Sound) {
-        val wasOn = Booster.on
-        Booster.change(sound)
-        if (Booster.on && !wasOn) {
-            BoosterService.send(this, BoosterService.KEEP_ALIVE)
-            askForNotifications()
-        }
-    }
-
     // Pages
 
     private fun addBoost() {
@@ -200,7 +146,7 @@ class MainActivity : Activity() {
         quick.forEach { (id, percent) -> click(id) { setLoudness(percent) } }
         slider(
             R.id.volume_slot, R.string.media_volume, 0..audio.getStreamMaxVolume(AudioManager.STREAM_MUSIC), 1,
-            { audio.getStreamVolume(AudioManager.STREAM_MUSIC) }, ::setVolume,
+            { audio.getStreamVolume(AudioManager.STREAM_MUSIC) }, ::setVolume, { Options.volumeStep },
         ) { it.toString() }
         mapOf(
             R.id.previous to KeyEvent.KEYCODE_MEDIA_PREVIOUS,
@@ -241,6 +187,7 @@ class MainActivity : Activity() {
      * automatic mode, and again after switching method.
      */
     private fun askIfAudible() {
+        if (Booster.perApp) return // Silence may simply mean that this app isn't boosted.
         val first = Booster.engine == Engine.AUTO && !Booster.methodConfirmed && Booster.sound.boost >= 6
         val again = Booster.askAgain && Booster.sound.boost >= secondTry()
         if ((!first && !again) || !audio.isMusicActive || !Booster.on || warning?.isShowing == true) return
@@ -315,30 +262,34 @@ class MainActivity : Activity() {
         findViewById<View>(R.id.eq_group).visibility = if (bands != null) View.VISIBLE else View.GONE
         findViewById<View>(R.id.eq_missing).visibility = if (bands == null) View.VISIBLE else View.GONE
         if (bands != null) {
-            eqView.bands = bands
             eqView.onDraw = ::setEq
             click(R.id.band_previous) { selectBand(-1) }
             click(R.id.band_next) { selectBand(+1) }
             click(R.id.band_down) { nudgeBand(-0.5f) }
             click(R.id.band_up) { nudgeBand(+0.5f) }
-            click(R.id.eq_presets) { choosePreset(bands) }
+            click(R.id.band) { typeGain() }
+            click(R.id.eq_presets) { Booster.eqBands?.let(::choosePreset) }
             click(R.id.eq_save) { askName(R.string.save, R.string.save_hint) { Booster.savedCurves += it to shownEq() } }
-            click(R.id.eq_manage) { manageCurves(bands) }
+            click(R.id.eq_manage) { Booster.eqBands?.let(::manageCurves) }
             click(R.id.eq_import) { pickFile(Intent.ACTION_OPEN_DOCUMENT, "*/*", IMPORT) }
             click(R.id.eq_export) {
                 if (Booster.savedCurves.isEmpty()) toast(R.string.no_saved)
                 else pickFile(Intent.ACTION_CREATE_DOCUMENT, "application/json", EXPORT)
             }
             click(R.id.eq_copy) {
-                clipboard().setPrimaryClip(ClipData.newPlainText("GraphicEQ", Eq.format(shownEq(), bands)))
+                clipboard().setPrimaryClip(ClipData.newPlainText("GraphicEQ", Eq.format(shownEq(), eqView.bands)))
                 toast(R.string.copied)
             }
             click(R.id.eq_paste) {
                 val text = clipboard().primaryClip?.takeIf { it.itemCount > 0 }?.getItemAt(0)?.coerceToText(this)
-                Eq.parse(text?.toString().orEmpty(), bands)?.let(::setEq) ?: toast(R.string.paste_failed)
+                Eq.parse(text?.toString().orEmpty(), eqView.bands)?.let(::setEq) ?: toast(R.string.paste_failed)
             }
             updates += { showEqualizer() }
         }
+        choice(R.id.eq_bands_slot, R.string.eq_bands, Eq.COUNTS + 0, { Options.bands }, Booster::chooseBands) {
+            if (it > 0) it.toString() else getString(R.string.eq_bands_phone, Effects.bands?.hz?.size ?: 0)
+        }
+        note(R.id.eq_bands_slot, R.string.eq_bands_hint)
         val group = findViewById<View>(R.id.eq_group)
         val switch = findViewById<Switch>(R.id.eq_on)
         switch.isSaveEnabled = false
@@ -465,6 +416,8 @@ class MainActivity : Activity() {
 
     private fun addSettings() {
         val page = R.id.page_settings
+        button(page, { getString(R.string.apps_title) }) { open(AppsActivity::class.java) }
+        button(page, { getString(R.string.panel_title) }) { open(PanelActivity::class.java) }
         choice(page, R.string.max_boost, MAX_BOOSTS, { Booster.maxBoost }, { Booster.changeSettings(maxBoost = it) }) {
             getString(R.string.db, it.toFloat())
         }
@@ -484,6 +437,13 @@ class MainActivity : Activity() {
         }
         toggle(page, R.string.floating, { Booster.floating && FloatingButton.allowed(this) }, ::setFloating)
         note(page, R.string.floating_hint)
+        choice(page, R.string.boost_step, BOOST_STEPS, { Options.boostStep }, { Options.boostStep = it }) {
+            getString(R.string.db, it / 10f)
+        }
+        choice(page, R.string.volume_step, VOLUME_STEPS, { Options.volumeStep }, { Options.volumeStep = it }) { it.toString() }
+        note(page, R.string.step_hint)
+        toggle(page, R.string.manner, { Options.manner }) { Options.manner = it }
+        note(page, R.string.manner_hint)
         toggle(page, R.string.memory, { Booster.memory }) { Booster.changeSettings(memory = it) }
         note(page, R.string.memory_hint)
         choice(page, R.string.bass_intensity, BASS_LEVELS, { Booster.bassDb }, { Booster.changeSettings(bassDb = it) }) {
@@ -548,6 +508,9 @@ class MainActivity : Activity() {
             Manifest.permission.POST_NOTIFICATIONS to R.string.why_notifications,
             Manifest.permission.SYSTEM_ALERT_WINDOW to R.string.why_overlay,
             Manifest.permission.RECORD_AUDIO to R.string.why_microphone,
+            Manifest.permission.ACCESS_NOTIFICATION_POLICY to R.string.why_dnd,
+            Manifest.permission.PACKAGE_USAGE_STATS to R.string.why_usage,
+            Manifest.permission.DUMP to R.string.why_dump,
         )
         val list = asked.flatMap { listOf(it.substringAfterLast('.'), getString(reasons[it] ?: R.string.why_unknown)) }
         return pairs(list).append(getString(R.string.no_internet))
@@ -559,10 +522,6 @@ class MainActivity : Activity() {
             append(heading, StyleSpan(Typeface.BOLD), Spanned.SPAN_EXCLUSIVE_EXCLUSIVE)
             append("\n").append(text).append("\n\n")
         }
-    }
-
-    private fun message(title: Int, text: CharSequence) {
-        AlertDialog.Builder(this).setTitle(title).setMessage(text).setPositiveButton(android.R.string.ok, null).show()
     }
 
     // Spectrum
@@ -616,6 +575,8 @@ class MainActivity : Activity() {
     }
 
     private fun showEqualizer() {
+        val bands = Booster.eqBands ?: return
+        if (eqView.bands.hz != bands.hz) eqView.bands = bands
         val eq = shownEq()
         if (eqView.gains != eq) eqView.gains = eq
         val hz = eqView.bands.hz[eqView.selected]
@@ -637,8 +598,21 @@ class MainActivity : Activity() {
         setEq(eq)
     }
 
+    private fun typeGain() {
+        val band = eqView.selected
+        val field = EditText(this).apply {
+            inputType = InputType.TYPE_CLASS_NUMBER or InputType.TYPE_NUMBER_FLAG_DECIMAL or InputType.TYPE_NUMBER_FLAG_SIGNED
+            setText(short(shownEq()[band]))
+            selectAll()
+        }
+        ask(R.string.type_gain, field) {
+            val db = field.text.toString().replace(',', '.').toFloatOrNull() ?: return@ask
+            if (db.isFinite()) setEq(shownEq().toMutableList().also { it[band] = db.coerceIn(eqView.bands.minDb, eqView.bands.maxDb) })
+        }
+    }
+
     private fun choosePreset(bands: EqBands) {
-        val saved = Booster.savedCurves.filterValues { it.size == bands.hz.size }
+        val saved = Booster.savedCurves.mapValues { Eq.adapt(it.value, bands) }.filterValues { it.isNotEmpty() }
         val builtIn = resources.getStringArray(R.array.eq_presets)
         val names = saved.keys.toList() + builtIn
         AlertDialog.Builder(this)
@@ -663,7 +637,7 @@ class MainActivity : Activity() {
     private fun manageCurve(name: String, bands: EqBands) {
         val curve = Booster.savedCurves[name] ?: return
         val actions = mapOf(
-            R.string.use_preset to { if (curve.size == bands.hz.size) setEq(curve) else toast(R.string.wrong_bands) },
+            R.string.use_preset to { Eq.adapt(curve, bands).let { if (it.isEmpty()) toast(R.string.wrong_bands) else setEq(it) } },
             R.string.replace_preset to { Booster.savedCurves += name to shownEq() },
             R.string.rename to { renameCurve(name, curve) },
             R.string.delete to { Booster.savedCurves -= name },
@@ -680,33 +654,6 @@ class MainActivity : Activity() {
         else Booster.savedCurves = Booster.savedCurves - old + (new to curve)
     }
 
-    private fun askName(title: Int, hint: Int?, current: String = "", action: (String) -> Unit) {
-        val name = EditText(this).apply {
-            this.hint = getString(R.string.name)
-            inputType = InputType.TYPE_CLASS_TEXT or InputType.TYPE_TEXT_FLAG_CAP_SENTENCES
-            setText(current)
-            setSelection(current.length)
-        }
-        val space = (20 * resources.displayMetrics.density).toInt()
-        val box = FrameLayout(this).apply {
-            setPadding(space, 0, space, 0)
-            addView(name)
-        }
-        AlertDialog.Builder(this)
-            .setTitle(title)
-            .setView(box)
-            .setPositiveButton(R.string.save) { _, _ ->
-                val text = name.text.toString().trim()
-                if (text.isNotEmpty()) action(text)
-            }
-            .setNegativeButton(android.R.string.cancel, null)
-            .apply { if (hint != null) setMessage(hint) }
-            .create()
-            .apply { window?.setSoftInputMode(WindowManager.LayoutParams.SOFT_INPUT_STATE_ALWAYS_VISIBLE) }
-            .show()
-        name.requestFocus()
-    }
-
     // Preset files
 
     private fun pickFile(action: String, type: String, code: Int) {
@@ -720,7 +667,7 @@ class MainActivity : Activity() {
     }
 
     private fun exportTo(file: Uri, bands: EqBands) {
-        val text = Eq.toFile(Booster.savedCurves.filterValues { it.size == bands.hz.size }, bands)
+        val text = Eq.toFile(Booster.savedCurves.mapValues { Eq.adapt(it.value, bands) }.filterValues { it.isNotEmpty() }, bands)
         withFile({
             (contentResolver.openOutputStream(file, "wt") ?: throw IOException("No stream")).use { it.write(text.toByteArray()) }
         }) { toast(R.string.exported) }
@@ -751,122 +698,9 @@ class MainActivity : Activity() {
         Toast.makeText(this, getString(R.string.imported, curves.size), Toast.LENGTH_LONG).show()
     }
 
-    /** Files can live in slow cloud folders, so [work] runs off the main thread. */
-    private fun <T> withFile(work: () -> T, done: (T) -> Unit) {
-        thread {
-            val result = try {
-                Result.success(work())
-            } catch (e: IOException) {
-                Result.failure(e)
-            } catch (e: JSONException) {
-                Result.failure(e)
-            } catch (e: RuntimeException) { // File apps can throw anything, such as SecurityException.
-                Result.failure(e)
-            }
-            runOnUiThread { result.onSuccess(done).onFailure { toast(R.string.file_failed) } }
-        }
-    }
-
-    private fun clipboard() = getSystemService(ClipboardManager::class.java)
-
-    // Playback
-
-    private fun setVolume(value: Int) {
-        try {
-            audio.setStreamVolume(AudioManager.STREAM_MUSIC, value, 0)
-        } catch (e: SecurityException) {
-            Log.w("OpenBooster", "Volume change refused", e) // Do Not Disturb can forbid it.
-        }
-        show() // Some devices have a fixed volume, so show what it really is.
-    }
-
-    /** Controls whichever app is playing, like the buttons on a headset. */
-    private fun pressMediaKey(key: Int) {
-        audio.dispatchMediaKeyEvent(KeyEvent(KeyEvent.ACTION_DOWN, key))
-        audio.dispatchMediaKeyEvent(KeyEvent(KeyEvent.ACTION_UP, key))
-    }
-
-    // Control builders
-
-    private fun slider(
-        parent: Int, label: Int, range: IntRange, step: Int,
-        get: () -> Int, set: (Int) -> Unit, format: (Int) -> String,
-    ) {
-        val row = add(parent, R.layout.slider)
-        val name = getString(label)
-        val bar = row.findViewById<SeekBar>(R.id.bar)
-        row.findViewById<TextView>(R.id.name).text = name
-        bar.isSaveEnabled = false // Every row shares one id, so restoring would mix them up.
-        bar.contentDescription = name
-        bar.max = (range.last - range.first) / step
-        bar.onUserChange { set(range.first + it * step) }
-        fun nudge(id: Int, by: Int, description: Int) = row.findViewById<View>(id).run {
-            contentDescription = getString(description, name)
-            setOnClickListener { set((get() + by).coerceIn(range)) }
-        }
-        nudge(R.id.less, -step, R.string.less)
-        nudge(R.id.more, +step, R.string.more)
-        updates += {
-            bar.progress = (get() - range.first) / step
-            row.findViewById<TextView>(R.id.value).text = format(get())
-        }
-    }
-
-    /** Adds a level bar and returns the function that updates it. */
-    private fun level(parent: Int, label: Int): (Float?) -> Unit {
-        val row = add(parent, R.layout.level)
-        row.findViewById<TextView>(R.id.name).setText(label)
-        row.findViewById<View>(R.id.bar).isSaveEnabled = false // It shares its id with the sliders.
-        return { db ->
-            row.findViewById<TextView>(R.id.value).text = if (db == null) "–" else getString(R.string.db, db)
-            row.findViewById<ProgressBar>(R.id.bar).progress = if (db == null) 0 else (db + 90).toInt().coerceIn(0, 90)
-        }
-    }
-
-    private fun toggle(parent: Int, label: Int, get: () -> Boolean, set: (Boolean) -> Unit) {
-        val switch = add(parent, R.layout.toggle) as Switch
-        switch.isSaveEnabled = false
-        switch.setText(label)
-        switch.setOnClickListener { set(switch.isChecked) }
-        updates += { switch.isChecked = get() }
-    }
-
-    private fun choice(
-        parent: Int, title: Int, options: List<Int>,
-        get: () -> Int, set: (Int) -> Unit, enabled: () -> Boolean = { true }, format: (Int) -> String,
-    ) = button(parent, { getString(R.string.setting, getString(title), format(get())) }, enabled) {
-        AlertDialog.Builder(this)
-            .setTitle(title)
-            .setSingleChoiceItems(options.map(format).toTypedArray(), options.indexOf(get())) { dialog, i ->
-                set(options[i])
-                dialog.dismiss()
-            }
-            .setNegativeButton(android.R.string.cancel, null)
-            .show()
-    }
-
-    private fun button(parent: Int, text: () -> String, enabled: () -> Boolean = { true }, action: () -> Unit) {
-        val button = add(parent, R.layout.setting) as Button
-        button.setOnClickListener { action() }
-        updates += {
-            button.text = text()
-            button.isEnabled = enabled()
-            button.alpha = if (enabled()) 1f else 0.4f
-        }
-    }
-
-    private fun note(parent: Int, text: Int) = (add(parent, R.layout.note) as TextView).apply { setText(text) }
-
-    private fun add(parent: Int, layout: Int): View {
-        val group = findViewById<ViewGroup>(parent)
-        return layoutInflater.inflate(layout, group, false).also(group::addView)
-    }
-
-    private fun click(id: Int, action: () -> Unit) = findViewById<View>(id).setOnClickListener { action() }
-
     // Display
 
-    private fun show() {
+    override fun show() {
         val sound = Booster.sound
         power.isChecked = Booster.on
         power.text = if (Booster.bypassed) getString(R.string.paused)
@@ -888,59 +722,20 @@ class MainActivity : Activity() {
         findViewById<View>(R.id.limit_note).visibility =
             if (Booster.on && sound.boost > Booster.WARN_ABOVE_DB) View.VISIBLE else View.INVISIBLE
         showSpectrum()
-        updates.forEach { it() }
+        super.show()
     }
 
     /** Drops the decimals from whole numbers. */
     private fun short(value: Float) = if (value % 1 == 0f) value.toInt().toString() else value.toString()
 
-    private fun toast(text: Int) = Toast.makeText(this, text, Toast.LENGTH_LONG).show()
-
-    private fun askForNotifications() {
-        if (Build.VERSION.SDK_INT >= 33 &&
-            checkSelfPermission(Manifest.permission.POST_NOTIFICATIONS) != PackageManager.PERMISSION_GRANTED
-        ) requestPermissions(arrayOf(Manifest.permission.POST_NOTIFICATIONS), 0)
-    }
-
-    private fun avoidSystemBars() {
-        if (Build.VERSION.SDK_INT < 30) return
-        findViewById<View>(R.id.root).setOnApplyWindowInsetsListener { v, insets ->
-            val bars = insets.getInsets(WindowInsets.Type.systemBars() or WindowInsets.Type.displayCutout())
-            v.setPadding(bars.left, bars.top, bars.right, bars.bottom)
-            insets
-        }
-    }
-
-    private fun tick(view: View) {
-        val strength = when (Booster.vibration) {
-            0 -> return
-            1 -> HapticFeedbackConstants.CLOCK_TICK
-            2 -> HapticFeedbackConstants.VIRTUAL_KEY
-            else -> HapticFeedbackConstants.LONG_PRESS
-        }
-        view.performHapticFeedback(strength)
-    }
-
-    private fun SeekBar.onUserChange(onRelease: () -> Unit = {}, action: (Int) -> Unit) =
-        setOnSeekBarChangeListener(object : SeekBar.OnSeekBarChangeListener {
-            override fun onProgressChanged(bar: SeekBar, value: Int, fromUser: Boolean) {
-                if (!fromUser) return
-                tick(bar)
-                action(value)
-            }
-            override fun onStartTrackingTouch(bar: SeekBar) = Unit
-            override fun onStopTrackingTouch(bar: SeekBar) = onRelease()
-        })
-
     companion object {
-        var visible = false
-            private set
-
         private const val ASK_MICROPHONE = 1
         private const val ASK_SPECTRUM = 2
         private const val EXPORT = 3
         private const val IMPORT = 4
         private const val MAX_FILE = 1_000_000
+        private val BOOST_STEPS = listOf(5, 10, 20, 30, 50)
+        private val VOLUME_STEPS = listOf(1, 2, 3, 5)
         private val TIMERS = listOf(0, 15, 30, 45, 60, 90)
         private val MAX_BOOSTS = listOf(5, 10, 12, 15, 20, 25, 30)
         private val BASS_LEVELS = listOf(6, 12, 18, 24)

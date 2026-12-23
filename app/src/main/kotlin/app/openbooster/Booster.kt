@@ -12,6 +12,7 @@ import android.os.Build
 import android.os.Handler
 import android.os.Looper
 import android.os.SystemClock
+import android.util.Log
 import org.json.JSONArray
 import org.json.JSONException
 import org.json.JSONObject
@@ -19,8 +20,6 @@ import org.json.JSONObject
 /** The booster's state and settings. Main thread only; call [init] first. */
 @SuppressLint("StaticFieldLeak") // Only the application context is kept.
 object Booster {
-    /** Change per press of the notification and widget buttons. */
-    const val STEP_DB = 2f
     /** Going higher needs the user to accept a warning first. */
     const val WARN_ABOVE_DB = 12f
 
@@ -70,13 +69,18 @@ object Booster {
     var apps = emptyMap<String, AppChoice>()
         private set
     /** Apps heard now that [perApp] can control. */
-    val playing get() = sessions.playing
+    val playing get() = (sessions.playing + listOfNotNull(wholeOutputFor)).distinct()
+    /** The app in front, when it can only be boosted together with everything else. */
+    private val wholeOutputFor
+        get() = if (!perApp || AppSessions.seesAll(context)) null else front.app.takeIf { it !in sessions.open.values }
 
     val problems: Map<Kind, Problem>
-        get() = if (perApp) appEffects.values.fold(emptyMap()) { all, fx -> all + fx.problems } else effects.problems
-    val activeEngine get() = if (perApp) appEffects.values.firstNotNullOfOrNull { it.engine } else effects.engine
-    val surroundIdle get() = if (perApp) appEffects.values.any { it.surroundIdle } else effects.surroundIdle
-    val eqBands get() = Effects.bands
+        get() = appEffects.values.fold(effects.problems.toMap()) { all, fx -> all + fx.problems }
+    val activeEngine get() = effects.engine ?: Engine.DYNAMICS.takeIf { on && perApp }
+    val surroundIdle get() = effects.surroundIdle || appEffects.values.any { it.surroundIdle }
+    /** The equalizer's bands: as many as the user chose, or the phone's own. */
+    val eqBands: EqBands?
+        get() = Eq.bands(Options.bands)
     /** Whether the user has told us if the automatic boost method can be heard. */
     var methodConfirmed = false
         private set
@@ -90,6 +94,7 @@ object Booster {
     private val handler = Handler(Looper.getMainLooper())
     private val effects = Effects(onProblem = ::changed)
     private val sessions by lazy { AppSessions(context, ::sessionsChanged) }
+    private val front by lazy { FrontApp(context) { if (on && perApp) apply(stayPaused = true) else changed() } }
     private val appEffects = mutableMapOf<Int, Effects>()
     /** Boost used on each output since the booster was turned on. */
     private val boosts = mutableMapOf<Output, Float>()
@@ -98,6 +103,7 @@ object Booster {
         if (::context.isInitialized) return
         context = c.applicationContext
         prefs = context.getSharedPreferences("booster", Context.MODE_PRIVATE)
+        Options.init(context)
         audio = context.getSystemService(AudioManager::class.java)
         maxBoost = prefs.getInt("maxBoost", maxBoost)
         engine = Engine.entries.find { it.name == prefs.getString("engine", null) } ?: engine
@@ -129,6 +135,22 @@ object Booster {
             apply()
         }
         changed()
+    }
+
+    /** Turns the booster on from outside the app's own screens. */
+    fun start(c: Context) = setBoost(c, sound.boost)
+
+    /** Changes the boost from outside the app's own screens, up to the limit that needs no warning. */
+    fun setBoost(c: Context, db: Float) {
+        val wasOn = on
+        change(sound.copy(boost = db))
+        if (wasOn) return
+        try {
+            BoosterService.send(c, BoosterService.KEEP_ALIVE)
+        } catch (e: IllegalStateException) { // Android refuses this in some background states.
+            Log.w("OpenBooster", "Can't start in the background", e)
+            turnOff()
+        }
     }
 
     /** Releases every effect. The next start is at 0 dB again, unless booster memory is on. */
@@ -296,7 +318,18 @@ object Booster {
     }
 
     private fun loadSound() {
-        sound = limited(Sound.load(prefs, output).copy(boost = boosts[output] ?: remembered()))
+        sound = limited(fitted(Sound.load(prefs, output)).copy(boost = boosts[output] ?: remembered()))
+    }
+
+    /** With the equalizer curve changed to the current bands. */
+    private fun fitted(s: Sound) = eqBands?.let { s.copy(eq = Eq.adapt(s.eq, it)) } ?: s
+
+    fun chooseBands(count: Int) {
+        Options.bands = count
+        sound = fitted(sound)
+        sound.save(prefs, output)
+        if (on) apply()
+        changed()
     }
 
     private fun remembered() = if (memory) minOf(prefs.getFloat("boost.$output", 0f), WARN_ABOVE_DB) else 0f
@@ -306,7 +339,12 @@ object Booster {
         return s.copy(boost = s.boost.coerceIn(0f, limit))
     }
 
+    /** Tells every screen, notification and widget to show the current state. */
+    fun refresh() = changed()
+
     private fun changed() = listeners.toList().forEach { it() }
+
+    private val hz get() = eqBands?.hz.orEmpty()
 
     private var applyPending = false
     private val applyNow = Runnable { apply() }
@@ -325,12 +363,12 @@ object Booster {
         bypassed = false
         val before = problems.toMap()
         if (perApp) {
-            effects.release()
             sessions.start()
+            if (AppSessions.seesAll(context)) front.stop() else front.start()
             applyToApps()
         } else {
             releaseApps()
-            effects.apply(sound, engine, bassDb)
+            effects.apply(sound, engine, bassDb, hz)
         }
         if (paused) {
             bypassed = true
@@ -363,7 +401,7 @@ object Booster {
 
     /** Looks for playing apps again, for example after a permission was granted. */
     fun findApps() {
-        if (on && perApp) sessions.start()
+        if (on && perApp) applySoon()
     }
 
     private fun loadApps(): Map<String, AppChoice> = try {
@@ -384,6 +422,15 @@ object Booster {
     }
 
     private fun applyToApps(onlyNew: Boolean = false) {
+        val whole = wholeOutputFor
+        if (whole != null && sessions.open.none { it.value == context.packageName }) {
+            // This app doesn't tell us its session, so treat everything the way it should be.
+            appEffects.values.forEach { it.release() }
+            appEffects.clear()
+            soundFor(whole)?.let { effects.apply(it, engine, bassDb, hz) } ?: effects.release()
+            return
+        }
+        effects.release()
         (appEffects.keys - sessions.open.keys).forEach { appEffects.remove(it)?.release() }
         for ((session, app) in sessions.open) {
             if (onlyNew && session in appEffects) continue
@@ -391,7 +438,7 @@ object Booster {
             if (wanted == null) appEffects.remove(session)?.release()
             // Players often have equalizers of their own in their session. Only DynamicsProcessing
             // stays out of their way.
-            else appEffects.getOrPut(session) { Effects(session, ::changed) }.apply(wanted, Engine.DYNAMICS, bassDb)
+            else appEffects.getOrPut(session) { Effects(session, ::changed) }.apply(wanted, Engine.DYNAMICS, bassDb, hz)
         }
     }
 
@@ -413,6 +460,7 @@ object Booster {
 
     private fun releaseApps() {
         sessions.stop()
+        front.stop()
         appEffects.values.forEach { it.release() }
         appEffects.clear()
     }

@@ -4,6 +4,7 @@
     <string name="boost">Boost</string>
     <string name="equalizer">Equalizer</string>
     <string name="settings">Settings</string>
+    <string name="back">Back</string>
     <string name="speaker">speaker</string>
     <string name="wired">wired headphones</string>
     <string name="bluetooth">Bluetooth</string>
@@ -131,7 +132,7 @@
     <string name="open">Open app</string>
     <string name="open_for_more">Open the app to go above +12 dB.</string>
     <string name="floating">Floating button</string>
-    <string name="floating_hint">Shows the boost above other apps while the booster is on. Drag it to move it, or tap it for controls.</string>
+    <string name="floating_hint">A small button above other apps while the booster is on. Tap it for sliders, drag it to move it, or hold it and slide up or down to change the boost.</string>
     <string name="floating_permission">Allow Open Booster to display over other apps, then come back.</string>
     <string name="limit_note">Most music is already near the maximum, so boosting past +12 dB mainly helps quiet audio.</string>
     <string name="loud_title">Go above +12 dB?</string>
@@ -231,4 +232,106 @@
     <string name="tip_battery">Stops by itself? Many phones close apps to save battery. Open this app\'s settings below and allow unrestricted battery use.</string>
     <string name="tip_bluetooth">Works on the speaker but not on Bluetooth or a USB adapter? Some phones can\'t apply effects to high-resolution sound. Choose a simpler Bluetooth codec, such as SBC, or turn off high-resolution output.</string>
     <string name="surround_idle">The virtualizer isn\'t doing anything right now: this phone doesn\'t use it on this output. Connect headphones to hear it.</string>
+    <string name="panel">Sound panel</string>
+    <string name="floating_button">Floating button</string>
+    <string name="slot_media">Media</string>
+    <string name="slot_apps">Playing apps</string>
+    <string name="slot_ring">Ring</string>
+    <string name="slot_notification">Notifications</string>
+    <string name="slot_alarm">Alarm</string>
+    <string name="slot_call">Call</string>
+    <string name="apps_short">Apps</string>
+    <string name="open_short">Open</string>
+    <string name="close">Close</string>
+    <string name="pause_boost">Pause or continue the boost</string>
+    <string name="boost_app">Boost %1$s</string>
+    <string name="volume_of">Volume of %1$s</string>
+    <string name="remove_app">Remove %1$s</string>
+    <string name="needs_dnd">Android protects this volume. You can allow Do Not Disturb access under Settings, Panel and volume keys.</string>
+    <string name="keys_label">Open Booster volume keys</string>
+    <string name="keys_description">Lets the volume keys open Open Booster\'s sliders and control your music. It handles only the volume keys. It can\'t read your screen and sends nothing anywhere.</string>
+    <string name="keys_explanation">Android lets only an accessibility service use the volume keys. Open Booster uses it for those keys and nothing else: it can\'t read your screen, and the app has no internet access.\n\nOn the next page, choose Open Booster volume keys and turn it on. If Android says it is a restricted setting, open App info for Open Booster, tap the menu at the top and choose Allow restricted settings, then try again.</string>
+    <string name="apps_title">Apps to boost</string>
+    <string name="per_app">Choose apps to boost</string>
+    <string name="per_app_hint">Off: everything you hear is boosted. On: each app can be boosted or not, with a volume of its own. This works while the booster is on.</string>
+    <string name="reach_all">Every app that plays sound can be controlled separately, except a few games and system sounds.</string>
+    <string name="reach_front">Music players that announce themselves are controlled separately. For other apps, your choice applies to all sound while that app is open.</string>
+    <string name="reach_players">Now only music players that announce themselves to Android can be controlled. Tap below to reach other apps.</string>
+    <string name="access">Reach more apps</string>
+    <string name="access_hint">Usage access lets Open Booster see which app is open, so your choice for it applies while you use it. It is used for nothing else.\n\nTo control every app separately, even in the background, connect the phone to a computer with USB debugging once and run:\n\n%1$s</string>
+    <string name="usage_access">Usage access</string>
+    <string name="copy_command">Copy command</string>
+    <string name="command_copied">Command copied</string>
+    <string name="boost_others">Boost all other apps</string>
+    <string name="boost_others_hint">For apps without a choice of their own.</string>
+    <string name="add_app">Add an app</string>
+    <string name="app_playing">Playing now</string>
+    <string name="app_quiet">Not playing now</string>
+    <string name="panel_title">Panel and volume keys</string>
+    <string name="panel_hint">The panel opens from the floating button, and from the volume keys if you turn that on.</string>
+    <string name="preview">Show the panel</string>
+    <string name="volume_keys">Volume keys</string>
+    <string name="key_panel">Open this panel with the volume keys</string>
+    <string name="key_panel_hint">Calls, the lock screen and the camera keep Android\'s own volume keys.</string>
+    <string name="key_shortcuts">Volume key shortcuts</string>
+    <string name="key_shortcuts_hint">Hold volume up for the next track, hold volume down for the previous one, or press both to play or pause.</string>
+    <string name="sliders">Sliders</string>
+    <string name="sliders_hint">Add, remove and reorder what the panel shows.</string>
+    <string name="dual">Dual slider</string>
+    <string name="dual_hint">Shows an app\'s own volume beside the media volume when it is below 100%.</string>
+    <string name="dnd_access">Allow Do Not Disturb access</string>
+    <string name="dnd_hint">Only needed to slide the ring or notification volume to silent.</string>
+    <string name="looks">Looks</string>
+    <string name="look_color">Color</string>
+    <string name="look_light">Light</string>
+    <string name="look_texture">Texture</string>
+    <string name="look_size">Size</string>
+    <string name="look_side">Side</string>
+    <string name="move_up">Move %1$s up</string>
+    <string name="move_down">Move %1$s down</string>
+    <string name="add_slot">Add %1$s</string>
+    <string name="no_setting">This phone doesn\'t have that settings page.</string>
+    <string name="boost_step">Boost step</string>
+    <string name="volume_step">Volume step</string>
+    <string name="step_hint">How much one press of a + or − button changes. The volume step also applies to the volume keys when they open the panel.</string>
+    <string name="manner">Quiet with the phone</string>
+    <string name="manner_hint">Mutes media on the speaker while the phone is on silent or vibrate. Works while the booster or the volume key panel is on.</string>
+    <string name="type_gain">Gain in dB</string>
+    <string name="eq_bands">Equalizer bands</string>
+    <string name="eq_bands_phone">This phone\'s own (%1$d)</string>
+    <string name="eq_bands_hint">More bands give finer control. DynamicsProcessing plays them all; other methods fit them to the phone\'s own bands. The lowest bands partly overlap on some phones.</string>
+    <string name="why_dnd">Optional. Only for sliding the ring or notification volume to silent.</string>
+    <string name="why_usage">Optional. Only to see which app is open when you choose apps to boost.</string>
+    <string name="why_dump">Optional, and only a computer can grant it. Finds the sound of each app, to boost apps separately.</string>
+    <string-array name="panel_colors">
+        <item>Theme color</item>
+        <item>Red</item>
+        <item>Orange</item>
+        <item>Yellow</item>
+        <item>Green</item>
+        <item>Blue</item>
+        <item>Purple</item>
+        <item>White</item>
+    </string-array>
+    <string-array name="panel_lights">
+        <item>Off</item>
+        <item>Glow</item>
+        <item>Breathing glow</item>
+    </string-array>
+    <string-array name="panel_textures">
+        <item>Plain</item>
+        <item>Lines</item>
+        <item>Weave</item>
+        <item>Dots</item>
+    </string-array>
+    <string-array name="panel_sizes">
+        <item>Small</item>
+        <item>Medium</item>
+        <item>Large</item>
+    </string-array>
+    <string-array name="panel_sides">
+        <item>Nearest</item>
+        <item>Left</item>
+        <item>Right</item>
+    </string-array>
 </resources>

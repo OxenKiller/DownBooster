@@ -1,0 +1,301 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+package app.openbooster
+
+import android.Manifest
+import android.app.Activity
+import android.app.AlertDialog
+import android.content.ClipboardManager
+import android.content.ActivityNotFoundException
+import android.content.Context
+import android.content.Intent
+import android.net.Uri
+import android.content.pm.PackageManager
+import android.database.ContentObserver
+import android.media.AudioManager
+import android.os.Build
+import android.os.Bundle
+import android.os.Handler
+import android.os.Looper
+import android.provider.Settings
+import android.text.InputType
+import android.util.Log
+import android.view.HapticFeedbackConstants
+import android.view.KeyEvent
+import android.view.View
+import android.view.ViewGroup
+import android.view.WindowInsets
+import android.view.WindowManager
+import android.widget.Button
+import android.widget.EditText
+import android.widget.FrameLayout
+import android.widget.ProgressBar
+import android.widget.SeekBar
+import android.widget.Switch
+import android.widget.TextView
+import android.widget.Toast
+import java.io.IOException
+import kotlin.concurrent.thread
+import org.json.JSONException
+
+/** What all screens share: the theme, keeping controls up to date, and building them. */
+abstract class PageActivity : Activity() {
+    protected val audio: AudioManager by lazy { getSystemService(AudioManager::class.java) }
+    protected val handler = Handler(Looper.getMainLooper())
+    protected var started = false
+        private set
+
+    /** Bring one control up to date each. */
+    protected val updates = mutableListOf<() -> Unit>()
+    private val listener = ::show
+    private val volumeObserver = object : ContentObserver(handler) {
+        override fun onChange(selfChange: Boolean) = show()
+    }
+
+    override fun attachBaseContext(base: Context) = super.attachBaseContext(Language.wrap(base))
+
+    override fun onCreate(savedInstanceState: Bundle?) {
+        setTheme(Theme.style(this))
+        super.onCreate(savedInstanceState)
+        Booster.init(this)
+        volumeControlStream = AudioManager.STREAM_MUSIC
+    }
+
+    /** For the smaller screens: one scrolling page with a heading. Returns the id to add controls to. */
+    protected fun openPage(heading: Int): Int {
+        setContentView(R.layout.page)
+        avoidSystemBars()
+        setTitle(heading)
+        findViewById<TextView>(R.id.heading).setText(heading)
+        click(R.id.back) { finish() }
+        return R.id.page
+    }
+
+    override fun onStart() {
+        super.onStart()
+        started = true
+        open++
+        Booster.listeners += listener
+        contentResolver.registerContentObserver(Settings.System.CONTENT_URI, true, volumeObserver)
+        Booster.refresh()
+    }
+
+    override fun onStop() {
+        started = false
+        open--
+        Booster.listeners -= listener
+        contentResolver.unregisterContentObserver(volumeObserver)
+        Booster.refresh()
+        super.onStop()
+    }
+
+    /** Called whenever anything may have changed. */
+    protected open fun show() = updates.forEach { it() }
+
+    protected fun slider(
+        parent: Int, label: Int, range: IntRange, step: Int,
+        get: () -> Int, set: (Int) -> Unit, press: () -> Int = { step }, name: String = getString(label), format: (Int) -> String,
+    ) {
+        val row = add(parent, R.layout.slider)
+        val bar = row.findViewById<SeekBar>(R.id.bar)
+        row.findViewById<TextView>(R.id.name).text = name
+        bar.isSaveEnabled = false // Every row shares one id, so restoring would mix them up.
+        bar.contentDescription = name
+        bar.max = (range.last - range.first) / step
+        bar.onUserChange { set(range.first + it * step) }
+        fun nudge(id: Int, by: Int, description: Int) = row.findViewById<View>(id).run {
+            contentDescription = getString(description, name)
+            setOnClickListener { set((get() + by * press()).coerceIn(range)) }
+        }
+        nudge(R.id.less, -1, R.string.less)
+        nudge(R.id.more, +1, R.string.more)
+        updates += {
+            bar.progress = (get() - range.first) / step
+            row.findViewById<TextView>(R.id.value).text = format(get())
+        }
+    }
+
+    /** Adds a level bar and returns the function that updates it. */
+    protected fun level(parent: Int, label: Int): (Float?) -> Unit {
+        val row = add(parent, R.layout.level)
+        row.findViewById<TextView>(R.id.name).setText(label)
+        row.findViewById<View>(R.id.bar).isSaveEnabled = false // It shares its id with the sliders.
+        return { db ->
+            row.findViewById<TextView>(R.id.value).text = if (db == null) "–" else getString(R.string.db, db)
+            row.findViewById<ProgressBar>(R.id.bar).progress = if (db == null) 0 else (db + 90).toInt().coerceIn(0, 90)
+        }
+    }
+
+    protected fun toggle(parent: Int, label: Int, get: () -> Boolean, set: (Boolean) -> Unit) {
+        val switch = add(parent, R.layout.toggle) as Switch
+        switch.isSaveEnabled = false
+        switch.setText(label)
+        switch.setOnClickListener { set(switch.isChecked) }
+        updates += { switch.isChecked = get() }
+    }
+
+    protected fun choice(
+        parent: Int, title: Int, options: List<Int>,
+        get: () -> Int, set: (Int) -> Unit, enabled: () -> Boolean = { true }, format: (Int) -> String,
+    ) = button(parent, { getString(R.string.setting, getString(title), format(get())) }, enabled) {
+        AlertDialog.Builder(this)
+            .setTitle(title)
+            .setSingleChoiceItems(options.map(format).toTypedArray(), options.indexOf(get())) { dialog, i ->
+                set(options[i])
+                dialog.dismiss()
+            }
+            .setNegativeButton(android.R.string.cancel, null)
+            .show()
+    }
+
+    protected fun button(parent: Int, text: () -> String, enabled: () -> Boolean = { true }, action: () -> Unit) {
+        val button = add(parent, R.layout.setting) as Button
+        button.setOnClickListener { action() }
+        updates += {
+            button.text = text()
+            button.isEnabled = enabled()
+            button.alpha = if (enabled()) 1f else 0.4f
+        }
+    }
+
+    protected fun note(parent: Int, text: Int) = (add(parent, R.layout.note) as TextView).apply { setText(text) }
+
+    protected fun add(parent: Int, layout: Int): View {
+        val group = findViewById<ViewGroup>(parent)
+        return layoutInflater.inflate(layout, group, false).also(group::addView)
+    }
+
+    protected fun click(id: Int, action: () -> Unit) = findViewById<View>(id).setOnClickListener { action() }
+
+    protected fun toast(text: Int) = Toast.makeText(this, text, Toast.LENGTH_LONG).show()
+
+    protected fun avoidSystemBars() {
+        if (Build.VERSION.SDK_INT < 30) return
+        findViewById<View>(R.id.root).setOnApplyWindowInsetsListener { v, insets ->
+            val bars = insets.getInsets(WindowInsets.Type.systemBars() or WindowInsets.Type.displayCutout())
+            v.setPadding(bars.left, bars.top, bars.right, bars.bottom)
+            insets
+        }
+    }
+
+    protected fun tick(view: View) {
+        val strength = when (Booster.vibration) {
+            0 -> return
+            1 -> HapticFeedbackConstants.CLOCK_TICK
+            2 -> HapticFeedbackConstants.VIRTUAL_KEY
+            else -> HapticFeedbackConstants.LONG_PRESS
+        }
+        view.performHapticFeedback(strength)
+    }
+
+    protected fun SeekBar.onUserChange(onRelease: () -> Unit = {}, action: (Int) -> Unit) =
+        setOnSeekBarChangeListener(object : SeekBar.OnSeekBarChangeListener {
+            override fun onProgressChanged(bar: SeekBar, value: Int, fromUser: Boolean) {
+                if (!fromUser) return
+                tick(bar)
+                action(value)
+            }
+            override fun onStartTrackingTouch(bar: SeekBar) = Unit
+            override fun onStopTrackingTouch(bar: SeekBar) = onRelease()
+        })
+
+    protected fun message(title: Int, text: CharSequence) {
+        AlertDialog.Builder(this).setTitle(title).setMessage(text).setPositiveButton(android.R.string.ok, null).show()
+    }
+
+    protected fun askName(title: Int, hint: Int?, current: String = "", action: (String) -> Unit) {
+        val name = EditText(this).apply {
+            this.hint = getString(R.string.name)
+            inputType = InputType.TYPE_CLASS_TEXT or InputType.TYPE_TEXT_FLAG_CAP_SENTENCES
+            setText(current)
+            setSelection(current.length)
+        }
+        ask(title, name, hint) {
+            val text = name.text.toString().trim()
+            if (text.isNotEmpty()) action(text)
+        }
+    }
+
+    /** Asks for something typed into [field], with the keyboard already open. */
+    protected fun ask(title: Int, field: EditText, hint: Int? = null, action: () -> Unit) {
+        val space = (20 * resources.displayMetrics.density).toInt()
+        val box = FrameLayout(this).apply {
+            setPadding(space, 0, space, 0)
+            addView(field)
+        }
+        AlertDialog.Builder(this)
+            .setTitle(title)
+            .setView(box)
+            .setPositiveButton(R.string.save) { _, _ -> action() }
+            .setNegativeButton(android.R.string.cancel, null)
+            .apply { if (hint != null) setMessage(hint) }
+            .create()
+            .apply { window?.setSoftInputMode(WindowManager.LayoutParams.SOFT_INPUT_STATE_ALWAYS_VISIBLE) }
+            .show()
+        field.requestFocus()
+    }
+
+    protected fun open(screen: Class<*>) = startActivity(Intent(this, screen))
+
+    /** Opens a page of the phone's settings, or says that it doesn't exist. */
+    protected fun openSetting(action: String, forThisApp: Boolean = false) {
+        try {
+            startActivity(if (forThisApp) Intent(action, Uri.parse("package:$packageName")) else Intent(action))
+        } catch (e: ActivityNotFoundException) {
+            if (forThisApp) openSetting(action) else toast(R.string.no_setting)
+        }
+    }
+
+    protected fun clipboard() = getSystemService(ClipboardManager::class.java)
+
+    /** Files can live in slow cloud folders, so [work] runs off the main thread. */
+    protected fun <T> withFile(work: () -> T, done: (T) -> Unit) {
+        thread {
+            val result = try {
+                Result.success(work())
+            } catch (e: IOException) {
+                Result.failure(e)
+            } catch (e: JSONException) {
+                Result.failure(e)
+            } catch (e: RuntimeException) { // File apps can throw anything, such as SecurityException.
+                Result.failure(e)
+            }
+            runOnUiThread { result.onSuccess(done).onFailure { toast(R.string.file_failed) } }
+        }
+    }
+
+    protected fun setVolume(value: Int) {
+        try {
+            audio.setStreamVolume(AudioManager.STREAM_MUSIC, value, 0)
+        } catch (e: SecurityException) {
+            Log.w("OpenBooster", "Volume change refused", e) // Do Not Disturb can forbid it.
+        }
+        show() // Some devices have a fixed volume, so show what it really is.
+    }
+
+    /** Controls whichever app is playing, like the buttons on a headset. */
+    protected fun pressMediaKey(key: Int) {
+        audio.dispatchMediaKeyEvent(KeyEvent(KeyEvent.ACTION_DOWN, key))
+        audio.dispatchMediaKeyEvent(KeyEvent(KeyEvent.ACTION_UP, key))
+    }
+
+    protected fun set(sound: Sound) {
+        val wasOn = Booster.on
+        Booster.change(sound)
+        if (Booster.on && !wasOn) {
+            BoosterService.send(this, BoosterService.KEEP_ALIVE)
+            askForNotifications()
+        }
+    }
+
+    protected fun askForNotifications() {
+        if (Build.VERSION.SDK_INT >= 33 &&
+            checkSelfPermission(Manifest.permission.POST_NOTIFICATIONS) != PackageManager.PERMISSION_GRANTED
+        ) requestPermissions(arrayOf(Manifest.permission.POST_NOTIFICATIONS), 0)
+    }
+
+    companion object {
+        private var open = 0
+        /** True while one of our own screens is showing, so the floating button can hide. */
+        val visible get() = open > 0
+    }
+}

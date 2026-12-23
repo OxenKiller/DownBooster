@@ -39,6 +39,7 @@ class Effects(private val session: Int = 0, private val onProblem: () -> Unit) {
     private var fineGains: List<Float>? = null
     private var fineBands = emptyList<FineBand>()
     private var bassDb = 12
+    private var hz = emptyList<Float>()
 
     /** What isn't working. Anything the phone reports as failed must end up here. */
     val problems = sortedMapOf<Kind, Problem>()
@@ -61,10 +62,11 @@ class Effects(private val session: Int = 0, private val onProblem: () -> Unit) {
             false
         }
 
-    /** [bassDb] is how strong bass and sub-bass are at 100%. */
-    fun apply(wanted: Sound, engine: Engine, bassDb: Int) {
+    /** [bassDb] is how strong bass and sub-bass are at 100%. [hz] are the frequencies of the equalizer curve. */
+    fun apply(wanted: Sound, engine: Engine, bassDb: Int, hz: List<Float>) {
         val sound = if (wanted.eqOn) wanted else Sound(boost = wanted.boost)
         this.bassDb = bassDb
+        this.hz = hz
         // Always on, even at 0 dB, so an unsupported phone is noticed straight away.
         use(Kind.BOOST, true) { boost(sound, engine) }
         // DynamicsProcessing does these as well. That matters because Android silently suspends
@@ -241,7 +243,6 @@ class Effects(private val session: Int = 0, private val onProblem: () -> Unit) {
 
     /** The equalizer curve and the bass boosts together, averaged over each fine band. */
     private fun fineGains(sound: Sound): List<Float> {
-        val hz = bands?.hz.orEmpty()
         val curve = hz.zip(sound.eq).takeIf { hz.isNotEmpty() && hz.size == sound.eq.size } ?: listOf(1000f to 0f)
         return fineBands.map { band ->
             val at = List(POINTS) { band.low * (band.high / band.low).pow((it + 0.5f) / POINTS) }
@@ -255,8 +256,11 @@ class Effects(private val session: Int = 0, private val onProblem: () -> Unit) {
 
     private fun equalize(gains: List<Float>) {
         val fx = active[Kind.EQUALIZER] as Equalizer? ?: Equalizer(0, session).also { keep(Kind.EQUALIZER, it) }
-        check(fx.numberOfBands.toInt() == gains.size) { "Band count changed" }
-        gains.forEachIndexed { i, db ->
+        val phone = checkNotNull(bands) { "No equalizer" }
+        check(fx.numberOfBands.toInt() == phone.hz.size) { "Band count changed" }
+        // The phone's own equalizer may have fewer bands than the curve.
+        val fitted = if (phone.hz == hz) gains else Eq.interpolate(hz.zip(gains), phone.hz).map { it.coerceIn(phone.minDb, phone.maxDb) }
+        fitted.forEachIndexed { i, db ->
             val millibels = (db * 100).toInt()
             fx.setBandLevel(i.toShort(), millibels.toShort())
             check(abs(fx.getBandLevel(i.toShort()) - millibels) <= 100) { "Band $i ignored" }

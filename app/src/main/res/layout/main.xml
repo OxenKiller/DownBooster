@@ -82,11 +82,13 @@
 
                 <TextView android:id="@+id/eq_missing" style="@style/Note" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/eq_missing" />
 
+                <LinearLayout android:id="@+id/eq_bands_slot" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+
                 <LinearLayout android:id="@+id/eq_group" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
 
                     <app.openbooster.EqView android:id="@+id/eq" android:layout_width="match_parent" android:layout_height="260dp" android:layout_marginTop="16dp" />
 
-                    <TextView android:id="@+id/band" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:accessibilityLiveRegion="polite" android:gravity="center" android:textColor="?attr/obText" android:textSize="18sp" />
+                    <TextView android:id="@+id/band" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:background="?android:selectableItemBackground" android:layout_marginTop="8dp" android:accessibilityLiveRegion="polite" android:gravity="center" android:textColor="?attr/obText" android:textSize="18sp" />
 
                     <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:baselineAligned="false" android:orientation="horizontal">
                         <Button android:id="@+id/band_previous" style="@style/Preset" android:text="◀" android:contentDescription="@string/band_previous" />
