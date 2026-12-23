@@ -29,13 +29,18 @@ class CustomizeActivity : BoostPage() {
         tabList = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
         findViewById<ViewGroup>(tabs).addView(tabList)
         val parts = group(page, "parts", R.string.parts, R.drawable.ic_boost) { getString(R.string.parts_about) }
+        val shapes = resources.getStringArray(R.array.boost_shapes)
+        choice(parts, R.string.section_knob, listOf(0, 1), { if (Options.boostBar) 1 else 0 }, { Options.boostBar = it == 1 }) { shapes[it] }
+        toggle(parts, R.string.section_player, { Options.playerBar }) { Options.playerBar = it }
         toggle(parts, R.string.spectrum, ::spectrumOn, ::setSpectrum)
         note(parts, R.string.spectrum_hint)
         list = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
         findViewById<ViewGroup>(parts).addView(list)
-        button(page, { getString(R.string.customize_reset) }, { shown(Options.sections) != shown(Options.DEFAULT_SECTIONS) || Options.tabs != Tab.entries }) {
+        button(page, { getString(R.string.customize_reset) }, { shown(Options.sections) != shown(Options.DEFAULT_SECTIONS) || Options.tabs != Tab.entries || Options.boostBar || !Options.playerBar }) {
             Options.sections = Options.DEFAULT_SECTIONS
             Options.tabs = Tab.entries
+            Options.boostBar = false
+            Options.playerBar = true
         }
 
         pinCopy(spectrum = ::spectrumOn).let { (scroller, picture) ->
@@ -80,7 +85,7 @@ class CustomizeActivity : BoostPage() {
         if (Options.tabs != listedTabs) {
             if (listedTabs != null) preview.smoothScrollTo(0, 0)
             listedTabs = Options.tabs
-            order(tabList, Tab.entries, Options.tabs, { getString(it.label) }, { null }, canRemove = Tab::canHide) { Options.tabs = it }
+            order(tabList, Tab.entries - Tab.SETTINGS, Options.tabs - Tab.SETTINGS, { getString(it.label) }, { null }, canRemove = Tab::canHide) { Options.tabs = it }
         }
         val before = listed
         val now = shown(Options.sections)

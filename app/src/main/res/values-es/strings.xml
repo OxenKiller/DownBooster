@@ -57,9 +57,9 @@
     <string name="effect_taken">%1$s no funciona: otra app de audio tomó el control. Cierra esa app y luego desactiva y activa DownBooster.</string>
     <string name="engine">Método de refuerzo</string>
     <string name="automatic">Automático</string>
-    <string name="loudness_enhancer">LoudnessEnhancer</string>
-    <string name="dynamics_processing">DynamicsProcessing</string>
-    <string name="engine_hint">Si el refuerzo o el ecualizador no se notan, elige DynamicsProcessing. Android puede silenciar el otro método mientras una app de música usa su propio ecualizador. Al cambiarlo, el refuerzo vuelve a 0 dB.</string>
+    <string name="loudness_enhancer">Estándar (LoudnessEnhancer)</string>
+    <string name="dynamics_processing">Avanzado (DynamicsProcessing)</string>
+    <string name="engine_hint">Si el refuerzo o el ecualizador no se notan, elige Avanzado. Android puede silenciar el otro método mientras una app de música usa su propio ecualizador. Al cambiarlo, el refuerzo vuelve a 0 dB.</string>
     <string name="engine_now">En uso: %1$s.</string>
     <string name="audible_title">¿Oyes el refuerzo?</string>
     <string name="audible_message">A veces Android ignora el refuerzo sin avisar a esta app. Si no suena más fuerte, DownBooster puede usar otro método.</string>
@@ -67,7 +67,7 @@
     <string name="audible_no">No, cambiar de método</string>
     <string name="check">Prueba</string>
     <string name="check_hint">Mide lo fuerte que suena de verdad tu altavoz, con y sin refuerzo. Pausa tu música y reproduce un zumbido constante durante unos 15 segundos al volumen multimedia actual. Deja el teléfono quieto en una habitación silenciosa y no tapes el altavoz ni el micrófono.</string>
-    <string name="check_start">Iniciar prueba de volumen</string>
+    <string name="check_start">Iniciar la prueba de sonido</string>
     <string name="check_stop">Detener</string>
     <string name="check_now">Nivel actual</string>
     <string name="check_original">Original</string>
@@ -77,11 +77,11 @@
     <string name="check_result">Medido: %1$s. Refuerzo elegido: %2$s.</string>
     <string name="check_works">El refuerzo funciona.</string>
     <string name="check_partly">Suena más fuerte, pero menos de lo elegido. Quizá el altavoz está al límite o hay ruido en la habitación. Prueba a bajar el volumen multimedia.</string>
-    <string name="check_switch">El refuerzo no llega al altavoz. En Ajustes, cambia el método a DynamicsProcessing y repite la prueba.</string>
+    <string name="check_switch">El refuerzo no llega al altavoz. En Ajustes, cambia el método a Avanzado y repite la prueba.</string>
     <string name="check_nothing">No hay una diferencia clara. Quizá el altavoz está al límite. Baja el volumen multimedia y repite la prueba.</string>
     <string name="check_silent">El micrófono no oye nada. Comprueba en los ajustes rápidos del teléfono que el acceso al micrófono está activado.</string>
     <string name="check_failed">El micrófono o el altavoz no está disponible. Quizá lo usa otra app o una llamada.</string>
-    <string name="check_no_permission">La prueba de volumen necesita el micrófono.</string>
+    <string name="check_no_permission">La prueba de sonido necesita el micrófono.</string>
     <string name="check_needs_boost">Primero sube el refuerzo al menos a +3 dB.</string>
     <string name="check_needs_speaker">Solo funciona con el altavoz del teléfono.</string>
     <string name="check_needs_volume">Primero sube un poco el volumen multimedia.</string>
@@ -140,9 +140,9 @@
     <string name="mute">Silencio</string>
     <string name="max">Máx.</string>
     <string name="eq_switch">Ecualizador y graves</string>
-    <string name="manage">Guardados</string>
-    <string name="import_file">Importar</string>
-    <string name="export_file">Exportar</string>
+    <string name="manage">Mis preajustes guardados</string>
+    <string name="import_file">Importar preajustes</string>
+    <string name="export_file">Exportar preajustes</string>
     <string name="use_preset">Usar</string>
     <string name="replace_preset">Reemplazar por la curva actual</string>
     <string name="rename">Cambiar nombre</string>
@@ -163,15 +163,15 @@
     <string name="paused">Refuerzo en pausa</string>
     <string name="turn_on">Activar</string>
     <string name="stop">Detener</string>
-    <string name="memory">Recordar el refuerzo</string>
+    <string name="memory">Recordar mi refuerzo</string>
     <string name="memory_hint">Desactivado: siempre empieza en 0 dB. Activado: empieza con tu último refuerzo, pero nunca por encima de +12 dB.</string>
     <string name="bass_intensity">Intensidad de los graves</string>
-    <string name="vibration">Vibración</string>
+    <string name="vibration">Intensidad de la vibración</string>
     <string name="theme">Tema</string>
-    <string name="theme_black_red">Negro con rojo</string>
+    <string name="theme_black_red">Negro y rojo</string>
     <string name="theme_light">Claro</string>
     <string name="theme_dark">Oscuro</string>
-    <string name="theme_system">Igual que el teléfono</string>
+    <string name="theme_system">Claro u oscuro, como el teléfono</string>
     <string name="language">Idioma</string>
     <string name="system_language">Igual que el teléfono</string>
     <string name="spectrum">Barras de espectro</string>
@@ -189,7 +189,7 @@
     <string name="why_service">Mantiene el refuerzo mientras usas otras apps.</string>
     <string name="why_notifications">Opcional. Muestra los controles del refuerzo en una notificación.</string>
     <string name="why_overlay">Opcional. Solo para el botón flotante.</string>
-    <string name="why_microphone">Opcional. Solo para la comprobación de volumen, las barras de espectro y el cambiador de voz. Solo el cambiador de voz guarda sonido, y solo cuando pulsas Grabar.</string>
+    <string name="why_microphone">Opcional. Solo para la prueba de sonido, las barras de espectro y el cambiador de voz. Solo el cambiador de voz guarda sonido, y solo cuando pulsas Grabar.</string>
     <string name="why_unknown">Añadido por Android; esta app no lo usa.</string>
     <string name="no_internet">DownBooster no tiene permiso de internet, así que no puede enviar nada a ningún sitio.</string>
     <string-array name="vibration_levels">
@@ -200,7 +200,7 @@
     </string-array>
     <string-array name="faq">
         <item>¿Por qué no suena más fuerte?</item>
-        <item>Algunos teléfonos ignoran el efecto que ofrece Android. En Ajustes, cambia el método a DynamicsProcessing y mide la diferencia en la página Prueba.</item>
+        <item>Algunos teléfonos ignoran el efecto que ofrece Android. En Ajustes, cambia el método a Avanzado y mide la diferencia en la página Prueba.</item>
         <item>¿Por qué hay poca diferencia por encima de +12 dB?</item>
         <item>La mayoría de la música ya está cerca del máximo y no queda margen. Más refuerzo ayuda sobre todo con vídeos y grabaciones de sonido bajo.</item>
         <item>¿Es seguro?</item>
@@ -208,11 +208,11 @@
         <item>¿Qué hacen los botones rápidos?</item>
         <item>Hasta el 100% ajustan el volumen multimedia sin refuerzo. Por encima del 100% ponen el volumen multimedia al máximo y añaden refuerzo, hasta tu límite.</item>
         <item>¿Por qué dejó de funcionar el ecualizador?</item>
-        <item>Quizá otra app de audio tomó el control, o tu app de música usa su propio ecualizador. Cierra la otra app o elige DynamicsProcessing.</item>
+        <item>Quizá otra app de audio tomó el control, o tu app de música usa su propio ecualizador. Cierra la otra app o elige Avanzado.</item>
         <item>¿Refuerza las llamadas?</item>
         <item>No. Android no permite que las apps cambien el sonido de las llamadas.</item>
         <item>¿Por qué el refuerzo empieza en 0 dB?</item>
-        <item>Para que un volumen alto nunca te sorprenda. Puedes activar Recordar el refuerzo en Ajustes.</item>
+        <item>Para que un volumen alto nunca te sorprenda. Puedes activar Recordar mi refuerzo en Ajustes.</item>
     </string-array>
     <string name="tips">Consejos para este teléfono</string>
     <string name="app_settings">Ajustes de la app</string>
@@ -223,7 +223,7 @@
     <string name="tip_huawei">Huawei y Honor: si el refuerzo o el ecualizador no hacen nada, busca efectos de sonido, como Histen, en Ajustes y desactívalos. Si el refuerzo se detiene solo, gestiona esta app manualmente en Inicio de aplicaciones y permite que funcione en segundo plano.</string>
     <string name="tip_sony">Sony: si el refuerzo o el ecualizador no hacen nada, desactiva Dolby Atmos, DSEE y efectos similares en los ajustes de sonido.</string>
     <string name="tip_dolby">Si el refuerzo o el ecualizador no hacen nada, busca Dolby Atmos, efectos de sonido o mejora de audio en Ajustes y desactívalos.</string>
-    <string name="tip_other_apps">¿No cambia nada? Elige DynamicsProcessing como método y cierra otras apps de ecualizador o refuerzo. Luego usa la página Prueba para ver si el refuerzo llega al altavoz.</string>
+    <string name="tip_other_apps">¿No cambia nada? Elige Avanzado como método y cierra otras apps de ecualizador o refuerzo. Luego usa la página Prueba para ver si el refuerzo llega al altavoz.</string>
     <string name="tip_battery">¿Se detiene solo? Muchos teléfonos cierran apps para ahorrar batería. Abre abajo los ajustes de esta app y permite el uso de batería sin restricciones.</string>
     <string name="tip_bluetooth">¿Funciona en el altavoz pero no por Bluetooth o con un adaptador USB? Algunos teléfonos no pueden aplicar efectos al sonido de alta resolución. Elige un códec Bluetooth más simple, como SBC, o desactiva la salida de alta resolución.</string>
     <string name="panel">Panel de sonido</string>
@@ -245,7 +245,7 @@
     <string name="keys_label">Teclas de volumen de DownBooster</string>
     <string name="keys_description">Permite que las teclas de volumen abran los controles de DownBooster y manejen tu música. Solo usa las teclas de volumen. No puede leer tu pantalla ni envía nada.</string>
     <string name="keys_explanation">Android solo permite usar las teclas de volumen a un servicio de accesibilidad. DownBooster lo usa para esas teclas y nada más: no puede leer tu pantalla y la app no tiene acceso a internet.\n\nEn la página siguiente, elige Teclas de volumen de DownBooster y actívalo. Si Android dice que es un ajuste restringido, abre la información de la app DownBooster, toca el menú de arriba, elige Permitir ajustes restringidos y vuelve a intentarlo.</string>
-    <string name="apps_title">Apps que reforzar</string>
+    <string name="apps_title">Volumen y refuerzo por app</string>
     <string name="per_app">Elegir qué apps reforzar</string>
     <string name="per_app_hint">Desactivado: se refuerza todo lo que oyes. Activado: cada app puede reforzarse o no, con su propio volumen. Funciona mientras el refuerzo está activado.</string>
     <string name="reach_all">Cada app que suena se puede controlar por separado, salvo algunos juegos y sonidos del sistema.</string>
@@ -260,7 +260,7 @@
     <string name="boost_others_hint">Para las apps sin una elección propia.</string>
     <string name="add_app">Añadir una app</string>
     <string name="app_playing">Sonando ahora</string>
-    <string name="panel_title">Panel y teclas de volumen</string>
+    <string name="panel_title">Panel de sonido y teclas de volumen</string>
     <string name="panel_hint">El panel se abre desde el botón flotante y, si lo activas, con las teclas de volumen.</string>
     <string name="preview">Mostrar el panel</string>
     <string name="volume_keys">Teclas de volumen</string>
@@ -274,7 +274,7 @@
     <string name="dual_hint" formatted="false">Muestra el volumen propio de una app junto al volumen multimedia cuando está por debajo del 100 % y la app no tiene su propio control.</string>
     <string name="dnd_access">Permitir el acceso a No molestar</string>
     <string name="dnd_hint">Solo hace falta para poner en silencio el tono o los avisos.</string>
-    <string name="looks">Aspecto</string>
+    <string name="looks">Estilo del panel</string>
     <string name="look_color">Color</string>
     <string name="look_light">Luz</string>
     <string name="look_texture">Textura</string>
@@ -284,15 +284,15 @@
     <string name="move_down">Bajar %1$s</string>
     <string name="add_slot">Añadir %1$s</string>
     <string name="no_setting">Este teléfono no tiene esa página de ajustes.</string>
-    <string name="boost_step">Paso del refuerzo</string>
-    <string name="volume_step">Paso del volumen</string>
+    <string name="boost_step">Paso de los botones de refuerzo</string>
+    <string name="volume_step">Paso de los botones de volumen</string>
     <string name="step_hint">Cuánto cambia cada pulsación de un botón + o −. El paso del volumen también se aplica a las teclas de volumen cuando abren el panel.</string>
-    <string name="manner">Silenciar con el teléfono</string>
+    <string name="manner">Silenciar multimedia en modo silencio</string>
     <string name="manner_hint">Silencia el sonido multimedia del altavoz mientras el teléfono está en silencio o vibración. Funciona mientras el refuerzo o el panel de las teclas de volumen está activado.</string>
     <string name="type_gain">Ganancia en dB</string>
-    <string name="eq_bands">Bandas del ecualizador</string>
+    <string name="eq_bands">Número de bandas</string>
     <string name="eq_bands_phone">Las del teléfono (%1$d)</string>
-    <string name="eq_bands_hint">Más bandas dan un control más fino. DynamicsProcessing las usa todas; los otros métodos las ajustan a las bandas del teléfono. Las bandas más graves se solapan en parte en algunos teléfonos.</string>
+    <string name="eq_bands_hint">Más bandas dan un control más fino. El método Avanzado las usa todas; los otros métodos las ajustan a las bandas del teléfono. Las bandas más graves se solapan en parte en algunos teléfonos.</string>
     <string name="why_dnd">Opcional. Solo para poner en silencio el tono o los avisos.</string>
     <string name="why_usage">Opcional. Solo para ver qué app está abierta cuando eliges qué apps reforzar.</string>
     <string name="why_dump">Opcional, y solo un ordenador puede concederlo. Encuentra el sonido de cada app, para reforzarlas por separado.</string>
@@ -367,16 +367,16 @@
     <string name="voice_delete_sure">No se puede deshacer.</string>
     <string name="voice_privacy">Las grabaciones se quedan en esta app, hasta 3 minutos cada una, hasta que las elimines o quites la app. El micrófono solo está activo mientras grabas.</string>
     <string name="why_vibrate">Reproduce los patrones de vibración que creas.</string>
-    <string name="customize">Personalizar</string>
+    <string name="customize">Personalizar esta página</string>
     <string name="customize_hint">La copia pequeña muestra cómo quedará. El interruptor siempre queda arriba.</string>
     <string name="customize_reset">Volver al diseño original</string>
-    <string name="section_knob">Barra de refuerzo</string>
-    <string name="section_quick">Botones rápidos</string>
-    <string name="section_player">Botones del reproductor</string>
+    <string name="section_knob">Control de refuerzo</string>
+    <string name="section_quick">Botones rápidos de volumen</string>
+    <string name="section_player">Barra del reproductor abajo</string>
     <string name="section_bass">Graves y virtualizador</string>
     <string name="section_presets">Ajustes del ecualizador</string>
     <string name="panel_buttons">Botones del panel</string>
-    <string name="together_title">Sonar a la vez</string>
+    <string name="together_title">Reproducir varias apps a la vez</string>
     <string name="together_hint">Normalmente una app se detiene cuando otra empieza. Las apps elegidas aquí ya no interrumpen a las demás, así que ambas siguen sonando.</string>
     <string name="together_all">Elegir todas las apps</string>
     <string name="together_all_sure">Esto elige las %1$d apps. Algunas pueden negarse a sonar. Puedes deshacerlo.</string>
@@ -396,20 +396,20 @@
     <string name="why_shizuku">Opcional. Solo si usas la app Shizuku: permite a DownBooster pedirle los cambios que elijas.</string>
     <string name="effect_blocked">Es posible que %1$s no funcione: Android retiene efectos de antes de que se cerrara esta app. Reinicia el teléfono o refuerza apps por separado.</string>
     <string name="panel_buttons_hint">Añádelos, quítalos o muévelos. Sin Cerrar, toca fuera del panel para cerrarlo.</string>
-    <string name="loud_ask">Avisar antes de superar +12 dB</string>
+    <string name="loud_ask">Preguntar antes de pasar de +12 dB</string>
     <string name="group_boost">Refuerzo</string>
     <string name="group_boost_about">Máximo, graves, método</string>
     <string name="group_volume">Volumen</string>
-    <string name="group_volume_about">Silencio con el teléfono, pasos, personalizar</string>
+    <string name="group_volume_about">Modo silencio, tamaño de cada paso</string>
     <string name="group_tools">Apps y herramientas</string>
-    <string name="group_tools_about">Suena a la vez, refuerza apps sueltas, cambia tu voz</string>
-    <string name="group_panel">Botón flotante y panel</string>
-    <string name="group_panel_about">Teclas de volumen, controles, aspecto</string>
+    <string name="group_tools_about">Varias apps a la vez, volumen por app, cambiador de voz</string>
+    <string name="group_panel">Controles flotantes</string>
+    <string name="group_panel_about">Botón flotante, panel de sonido, teclas de volumen</string>
     <string name="group_look">Aspecto y tacto</string>
-    <string name="group_look_about">Idioma, tema, vibración</string>
+    <string name="group_look_about">Idioma, tema, orden de páginas, vibración</string>
     <string name="group_help">Ayuda e información</string>
     <string name="group_help_about">Informar de un problema, consejos, preguntas, licencia</string>
-    <string name="group_eq_more">Bandas y compartir</string>
+    <string name="group_eq_more">Más opciones del ecualizador</string>
     <string name="group_eq_more_about">Número de bandas, preajustes guardados, importar, copiar</string>
     <string name="group_sliders_about">Elige y ordena</string>
     <string name="group_looks_about">Color, luz, textura, tamaño, lado</string>
@@ -418,28 +418,28 @@
     <string name="collapsed">Plegado</string>
     <string name="add_app_plus">+ Añadir app</string>
     <string name="access_ways">Formas de llegar a más apps</string>
-    <string name="customize_boost">Personalizar pestañas y la página de refuerzo</string>
-    <string name="key_app">Las teclas cambian la app abierta</string>
+    <string name="customize_boost">Ordenar las pestañas y la página de refuerzo</string>
+    <string name="key_app">Las teclas de volumen controlan la app abierta</string>
     <string name="key_app_hint" formatted="false">Mientras una app que controlas está abierta y suena, las teclas cambian su propio volumen y no el multimedia. Al 100% suben el volumen multimedia. Requiere el refuerzo y \"Apps que reforzar\" activados, y funciona mejor con acceso de uso.</string>
     <string name="tabs">Pestañas</string>
-    <string name="tabs_about">Orden de Refuerzo, Ecualizador, Prueba y Ajustes</string>
+    <string name="tabs_about">Orden de Refuerzo, Ecualizador y Prueba</string>
     <string name="tabs_hint">La primera se abre al iniciar la app. Refuerzo y Ajustes siempre se quedan.</string>
     <string name="parts">Página de refuerzo</string>
-    <string name="parts_about">Barras de espectro y el orden de sus partes</string>
+    <string name="parts_about">Dial o barra, barra del reproductor, espectro y el orden</string>
     <string name="group_timer">Apagado automático y recordar refuerzo</string>
     <string name="group_timer_about">Temporizador: %1$s · Recordar: %2$s</string>
     <string name="yes_on">Activado</string>
     <string name="no_sub_bass">Los subgraves están desactivados: este teléfono no tiene el efecto necesario.</string>
     <string name="volume">Volumen</string>
     <string name="theme_amoled">Negro AMOLED</string>
-    <string name="theme_phone">Colores del teléfono</string>
+    <string name="theme_phone">Colores del fondo de pantalla</string>
     <string name="theme_midnight">Medianoche</string>
     <string name="theme_forest">Bosque</string>
     <string name="theme_plum">Ciruela</string>
     <string name="theme_sunset">Atardecer</string>
     <string name="theme_cream">Crema</string>
-    <string name="theme_own">El tuyo</string>
-    <string name="theme_own_about">Elige el fondo y el color</string>
+    <string name="theme_own">Mi tema</string>
+    <string name="theme_own_about">Fondo y color principal</string>
     <string name="background">Fondo</string>
     <string name="back_amoled">Negro AMOLED</string>
     <string name="back_black">Negro con tarjetas grises</string>
@@ -450,21 +450,21 @@
     <string name="back_coffee">Café</string>
     <string name="back_light">Claro</string>
     <string name="back_cream">Crema</string>
-    <string name="back_phone_dark">Colores del teléfono, oscuro</string>
-    <string name="back_phone_light">Colores del teléfono, claro</string>
-    <string name="accent">Color</string>
-    <string name="accent_shade">Más claro o más oscuro</string>
+    <string name="back_phone_dark">Colores del fondo de pantalla, oscuro</string>
+    <string name="back_phone_light">Colores del fondo de pantalla, claro</string>
+    <string name="accent">Color principal</string>
+    <string name="accent_shade">Tono más claro u oscuro</string>
     <string name="accent_hint">Si un color se leyera mal sobre el fondo, se usa el tono legible más cercano.</string>
     <string-array name="eq_dial_styles">
         <item>Diales</item>
         <item>Barras</item>
     </string-array>
     <string name="save_preset">Guardar como preajuste</string>
-    <string name="preset_custom">Tu curva</string>
-    <string name="eq_part_bands">Barras del ecualizador</string>
+    <string name="preset_custom">Personalizado</string>
+    <string name="eq_part_bands">Controles de bandas</string>
     <string name="eq_part_fine">Ajuste fino de una banda</string>
-    <string name="eq_size">Tamaño de las barras del ecualizador</string>
-    <string name="customize_eq">Personalizar la página del ecualizador</string>
+    <string name="eq_size">Altura de los controles de bandas</string>
+    <string name="customize_eq">Ordenar la página del ecualizador</string>
     <string name="customize_eq_hint">La copia pequeña muestra cómo quedará. Los preajustes y el interruptor siempre quedan arriba.</string>
     <string name="customize_eq_parts">Partes de la página</string>
     <string name="customize_eq_parts_about">Muévelas, ocúltalas o recupéralas</string>
@@ -473,23 +473,22 @@
     <string name="part_line">Bordes de las tarjetas</string>
     <string name="part_text">Texto</string>
     <string name="part_dim">Texto pequeño</string>
-    <string name="part_on_accent">Texto sobre el color de acento</string>
+    <string name="part_on_accent">Texto sobre el color principal</string>
     <string name="part_panel_back">Fondo del panel</string>
     <string name="part_panel_bar">Botones y barras vacías del panel</string>
     <string name="part_panel_accent">Barras y luz del panel</string>
     <string name="part_panel_text">Texto del panel</string>
-    <string name="part_float_back">Botón flotante</string>
+    <string name="part_float_back">Fondo del botón flotante</string>
     <string name="part_float_edge">Borde del botón flotante</string>
     <string name="part_float_text">Texto del botón flotante</string>
     <string name="part_widget_back">Fondo del widget</string>
     <string name="part_widget_text">Texto del widget</string>
     <string name="part_widget_level">Nivel de refuerzo del widget</string>
-    <string name="exact_colors">Colores exactos (hex)</string>
-    <string name="exact_about">Cualquier color para cada parte, como #FF3B3B</string>
+    <string name="exact_colors">Colores del panel y del botón (hex)</string>
     <string name="exact_panel_about">Cualquier color para el panel y el botón flotante</string>
-    <string name="exact_page">Páginas. Al cambiar uno de estos se pasa a tu propio tema. Las partes en Automático se adaptan.</string>
-    <string name="exact_pieces">Partes sueltas, con cualquier tema</string>
-    <string name="exact_windows">Panel, botón flotante y widget</string>
+    <string name="exact_page">Al cambiar uno de estos pasa a formar parte de Mi tema. Los colores en Automático se adaptan a los demás.</string>
+    <string name="exact_pieces">Colores de diales y barras (hex)</string>
+    <string name="exact_windows">Colores flotantes y del widget (hex)</string>
     <string name="exact_reset">Todos los colores en automático</string>
     <string name="color_auto">Automático</string>
     <string name="color_hint">#RRGGBB</string>
@@ -502,4 +501,15 @@
     <string name="color_fine">Se lee bien.</string>
     <string name="floating_remove">Quitar el botón flotante</string>
     <string name="floating_removed">Botón flotante quitado. El amplificador sigue activo. Vuelve a activarlo en Ajustes.</string>
+    <string-array name="boost_shapes">
+        <item>Dial redondo</item>
+        <item>Barra grande</item>
+    </string-array>
+    <string name="tap_to_play">Toca para poner música</string>
+    <string name="playing">Sonando ahora</string>
+    <string name="theme_ready">Tema listo</string>
+    <string name="exact_page_title">Colores de las páginas (hex)</string>
+    <string name="exact_page_about">Fondo, tarjetas, botones y texto</string>
+    <string name="exact_pieces_about">Refuerzo, graves, ecualizador y espectro</string>
+    <string name="exact_windows_about">Panel de sonido, botón flotante y widget</string>
 </resources>

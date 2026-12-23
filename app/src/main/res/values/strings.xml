@@ -83,31 +83,31 @@
     <string name="effect_taken">%1$s isn\'t working: another audio app has taken control. Close that app, then turn DownBooster off and on.</string>
     <string name="engine">Boost method</string>
     <string name="automatic">Automatic</string>
-    <string name="loudness_enhancer">LoudnessEnhancer</string>
-    <string name="dynamics_processing">DynamicsProcessing</string>
-    <string name="engine_hint">If the boost or equalizer makes no difference, choose DynamicsProcessing. Android can silence the other method while a music app uses its own equalizer. Changing this sets the boost back to 0 dB.</string>
+    <string name="loudness_enhancer">Standard (LoudnessEnhancer)</string>
+    <string name="dynamics_processing">Advanced (DynamicsProcessing)</string>
+    <string name="engine_hint">If the boost or equalizer makes no difference, choose Advanced. Android can silence the other method while a music app uses its own equalizer. Changing this sets the boost back to 0 dB.</string>
     <string name="engine_now">In use: %1$s.</string>
     <string name="audible_title">Can you hear the boost?</string>
     <string name="audible_message">Android sometimes ignores the boost without telling this app. If it sounds no louder, DownBooster can use another method.</string>
     <string name="audible_yes">Yes</string>
     <string name="audible_no">No, switch method</string>
-    <string name="check">Check</string>
+    <string name="check">Test</string>
     <string name="check_hint">Measures how loud your speaker really is, with and without the booster. It pauses your music and plays a steady hum for about 15 seconds at your current media volume. Keep the phone still in a quiet room, and don\'t cover the speaker or microphone.</string>
-    <string name="check_start">Start loudness check</string>
+    <string name="check_start">Start the sound test</string>
     <string name="check_stop">Stop</string>
     <string name="check_now">Live level</string>
     <string name="check_original">Original</string>
     <string name="check_boosted">Boosted</string>
-    <string name="check_idle">Turn on the boost, then start the check.</string>
+    <string name="check_idle">Turn on the boost, then start the test.</string>
     <string name="check_comparing">Comparing. The hum will switch between original and boosted for about 15 seconds.</string>
     <string name="check_result">Measured %1$s, boost set to %2$s.</string>
     <string name="check_works">The boost is working.</string>
     <string name="check_partly">Louder, but less than set. The speaker may be at its limit, or the room is noisy. Try a lower media volume.</string>
-    <string name="check_switch">The boost isn\'t reaching the speaker. In Settings, change the boost method to DynamicsProcessing, then check again.</string>
+    <string name="check_switch">The boost isn\'t reaching the speaker. In Settings, change the boost method to Advanced, then check again.</string>
     <string name="check_nothing">No clear difference. The speaker may be at its limit. Lower the media volume and check again.</string>
     <string name="check_silent">The microphone hears nothing. Check that microphone access is on in your phone\'s quick settings.</string>
     <string name="check_failed">The microphone or speaker isn\'t available. Another app or a call may be using it.</string>
-    <string name="check_no_permission">The loudness check needs the microphone.</string>
+    <string name="check_no_permission">The sound test needs the microphone.</string>
     <string name="check_needs_boost">Turn the boost up to at least +3 dB first.</string>
     <string name="check_needs_speaker">This works only with the phone\'s speaker.</string>
     <string name="check_needs_volume">Turn the media volume up a little first.</string>
@@ -123,7 +123,7 @@
     <string name="sorry">Sorry, this phone needs a fix</string>
     <string name="sorry_message">Neither method worked. A report with your phone model helps us fix it.</string>
     <string name="not_now">Not now</string>
-    <string name="report">Report issue</string>
+    <string name="report">Report a problem</string>
     <string name="report_public">GitHub reports are public and need a GitHub account. Nothing is sent until you submit it there. This will be filled in:</string>
     <string name="report_copy_only">Nothing is sent. You can copy this report and share it yourself:</string>
     <string name="copy_report">Copy</string>
@@ -143,9 +143,9 @@
     <string name="mute">Mute</string>
     <string name="max">Max</string>
     <string name="eq_switch">Equalizer and bass</string>
-    <string name="manage">Saved</string>
-    <string name="import_file">Import</string>
-    <string name="export_file">Export</string>
+    <string name="manage">My saved presets</string>
+    <string name="import_file">Import presets</string>
+    <string name="export_file">Export presets</string>
     <string name="use_preset">Use</string>
     <string name="replace_preset">Replace with the current curve</string>
     <string name="rename">Rename</string>
@@ -166,15 +166,15 @@
     <string name="paused">Boost paused</string>
     <string name="turn_on">Turn on</string>
     <string name="stop">Stop</string>
-    <string name="memory">Remember boost</string>
+    <string name="memory">Remember my boost</string>
     <string name="memory_hint">Off: every start is at 0 dB. On: starts at your last boost, but never above +12 dB.</string>
     <string name="bass_intensity">Bass intensity</string>
-    <string name="vibration">Vibration</string>
+    <string name="vibration">Vibration strength</string>
     <string name="theme">Theme</string>
-    <string name="theme_black_red">Black with red</string>
+    <string name="theme_black_red">Black and red</string>
     <string name="theme_light">Light</string>
     <string name="theme_dark">Dark</string>
-    <string name="theme_system">Same as phone</string>
+    <string name="theme_system">Light or dark, like the phone</string>
     <string name="language">Language</string>
     <string name="system_language">Same as phone</string>
     <string name="spectrum">Spectrum bars</string>
@@ -192,7 +192,7 @@
     <string name="why_service">Keeps the boost on while you use other apps.</string>
     <string name="why_notifications">Optional. Shows the boost controls in a notification.</string>
     <string name="why_overlay">Optional. Only for the floating button.</string>
-    <string name="why_microphone">Optional. Only for the loudness check, the spectrum bars and the voice changer. Only the voice changer saves sound, and only when you press Record.</string>
+    <string name="why_microphone">Optional. Only for the sound test, the spectrum bars and the voice changer. Only the voice changer saves sound, and only when you press Record.</string>
     <string name="why_unknown">Added by Android, not used by this app.</string>
     <string name="no_internet">DownBooster doesn\'t have the internet permission, so it can\'t send anything anywhere.</string>
     <string-array name="vibration_levels">
@@ -203,7 +203,7 @@
     </string-array>
     <string-array name="faq">
         <item>Why is it no louder?</item>
-        <item>Some phones ignore the effect Android offers. In Settings, change the boost method to DynamicsProcessing, then use the Check page to measure the difference.</item>
+        <item>Some phones ignore the effect Android offers. In Settings, change the boost method to Advanced, then use the Test page to measure the difference.</item>
         <item>Why is there little difference above +12 dB?</item>
         <item>Most music is already near the maximum, so there is no room left. More boost mainly helps quiet videos and recordings.</item>
         <item>Is it safe?</item>
@@ -211,11 +211,11 @@
         <item>What do the quick buttons do?</item>
         <item>Up to 100% they set the media volume without boost. Above 100% they set full media volume plus boost, up to your maximum.</item>
         <item>Why did the equalizer stop?</item>
-        <item>Another audio app may have taken over, or your music app uses its own equalizer. Close the other app, or choose DynamicsProcessing.</item>
+        <item>Another audio app may have taken over, or your music app uses its own equalizer. Close the other app, or choose Advanced.</item>
         <item>Does it boost phone calls?</item>
         <item>No. Android doesn\'t let apps change call sound.</item>
         <item>Why does the boost start at 0 dB?</item>
-        <item>So a loud setting never surprises you. You can turn on Remember boost in Settings.</item>
+        <item>So a loud setting never surprises you. You can turn on Remember my boost in Settings.</item>
     </string-array>
     <string name="tips">Tips for this phone</string>
     <string name="app_settings">App settings</string>
@@ -226,7 +226,7 @@
     <string name="tip_huawei">Huawei and Honor: if the boost or equalizer does nothing, search Settings for sound effects, such as Histen, and turn them off. If the booster stops by itself, set this app to be managed manually under App launch and allow it to run in the background.</string>
     <string name="tip_sony">Sony: if the boost or equalizer does nothing, turn off Dolby Atmos, DSEE and similar audio effects in the sound settings.</string>
     <string name="tip_dolby">If the boost or equalizer does nothing, search Settings for Dolby Atmos, sound effects or audio enhancement and turn them off.</string>
-    <string name="tip_other_apps">No change at all? Choose DynamicsProcessing as the boost method, and close other equalizer or booster apps. Then use the Check page to see whether the boost reaches your speaker.</string>
+    <string name="tip_other_apps">No change at all? Choose Advanced as the boost method, and close other equalizer or booster apps. Then use the Test page to see whether the boost reaches your speaker.</string>
     <string name="tip_battery">Stops by itself? Many phones close apps to save battery. Open this app\'s settings below and allow unrestricted battery use.</string>
     <string name="tip_bluetooth">Works on the speaker but not on Bluetooth or a USB adapter? Some phones can\'t apply effects to high-resolution sound. Choose a simpler Bluetooth codec, such as SBC, or turn off high-resolution output.</string>
     <string name="panel">Sound panel</string>
@@ -248,7 +248,7 @@
     <string name="keys_label">DownBooster volume keys</string>
     <string name="keys_description">Lets the volume keys open DownBooster\'s sliders and control your music. It handles only the volume keys. It can\'t read your screen and sends nothing anywhere.</string>
     <string name="keys_explanation">Android lets only an accessibility service use the volume keys. DownBooster uses it for those keys and nothing else: it can\'t read your screen, and the app has no internet access.\n\nOn the next page, choose DownBooster volume keys and turn it on. If Android says it is a restricted setting, open App info for DownBooster, tap the menu at the top and choose Allow restricted settings, then try again.</string>
-    <string name="apps_title">Apps to boost</string>
+    <string name="apps_title">Volume and boost per app</string>
     <string name="per_app">Choose apps to boost</string>
     <string name="per_app_hint">Off: everything you hear is boosted. On: each app can be boosted or not, with a volume of its own. This works while the booster is on.</string>
     <string name="reach_all">Every app that plays sound can be controlled separately, except a few games and system sounds.</string>
@@ -263,7 +263,7 @@
     <string name="boost_others_hint">For apps without a choice of their own.</string>
     <string name="add_app">Add an app</string>
     <string name="app_playing">Playing now</string>
-    <string name="panel_title">Panel and volume keys</string>
+    <string name="panel_title">Sound panel and volume keys</string>
     <string name="panel_hint">The panel opens from the floating button, and from the volume keys if you turn that on.</string>
     <string name="preview">Show the panel</string>
     <string name="volume_keys">Volume keys</string>
@@ -277,7 +277,7 @@
     <string name="dual_hint" formatted="false">Shows an app\'s own volume beside the media volume when it is below 100% and the app has no slider of its own.</string>
     <string name="dnd_access">Allow Do Not Disturb access</string>
     <string name="dnd_hint">Only needed to slide the ring or notification volume to silent.</string>
-    <string name="looks">Looks</string>
+    <string name="looks">Panel style</string>
     <string name="look_color">Color</string>
     <string name="look_light">Light</string>
     <string name="look_texture">Texture</string>
@@ -287,15 +287,15 @@
     <string name="move_down">Move %1$s down</string>
     <string name="add_slot">Add %1$s</string>
     <string name="no_setting">This phone doesn\'t have that settings page.</string>
-    <string name="boost_step">Boost step</string>
-    <string name="volume_step">Volume step</string>
+    <string name="boost_step">Boost button step</string>
+    <string name="volume_step">Volume button step</string>
     <string name="step_hint">How much one press of a + or − button changes. The volume step also applies to the volume keys when they open the panel.</string>
-    <string name="manner">Quiet with the phone</string>
+    <string name="manner">Mute media in silent mode</string>
     <string name="manner_hint">Mutes media on the speaker while the phone is on silent or vibrate. Works while the booster or the volume key panel is on.</string>
     <string name="type_gain">Gain in dB</string>
-    <string name="eq_bands">Equalizer bands</string>
+    <string name="eq_bands">Number of bands</string>
     <string name="eq_bands_phone">This phone\'s own (%1$d)</string>
-    <string name="eq_bands_hint">More bands give finer control. DynamicsProcessing plays them all; other methods fit them to the phone\'s own bands. The lowest bands partly overlap on some phones.</string>
+    <string name="eq_bands_hint">More bands give finer control. The Advanced method plays them all; other methods fit them to the phone\'s own bands. The lowest bands partly overlap on some phones.</string>
     <string name="why_dnd">Optional. Only for sliding the ring or notification volume to silent.</string>
     <string name="why_usage">Optional. Only to see which app is open when you choose apps to boost.</string>
     <string name="why_dump">Optional, and only a computer can grant it. Finds the sound of each app, to boost apps separately.</string>
@@ -370,16 +370,16 @@
     <string name="voice_delete_sure">This can\'t be undone.</string>
     <string name="voice_privacy">Recordings stay in this app, up to 3 minutes each, until you delete them or remove the app. The microphone is on only while you record.</string>
     <string name="why_vibrate">Plays the vibration patterns you make.</string>
-    <string name="customize">Customize</string>
+    <string name="customize">Customize this page</string>
     <string name="customize_hint">The small copy shows how it will look. The on/off switch always stays at the top.</string>
     <string name="customize_reset">Back to the original layout</string>
-    <string name="section_knob">Boost bar</string>
-    <string name="section_quick">Quick buttons</string>
-    <string name="section_player">Player buttons</string>
+    <string name="section_knob">Boost control</string>
+    <string name="section_quick">Quick volume buttons</string>
+    <string name="section_player">Player bar at the bottom</string>
     <string name="section_bass">Bass and virtualizer</string>
     <string name="section_presets">Equalizer presets</string>
     <string name="panel_buttons">Panel buttons</string>
-    <string name="together_title">Play at the same time</string>
+    <string name="together_title">Play several apps at once</string>
     <string name="together_hint">Normally one app pauses when another starts. Apps chosen here no longer interrupt the others, so both keep playing.</string>
     <string name="together_all">Choose all apps</string>
     <string name="together_all_sure">This chooses all %1$d apps. Some may refuse to play. You can undo it.</string>
@@ -399,20 +399,20 @@
     <string name="why_shizuku">Optional. Only if you use the Shizuku app: lets DownBooster ask it for the changes you choose.</string>
     <string name="effect_blocked">%1$s may not be working: Android is still holding effects from before this app was stopped. Restart the phone, or boost single apps instead.</string>
     <string name="panel_buttons_hint">Add, remove or move them. Without Close, tap anywhere outside the panel to close it.</string>
-    <string name="loud_ask">Warn before going above +12 dB</string>
+    <string name="loud_ask">Ask before going above +12 dB</string>
     <string name="group_boost">Boost</string>
     <string name="group_boost_about">Maximum, bass, method</string>
     <string name="group_volume">Volume</string>
-    <string name="group_volume_about">Quiet with the phone, step sizes, customize</string>
+    <string name="group_volume_about">Silent mode, size of each step</string>
     <string name="group_tools">Apps and tools</string>
-    <string name="group_tools_about">Play together, boost single apps, change your voice</string>
-    <string name="group_panel">Floating button and panel</string>
-    <string name="group_panel_about">Volume keys, sliders, looks</string>
+    <string name="group_tools_about">Several apps at once, volume per app, voice changer</string>
+    <string name="group_panel">Floating controls</string>
+    <string name="group_panel_about">Floating button, sound panel, volume keys</string>
     <string name="group_look">Look and feel</string>
-    <string name="group_look_about">Language, theme, vibration</string>
+    <string name="group_look_about">Language, theme, page layout, vibration</string>
     <string name="group_help">Help and about</string>
     <string name="group_help_about">Report an issue, tips, questions, license</string>
-    <string name="group_eq_more">Bands and sharing</string>
+    <string name="group_eq_more">More equalizer options</string>
     <string name="group_eq_more_about">Number of bands, saved presets, import, copy</string>
     <string name="group_sliders_about">Choose and reorder</string>
     <string name="group_looks_about">Color, light, texture, size, side</string>
@@ -421,28 +421,28 @@
     <string name="collapsed">Collapsed</string>
     <string name="add_app_plus">+ Add an app</string>
     <string name="access_ways">Ways to reach more apps</string>
-    <string name="customize_boost">Customize tabs and the Boost page</string>
-    <string name="key_app">Volume keys change the open app</string>
+    <string name="customize_boost">Arrange the tabs and the Boost page</string>
+    <string name="key_app">Volume keys control the open app</string>
     <string name="key_app_hint" formatted="false">While an app you control is open and playing, the keys change its own volume and leave the media volume alone. At 100% they raise the media volume. Needs the booster and \"Apps to boost\" to be on, and works best with usage access.</string>
     <string name="tabs">Tabs</string>
-    <string name="tabs_about">Order of Boost, Equalizer, Check and Settings</string>
+    <string name="tabs_about">Order of Boost, Equalizer and Test</string>
     <string name="tabs_hint">The first one opens when you start the app. Boost and Settings always stay.</string>
     <string name="parts">Boost page</string>
-    <string name="parts_about">Spectrum bars, and the order of its parts</string>
+    <string name="parts_about">Dial or bar, player bar, spectrum, and the order</string>
     <string name="group_timer">Sleep timer and remember boost</string>
-    <string name="group_timer_about">Timer: %1$s · Remember boost: %2$s</string>
+    <string name="group_timer_about">Timer: %1$s · Remember: %2$s</string>
     <string name="yes_on">On</string>
     <string name="no_sub_bass">Sub-bass is off: this phone doesn\'t have the effect it needs.</string>
     <string name="volume">Volume</string>
     <string name="theme_amoled">AMOLED black</string>
-    <string name="theme_phone">Phone\'s colors</string>
+    <string name="theme_phone">Wallpaper colors</string>
     <string name="theme_midnight">Midnight</string>
     <string name="theme_forest">Forest</string>
     <string name="theme_plum">Plum</string>
     <string name="theme_sunset">Sunset</string>
     <string name="theme_cream">Cream</string>
-    <string name="theme_own">Your own</string>
-    <string name="theme_own_about">Pick the background and the color</string>
+    <string name="theme_own">My theme</string>
+    <string name="theme_own_about">Background and main color</string>
     <string name="background">Background</string>
     <string name="back_amoled">AMOLED black</string>
     <string name="back_black">Black with gray cards</string>
@@ -453,46 +453,45 @@
     <string name="back_coffee">Coffee</string>
     <string name="back_light">Light</string>
     <string name="back_cream">Cream</string>
-    <string name="back_phone_dark">Phone\'s colors, dark</string>
-    <string name="back_phone_light">Phone\'s colors, light</string>
-    <string name="accent">Color</string>
-    <string name="accent_shade">Lighter or darker</string>
+    <string name="back_phone_dark">Wallpaper colors, dark</string>
+    <string name="back_phone_light">Wallpaper colors, light</string>
+    <string name="accent">Main color</string>
+    <string name="accent_shade">Shade</string>
     <string name="accent_hint">If a color would be hard to read on the background, the nearest readable shade is used.</string>
     <string-array name="eq_dial_styles">
         <item>Dials</item>
         <item>Bars</item>
     </string-array>
     <string name="save_preset">Save as preset</string>
-    <string name="preset_custom">Your curve</string>
-    <string name="eq_part_bands">Equalizer bars</string>
+    <string name="preset_custom">Custom</string>
+    <string name="eq_part_bands">Band sliders</string>
     <string name="eq_part_fine">Fine-tune one band</string>
-    <string name="eq_size">Size of the equalizer bars</string>
-    <string name="customize_eq">Customize the Equalizer page</string>
+    <string name="eq_size">Height of the band sliders</string>
+    <string name="customize_eq">Arrange the Equalizer page</string>
     <string name="customize_eq_hint">The small copy shows how it will look. The presets and the switch always stay at the top.</string>
     <string name="customize_eq_parts">Parts of the page</string>
     <string name="customize_eq_parts_about">Move them, hide them or bring them back</string>
     <string name="part_card">Cards</string>
     <string name="part_bar">Buttons and empty bars</string>
-    <string name="part_line">Card outlines</string>
+    <string name="part_line">Card borders</string>
     <string name="part_text">Text</string>
     <string name="part_dim">Small text</string>
-    <string name="part_on_accent">Text on the accent color</string>
+    <string name="part_on_accent">Text on the main color</string>
     <string name="part_panel_back">Panel background</string>
     <string name="part_panel_bar">Panel buttons and empty bars</string>
     <string name="part_panel_accent">Panel bars and light</string>
     <string name="part_panel_text">Panel text</string>
-    <string name="part_float_back">Floating button</string>
+    <string name="part_float_back">Floating button background</string>
     <string name="part_float_edge">Floating button edge</string>
     <string name="part_float_text">Floating button text</string>
     <string name="part_widget_back">Widget background</string>
     <string name="part_widget_text">Widget text</string>
     <string name="part_widget_level">Widget boost level</string>
-    <string name="exact_colors">Exact colors (hex)</string>
-    <string name="exact_about">Any color for every part, such as #FF3B3B</string>
+    <string name="exact_colors">Panel and button colors (hex)</string>
     <string name="exact_panel_about">Any color for the panel and the floating button</string>
-    <string name="exact_page">Pages. Changing one of these switches to your own theme. Parts left on Automatic adapt.</string>
-    <string name="exact_pieces">Single parts, with any theme</string>
-    <string name="exact_windows">Panel, floating button and widget</string>
+    <string name="exact_page">Changing one of these makes it part of My theme. Colors left on Automatic adapt to the others.</string>
+    <string name="exact_pieces">Dial and bar colors (hex)</string>
+    <string name="exact_windows">Floating and widget colors (hex)</string>
     <string name="exact_reset">All colors back to automatic</string>
     <string name="color_auto">Automatic</string>
     <string name="color_hint">#RRGGBB</string>
@@ -505,4 +504,15 @@
     <string name="color_fine">Easy to read.</string>
     <string name="floating_remove">Remove the floating button</string>
     <string name="floating_removed">Floating button removed. The booster stays on. Turn the button on again in Settings.</string>
+    <string-array name="boost_shapes">
+        <item>Round dial</item>
+        <item>Big bar</item>
+    </string-array>
+    <string name="tap_to_play">Tap to play music</string>
+    <string name="playing">Playing now</string>
+    <string name="theme_ready">Ready-made theme</string>
+    <string name="exact_page_title">Page colors (hex)</string>
+    <string name="exact_page_about">Background, cards, buttons and text</string>
+    <string name="exact_pieces_about">Boost, bass, equalizer and spectrum</string>
+    <string name="exact_windows_about">Sound panel, floating button and widget</string>
 </resources>

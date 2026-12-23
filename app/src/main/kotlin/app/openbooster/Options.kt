@@ -38,7 +38,7 @@ enum class Section(val label: Int, val view: Int) {
     SPECTRUM(R.string.spectrum, R.id.spectrum),
     QUICK(R.string.section_quick, R.id.section_quick),
     VOLUME(R.string.media_volume, R.id.volume_slot),
-    PLAYER(R.string.section_player, R.id.section_player),
+    MAX(R.string.max_boost, R.id.section_max),
     BASS(R.string.section_bass, R.id.section_bass),
     PRESETS(R.string.section_presets, R.id.section_presets),
     RING(R.string.slot_ring, R.id.section_ring),
@@ -51,7 +51,6 @@ enum class EqPart(val label: Int, val view: Int) {
     DIALS(R.string.section_bass, R.id.eq_dials),
     BANDS(R.string.eq_part_bands, R.id.eq_bands),
     FINE(R.string.eq_part_fine, R.id.eq_fine),
-    PLAYER(R.string.section_player, R.id.eq_player),
 }
 
 /** Simple settings that need nothing done beyond showing them. Main thread only. */
@@ -103,13 +102,14 @@ object Options {
         get() {
             val saved = prefs.getString("tabs", null)?.split(",") ?: return Tab.entries
             val chosen = saved.mapNotNull { name -> Tab.entries.find { it.name == name } }.distinct()
-            return chosen + Tab.entries.filter { !it.canHide && it !in chosen }
+            // Settings has its own place beside the tabs.
+            return (chosen + Tab.entries.filter { !it.canHide && it !in chosen }).sortedBy { it == Tab.SETTINGS }
         }
         set(value) = save { putString("tabs", value.joinToString(",") { it.name }) }
 
     /** Parts of the Boost page, in order. */
     var sections: List<Section>
-        get() = prefs.getString("sections", null)?.split(",")?.mapNotNull { name -> Section.entries.find { it.name == name } }?.distinct()
+        get() = prefs.getString("sections", null)?.split(",")?.mapNotNull { name -> if (name == "PLAYER") Section.MAX else Section.entries.find { it.name == name } }?.distinct()
             ?: DEFAULT_SECTIONS
         set(value) = save { putString("sections", value.joinToString(",") { it.name }) }
 
@@ -118,12 +118,16 @@ object Options {
         get() = prefs.getString("eqParts", null)?.split(",")?.mapNotNull { name -> EqPart.entries.find { it.name == name } }?.distinct()
             ?: EqPart.entries
         set(value) = save { putString("eqParts", value.joinToString(",") { it.name }) }
+    /** The boost as a big bar instead of a dial. */
+    var boostBar by switch(false)
+    /** The player buttons at the bottom of the Boost and Equalizer pages. */
+    var playerBar by switch(true)
     /** Bass and virtualizer as bars instead of dials. */
     var eqBars by switch(false)
     /** Height of the equalizer: small, medium or large. */
     var eqSize by number(1)
 
-    val DEFAULT_SECTIONS = listOf(Section.KNOB, Section.SPECTRUM, Section.QUICK, Section.VOLUME, Section.PLAYER)
+    val DEFAULT_SECTIONS = listOf(Section.KNOB, Section.SPECTRUM, Section.VOLUME, Section.QUICK, Section.MAX)
 
     /** Cards left open. */
     var openGroups: Set<String>

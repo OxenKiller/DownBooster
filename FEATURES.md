@@ -63,7 +63,7 @@ Status: **DONE** works, with a test or real-phone check as proof. **PARTLY** som
 |---|---|---|---|
 | S1 | Vibration strength, off to strong | PARTLY | Emulator: off sends nothing; light, medium and strong send three different vibrations. How they feel was not compared on phone |
 | S2 | Booster memory, off by default | DONE | Phone: off starts at 0 dB, on starts at the last boost |
-| S3 | Themes: light, dark, system, black with red | DONE | Emulator 9 and 17: 11 ready-made themes with AMOLED black, and your own background and color, kept after closing |
+| S3 | Themes: light, dark, system, black with red | DONE | Emulator 9 and 17: 11 ready-made themes in a drop-down, and any hex color for each part; colors that would hide something are refused |
 | S4 | English and Spanish | DONE | Emulator |
 | S5 | Spectrum bars, off by default, explained first | DONE | Emulator 9 and 17: switched on, removed and moved in Customize this page |
 | S6 | FAQ, license, permission list, phone tips | DONE | Phone |

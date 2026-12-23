@@ -16,6 +16,7 @@ import android.widget.TextView
 abstract class BoostPage : PageActivity() {
     protected val power by lazy { findViewById<Switch>(R.id.power) }
     protected val boost by lazy { findViewById<LevelBar>(R.id.boost) }
+    protected val boostDial by lazy { findViewById<KnobView>(R.id.boost_dial) }
     private val limitNote by lazy { findViewById<View>(R.id.limit_note) }
 
     /** Fills the sections that aren't complete in the layout, and keeps them in the user's order. */
@@ -33,9 +34,13 @@ abstract class BoostPage : PageActivity() {
         }
         button(R.id.section_presets, { getString(R.string.section_presets) }, action = choosePreset)
         bassKnobs(R.id.section_bass)
+        choice(R.id.section_max, R.string.max_boost, MAX_BOOSTS, { Booster.maxBoost }, { Booster.changeSettings(maxBoost = it) }) { db(it) }
         updates += ::arrange
         updates += ::arrangeTabs
     }
+
+    /** False on pages that don't need the player buttons. */
+    protected open val playerFits = true
 
     protected fun canListen() =
         checkSelfPermission(Manifest.permission.RECORD_AUDIO) == PackageManager.PERMISSION_GRANTED
@@ -74,10 +79,11 @@ abstract class BoostPage : PageActivity() {
         val wanted = Options.tabs
         if (wanted == arrangedTabs) return
         arrangedTabs = wanted
-        val buttons = Tab.entries.associateWith { findViewById<View>(it.button) }
+        val tabs = Tab.entries - Tab.SETTINGS
+        val buttons = tabs.associateWith { findViewById<View>(it.button) }
         val row = buttons.getValue(Tab.BOOST).parent as ViewGroup
         row.removeAllViews()
-        for (tab in wanted + (Tab.entries - wanted.toSet())) row.addView(buttons.getValue(tab).apply {
+        for (tab in wanted - Tab.SETTINGS + (tabs - wanted.toSet())) row.addView(buttons.getValue(tab).apply {
             visibility = if (tab in wanted) View.VISIBLE else View.GONE
         })
     }
@@ -104,6 +110,16 @@ abstract class BoostPage : PageActivity() {
         boost.text = getString(R.string.db, sound.boost)
         boost.smallText = getString(R.string.percent, 100 + Math.round(sound.boost * 100 / Booster.maxBoost))
         boost.lit = Booster.on && !Booster.bypassed
+        boostDial.accent = Theme.exact(this, Part.BOOST)
+        boostDial.max = boost.max
+        boostDial.value = boost.value
+        boostDial.text = boost.text
+        boostDial.smallText = boost.smallText
+        boostDial.lit = boost.lit
+        boost.visibility = if (Options.boostBar) View.VISIBLE else View.GONE
+        boostDial.visibility = if (Options.boostBar) View.GONE else View.VISIBLE
+        findViewById<View>(R.id.player).visibility = if (Options.playerBar && playerFits) View.VISIBLE else View.GONE
+        findViewById<TextView>(R.id.player_text).setText(if (audio.isMusicActive) R.string.playing else R.string.tap_to_play)
         limitNote.visibility =
             if (Booster.on && sound.boost > Booster.WARN_ABOVE_DB) View.VISIBLE else View.GONE
         super.show()
@@ -274,8 +290,11 @@ abstract class BoostPage : PageActivity() {
 
     protected fun short(value: Float) = if (value % 1 == 0f) value.toInt().toString() else value.toString()
 
-    private companion object {
+    fun db(value: Int) = getString(R.string.db, value.toFloat())
+
+    companion object {
+        val MAX_BOOSTS = listOf(5, 10, 12, 15, 20, 25, 30)
         /** In dp. */
-        val EQ_HEIGHTS = listOf(160, 230, 310)
+        private val EQ_HEIGHTS = listOf(160, 230, 310)
     }
 }

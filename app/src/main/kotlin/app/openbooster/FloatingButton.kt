@@ -6,15 +6,19 @@ import android.content.Context
 import android.graphics.PixelFormat
 import android.graphics.drawable.GradientDrawable
 import android.graphics.drawable.InsetDrawable
+import android.os.Build
 import android.os.Handler
 import android.os.Looper
 import android.provider.Settings
+import android.util.DisplayMetrics
 import android.util.Log
+import android.util.TypedValue
 import android.view.Gravity
 import android.view.HapticFeedbackConstants
 import android.view.MotionEvent
 import android.view.View
 import android.view.ViewConfiguration
+import android.view.WindowInsets
 import android.view.WindowManager
 import android.view.accessibility.AccessibilityNodeInfo
 import android.widget.TextView
@@ -182,19 +186,29 @@ class FloatingButton(private val base: Context) {
             return
         }
         if (bin != null) return
-        val size = dp(BIN)
+        val screen = Screen()
+        val size = screen.binSize * 5 / 4 // Room to grow.
         val new = TextView(context).apply {
             text = "×"
-            textSize = 30f
+            setTextSize(TypedValue.COMPLEX_UNIT_PX, screen.binSize * 0.55f)
             gravity = Gravity.CENTER
             includeFontPadding = false
             importantForAccessibility = View.IMPORTANT_FOR_ACCESSIBILITY_NO // There is an action for it.
         }
-        val at = params(WindowManager.LayoutParams.FLAG_NOT_FOCUSABLE or WindowManager.LayoutParams.FLAG_NOT_TOUCHABLE).apply {
-            gravity = Gravity.BOTTOM or Gravity.CENTER_HORIZONTAL
+        val at = params(
+            WindowManager.LayoutParams.FLAG_NOT_FOCUSABLE or WindowManager.LayoutParams.FLAG_NOT_TOUCHABLE or
+                WindowManager.LayoutParams.FLAG_LAYOUT_IN_SCREEN or WindowManager.LayoutParams.FLAG_LAYOUT_NO_LIMITS,
+        ).apply {
+            gravity = Gravity.TOP or Gravity.LEFT
             width = size
             height = size
-            y = dp(56)
+            x = (screen.width - size) / 2
+            y = screen.binMiddle - size / 2
+            // Measured on the whole screen, whatever bars and cutouts this phone has.
+            if (Build.VERSION.SDK_INT >= 30) {
+                fitInsetsTypes = 0
+                layoutInDisplayCutoutMode = WindowManager.LayoutParams.LAYOUT_IN_DISPLAY_CUTOUT_MODE_ALWAYS
+            } else layoutInDisplayCutoutMode = WindowManager.LayoutParams.LAYOUT_IN_DISPLAY_CUTOUT_MODE_SHORT_EDGES
         }
         try {
             windows.addView(new, at)
@@ -212,16 +226,50 @@ class FloatingButton(private val base: Context) {
         // The circle has room to grow within its window.
         shown.background = InsetDrawable(GradientDrawable().apply {
             shape = GradientDrawable.OVAL
-            setColor(if (on) accent else context.themeColor(R.attr.obBackground))
-            setStroke(dp(2), accent)
-        }, if (on) 0 else dp(8))
+            // See-through, so that what is below can still be recognized.
+            setColor((if (on) accent else context.themeColor(R.attr.obBackground)) and 0xFFFFFF or ((if (on) 0xE6 else 0xA6) shl 24))
+            setStroke(dp(2), accent and 0xFFFFFF or (0xCC shl 24))
+        }, if (on) 0 else shown.layoutParams.width / 10)
+    }
+
+    /** The whole screen in its current rotation, and where the × fits on it. */
+    private inner class Screen {
+        val width: Int
+        val height: Int
+        /** Height of the navigation bar or gesture line. */
+        private val bar: Int
+
+        init {
+            if (Build.VERSION.SDK_INT >= 30) {
+                val all = windows.maximumWindowMetrics
+                width = all.bounds.width()
+                height = all.bounds.height()
+                bar = all.windowInsets.getInsetsIgnoringVisibility(WindowInsets.Type.navigationBars()).bottom
+            } else {
+                val real = DisplayMetrics()
+                val usable = DisplayMetrics()
+                @Suppress("DEPRECATION")
+                windows.defaultDisplay.run {
+                    getRealMetrics(real)
+                    getMetrics(usable)
+                }
+                width = real.widthPixels
+                height = real.heightPixels
+                bar = if (height > width) (height - usable.heightPixels).coerceAtMost(dp(56)) else 0
+            }
+        }
+
+        /** About as large as an app icon. */
+        val binSize = (minOf(width, height) * 0.147f).toInt().coerceIn(dp(56), dp(88))
+        /** In line with the bottom row of a home screen, but never on the navigation bar. */
+        val binMiddle = height - maxOf((height * 0.083f).toInt(), bar + dp(8) + binSize / 2)
     }
 
     /** Whether the finger is on or near the ×, which lights up then. */
     private fun checkBin(x: Float, y: Float): Boolean {
         val shown = bin ?: return false
         val at = IntArray(2).also(shown::getLocationOnScreen)
-        val near = hypot(x - at[0] - shown.width / 2f, y - at[1] - shown.height / 2f) < dp(BIN) * 0.8f
+        val near = hypot(x - at[0] - shown.width / 2f, y - at[1] - shown.height / 2f) < shown.width * 0.75f
         if (near != overBin) {
             overBin = near
             light(near)
@@ -344,7 +392,6 @@ class FloatingButton(private val base: Context) {
 
     companion object {
         private const val SIZE = 52
-        private const val BIN = 80
         private const val HOLD_MS = 300L
         private const val DP_PER_DB = 14
 
