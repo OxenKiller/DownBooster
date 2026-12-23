@@ -29,7 +29,7 @@ class App : Application() {
 
 /** A problem report. The app never sends it: the user reads it, then submits it on GitHub. */
 object Report {
-    private const val MAX_CRASH = 2500 // Longer links are refused by browsers and GitHub.
+    private const val MAX_CRASH = 2500
 
     fun crashFile(c: Context) = File(c.filesDir, "last-crash.txt")
 
@@ -61,13 +61,13 @@ object Report {
         """.trimMargin()
     }
 
-    /** A new GitHub issue with the report filled in, or null while the project has no GitHub page. */
-    fun issue(c: Context, text: String): Uri? {
+    /**
+     * An empty new issue, or null while the project has no GitHub page. The report is not part of the
+     * link: opening it would already send the text to GitHub.
+     */
+    fun issue(c: Context): Uri? {
         val project = c.getString(R.string.github_project).ifEmpty { return null }
-        return Uri.parse("https://github.com/$project/issues/new").buildUpon()
-            .appendQueryParameter("title", "Problem on ${Build.MANUFACTURER} ${Build.MODEL}")
-            .appendQueryParameter("body", text)
-            .build()
+        return Uri.parse("https://github.com/$project/issues/new")
     }
 
     private fun lastCrash(c: Context): String {

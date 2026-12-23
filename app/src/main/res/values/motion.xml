@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Short, so that nothing makes the user wait. Android's own animation speed setting still applies. -->
+<resources>
+    <style name="PageMotion" parent="android:Animation.Activity">
+        <item name="android:activityOpenEnterAnimation">@anim/page_in</item>
+        <item name="android:activityOpenExitAnimation">@anim/stay</item>
+        <item name="android:activityCloseEnterAnimation">@anim/stay</item>
+        <item name="android:activityCloseExitAnimation">@anim/page_out</item>
+    </style>
+    <style name="PopMotion">
+        <item name="android:windowEnterAnimation">@anim/pop_in</item>
+        <item name="android:windowExitAnimation">@anim/pop_out</item>
+    </style>
+    <style name="PanelLeftMotion">
+        <item name="android:windowEnterAnimation">@anim/panel_in_left</item>
+        <item name="android:windowExitAnimation">@anim/panel_out_left</item>
+    </style>
+    <style name="PanelRightMotion">
+        <item name="android:windowEnterAnimation">@anim/panel_in_right</item>
+        <item name="android:windowExitAnimation">@anim/panel_out_right</item>
+    </style>
+    <style name="SheetMotion">
+        <item name="android:windowEnterAnimation">@anim/sheet_in</item>
+        <item name="android:windowExitAnimation">@anim/sheet_out</item>
+    </style>
+</resources>

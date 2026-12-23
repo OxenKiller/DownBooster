@@ -46,6 +46,7 @@ def background(name, back, card, track, line, text, dim, dark, accent="", on_acc
         "obDark": str(dark).lower(), "android:windowBackground": back, "android:statusBarColor": back,
         "android:navigationBarColor": back, "android:windowLightStatusBar": flag, "android:windowLightNavigationBar": flag,
         "android:textColorPrimary": text, "android:textColorSecondary": dim, "android:switchStyle": "@style/ThickSwitch",
+        "android:windowAnimationStyle": "@style/PageMotion",
         "android:colorBackgroundFloating": card if card != "#000000" else "#141414",
     }
     if accent:

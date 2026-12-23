@@ -136,7 +136,7 @@ class CustomizeActivity : BoostPage() {
         handler.post { // Its new place is known after the next layout.
             preview.smoothScrollTo(0, ((part.top + (part.parent as View).top) * small.scale).toInt())
             part.alpha = 0.2f
-            part.animate().alpha(1f).setDuration(500).start()
+            part.animate().alpha(1f).setDuration(250).start()
         }
     }
 

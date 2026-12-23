@@ -60,8 +60,11 @@ turn on the feature that needs them.
 | `moe.shizuku.manager.permission.API_V23` | Talk to Shizuku if you use it (optional) |
 | Accessibility service | Receives the volume keys only. It cannot read the screen (optional) |
 
-Problem reports are never sent by the app. It shows you the report, then opens GitHub in
-your browser, where you decide whether to submit it.
+Problem reports are never sent by the app. It shows you the report and copies it, then opens an
+empty GitHub form in your browser. Nothing is in the link, so you decide whether to paste it.
+
+Settings and recordings are left out of cloud backups and of copies to a new phone. To check a
+finished app file for internet access, known trackers and backups, run `tools/privacy.sh app-release.apk`.
 
 ## Reaching every app
 

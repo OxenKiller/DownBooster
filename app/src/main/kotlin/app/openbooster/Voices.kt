@@ -149,10 +149,13 @@ class Voices(private val context: Context) {
     /** For sharing: [ShareProvider] hands out only what is in here. */
     fun shareable(file: File, fx: VoiceFx, name: String): Uri {
         val out = File(shareFolder(context).apply { mkdirs() }, name)
-        shareFolder(context).listFiles().orEmpty().forEach { it.delete() }
+        deleteShared()
         out.writeBytes(export(file, fx))
         return Uri.Builder().scheme("content").authority(context.packageName + ".share").appendPath(name).build()
     }
+
+    /** The copy made for the last share, so that nothing stays after a recording is deleted. */
+    fun deleteShared() = shareFolder(context).listFiles().orEmpty().forEach { it.delete() }
 
     private fun header(bytes: Int): ByteArray = ByteBuffer.allocate(HEADER).order(ByteOrder.LITTLE_ENDIAN).apply {
         put("RIFF".toByteArray()).putInt(36 + bytes).put("WAVEfmt ".toByteArray()).putInt(16)

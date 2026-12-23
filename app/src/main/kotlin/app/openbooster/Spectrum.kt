@@ -5,9 +5,12 @@ import android.content.Context
 import android.graphics.Canvas
 import android.graphics.Paint
 import android.media.audiofx.Visualizer
+import android.os.SystemClock
 import android.util.AttributeSet
 import android.util.Log
 import android.view.View
+import kotlin.math.abs
+import kotlin.math.exp
 import kotlin.math.hypot
 import kotlin.math.pow
 import kotlin.math.sqrt
@@ -16,6 +19,9 @@ import kotlin.math.sqrt
 class SpectrumView(context: Context, attrs: AttributeSet?) : View(context, attrs) {
     private val paint = Paint(Paint.ANTI_ALIAS_FLAG)
     private val bars = FloatArray(BARS)
+    /** What is on screen: glides to [bars] on every frame, as those change only 20 times a second. */
+    private val drawn = FloatArray(BARS)
+    private var drawnAt = 0L
     private var visualizer: Visualizer? = null
     private var fft = ByteArray(0)
 
@@ -52,12 +58,14 @@ class SpectrumView(context: Context, attrs: AttributeSet?) : View(context, attrs
         visualizer?.release()
         visualizer = null
         bars.fill(0f)
+        drawn.fill(0f)
         invalidate()
     }
 
     /** Made-up bars, for a preview without listening. */
     fun showExample() {
         for (i in bars.indices) bars[i] = 0.35f + 0.3f * kotlin.math.sin(i * 0.9f)
+        bars.copyInto(drawn)
         invalidate()
     }
 
@@ -78,9 +86,26 @@ class SpectrumView(context: Context, attrs: AttributeSet?) : View(context, attrs
     override fun onDraw(canvas: Canvas) {
         paint.color = Theme.exact(context, Part.SPECTRUM) ?: context.themeColor(R.attr.obAccent)
         val slot = width / BARS.toFloat()
-        bars.forEachIndexed { i, h ->
+        if (glide()) postInvalidateOnAnimation()
+        drawn.forEachIndexed { i, h ->
             canvas.drawRect(i * slot + slot * 0.15f, height * (1 - h) - 2, (i + 1) * slot - slot * 0.15f, height.toFloat(), paint)
         }
+    }
+
+    /** Moves the bars on by the time since the last frame. Returns true while they are still moving. */
+    private fun glide(): Boolean {
+        val now = SystemClock.uptimeMillis()
+        val part = 1 - exp(-(now - drawnAt).coerceIn(0, 50) / 30f)
+        drawnAt = now
+        var moving = false
+        for (i in drawn.indices) {
+            val left = bars[i] - drawn[i]
+            if (abs(left) < 0.004f) drawn[i] = bars[i] else {
+                drawn[i] += left * part
+                moving = true
+            }
+        }
+        return moving
     }
 
     private companion object {

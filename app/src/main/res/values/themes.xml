@@ -17,6 +17,7 @@
         <item name="android:textColorPrimary">#E2E2E2</item>
         <item name="android:textColorSecondary">#A0A0A0</item>
         <item name="android:switchStyle">@style/ThickSwitch</item>
+        <item name="android:windowAnimationStyle">@style/PageMotion</item>
         <item name="android:colorBackgroundFloating">#171717</item>
         <item name="obAccent">#FF3B3B</item>
         <item name="obOnAccent">#000000</item>
@@ -38,6 +39,7 @@
         <item name="android:textColorPrimary">#E2E2E2</item>
         <item name="android:textColorSecondary">#A0A0A0</item>
         <item name="android:switchStyle">@style/ThickSwitch</item>
+        <item name="android:windowAnimationStyle">@style/PageMotion</item>
         <item name="android:colorBackgroundFloating">#141414</item>
         <item name="obAccent">#FF3B3B</item>
         <item name="obOnAccent">#000000</item>
@@ -59,6 +61,7 @@
         <item name="android:textColorPrimary">#E8E8E8</item>
         <item name="android:textColorSecondary">#B4B4B4</item>
         <item name="android:switchStyle">@style/ThickSwitch</item>
+        <item name="android:windowAnimationStyle">@style/PageMotion</item>
         <item name="android:colorBackgroundFloating">#29292C</item>
         <item name="obAccent">#FF3B3B</item>
         <item name="obOnAccent">#000000</item>
@@ -80,6 +83,7 @@
         <item name="android:textColorPrimary">#DEE6F7</item>
         <item name="android:textColorSecondary">#9DABC8</item>
         <item name="android:switchStyle">@style/ThickSwitch</item>
+        <item name="android:windowAnimationStyle">@style/PageMotion</item>
         <item name="android:colorBackgroundFloating">#111A30</item>
         <item name="obAccent">#FF3B3B</item>
         <item name="obOnAccent">#000000</item>
@@ -101,6 +105,7 @@
         <item name="android:textColorPrimary">#DDEDE4</item>
         <item name="android:textColorSecondary">#9CB5A8</item>
         <item name="android:switchStyle">@style/ThickSwitch</item>
+        <item name="android:windowAnimationStyle">@style/PageMotion</item>
         <item name="android:colorBackgroundFloating">#10201A</item>
         <item name="obAccent">#FF3B3B</item>
         <item name="obOnAccent">#000000</item>
@@ -122,6 +127,7 @@
         <item name="android:textColorPrimary">#EFE2F5</item>
         <item name="android:textColorSecondary">#B8A3C4</item>
         <item name="android:switchStyle">@style/ThickSwitch</item>
+        <item name="android:windowAnimationStyle">@style/PageMotion</item>
         <item name="android:colorBackgroundFloating">#20122A</item>
         <item name="obAccent">#FF3B3B</item>
         <item name="obOnAccent">#000000</item>
@@ -143,6 +149,7 @@
         <item name="android:textColorPrimary">#F1E6DD</item>
         <item name="android:textColorSecondary">#BDAA9B</item>
         <item name="android:switchStyle">@style/ThickSwitch</item>
+        <item name="android:windowAnimationStyle">@style/PageMotion</item>
         <item name="android:colorBackgroundFloating">#231A13</item>
         <item name="obAccent">#FF3B3B</item>
         <item name="obOnAccent">#000000</item>
@@ -164,6 +171,7 @@
         <item name="android:textColorPrimary">#1A1A1A</item>
         <item name="android:textColorSecondary">#565656</item>
         <item name="android:switchStyle">@style/ThickSwitch</item>
+        <item name="android:windowAnimationStyle">@style/PageMotion</item>
         <item name="android:colorBackgroundFloating">#FFFFFF</item>
         <item name="obAccent">#FF3B3B</item>
         <item name="obOnAccent">#000000</item>
@@ -185,6 +193,7 @@
         <item name="android:textColorPrimary">#2A2318</item>
         <item name="android:textColorSecondary">#655A47</item>
         <item name="android:switchStyle">@style/ThickSwitch</item>
+        <item name="android:windowAnimationStyle">@style/PageMotion</item>
         <item name="android:colorBackgroundFloating">#FFFDF7</item>
         <item name="obAccent">#FF3B3B</item>
         <item name="obOnAccent">#000000</item>
@@ -206,6 +215,7 @@
         <item name="android:textColorPrimary">#E8E8E8</item>
         <item name="android:textColorSecondary">#B4B4B4</item>
         <item name="android:switchStyle">@style/ThickSwitch</item>
+        <item name="android:windowAnimationStyle">@style/PageMotion</item>
         <item name="android:colorBackgroundFloating">#29292C</item>
         <item name="obAccent">#FF3B3B</item>
         <item name="obOnAccent">#000000</item>
@@ -227,6 +237,7 @@
         <item name="android:textColorPrimary">#1A1A1A</item>
         <item name="android:textColorSecondary">#565656</item>
         <item name="android:switchStyle">@style/ThickSwitch</item>
+        <item name="android:windowAnimationStyle">@style/PageMotion</item>
         <item name="android:colorBackgroundFloating">#FFFFFF</item>
         <item name="obAccent">#E40C0C</item>
         <item name="obOnAccent">#FFFFFF</item>
@@ -248,6 +259,7 @@
         <item name="android:textColorPrimary">@color/own_text</item>
         <item name="android:textColorSecondary">@color/own_text_dim</item>
         <item name="android:switchStyle">@style/ThickSwitch</item>
+        <item name="android:windowAnimationStyle">@style/PageMotion</item>
         <item name="android:colorBackgroundFloating">@color/own_surface</item>
         <item name="obAccent">@color/own_accent</item>
         <item name="obOnAccent">@color/own_on_accent</item>
@@ -269,6 +281,7 @@
         <item name="android:textColorPrimary">@color/own_text</item>
         <item name="android:textColorSecondary">@color/own_text_dim</item>
         <item name="android:switchStyle">@style/ThickSwitch</item>
+        <item name="android:windowAnimationStyle">@style/PageMotion</item>
         <item name="android:colorBackgroundFloating">@color/own_surface</item>
         <item name="obAccent">@color/own_accent</item>
         <item name="obOnAccent">@color/own_on_accent</item>

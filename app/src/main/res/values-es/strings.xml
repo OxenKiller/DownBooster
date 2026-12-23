@@ -96,7 +96,7 @@
     <string name="sorry_message">Ningún método funcionó. Un informe con el modelo de tu teléfono nos ayuda a corregirlo.</string>
     <string name="not_now">Ahora no</string>
     <string name="report">Informar de un problema</string>
-    <string name="report_public">Los informes de GitHub son públicos y necesitan una cuenta de GitHub. No se envía nada hasta que lo publiques allí. Se rellenará esto:</string>
+    <string name="report_public">Al abrir GitHub se copia este informe, pero no se envía nada. Si quieres informar del problema, pégalo allí. Los informes de GitHub son públicos y necesitan una cuenta de GitHub. Léelo antes:</string>
     <string name="report_copy_only">No se envía nada. Puedes copiar este informe y compartirlo tú:</string>
     <string name="copy_report">Copiar</string>
     <string name="open_github">Abrir GitHub</string>

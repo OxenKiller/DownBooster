@@ -124,7 +124,7 @@
     <string name="sorry_message">Neither method worked. A report with your phone model helps us fix it.</string>
     <string name="not_now">Not now</string>
     <string name="report">Report a problem</string>
-    <string name="report_public">GitHub reports are public and need a GitHub account. Nothing is sent until you submit it there. This will be filled in:</string>
+    <string name="report_public">Opening GitHub copies this report, but sends nothing. If you want to report it, paste it there. GitHub reports are public and need a GitHub account. Read it first:</string>
     <string name="report_copy_only">Nothing is sent. You can copy this report and share it yourself:</string>
     <string name="copy_report">Copy</string>
     <string name="open_github">Open GitHub</string>

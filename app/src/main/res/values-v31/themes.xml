@@ -17,6 +17,7 @@
         <item name="android:textColorPrimary">@android:color/system_neutral1_100</item>
         <item name="android:textColorSecondary">@android:color/system_neutral2_300</item>
         <item name="android:switchStyle">@style/ThickSwitch</item>
+        <item name="android:windowAnimationStyle">@style/PageMotion</item>
         <item name="android:colorBackgroundFloating">@android:color/system_neutral1_800</item>
         <item name="obAccent">@android:color/system_accent1_200</item>
         <item name="obOnAccent">@android:color/system_accent1_900</item>
@@ -38,6 +39,7 @@
         <item name="android:textColorPrimary">@android:color/system_neutral1_900</item>
         <item name="android:textColorSecondary">@android:color/system_neutral2_700</item>
         <item name="android:switchStyle">@style/ThickSwitch</item>
+        <item name="android:windowAnimationStyle">@style/PageMotion</item>
         <item name="android:colorBackgroundFloating">@android:color/system_neutral1_10</item>
         <item name="obAccent">@android:color/system_accent1_600</item>
         <item name="obOnAccent">@android:color/system_accent1_0</item>

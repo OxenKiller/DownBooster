@@ -1,6 +1,7 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 package app.openbooster
 
+import android.animation.ValueAnimator
 import android.annotation.SuppressLint
 import android.content.Context
 import android.graphics.Canvas
@@ -8,6 +9,7 @@ import android.graphics.Color
 import android.graphics.Paint
 import android.util.TypedValue
 import android.view.View
+import android.view.animation.DecelerateInterpolator
 
 /** A see-through circle to drop the floating button on, with its [name] above. [size] is the circle's, in pixels. */
 @SuppressLint("ViewConstructor") // Made in code only.
@@ -16,7 +18,22 @@ class DropTarget(context: Context, val kind: Kind, private val size: Int, privat
 
     /** The finger is on it. */
     var lit = false
-        set(new) { field = new; invalidate() }
+        set(new) {
+            if (field == new) return
+            field = new
+            grow.cancel()
+            grow.setFloatValues(grown, if (new) GROWN else 1f)
+            grow.start()
+        }
+    private var grown = 1f
+    private val grow = ValueAnimator().apply {
+        duration = 100
+        interpolator = DecelerateInterpolator()
+        addUpdateListener {
+            grown = it.animatedValue as Float
+            invalidate()
+        }
+    }
 
     private val name = context.getString(kind.label)
     private val density = resources.displayMetrics.density
@@ -41,7 +58,7 @@ class DropTarget(context: Context, val kind: Kind, private val size: Int, privat
     override fun onDraw(canvas: Canvas) {
         val x = width / 2f
         val y = middleY.toFloat()
-        val r = size / 2f * (if (lit) GROWN else 1f) - density
+        val r = size / 2f * grown - density
         // Clear grey glass: what is behind stays visible, also with the finger on it.
         paint.style = Paint.Style.FILL
         paint.color = if (lit) clear(accent, 0x40) else clear(GREY, 0x26)
@@ -87,6 +104,11 @@ class DropTarget(context: Context, val kind: Kind, private val size: Int, privat
         paint.color = clear(back, 0xD9)
         canvas.drawRoundRect(x - half, line - letters.textSize * 1.15f, x + half, line + letters.textSize * 0.45f, line, line, paint)
         canvas.drawText(name, x, line, letters)
+    }
+
+    override fun onDetachedFromWindow() {
+        grow.cancel()
+        super.onDetachedFromWindow()
     }
 
     private fun clear(color: Int, alpha: Int) = color and 0xFFFFFF or (alpha shl 24)

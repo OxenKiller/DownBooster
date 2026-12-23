@@ -44,6 +44,7 @@ class VoiceActivity : PageActivity() {
             confirm(R.string.voice_delete_all) {
                 stopPlaying()
                 voices.all.forEach { it.delete() }
+                voices.deleteShared()
             }
         }
         note(page, R.string.voice_privacy)
@@ -107,6 +108,7 @@ class VoiceActivity : PageActivity() {
                 confirm(R.string.delete) {
                     if (file == playing) stopPlaying()
                     file.delete()
+                    voices.deleteShared()
                 }
             }
         }

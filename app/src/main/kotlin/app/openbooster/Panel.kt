@@ -70,6 +70,7 @@ class Panel(private val base: Context, private val type: Int, private val onHide
         ).apply {
             gravity = Gravity.CENTER_VERTICAL or if (onLeft) Gravity.LEFT else Gravity.RIGHT
             title = context.getString(R.string.panel)
+            windowAnimations = if (onLeft) R.style.PanelLeftMotion else R.style.PanelRightMotion
         }
         val frame = Frame(context)
         try {

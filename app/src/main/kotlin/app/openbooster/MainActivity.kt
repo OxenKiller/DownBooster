@@ -244,7 +244,7 @@ class MainActivity : BoostPage() {
     /** Shows exactly what would be shared before anything leaves the app. */
     private fun report() {
         val text = Report.text(this, if (meter.original != null) verdict() else "")
-        val issue = Report.issue(this, text)
+        val issue = Report.issue(this)
         AlertDialog.Builder(this)
             .setTitle(R.string.report)
             .setMessage(getString(if (issue != null) R.string.report_public else R.string.report_copy_only) + "\n\n" + text)
@@ -252,10 +252,11 @@ class MainActivity : BoostPage() {
             .setNegativeButton(android.R.string.cancel, null)
             .apply {
                 if (issue != null) setPositiveButton(R.string.open_github) { _, _ ->
+                    copy(text)
                     try {
                         startActivity(Intent(Intent.ACTION_VIEW, issue))
                     } catch (e: ActivityNotFoundException) {
-                        copy(text)
+                        // Copied already, to share in another way.
                     }
                 }
             }
@@ -296,7 +297,7 @@ class MainActivity : BoostPage() {
                 toast(R.string.copied)
             }
             button(more, { getString(R.string.paste) }) {
-                val text = clipboard().primaryClip?.takeIf { it.itemCount > 0 }?.getItemAt(0)?.coerceToText(this)
+                val text = clipboard().primaryClip?.takeIf { it.itemCount > 0 }?.getItemAt(0)?.text // Never opens a copied file or link.
                 Eq.parse(text?.toString().orEmpty(), eqView.bands)?.let(::setEq) ?: toast(R.string.paste_failed)
             }
             note(more, R.string.paste_hint)
@@ -582,6 +583,7 @@ class MainActivity : BoostPage() {
         sheet.window?.apply {
             setBackgroundDrawable(ColorDrawable(Color.TRANSPARENT))
             setGravity(Gravity.BOTTOM)
+            setWindowAnimations(R.style.SheetMotion)
             val screen = resources.displayMetrics
             setLayout(ViewGroup.LayoutParams.MATCH_PARENT, screen.heightPixels * 3 / 4)
         }

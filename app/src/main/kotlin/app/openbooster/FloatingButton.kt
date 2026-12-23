@@ -1,6 +1,7 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 package app.openbooster
 
+import android.animation.ValueAnimator
 import android.annotation.SuppressLint
 import android.content.Context
 import android.graphics.PixelFormat
@@ -20,6 +21,7 @@ import android.view.ViewConfiguration
 import android.view.WindowInsets
 import android.view.WindowManager
 import android.view.accessibility.AccessibilityNodeInfo
+import android.view.animation.DecelerateInterpolator
 import android.widget.TextView
 import android.widget.Toast
 import kotlin.math.abs
@@ -40,7 +42,10 @@ class FloatingButton(private val base: Context) {
     private var look = emptyList<Any>()
     private var view: TextView? = null
     private var guide: LevelBar? = null
-    private val fade = Runnable { view?.animate()?.alpha(0.6f)?.setDuration(300)?.start() }
+    private val fade = Runnable { view?.animate()?.alpha(0.6f)?.setDuration(200)?.start() }
+
+    /** Glides the button to the side of the screen. */
+    private var glide: ValueAnimator? = null
 
     private val place = params(WindowManager.LayoutParams.FLAG_NOT_FOCUSABLE).apply {
         gravity = Gravity.TOP or Gravity.LEFT
@@ -51,7 +56,7 @@ class FloatingButton(private val base: Context) {
     private fun params(flags: Int) = WindowManager.LayoutParams(
         WindowManager.LayoutParams.WRAP_CONTENT, WindowManager.LayoutParams.WRAP_CONTENT,
         WindowManager.LayoutParams.TYPE_APPLICATION_OVERLAY, flags, PixelFormat.TRANSLUCENT,
-    )
+    ).apply { windowAnimations = R.style.PopMotion }
 
     /** Shows, updates or removes the button to match the current state. */
     fun refresh() {
@@ -84,6 +89,7 @@ class FloatingButton(private val base: Context) {
         handler.removeCallbacksAndMessages(null)
         showGuide(false)
         showTargets(false)
+        glide?.cancel()
         view?.let(windows::removeView)
         view = null
     }
@@ -305,6 +311,7 @@ class FloatingButton(private val base: Context) {
             val dy = event.rawY - startY
             when (event.actionMasked) {
                 MotionEvent.ACTION_DOWN -> {
+                    glide?.cancel() // Caught on its way.
                     startX = event.rawX
                     startY = event.rawY
                     fromX = place.x
@@ -335,7 +342,7 @@ class FloatingButton(private val base: Context) {
                     showTargets(false)
                     if (dragging) {
                         if (drop != null) moveTo(fromX, fromY) // Where it comes back.
-                        settle()
+                        settle(glides = drop == null)
                     }
                     sliding = false
                     dragging = false
@@ -371,11 +378,19 @@ class FloatingButton(private val base: Context) {
         }
 
         /** Rests at the nearer side, out of the way. */
-        private fun settle() {
+        private fun settle(glides: Boolean) {
             val width = context.resources.displayMetrics.widthPixels
             val button = view?.width ?: return
-            moveTo(if (place.x + button / 2 < width / 2) 0 else width, place.y)
-            prefs.edit().putInt("x", place.x).putInt("y", place.y).apply()
+            val from = place.x
+            val to = if (from + button / 2 < width / 2) 0 else maxOf(0, width - button)
+            prefs.edit().putInt("x", to).putInt("y", place.y).apply()
+            if (!glides || from == to) return moveTo(to, place.y)
+            glide = ValueAnimator.ofInt(from, to).apply {
+                duration = 160
+                interpolator = DecelerateInterpolator(1.5f)
+                addUpdateListener { moveTo(it.animatedValue as Int, place.y) }
+                start()
+            }
         }
     }
 
