@@ -75,6 +75,12 @@ accents += ["#FFFFFF", "#D0D0D0", "#A8A8A8", "#5C5C5C", "#303030"]
 
 main = "".join(background(n, *b, accents[2], on(accents[2])) for n, b in BACKGROUNDS.items())
 main += "".join(background(n, *BACKGROUNDS["Dark" if b[6] else "Light"], accents[2 if b[6] else 3], on(accents[2 if b[6] else 3])) for n, b in PHONE.items())
+OWN = ("background", "surface", "track", "line", "text", "text_dim", "accent", "on_accent")  # as in ExactColors.kt
+own = dict(zip(OWN, (*BACKGROUNDS["Black"][:6], accents[2], on(accents[2]))))
+for n, dark in (("OwnDark", True), ("OwnLight", False)):
+    c = ["@color/own_" + name for name in OWN]
+    main += background(n, *c[:6], dark, *c[6:])
+main += "    <!-- ExactColors.kt changes these. -->\n" + "".join(f'    <color name="own_{name}">{c}</color>\n' for name, c in own.items())
 for i, c in enumerate(accents):
     main += f'    <style name="Accent{i}">\n        <item name="obAccent">{c}</item>\n        <item name="obOnAccent">{on(c)}</item>\n        <item name="android:colorAccent">{c}</item>\n    </style>\n'
 main += '    <array name="accents">\n' + "".join(f"        <item>@style/Accent{i}</item>\n" for i in range(len(accents))) + "    </array>\n"

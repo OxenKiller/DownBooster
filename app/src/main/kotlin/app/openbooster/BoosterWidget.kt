@@ -21,7 +21,10 @@ class BoosterWidget : AppWidgetProvider() {
                     R.id.widget_level,
                     if (Booster.on) c.getString(R.string.db, Booster.sound.boost) else c.getString(R.string.off)
                 )
-                setTextColor(R.id.widget_level, c.getColor(if (Booster.on) R.color.accent else R.color.text))
+                val text = Theme.exact(c, Part.WIDGET_TEXT) ?: c.getColor(R.color.text)
+                for (id in listOf(R.id.widget_down, R.id.widget_up)) setTextColor(id, text)
+                setTextColor(R.id.widget_level, if (Booster.on) Theme.exact(c, Part.WIDGET_LEVEL) ?: c.getColor(R.color.accent) else text)
+                setInt(R.id.widget_back, "setColorFilter", Theme.exact(c, Part.WIDGET_BACK) ?: c.getColor(R.color.surface))
                 setOnClickPendingIntent(R.id.widget_down, BoosterService.pending(c, BoosterService.DOWN))
                 setOnClickPendingIntent(R.id.widget_up, BoosterService.pending(c, BoosterService.UP))
                 setOnClickPendingIntent(R.id.widget_level, BoosterService.pending(c, BoosterService.TOGGLE))

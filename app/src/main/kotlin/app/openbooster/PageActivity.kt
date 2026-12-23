@@ -9,6 +9,7 @@ import android.content.ActivityNotFoundException
 import android.content.Context
 import android.content.Intent
 import android.graphics.drawable.ColorDrawable
+import android.graphics.drawable.GradientDrawable
 import android.net.Uri
 import android.content.pm.PackageManager
 import android.database.ContentObserver
@@ -57,7 +58,7 @@ abstract class PageActivity : Activity() {
         override fun onChange(selfChange: Boolean) = show()
     }
 
-    override fun attachBaseContext(base: Context) = super.attachBaseContext(Language.wrap(base))
+    override fun attachBaseContext(base: Context) = super.attachBaseContext(Theme.base(Language.wrap(base)))
 
     override fun onCreate(savedInstanceState: Bundle?) {
         Theme.apply(this)
@@ -220,6 +221,29 @@ abstract class PageActivity : Activity() {
             else head.contentDescription = "${getString(title)}, ${about.text}, $state"
         }
         return id
+    }
+
+    /** A setting for the exact color of [part], with a dot that shows it. */
+    protected fun colorRow(parent: Int, part: Part) {
+        lateinit var row: Button
+        row = button(parent, {
+            val size = (22 * resources.displayMetrics.density).toInt()
+            val dot = GradientDrawable().apply {
+                shape = GradientDrawable.OVAL
+                setColor(ColorDialog.current(this@PageActivity, part))
+                setStroke(size / 14, themeColor(R.attr.obTextDim))
+                setBounds(0, 0, size, size)
+            }
+            row.setCompoundDrawablesRelative(null, null, dot, null)
+            setting(part.label, Theme.exact(this, part)?.let(ColorDialog::hex) ?: getString(R.string.color_auto))
+        }) {
+            ColorDialog(this, part) { color ->
+                Theme.paint(this, part, color)
+                BoosterWidget.refresh(this)
+                Booster.refresh()
+                recreate()
+            }.show()
+        }
     }
 
     protected fun note(parent: Int, text: Int) = (add(parent, R.layout.note) as TextView).apply { setText(text) }

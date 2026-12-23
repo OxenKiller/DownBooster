@@ -38,7 +38,7 @@ class EqView(context: Context, attrs: AttributeSet?) : View(context, attrs) {
         textAlign = Paint.Align.CENTER
     }
     private val track = context.themeColor(R.attr.obTrack)
-    private val accent = context.themeColor(R.attr.obAccent)
+    private val accent = Theme.exact(context, Part.EQ) ?: context.themeColor(R.attr.obAccent)
     private val plain = context.themeColor(R.attr.obText)
     private var lastBand = 0
     private var lastGain = 0f

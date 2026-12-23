@@ -5,6 +5,7 @@ import android.annotation.SuppressLint
 import android.content.Context
 import android.graphics.PixelFormat
 import android.graphics.drawable.GradientDrawable
+import android.graphics.drawable.InsetDrawable
 import android.os.Handler
 import android.os.Looper
 import android.provider.Settings
@@ -17,12 +18,15 @@ import android.view.ViewConfiguration
 import android.view.WindowManager
 import android.view.accessibility.AccessibilityNodeInfo
 import android.widget.TextView
+import android.widget.Toast
 import kotlin.math.abs
+import kotlin.math.hypot
 import kotlin.math.roundToInt
 
 /**
  * A small round button that stays above other apps while the booster is on.
  * Tap for the panel, drag to move it, or hold and slide up or down to change the boost.
+ * Meanwhile a × shows at the bottom; letting go there removes the button.
  */
 class FloatingButton(private val base: Context) {
     private var context: Context = base
@@ -57,7 +61,7 @@ class FloatingButton(private val base: Context) {
         if (wanted != look) { // The colours were changed: build it again.
             removeButton()
             look = wanted
-            context = Theme.wrap(base)
+            context = Theme.wrap(base, Part.Place.FLOAT)
         }
         val shown = view ?: create() ?: return
         val boost = Booster.sound.boost
@@ -75,6 +79,7 @@ class FloatingButton(private val base: Context) {
     private fun removeButton() {
         handler.removeCallbacksAndMessages(null)
         showGuide(false)
+        showBin(false)
         view?.let(windows::removeView)
         view = null
     }
@@ -82,16 +87,17 @@ class FloatingButton(private val base: Context) {
     @SuppressLint("ClickableViewAccessibility") // Taps go through performClick().
     private fun create(): TextView? {
         val size = dp(SIZE)
+        val edge = Theme.exact(context, Part.FLOAT_EDGE) ?: PanelLook.accent(context)
         val new = TextView(context).apply {
             width = size
             height = size
             gravity = Gravity.CENTER
             textSize = 15f
-            setTextColor(PanelLook.accent(context))
+            setTextColor(Theme.exact(context, Part.FLOAT_TEXT) ?: edge)
             background = GradientDrawable().apply {
                 shape = GradientDrawable.OVAL
                 setColor(context.themeColor(R.attr.obBackground))
-                setStroke(dp(2), PanelLook.accent(context))
+                setStroke(dp(2), edge)
             }
             setOnClickListener {
                 panel.show(left = place.x < resources.displayMetrics.widthPixels / 2 - size / 2)
@@ -117,12 +123,14 @@ class FloatingButton(private val base: Context) {
             super.onInitializeAccessibilityNodeInfo(host, info)
             info.addAction(AccessibilityNodeInfo.AccessibilityAction(R.id.louder, context.getString(R.string.louder)))
             info.addAction(AccessibilityNodeInfo.AccessibilityAction(R.id.quieter, context.getString(R.string.quieter)))
+            info.addAction(AccessibilityNodeInfo.AccessibilityAction(R.id.remove, context.getString(R.string.floating_remove)))
         }
 
         override fun performAccessibilityAction(host: View, action: Int, args: android.os.Bundle?): Boolean {
             when (action) {
                 R.id.louder -> Booster.setBoost(base, Booster.sound.boost + Options.stepDb)
                 R.id.quieter -> Booster.setBoost(base, Booster.sound.boost - Options.stepDb)
+                R.id.remove -> discard()
                 else -> return super.performAccessibilityAction(host, action, args)
             }
             return true
@@ -144,7 +152,7 @@ class FloatingButton(private val base: Context) {
             return
         }
         val button = view ?: return
-        val new = LevelBar(context, PanelLook.accent(context))
+        val new = LevelBar(context, Theme.exact(context, Part.FLOAT_EDGE) ?: PanelLook.accent(context))
         val screen = context.resources.displayMetrics
         val at = params(WindowManager.LayoutParams.FLAG_NOT_FOCUSABLE or WindowManager.LayoutParams.FLAG_NOT_TOUCHABLE).apply {
             gravity = place.gravity
@@ -160,6 +168,72 @@ class FloatingButton(private val base: Context) {
         } catch (e: RuntimeException) {
             Log.w("OpenBooster", "Guide refused", e)
         }
+    }
+
+    private var bin: TextView? = null
+    private var overBin = false
+
+    /** The × to drop the button on. It never takes touches. */
+    private fun showBin(show: Boolean) {
+        overBin = false
+        if (!show) {
+            bin?.let(windows::removeView)
+            bin = null
+            return
+        }
+        if (bin != null) return
+        val size = dp(BIN)
+        val new = TextView(context).apply {
+            text = "×"
+            textSize = 30f
+            gravity = Gravity.CENTER
+            includeFontPadding = false
+            importantForAccessibility = View.IMPORTANT_FOR_ACCESSIBILITY_NO // There is an action for it.
+        }
+        val at = params(WindowManager.LayoutParams.FLAG_NOT_FOCUSABLE or WindowManager.LayoutParams.FLAG_NOT_TOUCHABLE).apply {
+            gravity = Gravity.BOTTOM or Gravity.CENTER_HORIZONTAL
+            width = size
+            height = size
+            y = dp(56)
+        }
+        try {
+            windows.addView(new, at)
+            bin = new
+            light(false)
+        } catch (e: RuntimeException) {
+            Log.w("OpenBooster", "Bin refused", e)
+        }
+    }
+
+    private fun light(on: Boolean) {
+        val shown = bin ?: return
+        val accent = Theme.exact(context, Part.FLOAT_EDGE) ?: PanelLook.accent(context)
+        shown.setTextColor(if (on) Colors.strongest(accent) else context.themeColor(R.attr.obText))
+        // The circle has room to grow within its window.
+        shown.background = InsetDrawable(GradientDrawable().apply {
+            shape = GradientDrawable.OVAL
+            setColor(if (on) accent else context.themeColor(R.attr.obBackground))
+            setStroke(dp(2), accent)
+        }, if (on) 0 else dp(8))
+    }
+
+    /** Whether the finger is on or near the ×, which lights up then. */
+    private fun checkBin(x: Float, y: Float): Boolean {
+        val shown = bin ?: return false
+        val at = IntArray(2).also(shown::getLocationOnScreen)
+        val near = hypot(x - at[0] - shown.width / 2f, y - at[1] - shown.height / 2f) < dp(BIN) * 0.8f
+        if (near != overBin) {
+            overBin = near
+            light(near)
+            if (near) view?.performHapticFeedback(HapticFeedbackConstants.LONG_PRESS)
+        }
+        return near
+    }
+
+    /** Takes the button away but leaves the booster on. */
+    private fun discard() {
+        Booster.changeSettings(floating = false)
+        Toast.makeText(context, R.string.floating_removed, Toast.LENGTH_LONG).show()
     }
 
     private fun update(bar: LevelBar) {
@@ -184,6 +258,7 @@ class FloatingButton(private val base: Context) {
             view?.performHapticFeedback(HapticFeedbackConstants.LONG_PRESS)
             handler.removeCallbacks(fade)
             showGuide(true)
+            showBin(true)
         }
 
         override fun onTouch(v: View, event: MotionEvent): Boolean {
@@ -201,25 +276,42 @@ class FloatingButton(private val base: Context) {
                     handler.postDelayed(hold, HOLD_MS)
                 }
                 MotionEvent.ACTION_MOVE -> when {
-                    sliding -> slide(v, -dy)
-                    dragging -> moveTo(fromX + dx.toInt(), fromY + dy.toInt())
+                    sliding -> if (!reached(event)) slide(v, -dy)
+                    dragging -> {
+                        reached(event)
+                        moveTo(fromX + dx.toInt(), fromY + dy.toInt())
+                    }
                     abs(dx) > slop || abs(dy) > slop -> {
                         handler.removeCallbacks(hold)
                         dragging = true
+                        showBin(true)
                     }
                 }
                 MotionEvent.ACTION_UP, MotionEvent.ACTION_CANCEL -> {
                     handler.removeCallbacks(hold)
                     val tap = !sliding && !dragging && event.actionMasked == MotionEvent.ACTION_UP
+                    // After a quick flick this can be the first event there.
+                    val drop = event.actionMasked == MotionEvent.ACTION_UP && reached(event)
                     if (sliding) showGuide(false)
-                    if (dragging) settle()
+                    showBin(false)
+                    if (dragging) {
+                        if (drop) moveTo(fromX, fromY) // Where it comes back.
+                        settle()
+                    }
                     sliding = false
                     dragging = false
                     wake()
-                    if (tap) v.performClick()
+                    if (drop) discard() else if (tap) v.performClick()
                 }
             }
             return true
+        }
+
+        private fun reached(event: MotionEvent): Boolean {
+            val was = overBin
+            val now = checkBin(event.rawX, event.rawY)
+            if (sliding && now && !was) Booster.setBoost(base, fromBoost) // The way to the × was not meant as quieter.
+            return now
         }
 
         /** Half a dB for every few millimetres, up for louder. */
@@ -252,6 +344,7 @@ class FloatingButton(private val base: Context) {
 
     companion object {
         private const val SIZE = 52
+        private const val BIN = 80
         private const val HOLD_MS = 300L
         private const val DP_PER_DB = 14
 

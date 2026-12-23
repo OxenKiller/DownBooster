@@ -56,11 +56,17 @@ class PanelActivity : PageActivity() {
             val texts = resources.getStringArray(names)
             choice(looks, title, texts.indices.toList(), get, set) { texts[it] }
         }
-        look(R.string.look_color, R.array.panel_colors, { Options.panelColor }) { Options.panelColor = it }
+        look(R.string.look_color, R.array.panel_colors, { Options.panelColor }) {
+            Theme.paint(this, Part.PANEL_ACCENT, null) // It would hide the choice.
+            Options.panelColor = it
+            recreate()
+        }
         look(R.string.look_light, R.array.panel_lights, { Options.panelLight }) { Options.panelLight = it }
         look(R.string.look_texture, R.array.panel_textures, { Options.panelTexture }) { Options.panelTexture = it }
         look(R.string.look_size, R.array.panel_sizes, { Options.panelSize }) { Options.panelSize = it }
         look(R.string.look_side, R.array.panel_sides, { Options.panelSide }) { Options.panelSide = it }
+        val exact = group(page, "panelColors", R.string.exact_colors, R.drawable.ic_look) { getString(R.string.exact_panel_about) }
+        for (part in Part.entries) if (part.place == Part.Place.PANEL || part.place == Part.Place.FLOAT) colorRow(exact, part)
         pinPreview(example.embed(), 0.6f, fullWidth = false)
     }
 

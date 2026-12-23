@@ -97,6 +97,8 @@ class PanelLook(private val c: Context) : Drawable() {
         /** In the order of R.array.panel_colors; the first is the theme's own. */
         private val COLORS = listOf(0, 0xFFFF3B3B, 0xFFFF9100, 0xFFFFD600, 0xFF2ECC71, 0xFF29B6F6, 0xFFAB6BFF, 0xFFE0E0E0)
 
-        fun accent(c: Context) = COLORS.getOrNull(Options.panelColor)?.toLong()?.toInt()?.takeIf { it != 0 } ?: c.themeColor(R.attr.obAccent)
+        /** [plain] is used when neither the panel nor its list of colors has one chosen. */
+        fun accent(c: Context, plain: Int = c.themeColor(R.attr.obAccent)) = Theme.exact(c, Part.PANEL_ACCENT)
+            ?: COLORS.getOrNull(Options.panelColor)?.toLong()?.toInt()?.takeIf { it != 0 } ?: plain
     }
 }

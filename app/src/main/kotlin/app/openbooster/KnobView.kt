@@ -48,6 +48,7 @@ class KnobView(context: Context, attrs: AttributeSet?) : View(context, attrs) {
     var onRelease: () -> Unit = {}
 
     private val ring = Paint(Paint.ANTI_ALIAS_FLAG).apply { style = Paint.Style.STROKE; strokeCap = Paint.Cap.ROUND }
+    private val accent = Theme.exact(context, Part.DIALS) ?: context.themeColor(R.attr.obAccent)
     private val body = Paint(Paint.ANTI_ALIAS_FLAG)
     private val letters = Paint(Paint.ANTI_ALIAS_FLAG).apply { textAlign = Paint.Align.CENTER }
     private var lastAngle = 0f
@@ -69,7 +70,7 @@ class KnobView(context: Context, attrs: AttributeSet?) : View(context, attrs) {
         val y = height / 2f
         val r = radius
         val on = lit && isEnabled
-        val color = context.themeColor(if (on) R.attr.obAccent else R.attr.obTextDim)
+        val color = if (on) accent else context.themeColor(R.attr.obTextDim)
         val part = if (max == 0) 0f else value.toFloat() / max
         val track = context.themeColor(R.attr.obTrack)
         ring.strokeWidth = r * 0.055f

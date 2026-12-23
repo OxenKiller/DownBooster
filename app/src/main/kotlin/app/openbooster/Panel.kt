@@ -61,7 +61,7 @@ class Panel(private val base: Context, private val type: Int, private val onHide
             refresh()
             return stayOpen()
         }
-        context = Theme.wrap(base)
+        context = Theme.wrap(base, Part.Place.PANEL)
         val onLeft = when (Options.panelSide) { LEFT -> true; RIGHT -> false; else -> left }
         val place = WindowManager.LayoutParams(
             WindowManager.LayoutParams.WRAP_CONTENT, WindowManager.LayoutParams.WRAP_CONTENT, type,
@@ -88,6 +88,7 @@ class Panel(private val base: Context, private val type: Int, private val onHide
 
     /** The panel as a view to place on a page of our own, instead of above other apps. Keep it current with [refresh]. */
     fun embed(): View {
+        context = Theme.wrap(base, Part.Place.PANEL)
         val frame = Frame(context)
         view = frame
         refresh()

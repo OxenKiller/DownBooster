@@ -19,6 +19,7 @@ class ThemeActivity : BoostPage() {
         val backgrounds = Background.entries.filter { it.available }
         choice(own, R.string.background, backgrounds.indices.toList(), { backgrounds.indexOf(Theme.chosen(this).background(this)) }, {
             Theme.chooseOwn(this, background = backgrounds[it])
+            Theme.clear(this, Part.entries.filter { p -> p.place == Part.Place.PAGE && p != Part.ACCENT })
             recreate()
         }) { backgrounds.getOrNull(it)?.let { b -> getString(b.label) }.orEmpty() }
 
@@ -38,9 +39,27 @@ class ThemeActivity : BoostPage() {
         shades.palette = IntArray(Accent.SHADES) { s -> colors[Accent.of(hue, s)] }
         for (bar in listOf(hues, shades)) bar.onRelease = {
             Theme.chooseOwn(this, accent = Accent.of(hue, shade))
+            Theme.clear(this, listOf(Part.ACCENT, Part.ON_ACCENT))
             recreate()
         }
         note(own, R.string.accent_hint)
+
+        val exact = group(page, "exactColors", R.string.exact_colors, R.drawable.ic_look) { getString(R.string.exact_about) }
+        for (part in Part.entries) {
+            when (part) {
+                Part.BACK -> note(exact, R.string.exact_page)
+                Part.BOOST -> note(exact, R.string.exact_pieces)
+                Part.PANEL_BACK -> note(exact, R.string.exact_windows)
+                else -> Unit
+            }
+            colorRow(exact, part)
+        }
+        button(exact, { getString(R.string.exact_reset) }, { Part.entries.any { Theme.exact(this, it) != null } }) {
+            Theme.clear(this, Part.entries)
+            BoosterWidget.refresh(this)
+            Booster.refresh()
+            recreate()
+        }
 
         pinCopy(spectrum = ::spectrumOn)
         addSections {}
@@ -63,7 +82,7 @@ class ThemeActivity : BoostPage() {
     private fun addThemes(page: ViewGroup) {
         val chosen = Theme.chosen(this)
         val dp = resources.displayMetrics.density
-        for (line in Theme.entries.filter { it.available && it != Theme.OWN }.chunked(2)) {
+        for (line in Theme.entries.filter { it.available && (it != Theme.OWN || Theme.hasOwn(this)) }.chunked(2)) {
             val row = LinearLayout(this).apply { isBaselineAligned = false }
             page.addView(row, LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT).apply { topMargin = (8 * dp).toInt() })
             for (theme in line) row.addView((layoutInflater.inflate(R.layout.theme_button, row, false) as Button).apply {

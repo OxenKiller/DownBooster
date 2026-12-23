@@ -27,9 +27,13 @@ import kotlin.math.roundToInt
  * A thick slider that fills with color, and carries its own texts. It follows the finger's movement
  * rather than its position, so touching it by accident never makes the volume jump.
  */
-class LevelBar(context: Context, attrs: AttributeSet?, private val accent: Int?) : View(context, attrs) {
+class LevelBar(context: Context, attrs: AttributeSet?, accent: Int?) : View(context, attrs) {
     constructor(context: Context, accent: Int) : this(context, null, accent)
     constructor(context: Context, attrs: AttributeSet?) : this(context, attrs, null)
+
+    /** Instead of the theme's accent. */
+    var accent = accent
+        set(new) { field = new; invalidate() }
 
     enum class Form {
         /** Fills from the bottom, with [text] at its foot. */

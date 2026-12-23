@@ -98,6 +98,7 @@ abstract class BoostPage : PageActivity() {
         }
 
         boost.form = LevelBar.Form.HUGE
+        boost.accent = Theme.exact(this, Part.BOOST)
         boost.max = Booster.maxBoost * 2
         boost.value = Math.round(sound.boost * 2)
         boost.text = getString(R.string.db, sound.boost)
@@ -141,6 +142,7 @@ abstract class BoostPage : PageActivity() {
         val view = layoutInflater.inflate(R.layout.knob, row, false).also(row::addView)
         val knob = view.findViewById<LevelBar>(R.id.knob)
         knob.form = LevelBar.Form.WIDE
+        knob.accent = Theme.exact(this, Part.DIALS)
         knob.name = getString(label)
         knob.contentDescription = getString(label)
         knob.max = 20

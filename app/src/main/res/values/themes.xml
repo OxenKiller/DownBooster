@@ -232,6 +232,57 @@
         <item name="obOnAccent">#FFFFFF</item>
         <item name="android:colorAccent">#E40C0C</item>
     </style>
+    <style name="OwnDarkTheme" parent="android:Theme.Material.NoActionBar">
+        <item name="obBackground">@color/own_background</item>
+        <item name="obSurface">@color/own_surface</item>
+        <item name="obTrack">@color/own_track</item>
+        <item name="obLine">@color/own_line</item>
+        <item name="obText">@color/own_text</item>
+        <item name="obTextDim">@color/own_text_dim</item>
+        <item name="obDark">true</item>
+        <item name="android:windowBackground">@color/own_background</item>
+        <item name="android:statusBarColor">@color/own_background</item>
+        <item name="android:navigationBarColor">@color/own_background</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:textColorPrimary">@color/own_text</item>
+        <item name="android:textColorSecondary">@color/own_text_dim</item>
+        <item name="android:switchStyle">@style/ThickSwitch</item>
+        <item name="android:colorBackgroundFloating">@color/own_surface</item>
+        <item name="obAccent">@color/own_accent</item>
+        <item name="obOnAccent">@color/own_on_accent</item>
+        <item name="android:colorAccent">@color/own_accent</item>
+    </style>
+    <style name="OwnLightTheme" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="obBackground">@color/own_background</item>
+        <item name="obSurface">@color/own_surface</item>
+        <item name="obTrack">@color/own_track</item>
+        <item name="obLine">@color/own_line</item>
+        <item name="obText">@color/own_text</item>
+        <item name="obTextDim">@color/own_text_dim</item>
+        <item name="obDark">false</item>
+        <item name="android:windowBackground">@color/own_background</item>
+        <item name="android:statusBarColor">@color/own_background</item>
+        <item name="android:navigationBarColor">@color/own_background</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:textColorPrimary">@color/own_text</item>
+        <item name="android:textColorSecondary">@color/own_text_dim</item>
+        <item name="android:switchStyle">@style/ThickSwitch</item>
+        <item name="android:colorBackgroundFloating">@color/own_surface</item>
+        <item name="obAccent">@color/own_accent</item>
+        <item name="obOnAccent">@color/own_on_accent</item>
+        <item name="android:colorAccent">@color/own_accent</item>
+    </style>
+    <!-- ExactColors.kt changes these. -->
+    <color name="own_background">#000000</color>
+    <color name="own_surface">#171717</color>
+    <color name="own_track">#272727</color>
+    <color name="own_line">#00000000</color>
+    <color name="own_text">#E2E2E2</color>
+    <color name="own_text_dim">#A0A0A0</color>
+    <color name="own_accent">#FF3B3B</color>
+    <color name="own_on_accent">#000000</color>
     <style name="Accent0">
         <item name="obAccent">#FF9999</item>
         <item name="obOnAccent">#000000</item>

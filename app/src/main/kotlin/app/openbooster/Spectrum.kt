@@ -76,7 +76,7 @@ class SpectrumView(context: Context, attrs: AttributeSet?) : View(context, attrs
     private fun edge(i: Int) = 40f * 400f.pow(i / BARS.toFloat()) // 40 Hz to 16 kHz
 
     override fun onDraw(canvas: Canvas) {
-        paint.color = context.themeColor(R.attr.obAccent)
+        paint.color = Theme.exact(context, Part.SPECTRUM) ?: context.themeColor(R.attr.obAccent)
         val slot = width / BARS.toFloat()
         bars.forEachIndexed { i, h ->
             canvas.drawRect(i * slot + slot * 0.15f, height * (1 - h) - 2, (i + 1) * slot - slot * 0.15f, height.toFloat(), paint)
