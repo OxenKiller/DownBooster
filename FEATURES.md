@@ -15,11 +15,11 @@ Status: **DONE** works, with a test or real-phone check as proof. **PARTLY** som
 | V3 | Quick buttons: Mute, 30, 60, 100, 125, 150, 175%, Max | DONE | Emulator |
 | V4 | 100% = 0 dB, Max = chosen limit | DONE | Emulator |
 | V5 | Maximum boost 5 to 30 dB, default 12 | PARTLY | All seven limits are in the code; not each one tested |
-| V6 | Warning above 12 dB | DONE | Phone |
+| V6 | Warning above 12 dB | DONE | Phone; emulator: asked once, remembered after off/on and restart, can be switched back on |
 | V7 | Loudness check, before and after | DONE | Phone: +9 dB set, +8.6 to +9.0 dB by microphone |
 | V8 | Boost on wired headphones and Bluetooth | PARTLY | Code exists; never tested on a real device |
 | V9 | Hold and slide on the floating button | DONE | Emulator: half-dB steps both ways, stops at +12 dB |
-| V10 | Move, remove and add sections on the Boost page | DONE | Emulator: moved, removed and added parts; kept after restart |
+| V10 | Move, remove and add sections on the Boost page | DONE | Emulator, Android 9 and 17: moved, removed and added parts, shown live in the preview; kept after restart |
 
 ## 2. Equalizer
 
@@ -96,7 +96,7 @@ Status: **DONE** works, with a test or real-phone check as proof. **PARTLY** som
 | ID | Feature | Status | Proof |
 |---|---|---|---|
 | N4 | Custom volume panel on the volume keys | DONE | Emulator, real key events: opens, steps, holding repeats, closes itself; camera and a stopped service fall back to Android's panel |
-| N5 | Choose and reorder sliders | DONE | Emulator: added, removed and reordered |
+| N5 | Choose and reorder sliders | DONE | Emulator, Android 9 and 17: sliders and buttons added, removed and reordered, shown live in the preview |
 | N6 | Panel looks | DONE | Emulator: color, light, texture, size and side |
 | N7 | Volume key shortcuts for media | DONE | Emulator: next, previous and play/pause received by a player; volume untouched |
 

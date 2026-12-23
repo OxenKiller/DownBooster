@@ -6,7 +6,7 @@ No ads, no tracking, no accounts, and no internet permission.
 ## Features
 
 **Louder**
-- Boost other apps by up to +30 dB. It starts at 0 dB and asks before going above +12 dB
+- Boost other apps by up to +30 dB. It starts at 0 dB and warns before the first time above +12 dB
 - Boost only the apps you choose, and give each app a volume of its own
 - Loudness check that measures the speaker with and without the boost
 

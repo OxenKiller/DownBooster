@@ -403,4 +403,5 @@
     <string name="why_shizuku">Optional. Only if you use the Shizuku app: lets DownBooster ask it for the changes you choose.</string>
     <string name="effect_blocked">%1$s may not be working: Android is still holding effects from before this app was stopped. Restart the phone, or boost single apps instead.</string>
     <string name="panel_buttons_hint">Add, remove or move them. Without Close, tap anywhere outside the panel to close it.</string>
+    <string name="loud_ask">Warn before going above +12 dB</string>
 </resources>

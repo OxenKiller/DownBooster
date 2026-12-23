@@ -39,7 +39,7 @@ object Booster {
     /** Highest boost in dB allowed on any output. */
     var maxBoost = 12
         private set
-    /** Set once the user accepts the warning, until the booster is turned off. */
+    /** Set once the user accepts the warning, until they ask for it again in Settings. */
     var loudAllowed = false
         private set
     var engine = Engine.AUTO
@@ -118,6 +118,7 @@ object Booster {
         engine = Engine.entries.find { it.name == prefs.getString("engine", null) } ?: engine
         vibration = prefs.getInt("vibration", vibration)
         memory = prefs.getBoolean("memory", memory)
+        loudAllowed = prefs.getBoolean("loudAllowed", loudAllowed)
         bassDb = prefs.getInt("bassDb", bassDb)
         spectrum = prefs.getBoolean("spectrum", spectrum)
         floating = prefs.getBoolean("floating", false)
@@ -170,7 +171,6 @@ object Booster {
     fun turnOff() {
         if (on) Vibes.happened(context, Vibes.Event.OFF)
         on = false
-        loudAllowed = false
         boosts.clear()
         sound = sound.copy(boost = remembered())
         bypassed = false
@@ -182,8 +182,16 @@ object Booster {
         changed()
     }
 
-    fun allowLoud() {
-        loudAllowed = true
+    fun allowLoud(allow: Boolean = true) {
+        loudAllowed = allow
+        prefs.edit().putBoolean("loudAllowed", allow).apply()
+        val before = sound
+        sound = limited(sound)
+        if (sound != before) {
+            boosts[output] = sound.boost
+            if (on) apply()
+        }
+        changed()
     }
 
     fun compare(original: Boolean) {

@@ -372,6 +372,7 @@ class MainActivity : BoostPage() {
         choice(page, R.string.max_boost, MAX_BOOSTS, { Booster.maxBoost }, { Booster.changeSettings(maxBoost = it) }) {
             getString(R.string.db, it.toFloat())
         }
+        toggle(page, R.string.loud_ask, { !Booster.loudAllowed }) { Booster.allowLoud(!it) }
         choice(page, R.string.timer, TIMERS, { Booster.timerMinutes }, Booster::setTimer, { Booster.on }) {
             if (it > 0) getString(R.string.minutes, it) else getString(R.string.off)
         }
