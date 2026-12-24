@@ -1,0 +1,5 @@
+The 4.5 series, finished and checked once more:
+- Clear voices, and a limiter for sudden loud sounds.
+- 38 languages, with corrected wording.
+- Safer against other apps and broken files.
+- Larger touch areas.
