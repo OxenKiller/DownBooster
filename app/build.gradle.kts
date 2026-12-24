@@ -18,8 +18,8 @@ android {
         applicationId = "app.openbooster"
         minSdk = 28
         targetSdk = 37
-        versionCode = 26
-        versionName = "4.4.4"
+        versionCode = 27
+        versionName = "4.5.0"
     }
 
     signingConfigs {
@@ -48,6 +48,9 @@ android {
     }
 
     buildFeatures { aidl = true }
+
+    // Only for tools that inspect Kotlin code; the app never reads them.
+    packaging { resources.excludes += listOf("kotlin/**", "META-INF/*.version", "META-INF/com/android/build/gradle/**") }
 
     lint { warningsAsErrors = false; abortOnError = true }
 }

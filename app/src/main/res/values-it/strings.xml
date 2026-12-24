@@ -156,6 +156,8 @@
     <string name="bass_help">Rende più forti le note basse, come batteria e basso. Se il suono gracchia, abbassalo.</string>
     <string name="sub_bass_help">Alza solo le note più profonde. Gli altoparlanti dei telefoni non riescono a riprodurle, quindi usa buone cuffie o una cassa grande.</string>
     <string name="surround_help">Rende il suono più ampio, come se la musica fosse intorno a te. Funziona con cuffie e altoparlanti, e si sente meglio in cuffia.</string>
+    <string name="clear_voices">Voci chiare</string>
+    <string name="clear_voices_about">Alza il parlato debole e frena i suoni forti improvvisi. Ideale per film, podcast e la sera tardi.</string>
     <string name="no_surround">Il virtualizzatore è disattivato: questo telefono non ha l\'effetto.</string>
     <string name="no_bass">I bassi sono disattivati: questo telefono non ha l\'effetto.</string>
     <string name="paused">Amplificazione in pausa</string>

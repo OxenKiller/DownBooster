@@ -156,6 +156,8 @@
     <string name="bass_help">Maakt lage tonen sterker, zoals drums en basgitaar. Zet het lager als het geluid kraakt.</string>
     <string name="sub_bass_help">Versterkt alleen de allerlaagste tonen. Telefoonluidsprekers kunnen die niet weergeven, dus gebruik een goede koptelefoon of een grote luidspreker.</string>
     <string name="surround_help">Maakt het geluid breder, alsof de muziek om je heen is. Werkt met koptelefoon en luidsprekers, en is met koptelefoon het duidelijkst.</string>
+    <string name="clear_voices">Heldere stemmen</string>
+    <string name="clear_voices_about">Maakt zachte spraak luider en houdt plotselinge harde geluiden tegen. Goed voor films, podcasts en late avonden.</string>
     <string name="no_surround">Virtualizer is uit: deze telefoon heeft dat effect niet.</string>
     <string name="no_bass">Bas is uit: deze telefoon heeft dat effect niet.</string>
     <string name="paused">Versterking gepauzeerd</string>

@@ -156,6 +156,8 @@
     <string name="bass_help">Davul ve bas gitar gibi alçak notaları güçlendirir. Ses çatırdarsa kısın.</string>
     <string name="sub_bass_help">Yalnızca en derin notaları yükseltir. Telefon hoparlörleri bunları çalamaz; iyi bir kulaklık veya büyük bir hoparlör kullanın.</string>
     <string name="surround_help">Müzik çevrenizdeymiş gibi sesi genişletir. Kulaklıkta ve hoparlörlerde çalışır, en iyi kulaklıkta duyulur.</string>
+    <string name="clear_voices">Net sesler</string>
+    <string name="clear_voices_about">Kısık konuşmaları yükseltir ve ani yüksek sesleri bastırır. Filmler, podcast\'ler ve geç saatler için iyidir.</string>
     <string name="no_surround">Sanallaştırıcı kapalı: bu telefonda bu efekt yok.</string>
     <string name="no_bass">Bas kapalı: bu telefonda bu efekt yok.</string>
     <string name="paused">Güçlendirme duraklatıldı</string>

@@ -243,6 +243,12 @@ abstract class BoostPage : PageActivity() {
         bassKnobs(dials.id, dials = true)
         bassKnobs(bars.id)
 
+        val voices = findViewById<ViewGroup>(R.id.eq_voices)
+        if (Effects.canClearVoices) {
+            toggle(voices.id, R.string.clear_voices, { Booster.sound.voices }) { set(Booster.sound.copy(voices = it)) }
+            note(voices.id, R.string.clear_voices_about)
+        }
+
         val name = findViewById<TextView>(R.id.eq_presets)
         val switch = findViewById<Switch>(R.id.eq_on)
         switch.isSaveEnabled = false
@@ -261,7 +267,7 @@ abstract class BoostPage : PageActivity() {
             if (eqView.layoutParams.height != height) eqView.layoutParams = eqView.layoutParams.also { it.height = height }
             val on = Booster.sound.eqOn
             switch.put(on)
-            for (part in curve) {
+            for (part in curve + voices) {
                 enable(part, on)
                 part.alpha = if (on) 1f else 0.4f
             }

@@ -9,6 +9,7 @@ Louder
 
 Your sound
 - Equalizer with 5 to 31 bands and 24 presets, plus your own
+- Clear voices: lifts quiet speech and holds back sudden loud sounds, for films, podcasts and late evenings
 - Bass boost, sub-bass and virtualizer
 - Separate settings for the speaker, wired headphones and Bluetooth
 

@@ -156,6 +156,8 @@
     <string name="bass_help">Întărește notele joase, precum tobele și chitara bas. Dacă sunetul pârâie, redu.</string>
     <string name="sub_bass_help">Ridică doar cele mai profunde note. Difuzoarele telefoanelor nu le pot reda, așa că folosește căști bune sau o boxă mare.</string>
     <string name="surround_help">Lărgește sunetul, ca și cum muzica ar fi în jurul tău. Funcționează în căști și pe difuzoare și se aude cel mai bine în căști.</string>
+    <string name="clear_voices">Voci clare</string>
+    <string name="clear_voices_about">Face vorbirea slabă mai puternică și reține sunetele puternice bruște. Bun pentru filme, podcasturi și serile târzii.</string>
     <string name="no_surround">Virtualizatorul este oprit: telefonul nu are acest efect.</string>
     <string name="no_bass">Basul este oprit: telefonul nu are acest efect.</string>
     <string name="paused">Amplificare în pauză</string>

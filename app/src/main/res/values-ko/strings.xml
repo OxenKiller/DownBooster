@@ -156,6 +156,8 @@
     <string name="bass_help">드럼과 베이스 기타 같은 낮은 음을 강하게 합니다. 소리가 갈라지면 낮추세요.</string>
     <string name="sub_bass_help">가장 깊은 음만 높입니다. 휴대전화 스피커는 이 음을 재생할 수 없으니 좋은 헤드폰이나 큰 스피커를 사용하세요.</string>
     <string name="surround_help">음악이 주위를 감싸듯 소리를 넓힙니다. 헤드폰과 스피커에서 모두 작동하며 헤드폰에서 가장 뚜렷합니다.</string>
+    <string name="clear_voices">또렷한 목소리</string>
+    <string name="clear_voices_about">작은 말소리는 키우고 갑작스러운 큰 소리는 억제합니다. 영화, 팟캐스트, 늦은 밤에 좋습니다.</string>
     <string name="no_surround">가상 서라운드 꺼짐: 이 휴대전화에는 해당 효과가 없습니다.</string>
     <string name="no_bass">저음 꺼짐: 이 휴대전화에는 해당 효과가 없습니다.</string>
     <string name="paused">증폭 일시중지됨</string>

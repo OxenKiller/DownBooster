@@ -156,6 +156,8 @@
     <string name="bass_help">Renforce les notes graves, comme la batterie et la basse. Si le son grésille, baissez.</string>
     <string name="sub_bass_help">Renforce uniquement les notes les plus graves. Les haut-parleurs de téléphone ne peuvent pas les jouer : utilisez un bon casque ou une grande enceinte.</string>
     <string name="surround_help">Élargit le son, comme si la musique vous entourait. Fonctionne au casque et sur haut-parleurs, et s\'entend mieux au casque.</string>
+    <string name="clear_voices">Voix claires</string>
+    <string name="clear_voices_about">Rend les voix faibles plus fortes et retient les sons forts soudains. Idéal pour les films, les podcasts et tard le soir.</string>
     <string name="no_surround">Le virtualiseur est désactivé : ce téléphone n\'a pas cet effet.</string>
     <string name="no_bass">Les basses sont désactivées : ce téléphone n\'a pas cet effet.</string>
     <string name="paused">Amplification en pause</string>

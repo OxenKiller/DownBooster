@@ -156,6 +156,8 @@
     <string name="bass_help">Zesiluje hluboké tóny, třeba bicí a baskytaru. Pokud zvuk praská, uberte.</string>
     <string name="sub_bass_help">Zvedá jen ty nejhlubší tóny. Reproduktory telefonů je nepřehrají, použijte tedy dobrá sluchátka nebo velký reproduktor.</string>
     <string name="surround_help">Rozšiřuje zvuk, jako by hudba byla kolem vás. Funguje ve sluchátkách i na reproduktorech, nejzřetelněji ve sluchátkách.</string>
+    <string name="clear_voices">Jasné hlasy</string>
+    <string name="clear_voices_about">Zesílí tichou řeč a ztlumí náhlé hlasité zvuky. Hodí se na filmy, podcasty a pozdní večery.</string>
     <string name="no_surround">Virtualizér je vypnutý: telefon tento efekt nemá.</string>
     <string name="no_bass">Basy jsou vypnuté: telefon tento efekt nemá.</string>
     <string name="paused">Zesílení pozastaveno</string>

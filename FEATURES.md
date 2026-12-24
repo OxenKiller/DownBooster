@@ -35,6 +35,7 @@ Status: **DONE** works, with a test or real-phone check as proof. **PARTLY** som
 | E7 | Short help notes | DONE | Emulator |
 | E8 | Unsupported effects disabled, with the reason | PARTLY | Idle virtualizer message seen on phone; no phone that lacks an effect was tested |
 | E9 | More control: 10-band equalizer and other band counts | DONE | Emulator, measured: 5, 10, 15, 31 and the phone's own bands; the curve is kept when switching to finer bands |
+| E10 | Clear voices | DONE | Emulator 17, measured with speech and loud bursts: speech +8 dB, bursts -4.5 dB; accepted on 9 and 13; kept after restart. Not yet heard on a phone |
 
 ## 3. Presets
 

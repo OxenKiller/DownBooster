@@ -20,16 +20,18 @@ data class Sound(
     val boost: Float = 0f,
     /** One gain in dB per equalizer band of this phone; empty means flat. */
     val eq: List<Float> = emptyList(),
-    /** Turns [eq], [bass], [subBass] and [surround] on or off together. */
+    /** Turns [eq], [bass], [subBass], [surround] and [voices] on or off together. */
     val eqOn: Boolean = true,
     /** In percent, like [subBass] and [surround]. */
     val bass: Int = 0,
     val subBass: Int = 0,
     val surround: Int = 0,
+    /** Lifts quiet speech and holds back sudden loud sounds. */
+    val voices: Boolean = false,
 ) {
     fun save(prefs: SharedPreferences, output: Output) {
         val json = JSONObject().put("eq", Eq.toJson(eq)).put("bass", bass).put("surround", surround)
-            .put("subBass", subBass).put("eqOn", eqOn)
+            .put("subBass", subBass).put("eqOn", eqOn).put("voices", voices)
         prefs.edit().putString("sound.$output", json.toString()).apply()
     }
 
@@ -39,7 +41,7 @@ data class Sound(
             return try {
                 val j = JSONObject(text)
                 Sound(eq = Eq.fromJson(j.getJSONArray("eq")), bass = j.getInt("bass"), surround = j.getInt("surround"),
-                    subBass = j.optInt("subBass"), eqOn = j.optBoolean("eqOn", true))
+                    subBass = j.optInt("subBass"), eqOn = j.optBoolean("eqOn", true), voices = j.optBoolean("voices"))
             } catch (e: JSONException) {
                 Sound()
             }

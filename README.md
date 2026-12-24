@@ -32,7 +32,8 @@ accounts, no paywalls, and no internet permission.
 **Equalizer**
 - 5, 10, 15 or 31 bands, or your phone's own
 - 24 presets. Save, rename, import and export yours, or paste a GraphicEQ curve such as those from AutoEq
-- Bass boost, sub-bass and virtualizer
+- **Clear voices**: lifts quiet speech and holds back sudden loud sounds, for films, podcasts and late evenings
+- Bass boost, sub-bass, and a virtualizer without echo. Strong bass doesn't muffle the voices
 - Separate settings for the speaker, wired headphones and Bluetooth
 
 **Controls above other apps**

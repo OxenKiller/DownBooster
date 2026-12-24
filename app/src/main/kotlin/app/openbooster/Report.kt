@@ -50,7 +50,7 @@ object Report {
             |- Boost method: ${Booster.engine}, in use: ${Booster.activeEngine ?: "none"}
             |- Boost: ${sound.boost} dB of ${Booster.maxBoost} dB
             |- Equalizer: ${sound.eq.ifEmpty { "flat" }}, bands (Hz): ${Booster.eqBands?.hz ?: "none"}
-            |- Equalizer page on: ${sound.eqOn}, bass: ${sound.bass}%, sub-bass: ${sound.subBass}%, virtualizer: ${sound.surround}%
+            |- Equalizer page on: ${sound.eqOn}, bass: ${sound.bass}%, sub-bass: ${sound.subBass}%, virtualizer: ${sound.surround}%, clear voices: ${sound.voices}
             |- Reported problems: $problems
             |- Loudness check: ${checkResult.ifEmpty { "not run" }}
             |

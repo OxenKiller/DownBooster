@@ -156,6 +156,8 @@
     <string name="bass_help">Macht tiefe Töne kräftiger, etwa Schlagzeug und Bassgitarre. Wenn es knistert, stell es niedriger.</string>
     <string name="sub_bass_help">Hebt nur die allertiefsten Töne an. Handylautsprecher können sie nicht spielen, nimm also gute Kopfhörer oder einen großen Lautsprecher.</string>
     <string name="surround_help">Macht den Klang breiter, als wäre die Musik um dich herum. Geht mit Kopfhörern und Lautsprechern und ist mit Kopfhörern am deutlichsten.</string>
+    <string name="clear_voices">Klare Stimmen</string>
+    <string name="clear_voices_about">Macht leise Sprache lauter und bremst plötzliche laute Geräusche. Gut für Filme, Podcasts und späte Abende.</string>
     <string name="no_surround">Der Virtualizer ist aus: Dieses Handy hat den Effekt nicht.</string>
     <string name="no_bass">Der Bass ist aus: Dieses Handy hat den Effekt nicht.</string>
     <string name="paused">Verstärkung pausiert</string>

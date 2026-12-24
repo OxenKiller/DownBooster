@@ -156,6 +156,8 @@
     <string name="bass_help">Wzmacnia niskie dźwięki, takie jak perkusja i gitara basowa. Jeśli dźwięk trzeszczy, zmniejsz.</string>
     <string name="sub_bass_help">Podnosi tylko najniższe dźwięki. Głośniki telefonów ich nie odtworzą, więc użyj dobrych słuchawek lub dużego głośnika.</string>
     <string name="surround_help">Poszerza dźwięk, jakby muzyka była wokół ciebie. Działa w słuchawkach i na głośnikach, a najlepiej słychać go w słuchawkach.</string>
+    <string name="clear_voices">Wyraźne głosy</string>
+    <string name="clear_voices_about">Pogłaśnia cichą mowę i powstrzymuje nagłe głośne dźwięki. Dobre do filmów, podcastów i późnych wieczorów.</string>
     <string name="no_surround">Wirtualizator jest wyłączony: ten telefon nie ma tego efektu.</string>
     <string name="no_bass">Basy są wyłączone: ten telefon nie ma tego efektu.</string>
     <string name="paused">Wzmocnienie wstrzymane</string>

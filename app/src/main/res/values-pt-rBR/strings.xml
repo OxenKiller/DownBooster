@@ -156,6 +156,8 @@
     <string name="bass_help">Deixa as notas graves mais fortes, como bateria e baixo. Se o som estalar, diminua.</string>
     <string name="sub_bass_help">Aumenta só as notas mais graves de todas. Alto-falantes de celular não conseguem tocá-las, então use bons fones ou uma caixa grande.</string>
     <string name="surround_help">Deixa o som mais amplo, como se a música estivesse à sua volta. Funciona em fones e alto-falantes e é mais perceptível em fones.</string>
+    <string name="clear_voices">Vozes claras</string>
+    <string name="clear_voices_about">Deixa a fala baixa mais alta e segura sons altos repentinos. Bom para filmes, podcasts e tarde da noite.</string>
     <string name="no_surround">O virtualizador está desligado: este celular não tem esse efeito.</string>
     <string name="no_bass">Os graves estão desligados: este celular não tem esse efeito.</string>
     <string name="paused">Reforço pausado</string>

@@ -156,6 +156,8 @@
     <string name="bass_help">Refuerza las notas graves, como la batería y el bajo. Si el sonido cruje, bájalo.</string>
     <string name="sub_bass_help">Realza solo las notas más profundas. Los altavoces de los móviles no pueden reproducirlas: usa buenos auriculares o un altavoz grande.</string>
     <string name="surround_help">Da más amplitud al sonido, como si la música te rodeara. Funciona con auriculares y altavoces, y se nota más con auriculares.</string>
+    <string name="clear_voices">Voces claras</string>
+    <string name="clear_voices_about">Sube las voces bajas y frena los sonidos fuertes repentinos. Ideal para películas, pódcasts y la noche.</string>
     <string name="no_surround">El virtualizador está desactivado: este teléfono no tiene ese efecto.</string>
     <string name="no_bass">Los graves están desactivados: este teléfono no tiene ese efecto.</string>
     <string name="paused">Refuerzo en pausa</string>

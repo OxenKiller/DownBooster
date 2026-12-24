@@ -156,6 +156,8 @@
     <string name="bass_help">Gör låga toner starkare, till exempel trummor och elbas. Sänk om ljudet sprakar.</string>
     <string name="sub_bass_help">Höjer bara de allra djupaste tonerna. Telefonhögtalare kan inte spela dem, så använd bra hörlurar eller en stor högtalare.</string>
     <string name="surround_help">Gör ljudet bredare, som om musiken fanns runt dig. Fungerar i hörlurar och högtalare, tydligast i hörlurar.</string>
+    <string name="clear_voices">Tydliga röster</string>
+    <string name="clear_voices_about">Gör tyst tal starkare och håller tillbaka plötsliga höga ljud. Bra för film, poddar och sena kvällar.</string>
     <string name="no_surround">Virtualizern är av: telefonen har inte den effekten.</string>
     <string name="no_bass">Basen är av: telefonen har inte den effekten.</string>
     <string name="paused">Förstärkningen är pausad</string>

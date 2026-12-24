@@ -156,6 +156,8 @@
     <string name="bass_help">Làm các nốt trầm mạnh hơn, như trống và guitar bass. Nếu tiếng bị rè, hãy giảm xuống.</string>
     <string name="sub_bass_help">Chỉ nâng những nốt trầm sâu nhất. Loa điện thoại không phát được, nên hãy dùng tai nghe tốt hoặc loa lớn.</string>
     <string name="surround_help">Làm âm thanh rộng hơn, như thể nhạc ở quanh bạn. Dùng được với tai nghe và loa, rõ nhất bằng tai nghe.</string>
+    <string name="clear_voices">Giọng nói rõ</string>
+    <string name="clear_voices_about">Làm lời nói nhỏ to hơn và kìm lại âm thanh lớn đột ngột. Phù hợp để xem phim, nghe podcast và lúc đêm khuya.</string>
     <string name="no_surround">Bộ tạo âm vòm đang tắt: điện thoại này không có hiệu ứng đó.</string>
     <string name="no_bass">Âm trầm đang tắt: điện thoại này không có hiệu ứng đó.</string>
     <string name="paused">Đã tạm dừng khuếch đại</string>

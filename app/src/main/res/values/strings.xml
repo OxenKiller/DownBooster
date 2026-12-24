@@ -160,6 +160,8 @@
     <string name="bass_help">Makes low notes stronger, such as drums and bass guitar. If the sound crackles, turn it down.</string>
     <string name="sub_bass_help">Lifts only the very deepest notes. Phone speakers can\'t play these, so use good headphones or a large speaker.</string>
     <string name="surround_help">Makes the sound wider, as if the music were around you. Works on headphones and speakers, and is clearest on headphones.</string>
+    <string name="clear_voices">Clear voices</string>
+    <string name="clear_voices_about">Makes quiet speech louder and holds back sudden loud sounds. Good for films, podcasts and late evenings.</string>
     <string name="no_surround">Virtualizer is off: this phone doesn\'t have that effect.</string>
     <string name="no_bass">Bass is off: this phone doesn\'t have that effect.</string>
     <string name="paused">Boost paused</string>

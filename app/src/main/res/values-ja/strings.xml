@@ -156,6 +156,8 @@
     <string name="bass_help">ドラムやベースなどの低い音を強くします。音が割れる場合は下げてください。</string>
     <string name="sub_bass_help">最も低い音だけを持ち上げます。スマートフォンのスピーカーでは再生できないため、良いヘッドホンか大きなスピーカーを使ってください。</string>
     <string name="surround_help">音楽に包まれるように音を広げます。ヘッドホンでもスピーカーでも動作し、ヘッドホンで最もはっきりします。</string>
+    <string name="clear_voices">声をはっきり</string>
+    <string name="clear_voices_about">小さな話し声を大きくし、突然の大きな音を抑えます。映画、ポッドキャスト、夜遅くに向いています。</string>
     <string name="no_surround">バーチャライザーはオフです：この機種にはこの効果がありません。</string>
     <string name="no_bass">低音はオフです：この機種にはこの効果がありません。</string>
     <string name="paused">ブーストを一時停止中</string>

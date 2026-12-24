@@ -156,6 +156,8 @@
     <string name="bass_help">Memperkuat nada rendah, seperti drum dan gitar bass. Jika suara pecah, turunkan.</string>
     <string name="sub_bass_help">Hanya menaikkan nada yang paling dalam. Speaker ponsel tidak bisa memutarnya, jadi pakai headphone bagus atau speaker besar.</string>
     <string name="surround_help">Membuat suara lebih luas, seolah musik ada di sekitar Anda. Berfungsi di headphone dan speaker, dan paling jelas di headphone.</string>
+    <string name="clear_voices">Suara jelas</string>
+    <string name="clear_voices_about">Membuat ucapan pelan lebih keras dan menahan suara keras yang tiba-tiba. Cocok untuk film, podcast, dan larut malam.</string>
     <string name="no_surround">Virtualizer nonaktif: ponsel ini tidak punya efek itu.</string>
     <string name="no_bass">Bass nonaktif: ponsel ini tidak punya efek itu.</string>
     <string name="paused">Penguatan dijeda</string>

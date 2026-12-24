@@ -156,6 +156,8 @@
     <string name="bass_help">增強鼓和貝斯等低音。如果聲音出現爆裂聲，請調低。</string>
     <string name="sub_bass_help">只提升最低沉的聲音。手機喇叭無法播放這些聲音，請使用優質耳機或大型喇叭。</string>
     <string name="surround_help">讓聲音更寬廣，彷彿音樂環繞四周。耳機和喇叭都適用，在耳機上最明顯。</string>
+    <string name="clear_voices">清晰人聲</string>
+    <string name="clear_voices_about">讓小聲的說話更響，並壓低突然的巨響。適合看電影、聽 Podcast 和深夜使用。</string>
     <string name="no_surround">虛擬環繞已關閉：這支手機沒有該效果。</string>
     <string name="no_bass">低音已關閉：這支手機沒有該效果。</string>
     <string name="paused">增強已暫停</string>

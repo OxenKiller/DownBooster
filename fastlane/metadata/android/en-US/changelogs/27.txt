@@ -1,0 +1,1 @@
+- New: Clear voices lifts quiet speech and holds back sudden loud sounds. Find it on the Equalizer page.
