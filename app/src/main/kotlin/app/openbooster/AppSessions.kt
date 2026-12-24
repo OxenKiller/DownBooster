@@ -35,6 +35,9 @@ class AppSessions(private val context: Context, private val onChange: () -> Unit
     var playing = emptyList<String>()
         private set
 
+    /** Everything heard of so far, also while single apps are not boosted. */
+    val known get() = open.ifEmpty { announced.toMap() }
+
     private val audio = context.getSystemService(AudioManager::class.java)
     private val handler = Handler(Looper.getMainLooper())
     private val reader = Executors.newSingleThreadExecutor()

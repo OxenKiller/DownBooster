@@ -8,7 +8,7 @@
     <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:baselineAligned="false" android:gravity="center_vertical" android:minHeight="56dp" android:orientation="horizontal" android:paddingHorizontal="12dp">
 
         <!-- Both ends are equally wide, so that the switch is in the middle. -->
-        <Button android:id="@+id/compare" style="@style/Quick" android:layout_width="84dp" android:layout_weight="0" android:layout_marginStart="0dp" android:layout_marginEnd="0dp" />
+        <Button android:id="@+id/compare" style="@style/Quick" android:maxLines="2" android:layout_width="84dp" android:layout_weight="0" android:layout_marginStart="0dp" android:layout_marginEnd="0dp" />
 
         <FrameLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginHorizontal="4dp" android:layout_weight="1">
 
@@ -39,6 +39,17 @@
         android:textColor="?attr/obAccent"
         android:textSize="16sp"
         android:visibility="gone" />
+
+    <LinearLayout android:id="@+id/other_eq" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginHorizontal="16dp" android:layout_marginTop="12dp" android:background="@drawable/card" android:orientation="vertical" android:padding="12dp" android:visibility="gone">
+
+        <TextView android:id="@+id/other_eq_text" android:layout_width="match_parent" android:layout_height="wrap_content" android:accessibilityLiveRegion="polite" android:textColor="?attr/obText" android:textSize="14sp" />
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:baselineAligned="false" android:orientation="horizontal">
+
+            <Button android:id="@+id/other_eq_open" style="@style/Quick" />
+            <Button android:id="@+id/other_eq_keep" style="@style/Quick" android:text="@string/keep_both" />
+        </LinearLayout>
+    </LinearLayout>
 
     <ScrollView android:id="@+id/scroll" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
 
@@ -104,7 +115,7 @@
                         <app.openbooster.EqView android:id="@+id/eq" android:layout_width="match_parent" android:layout_height="230dp" android:layout_marginTop="12dp" />
                     </LinearLayout>
 
-                    <LinearLayout android:id="@+id/eq_fine" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:baselineAligned="false" android:orientation="horizontal">
+                    <LinearLayout android:id="@+id/eq_fine" android:layoutDirection="ltr" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:baselineAligned="false" android:orientation="horizontal">
                         <Button android:id="@+id/band_previous" style="@style/Preset" android:text="◀" android:contentDescription="@string/band_previous" />
                         <Button android:id="@+id/band_down" style="@style/Preset" android:text="−" android:contentDescription="@string/band_down" />
                         <Button android:id="@+id/band" style="@style/Quick" android:layout_weight="2.6" android:accessibilityLiveRegion="polite" />
@@ -130,8 +141,10 @@
 
         <TextView android:id="@+id/player_text" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:ellipsize="end" android:maxLines="2" android:textColor="?attr/obText" android:textSize="15sp" />
 
-        <ImageButton android:id="@+id/previous" style="@style/PlayerButton" android:contentDescription="@string/previous" android:src="@drawable/ic_previous" />
-        <ImageButton android:id="@+id/play" style="@style/PlayerButton" android:background="@drawable/round" android:contentDescription="@string/play" android:src="@drawable/ic_play" />
-        <ImageButton android:id="@+id/next" style="@style/PlayerButton" android:contentDescription="@string/next" android:src="@drawable/ic_next" />
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:gravity="center_vertical" android:layoutDirection="ltr" android:orientation="horizontal">
+            <ImageButton android:id="@+id/previous" style="@style/PlayerButton" android:contentDescription="@string/previous" android:src="@drawable/ic_previous" />
+            <ImageButton android:id="@+id/play" style="@style/PlayerButton" android:background="@drawable/round" android:contentDescription="@string/play" android:src="@drawable/ic_play" />
+            <ImageButton android:id="@+id/next" style="@style/PlayerButton" android:contentDescription="@string/next" android:src="@drawable/ic_next" />
+        </LinearLayout>
     </LinearLayout>
 </LinearLayout>

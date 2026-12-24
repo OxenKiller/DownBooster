@@ -179,7 +179,7 @@ enum class Theme(val label: Int, private val dark: Background, private val light
             lookPrefs(c).edit().putString("theme", OWN.name).putString("ownBackground", background.name).putInt("ownAccent", accent).apply()
 
         /** Everything that decides the look, to notice when it changes. */
-        fun key(c: Context) = chosen(c).run { "${background(c)} ${accent(c)} ${exact(c)}" }
+        fun key(c: Context) = chosen(c).run { "${background(c)} ${accent(c)} ${exact(c)} ${Language.key(c)}" }
 
         fun apply(c: Context) {
             special(c, Part.Place.PAGE)?.let { return c.setTheme(it.style) }
@@ -191,7 +191,8 @@ enum class Theme(val label: Int, private val dark: Background, private val light
         private val Colors.style get() = if (dark) R.style.OwnDarkTheme else R.style.OwnLightTheme
 
         /** For windows above other apps, which have no screen of ours. */
-        fun wrap(base: Context, place: Part.Place): Context {
+        fun wrap(plain: Context, place: Part.Place): Context {
+            val base = Language.wrap(plain)
             val colors = special(base, place) ?: return ContextThemeWrapper(base, chosen(base).background(base).style).also {
                 Accent.style(base, chosen(base).accent(base))?.let { style -> it.theme.applyStyle(style, true) }
             }

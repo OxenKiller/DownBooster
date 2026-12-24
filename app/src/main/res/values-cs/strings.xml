@@ -1,0 +1,520 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="boost">Zesílení</string>
+    <string name="equalizer">Ekvalizér</string>
+    <string name="settings">Nastavení</string>
+    <string name="back">Zpět</string>
+    <string name="speaker">reproduktor</string>
+    <string name="wired">kabelová sluchátka</string>
+    <string name="bluetooth">Bluetooth</string>
+    <string name="on_for">Zapnuto: %1$s</string>
+    <string name="off_for">Vypnuto: %1$s</string>
+    <string name="off">Vypnuto</string>
+    <string name="hear_original">Poslechnout originál</string>
+    <string name="hear_boosted">Poslechnout zesílené</string>
+    <string name="db">%1$+.1f dB</string>
+    <string name="percent">%1$d%%</string>
+    <string name="hz">%1$s Hz</string>
+    <string name="khz">%1$s kHz</string>
+    <string name="media_volume">Hlasitost médií</string>
+    <string name="previous">Předchozí skladba</string>
+    <string name="play">Přehrát nebo pozastavit</string>
+    <string name="next">Další skladba</string>
+    <string name="less">Méně: %1$s</string>
+    <string name="more">Více: %1$s</string>
+    <string name="band_previous">Nižší pásmo</string>
+    <string name="band_next">Vyšší pásmo</string>
+    <string name="band_down">Ubrat pásmo</string>
+    <string name="band_up">Přidat pásmo</string>
+    <string name="presets">Předvolby</string>
+    <string name="save">Uložit</string>
+    <string name="name">Název</string>
+    <string name="save_hint">Uložení pod existujícím názvem nahradí původní.</string>
+    <string name="copy">Kopírovat křivku</string>
+    <string name="paste">Vložit křivku</string>
+    <string name="copied">Křivka zkopírována</string>
+    <string name="paste_failed">Ve schránce není křivka GraphicEQ.</string>
+    <string name="paste_hint">Tažením přes sloupce nakreslete křivku, nebo vložte křivku GraphicEQ, třeba korekci sluchátek z projektu AutoEq.</string>
+    <string name="bass">Zesílení basů</string>
+    <string name="surround">Virtualizér</string>
+    <string name="max_boost">Maximální zesílení</string>
+    <string name="timer">Časovač vypnutí</string>
+    <string name="minutes">%1$d min</string>
+    <string name="outputs_hint">Reproduktor, kabelová sluchátka a Bluetooth si pamatují vlastní nastavení zvuku.</string>
+    <string name="setting">%1$s: %2$s</string>
+    <string name="boost_off">Zesílení vypnuto</string>
+    <string name="boost_level">Zesílení %1$+.1f dB</string>
+    <string name="output_timer">%1$s, vypne se za %2$d min</string>
+    <string name="quieter">Tišeji</string>
+    <string name="louder">Hlasitěji</string>
+    <string name="turn_off">Vypnout</string>
+    <string name="channel">Ovládání zesílení</string>
+    <string name="widget_description">Měňte zesílení z domovské obrazovky</string>
+    <string-array name="eq_presets">
+        <item>Rovný</item>
+        <item>Basy</item>
+        <item>Hluboký</item>
+        <item>Výšky</item>
+        <item>Zpěv</item>
+        <item>Rock</item>
+        <item>Pop</item>
+        <item>Hip hop</item>
+        <item>R&amp;B</item>
+        <item>Jazz</item>
+        <item>Blues</item>
+        <item>Klasika</item>
+        <item>Klavír</item>
+        <item>Akustická</item>
+        <item>Folk</item>
+        <item>Country</item>
+        <item>Latina</item>
+        <item>Taneční</item>
+        <item>Elektronická</item>
+        <item>Heavy metal</item>
+        <item>Lounge</item>
+        <item>Malá místnost</item>
+        <item>Velká místnost</item>
+        <item>Sál</item>
+    </string-array>
+    <string name="headphone_hint">Virtualizér je nejzřetelnější ve sluchátkách. Reproduktory telefonů jsou na nejhlubší basy příliš malé.</string>
+    <string name="eq_missing">Tento telefon nemá ekvalizér, který by DownBooster mohl použít.</string>
+    <string name="effect_failed">Nefunguje: %1$s. Telefon tento efekt odmítl.</string>
+    <string name="effect_taken">Nefunguje: %1$s. Řízení převzala jiná zvuková aplikace. Zavřete ji a pak DownBooster vypněte a zapněte.</string>
+    <string name="engine">Metoda zesílení</string>
+    <string name="automatic">Automatická</string>
+    <string name="loudness_enhancer">Standardní (LoudnessEnhancer)</string>
+    <string name="dynamics_processing">Pokročilá (DynamicsProcessing)</string>
+    <string name="engine_hint">Pokud zesílení nebo ekvalizér nic nemění, zvolte pokročilou metodu. Android může druhou metodu umlčet, když hudební aplikace používá vlastní ekvalizér. Změna vrátí zesílení na 0 dB.</string>
+    <string name="engine_now">Používá se: %1$s.</string>
+    <string name="audible_title">Slyšíte zesílení?</string>
+    <string name="audible_message">Android někdy zesílení ignoruje, aniž by to aplikaci oznámil. Pokud zvuk není hlasitější, může DownBooster použít jinou metodu.</string>
+    <string name="audible_yes">Ano</string>
+    <string name="audible_no">Ne, změnit metodu</string>
+    <string name="check">Test</string>
+    <string name="check_hint">Měří, jak hlasitý reproduktor skutečně je, se zesílením i bez něj. Pozastaví hudbu a asi 15 sekund přehrává stálý tón v aktuální hlasitosti médií. Nechte telefon v klidu v tiché místnosti a nezakrývejte reproduktor ani mikrofon.</string>
+    <string name="check_start">Spustit test zvuku</string>
+    <string name="check_stop">Zastavit</string>
+    <string name="check_now">Aktuální úroveň</string>
+    <string name="check_original">Originál</string>
+    <string name="check_boosted">Zesílené</string>
+    <string name="check_idle">Zapněte zesílení a pak spusťte test.</string>
+    <string name="check_comparing">Porovnávání. Tón se bude asi 15 sekund střídat mezi originálem a zesíleným zvukem.</string>
+    <string name="check_result">Naměřeno: %1$s, nastaveno: %2$s.</string>
+    <string name="check_works">Zesílení funguje.</string>
+    <string name="check_partly">Hlasitější, ale méně, než je nastaveno. Reproduktor je možná na hranici nebo je v místnosti hluk. Zkuste nižší hlasitost médií.</string>
+    <string name="check_switch">Zesílení se k reproduktoru nedostane. V Nastavení změňte metodu zesílení na pokročilou a zkontrolujte znovu.</string>
+    <string name="check_nothing">Žádný jasný rozdíl. Reproduktor je možná na hranici. Snižte hlasitost médií a zkontrolujte znovu.</string>
+    <string name="check_silent">Mikrofon nic neslyší. Zkontrolujte, že je v rychlém nastavení telefonu zapnutý přístup k mikrofonu.</string>
+    <string name="check_failed">Mikrofon nebo reproduktor není dostupný. Možná ho používá jiná aplikace nebo hovor.</string>
+    <string name="check_no_permission">Test zvuku potřebuje mikrofon.</string>
+    <string name="check_needs_boost">Nejdřív zvyšte zesílení alespoň na +3 dB.</string>
+    <string name="check_needs_speaker">Funguje jen s reproduktorem telefonu.</string>
+    <string name="check_needs_volume">Nejdřív trochu zvyšte hlasitost médií.</string>
+    <string name="check_noisy">V místnosti je hlučněji než z telefonu, takže to nelze změřit. Zvyšte hlasitost médií nebo najděte tišší místo a zkontrolujte znovu.</string>
+    <string name="check_privacy">Měří se jen hlasitost. Žádný zvuk se nenahrává ani neukládá a aplikace nemá přístup k internetu. Úrovně jsou relativní, nejde o kalibrovaný hlukoměr.</string>
+    <string name="thanks">Dobře, děkuji!</string>
+    <string name="method_switched">Přepnuto na jinou metodu</string>
+    <string name="method_switched_message">Zesílení je zpět na 0 dB. Teď ho zvyšte na %1$s a poslechněte znovu.</string>
+    <string name="set_boost">Nastavit %1$s</string>
+    <string name="do_it_myself">Nastavím ručně</string>
+    <string name="sorry">Omlouváme se, tento telefon potřebuje opravu</string>
+    <string name="sorry_message">Žádná metoda nefungovala. Hlášení s modelem telefonu nám pomůže to opravit.</string>
+    <string name="not_now">Teď ne</string>
+    <string name="report">Nahlásit problém</string>
+    <string name="report_public">Otevření GitHubu toto hlášení zkopíruje, ale nic neodešle. Chcete-li problém nahlásit, vložte ho tam. Hlášení na GitHubu jsou veřejná a vyžadují účet GitHub. Nejdřív si ho přečtěte:</string>
+    <string name="report_copy_only">Nic se neodesílá. Hlášení můžete zkopírovat a sdílet po svém:</string>
+    <string name="copy_report">Kopírovat</string>
+    <string name="open_github">Otevřít GitHub</string>
+    <string name="report_copied">Hlášení zkopírováno</string>
+    <string name="open_for_more">Nad +12 dB se dostanete po otevření aplikace.</string>
+    <string name="floating">Plovoucí tlačítko</string>
+    <string name="floating_hint">Malé tlačítko nad ostatními aplikacemi, dokud je zesílení zapnuté. Klepnutím otevřete posuvníky, tažením ho přesunete, podržením a přejetím nahoru nebo dolů změníte zesílení. Puštěním na × ho skryjete, dokud znovu neotevřete DownBooster, puštěním na symbolu napájení ho vypnete.</string>
+    <string name="floating_permission">Povolte DownBooster zobrazování přes ostatní aplikace a pak se vraťte.</string>
+    <string name="limit_note">Většina hudby je už blízko maxima, takže zesílení nad +12 dB pomáhá hlavně tichému zvuku.</string>
+    <string name="loud_title">Překročit +12 dB?</string>
+    <string name="loud_warning">Takové zesílení může zkreslit zvuk a poškodit reproduktory i sluch. Zvyšujte pomalu.</string>
+    <string name="loud_accept">Povolit</string>
+    <string name="loud_decline">Zůstat na +12 dB</string>
+    <string name="mute">Ztlumit</string>
+    <string name="max">Max.</string>
+    <string name="eq_switch">Ekvalizér a basy</string>
+    <string name="manage">Moje uložené předvolby</string>
+    <string name="import_file">Importovat předvolby</string>
+    <string name="export_file">Exportovat předvolby</string>
+    <string name="use_preset">Použít</string>
+    <string name="replace_preset">Nahradit aktuální křivkou</string>
+    <string name="rename">Přejmenovat</string>
+    <string name="delete">Smazat</string>
+    <string name="no_saved">Zatím nemáte uložené předvolby.</string>
+    <string name="name_taken">Tento název už má jiná předvolba.</string>
+    <string name="wrong_bands">Tato předvolba byla vytvořena pro jiný ekvalizér.</string>
+    <string name="file_failed">Tento soubor se nepodařilo použít.</string>
+    <string name="exported">Předvolby exportovány</string>
+    <string name="imported">Importované předvolby: %1$d</string>
+    <string name="sub_bass">Hluboké basy</string>
+    <string name="help_for">Informace: %1$s</string>
+    <string name="bass_help">Zesiluje hluboké tóny, třeba bicí a baskytaru. Pokud zvuk praská, uberte.</string>
+    <string name="sub_bass_help">Zvedá jen ty nejhlubší tóny. Reproduktory telefonů je nepřehrají, použijte tedy dobrá sluchátka nebo velký reproduktor.</string>
+    <string name="surround_help">Rozšiřuje zvuk, jako by hudba byla kolem vás. Funguje ve sluchátkách i na reproduktorech, nejzřetelněji ve sluchátkách.</string>
+    <string name="no_surround">Virtualizér je vypnutý: telefon tento efekt nemá.</string>
+    <string name="no_bass">Basy jsou vypnuté: telefon tento efekt nemá.</string>
+    <string name="paused">Zesílení pozastaveno</string>
+    <string name="turn_on">Zapnout</string>
+    <string name="stop">Zastavit</string>
+    <string name="memory">Pamatovat si zesílení</string>
+    <string name="memory_hint">Vypnuto: vždy začíná na 0 dB. Zapnuto: začíná na posledním zesílení, ale nikdy nad +12 dB.</string>
+    <string name="bass_intensity">Síla basů</string>
+    <string name="vibration">Síla vibrací</string>
+    <string name="theme">Motiv</string>
+    <string name="theme_black_red">Černá a červená</string>
+    <string name="theme_light">Světlý</string>
+    <string name="theme_dark">Tmavý</string>
+    <string name="theme_system">Světlý nebo tmavý podle telefonu</string>
+    <string name="language">Jazyk</string>
+    <string name="system_language">Stejný jako telefon</string>
+    <string name="spectrum">Sloupce spektra</string>
+    <string name="spectrum_hint">Sloupce na stránce Zesílení, které sledují hudbu, měřené před zesílením.</string>
+    <string name="spectrum_explanation">Android vyžaduje oprávnění k mikrofonu, než může aplikace analyzovat přehrávaný zvuk. Sloupce čtou samotnou hudbu, ne mikrofon. Nic se nenahrává ani neukládá a aplikace nemá přístup k internetu.</string>
+    <string name="spectrum_no_permission">Sloupce spektra potřebují oprávnění k mikrofonu.</string>
+    <string name="spectrum_failed">Tento telefon sloupce spektra nedovoluje.</string>
+    <string name="go_on">Pokračovat</string>
+    <string name="faq">Otázky a odpovědi</string>
+    <string name="permissions">Oprávnění</string>
+    <string name="source">Zdrojový kód</string>
+    <string name="source_unpublished">Zdrojový kód zatím není zveřejněný na internetu.</string>
+    <string name="license">Licence: AGPL-3.0-or-later</string>
+    <string name="why_audio">Používá zesílení a ekvalizér a mění hlasitost médií.</string>
+    <string name="why_service">Udržuje zesílení zapnuté, když používáte jiné aplikace.</string>
+    <string name="why_notifications">Volitelné. Zobrazuje ovládání zesílení v oznámení.</string>
+    <string name="why_overlay">Volitelné. Jen pro plovoucí tlačítko.</string>
+    <string name="why_microphone">Volitelné. Jen pro test zvuku, sloupce spektra a měnič hlasu. Zvuk ukládá jen měnič hlasu, a to jen když stisknete Nahrát.</string>
+    <string name="why_unknown">Přidal Android, aplikace ho nepoužívá.</string>
+    <string name="no_internet">DownBooster nemá oprávnění k internetu, takže nemůže nikam nic odeslat.</string>
+    <string-array name="vibration_levels">
+        <item>Vypnuto</item>
+        <item>Slabé</item>
+        <item>Střední</item>
+        <item>Silné</item>
+    </string-array>
+    <string-array name="faq">
+        <item>Proč to není hlasitější?</item>
+        <item>Některé telefony ignorují efekt, který Android nabízí. V Nastavení změňte metodu zesílení na pokročilou a pak na stránce Test změřte rozdíl.</item>
+        <item>Proč je nad +12 dB malý rozdíl?</item>
+        <item>Většina hudby je už blízko maxima a nezbývá místo. Větší zesílení pomáhá hlavně tichým videím a nahrávkám.</item>
+        <item>Je to bezpečné?</item>
+        <item>Hlasitý zvuk může poškodit sluch a silné zesílení malé reproduktory. Zvyšujte pomalu a uberte, pokud praská.</item>
+        <item>Co dělají rychlá tlačítka?</item>
+        <item>Do 100 % nastavují hlasitost médií bez zesílení. Nad 100 % nastaví plnou hlasitost médií a přidají zesílení až do vašeho maxima.</item>
+        <item>Proč ekvalizér přestal fungovat?</item>
+        <item>Možná řízení převzala jiná zvuková aplikace nebo vaše hudební aplikace používá vlastní ekvalizér. Zavřete tu druhou nebo zvolte pokročilou metodu.</item>
+        <item>Zesiluje telefonní hovory?</item>
+        <item>Ne. Android aplikacím nedovoluje měnit zvuk hovorů.</item>
+        <item>Proč zesílení začíná na 0 dB?</item>
+        <item>Aby vás hlasité nastavení nikdy nepřekvapilo. V Nastavení můžete zapnout Pamatovat si zesílení.</item>
+    </string-array>
+    <string name="tips">Tipy pro tento telefon</string>
+    <string name="app_settings">Nastavení aplikace</string>
+    <string name="floating_unavailable">Tento telefon nedovoluje aplikacím zobrazovat plovoucí tlačítka.</string>
+    <string name="tip_samsung">Samsung: pokud zesílení zní špatně nebo nic nedělá, otevřete Nastavení &gt; Zvuky a vibrace &gt; Kvalita zvuku a efekty. Vypněte Dolby Atmos, a pokud je tam převod UHQ, nastavte jen zvýšení bitů. Vadit může i aplikace Sound Assistant.</string>
+    <string name="tip_xiaomi">Xiaomi, Redmi a POCO: pokud zesílení nebo ekvalizér nic nedělá, vyhledejte v Nastavení Dolby Atmos nebo zvukové efekty a vypněte je. Pokud se zesílení samo zastavuje, povolte automatické spouštění a nastavte spořič baterie této aplikace na bez omezení.</string>
+    <string name="tip_oppo">OnePlus, OPPO a realme: pokud zesílení nebo ekvalizér nic nedělá, vyhledejte v Nastavení Dolby Atmos nebo OReality a vypněte. Pokud se zesílení samo zastavuje, povolte aktivitu na pozadí v nastavení baterie této aplikace.</string>
+    <string name="tip_huawei">Huawei a Honor: pokud zesílení nebo ekvalizér nic nedělá, vyhledejte v Nastavení zvukové efekty, třeba Histen, a vypněte je. Pokud se zesílení samo zastavuje, nastavte ruční správu aplikace ve Spouštění aplikací a povolte běh na pozadí.</string>
+    <string name="tip_sony">Sony: pokud zesílení nebo ekvalizér nic nedělá, vypněte v nastavení zvuku Dolby Atmos, DSEE a podobné efekty.</string>
+    <string name="tip_dolby">Pokud zesílení nebo ekvalizér nic nedělá, vyhledejte v Nastavení Dolby Atmos, zvukové efekty nebo vylepšení zvuku a vypněte je.</string>
+    <string name="tip_other_apps">Vůbec žádná změna? Zvolte pokročilou metodu zesílení a zavřete jiné ekvalizéry a zesilovače. Pak na stránce Test ověřte, zda se zesílení dostane k reproduktoru.</string>
+    <string name="tip_battery">Zastavuje se samo? Mnoho telefonů zavírá aplikace kvůli úspoře baterie. Otevřete níže nastavení této aplikace a povolte neomezené využití baterie.</string>
+    <string name="tip_bluetooth">Funguje na reproduktoru, ale ne přes Bluetooth nebo USB adaptér? Některé telefony neumějí použít efekty na zvuk ve vysokém rozlišení. Zvolte jednodušší kodek Bluetooth, třeba SBC, nebo vypněte výstup ve vysokém rozlišení.</string>
+    <string name="panel">Panel zvuku</string>
+    <string name="floating_button">Plovoucí tlačítko</string>
+    <string name="slot_media">Média</string>
+    <string name="slot_apps">Hrající aplikace</string>
+    <string name="slot_ring">Vyzvánění</string>
+    <string name="slot_notification">Oznámení</string>
+    <string name="slot_alarm">Budík</string>
+    <string name="slot_call">Hovor</string>
+    <string name="apps_short">Aplikace</string>
+    <string name="open_short">Otevřít</string>
+    <string name="close">Zavřít</string>
+    <string name="pause_boost">Pozastavit nebo obnovit zesílení</string>
+    <string name="boost_app">Zesílení %1$s</string>
+    <string name="volume_of">Hlasitost: %1$s</string>
+    <string name="remove_app">Odebrat: %1$s</string>
+    <string name="needs_dnd">Android tuto hlasitost chrání. Přístup k režimu Nerušit můžete povolit v Nastavení, Panel a tlačítka hlasitosti.</string>
+    <string name="keys_label">Tlačítka hlasitosti DownBooster</string>
+    <string name="keys_description">Umožní tlačítkům hlasitosti otevírat posuvníky DownBooster a ovládat hudbu. Zpracovává jen tlačítka hlasitosti. Nemůže číst obrazovku a nikam nic neposílá.</string>
+    <string name="keys_explanation">Android dovoluje používat tlačítka hlasitosti jen službě pro usnadnění přístupu. DownBooster ji používá jen pro tato tlačítka: nemůže číst obrazovku a aplikace nemá přístup k internetu.\n\nNa další stránce zvolte Tlačítka hlasitosti DownBooster a zapněte je. Pokud Android řekne, že jde o omezené nastavení, otevřete informace o aplikaci DownBooster, klepněte nahoře na nabídku, zvolte Povolit omezená nastavení a zkuste to znovu.</string>
+    <string name="apps_title">Hlasitost a zesílení podle aplikace</string>
+    <string name="per_app">Vybírat aplikace k zesílení</string>
+    <string name="per_app_hint">Vypnuto: zesiluje se vše, co slyšíte. Zapnuto: každou aplikaci lze zesílit nebo ne, s vlastní hlasitostí. Funguje, dokud je zesílení zapnuté.</string>
+    <string name="reach_all">Každou aplikaci, která přehrává zvuk, lze ovládat zvlášť, kromě několika her a systémových zvuků.</string>
+    <string name="reach_front">Hudební přehrávače, které se ohlásí, se ovládají zvlášť. U ostatních aplikací platí vaše volba pro veškerý zvuk, dokud je aplikace otevřená.</string>
+    <string name="reach_players">Teď lze ovládat jen hudební přehrávače, které se ohlásí Androidu. Klepnutím níže dosáhnete na další aplikace.</string>
+    <string name="access">Dosáhnout na více aplikací</string>
+    <string name="access_hint">Přístup k údajům o využití ukazuje DownBooster, která aplikace je otevřená, aby vaše volba platila při jejím používání. K ničemu jinému neslouží.\n\nChcete-li ovládat každou aplikaci zvlášť, i na pozadí, připojte telefon jednou k počítači s laděním USB a spusťte:\n\n%1$s</string>
+    <string name="usage_access">Přístup k údajům o využití</string>
+    <string name="copy_command">Kopírovat příkaz</string>
+    <string name="command_copied">Příkaz zkopírován</string>
+    <string name="boost_others">Zesilovat všechny ostatní aplikace</string>
+    <string name="boost_others_hint">Pro aplikace bez vlastní volby.</string>
+    <string name="add_app">Přidat aplikaci</string>
+    <string name="app_playing">Právě hraje</string>
+    <string name="panel_title">Panel zvuku a tlačítka hlasitosti</string>
+    <string name="panel_hint">Panel se otevírá plovoucím tlačítkem, a pokud to zapnete, i tlačítky hlasitosti.</string>
+    <string name="preview">Zobrazit panel</string>
+    <string name="volume_keys">Tlačítka hlasitosti</string>
+    <string name="key_panel">Otevírat tento panel tlačítky hlasitosti</string>
+    <string name="key_panel_hint">Hovory, zamykací obrazovka a fotoaparát si nechávají tlačítka hlasitosti Androidu.</string>
+    <string name="key_shortcuts">Zkratky tlačítek hlasitosti</string>
+    <string name="key_shortcuts_hint">Podržte zvýšení hlasitosti pro další skladbu, snížení pro předchozí, nebo stiskněte obě pro přehrání či pozastavení.</string>
+    <string name="sliders">Posuvníky</string>
+    <string name="sliders_hint">Přidávejte, odebírejte a řaďte, co panel zobrazuje. Ikonu nebo tlačítko můžete také podržet přímo v panelu a přetáhnout.</string>
+    <string name="dual">Dvojitý posuvník</string>
+    <string name="dual_hint" formatted="false">Zobrazuje vlastní hlasitost aplikace vedle hlasitosti médií, když je pod 100 % a aplikace nemá vlastní posuvník.</string>
+    <string name="dnd_access">Povolit přístup k režimu Nerušit</string>
+    <string name="dnd_hint">Potřebné jen ke stažení hlasitosti vyzvánění nebo oznámení do ticha.</string>
+    <string name="looks">Vzhled panelu</string>
+    <string name="look_color">Barva</string>
+    <string name="look_light">Světlo</string>
+    <string name="look_texture">Textura</string>
+    <string name="look_size">Velikost</string>
+    <string name="look_side">Strana</string>
+    <string name="move_up">Posunout nahoru: %1$s</string>
+    <string name="move_down">Posunout dolů: %1$s</string>
+    <string name="add_slot">Přidat: %1$s</string>
+    <string name="no_setting">Tento telefon takovou stránku nastavení nemá.</string>
+    <string name="boost_step">Krok tlačítek zesílení</string>
+    <string name="volume_step">Krok tlačítek hlasitosti</string>
+    <string name="step_hint">O kolik změní jedno stisknutí + nebo −. Krok hlasitosti platí i pro tlačítka hlasitosti, když otevírají panel.</string>
+    <string name="manner">Ztlumit média v tichém režimu</string>
+    <string name="manner_hint">Ztlumí média na reproduktoru, když je telefon v tichém režimu nebo na vibracích. Funguje, dokud je zapnuté zesílení nebo panel tlačítek hlasitosti.</string>
+    <string name="type_gain">Zisk v dB</string>
+    <string name="eq_bands">Počet pásem</string>
+    <string name="eq_bands_phone">Pásma telefonu (%1$d)</string>
+    <string name="eq_bands_hint">Více pásem znamená jemnější ovládání. Pokročilá metoda přehrává všechna; ostatní je přizpůsobí pásmům telefonu. Na některých telefonech se nejnižší pásma částečně překrývají.</string>
+    <string name="why_dnd">Volitelné. Jen ke stažení hlasitosti vyzvánění nebo oznámení do ticha.</string>
+    <string name="why_usage">Volitelné. Jen aby bylo vidět, která aplikace je otevřená, když vybíráte aplikace k zesílení.</string>
+    <string name="why_dump">Volitelné a udělit ho může jen počítač. Najde zvuk každé aplikace, aby šly zesilovat zvlášť.</string>
+    <string-array name="panel_colors">
+        <item>Barva motivu</item>
+        <item>Červená</item>
+        <item>Oranžová</item>
+        <item>Žlutá</item>
+        <item>Zelená</item>
+        <item>Modrá</item>
+        <item>Fialová</item>
+        <item>Bílá</item>
+    </string-array>
+    <string-array name="panel_lights">
+        <item>Vypnuto</item>
+        <item>Záře</item>
+        <item>Pulzující záře</item>
+    </string-array>
+    <string-array name="panel_textures">
+        <item>Hladká</item>
+        <item>Čáry</item>
+        <item>Tkanina</item>
+        <item>Tečky</item>
+    </string-array>
+    <string-array name="panel_sizes">
+        <item>Malá</item>
+        <item>Střední</item>
+        <item>Velká</item>
+    </string-array>
+    <string-array name="panel_sides">
+        <item>Nejbližší</item>
+        <item>Vlevo</item>
+        <item>Vpravo</item>
+    </string-array>
+    <string name="vibe_title">Vzory vibrací</string>
+    <string name="vibe_hint">Kreslete na časovou osu: zleva doprava jsou 2 sekundy, výš znamená silněji. Nebo vzor sestavte tlačítky po desetině sekundy.</string>
+    <string name="vibe_no_strength">Kreslete na časovou osu: zleva doprava jsou 2 sekundy. Tento telefon vibruje jen jednou silou, takže slabě, středně a silně je stejné.</string>
+    <string name="vibe_missing">Tento telefon nemá vibrační motor, takže vzory lze kreslit, ale ne cítit.</string>
+    <string name="vibe_timeline">Časová osa vibrací</string>
+    <string name="vibe_none">Pauza</string>
+    <string name="vibe_low">Slabě</string>
+    <string name="vibe_mid">Středně</string>
+    <string name="vibe_high">Silně</string>
+    <string name="vibe_try">Vyzkoušet</string>
+    <string name="vibe_clear">Vymazat</string>
+    <string name="vibe_edit">Upravit</string>
+    <string name="vibe_full">Vzor je plný. Může trvat 2 sekundy.</string>
+    <string name="vibe_empty">Nejdřív něco nakreslete.</string>
+    <string name="vibe_nothing">Zatím nemáte uložené vzory.</string>
+    <string name="when_on">Když se zesílení zapne</string>
+    <string name="when_off">Když se zesílení vypne</string>
+    <string name="when_limit">Když zesílení dosáhne limitu</string>
+    <string name="vibe_scope">Platí jen pro DownBooster. Vyzvánění ani jiné aplikace nemění.</string>
+    <string name="voice_title">Měnič hlasu</string>
+    <string name="voice_hint">Nahrajte svůj hlas, vyberte efekt a pak ho přehrajte, uložte nebo sdílejte. Funguje s nahrávkami pořízenými zde, ne v hovorech ani jiných aplikacích: Android nedovolí aplikaci měnit jejich mikrofon.</string>
+    <string name="voice_record">Nahrát</string>
+    <string name="voice_stop">Zastavit nahrávání</string>
+    <string name="voice_effect">Efekt</string>
+    <string name="voice_none">Žádný</string>
+    <string name="voice_robot">Robot</string>
+    <string name="voice_deep">Hluboký</string>
+    <string name="voice_high">Vysoký</string>
+    <string name="voice_echo">Ozvěna</string>
+    <string name="voice_lofi">Lo-fi</string>
+    <string name="voice_name">%1$s (%2$d:%3$02d)</string>
+    <string name="voice_play">Přehrát</string>
+    <string name="voice_share">Sdílet</string>
+    <string name="voice_saved">Nahrávka uložena</string>
+    <string name="voice_failed">Nahrávání selhalo. Mikrofon možná používá jiná aplikace nebo hovor.</string>
+    <string name="voice_no_microphone">Měnič hlasu potřebuje mikrofon.</string>
+    <string name="voice_delete_all">Smazat všechny nahrávky</string>
+    <string name="voice_delete_sure">Tuto akci nelze vrátit.</string>
+    <string name="voice_privacy">Nahrávky zůstávají v této aplikaci, každá až 3 minuty, dokud je nesmažete nebo aplikaci neodeberete. Mikrofon je zapnutý jen při nahrávání.</string>
+    <string name="why_vibrate">Přehrává vzory vibrací, které vytvoříte.</string>
+    <string name="customize">Přizpůsobit tuto stránku</string>
+    <string name="customize_hint">Malá kopie ukazuje, jak to bude vypadat. Vypínač zůstává vždy nahoře.</string>
+    <string name="customize_reset">Zpět na původní rozložení</string>
+    <string name="section_knob">Ovladač zesílení</string>
+    <string name="section_quick">Rychlá tlačítka hlasitosti</string>
+    <string name="section_player">Lišta přehrávače dole</string>
+    <string name="section_bass">Basy a virtualizér</string>
+    <string name="section_presets">Předvolby ekvalizéru</string>
+    <string name="panel_buttons">Tlačítka panelu</string>
+    <string name="together_title">Přehrávat více aplikací najednou</string>
+    <string name="together_hint">Obvykle se jedna aplikace pozastaví, když začne hrát druhá. Zde vybrané aplikace už ostatní nepřerušují, takže obě hrají dál.</string>
+    <string name="together_all">Vybrat všechny aplikace</string>
+    <string name="together_all_sure">Vybere všechny aplikace: %1$d. Některé mohou odmítnout hrát. Můžete to vrátit.</string>
+    <string name="together_apply">Použít změny</string>
+    <string name="together_off">Vypnout a vše obnovit</string>
+    <string name="together_needs">Běžná aplikace to nesmí měnit. Je potřeba jednou připojit počítač přes USB, nebo použít bezplatnou aplikaci Shizuku. Tlačítko Použít změny zobrazí příkaz.</string>
+    <string name="together_shizuku">Shizuku běží, takže Použít změny funguje přímo.</string>
+    <string name="together_warning">Některé aplikace takto odmítají hrát nebo ztratí tlačítka médií. V takovém případě aplikaci odeberte a použijte změny znovu. Před odebráním DownBooster tuto funkci vypněte, protože nastavení v Androidu zůstává.</string>
+    <string name="together_active">hraje souběžně</string>
+    <string name="together_waiting">zatím nepoužito</string>
+    <string name="together_undo_waiting">bude obnoveno</string>
+    <string name="together_done">Hotovo</string>
+    <string name="together_failed">Nefungovalo to pro každou aplikaci. Zkontrolujte seznam a zkuste to znovu.</string>
+    <string name="together_computer">Připojte telefon k počítači s laděním USB a spusťte to tam. Pak se vraťte a klepněte na Hotovo, aby to šlo později vrátit.</string>
+    <string name="together_did_it">Hotovo</string>
+    <string name="use_shizuku">Použít Shizuku</string>
+    <string name="why_shizuku">Volitelné. Jen pokud používáte aplikaci Shizuku: DownBooster ji může požádat o změny, které zvolíte.</string>
+    <string name="effect_blocked">Možná nefunguje: %1$s. Android stále drží efekty z doby před zastavením této aplikace. Restartujte telefon nebo zesilujte jednotlivé aplikace.</string>
+    <string name="panel_buttons_hint">Přidejte je, odeberte nebo přesuňte. Bez tlačítka Zavřít panel zavřete klepnutím kamkoli mimo něj.</string>
+    <string name="loud_ask">Ptát se před překročením +12 dB</string>
+    <string name="group_boost">Zesílení</string>
+    <string name="group_boost_about">Maximum, basy, metoda</string>
+    <string name="group_volume">Hlasitost</string>
+    <string name="group_volume_about">Tichý režim, velikost kroků</string>
+    <string name="group_tools">Aplikace a nástroje</string>
+    <string name="group_tools_about">Více aplikací najednou, hlasitost podle aplikace, měnič hlasu</string>
+    <string name="group_panel">Plovoucí ovládání</string>
+    <string name="group_panel_about">Plovoucí tlačítko, panel zvuku, tlačítka hlasitosti</string>
+    <string name="group_look">Vzhled</string>
+    <string name="group_look_about">Jazyk, motiv, rozložení stránky, vibrace</string>
+    <string name="group_help">Nápověda a informace</string>
+    <string name="group_help_about">Nahlásit problém, tipy, otázky, licence</string>
+    <string name="group_eq_more">Další možnosti ekvalizéru</string>
+    <string name="group_eq_more_about">Počet pásem, uložené předvolby, import, kopírování</string>
+    <string name="group_sliders_about">Vybrat a seřadit</string>
+    <string name="group_looks_about">Barva, světlo, textura, velikost, strana</string>
+    <string name="group_keys_about">Otevření panelu, přeskakování skladeb</string>
+    <string name="expanded">Rozbaleno</string>
+    <string name="collapsed">Sbaleno</string>
+    <string name="add_app_plus">+ Přidat aplikaci</string>
+    <string name="access_ways">Jak dosáhnout na více aplikací</string>
+    <string name="customize_boost">Uspořádat karty a stránku Zesílení</string>
+    <string name="key_app">Tlačítka hlasitosti ovládají otevřenou aplikaci</string>
+    <string name="key_app_hint" formatted="false">Dokud je aplikace, kterou ovládáte, otevřená a hraje, tlačítka mění její vlastní hlasitost a hlasitost médií nechávají být. Na 100 % zvyšují hlasitost médií. Zesílení i „Vybírat aplikace k zesílení“ musí být zapnuté; nejlépe to funguje s přístupem k údajům o využití.</string>
+    <string name="tabs">Karty</string>
+    <string name="tabs_about">Pořadí: Zesílení, Ekvalizér a Test</string>
+    <string name="tabs_hint">První se otevře po spuštění aplikace. Zesílení a Nastavení zůstávají vždy.</string>
+    <string name="parts">Stránka Zesílení</string>
+    <string name="parts_about">Otočný ovladač nebo lišta, lišta přehrávače, spektrum a pořadí</string>
+    <string name="group_timer">Časovač vypnutí a pamatování zesílení</string>
+    <string name="group_timer_about">Časovač: %1$s · Pamatovat: %2$s</string>
+    <string name="yes_on">Zapnuto</string>
+    <string name="no_sub_bass">Hluboké basy jsou vypnuté: telefon nemá potřebný efekt.</string>
+    <string name="volume">Hlasitost</string>
+    <string name="theme_amoled">Černá AMOLED</string>
+    <string name="theme_phone">Barvy tapety</string>
+    <string name="theme_midnight">Půlnoc</string>
+    <string name="theme_forest">Les</string>
+    <string name="theme_plum">Švestka</string>
+    <string name="theme_sunset">Západ slunce</string>
+    <string name="theme_cream">Krémová</string>
+    <string name="theme_own">Můj motiv</string>
+    <string name="theme_own_about">Pozadí a hlavní barva</string>
+    <string name="background">Pozadí</string>
+    <string name="back_amoled">Černá AMOLED</string>
+    <string name="back_black">Černé se šedými kartami</string>
+    <string name="back_dark">Tmavě šedé</string>
+    <string name="back_midnight">Půlnoční modrá</string>
+    <string name="back_forest">Lesní zelená</string>
+    <string name="back_plum">Švestka</string>
+    <string name="back_coffee">Káva</string>
+    <string name="back_light">Světlý</string>
+    <string name="back_cream">Krémová</string>
+    <string name="back_phone_dark">Barvy tapety, tmavé</string>
+    <string name="back_phone_light">Barvy tapety, světlé</string>
+    <string name="accent">Hlavní barva</string>
+    <string name="accent_shade">Odstín</string>
+    <string name="accent_hint">Pokud by barva byla na pozadí špatně čitelná, použije se nejbližší čitelný odstín.</string>
+    <string-array name="eq_dial_styles">
+        <item>Otočné ovladače</item>
+        <item>Lišty</item>
+    </string-array>
+    <string name="save_preset">Uložit jako předvolbu</string>
+    <string name="preset_custom">Vlastní</string>
+    <string name="eq_part_bands">Posuvníky pásem</string>
+    <string name="eq_part_fine">Jemně doladit jedno pásmo</string>
+    <string name="eq_size">Výška posuvníků pásem</string>
+    <string name="customize_eq">Uspořádat stránku Ekvalizér</string>
+    <string name="customize_eq_hint">Malá kopie ukazuje, jak to bude vypadat. Předvolby a vypínač zůstávají vždy nahoře.</string>
+    <string name="customize_eq_parts">Části stránky</string>
+    <string name="customize_eq_parts_about">Přesuňte je, skryjte nebo vraťte</string>
+    <string name="part_card">Karty</string>
+    <string name="part_bar">Tlačítka a prázdné lišty</string>
+    <string name="part_line">Okraje karet</string>
+    <string name="part_text">Text</string>
+    <string name="part_dim">Malý text</string>
+    <string name="part_on_accent">Text na hlavní barvě</string>
+    <string name="part_panel_back">Pozadí panelu</string>
+    <string name="part_panel_bar">Tlačítka a prázdné lišty panelu</string>
+    <string name="part_panel_accent">Lišty a světlo panelu</string>
+    <string name="part_panel_text">Text panelu</string>
+    <string name="part_float_back">Pozadí plovoucího tlačítka</string>
+    <string name="part_float_edge">Okraj plovoucího tlačítka</string>
+    <string name="part_float_text">Text plovoucího tlačítka</string>
+    <string name="part_widget_back">Pozadí widgetu</string>
+    <string name="part_widget_text">Text widgetu</string>
+    <string name="part_widget_level">Úroveň zesílení ve widgetu</string>
+    <string name="exact_colors">Barvy panelu a tlačítka (hex)</string>
+    <string name="exact_panel_about">Libovolná barva panelu a plovoucího tlačítka</string>
+    <string name="exact_page">Změnou se barva stane součástí Mého motivu. Barvy ponechané na automatické volbě se přizpůsobí ostatním.</string>
+    <string name="exact_pieces">Barvy ovladačů a lišt (hex)</string>
+    <string name="exact_windows">Barvy tlačítka a widgetu (hex)</string>
+    <string name="exact_reset">Vrátit všechny barvy na automatické</string>
+    <string name="color_auto">Automatická</string>
+    <string name="color_hint">#RRGGBB</string>
+    <string name="color_hue">Tón</string>
+    <string name="color_strength">Sytost</string>
+    <string name="color_light">Jas</string>
+    <string name="color_format">Zadejte šest znaků 0 až 9 a A až F, například FF3B3B.</string>
+    <string name="color_unseen">Nelze použít: něco by přestalo být vidět.</string>
+    <string name="color_hard">S touto barvou může být něco hůř čitelné.</string>
+    <string name="color_fine">Dobře čitelné.</string>
+    <string name="floating_removed">Plovoucí tlačítko vypnuto. Znovu ho zapnete v Nastavení.</string>
+    <string-array name="boost_shapes">
+        <item>Kulatý ovladač</item>
+        <item>Velká lišta</item>
+    </string-array>
+    <string name="tap_to_play">Klepnutím přehrajete hudbu</string>
+    <string name="playing">Právě hraje</string>
+    <string name="theme_ready">Hotový motiv</string>
+    <string name="exact_page_title">Barvy stránky (hex)</string>
+    <string name="exact_page_about">Pozadí, karty, tlačítka a text</string>
+    <string name="exact_pieces_about">Zesílení, basy, ekvalizér a spektrum</string>
+    <string name="exact_windows_about">Panel zvuku, plovoucí tlačítko a widget</string>
+    <string name="floating_hide">Prozatím skrýt</string>
+    <string name="floating_off">Vypnout</string>
+    <string name="floating_hidden">Plovoucí tlačítko je skryté. Vrátí se, až otevřete DownBooster.</string>
+    <string name="other_eq">Pro aplikaci %1$s je zapnutý ještě jiný ekvalizér. Přičítá se k tomu, co zvolíte zde, takže nastavení může znít špatně nebo zdánlivě nic nedělat. Vypněte ho v nastavení aplikace %1$s, obvykle pod položkou Ekvalizér, a přehrajte znovu.</string>
+    <string name="open_app">Otevřít %1$s</string>
+    <string name="keep_both">Nechat obojí</string>
+    <string name="manage_vibes">Moje uložené vzory</string>
+    <string name="phone_language">Použít jazyk telefonu</string>
+</resources>

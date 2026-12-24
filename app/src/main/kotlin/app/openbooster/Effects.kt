@@ -53,6 +53,9 @@ class Effects(private val session: Int = 0, private val onProblem: () -> Unit) {
     private var bassDb = 12
     private var hz = emptyList<Float>()
 
+    /** Whether we use Android's separate equalizer or bass boost, and not only DynamicsProcessing. */
+    val separateTone get() = active[Kind.EQUALIZER] is Equalizer || active[Kind.BASS] is BassBoost
+
     /** What isn't working. Anything the phone reports as failed must end up here. */
     val problems = sortedMapOf<Kind, Problem>()
 

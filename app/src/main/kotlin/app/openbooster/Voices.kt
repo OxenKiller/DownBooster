@@ -42,7 +42,7 @@ class Voices(private val context: Context) {
         val id = nextId()
         recording = id
         thread(name = "voice recorder") {
-            val file = File(folder, "%d.wav".format(System.currentTimeMillis()))
+            val file = File(folder, "${System.currentTimeMillis()}.wav")
             var recorder: AudioRecord? = null
             val ok = try {
                 val format = AudioFormat.CHANNEL_IN_MONO to AudioFormat.ENCODING_PCM_16BIT

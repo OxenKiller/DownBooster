@@ -1,0 +1,520 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="boost">Förstärkning</string>
+    <string name="equalizer">Equalizer</string>
+    <string name="settings">Inställningar</string>
+    <string name="back">Tillbaka</string>
+    <string name="speaker">högtalare</string>
+    <string name="wired">trådbundna hörlurar</string>
+    <string name="bluetooth">Bluetooth</string>
+    <string name="on_for">På för %1$s</string>
+    <string name="off_for">Av för %1$s</string>
+    <string name="off">Av</string>
+    <string name="hear_original">Hör original</string>
+    <string name="hear_boosted">Hör förstärkt</string>
+    <string name="db">%1$+.1f dB</string>
+    <string name="percent">%1$d%%</string>
+    <string name="hz">%1$s Hz</string>
+    <string name="khz">%1$s kHz</string>
+    <string name="media_volume">Medievolym</string>
+    <string name="previous">Föregående låt</string>
+    <string name="play">Spela eller pausa</string>
+    <string name="next">Nästa låt</string>
+    <string name="less">Mindre %1$s</string>
+    <string name="more">Mer %1$s</string>
+    <string name="band_previous">Lägre band</string>
+    <string name="band_next">Högre band</string>
+    <string name="band_down">Sänk bandet</string>
+    <string name="band_up">Höj bandet</string>
+    <string name="presets">Förinställningar</string>
+    <string name="save">Spara</string>
+    <string name="name">Namn</string>
+    <string name="save_hint">Om du sparar med ett befintligt namn ersätts det gamla.</string>
+    <string name="copy">Kopiera kurva</string>
+    <string name="paste">Klistra in kurva</string>
+    <string name="copied">Kurvan har kopierats</string>
+    <string name="paste_failed">Urklipp innehåller ingen GraphicEQ-kurva.</string>
+    <string name="paste_hint">Dra över staplarna för att rita en kurva, eller klistra in en GraphicEQ-kurva, till exempel hörlurskorrigeringar från AutoEq-projektet.</string>
+    <string name="bass">Basförstärkning</string>
+    <string name="surround">Virtualizer</string>
+    <string name="max_boost">Högsta förstärkning</string>
+    <string name="timer">Insomningstimer</string>
+    <string name="minutes">%1$d min</string>
+    <string name="outputs_hint">Högtalaren, trådbundna hörlurar och Bluetooth kommer ihåg var sina ljudinställningar.</string>
+    <string name="setting">%1$s: %2$s</string>
+    <string name="boost_off">Förstärkning av</string>
+    <string name="boost_level">Förstärkning %1$+.1f dB</string>
+    <string name="output_timer">%1$s, av om %2$d min</string>
+    <string name="quieter">Tystare</string>
+    <string name="louder">Högre</string>
+    <string name="turn_off">Stäng av</string>
+    <string name="channel">Förstärkningskontroller</string>
+    <string name="widget_description">Ändra förstärkningen från startskärmen</string>
+    <string-array name="eq_presets">
+        <item>Rak</item>
+        <item>Bas</item>
+        <item>Djup</item>
+        <item>Diskant</item>
+        <item>Sång</item>
+        <item>Rock</item>
+        <item>Pop</item>
+        <item>Hiphop</item>
+        <item>R&amp;B</item>
+        <item>Jazz</item>
+        <item>Blues</item>
+        <item>Klassiskt</item>
+        <item>Piano</item>
+        <item>Akustiskt</item>
+        <item>Folk</item>
+        <item>Country</item>
+        <item>Latin</item>
+        <item>Dans</item>
+        <item>Elektroniskt</item>
+        <item>Heavy metal</item>
+        <item>Lounge</item>
+        <item>Litet rum</item>
+        <item>Stort rum</item>
+        <item>Sal</item>
+    </string-array>
+    <string name="headphone_hint">Virtualizern hörs tydligast i hörlurar. Telefonhögtalare är för små för att spela subbas.</string>
+    <string name="eq_missing">Den här telefonen har ingen equalizer som DownBooster kan använda.</string>
+    <string name="effect_failed">%1$s fungerar inte: telefonen nekade.</string>
+    <string name="effect_taken">%1$s fungerar inte: en annan ljudapp har tagit kontrollen. Stäng den och stäng sedan av och slå på DownBooster.</string>
+    <string name="engine">Förstärkningsmetod</string>
+    <string name="automatic">Automatisk</string>
+    <string name="loudness_enhancer">Standard (LoudnessEnhancer)</string>
+    <string name="dynamics_processing">Avancerad (DynamicsProcessing)</string>
+    <string name="engine_hint">Om förstärkningen eller equalizern inte gör någon skillnad väljer du Avancerad. Android kan tysta den andra metoden när en musikapp använder sin egen equalizer. Om du ändrar detta går förstärkningen tillbaka till 0 dB.</string>
+    <string name="engine_now">Används: %1$s.</string>
+    <string name="audible_title">Hör du förstärkningen?</string>
+    <string name="audible_message">Ibland ignorerar Android förstärkningen utan att meddela appen. Om det inte låter högre kan DownBooster använda en annan metod.</string>
+    <string name="audible_yes">Ja</string>
+    <string name="audible_no">Nej, byt metod</string>
+    <string name="check">Test</string>
+    <string name="check_hint">Mäter hur högt högtalaren verkligen låter, med och utan förstärkning. Musiken pausas och ett jämnt brummande spelas i cirka 15 sekunder på nuvarande medievolym. Håll telefonen stilla i ett tyst rum och täck inte högtalaren eller mikrofonen.</string>
+    <string name="check_start">Starta ljudtestet</string>
+    <string name="check_stop">Stoppa</string>
+    <string name="check_now">Nivå just nu</string>
+    <string name="check_original">Original</string>
+    <string name="check_boosted">Förstärkt</string>
+    <string name="check_idle">Slå på förstärkningen och starta sedan testet.</string>
+    <string name="check_comparing">Jämför. Brummandet växlar mellan original och förstärkt i cirka 15 sekunder.</string>
+    <string name="check_result">Uppmätt: %1$s, inställt: %2$s.</string>
+    <string name="check_works">Förstärkningen fungerar.</string>
+    <string name="check_partly">Högre, men mindre än inställt. Högtalaren kan vara vid sin gräns eller så är rummet bullrigt. Prova lägre medievolym.</string>
+    <string name="check_switch">Förstärkningen når inte högtalaren. Ändra förstärkningsmetoden till Avancerad i Inställningar och kontrollera igen.</string>
+    <string name="check_nothing">Ingen tydlig skillnad. Högtalaren kan vara vid sin gräns. Sänk medievolymen och kontrollera igen.</string>
+    <string name="check_silent">Mikrofonen hör ingenting. Kontrollera att mikrofonåtkomst är på i telefonens snabbinställningar.</string>
+    <string name="check_failed">Mikrofonen eller högtalaren är inte tillgänglig. En annan app eller ett samtal kan använda den.</string>
+    <string name="check_no_permission">Ljudtestet behöver mikrofonen.</string>
+    <string name="check_needs_boost">Höj först förstärkningen till minst +3 dB.</string>
+    <string name="check_needs_speaker">Det här fungerar bara med telefonens högtalare.</string>
+    <string name="check_needs_volume">Höj först medievolymen lite.</string>
+    <string name="check_noisy">Rummet är högre än telefonen, så det går inte att mäta. Höj medievolymen eller hitta en tystare plats och kontrollera igen.</string>
+    <string name="check_privacy">Bara ljudstyrkan mäts. Inget ljud spelas in eller sparas, och appen har ingen internetåtkomst. Nivåerna är relativa, inte en kalibrerad ljudmätare.</string>
+    <string name="thanks">Okej, tack!</string>
+    <string name="method_switched">Bytte till en annan metod</string>
+    <string name="method_switched_message">Förstärkningen är tillbaka på 0 dB. Höj den nu till %1$s och lyssna igen.</string>
+    <string name="set_boost">Ställ in %1$s</string>
+    <string name="do_it_myself">Jag gör det själv</string>
+    <string name="sorry">Tyvärr, den här telefonen behöver en rättning</string>
+    <string name="sorry_message">Ingen av metoderna fungerade. En rapport med telefonmodellen hjälper oss att rätta det.</string>
+    <string name="not_now">Inte nu</string>
+    <string name="report">Rapportera ett problem</string>
+    <string name="report_public">När du öppnar GitHub kopieras rapporten, men inget skickas. Vill du rapportera klistrar du in den där. Rapporter på GitHub är offentliga och kräver ett GitHub-konto. Läs den först:</string>
+    <string name="report_copy_only">Inget skickas. Du kan kopiera rapporten och dela den själv:</string>
+    <string name="copy_report">Kopiera</string>
+    <string name="open_github">Öppna GitHub</string>
+    <string name="report_copied">Rapporten har kopierats</string>
+    <string name="open_for_more">Öppna appen för att gå över +12 dB.</string>
+    <string name="floating">Flytande knapp</string>
+    <string name="floating_hint">En liten knapp ovanpå andra appar när förstärkningen är på. Tryck för reglage, dra för att flytta, eller håll in och dra uppåt eller nedåt för att ändra förstärkningen. Släpp den på × för att dölja den tills du öppnar DownBooster igen, eller på strömsymbolen för att stänga av den.</string>
+    <string name="floating_permission">Tillåt att DownBooster visas över andra appar och kom sedan tillbaka.</string>
+    <string name="limit_note">Den mesta musiken ligger redan nära max, så över +12 dB hjälper främst tyst ljud.</string>
+    <string name="loud_title">Gå över +12 dB?</string>
+    <string name="loud_warning">Så mycket förstärkning kan förvränga ljudet och skada högtalare och hörsel. Höj långsamt.</string>
+    <string name="loud_accept">Tillåt</string>
+    <string name="loud_decline">Stanna på +12 dB</string>
+    <string name="mute">Ljud av</string>
+    <string name="max">Max</string>
+    <string name="eq_switch">Equalizer och bas</string>
+    <string name="manage">Mina sparade förinställningar</string>
+    <string name="import_file">Importera förinställningar</string>
+    <string name="export_file">Exportera förinställningar</string>
+    <string name="use_preset">Använd</string>
+    <string name="replace_preset">Ersätt med nuvarande kurva</string>
+    <string name="rename">Byt namn</string>
+    <string name="delete">Ta bort</string>
+    <string name="no_saved">Du har inga sparade förinställningar än.</string>
+    <string name="name_taken">En annan förinställning har redan det namnet.</string>
+    <string name="wrong_bands">Förinställningen gjordes för en annan equalizer.</string>
+    <string name="file_failed">Filen kunde inte användas.</string>
+    <string name="exported">Förinställningar exporterade</string>
+    <string name="imported">Importerade förinställningar: %1$d</string>
+    <string name="sub_bass">Subbas</string>
+    <string name="help_for">Om %1$s</string>
+    <string name="bass_help">Gör låga toner starkare, till exempel trummor och elbas. Sänk om ljudet sprakar.</string>
+    <string name="sub_bass_help">Höjer bara de allra djupaste tonerna. Telefonhögtalare kan inte spela dem, så använd bra hörlurar eller en stor högtalare.</string>
+    <string name="surround_help">Gör ljudet bredare, som om musiken fanns runt dig. Fungerar i hörlurar och högtalare, tydligast i hörlurar.</string>
+    <string name="no_surround">Virtualizern är av: telefonen har inte den effekten.</string>
+    <string name="no_bass">Basen är av: telefonen har inte den effekten.</string>
+    <string name="paused">Förstärkningen är pausad</string>
+    <string name="turn_on">Slå på</string>
+    <string name="stop">Stoppa</string>
+    <string name="memory">Kom ihåg min förstärkning</string>
+    <string name="memory_hint">Av: varje start är på 0 dB. På: börjar på din senaste förstärkning, men aldrig över +12 dB.</string>
+    <string name="bass_intensity">Basens styrka</string>
+    <string name="vibration">Vibrationsstyrka</string>
+    <string name="theme">Tema</string>
+    <string name="theme_black_red">Svart och rött</string>
+    <string name="theme_light">Ljust</string>
+    <string name="theme_dark">Mörkt</string>
+    <string name="theme_system">Ljust eller mörkt, som telefonen</string>
+    <string name="language">Språk</string>
+    <string name="system_language">Samma som telefonen</string>
+    <string name="spectrum">Spektrumstaplar</string>
+    <string name="spectrum_hint">Staplar på sidan Förstärkning som följer musiken, uppmätta före förstärkningen.</string>
+    <string name="spectrum_explanation">Android kräver mikrofonbehörighet innan en app får se ljudet som spelas. Staplarna läser själva musiken, inte mikrofonen. Inget spelas in eller sparas, och appen har ingen internetåtkomst.</string>
+    <string name="spectrum_no_permission">Spektrumstaplarna behöver mikrofonbehörighet.</string>
+    <string name="spectrum_failed">Telefonen tillåter inte spektrumstaplar.</string>
+    <string name="go_on">Fortsätt</string>
+    <string name="faq">Frågor och svar</string>
+    <string name="permissions">Behörigheter</string>
+    <string name="source">Källkod</string>
+    <string name="source_unpublished">Källkoden är inte publicerad på nätet än.</string>
+    <string name="license">Licens: AGPL-3.0-or-later</string>
+    <string name="why_audio">Använder förstärkningen och equalizern och ändrar medievolymen.</string>
+    <string name="why_service">Håller förstärkningen på medan du använder andra appar.</string>
+    <string name="why_notifications">Valfri. Visar förstärkningskontrollerna i en avisering.</string>
+    <string name="why_overlay">Valfri. Bara för den flytande knappen.</string>
+    <string name="why_microphone">Valfri. Bara för ljudtestet, spektrumstaplarna och röstförvrängaren. Bara röstförvrängaren sparar ljud, och bara när du trycker på Spela in.</string>
+    <string name="why_unknown">Tillagd av Android, används inte av appen.</string>
+    <string name="no_internet">DownBooster har inte internetbehörighet och kan därför inte skicka något någonstans.</string>
+    <string-array name="vibration_levels">
+        <item>Av</item>
+        <item>Lätt</item>
+        <item>Medel</item>
+        <item>Stark</item>
+    </string-array>
+    <string-array name="faq">
+        <item>Varför låter det inte högre?</item>
+        <item>Vissa telefoner ignorerar effekten som Android erbjuder. Ändra förstärkningsmetoden till Avancerad i Inställningar och mät sedan skillnaden på sidan Test.</item>
+        <item>Varför är skillnaden liten över +12 dB?</item>
+        <item>Den mesta musiken ligger redan nära max, så det finns inget utrymme kvar. Mer förstärkning hjälper främst tysta videor och inspelningar.</item>
+        <item>Är det säkert?</item>
+        <item>Högt ljud kan skada hörseln, och stark förstärkning kan skada små högtalare. Höj långsamt och sänk om det sprakar.</item>
+        <item>Vad gör snabbknapparna?</item>
+        <item>Upp till 100 % ställer de in medievolymen utan förstärkning. Över 100 % ger de full medievolym plus förstärkning, upp till ditt max.</item>
+        <item>Varför slutade equalizern fungera?</item>
+        <item>En annan ljudapp kan ha tagit över, eller så använder musikappen sin egen equalizer. Stäng den andra appen eller välj Avancerad.</item>
+        <item>Förstärks telefonsamtal?</item>
+        <item>Nej. Android låter inte appar ändra ljudet i samtal.</item>
+        <item>Varför börjar förstärkningen på 0 dB?</item>
+        <item>Så att en hög inställning aldrig överraskar dig. Du kan slå på Kom ihåg min förstärkning i Inställningar.</item>
+    </string-array>
+    <string name="tips">Tips för den här telefonen</string>
+    <string name="app_settings">Appinställningar</string>
+    <string name="floating_unavailable">Telefonen tillåter inte att appar visar flytande knappar.</string>
+    <string name="tip_samsung">Samsung: om förstärkningen låter fel eller inte gör något öppnar du Inställningar &gt; Ljud och vibration &gt; Ljudkvalitet och effekter. Stäng av Dolby Atmos, och om det finns en UHQ-uppskalare ställer du den på enbart bituppskalning. Appen Sound Assistant kan också störa.</string>
+    <string name="tip_xiaomi">Xiaomi, Redmi och POCO: om förstärkningen eller equalizern inte gör något söker du efter Dolby Atmos eller ljudeffekter i Inställningar och stänger av dem. Om förstärkningen stannar av sig själv tillåter du autostart och ställer in appens batterisparläge på inga begränsningar.</string>
+    <string name="tip_oppo">OnePlus, OPPO och realme: om förstärkningen eller equalizern inte gör något söker du efter Dolby Atmos eller OReality i Inställningar och stänger av det. Om förstärkningen stannar av sig själv tillåter du bakgrundsaktivitet i appens batteriinställningar.</string>
+    <string name="tip_huawei">Huawei och Honor: om förstärkningen eller equalizern inte gör något söker du efter ljudeffekter, till exempel Histen, i Inställningar och stänger av dem. Om förstärkningen stannar av sig själv ställer du in manuell hantering av appen under Appstart och låter den köras i bakgrunden.</string>
+    <string name="tip_sony">Sony: om förstärkningen eller equalizern inte gör något stänger du av Dolby Atmos, DSEE och liknande effekter i ljudinställningarna.</string>
+    <string name="tip_dolby">Om förstärkningen eller equalizern inte gör något söker du efter Dolby Atmos, ljudeffekter eller ljudförbättring i Inställningar och stänger av dem.</string>
+    <string name="tip_other_apps">Ingen förändring alls? Välj Avancerad som förstärkningsmetod och stäng andra equalizer- eller förstärkarappar. Se sedan på sidan Test om förstärkningen når högtalaren.</string>
+    <string name="tip_battery">Stannar den av sig själv? Många telefoner stänger appar för att spara batteri. Öppna appens inställningar nedan och tillåt obegränsad batterianvändning.</string>
+    <string name="tip_bluetooth">Fungerar det i högtalaren men inte via Bluetooth eller en USB-adapter? Vissa telefoner kan inte lägga effekter på högupplöst ljud. Välj en enklare Bluetooth-codec, till exempel SBC, eller stäng av högupplöst utmatning.</string>
+    <string name="panel">Ljudpanel</string>
+    <string name="floating_button">Flytande knapp</string>
+    <string name="slot_media">Media</string>
+    <string name="slot_apps">Appar som spelar</string>
+    <string name="slot_ring">Ringsignal</string>
+    <string name="slot_notification">Aviseringar</string>
+    <string name="slot_alarm">Alarm</string>
+    <string name="slot_call">Samtal</string>
+    <string name="apps_short">Appar</string>
+    <string name="open_short">Öppna</string>
+    <string name="close">Stäng</string>
+    <string name="pause_boost">Pausa eller fortsätt förstärkningen</string>
+    <string name="boost_app">Förstärkning %1$s</string>
+    <string name="volume_of">Volym för %1$s</string>
+    <string name="remove_app">Ta bort %1$s</string>
+    <string name="needs_dnd">Android skyddar den här volymen. Du kan tillåta åtkomst till Stör ej i Inställningar, Panel och volymknappar.</string>
+    <string name="keys_label">DownBoosters volymknappar</string>
+    <string name="keys_description">Låter volymknapparna öppna DownBoosters reglage och styra musiken. Hanterar bara volymknapparna. Kan inte läsa skärmen och skickar inget någonstans.</string>
+    <string name="keys_explanation">Android låter bara en tillgänglighetstjänst använda volymknapparna. DownBooster använder den bara för knapparna: den kan inte läsa skärmen, och appen har ingen internetåtkomst.\n\nVälj DownBoosters volymknappar på nästa sida och slå på. Om Android säger att det är en begränsad inställning öppnar du appinformationen för DownBooster, trycker på menyn högst upp, väljer Tillåt begränsade inställningar och försöker igen.</string>
+    <string name="apps_title">Volym och förstärkning per app</string>
+    <string name="per_app">Välj appar att förstärka</string>
+    <string name="per_app_hint">Av: allt du hör förstärks. På: varje app kan förstärkas eller inte, med egen volym. Det fungerar medan förstärkningen är på.</string>
+    <string name="reach_all">Alla appar som spelar ljud kan styras var för sig, utom några spel och systemljud.</string>
+    <string name="reach_front">Musikspelare som meddelar sig styrs var för sig. För andra appar gäller valet allt ljud så länge appen är öppen.</string>
+    <string name="reach_players">Just nu går det bara att styra musikspelare som meddelar sig till Android. Tryck nedan för att nå andra appar.</string>
+    <string name="access">Nå fler appar</string>
+    <string name="access_hint">Med användningsåtkomst ser DownBooster vilken app som är öppen, så att ditt val gäller medan du använder den. Den används inte till något annat.\n\nFör att styra varje app för sig, även i bakgrunden, ansluter du telefonen till en dator med USB-felsökning en gång och kör:\n\n%1$s</string>
+    <string name="usage_access">Användningsåtkomst</string>
+    <string name="copy_command">Kopiera kommando</string>
+    <string name="command_copied">Kommandot har kopierats</string>
+    <string name="boost_others">Förstärk alla andra appar</string>
+    <string name="boost_others_hint">För appar utan eget val.</string>
+    <string name="add_app">Lägg till en app</string>
+    <string name="app_playing">Spelas nu</string>
+    <string name="panel_title">Ljudpanel och volymknappar</string>
+    <string name="panel_hint">Panelen öppnas med den flytande knappen, och med volymknapparna om du slår på det.</string>
+    <string name="preview">Visa panelen</string>
+    <string name="volume_keys">Volymknappar</string>
+    <string name="key_panel">Öppna panelen med volymknapparna</string>
+    <string name="key_panel_hint">Samtal, låsskärmen och kameran behåller Androids egna volymknappar.</string>
+    <string name="key_shortcuts">Genvägar med volymknapparna</string>
+    <string name="key_shortcuts_hint">Håll in volym upp för nästa låt, volym ned för föregående, eller tryck på båda för att spela eller pausa.</string>
+    <string name="sliders">Reglage</string>
+    <string name="sliders_hint">Lägg till, ta bort och ordna det som panelen visar. Du kan också hålla in en ikon eller knapp i själva panelen och dra den.</string>
+    <string name="dual">Dubbelt reglage</string>
+    <string name="dual_hint" formatted="false">Visar en apps egen volym bredvid medievolymen när den är under 100 % och appen inte har ett eget reglage.</string>
+    <string name="dnd_access">Tillåt åtkomst till Stör ej</string>
+    <string name="dnd_hint">Behövs bara för att dra ned volymen för ringsignal eller aviseringar till tyst.</string>
+    <string name="looks">Panelens stil</string>
+    <string name="look_color">Färg</string>
+    <string name="look_light">Ljus</string>
+    <string name="look_texture">Struktur</string>
+    <string name="look_size">Storlek</string>
+    <string name="look_side">Sida</string>
+    <string name="move_up">Flytta upp %1$s</string>
+    <string name="move_down">Flytta ned %1$s</string>
+    <string name="add_slot">Lägg till %1$s</string>
+    <string name="no_setting">Telefonen har inte den inställningssidan.</string>
+    <string name="boost_step">Steg för förstärkningsknappar</string>
+    <string name="volume_step">Steg för volymknappar</string>
+    <string name="step_hint">Hur mycket ett tryck på + eller − ändrar. Volymsteget gäller även volymknapparna när de öppnar panelen.</string>
+    <string name="manner">Stäng av medieljud i tyst läge</string>
+    <string name="manner_hint">Stänger av medieljudet i högtalaren när telefonen är i tyst läge eller vibrationsläge. Fungerar medan förstärkningen eller volymknappspanelen är på.</string>
+    <string name="type_gain">Förstärkning i dB</string>
+    <string name="eq_bands">Antal band</string>
+    <string name="eq_bands_phone">Telefonens egna (%1$d)</string>
+    <string name="eq_bands_hint">Fler band ger finare kontroll. Metoden Avancerad spelar alla; andra metoder anpassar dem till telefonens band. De lägsta banden överlappar delvis på vissa telefoner.</string>
+    <string name="why_dnd">Valfri. Bara för att dra ned volymen för ringsignal eller aviseringar till tyst.</string>
+    <string name="why_usage">Valfri. Bara för att se vilken app som är öppen när du väljer appar att förstärka.</string>
+    <string name="why_dump">Valfri, och kan bara ges från en dator. Hittar varje apps ljud, för att förstärka appar var för sig.</string>
+    <string-array name="panel_colors">
+        <item>Temafärg</item>
+        <item>Röd</item>
+        <item>Orange</item>
+        <item>Gul</item>
+        <item>Grön</item>
+        <item>Blå</item>
+        <item>Lila</item>
+        <item>Vit</item>
+    </string-array>
+    <string-array name="panel_lights">
+        <item>Av</item>
+        <item>Glöd</item>
+        <item>Pulserande glöd</item>
+    </string-array>
+    <string-array name="panel_textures">
+        <item>Slät</item>
+        <item>Linjer</item>
+        <item>Väv</item>
+        <item>Prickar</item>
+    </string-array>
+    <string-array name="panel_sizes">
+        <item>Liten</item>
+        <item>Mellan</item>
+        <item>Stor</item>
+    </string-array>
+    <string-array name="panel_sides">
+        <item>Närmaste</item>
+        <item>Vänster</item>
+        <item>Höger</item>
+    </string-array>
+    <string name="vibe_title">Vibrationsmönster</string>
+    <string name="vibe_hint">Rita på tidslinjen: vänster till höger är 2 sekunder, högre är starkare. Eller bygg med knapparna, en tiondels sekund i taget.</string>
+    <string name="vibe_no_strength">Rita på tidslinjen: vänster till höger är 2 sekunder. Telefonen vibrerar bara med en styrka, så svag, medel och stark känns likadant.</string>
+    <string name="vibe_missing">Telefonen har ingen vibrationsmotor, så mönster kan ritas men inte kännas.</string>
+    <string name="vibe_timeline">Tidslinje för vibration</string>
+    <string name="vibe_none">Paus</string>
+    <string name="vibe_low">Svag</string>
+    <string name="vibe_mid">Medel</string>
+    <string name="vibe_high">Stark</string>
+    <string name="vibe_try">Prova</string>
+    <string name="vibe_clear">Rensa</string>
+    <string name="vibe_edit">Redigera</string>
+    <string name="vibe_full">Mönstret är fullt. Det kan vara 2 sekunder.</string>
+    <string name="vibe_empty">Rita något först.</string>
+    <string name="vibe_nothing">Du har inga sparade mönster än.</string>
+    <string name="when_on">När förstärkningen slås på</string>
+    <string name="when_off">När förstärkningen stängs av</string>
+    <string name="when_limit">När förstärkningen når sin gräns</string>
+    <string name="vibe_scope">Gäller bara DownBooster. Ringsignalen och andra appar ändras inte.</string>
+    <string name="voice_title">Röstförvrängare</string>
+    <string name="voice_hint">Spela in din röst, välj en effekt och spela, spara eller dela den. Fungerar med inspelningar gjorda här, inte i samtal eller andra appar: Android låter inte en app ändra deras mikrofon.</string>
+    <string name="voice_record">Spela in</string>
+    <string name="voice_stop">Stoppa inspelningen</string>
+    <string name="voice_effect">Effekt</string>
+    <string name="voice_none">Ingen</string>
+    <string name="voice_robot">Robot</string>
+    <string name="voice_deep">Mörk</string>
+    <string name="voice_high">Ljus</string>
+    <string name="voice_echo">Eko</string>
+    <string name="voice_lofi">Lo-fi</string>
+    <string name="voice_name">%1$s (%2$d:%3$02d)</string>
+    <string name="voice_play">Spela</string>
+    <string name="voice_share">Dela</string>
+    <string name="voice_saved">Inspelningen har sparats</string>
+    <string name="voice_failed">Inspelningen misslyckades. En annan app eller ett samtal kan använda mikrofonen.</string>
+    <string name="voice_no_microphone">Röstförvrängaren behöver mikrofonen.</string>
+    <string name="voice_delete_all">Ta bort alla inspelningar</string>
+    <string name="voice_delete_sure">Det går inte att ångra.</string>
+    <string name="voice_privacy">Inspelningar stannar i appen, högst 3 minuter var, tills du tar bort dem eller appen. Mikrofonen är bara på medan du spelar in.</string>
+    <string name="why_vibrate">Spelar vibrationsmönstren du skapar.</string>
+    <string name="customize">Anpassa den här sidan</string>
+    <string name="customize_hint">Den lilla kopian visar hur det kommer att se ut. Av/på-knappen är alltid överst.</string>
+    <string name="customize_reset">Tillbaka till ursprunglig layout</string>
+    <string name="section_knob">Förstärkningsreglage</string>
+    <string name="section_quick">Snabbknappar för volym</string>
+    <string name="section_player">Spelarfält längst ned</string>
+    <string name="section_bass">Bas och virtualizer</string>
+    <string name="section_presets">Equalizerns förinställningar</string>
+    <string name="panel_buttons">Panelens knappar</string>
+    <string name="together_title">Spela flera appar samtidigt</string>
+    <string name="together_hint">Normalt pausas en app när en annan startar. Appar som väljs här avbryter inte längre de andra, så båda fortsätter spela.</string>
+    <string name="together_all">Välj alla appar</string>
+    <string name="together_all_sure">Det här väljer alla %1$d appar. Vissa kan vägra spela. Du kan ångra det.</string>
+    <string name="together_apply">Verkställ</string>
+    <string name="together_off">Stäng av och återställ allt</string>
+    <string name="together_needs">En vanlig app får inte ändra detta. Det krävs en dator ansluten med USB en gång, eller gratisappen Shizuku om du hellre vill det. Verkställ visar kommandot.</string>
+    <string name="together_shizuku">Shizuku är igång, så Verkställ fungerar direkt.</string>
+    <string name="together_warning">Vissa appar vägrar spela så här eller tappar sina medieknappar. Ta i så fall bort appen och verkställ igen. Stäng av detta innan du tar bort DownBooster, eftersom inställningen stannar i Android.</string>
+    <string name="together_active">spelar samtidigt</string>
+    <string name="together_waiting">inte verkställt än</string>
+    <string name="together_undo_waiting">kommer att återställas</string>
+    <string name="together_done">Klar</string>
+    <string name="together_failed">Det fungerade inte för alla appar. Kontrollera listan och försök igen.</string>
+    <string name="together_computer">Anslut telefonen till en dator med USB-felsökning och kör detta där. Kom sedan tillbaka och tryck på Klar, så att det går att ångra senare.</string>
+    <string name="together_did_it">Klar</string>
+    <string name="use_shizuku">Använd Shizuku</string>
+    <string name="why_shizuku">Valfri. Bara om du använder appen Shizuku: låter DownBooster be den om ändringarna du väljer.</string>
+    <string name="effect_blocked">%1$s kanske inte fungerar: Android håller fortfarande kvar effekter från innan appen stoppades. Starta om telefonen eller förstärk enskilda appar.</string>
+    <string name="panel_buttons_hint">Lägg till, ta bort eller flytta dem. Utan Stäng trycker du utanför panelen för att stänga den.</string>
+    <string name="loud_ask">Fråga innan +12 dB överskrids</string>
+    <string name="group_boost">Förstärkning</string>
+    <string name="group_boost_about">Max, bas, metod</string>
+    <string name="group_volume">Volym</string>
+    <string name="group_volume_about">Tyst läge, stegens storlek</string>
+    <string name="group_tools">Appar och verktyg</string>
+    <string name="group_tools_about">Flera appar samtidigt, volym per app, röstförvrängare</string>
+    <string name="group_panel">Flytande kontroller</string>
+    <string name="group_panel_about">Flytande knapp, ljudpanel, volymknappar</string>
+    <string name="group_look">Utseende</string>
+    <string name="group_look_about">Språk, tema, sidlayout, vibration</string>
+    <string name="group_help">Hjälp och om</string>
+    <string name="group_help_about">Rapportera problem, tips, frågor, licens</string>
+    <string name="group_eq_more">Fler equalizeralternativ</string>
+    <string name="group_eq_more_about">Antal band, sparade förinställningar, import, kopiering</string>
+    <string name="group_sliders_about">Välj och ordna</string>
+    <string name="group_looks_about">Färg, ljus, struktur, storlek, sida</string>
+    <string name="group_keys_about">Öppna panelen, hoppa mellan låtar</string>
+    <string name="expanded">Utfälld</string>
+    <string name="collapsed">Infälld</string>
+    <string name="add_app_plus">+ Lägg till en app</string>
+    <string name="access_ways">Sätt att nå fler appar</string>
+    <string name="customize_boost">Ordna flikarna och sidan Förstärkning</string>
+    <string name="key_app">Volymknapparna styr den öppna appen</string>
+    <string name="key_app_hint" formatted="false">När en app du styr är öppen och spelar ändrar knapparna dess egen volym och låter medievolymen vara. Vid 100 % höjer de medievolymen. Förstärkningen och ”Välj appar att förstärka” måste vara på, och det fungerar bäst med användningsåtkomst.</string>
+    <string name="tabs">Flikar</string>
+    <string name="tabs_about">Ordningen på Förstärkning, Equalizer och Test</string>
+    <string name="tabs_hint">Den första öppnas när du startar appen. Förstärkning och Inställningar finns alltid kvar.</string>
+    <string name="parts">Sidan Förstärkning</string>
+    <string name="parts_about">Ratt eller stapel, spelarfält, spektrum och ordning</string>
+    <string name="group_timer">Insomningstimer och kom ihåg förstärkning</string>
+    <string name="group_timer_about">Timer: %1$s · Kom ihåg: %2$s</string>
+    <string name="yes_on">På</string>
+    <string name="no_sub_bass">Subbasen är av: telefonen saknar effekten som behövs.</string>
+    <string name="volume">Volym</string>
+    <string name="theme_amoled">AMOLED-svart</string>
+    <string name="theme_phone">Bakgrundsbildens färger</string>
+    <string name="theme_midnight">Midnatt</string>
+    <string name="theme_forest">Skog</string>
+    <string name="theme_plum">Plommon</string>
+    <string name="theme_sunset">Solnedgång</string>
+    <string name="theme_cream">Kräm</string>
+    <string name="theme_own">Mitt tema</string>
+    <string name="theme_own_about">Bakgrund och huvudfärg</string>
+    <string name="background">Bakgrund</string>
+    <string name="back_amoled">AMOLED-svart</string>
+    <string name="back_black">Svart med grå kort</string>
+    <string name="back_dark">Mörkgrå</string>
+    <string name="back_midnight">Midnattsblå</string>
+    <string name="back_forest">Skogsgrön</string>
+    <string name="back_plum">Plommon</string>
+    <string name="back_coffee">Kaffe</string>
+    <string name="back_light">Ljust</string>
+    <string name="back_cream">Kräm</string>
+    <string name="back_phone_dark">Bakgrundsbildens färger, mörkt</string>
+    <string name="back_phone_light">Bakgrundsbildens färger, ljust</string>
+    <string name="accent">Huvudfärg</string>
+    <string name="accent_shade">Nyans</string>
+    <string name="accent_hint">Om en färg blir svår att läsa på bakgrunden används närmaste läsbara nyans.</string>
+    <string-array name="eq_dial_styles">
+        <item>Rattar</item>
+        <item>Staplar</item>
+    </string-array>
+    <string name="save_preset">Spara som förinställning</string>
+    <string name="preset_custom">Anpassad</string>
+    <string name="eq_part_bands">Bandreglage</string>
+    <string name="eq_part_fine">Finjustera ett band</string>
+    <string name="eq_size">Bandreglagens höjd</string>
+    <string name="customize_eq">Ordna sidan Equalizer</string>
+    <string name="customize_eq_hint">Den lilla kopian visar hur det kommer att se ut. Förinställningarna och av/på-knappen är alltid överst.</string>
+    <string name="customize_eq_parts">Sidans delar</string>
+    <string name="customize_eq_parts_about">Flytta, dölj eller ta tillbaka dem</string>
+    <string name="part_card">Kort</string>
+    <string name="part_bar">Knappar och tomma staplar</string>
+    <string name="part_line">Kortens kanter</string>
+    <string name="part_text">Text</string>
+    <string name="part_dim">Liten text</string>
+    <string name="part_on_accent">Text på huvudfärgen</string>
+    <string name="part_panel_back">Panelens bakgrund</string>
+    <string name="part_panel_bar">Panelens knappar och tomma staplar</string>
+    <string name="part_panel_accent">Panelens staplar och ljus</string>
+    <string name="part_panel_text">Panelens text</string>
+    <string name="part_float_back">Flytande knappens bakgrund</string>
+    <string name="part_float_edge">Flytande knappens kant</string>
+    <string name="part_float_text">Flytande knappens text</string>
+    <string name="part_widget_back">Widgetens bakgrund</string>
+    <string name="part_widget_text">Widgetens text</string>
+    <string name="part_widget_level">Widgetens förstärkningsnivå</string>
+    <string name="exact_colors">Färger för panel och knapp (hex)</string>
+    <string name="exact_panel_about">Valfri färg för panelen och den flytande knappen</string>
+    <string name="exact_page">Om du ändrar en av dessa blir den en del av Mitt tema. Färger som lämnas på Automatisk anpassar sig till de andra.</string>
+    <string name="exact_pieces">Färger för rattar och staplar (hex)</string>
+    <string name="exact_windows">Färger för flytande knapp och widget (hex)</string>
+    <string name="exact_reset">Återställ alla färger till automatiska</string>
+    <string name="color_auto">Automatisk</string>
+    <string name="color_hint">#RRGGBB</string>
+    <string name="color_hue">Kulör</string>
+    <string name="color_strength">Mättnad</string>
+    <string name="color_light">Ljusstyrka</string>
+    <string name="color_format">Skriv sex tecken från 0 till 9 och A till F, till exempel FF3B3B.</string>
+    <string name="color_unseen">Det går inte: något skulle bli osynligt.</string>
+    <string name="color_hard">Något kan bli svårt att läsa med den här färgen.</string>
+    <string name="color_fine">Lätt att läsa.</string>
+    <string name="floating_removed">Den flytande knappen är avstängd. Du kan slå på den igen i Inställningar.</string>
+    <string-array name="boost_shapes">
+        <item>Rund ratt</item>
+        <item>Stor stapel</item>
+    </string-array>
+    <string name="tap_to_play">Tryck för att spela musik</string>
+    <string name="playing">Spelas nu</string>
+    <string name="theme_ready">Färdigt tema</string>
+    <string name="exact_page_title">Sidans färger (hex)</string>
+    <string name="exact_page_about">Bakgrund, kort, knappar och text</string>
+    <string name="exact_pieces_about">Förstärkning, bas, equalizer och spektrum</string>
+    <string name="exact_windows_about">Ljudpanel, flytande knapp och widget</string>
+    <string name="floating_hide">Dölj tills vidare</string>
+    <string name="floating_off">Stäng av</string>
+    <string name="floating_hidden">Den flytande knappen är dold. Den kommer tillbaka när du öppnar DownBooster.</string>
+    <string name="other_eq">En annan equalizer är också på för %1$s. Den läggs ovanpå det du väljer här, så inställningarna kan låta fel eller verka utan effekt. Stäng av den i inställningarna för %1$s, oftast under Equalizer, och spela igen.</string>
+    <string name="open_app">Öppna %1$s</string>
+    <string name="keep_both">Behåll båda</string>
+    <string name="manage_vibes">Mina sparade mönster</string>
+    <string name="phone_language">Använd telefonens språk</string>
+</resources>

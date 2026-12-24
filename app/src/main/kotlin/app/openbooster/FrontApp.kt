@@ -34,8 +34,9 @@ class FrontApp(private val context: Context, private val onChange: () -> Unit) {
     private val look = object : Runnable {
         override fun run() {
             // Nothing can change with the screen off, and nothing matters in silence.
-            if (power.isInteractive && audio.isMusicActive) read()
-            handler.postDelayed(this, EVERY_MS)
+            val screenOn = power.isInteractive
+            if (screenOn && audio.isMusicActive) read()
+            handler.postDelayed(this, if (screenOn) EVERY_MS else WITH_SCREEN_OFF_MS)
         }
     }
 
@@ -81,6 +82,7 @@ class FrontApp(private val context: Context, private val onChange: () -> Unit) {
 
     companion object {
         private const val EVERY_MS = 1000L
+        private const val WITH_SCREEN_OFF_MS = 3000L
         private const val LOOK_BACK_MS = 6 * 3_600_000L
         private const val OVERLAP_MS = 3000L
 

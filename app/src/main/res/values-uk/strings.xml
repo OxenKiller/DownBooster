@@ -1,0 +1,520 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="boost">Підсилення</string>
+    <string name="equalizer">Еквалайзер</string>
+    <string name="settings">Налаштування</string>
+    <string name="back">Назад</string>
+    <string name="speaker">динамік</string>
+    <string name="wired">дротові навушники</string>
+    <string name="bluetooth">Bluetooth</string>
+    <string name="on_for">Увімк.: %1$s</string>
+    <string name="off_for">Вимк.: %1$s</string>
+    <string name="off">Вимк.</string>
+    <string name="hear_original">Слухати оригінал</string>
+    <string name="hear_boosted">Слухати з підсиленням</string>
+    <string name="db">%1$+.1f dB</string>
+    <string name="percent">%1$d%%</string>
+    <string name="hz">%1$s Гц</string>
+    <string name="khz">%1$s кГц</string>
+    <string name="media_volume">Гучність медіа</string>
+    <string name="previous">Попередній трек</string>
+    <string name="play">Відтворення або пауза</string>
+    <string name="next">Наступний трек</string>
+    <string name="less">Менше: %1$s</string>
+    <string name="more">Більше: %1$s</string>
+    <string name="band_previous">Нижча смуга</string>
+    <string name="band_next">Вища смуга</string>
+    <string name="band_down">Зменшити смугу</string>
+    <string name="band_up">Збільшити смугу</string>
+    <string name="presets">Пресети</string>
+    <string name="save">Зберегти</string>
+    <string name="name">Назва</string>
+    <string name="save_hint">Збереження під наявною назвою замінить старе.</string>
+    <string name="copy">Копіювати криву</string>
+    <string name="paste">Вставити криву</string>
+    <string name="copied">Криву скопійовано</string>
+    <string name="paste_failed">У буфері обміну немає кривої GraphicEQ.</string>
+    <string name="paste_hint">Проведіть по стовпцях, щоб намалювати криву, або вставте криву GraphicEQ, наприклад корекцію навушників із проєкту AutoEq.</string>
+    <string name="bass">Підсилення басів</string>
+    <string name="surround">Віртуалізатор</string>
+    <string name="max_boost">Максимальне підсилення</string>
+    <string name="timer">Таймер сну</string>
+    <string name="minutes">%1$d хв</string>
+    <string name="outputs_hint">Динамік, дротові навушники та Bluetooth запам\'ятовують власні налаштування звуку.</string>
+    <string name="setting">%1$s: %2$s</string>
+    <string name="boost_off">Підсилення вимкнено</string>
+    <string name="boost_level">Підсилення %1$+.1f dB</string>
+    <string name="output_timer">%1$s, вимкнеться через %2$d хв</string>
+    <string name="quieter">Тихіше</string>
+    <string name="louder">Гучніше</string>
+    <string name="turn_off">Вимкнути</string>
+    <string name="channel">Керування підсиленням</string>
+    <string name="widget_description">Змінюйте підсилення з головного екрана</string>
+    <string-array name="eq_presets">
+        <item>Рівний</item>
+        <item>Баси</item>
+        <item>Глибокий</item>
+        <item>Високі</item>
+        <item>Вокал</item>
+        <item>Рок</item>
+        <item>Поп</item>
+        <item>Хіп-хоп</item>
+        <item>R&amp;B</item>
+        <item>Джаз</item>
+        <item>Блюз</item>
+        <item>Класика</item>
+        <item>Фортепіано</item>
+        <item>Акустика</item>
+        <item>Фолк</item>
+        <item>Кантрі</item>
+        <item>Латино</item>
+        <item>Танцювальна</item>
+        <item>Електроніка</item>
+        <item>Геві-метал</item>
+        <item>Лаунж</item>
+        <item>Мала кімната</item>
+        <item>Велика кімната</item>
+        <item>Зала</item>
+    </string-array>
+    <string name="headphone_hint">Віртуалізатор найкраще чути в навушниках. Динаміки телефонів замалі для суббасу.</string>
+    <string name="eq_missing">У цьому телефоні немає еквалайзера, доступного для DownBooster.</string>
+    <string name="effect_failed">Не працює: %1$s. Телефон відхилив цей ефект.</string>
+    <string name="effect_taken">Не працює: %1$s. Керування перехопив інший аудіозастосунок. Закрийте його, а потім вимкніть і ввімкніть DownBooster.</string>
+    <string name="engine">Метод підсилення</string>
+    <string name="automatic">Автоматично</string>
+    <string name="loudness_enhancer">Стандартний (LoudnessEnhancer)</string>
+    <string name="dynamics_processing">Розширений (DynamicsProcessing)</string>
+    <string name="engine_hint">Якщо підсилення чи еквалайзер нічого не змінюють, виберіть розширений метод. Android може глушити інший метод, поки музичний застосунок використовує власний еквалайзер. Після зміни методу підсилення повернеться до 0 dB.</string>
+    <string name="engine_now">Використовується: %1$s.</string>
+    <string name="audible_title">Ви чуєте підсилення?</string>
+    <string name="audible_message">Іноді Android ігнорує підсилення, не повідомляючи про це застосунок. Якщо звук не став гучнішим, DownBooster може використати інший метод.</string>
+    <string name="audible_yes">Так</string>
+    <string name="audible_no">Ні, змінити метод</string>
+    <string name="check">Перевірка</string>
+    <string name="check_hint">Вимірює справжню гучність динаміка з підсиленням і без нього. Музика стане на паузу, і близько 15 секунд лунатиме рівне гудіння на поточній гучності. Не рухайте телефон, виберіть тиху кімнату й не закривайте динамік і мікрофон.</string>
+    <string name="check_start">Почати перевірку звуку</string>
+    <string name="check_stop">Стоп</string>
+    <string name="check_now">Поточний рівень</string>
+    <string name="check_original">Оригінал</string>
+    <string name="check_boosted">З підсиленням</string>
+    <string name="check_idle">Увімкніть підсилення, а потім почніть перевірку.</string>
+    <string name="check_comparing">Триває порівняння. Гудіння близько 15 секунд перемикатиметься між оригіналом і підсиленням.</string>
+    <string name="check_result">Виміряно: %1$s, задано: %2$s.</string>
+    <string name="check_works">Підсилення працює.</string>
+    <string name="check_partly">Гучніше, але менше заданого. Можливо, динамік на межі або в кімнаті шумно. Спробуйте зменшити гучність медіа.</string>
+    <string name="check_switch">Підсилення не доходить до динаміка. У налаштуваннях виберіть розширений метод підсилення та перевірте знову.</string>
+    <string name="check_nothing">Чіткої різниці немає. Можливо, динамік на межі. Зменште гучність медіа та перевірте знову.</string>
+    <string name="check_silent">Мікрофон нічого не чує. Перевірте, чи ввімкнено доступ до мікрофона у швидких налаштуваннях телефона.</string>
+    <string name="check_failed">Мікрофон або динамік недоступний. Можливо, його використовує інший застосунок або дзвінок.</string>
+    <string name="check_no_permission">Для перевірки звуку потрібен мікрофон.</string>
+    <string name="check_needs_boost">Спочатку підніміть підсилення хоча б до +3 dB.</string>
+    <string name="check_needs_speaker">Це працює лише з динаміком телефона.</string>
+    <string name="check_needs_volume">Спочатку трохи збільште гучність медіа.</string>
+    <string name="check_noisy">У кімнаті гучніше, ніж грає телефон, тому виміряти не можна. Збільште гучність або знайдіть тихіше місце та перевірте знову.</string>
+    <string name="check_privacy">Вимірюється лише гучність. Звук не записується й не зберігається, а застосунок не має доступу до інтернету. Рівні відносні, це не калібрований шумомір.</string>
+    <string name="thanks">Гаразд, дякую!</string>
+    <string name="method_switched">Вибрано інший метод</string>
+    <string name="method_switched_message">Підсилення знову 0 dB. Підніміть його до %1$s і послухайте ще раз.</string>
+    <string name="set_boost">Установити %1$s</string>
+    <string name="do_it_myself">Налаштую вручну</string>
+    <string name="sorry">На жаль, цей телефон потребує виправлення</string>
+    <string name="sorry_message">Жоден метод не спрацював. Звіт із моделлю телефона допоможе нам це виправити.</string>
+    <string name="not_now">Не зараз</string>
+    <string name="report">Повідомити про проблему</string>
+    <string name="report_public">Під час відкриття GitHub звіт копіюється, але нічого не надсилається. Щоб повідомити, вставте його там. Звіти на GitHub публічні й потребують облікового запису GitHub. Спочатку прочитайте:</string>
+    <string name="report_copy_only">Нічого не надсилається. Ви можете скопіювати цей звіт і поділитися ним самостійно:</string>
+    <string name="copy_report">Копіювати</string>
+    <string name="open_github">Відкрити GitHub</string>
+    <string name="report_copied">Звіт скопійовано</string>
+    <string name="open_for_more">Відкрийте застосунок, щоб підняти вище +12 dB.</string>
+    <string name="floating">Плаваюча кнопка</string>
+    <string name="floating_hint">Маленька кнопка поверх інших застосунків, поки підсилення ввімкнено. Торкніться, щоб відкрити повзунки, перетягніть, щоб перемістити, або утримуйте та ведіть угору чи вниз, щоб змінити підсилення. Відпустіть на ×, щоб сховати до наступного відкриття DownBooster, або на значку живлення, щоб вимкнути.</string>
+    <string name="floating_permission">Дозвольте DownBooster показуватися поверх інших застосунків і поверніться сюди.</string>
+    <string name="limit_note">Більшість музики вже близька до максимуму, тож підсилення понад +12 dB допомагає переважно тихому звуку.</string>
+    <string name="loud_title">Підняти вище +12 dB?</string>
+    <string name="loud_warning">Таке підсилення може спотворити звук і пошкодити динаміки та слух. Піднімайте повільно.</string>
+    <string name="loud_accept">Дозволити</string>
+    <string name="loud_decline">Залишити +12 dB</string>
+    <string name="mute">Без звуку</string>
+    <string name="max">Макс.</string>
+    <string name="eq_switch">Еквалайзер і баси</string>
+    <string name="manage">Мої пресети</string>
+    <string name="import_file">Імпорт пресетів</string>
+    <string name="export_file">Експорт пресетів</string>
+    <string name="use_preset">Використати</string>
+    <string name="replace_preset">Замінити поточною кривою</string>
+    <string name="rename">Перейменувати</string>
+    <string name="delete">Видалити</string>
+    <string name="no_saved">У вас ще немає збережених пресетів.</string>
+    <string name="name_taken">Пресет із такою назвою вже є.</string>
+    <string name="wrong_bands">Цей пресет створено для іншого еквалайзера.</string>
+    <string name="file_failed">Не вдалося використати цей файл.</string>
+    <string name="exported">Пресети експортовано</string>
+    <string name="imported">Імпортовано пресетів: %1$d</string>
+    <string name="sub_bass">Суббас</string>
+    <string name="help_for">Докладніше: %1$s</string>
+    <string name="bass_help">Підсилює низькі ноти, як-от барабани й бас-гітару. Якщо звук тріщить, зменште.</string>
+    <string name="sub_bass_help">Піднімає лише найглибші ноти. Динаміки телефонів їх не відтворюють, тому потрібні хороші навушники або велика колонка.</string>
+    <string name="surround_help">Робить звук ширшим, ніби музика довкола вас. Працює в навушниках і на динаміках, найкраще чути в навушниках.</string>
+    <string name="no_surround">Віртуалізатор вимкнено: у цьому телефоні немає такого ефекту.</string>
+    <string name="no_bass">Баси вимкнено: у цьому телефоні немає такого ефекту.</string>
+    <string name="paused">Підсилення на паузі</string>
+    <string name="turn_on">Увімкнути</string>
+    <string name="stop">Стоп</string>
+    <string name="memory">Запам\'ятовувати підсилення</string>
+    <string name="memory_hint">Вимк.: кожен запуск починається з 0 dB. Увімк.: починається з останнього підсилення, але не вище +12 dB.</string>
+    <string name="bass_intensity">Сила басів</string>
+    <string name="vibration">Сила вібрації</string>
+    <string name="theme">Тема</string>
+    <string name="theme_black_red">Чорний і червоний</string>
+    <string name="theme_light">Світла</string>
+    <string name="theme_dark">Темна</string>
+    <string name="theme_system">Світла або темна, як у телефоні</string>
+    <string name="language">Мова</string>
+    <string name="system_language">Як у телефоні</string>
+    <string name="spectrum">Смуги спектра</string>
+    <string name="spectrum_hint">Смуги на сторінці «Підсилення», що рухаються за музикою. Вимірюються до підсилення.</string>
+    <string name="spectrum_explanation">Android вимагає дозвіл на мікрофон, перш ніж застосунок зможе аналізувати відтворюваний звук. Смуги читають саму музику, а не мікрофон. Нічого не записується й не зберігається, а застосунок не має доступу до інтернету.</string>
+    <string name="spectrum_no_permission">Для смуг спектра потрібен дозвіл на мікрофон.</string>
+    <string name="spectrum_failed">Цей телефон не дозволяє показувати смуги спектра.</string>
+    <string name="go_on">Продовжити</string>
+    <string name="faq">Запитання й відповіді</string>
+    <string name="permissions">Дозволи</string>
+    <string name="source">Вихідний код</string>
+    <string name="source_unpublished">Вихідний код ще не опубліковано в інтернеті.</string>
+    <string name="license">Ліцензія: AGPL-3.0-or-later</string>
+    <string name="why_audio">Застосовує підсилення та еквалайзер і змінює гучність медіа.</string>
+    <string name="why_service">Зберігає підсилення, поки ви користуєтеся іншими застосунками.</string>
+    <string name="why_notifications">Необов\'язково. Показує керування підсиленням у сповіщенні.</string>
+    <string name="why_overlay">Необов\'язково. Лише для плаваючої кнопки.</string>
+    <string name="why_microphone">Необов\'язково. Лише для перевірки звуку, смуг спектра та зміни голосу. Звук зберігає лише зміна голосу, і лише коли ви натискаєте «Записати».</string>
+    <string name="why_unknown">Додано Android, застосунком не використовується.</string>
+    <string name="no_internet">DownBooster не має дозволу на доступ до інтернету, тому не може нічого нікуди надіслати.</string>
+    <string-array name="vibration_levels">
+        <item>Вимк.</item>
+        <item>Слабка</item>
+        <item>Середня</item>
+        <item>Сильна</item>
+    </string-array>
+    <string-array name="faq">
+        <item>Чому не стало гучніше?</item>
+        <item>Деякі телефони ігнорують ефект, який пропонує Android. У налаштуваннях виберіть розширений метод підсилення та виміряйте різницю на сторінці «Перевірка».</item>
+        <item>Чому понад +12 dB майже немає різниці?</item>
+        <item>Більшість музики вже близька до максимуму, запасу не лишається. Більше підсилення допомагає переважно тихим відео та записам.</item>
+        <item>Це безпечно?</item>
+        <item>Гучний звук може пошкодити слух, а сильне підсилення — маленькі динаміки. Піднімайте повільно й зменште, якщо звук тріщить.</item>
+        <item>Що роблять швидкі кнопки?</item>
+        <item>До 100% вони змінюють гучність медіа без підсилення. Понад 100% ставлять повну гучність і додають підсилення до вашого максимуму.</item>
+        <item>Чому еквалайзер перестав працювати?</item>
+        <item>Можливо, керування перехопив інший аудіозастосунок або музичний застосунок використовує власний еквалайзер. Закрийте інший застосунок або виберіть розширений метод.</item>
+        <item>Чи підсилює він дзвінки?</item>
+        <item>Ні. Android не дозволяє застосункам змінювати звук дзвінків.</item>
+        <item>Чому підсилення починається з 0 dB?</item>
+        <item>Щоб гучний звук не заскочив вас зненацька. У налаштуваннях можна ввімкнути «Запам\'ятовувати підсилення».</item>
+    </string-array>
+    <string name="tips">Поради для цього телефона</string>
+    <string name="app_settings">Налаштування застосунку</string>
+    <string name="floating_unavailable">Цей телефон не дозволяє застосункам показувати плаваючі кнопки.</string>
+    <string name="tip_samsung">Samsung: якщо підсилення звучить неправильно або не працює, відкрийте Налаштування &gt; Звуки та вібрація &gt; Якість звуку та ефекти. Вимкніть Dolby Atmos, а якщо є масштабування UHQ, залиште лише підвищення розрядності. Застосунок Sound Assistant теж може заважати.</string>
+    <string name="tip_xiaomi">Xiaomi, Redmi та POCO: якщо підсилення чи еквалайзер не працюють, знайдіть у налаштуваннях Dolby Atmos або звукові ефекти та вимкніть їх. Якщо підсилення саме зупиняється, дозвольте автозапуск і зніміть обмеження енергозбереження для цього застосунку.</string>
+    <string name="tip_oppo">OnePlus, OPPO та realme: якщо підсилення чи еквалайзер не працюють, знайдіть у налаштуваннях Dolby Atmos або OReality та вимкніть. Якщо підсилення саме зупиняється, дозвольте фонову активність у налаштуваннях батареї цього застосунку.</string>
+    <string name="tip_huawei">Huawei та Honor: якщо підсилення чи еквалайзер не працюють, знайдіть у налаштуваннях звукові ефекти, наприклад Histen, і вимкніть їх. Якщо підсилення саме зупиняється, увімкніть ручне керування цим застосунком у розділі запуску застосунків і дозвольте роботу у фоні.</string>
+    <string name="tip_sony">Sony: якщо підсилення чи еквалайзер не працюють, вимкніть Dolby Atmos, DSEE та подібні ефекти в налаштуваннях звуку.</string>
+    <string name="tip_dolby">Якщо підсилення чи еквалайзер не працюють, знайдіть у налаштуваннях Dolby Atmos, звукові ефекти або покращення звуку та вимкніть їх.</string>
+    <string name="tip_other_apps">Зовсім немає змін? Виберіть розширений метод підсилення та закрийте інші еквалайзери й підсилювачі. Потім перевірте на сторінці «Перевірка», чи доходить підсилення до динаміка.</string>
+    <string name="tip_battery">Саме зупиняється? Багато телефонів закривають застосунки, щоб заощадити заряд. Відкрийте нижче налаштування цього застосунку й дозвольте використовувати батарею без обмежень.</string>
+    <string name="tip_bluetooth">Працює на динаміку, але не через Bluetooth чи USB-адаптер? Деякі телефони не можуть застосовувати ефекти до звуку високої роздільності. Виберіть простіший кодек Bluetooth, наприклад SBC, або вимкніть вивід високої роздільності.</string>
+    <string name="panel">Панель звуку</string>
+    <string name="floating_button">Плаваюча кнопка</string>
+    <string name="slot_media">Медіа</string>
+    <string name="slot_apps">Застосунки, що грають</string>
+    <string name="slot_ring">Дзвінок</string>
+    <string name="slot_notification">Сповіщення</string>
+    <string name="slot_alarm">Будильник</string>
+    <string name="slot_call">Розмова</string>
+    <string name="apps_short">Застосунки</string>
+    <string name="open_short">Відкрити</string>
+    <string name="close">Закрити</string>
+    <string name="pause_boost">Призупинити або продовжити підсилення</string>
+    <string name="boost_app">Підсилення %1$s</string>
+    <string name="volume_of">Гучність: %1$s</string>
+    <string name="remove_app">Прибрати: %1$s</string>
+    <string name="needs_dnd">Android захищає цю гучність. Доступ до режиму «Не турбувати» можна дозволити в налаштуваннях, розділ «Панель і кнопки гучності».</string>
+    <string name="keys_label">Кнопки гучності DownBooster</string>
+    <string name="keys_description">Дозволяє кнопкам гучності відкривати повзунки DownBooster і керувати музикою. Обробляє лише кнопки гучності. Не може читати екран і нічого нікуди не надсилає.</string>
+    <string name="keys_explanation">Android дозволяє використовувати кнопки гучності лише службі спеціальних можливостей. DownBooster використовує її тільки для цих кнопок: вона не може читати екран, а застосунок не має доступу до інтернету.\n\nНа наступній сторінці виберіть «Кнопки гучності DownBooster» і ввімкніть. Якщо Android повідомить, що налаштування обмежене, відкрийте інформацію про застосунок DownBooster, торкніться меню вгорі, виберіть «Дозволити обмежені налаштування» та спробуйте знову.</string>
+    <string name="apps_title">Гучність і підсилення для застосунків</string>
+    <string name="per_app">Вибирати застосунки для підсилення</string>
+    <string name="per_app_hint">Вимк.: підсилюється все, що ви чуєте. Увімк.: кожен застосунок можна підсилювати чи ні, з власною гучністю. Працює, поки підсилення ввімкнено.</string>
+    <string name="reach_all">Кожним застосунком зі звуком можна керувати окремо, крім деяких ігор і системних звуків.</string>
+    <string name="reach_front">Плеєри, які повідомляють про себе, керуються окремо. Для інших застосунків ваш вибір діє на весь звук, поки застосунок відкрито.</string>
+    <string name="reach_players">Зараз можна керувати лише плеєрами, які повідомляють про себе Android. Торкніться нижче, щоб охопити інші застосунки.</string>
+    <string name="access">Охопити більше застосунків</string>
+    <string name="access_hint">Доступ до даних про використання дозволяє DownBooster бачити, який застосунок відкрито, щоб застосовувати ваш вибір, поки ви ним користуєтеся. Більше він ні для чого не потрібен.\n\nЩоб керувати кожним застосунком окремо, навіть у фоні, один раз під\'єднайте телефон до комп\'ютера з налагодженням USB і виконайте:\n\n%1$s</string>
+    <string name="usage_access">Доступ до даних про використання</string>
+    <string name="copy_command">Копіювати команду</string>
+    <string name="command_copied">Команду скопійовано</string>
+    <string name="boost_others">Підсилювати всі інші застосунки</string>
+    <string name="boost_others_hint">Для застосунків без власного вибору.</string>
+    <string name="add_app">Додати застосунок</string>
+    <string name="app_playing">Зараз грає</string>
+    <string name="panel_title">Панель звуку та кнопки гучності</string>
+    <string name="panel_hint">Панель відкривається плаваючою кнопкою, а якщо ввімкнути, то й кнопками гучності.</string>
+    <string name="preview">Показати панель</string>
+    <string name="volume_keys">Кнопки гучності</string>
+    <string name="key_panel">Відкривати цю панель кнопками гучності</string>
+    <string name="key_panel_hint">Під час дзвінків, на екрані блокування та в камері лишаються кнопки гучності Android.</string>
+    <string name="key_shortcuts">Швидкі дії кнопок гучності</string>
+    <string name="key_shortcuts_hint">Утримуйте «гучніше» для наступного треку, «тихіше» для попереднього або натисніть обидві для відтворення чи паузи.</string>
+    <string name="sliders">Повзунки</string>
+    <string name="sliders_hint">Додавайте, прибирайте й змінюйте порядок елементів панелі. Також можна утримувати значок або кнопку в самій панелі та перетягнути.</string>
+    <string name="dual">Подвійний повзунок</string>
+    <string name="dual_hint" formatted="false">Показує власну гучність застосунку поруч із гучністю медіа, якщо вона нижча за 100% і застосунок не має свого повзунка.</string>
+    <string name="dnd_access">Дозволити доступ до режиму «Не турбувати»</string>
+    <string name="dnd_hint">Потрібно лише щоб зменшити гучність дзвінка чи сповіщень до беззвучної.</string>
+    <string name="looks">Вигляд панелі</string>
+    <string name="look_color">Колір</string>
+    <string name="look_light">Світло</string>
+    <string name="look_texture">Текстура</string>
+    <string name="look_size">Розмір</string>
+    <string name="look_side">Бік</string>
+    <string name="move_up">Підняти: %1$s</string>
+    <string name="move_down">Опустити: %1$s</string>
+    <string name="add_slot">Додати: %1$s</string>
+    <string name="no_setting">У цьому телефоні немає такої сторінки налаштувань.</string>
+    <string name="boost_step">Крок кнопок підсилення</string>
+    <string name="volume_step">Крок кнопок гучності</string>
+    <string name="step_hint">Наскільки змінює одне натискання + або −. Крок гучності діє й для кнопок гучності, коли вони відкривають панель.</string>
+    <string name="manner">Вимикати медіа в беззвучному режимі</string>
+    <string name="manner_hint">Вимикає медіа на динаміку, поки телефон у беззвучному режимі або на вібрації. Працює, поки ввімкнено підсилення або панель кнопок гучності.</string>
+    <string name="type_gain">Підсилення в dB</string>
+    <string name="eq_bands">Кількість смуг</string>
+    <string name="eq_bands_phone">Як у телефоні (%1$d)</string>
+    <string name="eq_bands_hint">Більше смуг — точніше налаштування. Розширений метод відтворює всі; інші припасовують їх до смуг телефона. На деяких телефонах найнижчі смуги частково перекриваються.</string>
+    <string name="why_dnd">Необов\'язково. Лише щоб зменшити гучність дзвінка чи сповіщень до беззвучної.</string>
+    <string name="why_usage">Необов\'язково. Лише щоб бачити, який застосунок відкрито, коли ви вибираєте застосунки для підсилення.</string>
+    <string name="why_dump">Необов\'язково, надати можна лише з комп\'ютера. Знаходить звук кожного застосунку, щоб підсилювати їх окремо.</string>
+    <string-array name="panel_colors">
+        <item>Колір теми</item>
+        <item>Червоний</item>
+        <item>Помаранчевий</item>
+        <item>Жовтий</item>
+        <item>Зелений</item>
+        <item>Синій</item>
+        <item>Фіолетовий</item>
+        <item>Білий</item>
+    </string-array>
+    <string-array name="panel_lights">
+        <item>Вимк.</item>
+        <item>Сяйво</item>
+        <item>Пульсівне сяйво</item>
+    </string-array>
+    <string-array name="panel_textures">
+        <item>Гладка</item>
+        <item>Лінії</item>
+        <item>Плетиво</item>
+        <item>Крапки</item>
+    </string-array>
+    <string-array name="panel_sizes">
+        <item>Малий</item>
+        <item>Середній</item>
+        <item>Великий</item>
+    </string-array>
+    <string-array name="panel_sides">
+        <item>Найближчий</item>
+        <item>Ліворуч</item>
+        <item>Праворуч</item>
+    </string-array>
+    <string name="vibe_title">Візерунки вібрації</string>
+    <string name="vibe_hint">Малюйте на шкалі часу: зліва направо 2 секунди, що вище, то сильніше. Або складіть кнопками, по десятій частці секунди.</string>
+    <string name="vibe_no_strength">Малюйте на шкалі часу: зліва направо 2 секунди. Цей телефон вібрує лише з однією силою, тож слабка, середня й сильна відчуваються однаково.</string>
+    <string name="vibe_missing">У цьому телефоні немає вібромотора: візерунки можна малювати, але не відчути.</string>
+    <string name="vibe_timeline">Шкала вібрації</string>
+    <string name="vibe_none">Пауза</string>
+    <string name="vibe_low">Слабко</string>
+    <string name="vibe_mid">Середньо</string>
+    <string name="vibe_high">Сильно</string>
+    <string name="vibe_try">Спробувати</string>
+    <string name="vibe_clear">Очистити</string>
+    <string name="vibe_edit">Змінити</string>
+    <string name="vibe_full">Візерунок заповнено. Він може тривати 2 секунди.</string>
+    <string name="vibe_empty">Спочатку щось намалюйте.</string>
+    <string name="vibe_nothing">У вас ще немає збережених візерунків.</string>
+    <string name="when_on">Коли підсилення вмикається</string>
+    <string name="when_off">Коли підсилення вимикається</string>
+    <string name="when_limit">Коли підсилення досягає межі</string>
+    <string name="vibe_scope">Це лише для DownBooster. Рингтон та інші застосунки не змінюються.</string>
+    <string name="voice_title">Зміна голосу</string>
+    <string name="voice_hint">Запишіть голос, виберіть ефект, а потім прослухайте, збережіть або поділіться. Працює із записами, зробленими тут, але не в дзвінках та інших застосунках: Android не дозволяє застосунку змінювати їхній мікрофон.</string>
+    <string name="voice_record">Записати</string>
+    <string name="voice_stop">Зупинити запис</string>
+    <string name="voice_effect">Ефект</string>
+    <string name="voice_none">Немає</string>
+    <string name="voice_robot">Робот</string>
+    <string name="voice_deep">Низький</string>
+    <string name="voice_high">Високий</string>
+    <string name="voice_echo">Луна</string>
+    <string name="voice_lofi">Lo-fi</string>
+    <string name="voice_name">%1$s (%2$d:%3$02d)</string>
+    <string name="voice_play">Відтворити</string>
+    <string name="voice_share">Поділитися</string>
+    <string name="voice_saved">Запис збережено</string>
+    <string name="voice_failed">Не вдалося записати. Можливо, мікрофон використовує інший застосунок або дзвінок.</string>
+    <string name="voice_no_microphone">Для зміни голосу потрібен мікрофон.</string>
+    <string name="voice_delete_all">Видалити всі записи</string>
+    <string name="voice_delete_sure">Це не можна скасувати.</string>
+    <string name="voice_privacy">Записи зберігаються в цьому застосунку, до 3 хвилин кожен, поки ви не видалите їх або застосунок. Мікрофон увімкнено лише під час запису.</string>
+    <string name="why_vibrate">Відтворює створені вами візерунки вібрації.</string>
+    <string name="customize">Налаштувати цю сторінку</string>
+    <string name="customize_hint">Маленька копія показує, як це виглядатиме. Вимикач завжди лишається вгорі.</string>
+    <string name="customize_reset">Повернути початковий вигляд</string>
+    <string name="section_knob">Регулятор підсилення</string>
+    <string name="section_quick">Швидкі кнопки гучності</string>
+    <string name="section_player">Плеєр унизу</string>
+    <string name="section_bass">Баси й віртуалізатор</string>
+    <string name="section_presets">Пресети еквалайзера</string>
+    <string name="panel_buttons">Кнопки панелі</string>
+    <string name="together_title">Звук кількох застосунків одночасно</string>
+    <string name="together_hint">Зазвичай один застосунок стає на паузу, коли починає грати інший. Вибрані тут застосунки більше не переривають інших, і обидва грають далі.</string>
+    <string name="together_all">Вибрати всі застосунки</string>
+    <string name="together_all_sure">Буде вибрано всі застосунки: %1$d. Деякі можуть відмовитися грати. Це можна скасувати.</string>
+    <string name="together_apply">Застосувати</string>
+    <string name="together_off">Вимкнути й повернути все як було</string>
+    <string name="together_needs">Звичайному застосунку не дозволено це змінювати. Потрібно один раз під\'єднати комп\'ютер через USB або, якщо хочете, скористатися безкоштовним застосунком Shizuku. Кнопка «Застосувати» покаже команду.</string>
+    <string name="together_shizuku">Shizuku запущено, тож «Застосувати» спрацює одразу.</string>
+    <string name="together_warning">Деякі застосунки відмовляються так грати або втрачають кнопки медіа. Тоді приберіть застосунок і застосуйте знову. Вимкніть це перед видаленням DownBooster, бо налаштування лишається в Android.</string>
+    <string name="together_active">грає разом</string>
+    <string name="together_waiting">ще не застосовано</string>
+    <string name="together_undo_waiting">буде відновлено</string>
+    <string name="together_done">Готово</string>
+    <string name="together_failed">Спрацювало не для всіх застосунків. Перевірте список і спробуйте знову.</string>
+    <string name="together_computer">Під\'єднайте телефон до комп\'ютера з налагодженням USB і виконайте це там. Потім поверніться й натисніть «Готово», щоб пізніше це можна було скасувати.</string>
+    <string name="together_did_it">Готово</string>
+    <string name="use_shizuku">Використати Shizuku</string>
+    <string name="why_shizuku">Необов\'язково. Лише якщо ви користуєтеся Shizuku: дозволяє DownBooster просити його про вибрані вами зміни.</string>
+    <string name="effect_blocked">Можливо, не працює: %1$s. Android досі тримає ефекти з минулого запуску застосунку. Перезавантажте телефон або підсилюйте окремі застосунки.</string>
+    <string name="panel_buttons_hint">Додавайте, прибирайте або переміщуйте. Без кнопки «Закрити» торкніться будь-де поза панеллю, щоб закрити її.</string>
+    <string name="loud_ask">Запитувати перед підняттям вище +12 dB</string>
+    <string name="group_boost">Підсилення</string>
+    <string name="group_boost_about">Максимум, баси, метод</string>
+    <string name="group_volume">Гучність</string>
+    <string name="group_volume_about">Беззвучний режим, розмір кроку</string>
+    <string name="group_tools">Застосунки та інструменти</string>
+    <string name="group_tools_about">Кілька застосунків одночасно, гучність для кожного, зміна голосу</string>
+    <string name="group_panel">Плаваюче керування</string>
+    <string name="group_panel_about">Плаваюча кнопка, панель звуку, кнопки гучності</string>
+    <string name="group_look">Вигляд</string>
+    <string name="group_look_about">Мова, тема, розташування, вібрація</string>
+    <string name="group_help">Довідка та про застосунок</string>
+    <string name="group_help_about">Повідомити про проблему, поради, запитання, ліцензія</string>
+    <string name="group_eq_more">Більше налаштувань еквалайзера</string>
+    <string name="group_eq_more_about">Кількість смуг, збережені пресети, імпорт, копіювання</string>
+    <string name="group_sliders_about">Вибір і порядок</string>
+    <string name="group_looks_about">Колір, світло, текстура, розмір, бік</string>
+    <string name="group_keys_about">Відкрити панель, перемикати треки</string>
+    <string name="expanded">Розгорнуто</string>
+    <string name="collapsed">Згорнуто</string>
+    <string name="add_app_plus">+ Додати застосунок</string>
+    <string name="access_ways">Як охопити більше застосунків</string>
+    <string name="customize_boost">Розташування вкладок і сторінки «Підсилення»</string>
+    <string name="key_app">Кнопки гучності керують відкритим застосунком</string>
+    <string name="key_app_hint" formatted="false">Поки застосунок, яким ви керуєте, відкрито й він грає, кнопки змінюють його гучність і не чіпають гучність медіа. На 100% вони збільшують гучність медіа. Потрібно ввімкнути підсилення та «Вибирати застосунки для підсилення»; найкраще працює з доступом до даних про використання.</string>
+    <string name="tabs">Вкладки</string>
+    <string name="tabs_about">Порядок: «Підсилення», «Еквалайзер», «Перевірка»</string>
+    <string name="tabs_hint">Перша відкривається під час запуску. «Підсилення» та «Налаштування» лишаються завжди.</string>
+    <string name="parts">Сторінка «Підсилення»</string>
+    <string name="parts_about">Коло або смуга, плеєр, спектр і порядок</string>
+    <string name="group_timer">Таймер сну та запам\'ятовування підсилення</string>
+    <string name="group_timer_about">Таймер: %1$s · Запам\'ятовувати: %2$s</string>
+    <string name="yes_on">Увімк.</string>
+    <string name="no_sub_bass">Суббас вимкнено: у цьому телефоні немає потрібного ефекту.</string>
+    <string name="volume">Гучність</string>
+    <string name="theme_amoled">Чорний AMOLED</string>
+    <string name="theme_phone">Кольори шпалер</string>
+    <string name="theme_midnight">Північ</string>
+    <string name="theme_forest">Ліс</string>
+    <string name="theme_plum">Слива</string>
+    <string name="theme_sunset">Захід сонця</string>
+    <string name="theme_cream">Кремовий</string>
+    <string name="theme_own">Моя тема</string>
+    <string name="theme_own_about">Тло й основний колір</string>
+    <string name="background">Тло</string>
+    <string name="back_amoled">Чорний AMOLED</string>
+    <string name="back_black">Чорне із сірими картками</string>
+    <string name="back_dark">Темно-сіре</string>
+    <string name="back_midnight">Опівнічне синє</string>
+    <string name="back_forest">Лісове зелене</string>
+    <string name="back_plum">Слива</string>
+    <string name="back_coffee">Кава</string>
+    <string name="back_light">Світла</string>
+    <string name="back_cream">Кремовий</string>
+    <string name="back_phone_dark">Кольори шпалер, темні</string>
+    <string name="back_phone_light">Кольори шпалер, світлі</string>
+    <string name="accent">Основний колір</string>
+    <string name="accent_shade">Відтінок</string>
+    <string name="accent_hint">Якщо колір погано читається на тлі, використовується найближчий читабельний відтінок.</string>
+    <string-array name="eq_dial_styles">
+        <item>Кола</item>
+        <item>Смуги</item>
+    </string-array>
+    <string name="save_preset">Зберегти як пресет</string>
+    <string name="preset_custom">Власний</string>
+    <string name="eq_part_bands">Повзунки смуг</string>
+    <string name="eq_part_fine">Точне налаштування однієї смуги</string>
+    <string name="eq_size">Висота повзунків смуг</string>
+    <string name="customize_eq">Розташування на сторінці «Еквалайзер»</string>
+    <string name="customize_eq_hint">Маленька копія показує, як це виглядатиме. Пресети й вимикач завжди лишаються вгорі.</string>
+    <string name="customize_eq_parts">Частини сторінки</string>
+    <string name="customize_eq_parts_about">Перемістіть, сховайте або поверніть їх</string>
+    <string name="part_card">Картки</string>
+    <string name="part_bar">Кнопки й порожні смуги</string>
+    <string name="part_line">Рамки карток</string>
+    <string name="part_text">Текст</string>
+    <string name="part_dim">Дрібний текст</string>
+    <string name="part_on_accent">Текст на основному кольорі</string>
+    <string name="part_panel_back">Тло панелі</string>
+    <string name="part_panel_bar">Кнопки й порожні смуги панелі</string>
+    <string name="part_panel_accent">Смуги й світло панелі</string>
+    <string name="part_panel_text">Текст панелі</string>
+    <string name="part_float_back">Тло плаваючої кнопки</string>
+    <string name="part_float_edge">Край плаваючої кнопки</string>
+    <string name="part_float_text">Текст плаваючої кнопки</string>
+    <string name="part_widget_back">Тло віджета</string>
+    <string name="part_widget_text">Текст віджета</string>
+    <string name="part_widget_level">Рівень підсилення у віджеті</string>
+    <string name="exact_colors">Кольори панелі та кнопки (hex)</string>
+    <string name="exact_panel_about">Будь-який колір для панелі та плаваючої кнопки</string>
+    <string name="exact_page">Якщо змінити один із них, він стане частиною «Моєї теми». Кольори з автоматичним вибором підлаштовуються під інші.</string>
+    <string name="exact_pieces">Кольори кіл і смуг (hex)</string>
+    <string name="exact_windows">Кольори кнопки та віджета (hex)</string>
+    <string name="exact_reset">Повернути всі кольори до автоматичних</string>
+    <string name="color_auto">Автоматично</string>
+    <string name="color_hint">#RRGGBB</string>
+    <string name="color_hue">Тон</string>
+    <string name="color_strength">Насиченість</string>
+    <string name="color_light">Яскравість</string>
+    <string name="color_format">Введіть шість знаків від 0 до 9 та від A до F, наприклад FF3B3B.</string>
+    <string name="color_unseen">Так не можна: щось стане невидимим.</string>
+    <string name="color_hard">Із цим кольором щось може погано читатися.</string>
+    <string name="color_fine">Легко читається.</string>
+    <string name="floating_removed">Плаваючу кнопку вимкнено. Її можна знову ввімкнути в налаштуваннях.</string>
+    <string-array name="boost_shapes">
+        <item>Круглий регулятор</item>
+        <item>Велика смуга</item>
+    </string-array>
+    <string name="tap_to_play">Торкніться, щоб увімкнути музику</string>
+    <string name="playing">Зараз грає</string>
+    <string name="theme_ready">Готова тема</string>
+    <string name="exact_page_title">Кольори сторінки (hex)</string>
+    <string name="exact_page_about">Тло, картки, кнопки й текст</string>
+    <string name="exact_pieces_about">Підсилення, баси, еквалайзер і спектр</string>
+    <string name="exact_windows_about">Панель звуку, плаваюча кнопка та віджет</string>
+    <string name="floating_hide">Сховати поки що</string>
+    <string name="floating_off">Вимкнути</string>
+    <string name="floating_hidden">Плаваючу кнопку сховано. Вона повернеться, коли ви відкриєте DownBooster.</string>
+    <string name="other_eq">Для %1$s увімкнено ще один еквалайзер. Він додається до ваших налаштувань тут, тож вони можуть звучати неправильно або здаватися марними. Вимкніть його в налаштуваннях %1$s, зазвичай у розділі «Еквалайзер», і знову ввімкніть музику.</string>
+    <string name="open_app">Відкрити %1$s</string>
+    <string name="keep_both">Залишити обидва</string>
+    <string name="manage_vibes">Мої візерунки</string>
+    <string name="phone_language">Використовувати мову телефона</string>
+</resources>

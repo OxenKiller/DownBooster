@@ -1,0 +1,520 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="boost">ブースト</string>
+    <string name="equalizer">イコライザー</string>
+    <string name="settings">設定</string>
+    <string name="back">戻る</string>
+    <string name="speaker">スピーカー</string>
+    <string name="wired">有線ヘッドホン</string>
+    <string name="bluetooth">Bluetooth</string>
+    <string name="on_for">オン: %1$s</string>
+    <string name="off_for">オフ: %1$s</string>
+    <string name="off">オフ</string>
+    <string name="hear_original">元の音を聞く</string>
+    <string name="hear_boosted">ブースト後を聞く</string>
+    <string name="db">%1$+.1f dB</string>
+    <string name="percent">%1$d%%</string>
+    <string name="hz">%1$s Hz</string>
+    <string name="khz">%1$s kHz</string>
+    <string name="media_volume">メディアの音量</string>
+    <string name="previous">前の曲</string>
+    <string name="play">再生または一時停止</string>
+    <string name="next">次の曲</string>
+    <string name="less">%1$sを下げる</string>
+    <string name="more">%1$sを上げる</string>
+    <string name="band_previous">低い帯域</string>
+    <string name="band_next">高い帯域</string>
+    <string name="band_down">帯域を下げる</string>
+    <string name="band_up">帯域を上げる</string>
+    <string name="presets">プリセット</string>
+    <string name="save">保存</string>
+    <string name="name">名前</string>
+    <string name="save_hint">既存の名前で保存すると置き換えられます。</string>
+    <string name="copy">カーブをコピー</string>
+    <string name="paste">カーブを貼り付け</string>
+    <string name="copied">カーブをコピーしました</string>
+    <string name="paste_failed">クリップボードに GraphicEQ カーブがありません。</string>
+    <string name="paste_hint">バーの上をなぞってカーブを描くか、AutoEq プロジェクトのヘッドホン補正などの GraphicEQ カーブを貼り付けてください。</string>
+    <string name="bass">低音ブースト</string>
+    <string name="surround">バーチャライザー</string>
+    <string name="max_boost">ブーストの上限</string>
+    <string name="timer">スリープタイマー</string>
+    <string name="minutes">%1$d分</string>
+    <string name="outputs_hint">スピーカー、有線ヘッドホン、Bluetooth は、それぞれ別の音の設定を記憶します。</string>
+    <string name="setting">%1$s: %2$s</string>
+    <string name="boost_off">ブースト オフ</string>
+    <string name="boost_level">ブースト %1$+.1f dB</string>
+    <string name="output_timer">%1$s、%2$d分後にオフ</string>
+    <string name="quieter">小さく</string>
+    <string name="louder">大きく</string>
+    <string name="turn_off">オフにする</string>
+    <string name="channel">ブーストの操作</string>
+    <string name="widget_description">ホーム画面からブーストを変更</string>
+    <string-array name="eq_presets">
+        <item>フラット</item>
+        <item>低音</item>
+        <item>重低音</item>
+        <item>高音</item>
+        <item>ボーカル</item>
+        <item>ロック</item>
+        <item>ポップ</item>
+        <item>ヒップホップ</item>
+        <item>R&amp;B</item>
+        <item>ジャズ</item>
+        <item>ブルース</item>
+        <item>クラシック</item>
+        <item>ピアノ</item>
+        <item>アコースティック</item>
+        <item>フォーク</item>
+        <item>カントリー</item>
+        <item>ラテン</item>
+        <item>ダンス</item>
+        <item>エレクトロニック</item>
+        <item>ヘビーメタル</item>
+        <item>ラウンジ</item>
+        <item>小さな部屋</item>
+        <item>大きな部屋</item>
+        <item>ホール</item>
+    </string-array>
+    <string name="headphone_hint">バーチャライザーはヘッドホンで最もはっきり聞こえます。スマートフォンのスピーカーは小さいため、超低音を再生できません。</string>
+    <string name="eq_missing">このスマートフォンには DownBooster が使えるイコライザーがありません。</string>
+    <string name="effect_failed">%1$sが動作していません：このスマートフォンに拒否されました。</string>
+    <string name="effect_taken">%1$sが動作していません：別のオーディオアプリが制御しています。そのアプリを閉じて、DownBooster をオフにしてからもう一度オンにしてください。</string>
+    <string name="engine">ブースト方式</string>
+    <string name="automatic">自動</string>
+    <string name="loudness_enhancer">標準 (LoudnessEnhancer)</string>
+    <string name="dynamics_processing">高度 (DynamicsProcessing)</string>
+    <string name="engine_hint">ブーストやイコライザーに効果がない場合は「高度」を選んでください。音楽アプリが独自のイコライザーを使っている間、Android がもう一方の方式を無効にすることがあります。変更するとブーストは 0 dB に戻ります。</string>
+    <string name="engine_now">使用中：%1$s</string>
+    <string name="audible_title">ブーストは聞こえますか？</string>
+    <string name="audible_message">Android がこのアプリに知らせずにブーストを無視することがあります。音が大きくなっていなければ、DownBooster は別の方式を使えます。</string>
+    <string name="audible_yes">はい</string>
+    <string name="audible_no">いいえ、方式を変更</string>
+    <string name="check">テスト</string>
+    <string name="check_hint">ブーストの有無でスピーカーの実際の音の大きさを測ります。音楽を一時停止し、現在のメディア音量で一定の音を約15秒間再生します。静かな部屋でスマートフォンを動かさず、スピーカーとマイクをふさがないでください。</string>
+    <string name="check_start">サウンドテストを開始</string>
+    <string name="check_stop">停止</string>
+    <string name="check_now">現在のレベル</string>
+    <string name="check_original">元の音</string>
+    <string name="check_boosted">ブースト後</string>
+    <string name="check_idle">ブーストをオンにしてからテストを開始してください。</string>
+    <string name="check_comparing">比較中です。約15秒間、元の音とブースト後の音が切り替わります。</string>
+    <string name="check_result">測定値 %1$s、設定値 %2$s。</string>
+    <string name="check_works">ブーストは動作しています。</string>
+    <string name="check_partly">大きくなりましたが、設定値より小さいです。スピーカーが限界か、部屋が騒がしい可能性があります。メディアの音量を下げてお試しください。</string>
+    <string name="check_switch">ブーストがスピーカーに届いていません。設定でブースト方式を「高度」に変更し、もう一度確認してください。</string>
+    <string name="check_nothing">はっきりした違いがありません。スピーカーが限界の可能性があります。メディアの音量を下げてもう一度確認してください。</string>
+    <string name="check_silent">マイクに音が入っていません。スマートフォンのクイック設定でマイクへのアクセスがオンか確認してください。</string>
+    <string name="check_failed">マイクまたはスピーカーを使用できません。別のアプリか通話が使用している可能性があります。</string>
+    <string name="check_no_permission">サウンドテストにはマイクが必要です。</string>
+    <string name="check_needs_boost">先にブーストを +3 dB 以上に上げてください。</string>
+    <string name="check_needs_speaker">これはスマートフォンのスピーカーでのみ使えます。</string>
+    <string name="check_needs_volume">先にメディアの音量を少し上げてください。</string>
+    <string name="check_noisy">部屋の音がスマートフォンより大きいため測定できません。メディアの音量を上げるか静かな場所に移動して、もう一度確認してください。</string>
+    <string name="check_privacy">測るのは音の大きさだけです。音は録音も保存もされず、このアプリはインターネットに接続できません。レベルは相対値で、校正済みの騒音計ではありません。</string>
+    <string name="thanks">わかりました</string>
+    <string name="method_switched">別の方式に切り替えました</string>
+    <string name="method_switched_message">ブーストは 0 dB に戻りました。%1$s まで上げて、もう一度聞いてみてください。</string>
+    <string name="set_boost">%1$s に設定</string>
+    <string name="do_it_myself">自分で設定する</string>
+    <string name="sorry">申し訳ありません。この機種には修正が必要です</string>
+    <string name="sorry_message">どちらの方式も動作しませんでした。機種名を含むレポートが修正に役立ちます。</string>
+    <string name="not_now">後で</string>
+    <string name="report">問題を報告</string>
+    <string name="report_public">GitHub を開くとこのレポートがコピーされますが、何も送信されません。報告する場合はそこに貼り付けてください。GitHub の報告は公開され、アカウントが必要です。先に内容をお読みください：</string>
+    <string name="report_copy_only">何も送信されません。このレポートをコピーして自分で共有できます：</string>
+    <string name="copy_report">コピー</string>
+    <string name="open_github">GitHub を開く</string>
+    <string name="report_copied">レポートをコピーしました</string>
+    <string name="open_for_more">+12 dB を超えるにはアプリを開いてください。</string>
+    <string name="floating">フローティングボタン</string>
+    <string name="floating_hint">ブーストがオンの間、他のアプリの上に表示される小さなボタンです。タップでスライダーを表示、ドラッグで移動、長押しして上下にスライドするとブーストを変更できます。× に重ねると次に DownBooster を開くまで非表示になり、電源マークに重ねるとオフになります。</string>
+    <string name="floating_permission">DownBooster を他のアプリの上に表示することを許可してから戻ってください。</string>
+    <string name="limit_note">ほとんどの音楽はすでに最大に近いため、+12 dB を超えるブーストは主に小さい音に役立ちます。</string>
+    <string name="loud_title">+12 dB を超えますか？</string>
+    <string name="loud_warning">これほど大きなブーストは音を歪ませ、スピーカーや聴力を傷める可能性があります。ゆっくり上げてください。</string>
+    <string name="loud_accept">許可</string>
+    <string name="loud_decline">+12 dB のまま</string>
+    <string name="mute">ミュート</string>
+    <string name="max">最大</string>
+    <string name="eq_switch">イコライザーと低音</string>
+    <string name="manage">保存したプリセット</string>
+    <string name="import_file">プリセットをインポート</string>
+    <string name="export_file">プリセットをエクスポート</string>
+    <string name="use_preset">使う</string>
+    <string name="replace_preset">現在のカーブに置き換える</string>
+    <string name="rename">名前を変更</string>
+    <string name="delete">削除</string>
+    <string name="no_saved">保存したプリセットはまだありません。</string>
+    <string name="name_taken">同じ名前のプリセットがすでにあります。</string>
+    <string name="wrong_bands">そのプリセットは別のイコライザー用です。</string>
+    <string name="file_failed">そのファイルは使えませんでした。</string>
+    <string name="exported">プリセットをエクスポートしました</string>
+    <string name="imported">インポートしたプリセット：%1$d</string>
+    <string name="sub_bass">超低音</string>
+    <string name="help_for">%1$sについて</string>
+    <string name="bass_help">ドラムやベースなどの低い音を強くします。音が割れる場合は下げてください。</string>
+    <string name="sub_bass_help">最も低い音だけを持ち上げます。スマートフォンのスピーカーでは再生できないため、良いヘッドホンか大きなスピーカーを使ってください。</string>
+    <string name="surround_help">音楽に包まれるように音を広げます。ヘッドホンでもスピーカーでも動作し、ヘッドホンで最もはっきりします。</string>
+    <string name="no_surround">バーチャライザーはオフです：この機種にはこの効果がありません。</string>
+    <string name="no_bass">低音はオフです：この機種にはこの効果がありません。</string>
+    <string name="paused">ブーストを一時停止中</string>
+    <string name="turn_on">オンにする</string>
+    <string name="stop">停止</string>
+    <string name="memory">ブーストを記憶</string>
+    <string name="memory_hint">オフ：毎回 0 dB から始まります。オン：前回のブーストから始まりますが、+12 dB を超えることはありません。</string>
+    <string name="bass_intensity">低音の強さ</string>
+    <string name="vibration">振動の強さ</string>
+    <string name="theme">テーマ</string>
+    <string name="theme_black_red">黒と赤</string>
+    <string name="theme_light">ライト</string>
+    <string name="theme_dark">ダーク</string>
+    <string name="theme_system">端末に合わせてライトまたはダーク</string>
+    <string name="language">言語</string>
+    <string name="system_language">端末と同じ</string>
+    <string name="spectrum">スペクトラムバー</string>
+    <string name="spectrum_hint">ブーストページで音楽に合わせて動くバーです。ブースト前の音を測ります。</string>
+    <string name="spectrum_explanation">再生中の音をアプリが見るには、Android のマイク権限が必要です。バーが読むのは音楽そのもので、マイクではありません。何も録音・保存されず、このアプリはインターネットに接続できません。</string>
+    <string name="spectrum_no_permission">スペクトラムバーにはマイクの権限が必要です。</string>
+    <string name="spectrum_failed">この機種ではスペクトラムバーを使えません。</string>
+    <string name="go_on">続ける</string>
+    <string name="faq">よくある質問</string>
+    <string name="permissions">権限</string>
+    <string name="source">ソースコード</string>
+    <string name="source_unpublished">ソースコードはまだ公開されていません。</string>
+    <string name="license">ライセンス：AGPL-3.0-or-later</string>
+    <string name="why_audio">ブーストとイコライザーを適用し、メディアの音量を変更します。</string>
+    <string name="why_service">他のアプリの使用中もブーストを保ちます。</string>
+    <string name="why_notifications">任意。通知にブーストの操作を表示します。</string>
+    <string name="why_overlay">任意。フローティングボタン専用です。</string>
+    <string name="why_microphone">任意。サウンドテスト、スペクトラムバー、ボイスチェンジャー専用です。音を保存するのはボイスチェンジャーだけで、「録音」を押したときに限ります。</string>
+    <string name="why_unknown">Android が追加したもので、このアプリは使いません。</string>
+    <string name="no_internet">DownBooster にはインターネットの権限がないため、どこにも何も送信できません。</string>
+    <string-array name="vibration_levels">
+        <item>オフ</item>
+        <item>弱</item>
+        <item>中</item>
+        <item>強</item>
+    </string-array>
+    <string-array name="faq">
+        <item>音が大きくならないのはなぜ？</item>
+        <item>Android の効果を無視する機種があります。設定でブースト方式を「高度」に変更し、テストページで違いを測ってください。</item>
+        <item>+12 dB を超えると違いが小さいのはなぜ？</item>
+        <item>ほとんどの音楽はすでに最大に近く、余裕がないためです。さらにブーストすると、主に音の小さい動画や録音に役立ちます。</item>
+        <item>安全ですか？</item>
+        <item>大きな音は聴力を、強いブーストは小さなスピーカーを傷める可能性があります。ゆっくり上げ、音が割れたら下げてください。</item>
+        <item>クイックボタンの働きは？</item>
+        <item>100% まではブーストなしでメディアの音量を設定します。100% を超えるとメディア音量を最大にし、上限までブーストを加えます。</item>
+        <item>イコライザーが止まったのはなぜ？</item>
+        <item>別のオーディオアプリが制御しているか、音楽アプリが独自のイコライザーを使っている可能性があります。そのアプリを閉じるか、「高度」を選んでください。</item>
+        <item>通話もブーストされますか？</item>
+        <item>いいえ。Android ではアプリが通話の音を変更できません。</item>
+        <item>ブーストが 0 dB から始まるのはなぜ？</item>
+        <item>大きな音で驚かせないためです。設定で「ブーストを記憶」をオンにできます。</item>
+    </string-array>
+    <string name="tips">この機種のヒント</string>
+    <string name="app_settings">アプリの設定</string>
+    <string name="floating_unavailable">この機種ではアプリのフローティングボタンを表示できません。</string>
+    <string name="tip_samsung">Samsung：ブーストの音がおかしい、または効果がない場合は、設定 &gt; サウンドとバイブ &gt; 音質とエフェクトを開きます。Dolby Atmos をオフにし、UHQ アップスケーラーがあればビットのみに設定してください。Sound Assistant アプリが影響することもあります。</string>
+    <string name="tip_xiaomi">Xiaomi、Redmi、POCO：ブーストやイコライザーに効果がない場合は、設定で Dolby Atmos またはサウンドエフェクトを検索してオフにします。勝手に止まる場合は、自動起動を許可し、このアプリのバッテリーセーバーを制限なしにしてください。</string>
+    <string name="tip_oppo">OnePlus、OPPO、realme：ブーストやイコライザーに効果がない場合は、設定で Dolby Atmos または OReality を検索してオフにします。勝手に止まる場合は、このアプリのバッテリー設定でバックグラウンド動作を許可してください。</string>
+    <string name="tip_huawei">Huawei、Honor：ブーストやイコライザーに効果がない場合は、設定で Histen などのサウンドエフェクトを検索してオフにします。勝手に止まる場合は、アプリ起動でこのアプリを手動管理にし、バックグラウンドでの実行を許可してください。</string>
+    <string name="tip_sony">Sony：ブーストやイコライザーに効果がない場合は、音の設定で Dolby Atmos、DSEE などの効果をオフにしてください。</string>
+    <string name="tip_dolby">ブーストやイコライザーに効果がない場合は、設定で Dolby Atmos、サウンドエフェクト、音質向上を検索してオフにしてください。</string>
+    <string name="tip_other_apps">まったく変わりませんか？ブースト方式を「高度」にし、他のイコライザーやブースターアプリを閉じてください。その後、テストページでブーストがスピーカーに届いているか確認できます。</string>
+    <string name="tip_battery">勝手に止まりますか？多くの機種はバッテリー節約のためにアプリを終了します。下からこのアプリの設定を開き、バッテリーの無制限使用を許可してください。</string>
+    <string name="tip_bluetooth">スピーカーでは動くのに、Bluetooth や USB アダプターでは動きませんか？ハイレゾ音声に効果を適用できない機種があります。SBC などの簡単な Bluetooth コーデックを選ぶか、ハイレゾ出力をオフにしてください。</string>
+    <string name="panel">サウンドパネル</string>
+    <string name="floating_button">フローティングボタン</string>
+    <string name="slot_media">メディア</string>
+    <string name="slot_apps">再生中のアプリ</string>
+    <string name="slot_ring">着信音</string>
+    <string name="slot_notification">通知</string>
+    <string name="slot_alarm">アラーム</string>
+    <string name="slot_call">通話</string>
+    <string name="apps_short">アプリ</string>
+    <string name="open_short">開く</string>
+    <string name="close">閉じる</string>
+    <string name="pause_boost">ブーストを一時停止または再開</string>
+    <string name="boost_app">ブースト %1$s</string>
+    <string name="volume_of">%1$sの音量</string>
+    <string name="remove_app">%1$sを削除</string>
+    <string name="needs_dnd">この音量は Android に保護されています。設定の「パネルと音量キー」でサイレントモードへのアクセスを許可できます。</string>
+    <string name="keys_label">DownBooster 音量キー</string>
+    <string name="keys_description">音量キーで DownBooster のスライダーを開き、音楽を操作できるようにします。音量キーだけを扱います。画面を読み取ることはできず、どこにも何も送信しません。</string>
+    <string name="keys_explanation">Android では、ユーザー補助サービスだけが音量キーを使えます。DownBooster はこのキーのためだけに使います。画面を読み取ることはできず、アプリはインターネットに接続できません。\n\n次のページで「DownBooster 音量キー」を選んでオンにしてください。制限付き設定と表示された場合は、DownBooster のアプリ情報を開き、上部のメニューから「制限付き設定を許可」を選んで、もう一度お試しください。</string>
+    <string name="apps_title">アプリごとの音量とブースト</string>
+    <string name="per_app">ブーストするアプリを選ぶ</string>
+    <string name="per_app_hint">オフ：聞こえるすべての音をブーストします。オン：アプリごとにブーストの有無と音量を設定できます。ブーストがオンの間だけ動作します。</string>
+    <string name="reach_all">一部のゲームとシステム音を除き、音を出すアプリを個別に操作できます。</string>
+    <string name="reach_front">自分を通知する音楽プレーヤーは個別に操作できます。その他のアプリでは、そのアプリを開いている間、選択がすべての音に適用されます。</string>
+    <string name="reach_players">今は、Android に自分を通知する音楽プレーヤーだけを操作できます。他のアプリも操作するには下をタップしてください。</string>
+    <string name="access">操作できるアプリを増やす</string>
+    <string name="access_hint">使用状況へのアクセスを許可すると、DownBooster はどのアプリが開いているかを確認し、使用中に選択を適用できます。他の目的には使いません。\n\nバックグラウンドも含めてすべてのアプリを個別に操作するには、USB デバッグでスマートフォンをパソコンに一度接続し、次を実行してください：\n\n%1$s</string>
+    <string name="usage_access">使用状況へのアクセス</string>
+    <string name="copy_command">コマンドをコピー</string>
+    <string name="command_copied">コマンドをコピーしました</string>
+    <string name="boost_others">他のすべてのアプリをブースト</string>
+    <string name="boost_others_hint">個別に設定していないアプリ用です。</string>
+    <string name="add_app">アプリを追加</string>
+    <string name="app_playing">再生中</string>
+    <string name="panel_title">サウンドパネルと音量キー</string>
+    <string name="panel_hint">パネルはフローティングボタンから開きます。オンにすれば音量キーからも開けます。</string>
+    <string name="preview">パネルを表示</string>
+    <string name="volume_keys">音量キー</string>
+    <string name="key_panel">音量キーでこのパネルを開く</string>
+    <string name="key_panel_hint">通話、ロック画面、カメラでは Android 本来の音量キーが使われます。</string>
+    <string name="key_shortcuts">音量キーのショートカット</string>
+    <string name="key_shortcuts_hint">音量大の長押しで次の曲、音量小の長押しで前の曲、両方を押すと再生または一時停止します。</string>
+    <string name="sliders">スライダー</string>
+    <string name="sliders_hint">パネルに表示する項目を追加、削除、並べ替えできます。パネル内のアイコンやボタンを長押ししてドラッグすることもできます。</string>
+    <string name="dual">デュアルスライダー</string>
+    <string name="dual_hint" formatted="false">アプリ自体の音量が 100% 未満で専用スライダーがないとき、メディアの音量の横に表示します。</string>
+    <string name="dnd_access">サイレントモードへのアクセスを許可</string>
+    <string name="dnd_hint">着信音や通知の音量を無音まで下げるときだけ必要です。</string>
+    <string name="looks">パネルのスタイル</string>
+    <string name="look_color">色</string>
+    <string name="look_light">光</string>
+    <string name="look_texture">質感</string>
+    <string name="look_size">サイズ</string>
+    <string name="look_side">位置</string>
+    <string name="move_up">%1$sを上へ移動</string>
+    <string name="move_down">%1$sを下へ移動</string>
+    <string name="add_slot">%1$sを追加</string>
+    <string name="no_setting">この機種にはその設定ページがありません。</string>
+    <string name="boost_step">ブーストボタンの幅</string>
+    <string name="volume_step">音量ボタンの幅</string>
+    <string name="step_hint">+ または − を1回押したときの変化量です。音量の幅は、音量キーでパネルを開くときにも適用されます。</string>
+    <string name="manner">サイレント時にメディアをミュート</string>
+    <string name="manner_hint">スマートフォンがサイレントまたはバイブの間、スピーカーのメディアをミュートします。ブーストまたは音量キーのパネルがオンの間に動作します。</string>
+    <string name="type_gain">ゲイン (dB)</string>
+    <string name="eq_bands">帯域の数</string>
+    <string name="eq_bands_phone">この機種の帯域 (%1$d)</string>
+    <string name="eq_bands_hint">帯域が多いほど細かく調整できます。「高度」はすべてを再生し、他の方式は機種の帯域に合わせます。一部の機種では最も低い帯域が少し重なります。</string>
+    <string name="why_dnd">任意。着信音や通知の音量を無音まで下げるためだけに使います。</string>
+    <string name="why_usage">任意。ブーストするアプリを選ぶとき、どのアプリが開いているかを確認するためだけに使います。</string>
+    <string name="why_dump">任意。パソコンからのみ許可できます。各アプリの音を見つけ、個別にブーストします。</string>
+    <string-array name="panel_colors">
+        <item>テーマの色</item>
+        <item>赤</item>
+        <item>オレンジ</item>
+        <item>黄</item>
+        <item>緑</item>
+        <item>青</item>
+        <item>紫</item>
+        <item>白</item>
+    </string-array>
+    <string-array name="panel_lights">
+        <item>オフ</item>
+        <item>グロー</item>
+        <item>呼吸するグロー</item>
+    </string-array>
+    <string-array name="panel_textures">
+        <item>無地</item>
+        <item>ライン</item>
+        <item>織り目</item>
+        <item>ドット</item>
+    </string-array>
+    <string-array name="panel_sizes">
+        <item>小</item>
+        <item>中</item>
+        <item>大</item>
+    </string-array>
+    <string-array name="panel_sides">
+        <item>近い側</item>
+        <item>左</item>
+        <item>右</item>
+    </string-array>
+    <string name="vibe_title">振動パターン</string>
+    <string name="vibe_hint">タイムラインに描きます。左から右までが2秒で、高いほど強くなります。ボタンで0.1秒ずつ作ることもできます。</string>
+    <string name="vibe_no_strength">タイムラインに描きます。左から右までが2秒です。この機種の振動は1段階だけなので、弱・中・強は同じ感触です。</string>
+    <string name="vibe_missing">この機種には振動モーターがないため、パターンを描けますが感じることはできません。</string>
+    <string name="vibe_timeline">振動のタイムライン</string>
+    <string name="vibe_none">休止</string>
+    <string name="vibe_low">弱</string>
+    <string name="vibe_mid">中</string>
+    <string name="vibe_high">強</string>
+    <string name="vibe_try">試す</string>
+    <string name="vibe_clear">消去</string>
+    <string name="vibe_edit">編集</string>
+    <string name="vibe_full">パターンがいっぱいです。最長2秒です。</string>
+    <string name="vibe_empty">先に何か描いてください。</string>
+    <string name="vibe_nothing">保存したパターンはまだありません。</string>
+    <string name="when_on">ブーストがオンになったとき</string>
+    <string name="when_off">ブーストがオフになったとき</string>
+    <string name="when_limit">ブーストが上限に達したとき</string>
+    <string name="vibe_scope">DownBooster 専用です。着信音や他のアプリは変わりません。</string>
+    <string name="voice_title">ボイスチェンジャー</string>
+    <string name="voice_hint">声を録音して効果を選び、再生、保存、共有できます。ここで録音したものだけが対象で、通話や他のアプリでは使えません。Android ではアプリが他のアプリのマイクを変更できないためです。</string>
+    <string name="voice_record">録音</string>
+    <string name="voice_stop">録音を停止</string>
+    <string name="voice_effect">効果</string>
+    <string name="voice_none">なし</string>
+    <string name="voice_robot">ロボット</string>
+    <string name="voice_deep">低い声</string>
+    <string name="voice_high">高い声</string>
+    <string name="voice_echo">エコー</string>
+    <string name="voice_lofi">ローファイ</string>
+    <string name="voice_name">%1$s (%2$d:%3$02d)</string>
+    <string name="voice_play">再生</string>
+    <string name="voice_share">共有</string>
+    <string name="voice_saved">録音を保存しました</string>
+    <string name="voice_failed">録音できませんでした。別のアプリか通話がマイクを使用している可能性があります。</string>
+    <string name="voice_no_microphone">ボイスチェンジャーにはマイクが必要です。</string>
+    <string name="voice_delete_all">すべての録音を削除</string>
+    <string name="voice_delete_sure">この操作は元に戻せません。</string>
+    <string name="voice_privacy">録音は1件につき最長3分で、削除するかアプリをアンインストールするまでこのアプリ内に残ります。マイクがオンになるのは録音中だけです。</string>
+    <string name="why_vibrate">作成した振動パターンを再生します。</string>
+    <string name="customize">このページをカスタマイズ</string>
+    <string name="customize_hint">小さなプレビューで仕上がりを確認できます。オン/オフのスイッチは常に一番上です。</string>
+    <string name="customize_reset">元のレイアウトに戻す</string>
+    <string name="section_knob">ブーストの操作部</string>
+    <string name="section_quick">クイック音量ボタン</string>
+    <string name="section_player">下部のプレーヤーバー</string>
+    <string name="section_bass">低音とバーチャライザー</string>
+    <string name="section_presets">イコライザーのプリセット</string>
+    <string name="panel_buttons">パネルのボタン</string>
+    <string name="together_title">複数のアプリを同時に再生</string>
+    <string name="together_hint">通常、別のアプリが再生を始めると元のアプリは一時停止します。ここで選んだアプリは他のアプリを中断しなくなり、両方が再生を続けます。</string>
+    <string name="together_all">すべてのアプリを選ぶ</string>
+    <string name="together_all_sure">%1$d個のアプリをすべて選びます。再生できないアプリもあります。元に戻せます。</string>
+    <string name="together_apply">適用</string>
+    <string name="together_off">オフにしてすべて元に戻す</string>
+    <string name="together_needs">通常のアプリはこの設定を変更できません。パソコンと USB で一度接続するか、無料の Shizuku アプリを使います。「適用」を押すとコマンドが表示されます。</string>
+    <string name="together_shizuku">Shizuku が動作中なので、「適用」がそのまま使えます。</string>
+    <string name="together_warning">この方法では再生できない、またはメディアボタンが消えるアプリがあります。その場合はアプリを外して適用し直してください。設定は Android に残るため、DownBooster を削除する前にオフにしてください。</string>
+    <string name="together_active">同時に再生</string>
+    <string name="together_waiting">未適用</string>
+    <string name="together_undo_waiting">元に戻す予定</string>
+    <string name="together_done">完了</string>
+    <string name="together_failed">一部のアプリではうまくいきませんでした。リストを確認してもう一度お試しください。</string>
+    <string name="together_computer">USB デバッグでスマートフォンをパソコンに接続し、パソコンでこれを実行してください。その後、戻って「完了」をタップすると、後で元に戻せます。</string>
+    <string name="together_did_it">完了</string>
+    <string name="use_shizuku">Shizuku を使う</string>
+    <string name="why_shizuku">任意。Shizuku アプリを使う場合のみ：選んだ変更を DownBooster が Shizuku に依頼できます。</string>
+    <string name="effect_blocked">%1$sが動作していない可能性があります：アプリが停止される前の効果を Android がまだ保持しています。スマートフォンを再起動するか、アプリを個別にブーストしてください。</string>
+    <string name="panel_buttons_hint">追加、削除、移動できます。「閉じる」がない場合は、パネルの外をタップすると閉じます。</string>
+    <string name="loud_ask">+12 dB を超える前に確認</string>
+    <string name="group_boost">ブースト</string>
+    <string name="group_boost_about">上限、低音、方式</string>
+    <string name="group_volume">音量</string>
+    <string name="group_volume_about">サイレントモード、変化の幅</string>
+    <string name="group_tools">アプリとツール</string>
+    <string name="group_tools_about">複数アプリの同時再生、アプリごとの音量、ボイスチェンジャー</string>
+    <string name="group_panel">フローティング操作</string>
+    <string name="group_panel_about">フローティングボタン、サウンドパネル、音量キー</string>
+    <string name="group_look">見た目と操作感</string>
+    <string name="group_look_about">言語、テーマ、レイアウト、振動</string>
+    <string name="group_help">ヘルプと情報</string>
+    <string name="group_help_about">問題の報告、ヒント、質問、ライセンス</string>
+    <string name="group_eq_more">イコライザーのその他の設定</string>
+    <string name="group_eq_more_about">帯域の数、保存したプリセット、インポート、コピー</string>
+    <string name="group_sliders_about">選択と並べ替え</string>
+    <string name="group_looks_about">色、光、質感、サイズ、位置</string>
+    <string name="group_keys_about">パネルを開く、曲を送る</string>
+    <string name="expanded">展開中</string>
+    <string name="collapsed">折りたたみ中</string>
+    <string name="add_app_plus">+ アプリを追加</string>
+    <string name="access_ways">操作できるアプリを増やす方法</string>
+    <string name="customize_boost">タブとブーストページの配置</string>
+    <string name="key_app">音量キーで開いているアプリを操作</string>
+    <string name="key_app_hint" formatted="false">操作対象のアプリが開いていて再生中のとき、キーはそのアプリの音量を変え、メディアの音量は変えません。100% になるとメディアの音量を上げます。ブーストと「ブーストするアプリを選ぶ」をオンにする必要があり、使用状況へのアクセスを許可すると最もよく動作します。</string>
+    <string name="tabs">タブ</string>
+    <string name="tabs_about">ブースト、イコライザー、テストの順番</string>
+    <string name="tabs_hint">アプリの起動時に最初のタブが開きます。ブーストと設定は常に残ります。</string>
+    <string name="parts">ブーストページ</string>
+    <string name="parts_about">ダイヤルまたはバー、プレーヤーバー、スペクトラム、順番</string>
+    <string name="group_timer">スリープタイマーとブーストの記憶</string>
+    <string name="group_timer_about">タイマー：%1$s · 記憶：%2$s</string>
+    <string name="yes_on">オン</string>
+    <string name="no_sub_bass">超低音はオフです：この機種には必要な効果がありません。</string>
+    <string name="volume">音量</string>
+    <string name="theme_amoled">AMOLED ブラック</string>
+    <string name="theme_phone">壁紙の色</string>
+    <string name="theme_midnight">ミッドナイト</string>
+    <string name="theme_forest">フォレスト</string>
+    <string name="theme_plum">プラム</string>
+    <string name="theme_sunset">サンセット</string>
+    <string name="theme_cream">クリーム</string>
+    <string name="theme_own">マイテーマ</string>
+    <string name="theme_own_about">背景とメインカラー</string>
+    <string name="background">背景</string>
+    <string name="back_amoled">AMOLED ブラック</string>
+    <string name="back_black">黒とグレーのカード</string>
+    <string name="back_dark">ダークグレー</string>
+    <string name="back_midnight">ミッドナイトブルー</string>
+    <string name="back_forest">フォレストグリーン</string>
+    <string name="back_plum">プラム</string>
+    <string name="back_coffee">コーヒー</string>
+    <string name="back_light">ライト</string>
+    <string name="back_cream">クリーム</string>
+    <string name="back_phone_dark">壁紙の色（ダーク）</string>
+    <string name="back_phone_light">壁紙の色（ライト）</string>
+    <string name="accent">メインカラー</string>
+    <string name="accent_shade">濃淡</string>
+    <string name="accent_hint">背景の上で読みにくい色の場合は、最も近い読みやすい濃淡を使います。</string>
+    <string-array name="eq_dial_styles">
+        <item>ダイヤル</item>
+        <item>バー</item>
+    </string-array>
+    <string name="save_preset">プリセットとして保存</string>
+    <string name="preset_custom">カスタム</string>
+    <string name="eq_part_bands">帯域スライダー</string>
+    <string name="eq_part_fine">1つの帯域を細かく調整</string>
+    <string name="eq_size">帯域スライダーの高さ</string>
+    <string name="customize_eq">イコライザーページの配置</string>
+    <string name="customize_eq_hint">小さなプレビューで仕上がりを確認できます。プリセットとスイッチは常に一番上です。</string>
+    <string name="customize_eq_parts">ページの項目</string>
+    <string name="customize_eq_parts_about">移動、非表示、再表示</string>
+    <string name="part_card">カード</string>
+    <string name="part_bar">ボタンと空のバー</string>
+    <string name="part_line">カードの枠線</string>
+    <string name="part_text">文字</string>
+    <string name="part_dim">小さい文字</string>
+    <string name="part_on_accent">メインカラー上の文字</string>
+    <string name="part_panel_back">パネルの背景</string>
+    <string name="part_panel_bar">パネルのボタンと空のバー</string>
+    <string name="part_panel_accent">パネルのバーと光</string>
+    <string name="part_panel_text">パネルの文字</string>
+    <string name="part_float_back">フローティングボタンの背景</string>
+    <string name="part_float_edge">フローティングボタンの縁</string>
+    <string name="part_float_text">フローティングボタンの文字</string>
+    <string name="part_widget_back">ウィジェットの背景</string>
+    <string name="part_widget_text">ウィジェットの文字</string>
+    <string name="part_widget_level">ウィジェットのブースト表示</string>
+    <string name="exact_colors">パネルとボタンの色 (hex)</string>
+    <string name="exact_panel_about">パネルとフローティングボタンに好きな色を設定</string>
+    <string name="exact_page">どれかを変更するとマイテーマに追加されます。「自動」のままの色は他の色に合わせて変わります。</string>
+    <string name="exact_pieces">ダイヤルとバーの色 (hex)</string>
+    <string name="exact_windows">フローティングボタンとウィジェットの色 (hex)</string>
+    <string name="exact_reset">すべての色を自動に戻す</string>
+    <string name="color_auto">自動</string>
+    <string name="color_hint">#RRGGBB</string>
+    <string name="color_hue">色相</string>
+    <string name="color_strength">鮮やかさ</string>
+    <string name="color_light">明るさ</string>
+    <string name="color_format">0～9 と A～F の6文字を入力してください（例：FF3B3B）。</string>
+    <string name="color_unseen">使用できません：見えなくなる部分があります。</string>
+    <string name="color_hard">この色では読みにくい部分があるかもしれません。</string>
+    <string name="color_fine">読みやすい色です。</string>
+    <string name="floating_removed">フローティングボタンをオフにしました。設定でもう一度オンにできます。</string>
+    <string-array name="boost_shapes">
+        <item>丸いダイヤル</item>
+        <item>大きなバー</item>
+    </string-array>
+    <string name="tap_to_play">タップで音楽を再生</string>
+    <string name="playing">再生中</string>
+    <string name="theme_ready">用意されたテーマ</string>
+    <string name="exact_page_title">ページの色 (hex)</string>
+    <string name="exact_page_about">背景、カード、ボタン、文字</string>
+    <string name="exact_pieces_about">ブースト、低音、イコライザー、スペクトラム</string>
+    <string name="exact_windows_about">サウンドパネル、フローティングボタン、ウィジェット</string>
+    <string name="floating_hide">今は非表示にする</string>
+    <string name="floating_off">オフにする</string>
+    <string name="floating_hidden">フローティングボタンを非表示にしました。DownBooster を開くと戻ります。</string>
+    <string name="other_eq">%1$sで別のイコライザーもオンになっています。ここでの選択に重なるため、音がおかしくなったり、効果がないように感じたりすることがあります。%1$sの設定（通常は「イコライザー」）でオフにしてから、もう一度再生してください。</string>
+    <string name="open_app">%1$sを開く</string>
+    <string name="keep_both">両方使う</string>
+    <string name="manage_vibes">保存したパターン</string>
+    <string name="phone_language">端末の言語を使う</string>
+</resources>

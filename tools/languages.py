@@ -1,0 +1,134 @@
+#!/usr/bin/env python3
+# SPDX-License-Identifier: AGPL-3.0-or-later
+"""Helps to translate the app without any online service.
+
+  languages.py list             numbered English texts to translate, one per line
+  languages.py add TAG FILE     writes res/values-TAG from lines "number|translation"
+  languages.py check            fails if a language misses a text or breaks a placeholder
+
+Texts that are the same in English and in Spanish share a number. In the lines, \\n is a line break.
+"""
+import re
+import sys
+import xml.etree.ElementTree as ET
+from pathlib import Path
+
+RES = Path(__file__).parent.parent / "app/src/main/res"
+FOLDERS = {"zh-Hans": "b+zh+Hans", "zh-Hant": "b+zh+Hant", "pt-BR": "pt-rBR", "id": "in", "he": "iw"}
+PLACE = re.compile(r"%(?:\d+\$)?[-+0-9.]*[a-zA-Z]|%%")
+RIGHT_TO_LEFT = {"ar", "fa", "he", "ur"}
+LEVEL = re.compile(r"[-+\u2212]?(?:\d+|%1\$[+]?[.]1f) dB")  # Would be scrambled between their words.
+SAME = {"app_name", "github_project"}  # Never translated.
+
+
+def read(folder):
+    """Every text by name; items of a list are called name#0, name#1 and so on."""
+    texts, plain = {}, set()
+    for node in ET.parse(RES / folder / "strings.xml").getroot():
+        if node.get("translatable") == "false" or node.get("name") in SAME:
+            continue
+        if node.get("formatted") == "false":
+            plain.add(node.get("name"))
+        if node.tag == "string":
+            texts[node.get("name")] = node.text or ""
+        else:
+            texts |= {f"{node.get('name')}#{i}": item.text or "" for i, item in enumerate(node)}
+    return texts, plain
+
+
+def groups():
+    english, spanish = read("values")[0], read("values-es")[0]
+    found = {}
+    for name, text in english.items():
+        found.setdefault((text, spanish.get(name, name)), []).append(name)
+    return [(text, names) for (text, _), names in found.items()]
+
+
+def unescape(text):
+    return re.sub(r"\\u([0-9a-fA-F]{4})", lambda m: chr(int(m[1], 16)), text).replace("\\'", "'").replace('\\"', '"')
+
+
+def escape(text):
+    text = text.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+    text = text.replace("'", "\\'").replace('"', '\\"')
+    return "\\" + text if text[:1] in "@?" else text
+
+
+def add(tag, file):
+    lines = {}
+    for line in Path(file).read_text().splitlines():
+        if line.strip():
+            number, text = line.split("|", 1)
+            lines[int(number)] = text.strip()
+    everything = groups()
+    for number, (text, _) in enumerate(everything, 1):
+        if not re.search("[a-zA-Z]", re.sub("dB|RRGGBB", "", PLACE.sub("", text))):
+            lines.setdefault(number, text)  # Only symbols and numbers: the same everywhere.
+    wrong = sorted(set(range(1, len(everything) + 1)) ^ set(lines))
+    if wrong:
+        sys.exit(f"{tag}: missing or unknown numbers {wrong}")
+    if tag in RIGHT_TO_LEFT:
+        lines = {i: LEVEL.sub("\u2066\\g<0>\u2069", text) for i, text in lines.items()}
+    texts = {name: lines[i] for i, (_, names) in enumerate(everything, 1) for name in names}
+    plain = read("values")[1]
+    out, arrays = [], {}
+    for name in read("values")[0]:
+        base, _, item = name.partition("#")
+        if item:
+            arrays.setdefault(base, []).append(texts[name])
+            if item == "0":
+                out.append((base, None))
+        else:
+            out.append((name, texts[name]))
+    body = ""
+    for name, text in out:
+        if text is None:
+            items = "".join(f"        <item>{escape(t)}</item>\n" for t in arrays[name])
+            body += f'    <string-array name="{name}">\n{items}    </string-array>\n'
+        else:
+            extra = ' formatted="false"' if name in plain else ""
+            body += f'    <string name="{name}"{extra}>{escape(text)}</string>\n'
+    path = RES / f"values-{FOLDERS.get(tag, tag)}" / "strings.xml"
+    path.parent.mkdir(exist_ok=True)
+    path.write_text(f'<?xml version="1.0" encoding="utf-8"?>\n<resources>\n{body}</resources>\n')
+
+
+def check():
+    english, plain = read("values")
+    bad = 0
+    folders = sorted(p.parent.name for p in RES.glob("values-*/strings.xml"))
+    for folder in folders:
+        texts = read(folder)[0]
+        problems = [f"missing {n}" for n in english.keys() - texts.keys()] + [f"unknown {n}" for n in texts.keys() - english.keys()]
+        for name in english.keys() & texts.keys():
+            if not texts[name].strip():
+                problems.append(f"empty {name}")
+            if name not in plain and sorted(PLACE.findall(english[name])) != sorted(PLACE.findall(texts[name])):
+                problems.append(f"placeholders in {name}: {texts[name]}")
+            if english[name].count("\\n") != texts[name].count("\\n"):
+                problems.append(f"line breaks in {name}")
+        for problem in problems:
+            print(f"{folder}: {problem}")
+        bad += len(problems)
+    tags = {"en"} | {{v: k for k, v in FOLDERS.items()}.get(f[7:], f[7:]) for f in folders}
+    picker = (RES.parent / "kotlin/app/openbooster/Look.kt").read_text().split("val ALL")[1].split(").sorted")[0]
+    system = re.findall('locale android:name="(.*?)"', (RES / "xml/locales.xml").read_text())
+    for place, listed in (("Look.kt", set(re.findall('"(.*?)"', picker))), ("locales.xml", set(system))):
+        for tag in sorted(tags ^ listed):
+            print(f"{place}: {tag} is listed or translated, but not both")
+            bad += 1
+    print(f"{len(folders) + 1} languages, {len(english)} texts each, {bad} problems")
+    sys.exit(bad > 0)
+
+
+if __name__ == "__main__":
+    match sys.argv[1:]:
+        case ["list"]:
+            for i, (text, _) in enumerate(groups(), 1):
+                print(f"{i}|{unescape(text)}")
+        case ["add", tag, file]:
+            add(tag, file)
+        case ["check"]:
+            check()
+        case _:
+            sys.exit(__doc__)

@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">DownBooster</string>
     <string name="boost">Refuerzo</string>
     <string name="equalizer">Ecualizador</string>
     <string name="settings">Ajustes</string>
@@ -101,7 +100,6 @@
     <string name="copy_report">Copiar</string>
     <string name="open_github">Abrir GitHub</string>
     <string name="report_copied">Informe copiado</string>
-    <string name="open">Abrir app</string>
     <string name="open_for_more">Abre la app para pasar de +12 dB.</string>
     <string name="floating">Botón flotante</string>
     <string name="floating_hint">Un botón pequeño sobre otras apps mientras el amplificador está activo. Tócalo para ver los controles, arrástralo para moverlo, o mantenlo pulsado y desliza arriba o abajo para cambiar el refuerzo. Suéltalo sobre la × para ocultarlo hasta que abras DownBooster, o sobre el signo de encendido para desactivarlo.</string>
@@ -514,4 +512,9 @@
     <string name="floating_hide">Ocultar por ahora</string>
     <string name="floating_off">Desactivar</string>
     <string name="floating_hidden">Botón flotante oculto. Vuelve cuando abras DownBooster.</string>
+    <string name="other_eq">Otro ecualizador también está activo en %1$s. Se suma a lo que eliges aquí, así que tus ajustes pueden sonar mal o parecer que no hacen nada. Desactívalo en los ajustes de %1$s, normalmente en Ecualizador, y vuelve a reproducir.</string>
+    <string name="open_app">Abrir %1$s</string>
+    <string name="keep_both">Mantener ambos</string>
+    <string name="manage_vibes">Mis patrones guardados</string>
+    <string name="phone_language">Usar el idioma del teléfono</string>
 </resources>

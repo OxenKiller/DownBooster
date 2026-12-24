@@ -30,7 +30,7 @@ class VibrationActivity : PageActivity() {
 
         buttons(group, R.string.vibe_none to { add('0') }, R.string.vibe_low to { add('1') }, R.string.vibe_mid to { add('2') }, R.string.vibe_high to { add('3') })
         buttons(group, R.string.vibe_try to { Vibes.play(this, canvas.pattern) }, R.string.vibe_clear to ::clear, R.string.save to ::save)
-        button(page, { getString(R.string.manage) }) { choose() }
+        button(page, { getString(R.string.manage_vibes) }) { choose() }
 
         for (event in Vibes.Event.entries) button(page, {
             getString(R.string.setting, getString(event.label), Vibes.chosen(event) ?: getString(R.string.off))
@@ -80,7 +80,7 @@ class VibrationActivity : PageActivity() {
     private fun choose() {
         val names = Vibes.saved.keys.sorted()
         if (names.isEmpty()) return toast(R.string.vibe_nothing)
-        list(R.string.manage, names) { manage(names[it]) }
+        list(R.string.manage_vibes, names) { manage(names[it]) }
     }
 
     private fun manage(name: String) {

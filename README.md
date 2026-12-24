@@ -2,7 +2,7 @@
 
 <p align="center">
   <b><a href="https://github.com/OxenKiller/DownBooster/releases/latest">Download the latest version</a></b><br>
-  Android 9 or later · English and Spanish
+  Android 9 or later · <a href="#languages">28 languages</a>
 </p>
 
 Control the sound of your phone without feeling like someone is listening. No ads, no trackers, no
@@ -51,6 +51,17 @@ accounts, no paywalls, and no internet permission.
 - Vibration pattern maker, and a voice changer for recordings made in the app
 - Let chosen apps play at the same time
 - Optional bars that follow the music
+- Tells you when another equalizer, such as the one Spotify opens, changes the same sound
+
+### Languages
+
+العربية · বাংলা · Čeština · Deutsch · Ελληνικά · English · Español · فارسی · Français · עברית · हिन्दी ·
+Indonesia · Italiano · 日本語 · 한국어 · Nederlands · Polski · Português (Brasil) · Română · Русский ·
+Svenska · ไทย · Türkçe · Українська · اردو · Tiếng Việt · 简体中文 · 繁體中文
+
+The app follows your phone, or choose one in **Settings > Look and feel**. Every language is built in, so
+nothing is looked up or sent. The translations were made with AI and native speakers have not checked
+them yet: [corrections](#contribute) are very welcome.
 
 [FEATURES.md](FEATURES.md) lists every feature with its status and how it was tested.
 
@@ -164,8 +175,10 @@ After updating a library on purpose, look at what changed and refresh the checks
 
 - **Report a problem:** in the app, open **Settings > Help and about > Report a problem**, or
   [open an issue](https://github.com/OxenKiller/DownBooster/issues). Issues are public, so leave out anything private.
-- **Add a language:** translate `res/values/strings.xml` into `res/values-xx/strings.xml`, then add
-  `xx` to `Language.ALL` in `Look.kt` and to `res/xml/locales.xml`.
+- **Correct a translation:** edit `app/src/main/res/values-xx/strings.xml`, or open an issue with the
+  wrong words and better ones. Then run `tools/languages.py check`.
+- **Add a language:** `tools/languages.py list` prints the texts to translate and `add` puts them into the
+  app. Then add the language to `Language.ALL` in `Look.kt` and to `res/xml/locales.xml`.
 - **Change code:** the rules are no internet permission, no trackers, no ads, and no code or artwork
   taken from other booster apps. Run `tools/privacy.sh` on the finished app.
 

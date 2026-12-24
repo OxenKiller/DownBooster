@@ -1,0 +1,520 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="boost">Amplifica</string>
+    <string name="equalizer">Equalizzatore</string>
+    <string name="settings">Impostazioni</string>
+    <string name="back">Indietro</string>
+    <string name="speaker">altoparlante</string>
+    <string name="wired">cuffie con filo</string>
+    <string name="bluetooth">Bluetooth</string>
+    <string name="on_for">Attivo per %1$s</string>
+    <string name="off_for">Disattivato per %1$s</string>
+    <string name="off">Disattivato</string>
+    <string name="hear_original">Ascolta l\'originale</string>
+    <string name="hear_boosted">Ascolta amplificato</string>
+    <string name="db">%1$+.1f dB</string>
+    <string name="percent">%1$d%%</string>
+    <string name="hz">%1$s Hz</string>
+    <string name="khz">%1$s kHz</string>
+    <string name="media_volume">Volume contenuti multimediali</string>
+    <string name="previous">Brano precedente</string>
+    <string name="play">Riproduci o pausa</string>
+    <string name="next">Brano successivo</string>
+    <string name="less">Meno %1$s</string>
+    <string name="more">Più %1$s</string>
+    <string name="band_previous">Banda più bassa</string>
+    <string name="band_next">Banda più alta</string>
+    <string name="band_down">Abbassa la banda</string>
+    <string name="band_up">Alza la banda</string>
+    <string name="presets">Preset</string>
+    <string name="save">Salva</string>
+    <string name="name">Nome</string>
+    <string name="save_hint">Se salvi con un nome esistente, lo sostituisci.</string>
+    <string name="copy">Copia curva</string>
+    <string name="paste">Incolla curva</string>
+    <string name="copied">Curva copiata</string>
+    <string name="paste_failed">Negli appunti non c\'è una curva GraphicEQ.</string>
+    <string name="paste_hint">Trascina sulle barre per disegnare una curva, oppure incolla una curva GraphicEQ, come le correzioni per cuffie del progetto AutoEq.</string>
+    <string name="bass">Potenziamento bassi</string>
+    <string name="surround">Virtualizzatore</string>
+    <string name="max_boost">Amplificazione massima</string>
+    <string name="timer">Timer di spegnimento</string>
+    <string name="minutes">%1$d min</string>
+    <string name="outputs_hint">Altoparlante, cuffie con filo e Bluetooth ricordano ognuno le proprie impostazioni audio.</string>
+    <string name="setting">%1$s: %2$s</string>
+    <string name="boost_off">Amplificazione disattivata</string>
+    <string name="boost_level">Amplificazione %1$+.1f dB</string>
+    <string name="output_timer">%1$s, si spegne tra %2$d min</string>
+    <string name="quieter">Più piano</string>
+    <string name="louder">Più forte</string>
+    <string name="turn_off">Disattiva</string>
+    <string name="channel">Comandi di amplificazione</string>
+    <string name="widget_description">Cambia l\'amplificazione dalla schermata Home</string>
+    <string-array name="eq_presets">
+        <item>Neutro</item>
+        <item>Bassi</item>
+        <item>Profondo</item>
+        <item>Alti</item>
+        <item>Voci</item>
+        <item>Rock</item>
+        <item>Pop</item>
+        <item>Hip hop</item>
+        <item>R&amp;B</item>
+        <item>Jazz</item>
+        <item>Blues</item>
+        <item>Classica</item>
+        <item>Pianoforte</item>
+        <item>Acustica</item>
+        <item>Folk</item>
+        <item>Country</item>
+        <item>Latina</item>
+        <item>Dance</item>
+        <item>Elettronica</item>
+        <item>Heavy metal</item>
+        <item>Lounge</item>
+        <item>Stanza piccola</item>
+        <item>Stanza grande</item>
+        <item>Sala</item>
+    </string-array>
+    <string name="headphone_hint">Il virtualizzatore si sente meglio in cuffia. Gli altoparlanti dei telefoni sono troppo piccoli per i sub-bassi.</string>
+    <string name="eq_missing">Questo telefono non offre un equalizzatore che DownBooster possa usare.</string>
+    <string name="effect_failed">%1$s non funziona: questo telefono lo ha rifiutato.</string>
+    <string name="effect_taken">%1$s non funziona: un\'altra app audio ha preso il controllo. Chiudila, poi disattiva e riattiva DownBooster.</string>
+    <string name="engine">Metodo di amplificazione</string>
+    <string name="automatic">Automatico</string>
+    <string name="loudness_enhancer">Standard (LoudnessEnhancer)</string>
+    <string name="dynamics_processing">Avanzato (DynamicsProcessing)</string>
+    <string name="engine_hint">Se l\'amplificazione o l\'equalizzatore non cambia nulla, scegli Avanzato. Android può zittire l\'altro metodo mentre un\'app musicale usa il proprio equalizzatore. Cambiando metodo l\'amplificazione torna a 0 dB.</string>
+    <string name="engine_now">In uso: %1$s.</string>
+    <string name="audible_title">Senti l\'amplificazione?</string>
+    <string name="audible_message">A volte Android ignora l\'amplificazione senza dirlo a questa app. Se il suono non è più forte, DownBooster può usare un altro metodo.</string>
+    <string name="audible_yes">Sì</string>
+    <string name="audible_no">No, cambia metodo</string>
+    <string name="check">Test</string>
+    <string name="check_hint">Misura quanto è forte davvero l\'altoparlante, con e senza amplificazione. Mette in pausa la musica e riproduce un ronzio costante per circa 15 secondi al volume attuale. Tieni fermo il telefono in una stanza silenziosa e non coprire altoparlante e microfono.</string>
+    <string name="check_start">Avvia il test audio</string>
+    <string name="check_stop">Ferma</string>
+    <string name="check_now">Livello in tempo reale</string>
+    <string name="check_original">Originale</string>
+    <string name="check_boosted">Amplificato</string>
+    <string name="check_idle">Attiva l\'amplificazione, poi avvia il test.</string>
+    <string name="check_comparing">Confronto in corso. Il ronzio passerà da originale ad amplificato per circa 15 secondi.</string>
+    <string name="check_result">Misurato: %1$s, impostato: %2$s.</string>
+    <string name="check_works">L\'amplificazione funziona.</string>
+    <string name="check_partly">Più forte, ma meno di quanto impostato. L\'altoparlante potrebbe essere al limite o la stanza è rumorosa. Prova con un volume più basso.</string>
+    <string name="check_switch">L\'amplificazione non arriva all\'altoparlante. In Impostazioni scegli il metodo Avanzato, poi controlla di nuovo.</string>
+    <string name="check_nothing">Nessuna differenza chiara. L\'altoparlante potrebbe essere al limite. Abbassa il volume e controlla di nuovo.</string>
+    <string name="check_silent">Il microfono non sente nulla. Controlla che l\'accesso al microfono sia attivo nelle impostazioni rapide del telefono.</string>
+    <string name="check_failed">Il microfono o l\'altoparlante non è disponibile. Forse lo sta usando un\'altra app o una chiamata.</string>
+    <string name="check_no_permission">Il test audio ha bisogno del microfono.</string>
+    <string name="check_needs_boost">Prima porta l\'amplificazione almeno a +3 dB.</string>
+    <string name="check_needs_speaker">Funziona solo con l\'altoparlante del telefono.</string>
+    <string name="check_needs_volume">Prima alza un po\' il volume.</string>
+    <string name="check_noisy">La stanza è più rumorosa del telefono, quindi non si può misurare. Alza il volume o trova un posto più silenzioso, poi controlla di nuovo.</string>
+    <string name="check_privacy">Viene misurato solo il volume. Nessun suono viene registrato o salvato e questa app non ha accesso a Internet. I livelli sono relativi, non è un fonometro calibrato.</string>
+    <string name="thanks">Va bene, grazie!</string>
+    <string name="method_switched">Passato a un altro metodo</string>
+    <string name="method_switched_message">L\'amplificazione è tornata a 0 dB. Ora portala a %1$s e ascolta di nuovo.</string>
+    <string name="set_boost">Imposta %1$s</string>
+    <string name="do_it_myself">Faccio io</string>
+    <string name="sorry">Purtroppo questo telefono ha bisogno di una correzione</string>
+    <string name="sorry_message">Nessun metodo ha funzionato. Una segnalazione con il modello del telefono ci aiuta a risolvere.</string>
+    <string name="not_now">Non ora</string>
+    <string name="report">Segnala un problema</string>
+    <string name="report_public">Aprendo GitHub il rapporto viene copiato, ma non viene inviato nulla. Se vuoi segnalarlo, incollalo lì. Le segnalazioni su GitHub sono pubbliche e richiedono un account GitHub. Prima leggilo:</string>
+    <string name="report_copy_only">Non viene inviato nulla. Puoi copiare questo rapporto e condividerlo come vuoi:</string>
+    <string name="copy_report">Copia</string>
+    <string name="open_github">Apri GitHub</string>
+    <string name="report_copied">Rapporto copiato</string>
+    <string name="open_for_more">Apri l\'app per superare +12 dB.</string>
+    <string name="floating">Pulsante mobile</string>
+    <string name="floating_hint">Un piccolo pulsante sopra le altre app mentre l\'amplificazione è attiva. Toccalo per i cursori, trascinalo per spostarlo, oppure tienilo premuto e scorri in su o in giù per cambiare l\'amplificazione. Rilascialo sulla × per nasconderlo finché non riapri DownBooster, o sul simbolo di accensione per disattivarlo.</string>
+    <string name="floating_permission">Consenti a DownBooster di mostrarsi sopra le altre app, poi torna qui.</string>
+    <string name="limit_note">La maggior parte della musica è già vicina al massimo, quindi superare +12 dB aiuta soprattutto l\'audio debole.</string>
+    <string name="loud_title">Superare +12 dB?</string>
+    <string name="loud_warning">Un\'amplificazione così alta può distorcere il suono e danneggiare gli altoparlanti e l\'udito. Alzala lentamente.</string>
+    <string name="loud_accept">Consenti</string>
+    <string name="loud_decline">Resta a +12 dB</string>
+    <string name="mute">Silenzia</string>
+    <string name="max">Max</string>
+    <string name="eq_switch">Equalizzatore e bassi</string>
+    <string name="manage">I miei preset salvati</string>
+    <string name="import_file">Importa preset</string>
+    <string name="export_file">Esporta preset</string>
+    <string name="use_preset">Usa</string>
+    <string name="replace_preset">Sostituisci con la curva attuale</string>
+    <string name="rename">Rinomina</string>
+    <string name="delete">Elimina</string>
+    <string name="no_saved">Non hai ancora preset salvati.</string>
+    <string name="name_taken">Un altro preset ha già questo nome.</string>
+    <string name="wrong_bands">Questo preset è stato creato per un altro equalizzatore.</string>
+    <string name="file_failed">Non è stato possibile usare questo file.</string>
+    <string name="exported">Preset esportati</string>
+    <string name="imported">Preset importati: %1$d</string>
+    <string name="sub_bass">Sub-bassi</string>
+    <string name="help_for">Informazioni su %1$s</string>
+    <string name="bass_help">Rende più forti le note basse, come batteria e basso. Se il suono gracchia, abbassalo.</string>
+    <string name="sub_bass_help">Alza solo le note più profonde. Gli altoparlanti dei telefoni non riescono a riprodurle, quindi usa buone cuffie o una cassa grande.</string>
+    <string name="surround_help">Rende il suono più ampio, come se la musica fosse intorno a te. Funziona con cuffie e altoparlanti, e si sente meglio in cuffia.</string>
+    <string name="no_surround">Il virtualizzatore è disattivato: questo telefono non ha l\'effetto.</string>
+    <string name="no_bass">I bassi sono disattivati: questo telefono non ha l\'effetto.</string>
+    <string name="paused">Amplificazione in pausa</string>
+    <string name="turn_on">Attiva</string>
+    <string name="stop">Ferma</string>
+    <string name="memory">Ricorda la mia amplificazione</string>
+    <string name="memory_hint">Disattivato: ogni avvio parte da 0 dB. Attivo: parte dall\'ultima amplificazione, ma mai sopra +12 dB.</string>
+    <string name="bass_intensity">Intensità dei bassi</string>
+    <string name="vibration">Forza della vibrazione</string>
+    <string name="theme">Tema</string>
+    <string name="theme_black_red">Nero e rosso</string>
+    <string name="theme_light">Chiaro</string>
+    <string name="theme_dark">Scuro</string>
+    <string name="theme_system">Chiaro o scuro, come il telefono</string>
+    <string name="language">Lingua</string>
+    <string name="system_language">Come il telefono</string>
+    <string name="spectrum">Barre dello spettro</string>
+    <string name="spectrum_hint">Barre nella pagina Amplifica che seguono la musica, misurate prima dell\'amplificazione.</string>
+    <string name="spectrum_explanation">Android chiede l\'autorizzazione al microfono prima che un\'app possa analizzare il suono in riproduzione. Le barre leggono la musica stessa, non il microfono. Nulla viene registrato o salvato e questa app non ha accesso a Internet.</string>
+    <string name="spectrum_no_permission">Le barre dello spettro hanno bisogno dell\'autorizzazione al microfono.</string>
+    <string name="spectrum_failed">Questo telefono non consente le barre dello spettro.</string>
+    <string name="go_on">Continua</string>
+    <string name="faq">Domande e risposte</string>
+    <string name="permissions">Autorizzazioni</string>
+    <string name="source">Codice sorgente</string>
+    <string name="source_unpublished">Il codice sorgente non è ancora pubblicato online.</string>
+    <string name="license">Licenza: AGPL-3.0-or-later</string>
+    <string name="why_audio">Applica amplificazione ed equalizzatore e cambia il volume dei contenuti multimediali.</string>
+    <string name="why_service">Mantiene attiva l\'amplificazione mentre usi altre app.</string>
+    <string name="why_notifications">Facoltativa. Mostra i comandi di amplificazione in una notifica.</string>
+    <string name="why_overlay">Facoltativa. Solo per il pulsante mobile.</string>
+    <string name="why_microphone">Facoltativa. Solo per il test audio, le barre dello spettro e il modificatore di voce. Solo il modificatore di voce salva audio, e solo quando tocchi Registra.</string>
+    <string name="why_unknown">Aggiunta da Android, non usata da questa app.</string>
+    <string name="no_internet">DownBooster non ha l\'autorizzazione a Internet, quindi non può inviare nulla da nessuna parte.</string>
+    <string-array name="vibration_levels">
+        <item>Disattivata</item>
+        <item>Leggera</item>
+        <item>Media</item>
+        <item>Forte</item>
+    </string-array>
+    <string-array name="faq">
+        <item>Perché non è più forte?</item>
+        <item>Alcuni telefoni ignorano l\'effetto offerto da Android. In Impostazioni scegli il metodo Avanzato, poi misura la differenza nella pagina Test.</item>
+        <item>Perché c\'è poca differenza sopra +12 dB?</item>
+        <item>La maggior parte della musica è già vicina al massimo e non resta spazio. Più amplificazione aiuta soprattutto video e registrazioni a basso volume.</item>
+        <item>È sicuro?</item>
+        <item>Il suono forte può danneggiare l\'udito e una forte amplificazione può danneggiare gli altoparlanti piccoli. Alza lentamente e abbassa se gracchia.</item>
+        <item>Cosa fanno i pulsanti rapidi?</item>
+        <item>Fino al 100% impostano il volume senza amplificazione. Sopra il 100% usano il volume massimo più l\'amplificazione, fino al tuo limite.</item>
+        <item>Perché l\'equalizzatore si è fermato?</item>
+        <item>Forse un\'altra app audio ha preso il controllo, o la tua app musicale usa il proprio equalizzatore. Chiudi l\'altra app o scegli Avanzato.</item>
+        <item>Amplifica le telefonate?</item>
+        <item>No. Android non permette alle app di modificare l\'audio delle chiamate.</item>
+        <item>Perché l\'amplificazione parte da 0 dB?</item>
+        <item>Così un livello alto non ti sorprende mai. Puoi attivare Ricorda la mia amplificazione in Impostazioni.</item>
+    </string-array>
+    <string name="tips">Consigli per questo telefono</string>
+    <string name="app_settings">Impostazioni dell\'app</string>
+    <string name="floating_unavailable">Questo telefono non consente alle app di mostrare pulsanti mobili.</string>
+    <string name="tip_samsung">Samsung: se l\'amplificazione suona male o non fa nulla, apri Impostazioni &gt; Suoni e vibrazione &gt; Qualità audio ed effetti. Disattiva Dolby Atmos e, se c\'è un upscaler UHQ, impostalo solo sull\'upscaling dei bit. Anche l\'app Sound Assistant può interferire.</string>
+    <string name="tip_xiaomi">Xiaomi, Redmi e POCO: se l\'amplificazione o l\'equalizzatore non fa nulla, cerca Dolby Atmos o effetti sonori in Impostazioni e disattivali. Se l\'amplificazione si ferma da sola, consenti l\'avvio automatico e imposta il risparmio batteria di questa app su nessuna restrizione.</string>
+    <string name="tip_oppo">OnePlus, OPPO e realme: se l\'amplificazione o l\'equalizzatore non fa nulla, cerca Dolby Atmos o OReality in Impostazioni e disattivalo. Se l\'amplificazione si ferma da sola, consenti l\'attività in background nelle impostazioni della batteria di questa app.</string>
+    <string name="tip_huawei">Huawei e Honor: se l\'amplificazione o l\'equalizzatore non fa nulla, cerca gli effetti sonori, come Histen, in Impostazioni e disattivali. Se l\'amplificazione si ferma da sola, imposta la gestione manuale di questa app in Avvio app e consentile di funzionare in background.</string>
+    <string name="tip_sony">Sony: se l\'amplificazione o l\'equalizzatore non fa nulla, disattiva Dolby Atmos, DSEE ed effetti simili nelle impostazioni audio.</string>
+    <string name="tip_dolby">Se l\'amplificazione o l\'equalizzatore non fa nulla, cerca Dolby Atmos, effetti sonori o miglioramento audio in Impostazioni e disattivali.</string>
+    <string name="tip_other_apps">Nessun cambiamento? Scegli Avanzato come metodo e chiudi altre app di equalizzazione o amplificazione. Poi usa la pagina Test per vedere se l\'amplificazione arriva all\'altoparlante.</string>
+    <string name="tip_battery">Si ferma da sola? Molti telefoni chiudono le app per risparmiare batteria. Apri qui sotto le impostazioni di questa app e consenti l\'uso della batteria senza restrizioni.</string>
+    <string name="tip_bluetooth">Funziona con l\'altoparlante ma non con il Bluetooth o un adattatore USB? Alcuni telefoni non possono applicare effetti all\'audio ad alta risoluzione. Scegli un codec Bluetooth più semplice, come SBC, o disattiva l\'uscita ad alta risoluzione.</string>
+    <string name="panel">Pannello audio</string>
+    <string name="floating_button">Pulsante mobile</string>
+    <string name="slot_media">Multimedia</string>
+    <string name="slot_apps">App in riproduzione</string>
+    <string name="slot_ring">Suoneria</string>
+    <string name="slot_notification">Notifiche</string>
+    <string name="slot_alarm">Sveglia</string>
+    <string name="slot_call">Chiamata</string>
+    <string name="apps_short">App</string>
+    <string name="open_short">Apri</string>
+    <string name="close">Chiudi</string>
+    <string name="pause_boost">Metti in pausa o riprendi l\'amplificazione</string>
+    <string name="boost_app">Amplificazione %1$s</string>
+    <string name="volume_of">Volume di %1$s</string>
+    <string name="remove_app">Rimuovi %1$s</string>
+    <string name="needs_dnd">Android protegge questo volume. Puoi consentire l\'accesso a Non disturbare in Impostazioni, Pannello e tasti volume.</string>
+    <string name="keys_label">Tasti volume di DownBooster</string>
+    <string name="keys_description">Permette ai tasti volume di aprire i cursori di DownBooster e controllare la musica. Gestisce solo i tasti volume. Non può leggere lo schermo e non invia nulla da nessuna parte.</string>
+    <string name="keys_explanation">Android permette solo a un servizio di accessibilità di usare i tasti volume. DownBooster lo usa per quei tasti e nient\'altro: non può leggere lo schermo e l\'app non ha accesso a Internet.\n\nNella pagina successiva scegli Tasti volume di DownBooster e attivalo. Se Android dice che è un\'impostazione con restrizioni, apri Informazioni app di DownBooster, tocca il menu in alto, scegli Consenti impostazioni con restrizioni e riprova.</string>
+    <string name="apps_title">Volume e amplificazione per app</string>
+    <string name="per_app">Scegli le app da amplificare</string>
+    <string name="per_app_hint">Disattivato: tutto ciò che senti è amplificato. Attivo: ogni app può essere amplificata o no, con un volume proprio. Funziona mentre l\'amplificazione è attiva.</string>
+    <string name="reach_all">Ogni app che riproduce audio si può controllare separatamente, tranne alcuni giochi e suoni di sistema.</string>
+    <string name="reach_front">I lettori musicali che si annunciano sono controllati separatamente. Per le altre app, la tua scelta vale per tutto l\'audio mentre l\'app è aperta.</string>
+    <string name="reach_players">Ora si possono controllare solo i lettori musicali che si annunciano ad Android. Tocca qui sotto per raggiungere altre app.</string>
+    <string name="access">Raggiungi più app</string>
+    <string name="access_hint">L\'accesso ai dati di utilizzo permette a DownBooster di vedere quale app è aperta, così la tua scelta vale mentre la usi. Non serve ad altro.\n\nPer controllare ogni app separatamente, anche in background, collega una volta il telefono a un computer con il debug USB ed esegui:\n\n%1$s</string>
+    <string name="usage_access">Accesso ai dati di utilizzo</string>
+    <string name="copy_command">Copia comando</string>
+    <string name="command_copied">Comando copiato</string>
+    <string name="boost_others">Amplifica tutte le altre app</string>
+    <string name="boost_others_hint">Per le app senza una scelta propria.</string>
+    <string name="add_app">Aggiungi un\'app</string>
+    <string name="app_playing">In riproduzione</string>
+    <string name="panel_title">Pannello audio e tasti volume</string>
+    <string name="panel_hint">Il pannello si apre dal pulsante mobile e, se attivi l\'opzione, dai tasti volume.</string>
+    <string name="preview">Mostra il pannello</string>
+    <string name="volume_keys">Tasti volume</string>
+    <string name="key_panel">Apri questo pannello con i tasti volume</string>
+    <string name="key_panel_hint">Chiamate, schermata di blocco e fotocamera mantengono i tasti volume di Android.</string>
+    <string name="key_shortcuts">Scorciatoie dei tasti volume</string>
+    <string name="key_shortcuts_hint">Tieni premuto volume su per il brano successivo, volume giù per il precedente, o premili entrambi per riprodurre o mettere in pausa.</string>
+    <string name="sliders">Cursori</string>
+    <string name="sliders_hint">Aggiungi, rimuovi e riordina ciò che mostra il pannello. Puoi anche tenere premuta un\'icona o un pulsante nel pannello e trascinarlo.</string>
+    <string name="dual">Doppio cursore</string>
+    <string name="dual_hint" formatted="false">Mostra il volume proprio di un\'app accanto a quello multimediale quando è sotto il 100% e l\'app non ha un cursore suo.</string>
+    <string name="dnd_access">Consenti l\'accesso a Non disturbare</string>
+    <string name="dnd_hint">Serve solo per portare il volume di suoneria o notifiche fino a silenzioso.</string>
+    <string name="looks">Stile del pannello</string>
+    <string name="look_color">Colore</string>
+    <string name="look_light">Luce</string>
+    <string name="look_texture">Trama</string>
+    <string name="look_size">Dimensione</string>
+    <string name="look_side">Lato</string>
+    <string name="move_up">Sposta %1$s in su</string>
+    <string name="move_down">Sposta %1$s in giù</string>
+    <string name="add_slot">Aggiungi %1$s</string>
+    <string name="no_setting">Questo telefono non ha quella pagina delle impostazioni.</string>
+    <string name="boost_step">Passo dei pulsanti di amplificazione</string>
+    <string name="volume_step">Passo dei pulsanti del volume</string>
+    <string name="step_hint">Quanto cambia con un tocco su + o −. Il passo del volume vale anche per i tasti volume quando aprono il pannello.</string>
+    <string name="manner">Silenzia i contenuti in modalità silenziosa</string>
+    <string name="manner_hint">Silenzia i contenuti multimediali dall\'altoparlante mentre il telefono è in silenzioso o vibrazione. Funziona mentre l\'amplificazione o il pannello dei tasti volume è attivo.</string>
+    <string name="type_gain">Guadagno in dB</string>
+    <string name="eq_bands">Numero di bande</string>
+    <string name="eq_bands_phone">Quelle del telefono (%1$d)</string>
+    <string name="eq_bands_hint">Più bande danno un controllo più fine. Il metodo Avanzato le riproduce tutte; gli altri le adattano alle bande del telefono. Su alcuni telefoni le bande più basse si sovrappongono in parte.</string>
+    <string name="why_dnd">Facoltativa. Solo per portare il volume di suoneria o notifiche fino a silenzioso.</string>
+    <string name="why_usage">Facoltativa. Solo per vedere quale app è aperta quando scegli le app da amplificare.</string>
+    <string name="why_dump">Facoltativa, e solo un computer può concederla. Trova l\'audio di ogni app, per amplificarle separatamente.</string>
+    <string-array name="panel_colors">
+        <item>Colore del tema</item>
+        <item>Rosso</item>
+        <item>Arancione</item>
+        <item>Giallo</item>
+        <item>Verde</item>
+        <item>Blu</item>
+        <item>Viola</item>
+        <item>Bianco</item>
+    </string-array>
+    <string-array name="panel_lights">
+        <item>Spenta</item>
+        <item>Bagliore</item>
+        <item>Bagliore pulsante</item>
+    </string-array>
+    <string-array name="panel_textures">
+        <item>Liscia</item>
+        <item>Linee</item>
+        <item>Intreccio</item>
+        <item>Punti</item>
+    </string-array>
+    <string-array name="panel_sizes">
+        <item>Piccolo</item>
+        <item>Medio</item>
+        <item>Grande</item>
+    </string-array>
+    <string-array name="panel_sides">
+        <item>Più vicino</item>
+        <item>Sinistra</item>
+        <item>Destra</item>
+    </string-array>
+    <string name="vibe_title">Schemi di vibrazione</string>
+    <string name="vibe_hint">Disegna sulla linea del tempo: da sinistra a destra sono 2 secondi, più in alto è più forte. Oppure costruiscilo con i pulsanti, un decimo di secondo alla volta.</string>
+    <string name="vibe_no_strength">Disegna sulla linea del tempo: da sinistra a destra sono 2 secondi. Questo telefono vibra con una sola forza, quindi debole, media e forte si sentono uguali.</string>
+    <string name="vibe_missing">Questo telefono non ha un motore di vibrazione: gli schemi si possono disegnare ma non sentire.</string>
+    <string name="vibe_timeline">Linea del tempo della vibrazione</string>
+    <string name="vibe_none">Pausa</string>
+    <string name="vibe_low">Debole</string>
+    <string name="vibe_mid">Media</string>
+    <string name="vibe_high">Forte</string>
+    <string name="vibe_try">Prova</string>
+    <string name="vibe_clear">Cancella</string>
+    <string name="vibe_edit">Modifica</string>
+    <string name="vibe_full">Lo schema è pieno. Può durare 2 secondi.</string>
+    <string name="vibe_empty">Prima disegna qualcosa.</string>
+    <string name="vibe_nothing">Non hai ancora schemi salvati.</string>
+    <string name="when_on">Quando l\'amplificazione si attiva</string>
+    <string name="when_off">Quando l\'amplificazione si disattiva</string>
+    <string name="when_limit">Quando l\'amplificazione arriva al limite</string>
+    <string name="vibe_scope">Valgono solo per DownBooster. Non cambiano la suoneria né le altre app.</string>
+    <string name="voice_title">Modificatore di voce</string>
+    <string name="voice_hint">Registra la tua voce, scegli un effetto, poi ascoltala, salvala o condividila. Funziona con le registrazioni fatte qui, non nelle chiamate o in altre app: Android non permette a un\'app di modificare il loro microfono.</string>
+    <string name="voice_record">Registra</string>
+    <string name="voice_stop">Ferma registrazione</string>
+    <string name="voice_effect">Effetto</string>
+    <string name="voice_none">Nessuno</string>
+    <string name="voice_robot">Robot</string>
+    <string name="voice_deep">Profonda</string>
+    <string name="voice_high">Acuta</string>
+    <string name="voice_echo">Eco</string>
+    <string name="voice_lofi">Lo-fi</string>
+    <string name="voice_name">%1$s (%2$d:%3$02d)</string>
+    <string name="voice_play">Riproduci</string>
+    <string name="voice_share">Condividi</string>
+    <string name="voice_saved">Registrazione salvata</string>
+    <string name="voice_failed">Registrazione non riuscita. Forse un\'altra app o una chiamata sta usando il microfono.</string>
+    <string name="voice_no_microphone">Il modificatore di voce ha bisogno del microfono.</string>
+    <string name="voice_delete_all">Elimina tutte le registrazioni</string>
+    <string name="voice_delete_sure">L\'operazione non si può annullare.</string>
+    <string name="voice_privacy">Le registrazioni restano in questa app, fino a 3 minuti ciascuna, finché non le elimini o rimuovi l\'app. Il microfono è attivo solo mentre registri.</string>
+    <string name="why_vibrate">Riproduce gli schemi di vibrazione che crei.</string>
+    <string name="customize">Personalizza questa pagina</string>
+    <string name="customize_hint">La piccola copia mostra come sarà. L\'interruttore resta sempre in alto.</string>
+    <string name="customize_reset">Torna alla disposizione originale</string>
+    <string name="section_knob">Comando di amplificazione</string>
+    <string name="section_quick">Pulsanti rapidi del volume</string>
+    <string name="section_player">Barra di riproduzione in basso</string>
+    <string name="section_bass">Bassi e virtualizzatore</string>
+    <string name="section_presets">Preset dell\'equalizzatore</string>
+    <string name="panel_buttons">Pulsanti del pannello</string>
+    <string name="together_title">Riproduci più app insieme</string>
+    <string name="together_hint">Di solito un\'app si mette in pausa quando ne parte un\'altra. Le app scelte qui non interrompono più le altre, così continuano entrambe.</string>
+    <string name="together_all">Scegli tutte le app</string>
+    <string name="together_all_sure">Verranno scelte tutte le %1$d app. Alcune potrebbero rifiutarsi di riprodurre. Puoi annullare.</string>
+    <string name="together_apply">Applica</string>
+    <string name="together_off">Disattiva e ripristina tutto</string>
+    <string name="together_needs">Un\'app normale non può cambiare questa impostazione. Serve un computer collegato una volta via USB, o l\'app gratuita Shizuku se preferisci. Applica mostra il comando.</string>
+    <string name="together_shizuku">Shizuku è attivo, quindi Applica funziona direttamente.</string>
+    <string name="together_warning">Alcune app si rifiutano di riprodurre così o perdono i pulsanti multimediali. In quel caso rimuovi l\'app e applica di nuovo. Disattiva questa opzione prima di rimuovere DownBooster, perché l\'impostazione resta in Android.</string>
+    <string name="together_active">suona insieme</string>
+    <string name="together_waiting">non ancora applicato</string>
+    <string name="together_undo_waiting">verrà ripristinata</string>
+    <string name="together_done">Fatto</string>
+    <string name="together_failed">Non ha funzionato per tutte le app. Controlla l\'elenco e riprova.</string>
+    <string name="together_computer">Collega il telefono a un computer con il debug USB ed esegui questo comando lì. Poi torna e tocca Fatto, così si potrà annullare in seguito.</string>
+    <string name="together_did_it">Fatto</string>
+    <string name="use_shizuku">Usa Shizuku</string>
+    <string name="why_shizuku">Facoltativa. Solo se usi l\'app Shizuku: permette a DownBooster di chiederle le modifiche che scegli.</string>
+    <string name="effect_blocked">%1$s potrebbe non funzionare: Android conserva ancora effetti di prima che questa app venisse chiusa. Riavvia il telefono o amplifica singole app.</string>
+    <string name="panel_buttons_hint">Aggiungili, rimuovili o spostali. Senza Chiudi, tocca fuori dal pannello per chiuderlo.</string>
+    <string name="loud_ask">Chiedi prima di superare +12 dB</string>
+    <string name="group_boost">Amplifica</string>
+    <string name="group_boost_about">Massimo, bassi, metodo</string>
+    <string name="group_volume">Volume</string>
+    <string name="group_volume_about">Modalità silenziosa, ampiezza dei passi</string>
+    <string name="group_tools">App e strumenti</string>
+    <string name="group_tools_about">Più app insieme, volume per app, modificatore di voce</string>
+    <string name="group_panel">Comandi mobili</string>
+    <string name="group_panel_about">Pulsante mobile, pannello audio, tasti volume</string>
+    <string name="group_look">Aspetto</string>
+    <string name="group_look_about">Lingua, tema, disposizione, vibrazione</string>
+    <string name="group_help">Aiuto e informazioni</string>
+    <string name="group_help_about">Segnala un problema, consigli, domande, licenza</string>
+    <string name="group_eq_more">Altre opzioni dell\'equalizzatore</string>
+    <string name="group_eq_more_about">Numero di bande, preset salvati, importa, copia</string>
+    <string name="group_sliders_about">Scegli e riordina</string>
+    <string name="group_looks_about">Colore, luce, trama, dimensione, lato</string>
+    <string name="group_keys_about">Apri il pannello, salta i brani</string>
+    <string name="expanded">Aperto</string>
+    <string name="collapsed">Chiuso</string>
+    <string name="add_app_plus">+ Aggiungi un\'app</string>
+    <string name="access_ways">Modi per raggiungere più app</string>
+    <string name="customize_boost">Disponi le schede e la pagina Amplifica</string>
+    <string name="key_app">I tasti volume controllano l\'app aperta</string>
+    <string name="key_app_hint" formatted="false">Mentre un\'app che controlli è aperta e in riproduzione, i tasti cambiano il suo volume e lasciano stare quello multimediale. Al 100% alzano il volume multimediale. Servono l\'amplificazione e \"Scegli le app da amplificare\" attivi, e funziona meglio con l\'accesso ai dati di utilizzo.</string>
+    <string name="tabs">Schede</string>
+    <string name="tabs_about">Ordine di Amplifica, Equalizzatore e Test</string>
+    <string name="tabs_hint">La prima si apre all\'avvio dell\'app. Amplifica e Impostazioni restano sempre.</string>
+    <string name="parts">Pagina Amplifica</string>
+    <string name="parts_about">Manopola o barra, barra di riproduzione, spettro e ordine</string>
+    <string name="group_timer">Timer di spegnimento e ricorda amplificazione</string>
+    <string name="group_timer_about">Timer: %1$s · Ricorda: %2$s</string>
+    <string name="yes_on">Attivo</string>
+    <string name="no_sub_bass">I sub-bassi sono disattivati: questo telefono non ha l\'effetto necessario.</string>
+    <string name="volume">Volume</string>
+    <string name="theme_amoled">Nero AMOLED</string>
+    <string name="theme_phone">Colori dello sfondo</string>
+    <string name="theme_midnight">Mezzanotte</string>
+    <string name="theme_forest">Foresta</string>
+    <string name="theme_plum">Prugna</string>
+    <string name="theme_sunset">Tramonto</string>
+    <string name="theme_cream">Crema</string>
+    <string name="theme_own">Il mio tema</string>
+    <string name="theme_own_about">Sfondo e colore principale</string>
+    <string name="background">Sfondo</string>
+    <string name="back_amoled">Nero AMOLED</string>
+    <string name="back_black">Nero con schede grigie</string>
+    <string name="back_dark">Grigio scuro</string>
+    <string name="back_midnight">Blu notte</string>
+    <string name="back_forest">Verde foresta</string>
+    <string name="back_plum">Prugna</string>
+    <string name="back_coffee">Caffè</string>
+    <string name="back_light">Chiaro</string>
+    <string name="back_cream">Crema</string>
+    <string name="back_phone_dark">Colori dello sfondo, scuro</string>
+    <string name="back_phone_light">Colori dello sfondo, chiaro</string>
+    <string name="accent">Colore principale</string>
+    <string name="accent_shade">Tonalità</string>
+    <string name="accent_hint">Se un colore sarebbe difficile da leggere sullo sfondo, si usa la tonalità leggibile più vicina.</string>
+    <string-array name="eq_dial_styles">
+        <item>Manopole</item>
+        <item>Barre</item>
+    </string-array>
+    <string name="save_preset">Salva come preset</string>
+    <string name="preset_custom">Personalizzato</string>
+    <string name="eq_part_bands">Cursori delle bande</string>
+    <string name="eq_part_fine">Regola con precisione una banda</string>
+    <string name="eq_size">Altezza dei cursori delle bande</string>
+    <string name="customize_eq">Disponi la pagina Equalizzatore</string>
+    <string name="customize_eq_hint">La piccola copia mostra come sarà. I preset e l\'interruttore restano sempre in alto.</string>
+    <string name="customize_eq_parts">Parti della pagina</string>
+    <string name="customize_eq_parts_about">Spostale, nascondile o riportale</string>
+    <string name="part_card">Schede</string>
+    <string name="part_bar">Pulsanti e barre vuote</string>
+    <string name="part_line">Bordi delle schede</string>
+    <string name="part_text">Testo</string>
+    <string name="part_dim">Testo piccolo</string>
+    <string name="part_on_accent">Testo sul colore principale</string>
+    <string name="part_panel_back">Sfondo del pannello</string>
+    <string name="part_panel_bar">Pulsanti e barre vuote del pannello</string>
+    <string name="part_panel_accent">Barre e luce del pannello</string>
+    <string name="part_panel_text">Testo del pannello</string>
+    <string name="part_float_back">Sfondo del pulsante mobile</string>
+    <string name="part_float_edge">Bordo del pulsante mobile</string>
+    <string name="part_float_text">Testo del pulsante mobile</string>
+    <string name="part_widget_back">Sfondo del widget</string>
+    <string name="part_widget_text">Testo del widget</string>
+    <string name="part_widget_level">Livello di amplificazione del widget</string>
+    <string name="exact_colors">Colori di pannello e pulsante (hex)</string>
+    <string name="exact_panel_about">Qualsiasi colore per il pannello e il pulsante mobile</string>
+    <string name="exact_page">Se ne cambi uno, entra a far parte di Il mio tema. I colori lasciati su Automatico si adattano agli altri.</string>
+    <string name="exact_pieces">Colori di manopole e barre (hex)</string>
+    <string name="exact_windows">Colori mobili e del widget (hex)</string>
+    <string name="exact_reset">Riporta tutti i colori ad automatico</string>
+    <string name="color_auto">Automatico</string>
+    <string name="color_hint">#RRGGBB</string>
+    <string name="color_hue">Tinta</string>
+    <string name="color_strength">Intensità</string>
+    <string name="color_light">Luminosità</string>
+    <string name="color_format">Scrivi sei caratteri da 0 a 9 e da A a F, come FF3B3B.</string>
+    <string name="color_unseen">Non si può usare: qualcosa diventerebbe invisibile.</string>
+    <string name="color_hard">Con questo colore qualcosa potrebbe essere difficile da leggere.</string>
+    <string name="color_fine">Facile da leggere.</string>
+    <string name="floating_removed">Pulsante mobile disattivato. Puoi riattivarlo in Impostazioni.</string>
+    <string-array name="boost_shapes">
+        <item>Manopola rotonda</item>
+        <item>Barra grande</item>
+    </string-array>
+    <string name="tap_to_play">Tocca per riprodurre musica</string>
+    <string name="playing">In riproduzione</string>
+    <string name="theme_ready">Tema pronto</string>
+    <string name="exact_page_title">Colori della pagina (hex)</string>
+    <string name="exact_page_about">Sfondo, schede, pulsanti e testo</string>
+    <string name="exact_pieces_about">Amplificazione, bassi, equalizzatore e spettro</string>
+    <string name="exact_windows_about">Pannello audio, pulsante mobile e widget</string>
+    <string name="floating_hide">Nascondi per ora</string>
+    <string name="floating_off">Disattiva</string>
+    <string name="floating_hidden">Pulsante mobile nascosto. Torna quando apri DownBooster.</string>
+    <string name="other_eq">Anche un altro equalizzatore è attivo per %1$s. Si somma a ciò che scegli qui, quindi le tue impostazioni possono suonare male o sembrare senza effetto. Disattivalo nelle impostazioni di %1$s, di solito in Equalizzatore, poi riavvia la riproduzione.</string>
+    <string name="open_app">Apri %1$s</string>
+    <string name="keep_both">Tieni entrambi</string>
+    <string name="manage_vibes">I miei schemi salvati</string>
+    <string name="phone_language">Usa la lingua del telefono</string>
+</resources>

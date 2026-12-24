@@ -1,0 +1,520 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="boost">Wzmocnienie</string>
+    <string name="equalizer">Korektor</string>
+    <string name="settings">Ustawienia</string>
+    <string name="back">Wstecz</string>
+    <string name="speaker">głośnik</string>
+    <string name="wired">słuchawki przewodowe</string>
+    <string name="bluetooth">Bluetooth</string>
+    <string name="on_for">Wł.: %1$s</string>
+    <string name="off_for">Wył.: %1$s</string>
+    <string name="off">Wył.</string>
+    <string name="hear_original">Słuchaj oryginału</string>
+    <string name="hear_boosted">Słuchaj wzmocnionego</string>
+    <string name="db">%1$+.1f dB</string>
+    <string name="percent">%1$d%%</string>
+    <string name="hz">%1$s Hz</string>
+    <string name="khz">%1$s kHz</string>
+    <string name="media_volume">Głośność multimediów</string>
+    <string name="previous">Poprzedni utwór</string>
+    <string name="play">Odtwórz lub wstrzymaj</string>
+    <string name="next">Następny utwór</string>
+    <string name="less">Mniej: %1$s</string>
+    <string name="more">Więcej: %1$s</string>
+    <string name="band_previous">Niższe pasmo</string>
+    <string name="band_next">Wyższe pasmo</string>
+    <string name="band_down">Zmniejsz pasmo</string>
+    <string name="band_up">Zwiększ pasmo</string>
+    <string name="presets">Presety</string>
+    <string name="save">Zapisz</string>
+    <string name="name">Nazwa</string>
+    <string name="save_hint">Zapis pod istniejącą nazwą zastąpi poprzedni.</string>
+    <string name="copy">Kopiuj krzywą</string>
+    <string name="paste">Wklej krzywą</string>
+    <string name="copied">Skopiowano krzywą</string>
+    <string name="paste_failed">W schowku nie ma krzywej GraphicEQ.</string>
+    <string name="paste_hint">Przeciągnij po słupkach, aby narysować krzywą, lub wklej krzywą GraphicEQ, na przykład korekcję słuchawek z projektu AutoEq.</string>
+    <string name="bass">Wzmocnienie basów</string>
+    <string name="surround">Wirtualizator</string>
+    <string name="max_boost">Maksymalne wzmocnienie</string>
+    <string name="timer">Wyłącznik czasowy</string>
+    <string name="minutes">%1$d min</string>
+    <string name="outputs_hint">Głośnik, słuchawki przewodowe i Bluetooth mają osobne, zapamiętane ustawienia dźwięku.</string>
+    <string name="setting">%1$s: %2$s</string>
+    <string name="boost_off">Wzmocnienie wyłączone</string>
+    <string name="boost_level">Wzmocnienie %1$+.1f dB</string>
+    <string name="output_timer">%1$s, wyłączy się za %2$d min</string>
+    <string name="quieter">Ciszej</string>
+    <string name="louder">Głośniej</string>
+    <string name="turn_off">Wyłącz</string>
+    <string name="channel">Sterowanie wzmocnieniem</string>
+    <string name="widget_description">Zmieniaj wzmocnienie z ekranu głównego</string>
+    <string-array name="eq_presets">
+        <item>Płaski</item>
+        <item>Basy</item>
+        <item>Głęboki</item>
+        <item>Soprany</item>
+        <item>Wokal</item>
+        <item>Rock</item>
+        <item>Pop</item>
+        <item>Hip-hop</item>
+        <item>R&amp;B</item>
+        <item>Jazz</item>
+        <item>Blues</item>
+        <item>Klasyczna</item>
+        <item>Fortepian</item>
+        <item>Akustyczna</item>
+        <item>Folk</item>
+        <item>Country</item>
+        <item>Latynoska</item>
+        <item>Dance</item>
+        <item>Elektroniczna</item>
+        <item>Heavy metal</item>
+        <item>Lounge</item>
+        <item>Mały pokój</item>
+        <item>Duży pokój</item>
+        <item>Sala</item>
+    </string-array>
+    <string name="headphone_hint">Wirtualizator najlepiej słychać w słuchawkach. Głośniki telefonów są za małe na najniższe basy.</string>
+    <string name="eq_missing">Ten telefon nie ma korektora, którego może użyć DownBooster.</string>
+    <string name="effect_failed">Nie działa: %1$s. Telefon odrzucił ten efekt.</string>
+    <string name="effect_taken">Nie działa: %1$s. Kontrolę przejęła inna aplikacja audio. Zamknij ją, a potem wyłącz i włącz DownBooster.</string>
+    <string name="engine">Metoda wzmocnienia</string>
+    <string name="automatic">Automatyczna</string>
+    <string name="loudness_enhancer">Standardowa (LoudnessEnhancer)</string>
+    <string name="dynamics_processing">Zaawansowana (DynamicsProcessing)</string>
+    <string name="engine_hint">Jeśli wzmocnienie lub korektor nic nie zmienia, wybierz metodę zaawansowaną. Android może wyciszać tę drugą, gdy aplikacja muzyczna używa własnego korektora. Zmiana metody przywraca wzmocnienie do 0 dB.</string>
+    <string name="engine_now">W użyciu: %1$s.</string>
+    <string name="audible_title">Czy słyszysz wzmocnienie?</string>
+    <string name="audible_message">Czasem Android ignoruje wzmocnienie i nie informuje o tym aplikacji. Jeśli dźwięk nie jest głośniejszy, DownBooster może użyć innej metody.</string>
+    <string name="audible_yes">Tak</string>
+    <string name="audible_no">Nie, zmień metodę</string>
+    <string name="check">Test</string>
+    <string name="check_hint">Mierzy, jak głośno naprawdę gra głośnik, ze wzmocnieniem i bez. Wstrzyma muzykę i przez około 15 sekund będzie odtwarzać jednostajny dźwięk z obecną głośnością multimediów. Trzymaj telefon nieruchomo w cichym pomieszczeniu i nie zasłaniaj głośnika ani mikrofonu.</string>
+    <string name="check_start">Rozpocznij test dźwięku</string>
+    <string name="check_stop">Zatrzymaj</string>
+    <string name="check_now">Poziom na żywo</string>
+    <string name="check_original">Oryginał</string>
+    <string name="check_boosted">Wzmocniony</string>
+    <string name="check_idle">Włącz wzmocnienie, a potem rozpocznij test.</string>
+    <string name="check_comparing">Porównywanie. Dźwięk będzie przez około 15 sekund przełączać się między oryginalnym a wzmocnionym.</string>
+    <string name="check_result">Zmierzono: %1$s, ustawiono: %2$s.</string>
+    <string name="check_works">Wzmocnienie działa.</string>
+    <string name="check_partly">Głośniej, ale mniej niż ustawiono. Głośnik może być na granicy możliwości albo w pokoju jest głośno. Spróbuj z mniejszą głośnością multimediów.</string>
+    <string name="check_switch">Wzmocnienie nie dociera do głośnika. W ustawieniach zmień metodę wzmocnienia na zaawansowaną i sprawdź ponownie.</string>
+    <string name="check_nothing">Brak wyraźnej różnicy. Głośnik może być na granicy możliwości. Zmniejsz głośność multimediów i sprawdź ponownie.</string>
+    <string name="check_silent">Mikrofon nic nie słyszy. Sprawdź, czy dostęp do mikrofonu jest włączony w szybkich ustawieniach telefonu.</string>
+    <string name="check_failed">Mikrofon lub głośnik jest niedostępny. Może używać go inna aplikacja lub połączenie.</string>
+    <string name="check_no_permission">Test dźwięku wymaga mikrofonu.</string>
+    <string name="check_needs_boost">Najpierw zwiększ wzmocnienie do co najmniej +3 dB.</string>
+    <string name="check_needs_speaker">To działa tylko z głośnikiem telefonu.</string>
+    <string name="check_needs_volume">Najpierw trochę zwiększ głośność multimediów.</string>
+    <string name="check_noisy">W pokoju jest głośniej niż z telefonu, więc nie da się tego zmierzyć. Zwiększ głośność lub znajdź cichsze miejsce i sprawdź ponownie.</string>
+    <string name="check_privacy">Mierzona jest tylko głośność. Żaden dźwięk nie jest nagrywany ani zapisywany, a aplikacja nie ma dostępu do internetu. Poziomy są względne, to nie jest skalibrowany miernik.</string>
+    <string name="thanks">W porządku, dziękuję!</string>
+    <string name="method_switched">Przełączono na inną metodę</string>
+    <string name="method_switched_message">Wzmocnienie wróciło do 0 dB. Zwiększ je do %1$s i posłuchaj ponownie.</string>
+    <string name="set_boost">Ustaw %1$s</string>
+    <string name="do_it_myself">Ustawię ręcznie</string>
+    <string name="sorry">Przepraszamy, ten telefon wymaga poprawki</string>
+    <string name="sorry_message">Żadna metoda nie zadziałała. Raport z modelem telefonu pomoże nam to naprawić.</string>
+    <string name="not_now">Nie teraz</string>
+    <string name="report">Zgłoś problem</string>
+    <string name="report_public">Otwarcie GitHuba kopiuje ten raport, ale niczego nie wysyła. Jeśli chcesz go zgłosić, wklej go tam. Zgłoszenia na GitHubie są publiczne i wymagają konta. Najpierw przeczytaj:</string>
+    <string name="report_copy_only">Nic nie jest wysyłane. Możesz skopiować ten raport i udostępnić go samodzielnie:</string>
+    <string name="copy_report">Kopiuj</string>
+    <string name="open_github">Otwórz GitHub</string>
+    <string name="report_copied">Skopiowano raport</string>
+    <string name="open_for_more">Otwórz aplikację, aby przekroczyć +12 dB.</string>
+    <string name="floating">Pływający przycisk</string>
+    <string name="floating_hint">Mały przycisk nad innymi aplikacjami, gdy wzmocnienie jest włączone. Dotknij, aby zobaczyć suwaki, przeciągnij, aby przenieść, albo przytrzymaj i przesuń w górę lub w dół, aby zmienić wzmocnienie. Upuść na ×, aby ukryć do następnego otwarcia DownBooster, lub na symbolu zasilania, aby wyłączyć.</string>
+    <string name="floating_permission">Zezwól DownBooster na wyświetlanie nad innymi aplikacjami, a potem wróć.</string>
+    <string name="limit_note">Większość muzyki jest już blisko maksimum, więc wzmocnienie powyżej +12 dB pomaga głównie przy cichym dźwięku.</string>
+    <string name="loud_title">Przekroczyć +12 dB?</string>
+    <string name="loud_warning">Tak duże wzmocnienie może zniekształcić dźwięk oraz uszkodzić głośniki i słuch. Zwiększaj powoli.</string>
+    <string name="loud_accept">Zezwól</string>
+    <string name="loud_decline">Zostań przy +12 dB</string>
+    <string name="mute">Wycisz</string>
+    <string name="max">Maks.</string>
+    <string name="eq_switch">Korektor i basy</string>
+    <string name="manage">Moje zapisane presety</string>
+    <string name="import_file">Importuj presety</string>
+    <string name="export_file">Eksportuj presety</string>
+    <string name="use_preset">Użyj</string>
+    <string name="replace_preset">Zastąp bieżącą krzywą</string>
+    <string name="rename">Zmień nazwę</string>
+    <string name="delete">Usuń</string>
+    <string name="no_saved">Nie masz jeszcze zapisanych presetów.</string>
+    <string name="name_taken">Inny preset ma już taką nazwę.</string>
+    <string name="wrong_bands">Ten preset powstał dla innego korektora.</string>
+    <string name="file_failed">Nie udało się użyć tego pliku.</string>
+    <string name="exported">Wyeksportowano presety</string>
+    <string name="imported">Zaimportowane presety: %1$d</string>
+    <string name="sub_bass">Subbas</string>
+    <string name="help_for">Informacje: %1$s</string>
+    <string name="bass_help">Wzmacnia niskie dźwięki, takie jak perkusja i gitara basowa. Jeśli dźwięk trzeszczy, zmniejsz.</string>
+    <string name="sub_bass_help">Podnosi tylko najniższe dźwięki. Głośniki telefonów ich nie odtworzą, więc użyj dobrych słuchawek lub dużego głośnika.</string>
+    <string name="surround_help">Poszerza dźwięk, jakby muzyka była wokół ciebie. Działa w słuchawkach i na głośnikach, a najlepiej słychać go w słuchawkach.</string>
+    <string name="no_surround">Wirtualizator jest wyłączony: ten telefon nie ma tego efektu.</string>
+    <string name="no_bass">Basy są wyłączone: ten telefon nie ma tego efektu.</string>
+    <string name="paused">Wzmocnienie wstrzymane</string>
+    <string name="turn_on">Włącz</string>
+    <string name="stop">Zatrzymaj</string>
+    <string name="memory">Pamiętaj wzmocnienie</string>
+    <string name="memory_hint">Wył.: każdy start od 0 dB. Wł.: start od ostatniego wzmocnienia, ale nigdy powyżej +12 dB.</string>
+    <string name="bass_intensity">Siła basów</string>
+    <string name="vibration">Siła wibracji</string>
+    <string name="theme">Motyw</string>
+    <string name="theme_black_red">Czarno-czerwony</string>
+    <string name="theme_light">Jasny</string>
+    <string name="theme_dark">Ciemny</string>
+    <string name="theme_system">Jasny lub ciemny, jak telefon</string>
+    <string name="language">Język</string>
+    <string name="system_language">Taki jak w telefonie</string>
+    <string name="spectrum">Słupki widma</string>
+    <string name="spectrum_hint">Słupki na stronie Wzmocnienie, które podążają za muzyką, mierzone przed wzmocnieniem.</string>
+    <string name="spectrum_explanation">Android wymaga uprawnienia do mikrofonu, zanim aplikacja będzie mogła analizować odtwarzany dźwięk. Słupki odczytują samą muzykę, nie mikrofon. Nic nie jest nagrywane ani zapisywane, a aplikacja nie ma dostępu do internetu.</string>
+    <string name="spectrum_no_permission">Słupki widma wymagają uprawnienia do mikrofonu.</string>
+    <string name="spectrum_failed">Ten telefon nie pozwala na słupki widma.</string>
+    <string name="go_on">Dalej</string>
+    <string name="faq">Pytania i odpowiedzi</string>
+    <string name="permissions">Uprawnienia</string>
+    <string name="source">Kod źródłowy</string>
+    <string name="source_unpublished">Kod źródłowy nie jest jeszcze opublikowany w internecie.</string>
+    <string name="license">Licencja: AGPL-3.0-or-later</string>
+    <string name="why_audio">Stosuje wzmocnienie i korektor oraz zmienia głośność multimediów.</string>
+    <string name="why_service">Utrzymuje wzmocnienie, gdy używasz innych aplikacji.</string>
+    <string name="why_notifications">Opcjonalne. Pokazuje sterowanie wzmocnieniem w powiadomieniu.</string>
+    <string name="why_overlay">Opcjonalne. Tylko dla pływającego przycisku.</string>
+    <string name="why_microphone">Opcjonalne. Tylko do testu dźwięku, słupków widma i zmieniacza głosu. Dźwięk zapisuje tylko zmieniacz głosu i tylko wtedy, gdy naciśniesz Nagraj.</string>
+    <string name="why_unknown">Dodane przez Androida, nieużywane przez tę aplikację.</string>
+    <string name="no_internet">DownBooster nie ma uprawnienia do internetu, więc nie może niczego nigdzie wysłać.</string>
+    <string-array name="vibration_levels">
+        <item>Wył.</item>
+        <item>Lekka</item>
+        <item>Średnia</item>
+        <item>Mocna</item>
+    </string-array>
+    <string-array name="faq">
+        <item>Dlaczego nie jest głośniej?</item>
+        <item>Niektóre telefony ignorują efekt oferowany przez Androida. W ustawieniach zmień metodę wzmocnienia na zaawansowaną i zmierz różnicę na stronie Test.</item>
+        <item>Dlaczego powyżej +12 dB różnica jest mała?</item>
+        <item>Większość muzyki jest już blisko maksimum i nie ma zapasu. Większe wzmocnienie pomaga głównie cichym filmom i nagraniom.</item>
+        <item>Czy to bezpieczne?</item>
+        <item>Głośny dźwięk może uszkodzić słuch, a mocne wzmocnienie małe głośniki. Zwiększaj powoli i zmniejsz, jeśli trzeszczy.</item>
+        <item>Co robią szybkie przyciski?</item>
+        <item>Do 100% ustawiają głośność multimediów bez wzmocnienia. Powyżej 100% ustawiają pełną głośność i dodają wzmocnienie, aż do twojego maksimum.</item>
+        <item>Dlaczego korektor przestał działać?</item>
+        <item>Kontrolę mogła przejąć inna aplikacja audio albo aplikacja muzyczna używa własnego korektora. Zamknij inną aplikację lub wybierz metodę zaawansowaną.</item>
+        <item>Czy wzmacnia rozmowy telefoniczne?</item>
+        <item>Nie. Android nie pozwala aplikacjom zmieniać dźwięku połączeń.</item>
+        <item>Dlaczego wzmocnienie zaczyna się od 0 dB?</item>
+        <item>Żeby głośne ustawienie nigdy cię nie zaskoczyło. W ustawieniach możesz włączyć Pamiętaj wzmocnienie.</item>
+    </string-array>
+    <string name="tips">Wskazówki dla tego telefonu</string>
+    <string name="app_settings">Ustawienia aplikacji</string>
+    <string name="floating_unavailable">Ten telefon nie pozwala aplikacjom na pływające przyciski.</string>
+    <string name="tip_samsung">Samsung: jeśli wzmocnienie brzmi źle lub nic nie robi, otwórz Ustawienia &gt; Dźwięk i wibracja &gt; Jakość dźwięku i efekty. Wyłącz Dolby Atmos, a jeśli jest skalowanie UHQ, ustaw tylko skalowanie bitów. Aplikacja Sound Assistant też może przeszkadzać.</string>
+    <string name="tip_xiaomi">Xiaomi, Redmi i POCO: jeśli wzmocnienie lub korektor nic nie robi, wyszukaj w ustawieniach Dolby Atmos lub efekty dźwiękowe i je wyłącz. Jeśli wzmocnienie samo się zatrzymuje, zezwól na autostart i ustaw oszczędzanie baterii tej aplikacji na brak ograniczeń.</string>
+    <string name="tip_oppo">OnePlus, OPPO i realme: jeśli wzmocnienie lub korektor nic nie robi, wyszukaj w ustawieniach Dolby Atmos lub OReality i wyłącz. Jeśli wzmocnienie samo się zatrzymuje, zezwól na działanie w tle w ustawieniach baterii tej aplikacji.</string>
+    <string name="tip_huawei">Huawei i Honor: jeśli wzmocnienie lub korektor nic nie robi, wyszukaj w ustawieniach efekty dźwiękowe, na przykład Histen, i je wyłącz. Jeśli wzmocnienie samo się zatrzymuje, ustaw ręczne zarządzanie tą aplikacją w sekcji uruchamiania aplikacji i zezwól na działanie w tle.</string>
+    <string name="tip_sony">Sony: jeśli wzmocnienie lub korektor nic nie robi, wyłącz Dolby Atmos, DSEE i podobne efekty w ustawieniach dźwięku.</string>
+    <string name="tip_dolby">Jeśli wzmocnienie lub korektor nic nie robi, wyszukaj w ustawieniach Dolby Atmos, efekty dźwiękowe lub ulepszanie dźwięku i je wyłącz.</string>
+    <string name="tip_other_apps">Zupełnie bez zmian? Wybierz zaawansowaną metodę wzmocnienia i zamknij inne korektory i wzmacniacze. Potem sprawdź na stronie Test, czy wzmocnienie dociera do głośnika.</string>
+    <string name="tip_battery">Samo się zatrzymuje? Wiele telefonów zamyka aplikacje, by oszczędzać baterię. Otwórz poniżej ustawienia tej aplikacji i zezwól na nieograniczone użycie baterii.</string>
+    <string name="tip_bluetooth">Działa na głośniku, ale nie przez Bluetooth lub adapter USB? Niektóre telefony nie potrafią stosować efektów do dźwięku wysokiej rozdzielczości. Wybierz prostszy kodek Bluetooth, na przykład SBC, lub wyłącz wyjście wysokiej rozdzielczości.</string>
+    <string name="panel">Panel dźwięku</string>
+    <string name="floating_button">Pływający przycisk</string>
+    <string name="slot_media">Multimedia</string>
+    <string name="slot_apps">Odtwarzające aplikacje</string>
+    <string name="slot_ring">Dzwonek</string>
+    <string name="slot_notification">Powiadomienia</string>
+    <string name="slot_alarm">Alarm</string>
+    <string name="slot_call">Połączenie</string>
+    <string name="apps_short">Aplikacje</string>
+    <string name="open_short">Otwórz</string>
+    <string name="close">Zamknij</string>
+    <string name="pause_boost">Wstrzymaj lub wznów wzmocnienie</string>
+    <string name="boost_app">Wzmocnienie %1$s</string>
+    <string name="volume_of">Głośność: %1$s</string>
+    <string name="remove_app">Usuń: %1$s</string>
+    <string name="needs_dnd">Android chroni tę głośność. Dostęp do trybu Nie przeszkadzać możesz włączyć w Ustawieniach, sekcja Panel i przyciski głośności.</string>
+    <string name="keys_label">Przyciski głośności DownBooster</string>
+    <string name="keys_description">Pozwala przyciskom głośności otwierać suwaki DownBooster i sterować muzyką. Obsługuje tylko przyciski głośności. Nie może odczytywać ekranu i niczego nigdzie nie wysyła.</string>
+    <string name="keys_explanation">Android pozwala używać przycisków głośności tylko usłudze ułatwień dostępu. DownBooster używa jej wyłącznie do tych przycisków: nie może odczytywać ekranu, a aplikacja nie ma dostępu do internetu.\n\nNa następnej stronie wybierz Przyciski głośności DownBooster i włącz. Jeśli Android powie, że to ustawienie jest ograniczone, otwórz informacje o aplikacji DownBooster, dotknij menu u góry, wybierz Zezwól na ustawienia z ograniczeniami i spróbuj ponownie.</string>
+    <string name="apps_title">Głośność i wzmocnienie dla aplikacji</string>
+    <string name="per_app">Wybieraj aplikacje do wzmocnienia</string>
+    <string name="per_app_hint">Wył.: wzmacniane jest wszystko, co słyszysz. Wł.: każdą aplikację można wzmocnić lub nie, z osobną głośnością. Działa, gdy wzmocnienie jest włączone.</string>
+    <string name="reach_all">Każdą aplikacją odtwarzającą dźwięk można sterować osobno, oprócz niektórych gier i dźwięków systemu.</string>
+    <string name="reach_front">Odtwarzacze muzyki, które się zgłaszają, są sterowane osobno. W przypadku innych aplikacji wybór dotyczy całego dźwięku, gdy aplikacja jest otwarta.</string>
+    <string name="reach_players">Teraz można sterować tylko odtwarzaczami, które zgłaszają się Androidowi. Dotknij poniżej, aby objąć inne aplikacje.</string>
+    <string name="access">Obejmij więcej aplikacji</string>
+    <string name="access_hint">Dostęp do danych o użyciu pozwala DownBooster widzieć, która aplikacja jest otwarta, aby stosować twój wybór, gdy jej używasz. Nie służy do niczego innego.\n\nAby sterować każdą aplikacją osobno, także w tle, podłącz raz telefon do komputera z debugowaniem USB i uruchom:\n\n%1$s</string>
+    <string name="usage_access">Dostęp do danych o użyciu</string>
+    <string name="copy_command">Kopiuj polecenie</string>
+    <string name="command_copied">Skopiowano polecenie</string>
+    <string name="boost_others">Wzmacniaj wszystkie inne aplikacje</string>
+    <string name="boost_others_hint">Dla aplikacji bez własnego wyboru.</string>
+    <string name="add_app">Dodaj aplikację</string>
+    <string name="app_playing">Teraz odtwarzane</string>
+    <string name="panel_title">Panel dźwięku i przyciski głośności</string>
+    <string name="panel_hint">Panel otwiera się pływającym przyciskiem, a po włączeniu także przyciskami głośności.</string>
+    <string name="preview">Pokaż panel</string>
+    <string name="volume_keys">Przyciski głośności</string>
+    <string name="key_panel">Otwieraj ten panel przyciskami głośności</string>
+    <string name="key_panel_hint">Podczas połączeń, na ekranie blokady i w aparacie działają zwykłe przyciski głośności Androida.</string>
+    <string name="key_shortcuts">Skróty przycisków głośności</string>
+    <string name="key_shortcuts_hint">Przytrzymaj zwiększanie głośności, aby przejść do następnego utworu, zmniejszanie, aby wrócić do poprzedniego, albo naciśnij oba, aby odtworzyć lub wstrzymać.</string>
+    <string name="sliders">Suwaki</string>
+    <string name="sliders_hint">Dodawaj, usuwaj i układaj elementy panelu. Możesz też przytrzymać ikonę lub przycisk w samym panelu i przeciągnąć.</string>
+    <string name="dual">Podwójny suwak</string>
+    <string name="dual_hint" formatted="false">Pokazuje głośność aplikacji obok głośności multimediów, gdy jest poniżej 100% i aplikacja nie ma własnego suwaka.</string>
+    <string name="dnd_access">Zezwól na dostęp do trybu Nie przeszkadzać</string>
+    <string name="dnd_hint">Potrzebne tylko do ściszenia dzwonka lub powiadomień do zera.</string>
+    <string name="looks">Styl panelu</string>
+    <string name="look_color">Kolor</string>
+    <string name="look_light">Światło</string>
+    <string name="look_texture">Tekstura</string>
+    <string name="look_size">Rozmiar</string>
+    <string name="look_side">Strona</string>
+    <string name="move_up">Przenieś w górę: %1$s</string>
+    <string name="move_down">Przenieś w dół: %1$s</string>
+    <string name="add_slot">Dodaj: %1$s</string>
+    <string name="no_setting">Ten telefon nie ma tej strony ustawień.</string>
+    <string name="boost_step">Krok przycisków wzmocnienia</string>
+    <string name="volume_step">Krok przycisków głośności</string>
+    <string name="step_hint">O ile zmienia jedno naciśnięcie + lub −. Krok głośności dotyczy też przycisków głośności, gdy otwierają panel.</string>
+    <string name="manner">Wyciszaj multimedia w trybie cichym</string>
+    <string name="manner_hint">Wycisza multimedia na głośniku, gdy telefon jest wyciszony lub w trybie wibracji. Działa, gdy włączone jest wzmocnienie lub panel przycisków głośności.</string>
+    <string name="type_gain">Wzmocnienie w dB</string>
+    <string name="eq_bands">Liczba pasm</string>
+    <string name="eq_bands_phone">Pasma telefonu (%1$d)</string>
+    <string name="eq_bands_hint">Więcej pasm to dokładniejsza regulacja. Metoda zaawansowana odtwarza wszystkie; inne dopasowują je do pasm telefonu. Na niektórych telefonach najniższe pasma częściowo się nakładają.</string>
+    <string name="why_dnd">Opcjonalne. Tylko do ściszenia dzwonka lub powiadomień do zera.</string>
+    <string name="why_usage">Opcjonalne. Tylko aby widzieć, która aplikacja jest otwarta, gdy wybierasz aplikacje do wzmocnienia.</string>
+    <string name="why_dump">Opcjonalne i może je nadać tylko komputer. Znajduje dźwięk każdej aplikacji, aby wzmacniać je osobno.</string>
+    <string-array name="panel_colors">
+        <item>Kolor motywu</item>
+        <item>Czerwony</item>
+        <item>Pomarańczowy</item>
+        <item>Żółty</item>
+        <item>Zielony</item>
+        <item>Niebieski</item>
+        <item>Fioletowy</item>
+        <item>Biały</item>
+    </string-array>
+    <string-array name="panel_lights">
+        <item>Wył.</item>
+        <item>Poświata</item>
+        <item>Pulsująca poświata</item>
+    </string-array>
+    <string-array name="panel_textures">
+        <item>Gładka</item>
+        <item>Linie</item>
+        <item>Splot</item>
+        <item>Kropki</item>
+    </string-array>
+    <string-array name="panel_sizes">
+        <item>Mały</item>
+        <item>Średni</item>
+        <item>Duży</item>
+    </string-array>
+    <string-array name="panel_sides">
+        <item>Najbliższa</item>
+        <item>Lewa</item>
+        <item>Prawa</item>
+    </string-array>
+    <string name="vibe_title">Wzory wibracji</string>
+    <string name="vibe_hint">Rysuj na osi czasu: od lewej do prawej to 2 sekundy, wyżej znaczy mocniej. Albo ułóż wzór przyciskami, po jednej dziesiątej sekundy.</string>
+    <string name="vibe_no_strength">Rysuj na osi czasu: od lewej do prawej to 2 sekundy. Ten telefon wibruje tylko z jedną siłą, więc słabo, średnio i mocno odczujesz tak samo.</string>
+    <string name="vibe_missing">Ten telefon nie ma silnika wibracji, więc wzory można rysować, ale nie poczuć.</string>
+    <string name="vibe_timeline">Oś czasu wibracji</string>
+    <string name="vibe_none">Przerwa</string>
+    <string name="vibe_low">Słabo</string>
+    <string name="vibe_mid">Średnio</string>
+    <string name="vibe_high">Mocno</string>
+    <string name="vibe_try">Wypróbuj</string>
+    <string name="vibe_clear">Wyczyść</string>
+    <string name="vibe_edit">Edytuj</string>
+    <string name="vibe_full">Wzór jest pełny. Może trwać 2 sekundy.</string>
+    <string name="vibe_empty">Najpierw coś narysuj.</string>
+    <string name="vibe_nothing">Nie masz jeszcze zapisanych wzorów.</string>
+    <string name="when_on">Gdy wzmocnienie się włącza</string>
+    <string name="when_off">Gdy wzmocnienie się wyłącza</string>
+    <string name="when_limit">Gdy wzmocnienie osiąga limit</string>
+    <string name="vibe_scope">Dotyczą tylko DownBooster. Nie zmieniają dzwonka ani innych aplikacji.</string>
+    <string name="voice_title">Zmieniacz głosu</string>
+    <string name="voice_hint">Nagraj głos, wybierz efekt, a potem odtwórz, zapisz lub udostępnij. Działa z nagraniami zrobionymi tutaj, nie w rozmowach ani innych aplikacjach: Android nie pozwala aplikacji zmieniać ich mikrofonu.</string>
+    <string name="voice_record">Nagraj</string>
+    <string name="voice_stop">Zatrzymaj nagrywanie</string>
+    <string name="voice_effect">Efekt</string>
+    <string name="voice_none">Brak</string>
+    <string name="voice_robot">Robot</string>
+    <string name="voice_deep">Niski</string>
+    <string name="voice_high">Wysoki</string>
+    <string name="voice_echo">Echo</string>
+    <string name="voice_lofi">Lo-fi</string>
+    <string name="voice_name">%1$s (%2$d:%3$02d)</string>
+    <string name="voice_play">Odtwórz</string>
+    <string name="voice_share">Udostępnij</string>
+    <string name="voice_saved">Zapisano nagranie</string>
+    <string name="voice_failed">Nagrywanie nie powiodło się. Mikrofonu może używać inna aplikacja lub połączenie.</string>
+    <string name="voice_no_microphone">Zmieniacz głosu wymaga mikrofonu.</string>
+    <string name="voice_delete_all">Usuń wszystkie nagrania</string>
+    <string name="voice_delete_sure">Tego nie można cofnąć.</string>
+    <string name="voice_privacy">Nagrania zostają w tej aplikacji, do 3 minut każde, dopóki ich nie usuniesz lub nie odinstalujesz aplikacji. Mikrofon działa tylko podczas nagrywania.</string>
+    <string name="why_vibrate">Odtwarza wzory wibracji, które tworzysz.</string>
+    <string name="customize">Dostosuj tę stronę</string>
+    <string name="customize_hint">Mała kopia pokazuje, jak to będzie wyglądać. Włącznik zawsze zostaje u góry.</string>
+    <string name="customize_reset">Przywróć pierwotny układ</string>
+    <string name="section_knob">Regulacja wzmocnienia</string>
+    <string name="section_quick">Szybkie przyciski głośności</string>
+    <string name="section_player">Pasek odtwarzacza na dole</string>
+    <string name="section_bass">Basy i wirtualizator</string>
+    <string name="section_presets">Presety korektora</string>
+    <string name="panel_buttons">Przyciski panelu</string>
+    <string name="together_title">Odtwarzaj kilka aplikacji naraz</string>
+    <string name="together_hint">Zwykle jedna aplikacja milknie, gdy zaczyna grać inna. Wybrane tu aplikacje nie przerywają już innym, więc obie grają dalej.</string>
+    <string name="together_all">Wybierz wszystkie aplikacje</string>
+    <string name="together_all_sure">To wybierze wszystkie aplikacje: %1$d. Niektóre mogą odmówić odtwarzania. Możesz to cofnąć.</string>
+    <string name="together_apply">Zastosuj</string>
+    <string name="together_off">Wyłącz i przywróć wszystko</string>
+    <string name="together_needs">Zwykła aplikacja nie może tego zmienić. Trzeba raz podłączyć komputer przez USB albo, jeśli wolisz, użyć darmowej aplikacji Shizuku. Zastosuj pokaże polecenie.</string>
+    <string name="together_shizuku">Shizuku działa, więc Zastosuj zadziała od razu.</string>
+    <string name="together_warning">Niektóre aplikacje odmawiają takiego odtwarzania lub tracą przyciski multimediów. Wtedy usuń aplikację z listy i zastosuj ponownie. Wyłącz to przed odinstalowaniem DownBooster, bo ustawienie zostaje w Androidzie.</string>
+    <string name="together_active">gra razem</string>
+    <string name="together_waiting">jeszcze nie zastosowano</string>
+    <string name="together_undo_waiting">zostanie przywrócone</string>
+    <string name="together_done">Gotowe</string>
+    <string name="together_failed">Nie zadziałało dla każdej aplikacji. Sprawdź listę i spróbuj ponownie.</string>
+    <string name="together_computer">Podłącz telefon do komputera z debugowaniem USB i uruchom to tam. Potem wróć i dotknij Gotowe, aby można było to później cofnąć.</string>
+    <string name="together_did_it">Gotowe</string>
+    <string name="use_shizuku">Użyj Shizuku</string>
+    <string name="why_shizuku">Opcjonalne. Tylko jeśli używasz aplikacji Shizuku: pozwala DownBooster prosić ją o wybrane przez ciebie zmiany.</string>
+    <string name="effect_blocked">Może nie działać: %1$s. Android nadal trzyma efekty sprzed zatrzymania tej aplikacji. Uruchom telefon ponownie lub wzmacniaj pojedyncze aplikacje.</string>
+    <string name="panel_buttons_hint">Dodawaj, usuwaj lub przenoś. Bez przycisku Zamknij dotknij gdziekolwiek poza panelem, aby go zamknąć.</string>
+    <string name="loud_ask">Pytaj przed przekroczeniem +12 dB</string>
+    <string name="group_boost">Wzmocnienie</string>
+    <string name="group_boost_about">Maksimum, basy, metoda</string>
+    <string name="group_volume">Głośność</string>
+    <string name="group_volume_about">Tryb cichy, wielkość kroków</string>
+    <string name="group_tools">Aplikacje i narzędzia</string>
+    <string name="group_tools_about">Kilka aplikacji naraz, głośność aplikacji, zmieniacz głosu</string>
+    <string name="group_panel">Pływające sterowanie</string>
+    <string name="group_panel_about">Pływający przycisk, panel dźwięku, przyciski głośności</string>
+    <string name="group_look">Wygląd</string>
+    <string name="group_look_about">Język, motyw, układ strony, wibracje</string>
+    <string name="group_help">Pomoc i informacje</string>
+    <string name="group_help_about">Zgłoś problem, wskazówki, pytania, licencja</string>
+    <string name="group_eq_more">Więcej opcji korektora</string>
+    <string name="group_eq_more_about">Liczba pasm, zapisane presety, import, kopiowanie</string>
+    <string name="group_sliders_about">Wybierz i ułóż</string>
+    <string name="group_looks_about">Kolor, światło, tekstura, rozmiar, strona</string>
+    <string name="group_keys_about">Otwieranie panelu, zmiana utworów</string>
+    <string name="expanded">Rozwinięte</string>
+    <string name="collapsed">Zwinięte</string>
+    <string name="add_app_plus">+ Dodaj aplikację</string>
+    <string name="access_ways">Jak objąć więcej aplikacji</string>
+    <string name="customize_boost">Ułóż karty i stronę Wzmocnienie</string>
+    <string name="key_app">Przyciski głośności sterują otwartą aplikacją</string>
+    <string name="key_app_hint" formatted="false">Gdy sterowana przez ciebie aplikacja jest otwarta i gra, przyciski zmieniają jej głośność i nie ruszają głośności multimediów. Przy 100% zwiększają głośność multimediów. Wymaga włączenia wzmocnienia i „Wybieraj aplikacje do wzmocnienia”, a najlepiej działa z dostępem do danych o użyciu.</string>
+    <string name="tabs">Karty</string>
+    <string name="tabs_about">Kolejność: Wzmocnienie, Korektor i Test</string>
+    <string name="tabs_hint">Pierwsza otwiera się po uruchomieniu aplikacji. Wzmocnienie i Ustawienia zawsze zostają.</string>
+    <string name="parts">Strona Wzmocnienie</string>
+    <string name="parts_about">Pokrętło lub pasek, pasek odtwarzacza, widmo i kolejność</string>
+    <string name="group_timer">Wyłącznik czasowy i pamiętanie wzmocnienia</string>
+    <string name="group_timer_about">Wyłącznik: %1$s · Pamiętanie: %2$s</string>
+    <string name="yes_on">Wł.</string>
+    <string name="no_sub_bass">Subbas jest wyłączony: ten telefon nie ma potrzebnego efektu.</string>
+    <string name="volume">Głośność</string>
+    <string name="theme_amoled">Czerń AMOLED</string>
+    <string name="theme_phone">Kolory tapety</string>
+    <string name="theme_midnight">Północ</string>
+    <string name="theme_forest">Las</string>
+    <string name="theme_plum">Śliwka</string>
+    <string name="theme_sunset">Zachód słońca</string>
+    <string name="theme_cream">Kremowy</string>
+    <string name="theme_own">Mój motyw</string>
+    <string name="theme_own_about">Tło i główny kolor</string>
+    <string name="background">Tło</string>
+    <string name="back_amoled">Czerń AMOLED</string>
+    <string name="back_black">Czarne z szarymi kartami</string>
+    <string name="back_dark">Ciemnoszare</string>
+    <string name="back_midnight">Granatowe</string>
+    <string name="back_forest">Leśna zieleń</string>
+    <string name="back_plum">Śliwka</string>
+    <string name="back_coffee">Kawa</string>
+    <string name="back_light">Jasny</string>
+    <string name="back_cream">Kremowy</string>
+    <string name="back_phone_dark">Kolory tapety, ciemne</string>
+    <string name="back_phone_light">Kolory tapety, jasne</string>
+    <string name="accent">Główny kolor</string>
+    <string name="accent_shade">Odcień</string>
+    <string name="accent_hint">Jeśli kolor byłby słabo czytelny na tle, używany jest najbliższy czytelny odcień.</string>
+    <string-array name="eq_dial_styles">
+        <item>Pokrętła</item>
+        <item>Słupki</item>
+    </string-array>
+    <string name="save_preset">Zapisz jako preset</string>
+    <string name="preset_custom">Własny</string>
+    <string name="eq_part_bands">Suwaki pasm</string>
+    <string name="eq_part_fine">Dostrój jedno pasmo</string>
+    <string name="eq_size">Wysokość suwaków pasm</string>
+    <string name="customize_eq">Ułóż stronę Korektor</string>
+    <string name="customize_eq_hint">Mała kopia pokazuje, jak to będzie wyglądać. Presety i włącznik zawsze zostają u góry.</string>
+    <string name="customize_eq_parts">Części strony</string>
+    <string name="customize_eq_parts_about">Przenieś je, ukryj lub przywróć</string>
+    <string name="part_card">Karty</string>
+    <string name="part_bar">Przyciski i puste paski</string>
+    <string name="part_line">Obramowania kart</string>
+    <string name="part_text">Tekst</string>
+    <string name="part_dim">Mały tekst</string>
+    <string name="part_on_accent">Tekst na głównym kolorze</string>
+    <string name="part_panel_back">Tło panelu</string>
+    <string name="part_panel_bar">Przyciski i puste paski panelu</string>
+    <string name="part_panel_accent">Paski i światło panelu</string>
+    <string name="part_panel_text">Tekst panelu</string>
+    <string name="part_float_back">Tło pływającego przycisku</string>
+    <string name="part_float_edge">Krawędź pływającego przycisku</string>
+    <string name="part_float_text">Tekst pływającego przycisku</string>
+    <string name="part_widget_back">Tło widżetu</string>
+    <string name="part_widget_text">Tekst widżetu</string>
+    <string name="part_widget_level">Poziom wzmocnienia w widżecie</string>
+    <string name="exact_colors">Kolory panelu i przycisku (hex)</string>
+    <string name="exact_panel_about">Dowolny kolor panelu i pływającego przycisku</string>
+    <string name="exact_page">Zmiana jednego z nich dodaje go do Mojego motywu. Kolory ustawione automatycznie dopasowują się do pozostałych.</string>
+    <string name="exact_pieces">Kolory pokręteł i pasków (hex)</string>
+    <string name="exact_windows">Kolory przycisku i widżetu (hex)</string>
+    <string name="exact_reset">Przywróć automatyczne kolory</string>
+    <string name="color_auto">Automatyczna</string>
+    <string name="color_hint">#RRGGBB</string>
+    <string name="color_hue">Barwa</string>
+    <string name="color_strength">Nasycenie</string>
+    <string name="color_light">Jasność</string>
+    <string name="color_format">Wpisz sześć znaków od 0 do 9 i od A do F, na przykład FF3B3B.</string>
+    <string name="color_unseen">Nie można tego użyć: coś stałoby się niewidoczne.</string>
+    <string name="color_hard">Z tym kolorem coś może być słabo czytelne.</string>
+    <string name="color_fine">Dobrze czytelne.</string>
+    <string name="floating_removed">Pływający przycisk wyłączony. Możesz go znów włączyć w ustawieniach.</string>
+    <string-array name="boost_shapes">
+        <item>Okrągłe pokrętło</item>
+        <item>Duży pasek</item>
+    </string-array>
+    <string name="tap_to_play">Dotknij, aby odtworzyć muzykę</string>
+    <string name="playing">Teraz odtwarzane</string>
+    <string name="theme_ready">Gotowy motyw</string>
+    <string name="exact_page_title">Kolory strony (hex)</string>
+    <string name="exact_page_about">Tło, karty, przyciski i tekst</string>
+    <string name="exact_pieces_about">Wzmocnienie, basy, korektor i widmo</string>
+    <string name="exact_windows_about">Panel dźwięku, pływający przycisk i widżet</string>
+    <string name="floating_hide">Ukryj na razie</string>
+    <string name="floating_off">Wyłącz</string>
+    <string name="floating_hidden">Pływający przycisk ukryty. Wróci, gdy otworzysz DownBooster.</string>
+    <string name="other_eq">Dla aplikacji %1$s działa też inny korektor. Dodaje się do twoich ustawień, więc mogą brzmieć źle lub wydawać się bez efektu. Wyłącz go w ustawieniach aplikacji %1$s, zwykle w sekcji Korektor, i odtwórz ponownie.</string>
+    <string name="open_app">Otwórz: %1$s</string>
+    <string name="keep_both">Zostaw oba</string>
+    <string name="manage_vibes">Moje zapisane wzory</string>
+    <string name="phone_language">Użyj języka telefonu</string>
+</resources>

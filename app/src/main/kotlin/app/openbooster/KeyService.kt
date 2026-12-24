@@ -46,8 +46,6 @@ class KeyService : AccessibilityService() {
         }
     }
 
-    override fun attachBaseContext(base: Context) = super.attachBaseContext(Language.wrap(base))
-
     override fun onServiceConnected() {
         Booster.init(this)
         running = this

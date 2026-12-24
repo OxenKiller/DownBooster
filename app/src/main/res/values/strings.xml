@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">DownBooster</string>
+    <string name="app_name" translatable="false">DownBooster</string>
     <string name="boost">Boost</string>
     <string name="equalizer">Equalizer</string>
     <string name="settings">Settings</string>
@@ -129,7 +129,6 @@
     <string name="copy_report">Copy</string>
     <string name="open_github">Open GitHub</string>
     <string name="report_copied">Report copied</string>
-    <string name="open">Open app</string>
     <string name="open_for_more">Open the app to go above +12 dB.</string>
     <string name="floating">Floating button</string>
     <string name="floating_hint">A small button above other apps while the booster is on. Tap it for sliders, drag it to move it, or hold it and slide up or down to change the boost. Drop it on the × to hide it until you open DownBooster again, or on the power sign to turn it off.</string>
@@ -517,4 +516,9 @@
     <string name="floating_hide">Hide for now</string>
     <string name="floating_off">Turn off</string>
     <string name="floating_hidden">Floating button hidden. It comes back when you open DownBooster.</string>
+    <string name="other_eq">Another equalizer is also on for %1$s. It adds to what you choose here, so your settings can sound wrong or seem to do nothing. Turn it off in the settings of %1$s, usually under Equalizer, then play again.</string>
+    <string name="open_app">Open %1$s</string>
+    <string name="keep_both">Keep both</string>
+    <string name="manage_vibes">My saved patterns</string>
+    <string name="phone_language">Use the phone\'s language</string>
 </resources>

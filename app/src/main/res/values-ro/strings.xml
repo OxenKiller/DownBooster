@@ -1,0 +1,520 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="boost">Amplificare</string>
+    <string name="equalizer">Egalizator</string>
+    <string name="settings">Setări</string>
+    <string name="back">Înapoi</string>
+    <string name="speaker">difuzor</string>
+    <string name="wired">căști cu fir</string>
+    <string name="bluetooth">Bluetooth</string>
+    <string name="on_for">Pornit: %1$s</string>
+    <string name="off_for">Oprit: %1$s</string>
+    <string name="off">Oprit</string>
+    <string name="hear_original">Ascultă originalul</string>
+    <string name="hear_boosted">Ascultă amplificat</string>
+    <string name="db">%1$+.1f dB</string>
+    <string name="percent">%1$d%%</string>
+    <string name="hz">%1$s Hz</string>
+    <string name="khz">%1$s kHz</string>
+    <string name="media_volume">Volum media</string>
+    <string name="previous">Piesa anterioară</string>
+    <string name="play">Redare sau pauză</string>
+    <string name="next">Piesa următoare</string>
+    <string name="less">Mai puțin: %1$s</string>
+    <string name="more">Mai mult: %1$s</string>
+    <string name="band_previous">Bandă mai joasă</string>
+    <string name="band_next">Bandă mai înaltă</string>
+    <string name="band_down">Coboară banda</string>
+    <string name="band_up">Ridică banda</string>
+    <string name="presets">Presetări</string>
+    <string name="save">Salvează</string>
+    <string name="name">Nume</string>
+    <string name="save_hint">Salvarea cu un nume existent îl înlocuiește.</string>
+    <string name="copy">Copiază curba</string>
+    <string name="paste">Lipește curba</string>
+    <string name="copied">Curbă copiată</string>
+    <string name="paste_failed">În clipboard nu există o curbă GraphicEQ.</string>
+    <string name="paste_hint">Trage peste bare pentru a desena o curbă sau lipește o curbă GraphicEQ, cum ar fi corecțiile pentru căști din proiectul AutoEq.</string>
+    <string name="bass">Amplificare bas</string>
+    <string name="surround">Virtualizator</string>
+    <string name="max_boost">Amplificare maximă</string>
+    <string name="timer">Temporizator de somn</string>
+    <string name="minutes">%1$d min</string>
+    <string name="outputs_hint">Difuzorul, căștile cu fir și Bluetooth își țin minte fiecare propriile setări de sunet.</string>
+    <string name="setting">%1$s: %2$s</string>
+    <string name="boost_off">Amplificare oprită</string>
+    <string name="boost_level">Amplificare %1$+.1f dB</string>
+    <string name="output_timer">%1$s, se oprește în %2$d min</string>
+    <string name="quieter">Mai încet</string>
+    <string name="louder">Mai tare</string>
+    <string name="turn_off">Oprește</string>
+    <string name="channel">Comenzi de amplificare</string>
+    <string name="widget_description">Schimbă amplificarea din ecranul de pornire</string>
+    <string-array name="eq_presets">
+        <item>Plat</item>
+        <item>Bas</item>
+        <item>Profund</item>
+        <item>Înalte</item>
+        <item>Voce</item>
+        <item>Rock</item>
+        <item>Pop</item>
+        <item>Hip hop</item>
+        <item>R&amp;B</item>
+        <item>Jazz</item>
+        <item>Blues</item>
+        <item>Clasică</item>
+        <item>Pian</item>
+        <item>Acustic</item>
+        <item>Folk</item>
+        <item>Country</item>
+        <item>Latino</item>
+        <item>Dance</item>
+        <item>Electronică</item>
+        <item>Heavy metal</item>
+        <item>Lounge</item>
+        <item>Cameră mică</item>
+        <item>Cameră mare</item>
+        <item>Sală</item>
+    </string-array>
+    <string name="headphone_hint">Virtualizatorul se aude cel mai bine în căști. Difuzoarele telefoanelor sunt prea mici pentru sub-bas.</string>
+    <string name="eq_missing">Acest telefon nu oferă un egalizator pe care DownBooster să îl poată folosi.</string>
+    <string name="effect_failed">%1$s nu funcționează: telefonul a refuzat.</string>
+    <string name="effect_taken">%1$s nu funcționează: altă aplicație audio a preluat controlul. Închide-o, apoi oprește și pornește DownBooster.</string>
+    <string name="engine">Metodă de amplificare</string>
+    <string name="automatic">Automată</string>
+    <string name="loudness_enhancer">Standard (LoudnessEnhancer)</string>
+    <string name="dynamics_processing">Avansată (DynamicsProcessing)</string>
+    <string name="engine_hint">Dacă amplificarea sau egalizatorul nu are efect, alege Avansată. Android poate anula cealaltă metodă cât timp o aplicație de muzică își folosește propriul egalizator. Schimbarea readuce amplificarea la 0 dB.</string>
+    <string name="engine_now">În uz: %1$s.</string>
+    <string name="audible_title">Auzi amplificarea?</string>
+    <string name="audible_message">Uneori Android ignoră amplificarea fără să anunțe aplicația. Dacă sunetul nu e mai tare, DownBooster poate folosi altă metodă.</string>
+    <string name="audible_yes">Da</string>
+    <string name="audible_no">Nu, schimbă metoda</string>
+    <string name="check">Test</string>
+    <string name="check_hint">Măsoară cât de tare este de fapt difuzorul, cu și fără amplificare. Pune muzica pe pauză și redă un zumzet constant timp de aproximativ 15 secunde la volumul media actual. Ține telefonul nemișcat într-o cameră liniștită și nu acoperi difuzorul sau microfonul.</string>
+    <string name="check_start">Începe testul de sunet</string>
+    <string name="check_stop">Oprește</string>
+    <string name="check_now">Nivel în timp real</string>
+    <string name="check_original">Original</string>
+    <string name="check_boosted">Amplificat</string>
+    <string name="check_idle">Pornește amplificarea, apoi începe testul.</string>
+    <string name="check_comparing">Se compară. Zumzetul va alterna între original și amplificat timp de aproximativ 15 secunde.</string>
+    <string name="check_result">Măsurat: %1$s, setat: %2$s.</string>
+    <string name="check_works">Amplificarea funcționează.</string>
+    <string name="check_partly">Mai tare, dar sub valoarea setată. Difuzorul poate fi la limită sau camera e zgomotoasă. Încearcă un volum media mai mic.</string>
+    <string name="check_switch">Amplificarea nu ajunge la difuzor. În Setări, schimbă metoda de amplificare la Avansată, apoi verifică din nou.</string>
+    <string name="check_nothing">Nicio diferență clară. Difuzorul poate fi la limită. Redu volumul media și verifică din nou.</string>
+    <string name="check_silent">Microfonul nu aude nimic. Verifică dacă accesul la microfon este pornit în setările rapide ale telefonului.</string>
+    <string name="check_failed">Microfonul sau difuzorul nu este disponibil. Poate îl folosește altă aplicație sau un apel.</string>
+    <string name="check_no_permission">Testul de sunet are nevoie de microfon.</string>
+    <string name="check_needs_boost">Mai întâi ridică amplificarea la cel puțin +3 dB.</string>
+    <string name="check_needs_speaker">Funcționează doar cu difuzorul telefonului.</string>
+    <string name="check_needs_volume">Mai întâi ridică puțin volumul media.</string>
+    <string name="check_noisy">Camera e mai zgomotoasă decât telefonul, deci nu se poate măsura. Mărește volumul media sau găsește un loc mai liniștit, apoi verifică din nou.</string>
+    <string name="check_privacy">Se măsoară doar intensitatea. Niciun sunet nu este înregistrat sau salvat, iar aplicația nu are acces la internet. Nivelurile sunt relative, nu un sonometru calibrat.</string>
+    <string name="thanks">Bine, mulțumesc!</string>
+    <string name="method_switched">S-a trecut la altă metodă</string>
+    <string name="method_switched_message">Amplificarea a revenit la 0 dB. Ridic-o acum la %1$s și ascultă din nou.</string>
+    <string name="set_boost">Setează %1$s</string>
+    <string name="do_it_myself">Setez manual</string>
+    <string name="sorry">Ne pare rău, acest telefon are nevoie de o remediere</string>
+    <string name="sorry_message">Nicio metodă nu a funcționat. Un raport cu modelul telefonului ne ajută să rezolvăm.</string>
+    <string name="not_now">Nu acum</string>
+    <string name="report">Raportează o problemă</string>
+    <string name="report_public">Deschiderea GitHub copiază acest raport, dar nu trimite nimic. Dacă vrei să îl raportezi, lipește-l acolo. Rapoartele de pe GitHub sunt publice și necesită un cont GitHub. Citește-l mai întâi:</string>
+    <string name="report_copy_only">Nu se trimite nimic. Poți copia acest raport și îl poți distribui singur:</string>
+    <string name="copy_report">Copiază</string>
+    <string name="open_github">Deschide GitHub</string>
+    <string name="report_copied">Raport copiat</string>
+    <string name="open_for_more">Deschide aplicația pentru a trece de +12 dB.</string>
+    <string name="floating">Buton flotant</string>
+    <string name="floating_hint">Un buton mic deasupra altor aplicații cât timp amplificarea e pornită. Atinge-l pentru glisoare, trage-l pentru a-l muta sau ține-l apăsat și glisează în sus ori în jos pentru a schimba amplificarea. Lasă-l pe × pentru a-l ascunde până redeschizi DownBooster sau pe simbolul de pornire pentru a-l opri.</string>
+    <string name="floating_permission">Permite ca DownBooster să apară deasupra altor aplicații, apoi revino.</string>
+    <string name="limit_note">Majoritatea muzicii este deja aproape de maximum, deci peste +12 dB ajută mai ales sunetele slabe.</string>
+    <string name="loud_title">Treci de +12 dB?</string>
+    <string name="loud_warning">O amplificare atât de mare poate distorsiona sunetul și poate afecta difuzoarele și auzul. Ridic-o încet.</string>
+    <string name="loud_accept">Permite</string>
+    <string name="loud_decline">Rămâi la +12 dB</string>
+    <string name="mute">Fără sunet</string>
+    <string name="max">Max.</string>
+    <string name="eq_switch">Egalizator și bas</string>
+    <string name="manage">Presetările mele salvate</string>
+    <string name="import_file">Importă presetări</string>
+    <string name="export_file">Exportă presetări</string>
+    <string name="use_preset">Folosește</string>
+    <string name="replace_preset">Înlocuiește cu curba actuală</string>
+    <string name="rename">Redenumește</string>
+    <string name="delete">Șterge</string>
+    <string name="no_saved">Nu ai încă presetări salvate.</string>
+    <string name="name_taken">Altă presetare are deja acest nume.</string>
+    <string name="wrong_bands">Presetarea a fost făcută pentru alt egalizator.</string>
+    <string name="file_failed">Fișierul nu a putut fi folosit.</string>
+    <string name="exported">Presetări exportate</string>
+    <string name="imported">Presetări importate: %1$d</string>
+    <string name="sub_bass">Sub-bas</string>
+    <string name="help_for">Despre %1$s</string>
+    <string name="bass_help">Întărește notele joase, precum tobele și chitara bas. Dacă sunetul pârâie, redu.</string>
+    <string name="sub_bass_help">Ridică doar cele mai profunde note. Difuzoarele telefoanelor nu le pot reda, așa că folosește căști bune sau o boxă mare.</string>
+    <string name="surround_help">Lărgește sunetul, ca și cum muzica ar fi în jurul tău. Funcționează în căști și pe difuzoare și se aude cel mai bine în căști.</string>
+    <string name="no_surround">Virtualizatorul este oprit: telefonul nu are acest efect.</string>
+    <string name="no_bass">Basul este oprit: telefonul nu are acest efect.</string>
+    <string name="paused">Amplificare în pauză</string>
+    <string name="turn_on">Pornește</string>
+    <string name="stop">Oprește</string>
+    <string name="memory">Ține minte amplificarea</string>
+    <string name="memory_hint">Oprit: pornește mereu de la 0 dB. Pornit: începe de la ultima amplificare, dar niciodată peste +12 dB.</string>
+    <string name="bass_intensity">Intensitatea basului</string>
+    <string name="vibration">Puterea vibrației</string>
+    <string name="theme">Temă</string>
+    <string name="theme_black_red">Negru și roșu</string>
+    <string name="theme_light">Luminoasă</string>
+    <string name="theme_dark">Întunecată</string>
+    <string name="theme_system">Luminoasă sau întunecată, ca telefonul</string>
+    <string name="language">Limbă</string>
+    <string name="system_language">La fel ca telefonul</string>
+    <string name="spectrum">Bare de spectru</string>
+    <string name="spectrum_hint">Bare pe pagina Amplificare care urmează muzica, măsurate înainte de amplificare.</string>
+    <string name="spectrum_explanation">Android cere permisiunea pentru microfon înainte ca o aplicație să poată analiza sunetul redat. Barele citesc muzica în sine, nu microfonul. Nimic nu este înregistrat sau salvat, iar aplicația nu are acces la internet.</string>
+    <string name="spectrum_no_permission">Barele de spectru au nevoie de permisiunea pentru microfon.</string>
+    <string name="spectrum_failed">Acest telefon nu permite barele de spectru.</string>
+    <string name="go_on">Continuă</string>
+    <string name="faq">Întrebări și răspunsuri</string>
+    <string name="permissions">Permisiuni</string>
+    <string name="source">Cod sursă</string>
+    <string name="source_unpublished">Codul sursă nu este încă publicat online.</string>
+    <string name="license">Licență: AGPL-3.0-or-later</string>
+    <string name="why_audio">Aplică amplificarea și egalizatorul și schimbă volumul media.</string>
+    <string name="why_service">Menține amplificarea pornită cât folosești alte aplicații.</string>
+    <string name="why_notifications">Opțional. Afișează comenzile de amplificare într-o notificare.</string>
+    <string name="why_overlay">Opțional. Doar pentru butonul flotant.</string>
+    <string name="why_microphone">Opțional. Doar pentru testul de sunet, barele de spectru și modificatorul de voce. Doar modificatorul de voce salvează sunet, și numai când apeși Înregistrează.</string>
+    <string name="why_unknown">Adăugată de Android, nefolosită de această aplicație.</string>
+    <string name="no_internet">DownBooster nu are permisiunea pentru internet, deci nu poate trimite nimic nicăieri.</string>
+    <string-array name="vibration_levels">
+        <item>Oprită</item>
+        <item>Ușoară</item>
+        <item>Medie</item>
+        <item>Puternică</item>
+    </string-array>
+    <string-array name="faq">
+        <item>De ce nu e mai tare?</item>
+        <item>Unele telefoane ignoră efectul oferit de Android. În Setări, schimbă metoda de amplificare la Avansată, apoi măsoară diferența pe pagina Test.</item>
+        <item>De ce e o diferență mică peste +12 dB?</item>
+        <item>Majoritatea muzicii este deja aproape de maximum și nu mai rămâne loc. Mai multă amplificare ajută mai ales videoclipurile și înregistrările slabe.</item>
+        <item>Este sigur?</item>
+        <item>Sunetul puternic poate afecta auzul, iar amplificarea mare poate strica difuzoarele mici. Ridică încet și redu dacă pârâie.</item>
+        <item>Ce fac butoanele rapide?</item>
+        <item>Până la 100% setează volumul media fără amplificare. Peste 100% setează volumul media la maximum plus amplificare, până la limita ta.</item>
+        <item>De ce s-a oprit egalizatorul?</item>
+        <item>Poate altă aplicație audio a preluat controlul sau aplicația ta de muzică își folosește propriul egalizator. Închide cealaltă aplicație sau alege Avansată.</item>
+        <item>Amplifică apelurile telefonice?</item>
+        <item>Nu. Android nu permite aplicațiilor să modifice sunetul apelurilor.</item>
+        <item>De ce începe amplificarea de la 0 dB?</item>
+        <item>Pentru ca un nivel tare să nu te surprindă niciodată. Poți porni Ține minte amplificarea în Setări.</item>
+    </string-array>
+    <string name="tips">Sfaturi pentru acest telefon</string>
+    <string name="app_settings">Setările aplicației</string>
+    <string name="floating_unavailable">Acest telefon nu permite aplicațiilor să afișeze butoane flotante.</string>
+    <string name="tip_samsung">Samsung: dacă amplificarea sună greșit sau nu face nimic, deschide Setări &gt; Sunete și vibrații &gt; Calitate sunet și efecte. Oprește Dolby Atmos, iar dacă există un upscaler UHQ, setează-l doar pe creșterea biților. Și aplicația Sound Assistant poate interfera.</string>
+    <string name="tip_xiaomi">Xiaomi, Redmi și POCO: dacă amplificarea sau egalizatorul nu face nimic, caută Dolby Atmos sau efecte sonore în Setări și oprește-le. Dacă amplificarea se oprește singură, permite pornirea automată și setează economisirea bateriei pentru această aplicație la fără restricții.</string>
+    <string name="tip_oppo">OnePlus, OPPO și realme: dacă amplificarea sau egalizatorul nu face nimic, caută Dolby Atmos sau OReality în Setări și oprește-l. Dacă amplificarea se oprește singură, permite activitatea în fundal în setările de baterie ale aplicației.</string>
+    <string name="tip_huawei">Huawei și Honor: dacă amplificarea sau egalizatorul nu face nimic, caută efecte sonore, precum Histen, în Setări și oprește-le. Dacă amplificarea se oprește singură, setează gestionarea manuală a aplicației în Lansare aplicații și permite rularea în fundal.</string>
+    <string name="tip_sony">Sony: dacă amplificarea sau egalizatorul nu face nimic, oprește Dolby Atmos, DSEE și efectele similare din setările de sunet.</string>
+    <string name="tip_dolby">Dacă amplificarea sau egalizatorul nu face nimic, caută Dolby Atmos, efecte sonore sau îmbunătățire audio în Setări și oprește-le.</string>
+    <string name="tip_other_apps">Nicio schimbare? Alege Avansată ca metodă de amplificare și închide alte aplicații de egalizare sau amplificare. Apoi vezi pe pagina Test dacă amplificarea ajunge la difuzor.</string>
+    <string name="tip_battery">Se oprește singură? Multe telefoane închid aplicațiile pentru a economisi bateria. Deschide mai jos setările aplicației și permite utilizarea nerestricționată a bateriei.</string>
+    <string name="tip_bluetooth">Merge pe difuzor, dar nu prin Bluetooth sau un adaptor USB? Unele telefoane nu pot aplica efecte sunetului de înaltă rezoluție. Alege un codec Bluetooth mai simplu, precum SBC, sau oprește ieșirea de înaltă rezoluție.</string>
+    <string name="panel">Panou de sunet</string>
+    <string name="floating_button">Buton flotant</string>
+    <string name="slot_media">Media</string>
+    <string name="slot_apps">Aplicații care redau</string>
+    <string name="slot_ring">Sonerie</string>
+    <string name="slot_notification">Notificări</string>
+    <string name="slot_alarm">Alarmă</string>
+    <string name="slot_call">Apel</string>
+    <string name="apps_short">Aplicații</string>
+    <string name="open_short">Deschide</string>
+    <string name="close">Închide</string>
+    <string name="pause_boost">Pune pe pauză sau continuă amplificarea</string>
+    <string name="boost_app">Amplificare %1$s</string>
+    <string name="volume_of">Volum: %1$s</string>
+    <string name="remove_app">Elimină: %1$s</string>
+    <string name="needs_dnd">Android protejează acest volum. Poți permite accesul la Nu deranja în Setări, Panou și butoane de volum.</string>
+    <string name="keys_label">Butoanele de volum DownBooster</string>
+    <string name="keys_description">Permite butoanelor de volum să deschidă glisoarele DownBooster și să controleze muzica. Gestionează doar butoanele de volum. Nu poate citi ecranul și nu trimite nimic nicăieri.</string>
+    <string name="keys_explanation">Android permite doar unui serviciu de accesibilitate să folosească butoanele de volum. DownBooster îl folosește doar pentru aceste butoane: nu poate citi ecranul, iar aplicația nu are acces la internet.\n\nPe pagina următoare, alege Butoanele de volum DownBooster și pornește-l. Dacă Android spune că este o setare restricționată, deschide informațiile aplicației DownBooster, atinge meniul de sus, alege Permite setările restricționate, apoi încearcă din nou.</string>
+    <string name="apps_title">Volum și amplificare pe aplicație</string>
+    <string name="per_app">Alege aplicațiile de amplificat</string>
+    <string name="per_app_hint">Oprit: tot ce auzi este amplificat. Pornit: fiecare aplicație poate fi amplificată sau nu, cu volumul ei. Funcționează cât timp amplificarea e pornită.</string>
+    <string name="reach_all">Orice aplicație care redă sunet poate fi controlată separat, cu excepția unor jocuri și sunete de sistem.</string>
+    <string name="reach_front">Playerele de muzică ce se anunță sunt controlate separat. Pentru alte aplicații, alegerea ta se aplică întregului sunet cât timp aplicația e deschisă.</string>
+    <string name="reach_players">Acum pot fi controlate doar playerele de muzică ce se anunță sistemului Android. Atinge mai jos pentru a ajunge la alte aplicații.</string>
+    <string name="access">Ajungi la mai multe aplicații</string>
+    <string name="access_hint">Accesul la utilizare îi arată lui DownBooster ce aplicație e deschisă, ca alegerea ta să se aplice cât o folosești. Nu este folosit pentru nimic altceva.\n\nPentru a controla separat fiecare aplicație, chiar și în fundal, conectează o dată telefonul la un computer cu depanarea USB și rulează:\n\n%1$s</string>
+    <string name="usage_access">Acces la utilizare</string>
+    <string name="copy_command">Copiază comanda</string>
+    <string name="command_copied">Comandă copiată</string>
+    <string name="boost_others">Amplifică toate celelalte aplicații</string>
+    <string name="boost_others_hint">Pentru aplicațiile fără o alegere proprie.</string>
+    <string name="add_app">Adaugă o aplicație</string>
+    <string name="app_playing">Se redă acum</string>
+    <string name="panel_title">Panou de sunet și butoane de volum</string>
+    <string name="panel_hint">Panoul se deschide din butonul flotant și, dacă pornești opțiunea, din butoanele de volum.</string>
+    <string name="preview">Arată panoul</string>
+    <string name="volume_keys">Butoane de volum</string>
+    <string name="key_panel">Deschide acest panou cu butoanele de volum</string>
+    <string name="key_panel_hint">Apelurile, ecranul de blocare și camera păstrează butoanele de volum ale Android.</string>
+    <string name="key_shortcuts">Comenzi rapide cu butoanele de volum</string>
+    <string name="key_shortcuts_hint">Ține apăsat volum plus pentru piesa următoare, volum minus pentru cea anterioară sau apasă ambele pentru redare ori pauză.</string>
+    <string name="sliders">Glisoare</string>
+    <string name="sliders_hint">Adaugă, elimină și reordonează ce arată panoul. Poți și să ții apăsat pe o pictogramă sau un buton din panou și să tragi.</string>
+    <string name="dual">Glisor dublu</string>
+    <string name="dual_hint" formatted="false">Arată volumul propriu al aplicației lângă volumul media când este sub 100% și aplicația nu are glisor propriu.</string>
+    <string name="dnd_access">Permite accesul la Nu deranja</string>
+    <string name="dnd_hint">Necesar doar pentru a coborî volumul soneriei sau al notificărilor până la silențios.</string>
+    <string name="looks">Stilul panoului</string>
+    <string name="look_color">Culoare</string>
+    <string name="look_light">Lumină</string>
+    <string name="look_texture">Textură</string>
+    <string name="look_size">Mărime</string>
+    <string name="look_side">Parte</string>
+    <string name="move_up">Mută în sus: %1$s</string>
+    <string name="move_down">Mută în jos: %1$s</string>
+    <string name="add_slot">Adaugă: %1$s</string>
+    <string name="no_setting">Acest telefon nu are acea pagină de setări.</string>
+    <string name="boost_step">Pasul butoanelor de amplificare</string>
+    <string name="volume_step">Pasul butoanelor de volum</string>
+    <string name="step_hint">Cât schimbă o apăsare pe + sau −. Pasul de volum se aplică și butoanelor de volum când deschid panoul.</string>
+    <string name="manner">Fără sunet media în modul silențios</string>
+    <string name="manner_hint">Oprește sunetul media pe difuzor cât timp telefonul este pe silențios sau vibrații. Funcționează cât amplificarea sau panoul butoanelor de volum e pornit.</string>
+    <string name="type_gain">Câștig în dB</string>
+    <string name="eq_bands">Număr de benzi</string>
+    <string name="eq_bands_phone">Ale telefonului (%1$d)</string>
+    <string name="eq_bands_hint">Mai multe benzi oferă un control mai fin. Metoda Avansată le redă pe toate; celelalte le potrivesc cu benzile telefonului. Pe unele telefoane, cele mai joase benzi se suprapun parțial.</string>
+    <string name="why_dnd">Opțional. Doar pentru a coborî volumul soneriei sau al notificărilor până la silențios.</string>
+    <string name="why_usage">Opțional. Doar pentru a vedea ce aplicație e deschisă când alegi aplicațiile de amplificat.</string>
+    <string name="why_dump">Opțional și poate fi acordată doar de pe un computer. Găsește sunetul fiecărei aplicații, pentru a le amplifica separat.</string>
+    <string-array name="panel_colors">
+        <item>Culoarea temei</item>
+        <item>Roșu</item>
+        <item>Portocaliu</item>
+        <item>Galben</item>
+        <item>Verde</item>
+        <item>Albastru</item>
+        <item>Mov</item>
+        <item>Alb</item>
+    </string-array>
+    <string-array name="panel_lights">
+        <item>Oprită</item>
+        <item>Strălucire</item>
+        <item>Strălucire pulsatorie</item>
+    </string-array>
+    <string-array name="panel_textures">
+        <item>Simplă</item>
+        <item>Linii</item>
+        <item>Țesătură</item>
+        <item>Puncte</item>
+    </string-array>
+    <string-array name="panel_sizes">
+        <item>Mic</item>
+        <item>Mediu</item>
+        <item>Mare</item>
+    </string-array>
+    <string-array name="panel_sides">
+        <item>Cea mai apropiată</item>
+        <item>Stânga</item>
+        <item>Dreapta</item>
+    </string-array>
+    <string name="vibe_title">Modele de vibrație</string>
+    <string name="vibe_hint">Desenează pe axa timpului: de la stânga la dreapta sunt 2 secunde, mai sus înseamnă mai puternic. Sau construiește-l din butoane, câte o zecime de secundă.</string>
+    <string name="vibe_no_strength">Desenează pe axa timpului: de la stânga la dreapta sunt 2 secunde. Acest telefon vibrează cu o singură putere, deci slab, mediu și puternic se simt la fel.</string>
+    <string name="vibe_missing">Acest telefon nu are motor de vibrații, deci modelele pot fi desenate, dar nu simțite.</string>
+    <string name="vibe_timeline">Axa timpului pentru vibrație</string>
+    <string name="vibe_none">Pauză</string>
+    <string name="vibe_low">Slab</string>
+    <string name="vibe_mid">Mediu</string>
+    <string name="vibe_high">Puternic</string>
+    <string name="vibe_try">Încearcă</string>
+    <string name="vibe_clear">Golește</string>
+    <string name="vibe_edit">Editează</string>
+    <string name="vibe_full">Modelul e plin. Poate dura 2 secunde.</string>
+    <string name="vibe_empty">Desenează ceva mai întâi.</string>
+    <string name="vibe_nothing">Nu ai încă modele salvate.</string>
+    <string name="when_on">Când pornește amplificarea</string>
+    <string name="when_off">Când se oprește amplificarea</string>
+    <string name="when_limit">Când amplificarea ajunge la limită</string>
+    <string name="vibe_scope">Sunt doar pentru DownBooster. Nu schimbă soneria sau alte aplicații.</string>
+    <string name="voice_title">Modificator de voce</string>
+    <string name="voice_hint">Înregistrează-ți vocea, alege un efect, apoi redă, salvează sau distribuie. Funcționează cu înregistrările făcute aici, nu în apeluri sau în alte aplicații: Android nu permite unei aplicații să le schimbe microfonul.</string>
+    <string name="voice_record">Înregistrează</string>
+    <string name="voice_stop">Oprește înregistrarea</string>
+    <string name="voice_effect">Efect</string>
+    <string name="voice_none">Niciunul</string>
+    <string name="voice_robot">Robot</string>
+    <string name="voice_deep">Gros</string>
+    <string name="voice_high">Subțire</string>
+    <string name="voice_echo">Ecou</string>
+    <string name="voice_lofi">Lo-fi</string>
+    <string name="voice_name">%1$s (%2$d:%3$02d)</string>
+    <string name="voice_play">Redă</string>
+    <string name="voice_share">Distribuie</string>
+    <string name="voice_saved">Înregistrare salvată</string>
+    <string name="voice_failed">Înregistrarea a eșuat. Poate altă aplicație sau un apel folosește microfonul.</string>
+    <string name="voice_no_microphone">Modificatorul de voce are nevoie de microfon.</string>
+    <string name="voice_delete_all">Șterge toate înregistrările</string>
+    <string name="voice_delete_sure">Acțiunea nu poate fi anulată.</string>
+    <string name="voice_privacy">Înregistrările rămân în această aplicație, până la 3 minute fiecare, până le ștergi sau elimini aplicația. Microfonul e pornit doar cât înregistrezi.</string>
+    <string name="why_vibrate">Redă modelele de vibrație pe care le faci.</string>
+    <string name="customize">Personalizează pagina</string>
+    <string name="customize_hint">Copia mică arată cum va fi. Comutatorul rămâne mereu sus.</string>
+    <string name="customize_reset">Revino la aspectul original</string>
+    <string name="section_knob">Comanda de amplificare</string>
+    <string name="section_quick">Butoane rapide de volum</string>
+    <string name="section_player">Bara playerului, jos</string>
+    <string name="section_bass">Bas și virtualizator</string>
+    <string name="section_presets">Presetări de egalizator</string>
+    <string name="panel_buttons">Butoanele panoului</string>
+    <string name="together_title">Redă mai multe aplicații simultan</string>
+    <string name="together_hint">De obicei o aplicație intră în pauză când pornește alta. Aplicațiile alese aici nu le mai întrerup pe celelalte, deci ambele continuă.</string>
+    <string name="together_all">Alege toate aplicațiile</string>
+    <string name="together_all_sure">Se aleg toate cele %1$d aplicații. Unele pot refuza să redea. Poți anula.</string>
+    <string name="together_apply">Aplică</string>
+    <string name="together_off">Oprește și restabilește tot</string>
+    <string name="together_needs">O aplicație obișnuită nu are voie să schimbe asta. E nevoie de un computer conectat o dată prin USB sau, dacă preferi, de aplicația gratuită Shizuku. Aplică arată comanda.</string>
+    <string name="together_shizuku">Shizuku rulează, deci Aplică funcționează direct.</string>
+    <string name="together_warning">Unele aplicații refuză să redea așa sau își pierd butoanele media. Dacă se întâmplă, elimină aplicația și aplică din nou. Oprește opțiunea înainte de a elimina DownBooster, deoarece setarea rămâne în Android.</string>
+    <string name="together_active">redă împreună</string>
+    <string name="together_waiting">încă neaplicat</string>
+    <string name="together_undo_waiting">va fi restabilită</string>
+    <string name="together_done">Gata</string>
+    <string name="together_failed">Nu a funcționat pentru toate aplicațiile. Verifică lista și încearcă din nou.</string>
+    <string name="together_computer">Conectează telefonul la un computer cu depanarea USB și rulează asta acolo. Apoi revino și atinge Gata, ca să poată fi anulat mai târziu.</string>
+    <string name="together_did_it">Gata</string>
+    <string name="use_shizuku">Folosește Shizuku</string>
+    <string name="why_shizuku">Opțional. Doar dacă folosești aplicația Shizuku: DownBooster îi poate cere modificările pe care le alegi.</string>
+    <string name="effect_blocked">%1$s poate să nu funcționeze: Android încă păstrează efecte dinainte ca aplicația să fie oprită. Repornește telefonul sau amplifică aplicații individuale.</string>
+    <string name="panel_buttons_hint">Adaugă-le, elimină-le sau mută-le. Fără Închide, atinge oriunde în afara panoului pentru a-l închide.</string>
+    <string name="loud_ask">Întreabă înainte de a trece de +12 dB</string>
+    <string name="group_boost">Amplificare</string>
+    <string name="group_boost_about">Maximum, bas, metodă</string>
+    <string name="group_volume">Volum</string>
+    <string name="group_volume_about">Mod silențios, mărimea pașilor</string>
+    <string name="group_tools">Aplicații și instrumente</string>
+    <string name="group_tools_about">Mai multe aplicații simultan, volum pe aplicație, modificator de voce</string>
+    <string name="group_panel">Comenzi flotante</string>
+    <string name="group_panel_about">Buton flotant, panou de sunet, butoane de volum</string>
+    <string name="group_look">Aspect</string>
+    <string name="group_look_about">Limbă, temă, aranjarea paginii, vibrație</string>
+    <string name="group_help">Ajutor și despre</string>
+    <string name="group_help_about">Raportează o problemă, sfaturi, întrebări, licență</string>
+    <string name="group_eq_more">Mai multe opțiuni de egalizator</string>
+    <string name="group_eq_more_about">Număr de benzi, presetări salvate, import, copiere</string>
+    <string name="group_sliders_about">Alege și reordonează</string>
+    <string name="group_looks_about">Culoare, lumină, textură, mărime, parte</string>
+    <string name="group_keys_about">Deschide panoul, sari peste piese</string>
+    <string name="expanded">Extins</string>
+    <string name="collapsed">Restrâns</string>
+    <string name="add_app_plus">+ Adaugă o aplicație</string>
+    <string name="access_ways">Moduri de a ajunge la mai multe aplicații</string>
+    <string name="customize_boost">Aranjează filele și pagina Amplificare</string>
+    <string name="key_app">Butoanele de volum controlează aplicația deschisă</string>
+    <string name="key_app_hint" formatted="false">Cât timp o aplicație pe care o controlezi e deschisă și redă, butoanele îi schimbă volumul propriu și nu ating volumul media. La 100% ridică volumul media. Amplificarea și „Alege aplicațiile de amplificat” trebuie să fie pornite; merge cel mai bine cu acces la utilizare.</string>
+    <string name="tabs">File</string>
+    <string name="tabs_about">Ordinea: Amplificare, Egalizator și Test</string>
+    <string name="tabs_hint">Prima se deschide la pornirea aplicației. Amplificare și Setări rămân mereu.</string>
+    <string name="parts">Pagina Amplificare</string>
+    <string name="parts_about">Cadran sau bară, bara playerului, spectru și ordine</string>
+    <string name="group_timer">Temporizator și memorarea amplificării</string>
+    <string name="group_timer_about">Temporizator: %1$s · Memorare: %2$s</string>
+    <string name="yes_on">Pornit</string>
+    <string name="no_sub_bass">Sub-basul este oprit: telefonul nu are efectul necesar.</string>
+    <string name="volume">Volum</string>
+    <string name="theme_amoled">Negru AMOLED</string>
+    <string name="theme_phone">Culorile imaginii de fundal</string>
+    <string name="theme_midnight">Miezul nopții</string>
+    <string name="theme_forest">Pădure</string>
+    <string name="theme_plum">Prună</string>
+    <string name="theme_sunset">Apus</string>
+    <string name="theme_cream">Crem</string>
+    <string name="theme_own">Tema mea</string>
+    <string name="theme_own_about">Fundal și culoare principală</string>
+    <string name="background">Fundal</string>
+    <string name="back_amoled">Negru AMOLED</string>
+    <string name="back_black">Negru cu carduri gri</string>
+    <string name="back_dark">Gri închis</string>
+    <string name="back_midnight">Albastru de noapte</string>
+    <string name="back_forest">Verde de pădure</string>
+    <string name="back_plum">Prună</string>
+    <string name="back_coffee">Cafea</string>
+    <string name="back_light">Luminoasă</string>
+    <string name="back_cream">Crem</string>
+    <string name="back_phone_dark">Culorile imaginii de fundal, întunecat</string>
+    <string name="back_phone_light">Culorile imaginii de fundal, luminos</string>
+    <string name="accent">Culoare principală</string>
+    <string name="accent_shade">Nuanță</string>
+    <string name="accent_hint">Dacă o culoare ar fi greu de citit pe fundal, se folosește cea mai apropiată nuanță lizibilă.</string>
+    <string-array name="eq_dial_styles">
+        <item>Cadrane</item>
+        <item>Bare</item>
+    </string-array>
+    <string name="save_preset">Salvează ca presetare</string>
+    <string name="preset_custom">Personalizat</string>
+    <string name="eq_part_bands">Glisoarele benzilor</string>
+    <string name="eq_part_fine">Reglează fin o bandă</string>
+    <string name="eq_size">Înălțimea glisoarelor benzilor</string>
+    <string name="customize_eq">Aranjează pagina Egalizator</string>
+    <string name="customize_eq_hint">Copia mică arată cum va fi. Presetările și comutatorul rămân mereu sus.</string>
+    <string name="customize_eq_parts">Părțile paginii</string>
+    <string name="customize_eq_parts_about">Mută-le, ascunde-le sau adu-le înapoi</string>
+    <string name="part_card">Carduri</string>
+    <string name="part_bar">Butoane și bare goale</string>
+    <string name="part_line">Marginile cardurilor</string>
+    <string name="part_text">Text</string>
+    <string name="part_dim">Text mic</string>
+    <string name="part_on_accent">Text pe culoarea principală</string>
+    <string name="part_panel_back">Fundalul panoului</string>
+    <string name="part_panel_bar">Butoanele și barele goale ale panoului</string>
+    <string name="part_panel_accent">Barele și lumina panoului</string>
+    <string name="part_panel_text">Textul panoului</string>
+    <string name="part_float_back">Fundalul butonului flotant</string>
+    <string name="part_float_edge">Marginea butonului flotant</string>
+    <string name="part_float_text">Textul butonului flotant</string>
+    <string name="part_widget_back">Fundalul widgetului</string>
+    <string name="part_widget_text">Textul widgetului</string>
+    <string name="part_widget_level">Nivelul de amplificare din widget</string>
+    <string name="exact_colors">Culorile panoului și ale butonului (hex)</string>
+    <string name="exact_panel_about">Orice culoare pentru panou și butonul flotant</string>
+    <string name="exact_page">Dacă schimbi una dintre ele, devine parte din Tema mea. Culorile lăsate pe Automată se adaptează la celelalte.</string>
+    <string name="exact_pieces">Culorile cadranelor și barelor (hex)</string>
+    <string name="exact_windows">Culorile flotante și ale widgetului (hex)</string>
+    <string name="exact_reset">Toate culorile înapoi la automat</string>
+    <string name="color_auto">Automată</string>
+    <string name="color_hint">#RRGGBB</string>
+    <string name="color_hue">Ton</string>
+    <string name="color_strength">Intensitate</string>
+    <string name="color_light">Luminozitate</string>
+    <string name="color_format">Scrie șase caractere de la 0 la 9 și de la A la F, de exemplu FF3B3B.</string>
+    <string name="color_unseen">Nu se poate folosi: ceva ar deveni invizibil.</string>
+    <string name="color_hard">Ceva poate fi greu de citit cu această culoare.</string>
+    <string name="color_fine">Ușor de citit.</string>
+    <string name="floating_removed">Butonul flotant este oprit. Îl poți porni din nou în Setări.</string>
+    <string-array name="boost_shapes">
+        <item>Cadran rotund</item>
+        <item>Bară mare</item>
+    </string-array>
+    <string name="tap_to_play">Atinge pentru a reda muzică</string>
+    <string name="playing">Se redă acum</string>
+    <string name="theme_ready">Temă gata făcută</string>
+    <string name="exact_page_title">Culorile paginii (hex)</string>
+    <string name="exact_page_about">Fundal, carduri, butoane și text</string>
+    <string name="exact_pieces_about">Amplificare, bas, egalizator și spectru</string>
+    <string name="exact_windows_about">Panou de sunet, buton flotant și widget</string>
+    <string name="floating_hide">Ascunde deocamdată</string>
+    <string name="floating_off">Oprește</string>
+    <string name="floating_hidden">Butonul flotant este ascuns. Revine când deschizi DownBooster.</string>
+    <string name="other_eq">Și alt egalizator este pornit pentru %1$s. Se adaugă la ce alegi aici, deci setările pot suna greșit sau pot părea fără efect. Oprește-l din setările %1$s, de obicei la Egalizator, apoi redă din nou.</string>
+    <string name="open_app">Deschide %1$s</string>
+    <string name="keep_both">Păstrează ambele</string>
+    <string name="manage_vibes">Modelele mele salvate</string>
+    <string name="phone_language">Folosește limba telefonului</string>
+</resources>

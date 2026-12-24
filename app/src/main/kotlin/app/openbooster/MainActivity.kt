@@ -61,6 +61,10 @@ class MainActivity : BoostPage() {
             comparing = !Booster.bypassed
             Booster.compare(comparing)
         }
+        click(R.id.other_eq_open) {
+            Booster.otherEqualizer?.let(packageManager::getLaunchIntentForPackage)?.let(::startActivity)
+        }
+        click(R.id.other_eq_keep) { Booster.keepOtherEqualizer() }
         Tab.entries.forEach { click(it.button) { openTab(it.button) } }
         openTab(savedInstanceState?.getInt("tab") ?: Options.tabs.first().button)
 
@@ -81,6 +85,11 @@ class MainActivity : BoostPage() {
             waitingForOverlay = false
             if (FloatingButton.allowed(this)) Booster.changeSettings(floating = true)
         }
+    }
+
+    override fun onResume() {
+        super.onResume()
+        Booster.lookForOthers() // Perhaps it was switched off just now.
     }
 
     override fun onStop() {
@@ -152,7 +161,11 @@ class MainActivity : BoostPage() {
         ).forEach { (id, key) -> click(id) { pressMediaKey(key) } }
 
         addSections(::choosePreset)
-        updates += { quick.forEach { (id, percent) -> findViewById<View>(id)?.isSelected = loudnessIs(percent) } }
+        updates += {
+            val volume = audio.getStreamVolume(AudioManager.STREAM_MUSIC)
+            val full = audio.getStreamMaxVolume(AudioManager.STREAM_MUSIC)
+            quick.forEach { (id, percent) -> findViewById<View>(id)?.isSelected = loudnessIs(percent, volume, full) }
+        }
         findViewById<View>(R.id.customize).setOnClickListener { openCustomize(Tab.BOOST) }
     }
 
@@ -170,9 +183,7 @@ class MainActivity : BoostPage() {
     }
 
     /** Whether [setLoudness] with this would change nothing. */
-    private fun loudnessIs(percent: Int): Boolean {
-        val full = audio.getStreamMaxVolume(AudioManager.STREAM_MUSIC)
-        val volume = audio.getStreamVolume(AudioManager.STREAM_MUSIC)
+    private fun loudnessIs(percent: Int, volume: Int, full: Int): Boolean {
         val boost = if (Booster.on) Booster.sound.boost else 0f
         return volume == Math.round(full * minOf(percent, 100) / 100f) &&
             boost == Math.round(Booster.maxBoost * maxOf(0, percent - 100) / 50f) / 2f
@@ -411,8 +422,13 @@ class MainActivity : BoostPage() {
 
         val look = card("look", R.string.group_look, R.drawable.ic_look, R.string.group_look_about)
         choice(look, R.string.language, Language.ALL.indices.toList(), { Language.ALL.indexOf(Language.chosen(this)) }, {
-            if (Language.choose(this, Language.ALL[it])) recreate()
+            if (Language.choose(this, Language.ALL[it])) recreate() else show()
         }) { i -> Language.ALL.getOrNull(i)?.ifEmpty { null }?.let(Language::name) ?: getString(R.string.system_language) }
+        val inPhoneLanguage by lazy { Language.phoneText(this, R.string.phone_language) }
+        val phoneLanguage = button(look, { inPhoneLanguage }) {
+            if (Language.choose(this, Language.SYSTEM)) recreate() else show()
+        }
+        updates += { phoneLanguage.visibility = if (Language.chosen(this) == Language.SYSTEM) View.GONE else View.VISIBLE }
         button(look, { setting(R.string.theme, getString(Theme.chosen(this).label)) }) { open(ThemeActivity::class.java) }
         button(look, { getString(R.string.customize_eq) }) { openCustomize(Tab.EQUALIZER) }
         button(look, { getString(R.string.customize_boost) }) { openCustomize(Tab.BOOST) }
@@ -676,6 +692,13 @@ class MainActivity : BoostPage() {
         findViewById<TextView>(R.id.problems).apply {
             text = BoosterService.problemText(this@MainActivity)
             visibility = if (Booster.problems.isEmpty()) View.GONE else View.VISIBLE
+        }
+        val other = Booster.otherEqualizer
+        findViewById<View>(R.id.other_eq).visibility = if (other == null) View.GONE else View.VISIBLE
+        if (other != null) {
+            val name = Apps.name(this, other)
+            findViewById<TextView>(R.id.other_eq_text).text = getString(R.string.other_eq, name)
+            findViewById<Button>(R.id.other_eq_open).text = getString(R.string.open_app, name)
         }
         showSpectrum()
         super.show()

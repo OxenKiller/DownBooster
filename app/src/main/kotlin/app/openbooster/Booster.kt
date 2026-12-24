@@ -23,9 +23,9 @@ import org.json.JSONObject
 @SuppressLint("StaticFieldLeak") // Only the application context is kept.
 object Booster {
     /** Going higher needs the user to accept a warning first. */
+    const val WARN_ABOVE_DB = 12f
     /** Setting up an output takes a different time on every phone. */
     private val WAKE_AFTER_MS = listOf(150L, 700L, 2500L)
-    const val WARN_ABOVE_DB = 12f
     private const val APP_EFFECTS = "appEffectsSinceBoot"
     private const val BLOCKED = "blockedSinceBoot"
 
@@ -105,6 +105,23 @@ object Booster {
     private val boot get() = Settings.Global.getInt(context.contentResolver, Settings.Global.BOOT_COUNT, 0).toString()
     private val effects = Effects(onProblem = ::changed)
     private val sessions by lazy { AppSessions(context, ::sessionsChanged) }
+    private val others by lazy {
+        OtherEqualizer({ sessions.known.filter { (session, app) -> app != context.packageName && appEffects[session]?.separateTone != true } }, ::changed)
+    }
+    /** Apps whose other equalizer the user wants to keep, until the booster is turned on again. */
+    private val keptOthers = mutableSetOf<String>()
+
+    /** An app whose sound also goes through another equalizer, unless the user knows. */
+    val otherEqualizer get() = others.app?.takeIf { on && it !in keptOthers }
+
+    fun keepOtherEqualizer() {
+        keptOthers += otherEqualizer ?: return
+        changed()
+    }
+
+    fun lookForOthers() {
+        if (on) others.lookSoon()
+    }
     private val front by lazy { FrontApp(context) { if (on && perApp) apply(stayPaused = true) else changed() } }
     private val appEffects = mutableMapOf<Int, Effects>()
     /** Boost used on each output since the booster was turned on. */
@@ -150,6 +167,7 @@ object Booster {
         if (on) applySoon() else {
             on = true
             apply()
+            lookForOthers()
         }
         changed()
     }
@@ -181,6 +199,8 @@ object Booster {
         handler.removeCallbacks(timerTick)
         handler.removeCallbacks(applyNow)
         applyPending = false
+        others.stop()
+        keptOthers.clear()
         releaseAll()
         changed()
     }
@@ -262,9 +282,12 @@ object Booster {
 
     // Checks the clock regularly because delayed messages pause while the phone sleeps.
     private val timerTick = object : Runnable {
+        private var shown = 0
         override fun run() {
             if (SystemClock.elapsedRealtime() >= timerEnd) return turnOff()
             handler.postDelayed(this, 10_000)
+            if (timerMinutes == shown) return
+            shown = timerMinutes
             changed()
         }
     }
@@ -275,7 +298,8 @@ object Booster {
         if (on && minutes > 0) {
             timerEnd = SystemClock.elapsedRealtime() + minutes * 60_000L
             timerTick.run()
-        } else changed()
+        }
+        changed()
     }
 
     // Outputs
@@ -300,8 +324,16 @@ object Booster {
         if (on && !bypassed && sound.surround > 0) for (ms in WAKE_AFTER_MS) handler.postDelayed(wakeEffects, ms)
     }
 
+    private val changedLater = Runnable { changed() }
+
     private val playbackCallback = object : AudioManager.AudioPlaybackCallback() {
-        override fun onPlaybackConfigChanged(configs: MutableList<AudioPlaybackConfiguration>?) = wakeSoon()
+        override fun onPlaybackConfigChanged(configs: MutableList<AudioPlaybackConfiguration>?) {
+            wakeSoon()
+            lookForOthers()
+            // Android counts sound as playing for a moment after it ends.
+            handler.removeCallbacks(changedLater)
+            handler.postDelayed(changedLater, 4000)
+        }
     }
 
     private val settleOutput = Runnable {

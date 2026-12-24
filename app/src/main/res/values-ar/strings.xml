@@ -1,0 +1,520 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="boost">التعزيز</string>
+    <string name="equalizer">المعادل</string>
+    <string name="settings">الإعدادات</string>
+    <string name="back">رجوع</string>
+    <string name="speaker">مكبر الصوت</string>
+    <string name="wired">سماعات سلكية</string>
+    <string name="bluetooth">بلوتوث</string>
+    <string name="on_for">قيد التشغيل: %1$s</string>
+    <string name="off_for">متوقف: %1$s</string>
+    <string name="off">متوقف</string>
+    <string name="hear_original">سماع الأصلي</string>
+    <string name="hear_boosted">سماع المعزَّز</string>
+    <string name="db">⁦%1$+.1f dB⁩</string>
+    <string name="percent">%1$d%%</string>
+    <string name="hz">%1$s هرتز</string>
+    <string name="khz">%1$s كيلوهرتز</string>
+    <string name="media_volume">مستوى صوت الوسائط</string>
+    <string name="previous">المقطع السابق</string>
+    <string name="play">تشغيل أو إيقاف مؤقت</string>
+    <string name="next">المقطع التالي</string>
+    <string name="less">خفض %1$s</string>
+    <string name="more">رفع %1$s</string>
+    <string name="band_previous">نطاق أدنى</string>
+    <string name="band_next">نطاق أعلى</string>
+    <string name="band_down">خفض النطاق</string>
+    <string name="band_up">رفع النطاق</string>
+    <string name="presets">الإعدادات المسبقة</string>
+    <string name="save">حفظ</string>
+    <string name="name">الاسم</string>
+    <string name="save_hint">الحفظ باسم موجود يستبدل القديم.</string>
+    <string name="copy">نسخ المنحنى</string>
+    <string name="paste">لصق المنحنى</string>
+    <string name="copied">تم نسخ المنحنى</string>
+    <string name="paste_failed">لا يوجد منحنى GraphicEQ في الحافظة.</string>
+    <string name="paste_hint">اسحب فوق الأشرطة لرسم منحنى، أو الصق منحنى GraphicEQ، مثل تصحيحات السماعات من مشروع AutoEq.</string>
+    <string name="bass">تعزيز الجهير</string>
+    <string name="surround">الصوت المحيطي</string>
+    <string name="max_boost">أقصى تعزيز</string>
+    <string name="timer">مؤقت النوم</string>
+    <string name="minutes">%1$d د</string>
+    <string name="outputs_hint">يتذكر كل من مكبر الصوت والسماعات السلكية والبلوتوث إعدادات الصوت الخاصة به.</string>
+    <string name="setting">%1$s: %2$s</string>
+    <string name="boost_off">التعزيز متوقف</string>
+    <string name="boost_level">التعزيز ⁦%1$+.1f dB⁩</string>
+    <string name="output_timer">%1$s، يتوقف بعد %2$d د</string>
+    <string name="quieter">أهدأ</string>
+    <string name="louder">أعلى</string>
+    <string name="turn_off">إيقاف</string>
+    <string name="channel">عناصر التحكم بالتعزيز</string>
+    <string name="widget_description">غيّر التعزيز من الشاشة الرئيسية</string>
+    <string-array name="eq_presets">
+        <item>مسطح</item>
+        <item>جهير</item>
+        <item>عميق</item>
+        <item>حاد</item>
+        <item>غناء</item>
+        <item>روك</item>
+        <item>بوب</item>
+        <item>هيب هوب</item>
+        <item>آر أند بي</item>
+        <item>جاز</item>
+        <item>بلوز</item>
+        <item>كلاسيكي</item>
+        <item>بيانو</item>
+        <item>صوتي طبيعي</item>
+        <item>شعبي</item>
+        <item>كانتري</item>
+        <item>لاتيني</item>
+        <item>رقص</item>
+        <item>إلكتروني</item>
+        <item>هيفي ميتال</item>
+        <item>لاونج</item>
+        <item>غرفة صغيرة</item>
+        <item>غرفة كبيرة</item>
+        <item>قاعة</item>
+    </string-array>
+    <string name="headphone_hint">يكون الصوت المحيطي أوضح مع السماعات. مكبرات صوت الهواتف أصغر من أن تشغّل الجهير العميق جدًا.</string>
+    <string name="eq_missing">لا يوفر هذا الهاتف معادلًا يمكن لـ DownBooster استخدامه.</string>
+    <string name="effect_failed">لا يعمل %1$s: رفضه هذا الهاتف.</string>
+    <string name="effect_taken">لا يعمل %1$s: استولى تطبيق صوت آخر على التحكم. أغلق ذلك التطبيق ثم أوقف DownBooster وشغّله من جديد.</string>
+    <string name="engine">طريقة التعزيز</string>
+    <string name="automatic">تلقائي</string>
+    <string name="loudness_enhancer">قياسي (LoudnessEnhancer)</string>
+    <string name="dynamics_processing">متقدم (DynamicsProcessing)</string>
+    <string name="engine_hint">إذا لم يُحدث التعزيز أو المعادل فرقًا، فاختر «متقدم». قد يكتم Android الطريقة الأخرى عندما يستخدم تطبيق الموسيقى معادله الخاص. تغيير هذا يعيد التعزيز إلى ⁦0 dB⁩.</string>
+    <string name="engine_now">قيد الاستخدام: %1$s.</string>
+    <string name="audible_title">هل تسمع التعزيز؟</string>
+    <string name="audible_message">يتجاهل Android التعزيز أحيانًا دون إبلاغ هذا التطبيق. إذا لم يصبح الصوت أعلى، يمكن لـ DownBooster استخدام طريقة أخرى.</string>
+    <string name="audible_yes">نعم</string>
+    <string name="audible_no">لا، غيّر الطريقة</string>
+    <string name="check">الاختبار</string>
+    <string name="check_hint">يقيس مدى ارتفاع صوت الهاتف فعليًا، مع التعزيز وبدونه. يوقف الموسيقى مؤقتًا ويشغّل طنينًا ثابتًا لنحو 15 ثانية بمستوى صوت الوسائط الحالي. أبقِ الهاتف ثابتًا في غرفة هادئة، ولا تغطِّ مكبر الصوت أو الميكروفون.</string>
+    <string name="check_start">بدء اختبار الصوت</string>
+    <string name="check_stop">إيقاف</string>
+    <string name="check_now">المستوى المباشر</string>
+    <string name="check_original">الأصلي</string>
+    <string name="check_boosted">المعزَّز</string>
+    <string name="check_idle">شغّل التعزيز ثم ابدأ الاختبار.</string>
+    <string name="check_comparing">جارٍ المقارنة. سيتناوب الطنين بين الأصلي والمعزَّز لنحو 15 ثانية.</string>
+    <string name="check_result">المقيس: %1$s، المضبوط: %2$s.</string>
+    <string name="check_works">التعزيز يعمل.</string>
+    <string name="check_partly">أعلى، لكن أقل من المضبوط. ربما بلغ مكبر الصوت حدّه أو أن الغرفة صاخبة. جرّب مستوى صوت وسائط أقل.</string>
+    <string name="check_switch">التعزيز لا يصل إلى مكبر الصوت. في الإعدادات، غيّر طريقة التعزيز إلى «متقدم» ثم افحص مجددًا.</string>
+    <string name="check_nothing">لا يوجد فرق واضح. ربما بلغ مكبر الصوت حدّه. اخفض مستوى صوت الوسائط وافحص مجددًا.</string>
+    <string name="check_silent">الميكروفون لا يسمع شيئًا. تأكد من تشغيل الوصول إلى الميكروفون في الإعدادات السريعة للهاتف.</string>
+    <string name="check_failed">الميكروفون أو مكبر الصوت غير متاح. ربما يستخدمه تطبيق آخر أو مكالمة.</string>
+    <string name="check_no_permission">يحتاج اختبار الصوت إلى الميكروفون.</string>
+    <string name="check_needs_boost">ارفع التعزيز إلى ⁦+3 dB⁩ على الأقل أولًا.</string>
+    <string name="check_needs_speaker">يعمل هذا مع مكبر صوت الهاتف فقط.</string>
+    <string name="check_needs_volume">ارفع مستوى صوت الوسائط قليلًا أولًا.</string>
+    <string name="check_noisy">الغرفة أعلى صوتًا من الهاتف، لذا لا يمكن القياس. ارفع مستوى صوت الوسائط أو ابحث عن مكان أهدأ ثم افحص مجددًا.</string>
+    <string name="check_privacy">يُقاس ارتفاع الصوت فقط. لا يُسجَّل أي صوت أو يُحفظ، ولا يملك هذا التطبيق وصولًا إلى الإنترنت. المستويات نسبية، وليست من مقياس معاير.</string>
+    <string name="thanks">حسنًا، شكرًا!</string>
+    <string name="method_switched">تم التبديل إلى طريقة أخرى</string>
+    <string name="method_switched_message">عاد التعزيز إلى ⁦0 dB⁩. ارفعه الآن إلى %1$s واستمع مجددًا.</string>
+    <string name="set_boost">ضبط %1$s</string>
+    <string name="do_it_myself">سأضبطه بنفسي</string>
+    <string name="sorry">عذرًا، يحتاج هذا الهاتف إلى إصلاح</string>
+    <string name="sorry_message">لم تنجح أي من الطريقتين. يساعدنا تقرير يتضمن طراز هاتفك على إصلاح ذلك.</string>
+    <string name="not_now">ليس الآن</string>
+    <string name="report">الإبلاغ عن مشكلة</string>
+    <string name="report_public">فتح GitHub ينسخ هذا التقرير لكنه لا يرسل شيئًا. إذا أردت الإبلاغ، فالصقه هناك. بلاغات GitHub علنية وتحتاج إلى حساب GitHub. اقرأه أولًا:</string>
+    <string name="report_copy_only">لا يُرسَل أي شيء. يمكنك نسخ هذا التقرير ومشاركته بنفسك:</string>
+    <string name="copy_report">نسخ</string>
+    <string name="open_github">فتح GitHub</string>
+    <string name="report_copied">تم نسخ التقرير</string>
+    <string name="open_for_more">افتح التطبيق لتجاوز ⁦+12 dB⁩.</string>
+    <string name="floating">الزر العائم</string>
+    <string name="floating_hint">زر صغير فوق التطبيقات الأخرى أثناء تشغيل التعزيز. انقر عليه لأشرطة التمرير، أو اسحبه لنقله، أو اضغط عليه مطولًا ومرّر لأعلى أو لأسفل لتغيير التعزيز. أفلته على × لإخفائه حتى تفتح DownBooster مجددًا، أو على رمز الطاقة لإيقافه.</string>
+    <string name="floating_permission">اسمح لـ DownBooster بالظهور فوق التطبيقات الأخرى ثم عد إلى هنا.</string>
+    <string name="limit_note">معظم الموسيقى قريبة من الحد الأقصى أصلًا، لذا يفيد التعزيز فوق ⁦+12 dB⁩ الأصوات الهادئة غالبًا.</string>
+    <string name="loud_title">تجاوز ⁦+12 dB⁩؟</string>
+    <string name="loud_warning">هذا القدر من التعزيز قد يشوّه الصوت ويضر بمكبرات الصوت وبسمعك. ارفعه ببطء.</string>
+    <string name="loud_accept">سماح</string>
+    <string name="loud_decline">البقاء عند ⁦+12 dB⁩</string>
+    <string name="mute">كتم</string>
+    <string name="max">أقصى</string>
+    <string name="eq_switch">المعادل والجهير</string>
+    <string name="manage">إعداداتي المسبقة المحفوظة</string>
+    <string name="import_file">استيراد إعدادات مسبقة</string>
+    <string name="export_file">تصدير الإعدادات المسبقة</string>
+    <string name="use_preset">استخدام</string>
+    <string name="replace_preset">استبدال بالمنحنى الحالي</string>
+    <string name="rename">إعادة تسمية</string>
+    <string name="delete">حذف</string>
+    <string name="no_saved">لا توجد لديك إعدادات مسبقة محفوظة بعد.</string>
+    <string name="name_taken">يوجد إعداد مسبق آخر بهذا الاسم.</string>
+    <string name="wrong_bands">أُنشئ هذا الإعداد المسبق لمعادل مختلف.</string>
+    <string name="file_failed">تعذّر استخدام هذا الملف.</string>
+    <string name="exported">تم تصدير الإعدادات المسبقة</string>
+    <string name="imported">الإعدادات المسبقة المستوردة: %1$d</string>
+    <string name="sub_bass">الجهير العميق</string>
+    <string name="help_for">حول %1$s</string>
+    <string name="bass_help">يقوّي النغمات المنخفضة مثل الطبول وغيتار الباص. إذا تشوّش الصوت فاخفضه.</string>
+    <string name="sub_bass_help">يرفع أعمق النغمات فقط. لا تستطيع مكبرات صوت الهواتف تشغيلها، لذا استخدم سماعات جيدة أو مكبر صوت كبيرًا.</string>
+    <string name="surround_help">يجعل الصوت أوسع كأن الموسيقى من حولك. يعمل مع السماعات ومكبرات الصوت، ويكون أوضح مع السماعات.</string>
+    <string name="no_surround">الصوت المحيطي متوقف: لا يملك هذا الهاتف ذلك التأثير.</string>
+    <string name="no_bass">الجهير متوقف: لا يملك هذا الهاتف ذلك التأثير.</string>
+    <string name="paused">التعزيز متوقف مؤقتًا</string>
+    <string name="turn_on">تشغيل</string>
+    <string name="stop">إيقاف</string>
+    <string name="memory">تذكّر التعزيز</string>
+    <string name="memory_hint">عند الإيقاف: يبدأ دائمًا من ⁦0 dB⁩. عند التشغيل: يبدأ من آخر تعزيز، لكن لا يتجاوز ⁦+12 dB⁩ أبدًا.</string>
+    <string name="bass_intensity">شدة الجهير</string>
+    <string name="vibration">قوة الاهتزاز</string>
+    <string name="theme">المظهر</string>
+    <string name="theme_black_red">أسود وأحمر</string>
+    <string name="theme_light">فاتح</string>
+    <string name="theme_dark">داكن</string>
+    <string name="theme_system">فاتح أو داكن مثل الهاتف</string>
+    <string name="language">اللغة</string>
+    <string name="system_language">مثل الهاتف</string>
+    <string name="spectrum">أشرطة الطيف</string>
+    <string name="spectrum_hint">أشرطة في صفحة التعزيز تتبع الموسيقى، وتُقاس قبل التعزيز.</string>
+    <string name="spectrum_explanation">يطلب Android إذن الميكروفون قبل أن يتمكن أي تطبيق من تحليل الصوت المشغَّل. تقرأ الأشرطة الموسيقى نفسها لا الميكروفون. لا يُسجَّل شيء أو يُحفظ، ولا يملك هذا التطبيق وصولًا إلى الإنترنت.</string>
+    <string name="spectrum_no_permission">تحتاج أشرطة الطيف إلى إذن الميكروفون.</string>
+    <string name="spectrum_failed">لا يسمح هذا الهاتف بأشرطة الطيف.</string>
+    <string name="go_on">متابعة</string>
+    <string name="faq">أسئلة وأجوبة</string>
+    <string name="permissions">الأذونات</string>
+    <string name="source">الشفرة المصدرية</string>
+    <string name="source_unpublished">لم تُنشر الشفرة المصدرية على الإنترنت بعد.</string>
+    <string name="license">الترخيص: AGPL-3.0-or-later</string>
+    <string name="why_audio">يطبّق التعزيز والمعادل ويغيّر مستوى صوت الوسائط.</string>
+    <string name="why_service">يُبقي التعزيز قيد التشغيل أثناء استخدام تطبيقات أخرى.</string>
+    <string name="why_notifications">اختياري. يعرض عناصر التحكم بالتعزيز في إشعار.</string>
+    <string name="why_overlay">اختياري. للزر العائم فقط.</string>
+    <string name="why_microphone">اختياري. لاختبار الصوت وأشرطة الطيف ومغيّر الصوت فقط. مغيّر الصوت وحده يحفظ الصوت، وفقط عندما تضغط على «تسجيل».</string>
+    <string name="why_unknown">أضافه Android ولا يستخدمه هذا التطبيق.</string>
+    <string name="no_internet">لا يملك DownBooster إذن الإنترنت، لذا لا يمكنه إرسال أي شيء إلى أي مكان.</string>
+    <string-array name="vibration_levels">
+        <item>متوقف</item>
+        <item>خفيف</item>
+        <item>متوسط</item>
+        <item>قوي</item>
+    </string-array>
+    <string-array name="faq">
+        <item>لماذا لم يصبح الصوت أعلى؟</item>
+        <item>تتجاهل بعض الهواتف التأثير الذي يوفره Android. في الإعدادات، غيّر طريقة التعزيز إلى «متقدم»، ثم استخدم صفحة الاختبار لقياس الفرق.</item>
+        <item>لماذا الفرق ضئيل فوق ⁦+12 dB⁩؟</item>
+        <item>معظم الموسيقى قريبة من الحد الأقصى أصلًا، فلا يبقى مجال. يفيد التعزيز الإضافي الفيديوهات والتسجيلات الهادئة غالبًا.</item>
+        <item>هل هو آمن؟</item>
+        <item>الصوت العالي قد يضر بسمعك، والتعزيز القوي قد يتلف مكبرات الصوت الصغيرة. ارفعه ببطء واخفضه إذا تشوّش الصوت.</item>
+        <item>ماذا تفعل الأزرار السريعة؟</item>
+        <item>حتى 100% تضبط مستوى صوت الوسائط دون تعزيز. فوق 100% تضبط أقصى مستوى للوسائط مع تعزيز، حتى الحد الأقصى الذي اخترته.</item>
+        <item>لماذا توقف المعادل؟</item>
+        <item>ربما استولى تطبيق صوت آخر على التحكم، أو يستخدم تطبيق الموسيقى معادله الخاص. أغلق التطبيق الآخر أو اختر «متقدم».</item>
+        <item>هل يعزز المكالمات الهاتفية؟</item>
+        <item>لا. لا يسمح Android للتطبيقات بتغيير صوت المكالمات.</item>
+        <item>لماذا يبدأ التعزيز من ⁦0 dB⁩؟</item>
+        <item>كي لا يفاجئك صوت عالٍ أبدًا. يمكنك تشغيل «تذكّر التعزيز» في الإعدادات.</item>
+    </string-array>
+    <string name="tips">نصائح لهذا الهاتف</string>
+    <string name="app_settings">إعدادات التطبيق</string>
+    <string name="floating_unavailable">لا يسمح هذا الهاتف للتطبيقات بعرض أزرار عائمة.</string>
+    <string name="tip_samsung">Samsung: إذا بدا صوت التعزيز خاطئًا أو لم يفعل شيئًا، فافتح الإعدادات &gt; الأصوات والاهتزاز &gt; جودة الصوت والتأثيرات. أوقف Dolby Atmos، وإذا وُجد محسّن UHQ فاضبطه على رفع البت فقط. قد يتداخل تطبيق Sound Assistant أيضًا.</string>
+    <string name="tip_xiaomi">Xiaomi وRedmi وPOCO: إذا لم يفعل التعزيز أو المعادل شيئًا، فابحث في الإعدادات عن Dolby Atmos أو تأثيرات الصوت وأوقفها. إذا توقف التعزيز من تلقاء نفسه، فاسمح بالتشغيل التلقائي واضبط توفير البطارية لهذا التطبيق على «بلا قيود».</string>
+    <string name="tip_oppo">OnePlus وOPPO وrealme: إذا لم يفعل التعزيز أو المعادل شيئًا، فابحث في الإعدادات عن Dolby Atmos أو OReality وأوقفه. إذا توقف التعزيز من تلقاء نفسه، فاسمح بالنشاط في الخلفية ضمن إعدادات بطارية هذا التطبيق.</string>
+    <string name="tip_huawei">Huawei وHonor: إذا لم يفعل التعزيز أو المعادل شيئًا، فابحث في الإعدادات عن تأثيرات الصوت مثل Histen وأوقفها. إذا توقف التعزيز من تلقاء نفسه، فاجعل إدارة هذا التطبيق يدوية ضمن «تشغيل التطبيقات» واسمح له بالعمل في الخلفية.</string>
+    <string name="tip_sony">Sony: إذا لم يفعل التعزيز أو المعادل شيئًا، فأوقف Dolby Atmos وDSEE والتأثيرات المشابهة في إعدادات الصوت.</string>
+    <string name="tip_dolby">إذا لم يفعل التعزيز أو المعادل شيئًا، فابحث في الإعدادات عن Dolby Atmos أو تأثيرات الصوت أو تحسين الصوت وأوقفها.</string>
+    <string name="tip_other_apps">لا تغيير إطلاقًا؟ اختر «متقدم» طريقةً للتعزيز وأغلق تطبيقات المعادل أو التعزيز الأخرى. ثم استخدم صفحة الاختبار لمعرفة ما إذا كان التعزيز يصل إلى مكبر الصوت.</string>
+    <string name="tip_battery">يتوقف من تلقاء نفسه؟ تغلق هواتف كثيرة التطبيقات لتوفير البطارية. افتح إعدادات هذا التطبيق أدناه واسمح باستخدام البطارية دون قيود.</string>
+    <string name="tip_bluetooth">يعمل على مكبر الصوت لكن ليس عبر البلوتوث أو محوّل USB؟ لا تستطيع بعض الهواتف تطبيق التأثيرات على الصوت عالي الدقة. اختر ترميز بلوتوث أبسط مثل SBC، أو أوقف الإخراج عالي الدقة.</string>
+    <string name="panel">لوحة الصوت</string>
+    <string name="floating_button">الزر العائم</string>
+    <string name="slot_media">الوسائط</string>
+    <string name="slot_apps">التطبيقات المشغِّلة</string>
+    <string name="slot_ring">الرنين</string>
+    <string name="slot_notification">الإشعارات</string>
+    <string name="slot_alarm">المنبّه</string>
+    <string name="slot_call">المكالمة</string>
+    <string name="apps_short">التطبيقات</string>
+    <string name="open_short">فتح</string>
+    <string name="close">إغلاق</string>
+    <string name="pause_boost">إيقاف التعزيز مؤقتًا أو متابعته</string>
+    <string name="boost_app">التعزيز %1$s</string>
+    <string name="volume_of">مستوى صوت %1$s</string>
+    <string name="remove_app">إزالة %1$s</string>
+    <string name="needs_dnd">يحمي Android مستوى الصوت هذا. يمكنك السماح بالوصول إلى «عدم الإزعاج» في الإعدادات، ضمن «اللوحة وأزرار الصوت».</string>
+    <string name="keys_label">أزرار الصوت في DownBooster</string>
+    <string name="keys_description">يتيح لأزرار الصوت فتح أشرطة DownBooster والتحكم في موسيقاك. يتعامل مع أزرار الصوت فقط. لا يمكنه قراءة شاشتك ولا يرسل شيئًا إلى أي مكان.</string>
+    <string name="keys_explanation">لا يسمح Android باستخدام أزرار الصوت إلا لخدمة تسهيل استخدام. يستخدمها DownBooster لهذه الأزرار فقط: لا يمكنها قراءة شاشتك، ولا يملك التطبيق وصولًا إلى الإنترنت.\n\nفي الصفحة التالية، اختر «أزرار الصوت في DownBooster» وشغّلها. إذا قال Android إنه إعداد محظور، فافتح معلومات تطبيق DownBooster، وانقر على القائمة في الأعلى، واختر «السماح بالإعدادات المحظورة»، ثم حاول مجددًا.</string>
+    <string name="apps_title">الصوت والتعزيز لكل تطبيق</string>
+    <string name="per_app">اختيار التطبيقات المراد تعزيزها</string>
+    <string name="per_app_hint">عند الإيقاف: يُعزَّز كل ما تسمعه. عند التشغيل: يمكن تعزيز كل تطبيق أو عدم تعزيزه، بمستوى صوت خاص به. يعمل هذا أثناء تشغيل التعزيز.</string>
+    <string name="reach_all">يمكن التحكم في كل تطبيق يشغّل صوتًا على حدة، باستثناء بعض الألعاب وأصوات النظام.</string>
+    <string name="reach_front">يمكن التحكم على حدة في مشغلات الموسيقى التي تعلن عن نفسها. أما التطبيقات الأخرى فينطبق اختيارك على كل الصوت ما دام التطبيق مفتوحًا.</string>
+    <string name="reach_players">حاليًا يمكن التحكم فقط في مشغلات الموسيقى التي تعلن عن نفسها لنظام Android. انقر أدناه للوصول إلى تطبيقات أخرى.</string>
+    <string name="access">الوصول إلى تطبيقات أكثر</string>
+    <string name="access_hint">يتيح الوصول إلى الاستخدام لـ DownBooster معرفة التطبيق المفتوح كي يُطبَّق اختيارك أثناء استخدامه. لا يُستخدم لأي شيء آخر.\n\nللتحكم في كل تطبيق على حدة، حتى في الخلفية، صِل الهاتف بحاسوب مرة واحدة مع تصحيح أخطاء USB وشغّل:\n\n%1$s</string>
+    <string name="usage_access">الوصول إلى الاستخدام</string>
+    <string name="copy_command">نسخ الأمر</string>
+    <string name="command_copied">تم نسخ الأمر</string>
+    <string name="boost_others">تعزيز كل التطبيقات الأخرى</string>
+    <string name="boost_others_hint">للتطبيقات التي ليس لها اختيار خاص.</string>
+    <string name="add_app">إضافة تطبيق</string>
+    <string name="app_playing">قيد التشغيل الآن</string>
+    <string name="panel_title">لوحة الصوت وأزرار الصوت</string>
+    <string name="panel_hint">تُفتح اللوحة من الزر العائم، ومن أزرار الصوت إذا شغّلت ذلك.</string>
+    <string name="preview">عرض اللوحة</string>
+    <string name="volume_keys">أزرار الصوت</string>
+    <string name="key_panel">فتح هذه اللوحة بأزرار الصوت</string>
+    <string name="key_panel_hint">تحتفظ المكالمات وشاشة القفل والكاميرا بأزرار الصوت الخاصة بنظام Android.</string>
+    <string name="key_shortcuts">اختصارات أزرار الصوت</string>
+    <string name="key_shortcuts_hint">اضغط مطولًا على رفع الصوت للمقطع التالي، وعلى خفض الصوت للسابق، أو اضغط عليهما معًا للتشغيل أو الإيقاف المؤقت.</string>
+    <string name="sliders">أشرطة التمرير</string>
+    <string name="sliders_hint">أضف ما تعرضه اللوحة وأزله ورتّبه. يمكنك أيضًا الضغط مطولًا على رمز أو زر داخل اللوحة نفسها وسحبه.</string>
+    <string name="dual">شريط مزدوج</string>
+    <string name="dual_hint" formatted="false">يعرض مستوى صوت التطبيق الخاص بجانب صوت الوسائط عندما يكون أقل من 100% وليس للتطبيق شريط خاص.</string>
+    <string name="dnd_access">السماح بالوصول إلى «عدم الإزعاج»</string>
+    <string name="dnd_hint">مطلوب فقط لخفض صوت الرنين أو الإشعارات حتى الصامت.</string>
+    <string name="looks">نمط اللوحة</string>
+    <string name="look_color">اللون</string>
+    <string name="look_light">الضوء</string>
+    <string name="look_texture">الملمس</string>
+    <string name="look_size">الحجم</string>
+    <string name="look_side">الجانب</string>
+    <string name="move_up">نقل %1$s لأعلى</string>
+    <string name="move_down">نقل %1$s لأسفل</string>
+    <string name="add_slot">إضافة %1$s</string>
+    <string name="no_setting">لا يحتوي هذا الهاتف على صفحة الإعدادات تلك.</string>
+    <string name="boost_step">مقدار خطوة أزرار التعزيز</string>
+    <string name="volume_step">مقدار خطوة أزرار الصوت</string>
+    <string name="step_hint">مقدار ما تغيّره ضغطة واحدة على + أو −. تنطبق خطوة الصوت أيضًا على أزرار الصوت عندما تفتح اللوحة.</string>
+    <string name="manner">كتم الوسائط في الوضع الصامت</string>
+    <string name="manner_hint">يكتم الوسائط على مكبر الصوت عندما يكون الهاتف صامتًا أو على الاهتزاز. يعمل أثناء تشغيل التعزيز أو لوحة أزرار الصوت.</string>
+    <string name="type_gain">الكسب بوحدة dB</string>
+    <string name="eq_bands">عدد النطاقات</string>
+    <string name="eq_bands_phone">نطاقات هذا الهاتف (%1$d)</string>
+    <string name="eq_bands_hint">تمنح النطاقات الأكثر تحكمًا أدق. تشغّلها الطريقة المتقدمة كلها، وتلائمها الطرق الأخرى مع نطاقات الهاتف. تتداخل أدنى النطاقات جزئيًا في بعض الهواتف.</string>
+    <string name="why_dnd">اختياري. فقط لخفض صوت الرنين أو الإشعارات حتى الصامت.</string>
+    <string name="why_usage">اختياري. فقط لمعرفة التطبيق المفتوح عندما تختار التطبيقات المراد تعزيزها.</string>
+    <string name="why_dump">اختياري، ولا يمكن منحه إلا من حاسوب. يعثر على صوت كل تطبيق لتعزيز التطبيقات على حدة.</string>
+    <string-array name="panel_colors">
+        <item>لون المظهر</item>
+        <item>أحمر</item>
+        <item>برتقالي</item>
+        <item>أصفر</item>
+        <item>أخضر</item>
+        <item>أزرق</item>
+        <item>بنفسجي</item>
+        <item>أبيض</item>
+    </string-array>
+    <string-array name="panel_lights">
+        <item>متوقف</item>
+        <item>توهج</item>
+        <item>توهج نابض</item>
+    </string-array>
+    <string-array name="panel_textures">
+        <item>سادة</item>
+        <item>خطوط</item>
+        <item>نسيج</item>
+        <item>نقاط</item>
+    </string-array>
+    <string-array name="panel_sizes">
+        <item>صغير</item>
+        <item>متوسط</item>
+        <item>كبير</item>
+    </string-array>
+    <string-array name="panel_sides">
+        <item>الأقرب</item>
+        <item>يسار</item>
+        <item>يمين</item>
+    </string-array>
+    <string name="vibe_title">أنماط الاهتزاز</string>
+    <string name="vibe_hint">ارسم على الخط الزمني: من اليسار إلى اليمين ثانيتان، والأعلى أقوى. أو أنشئه بالأزرار، عُشر ثانية في كل مرة.</string>
+    <string name="vibe_no_strength">ارسم على الخط الزمني: من اليسار إلى اليمين ثانيتان. يهتز هذا الهاتف بقوة واحدة فقط، لذا يبدو الضعيف والمتوسط والقوي متشابهة.</string>
+    <string name="vibe_missing">لا يحتوي هذا الهاتف على محرك اهتزاز، لذا يمكن رسم الأنماط دون الشعور بها.</string>
+    <string name="vibe_timeline">الخط الزمني للاهتزاز</string>
+    <string name="vibe_none">توقف</string>
+    <string name="vibe_low">ضعيف</string>
+    <string name="vibe_mid">متوسط</string>
+    <string name="vibe_high">قوي</string>
+    <string name="vibe_try">تجربة</string>
+    <string name="vibe_clear">مسح</string>
+    <string name="vibe_edit">تعديل</string>
+    <string name="vibe_full">النمط ممتلئ. يمكن أن يدوم ثانيتين.</string>
+    <string name="vibe_empty">ارسم شيئًا أولًا.</string>
+    <string name="vibe_nothing">لا توجد لديك أنماط محفوظة بعد.</string>
+    <string name="when_on">عند تشغيل التعزيز</string>
+    <string name="when_off">عند إيقاف التعزيز</string>
+    <string name="when_limit">عندما يبلغ التعزيز حدّه</string>
+    <string name="vibe_scope">هذه لـ DownBooster فقط. لا تغيّر نغمة رنينك أو التطبيقات الأخرى.</string>
+    <string name="voice_title">مغيّر الصوت</string>
+    <string name="voice_hint">سجّل صوتك واختر تأثيرًا ثم شغّله أو احفظه أو شاركه. يعمل مع التسجيلات المنشأة هنا، لا في المكالمات أو التطبيقات الأخرى: لا يسمح Android لتطبيق بتغيير ميكروفونها.</string>
+    <string name="voice_record">تسجيل</string>
+    <string name="voice_stop">إيقاف التسجيل</string>
+    <string name="voice_effect">التأثير</string>
+    <string name="voice_none">بلا</string>
+    <string name="voice_robot">روبوت</string>
+    <string name="voice_deep">عميق</string>
+    <string name="voice_high">حاد</string>
+    <string name="voice_echo">صدى</string>
+    <string name="voice_lofi">لو-فاي</string>
+    <string name="voice_name">%1$s (%2$d:%3$02d)</string>
+    <string name="voice_play">تشغيل</string>
+    <string name="voice_share">مشاركة</string>
+    <string name="voice_saved">تم حفظ التسجيل</string>
+    <string name="voice_failed">فشل التسجيل. ربما يستخدم تطبيق آخر أو مكالمة الميكروفون.</string>
+    <string name="voice_no_microphone">يحتاج مغيّر الصوت إلى الميكروفون.</string>
+    <string name="voice_delete_all">حذف كل التسجيلات</string>
+    <string name="voice_delete_sure">لا يمكن التراجع عن هذا.</string>
+    <string name="voice_privacy">تبقى التسجيلات في هذا التطبيق، حتى 3 دقائق لكل منها، إلى أن تحذفها أو تزيل التطبيق. لا يعمل الميكروفون إلا أثناء التسجيل.</string>
+    <string name="why_vibrate">يشغّل أنماط الاهتزاز التي تنشئها.</string>
+    <string name="customize">تخصيص هذه الصفحة</string>
+    <string name="customize_hint">تعرض النسخة الصغيرة كيف ستبدو. يبقى مفتاح التشغيل دائمًا في الأعلى.</string>
+    <string name="customize_reset">العودة إلى التخطيط الأصلي</string>
+    <string name="section_knob">التحكم بالتعزيز</string>
+    <string name="section_quick">أزرار الصوت السريعة</string>
+    <string name="section_player">شريط المشغّل في الأسفل</string>
+    <string name="section_bass">الجهير والصوت المحيطي</string>
+    <string name="section_presets">إعدادات المعادل المسبقة</string>
+    <string name="panel_buttons">أزرار اللوحة</string>
+    <string name="together_title">تشغيل عدة تطبيقات معًا</string>
+    <string name="together_hint">عادةً يتوقف تطبيق مؤقتًا عندما يبدأ آخر. التطبيقات المختارة هنا لا تقاطع غيرها بعد الآن، فيستمر كلاهما.</string>
+    <string name="together_all">اختيار كل التطبيقات</string>
+    <string name="together_all_sure">سيؤدي هذا إلى اختيار كل التطبيقات (%1$d). قد يرفض بعضها التشغيل. يمكنك التراجع عن ذلك.</string>
+    <string name="together_apply">تطبيق</string>
+    <string name="together_off">إيقاف واستعادة كل شيء</string>
+    <string name="together_needs">لا يُسمح لتطبيق عادي بتغيير هذا. يلزم توصيل حاسوب مرة واحدة عبر USB، أو تطبيق Shizuku المجاني إن فضّلت. يعرض زر «تطبيق» الأمر.</string>
+    <string name="together_shizuku">يعمل Shizuku الآن، لذا يعمل زر «تطبيق» مباشرة.</string>
+    <string name="together_warning">ترفض بعض التطبيقات التشغيل بهذه الطريقة أو تفقد أزرار الوسائط. إذا حدث ذلك، فأزل التطبيق وطبّق مجددًا. أوقف هذا قبل إزالة DownBooster لأن الإعداد يبقى في Android.</string>
+    <string name="together_active">يعمل مع غيره</string>
+    <string name="together_waiting">لم يُطبَّق بعد</string>
+    <string name="together_undo_waiting">ستتم استعادته</string>
+    <string name="together_done">تم</string>
+    <string name="together_failed">لم ينجح ذلك مع كل التطبيقات. راجع القائمة وحاول مجددًا.</string>
+    <string name="together_computer">صِل الهاتف بحاسوب مع تصحيح أخطاء USB وشغّل هذا هناك. ثم عد وانقر على «تم» كي يمكن التراجع لاحقًا.</string>
+    <string name="together_did_it">تم</string>
+    <string name="use_shizuku">استخدام Shizuku</string>
+    <string name="why_shizuku">اختياري. فقط إذا كنت تستخدم تطبيق Shizuku: يتيح لـ DownBooster أن يطلب منه التغييرات التي تختارها.</string>
+    <string name="effect_blocked">ربما لا يعمل %1$s: ما زال Android يحتفظ بتأثيرات من قبل إيقاف هذا التطبيق. أعد تشغيل الهاتف، أو عزّز تطبيقات منفردة.</string>
+    <string name="panel_buttons_hint">أضفها أو أزلها أو انقلها. بدون زر «إغلاق»، انقر في أي مكان خارج اللوحة لإغلاقها.</string>
+    <string name="loud_ask">السؤال قبل تجاوز ⁦+12 dB⁩</string>
+    <string name="group_boost">التعزيز</string>
+    <string name="group_boost_about">الحد الأقصى والجهير والطريقة</string>
+    <string name="group_volume">مستوى الصوت</string>
+    <string name="group_volume_about">الوضع الصامت ومقدار كل خطوة</string>
+    <string name="group_tools">التطبيقات والأدوات</string>
+    <string name="group_tools_about">عدة تطبيقات معًا، صوت لكل تطبيق، مغيّر الصوت</string>
+    <string name="group_panel">عناصر التحكم العائمة</string>
+    <string name="group_panel_about">الزر العائم ولوحة الصوت وأزرار الصوت</string>
+    <string name="group_look">الشكل والمظهر</string>
+    <string name="group_look_about">اللغة والمظهر وتخطيط الصفحة والاهتزاز</string>
+    <string name="group_help">المساعدة وحول التطبيق</string>
+    <string name="group_help_about">الإبلاغ عن مشكلة، نصائح، أسئلة، الترخيص</string>
+    <string name="group_eq_more">خيارات أخرى للمعادل</string>
+    <string name="group_eq_more_about">عدد النطاقات، الإعدادات المحفوظة، استيراد، نسخ</string>
+    <string name="group_sliders_about">الاختيار والترتيب</string>
+    <string name="group_looks_about">اللون والضوء والملمس والحجم والجانب</string>
+    <string name="group_keys_about">فتح اللوحة وتخطي المقاطع</string>
+    <string name="expanded">موسّع</string>
+    <string name="collapsed">مطوي</string>
+    <string name="add_app_plus">+ إضافة تطبيق</string>
+    <string name="access_ways">طرق الوصول إلى تطبيقات أكثر</string>
+    <string name="customize_boost">ترتيب علامات التبويب وصفحة التعزيز</string>
+    <string name="key_app">أزرار الصوت تتحكم في التطبيق المفتوح</string>
+    <string name="key_app_hint" formatted="false">عندما يكون تطبيق تتحكم فيه مفتوحًا ويشغّل صوتًا، تغيّر الأزرار مستوى صوته وتترك صوت الوسائط كما هو. عند 100% ترفع صوت الوسائط. يلزم تشغيل التعزيز و«اختيار التطبيقات المراد تعزيزها»، ويعمل بأفضل شكل مع الوصول إلى الاستخدام.</string>
+    <string name="tabs">علامات التبويب</string>
+    <string name="tabs_about">ترتيب التعزيز والمعادل والاختبار</string>
+    <string name="tabs_hint">تُفتح الأولى عند بدء التطبيق. يبقى التعزيز والإعدادات دائمًا.</string>
+    <string name="parts">صفحة التعزيز</string>
+    <string name="parts_about">قرص أو شريط، شريط المشغّل، الطيف، والترتيب</string>
+    <string name="group_timer">مؤقت النوم وتذكّر التعزيز</string>
+    <string name="group_timer_about">المؤقت: %1$s · التذكّر: %2$s</string>
+    <string name="yes_on">قيد التشغيل</string>
+    <string name="no_sub_bass">الجهير العميق متوقف: لا يملك هذا الهاتف التأثير المطلوب.</string>
+    <string name="volume">مستوى الصوت</string>
+    <string name="theme_amoled">أسود AMOLED</string>
+    <string name="theme_phone">ألوان الخلفية</string>
+    <string name="theme_midnight">منتصف الليل</string>
+    <string name="theme_forest">غابة</string>
+    <string name="theme_plum">برقوقي</string>
+    <string name="theme_sunset">غروب</string>
+    <string name="theme_cream">كريمي</string>
+    <string name="theme_own">مظهري</string>
+    <string name="theme_own_about">الخلفية واللون الرئيسي</string>
+    <string name="background">الخلفية</string>
+    <string name="back_amoled">أسود AMOLED</string>
+    <string name="back_black">أسود مع بطاقات رمادية</string>
+    <string name="back_dark">رمادي داكن</string>
+    <string name="back_midnight">أزرق ليلي</string>
+    <string name="back_forest">أخضر الغابة</string>
+    <string name="back_plum">برقوقي</string>
+    <string name="back_coffee">قهوة</string>
+    <string name="back_light">فاتح</string>
+    <string name="back_cream">كريمي</string>
+    <string name="back_phone_dark">ألوان خلفية الشاشة، داكنة</string>
+    <string name="back_phone_light">ألوان خلفية الشاشة، فاتحة</string>
+    <string name="accent">اللون الرئيسي</string>
+    <string name="accent_shade">الدرجة</string>
+    <string name="accent_hint">إذا كان اللون صعب القراءة على الخلفية، تُستخدم أقرب درجة مقروءة.</string>
+    <string-array name="eq_dial_styles">
+        <item>الأقراص</item>
+        <item>الأشرطة</item>
+    </string-array>
+    <string name="save_preset">حفظ كإعداد مسبق</string>
+    <string name="preset_custom">مخصص</string>
+    <string name="eq_part_bands">أشرطة النطاقات</string>
+    <string name="eq_part_fine">ضبط دقيق لنطاق واحد</string>
+    <string name="eq_size">ارتفاع أشرطة النطاقات</string>
+    <string name="customize_eq">ترتيب صفحة المعادل</string>
+    <string name="customize_eq_hint">تعرض النسخة الصغيرة كيف ستبدو. تبقى الإعدادات المسبقة والمفتاح دائمًا في الأعلى.</string>
+    <string name="customize_eq_parts">أجزاء الصفحة</string>
+    <string name="customize_eq_parts_about">انقلها أو أخفها أو أعدها</string>
+    <string name="part_card">البطاقات</string>
+    <string name="part_bar">الأزرار والأشرطة الفارغة</string>
+    <string name="part_line">حدود البطاقات</string>
+    <string name="part_text">النص</string>
+    <string name="part_dim">النص الصغير</string>
+    <string name="part_on_accent">النص فوق اللون الرئيسي</string>
+    <string name="part_panel_back">خلفية اللوحة</string>
+    <string name="part_panel_bar">أزرار اللوحة وأشرطتها الفارغة</string>
+    <string name="part_panel_accent">أشرطة اللوحة وضوؤها</string>
+    <string name="part_panel_text">نص اللوحة</string>
+    <string name="part_float_back">خلفية الزر العائم</string>
+    <string name="part_float_edge">حافة الزر العائم</string>
+    <string name="part_float_text">نص الزر العائم</string>
+    <string name="part_widget_back">خلفية الأداة</string>
+    <string name="part_widget_text">نص الأداة</string>
+    <string name="part_widget_level">مستوى التعزيز في الأداة</string>
+    <string name="exact_colors">ألوان اللوحة والزر (hex)</string>
+    <string name="exact_panel_about">أي لون للوحة والزر العائم</string>
+    <string name="exact_page">تغيير أحد هذه الألوان يجعله جزءًا من «مظهري». تتكيف الألوان المتروكة على «تلقائي» مع البقية.</string>
+    <string name="exact_pieces">ألوان الأقراص والأشرطة (hex)</string>
+    <string name="exact_windows">ألوان الزر العائم والأداة (hex)</string>
+    <string name="exact_reset">إعادة كل الألوان إلى التلقائي</string>
+    <string name="color_auto">تلقائي</string>
+    <string name="color_hint">#RRGGBB</string>
+    <string name="color_hue">الصبغة</string>
+    <string name="color_strength">القوة</string>
+    <string name="color_light">السطوع</string>
+    <string name="color_format">اكتب ستة رموز من 0 إلى 9 ومن A إلى F، مثل FF3B3B.</string>
+    <string name="color_unseen">لا يمكن استخدام هذا: سيصبح شيء ما غير مرئي.</string>
+    <string name="color_hard">قد يصعب قراءة شيء ما بهذا اللون.</string>
+    <string name="color_fine">سهل القراءة.</string>
+    <string name="floating_removed">تم إيقاف الزر العائم. يمكنك تشغيله مجددًا من الإعدادات.</string>
+    <string-array name="boost_shapes">
+        <item>قرص دائري</item>
+        <item>شريط كبير</item>
+    </string-array>
+    <string name="tap_to_play">انقر لتشغيل الموسيقى</string>
+    <string name="playing">قيد التشغيل الآن</string>
+    <string name="theme_ready">مظهر جاهز</string>
+    <string name="exact_page_title">ألوان الصفحة (hex)</string>
+    <string name="exact_page_about">الخلفية والبطاقات والأزرار والنص</string>
+    <string name="exact_pieces_about">التعزيز والجهير والمعادل والطيف</string>
+    <string name="exact_windows_about">لوحة الصوت والزر العائم والأداة</string>
+    <string name="floating_hide">إخفاء الآن</string>
+    <string name="floating_off">إيقاف</string>
+    <string name="floating_hidden">تم إخفاء الزر العائم. يعود عندما تفتح DownBooster.</string>
+    <string name="other_eq">هناك معادل آخر يعمل أيضًا مع %1$s. يُضاف تأثيره إلى ما تختاره هنا، لذا قد تبدو إعداداتك خاطئة أو بلا أثر. أوقفه من إعدادات %1$s، عادةً ضمن «المعادل»، ثم شغّل الصوت مجددًا.</string>
+    <string name="open_app">فتح %1$s</string>
+    <string name="keep_both">الإبقاء على كليهما</string>
+    <string name="manage_vibes">أنماطي المحفوظة</string>
+    <string name="phone_language">استخدام لغة الهاتف</string>
+</resources>

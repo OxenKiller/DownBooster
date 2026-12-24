@@ -1,0 +1,520 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="boost">تقویت</string>
+    <string name="equalizer">اکولایزر</string>
+    <string name="settings">تنظیمات</string>
+    <string name="back">برگشت</string>
+    <string name="speaker">بلندگو</string>
+    <string name="wired">هدفون سیمی</string>
+    <string name="bluetooth">بلوتوث</string>
+    <string name="on_for">روشن: %1$s</string>
+    <string name="off_for">خاموش: %1$s</string>
+    <string name="off">خاموش</string>
+    <string name="hear_original">شنیدن صدای اصلی</string>
+    <string name="hear_boosted">شنیدن صدای تقویت‌شده</string>
+    <string name="db">⁦%1$+.1f dB⁩</string>
+    <string name="percent">%1$d%%</string>
+    <string name="hz">%1$s هرتز</string>
+    <string name="khz">%1$s کیلوهرتز</string>
+    <string name="media_volume">صدای رسانه</string>
+    <string name="previous">آهنگ قبلی</string>
+    <string name="play">پخش یا مکث</string>
+    <string name="next">آهنگ بعدی</string>
+    <string name="less">کاهش %1$s</string>
+    <string name="more">افزایش %1$s</string>
+    <string name="band_previous">باند پایین‌تر</string>
+    <string name="band_next">باند بالاتر</string>
+    <string name="band_down">کم کردن باند</string>
+    <string name="band_up">زیاد کردن باند</string>
+    <string name="presets">پیش‌تنظیم‌ها</string>
+    <string name="save">ذخیره</string>
+    <string name="name">نام</string>
+    <string name="save_hint">ذخیره با نام موجود، جایگزین قبلی می‌شود.</string>
+    <string name="copy">کپی منحنی</string>
+    <string name="paste">چسباندن منحنی</string>
+    <string name="copied">منحنی کپی شد</string>
+    <string name="paste_failed">در بریده‌دان منحنی GraphicEQ وجود ندارد.</string>
+    <string name="paste_hint">برای رسم منحنی روی نوارها بکشید، یا یک منحنی GraphicEQ بچسبانید، مانند تصحیح‌های هدفون پروژهٔ AutoEq.</string>
+    <string name="bass">تقویت بم</string>
+    <string name="surround">صدای فراگیر</string>
+    <string name="max_boost">حداکثر تقویت</string>
+    <string name="timer">زمان‌سنج خواب</string>
+    <string name="minutes">%1$d دقیقه</string>
+    <string name="outputs_hint">بلندگو، هدفون سیمی و بلوتوث هرکدام تنظیمات صدای خود را به خاطر می‌سپارند.</string>
+    <string name="setting">%1$s: %2$s</string>
+    <string name="boost_off">تقویت خاموش است</string>
+    <string name="boost_level">تقویت ⁦%1$+.1f dB⁩</string>
+    <string name="output_timer">%1$s، خاموش تا %2$d دقیقهٔ دیگر</string>
+    <string name="quieter">آرام‌تر</string>
+    <string name="louder">بلندتر</string>
+    <string name="turn_off">خاموش کردن</string>
+    <string name="channel">کنترل‌های تقویت</string>
+    <string name="widget_description">تقویت را از صفحهٔ اصلی تغییر دهید</string>
+    <string-array name="eq_presets">
+        <item>تخت</item>
+        <item>بم</item>
+        <item>عمیق</item>
+        <item>زیر</item>
+        <item>آواز</item>
+        <item>راک</item>
+        <item>پاپ</item>
+        <item>هیپ‌هاپ</item>
+        <item>آر اند بی</item>
+        <item>جاز</item>
+        <item>بلوز</item>
+        <item>کلاسیک</item>
+        <item>پیانو</item>
+        <item>آکوستیک</item>
+        <item>فولک</item>
+        <item>کانتری</item>
+        <item>لاتین</item>
+        <item>رقص</item>
+        <item>الکترونیک</item>
+        <item>هوی متال</item>
+        <item>لانژ</item>
+        <item>اتاق کوچک</item>
+        <item>اتاق بزرگ</item>
+        <item>تالار</item>
+    </string-array>
+    <string name="headphone_hint">صدای فراگیر با هدفون واضح‌تر است. بلندگوی گوشی‌ها برای پخش بم عمیق خیلی کوچک است.</string>
+    <string name="eq_missing">این گوشی اکولایزری ندارد که DownBooster بتواند از آن استفاده کند.</string>
+    <string name="effect_failed">%1$s کار نمی‌کند: این گوشی آن را نپذیرفت.</string>
+    <string name="effect_taken">%1$s کار نمی‌کند: برنامهٔ صوتی دیگری کنترل را گرفته است. آن را ببندید، سپس DownBooster را خاموش و روشن کنید.</string>
+    <string name="engine">روش تقویت</string>
+    <string name="automatic">خودکار</string>
+    <string name="loudness_enhancer">استاندارد (LoudnessEnhancer)</string>
+    <string name="dynamics_processing">پیشرفته (DynamicsProcessing)</string>
+    <string name="engine_hint">اگر تقویت یا اکولایزر تفاوتی ایجاد نمی‌کند، «پیشرفته» را انتخاب کنید. وقتی برنامهٔ موسیقی از اکولایزر خودش استفاده می‌کند، Android ممکن است روش دیگر را بی‌اثر کند. با تغییر این گزینه، تقویت به ⁦0 dB⁩ برمی‌گردد.</string>
+    <string name="engine_now">در حال استفاده: %1$s.</string>
+    <string name="audible_title">آیا تقویت را می‌شنوید؟</string>
+    <string name="audible_message">گاهی Android تقویت را بدون اطلاع به این برنامه نادیده می‌گیرد. اگر صدا بلندتر نشده، DownBooster می‌تواند روش دیگری به کار ببرد.</string>
+    <string name="audible_yes">بله</string>
+    <string name="audible_no">نه، تغییر روش</string>
+    <string name="check">آزمایش</string>
+    <string name="check_hint">بلندی واقعی بلندگو را با تقویت و بدون آن اندازه می‌گیرد. موسیقی مکث می‌شود و حدود 15 ثانیه صدای یکنواختی با بلندی فعلی رسانه پخش می‌شود. گوشی را در اتاقی ساکت بی‌حرکت نگه دارید و بلندگو یا میکروفون را نپوشانید.</string>
+    <string name="check_start">شروع آزمایش صدا</string>
+    <string name="check_stop">توقف</string>
+    <string name="check_now">سطح زنده</string>
+    <string name="check_original">اصلی</string>
+    <string name="check_boosted">تقویت‌شده</string>
+    <string name="check_idle">تقویت را روشن کنید، سپس آزمایش را شروع کنید.</string>
+    <string name="check_comparing">در حال مقایسه. صدا حدود 15 ثانیه بین اصلی و تقویت‌شده جابه‌جا می‌شود.</string>
+    <string name="check_result">اندازه‌گیری‌شده: %1$s، تنظیم‌شده: %2$s.</string>
+    <string name="check_works">تقویت کار می‌کند.</string>
+    <string name="check_partly">بلندتر است، ولی کمتر از مقدار تنظیم‌شده. شاید بلندگو به حد خود رسیده یا اتاق پر سر و صداست. صدای رسانه را کمتر کنید و دوباره امتحان کنید.</string>
+    <string name="check_switch">تقویت به بلندگو نمی‌رسد. در تنظیمات، روش تقویت را به «پیشرفته» تغییر دهید و دوباره بررسی کنید.</string>
+    <string name="check_nothing">تفاوت واضحی نیست. شاید بلندگو به حد خود رسیده است. صدای رسانه را کم کنید و دوباره بررسی کنید.</string>
+    <string name="check_silent">میکروفون چیزی نمی‌شنود. بررسی کنید که دسترسی میکروفون در تنظیمات سریع گوشی روشن باشد.</string>
+    <string name="check_failed">میکروفون یا بلندگو در دسترس نیست. شاید برنامهٔ دیگر یا تماسی از آن استفاده می‌کند.</string>
+    <string name="check_no_permission">آزمایش صدا به میکروفون نیاز دارد.</string>
+    <string name="check_needs_boost">ابتدا تقویت را دست‌کم به ⁦+3 dB⁩ برسانید.</string>
+    <string name="check_needs_speaker">این فقط با بلندگوی گوشی کار می‌کند.</string>
+    <string name="check_needs_volume">ابتدا صدای رسانه را کمی زیاد کنید.</string>
+    <string name="check_noisy">اتاق از گوشی بلندتر است و اندازه‌گیری ممکن نیست. صدای رسانه را زیاد کنید یا جای ساکت‌تری پیدا کنید و دوباره بررسی کنید.</string>
+    <string name="check_privacy">فقط بلندی صدا اندازه‌گیری می‌شود. هیچ صدایی ضبط یا ذخیره نمی‌شود و این برنامه به اینترنت دسترسی ندارد. سطح‌ها نسبی‌اند و صداسنج کالیبره‌شده نیستند.</string>
+    <string name="thanks">باشه، ممنون!</string>
+    <string name="method_switched">روش دیگری انتخاب شد</string>
+    <string name="method_switched_message">تقویت به ⁦0 dB⁩ برگشت. حالا آن را به %1$s برسانید و دوباره گوش کنید.</string>
+    <string name="set_boost">تنظیم روی %1$s</string>
+    <string name="do_it_myself">خودم انجام می‌دهم</string>
+    <string name="sorry">متأسفیم، این گوشی به اصلاح نیاز دارد</string>
+    <string name="sorry_message">هیچ‌کدام از روش‌ها کار نکرد. گزارشی با مدل گوشی شما به ما در رفع آن کمک می‌کند.</string>
+    <string name="not_now">فعلاً نه</string>
+    <string name="report">گزارش مشکل</string>
+    <string name="report_public">باز کردن GitHub این گزارش را کپی می‌کند، ولی چیزی نمی‌فرستد. اگر می‌خواهید گزارش دهید، آن را آنجا بچسبانید. گزارش‌های GitHub عمومی‌اند و به حساب GitHub نیاز دارند. ابتدا آن را بخوانید:</string>
+    <string name="report_copy_only">چیزی فرستاده نمی‌شود. می‌توانید این گزارش را کپی کنید و خودتان هم‌رسانی کنید:</string>
+    <string name="copy_report">کپی</string>
+    <string name="open_github">باز کردن GitHub</string>
+    <string name="report_copied">گزارش کپی شد</string>
+    <string name="open_for_more">برای بالاتر رفتن از ⁦+12 dB⁩ برنامه را باز کنید.</string>
+    <string name="floating">دکمهٔ شناور</string>
+    <string name="floating_hint">دکمه‌ای کوچک روی برنامه‌های دیگر، تا وقتی تقویت روشن است. برای لغزنده‌ها روی آن بزنید، برای جابه‌جایی بکشید، یا نگه دارید و بالا یا پایین بکشید تا تقویت تغییر کند. آن را روی × رها کنید تا دفعهٔ بعد که DownBooster را باز می‌کنید پنهان بماند، یا روی نماد روشن/خاموش تا خاموش شود.</string>
+    <string name="floating_permission">به DownBooster اجازه دهید روی برنامه‌های دیگر نشان داده شود، سپس برگردید.</string>
+    <string name="limit_note">بیشتر موسیقی‌ها از قبل نزدیک حداکثرند، پس تقویت بیش از ⁦+12 dB⁩ بیشتر به صداهای آرام کمک می‌کند.</string>
+    <string name="loud_title">بالاتر از ⁦+12 dB⁩؟</string>
+    <string name="loud_warning">این مقدار تقویت می‌تواند صدا را خراب کند و به بلندگوها و شنوایی شما آسیب بزند. آهسته زیاد کنید.</string>
+    <string name="loud_accept">اجازه دادن</string>
+    <string name="loud_decline">ماندن روی ⁦+12 dB⁩</string>
+    <string name="mute">بی‌صدا</string>
+    <string name="max">حداکثر</string>
+    <string name="eq_switch">اکولایزر و بم</string>
+    <string name="manage">پیش‌تنظیم‌های ذخیره‌شدهٔ من</string>
+    <string name="import_file">وارد کردن پیش‌تنظیم‌ها</string>
+    <string name="export_file">صدور پیش‌تنظیم‌ها</string>
+    <string name="use_preset">استفاده</string>
+    <string name="replace_preset">جایگزینی با منحنی فعلی</string>
+    <string name="rename">تغییر نام</string>
+    <string name="delete">حذف</string>
+    <string name="no_saved">هنوز پیش‌تنظیم ذخیره‌شده‌ای ندارید.</string>
+    <string name="name_taken">پیش‌تنظیم دیگری همین نام را دارد.</string>
+    <string name="wrong_bands">این پیش‌تنظیم برای اکولایزر دیگری ساخته شده است.</string>
+    <string name="file_failed">از این پرونده نمی‌توان استفاده کرد.</string>
+    <string name="exported">پیش‌تنظیم‌ها صادر شدند</string>
+    <string name="imported">پیش‌تنظیم‌های واردشده: %1$d</string>
+    <string name="sub_bass">بم عمیق</string>
+    <string name="help_for">دربارهٔ %1$s</string>
+    <string name="bass_help">نت‌های بم مانند درام و گیتار بیس را قوی‌تر می‌کند. اگر صدا خش‌خش کرد، کمترش کنید.</string>
+    <string name="sub_bass_help">فقط عمیق‌ترین نت‌ها را بالا می‌برد. بلندگوی گوشی نمی‌تواند آن‌ها را پخش کند، پس از هدفون خوب یا بلندگوی بزرگ استفاده کنید.</string>
+    <string name="surround_help">صدا را گسترده‌تر می‌کند، گویی موسیقی دور شماست. با هدفون و بلندگو کار می‌کند و با هدفون واضح‌تر است.</string>
+    <string name="no_surround">صدای فراگیر خاموش است: این گوشی آن جلوه را ندارد.</string>
+    <string name="no_bass">بم خاموش است: این گوشی آن جلوه را ندارد.</string>
+    <string name="paused">تقویت موقتاً متوقف است</string>
+    <string name="turn_on">روشن کردن</string>
+    <string name="stop">توقف</string>
+    <string name="memory">به خاطر سپردن تقویت</string>
+    <string name="memory_hint">خاموش: همیشه از ⁦0 dB⁩ شروع می‌شود. روشن: از آخرین تقویت شروع می‌شود، ولی هرگز بالاتر از ⁦+12 dB⁩ نیست.</string>
+    <string name="bass_intensity">شدت بم</string>
+    <string name="vibration">قدرت لرزش</string>
+    <string name="theme">پوسته</string>
+    <string name="theme_black_red">سیاه و قرمز</string>
+    <string name="theme_light">روشن</string>
+    <string name="theme_dark">تیره</string>
+    <string name="theme_system">روشن یا تیره، مانند گوشی</string>
+    <string name="language">زبان</string>
+    <string name="system_language">مانند گوشی</string>
+    <string name="spectrum">نوارهای طیف</string>
+    <string name="spectrum_hint">نوارهایی در صفحهٔ تقویت که موسیقی را دنبال می‌کنند و پیش از تقویت اندازه‌گیری می‌شوند.</string>
+    <string name="spectrum_explanation">Android پیش از آنکه برنامه‌ای بتواند صدای در حال پخش را ببیند، اجازهٔ میکروفون می‌خواهد. نوارها خود موسیقی را می‌خوانند، نه میکروفون را. چیزی ضبط یا ذخیره نمی‌شود و این برنامه به اینترنت دسترسی ندارد.</string>
+    <string name="spectrum_no_permission">نوارهای طیف به اجازهٔ میکروفون نیاز دارند.</string>
+    <string name="spectrum_failed">این گوشی نوارهای طیف را مجاز نمی‌داند.</string>
+    <string name="go_on">ادامه</string>
+    <string name="faq">پرسش و پاسخ</string>
+    <string name="permissions">اجازه‌ها</string>
+    <string name="source">کد منبع</string>
+    <string name="source_unpublished">کد منبع هنوز در اینترنت منتشر نشده است.</string>
+    <string name="license">مجوز: AGPL-3.0-or-later</string>
+    <string name="why_audio">تقویت و اکولایزر را اعمال می‌کند و صدای رسانه را تغییر می‌دهد.</string>
+    <string name="why_service">هنگام استفاده از برنامه‌های دیگر، تقویت را روشن نگه می‌دارد.</string>
+    <string name="why_notifications">اختیاری. کنترل‌های تقویت را در اعلان نشان می‌دهد.</string>
+    <string name="why_overlay">اختیاری. فقط برای دکمهٔ شناور.</string>
+    <string name="why_microphone">اختیاری. فقط برای آزمایش صدا، نوارهای طیف و تغییر صدا. فقط تغییر صدا چیزی ذخیره می‌کند، آن هم فقط وقتی «ضبط» را بزنید.</string>
+    <string name="why_unknown">Android آن را افزوده است و این برنامه از آن استفاده نمی‌کند.</string>
+    <string name="no_internet">DownBooster اجازهٔ اینترنت ندارد، پس نمی‌تواند چیزی به جایی بفرستد.</string>
+    <string-array name="vibration_levels">
+        <item>خاموش</item>
+        <item>ملایم</item>
+        <item>متوسط</item>
+        <item>قوی</item>
+    </string-array>
+    <string-array name="faq">
+        <item>چرا بلندتر نیست؟</item>
+        <item>برخی گوشی‌ها جلوه‌ای را که Android ارائه می‌دهد نادیده می‌گیرند. در تنظیمات، روش تقویت را به «پیشرفته» تغییر دهید و سپس در صفحهٔ آزمایش تفاوت را اندازه بگیرید.</item>
+        <item>چرا بالاتر از ⁦+12 dB⁩ تفاوت کم است؟</item>
+        <item>بیشتر موسیقی‌ها از قبل نزدیک حداکثرند و جایی باقی نمی‌ماند. تقویت بیشتر عمدتاً به ویدیوها و ضبط‌های آرام کمک می‌کند.</item>
+        <item>آیا بی‌خطر است؟</item>
+        <item>صدای بلند می‌تواند به شنوایی آسیب بزند و تقویت زیاد می‌تواند بلندگوهای کوچک را خراب کند. آهسته زیاد کنید و اگر خش‌خش کرد کمش کنید.</item>
+        <item>دکمه‌های سریع چه می‌کنند؟</item>
+        <item>تا 100% صدای رسانه را بدون تقویت تنظیم می‌کنند. بالاتر از 100% صدای رسانه را کامل می‌کنند و تا حداکثر شما تقویت می‌افزایند.</item>
+        <item>چرا اکولایزر از کار افتاد؟</item>
+        <item>شاید برنامهٔ صوتی دیگری کنترل را گرفته یا برنامهٔ موسیقی از اکولایزر خودش استفاده می‌کند. برنامهٔ دیگر را ببندید یا «پیشرفته» را انتخاب کنید.</item>
+        <item>آیا تماس‌های تلفنی را تقویت می‌کند؟</item>
+        <item>نه. Android به برنامه‌ها اجازهٔ تغییر صدای تماس را نمی‌دهد.</item>
+        <item>چرا تقویت از ⁦0 dB⁩ شروع می‌شود؟</item>
+        <item>تا صدای بلند هرگز شما را غافلگیر نکند. می‌توانید «به خاطر سپردن تقویت» را در تنظیمات روشن کنید.</item>
+    </string-array>
+    <string name="tips">نکته‌هایی برای این گوشی</string>
+    <string name="app_settings">تنظیمات برنامه</string>
+    <string name="floating_unavailable">این گوشی به برنامه‌ها اجازهٔ نمایش دکمهٔ شناور نمی‌دهد.</string>
+    <string name="tip_samsung">Samsung: اگر تقویت بد صدا می‌دهد یا کاری نمی‌کند، تنظیمات &gt; صداها و لرزش &gt; کیفیت و جلوه‌های صدا را باز کنید. Dolby Atmos را خاموش کنید و اگر ارتقادهندهٔ UHQ هست، آن را فقط روی ارتقای بیت بگذارید. برنامهٔ Sound Assistant هم ممکن است تداخل کند.</string>
+    <string name="tip_xiaomi">Xiaomi، Redmi و POCO: اگر تقویت یا اکولایزر کاری نمی‌کند، در تنظیمات Dolby Atmos یا جلوه‌های صدا را پیدا و خاموش کنید. اگر تقویت خودبه‌خود متوقف می‌شود، «شروع خودکار» را مجاز کنید و صرفه‌جویی باتری این برنامه را روی «بدون محدودیت» بگذارید.</string>
+    <string name="tip_oppo">OnePlus، OPPO و realme: اگر تقویت یا اکولایزر کاری نمی‌کند، در تنظیمات Dolby Atmos یا OReality را پیدا و خاموش کنید. اگر تقویت خودبه‌خود متوقف می‌شود، در تنظیمات باتری این برنامه فعالیت پس‌زمینه را مجاز کنید.</string>
+    <string name="tip_huawei">Huawei و Honor: اگر تقویت یا اکولایزر کاری نمی‌کند، در تنظیمات جلوه‌های صدا مانند Histen را پیدا و خاموش کنید. اگر تقویت خودبه‌خود متوقف می‌شود، در بخش راه‌اندازی برنامه، مدیریت این برنامه را دستی کنید و اجرای پس‌زمینه را مجاز کنید.</string>
+    <string name="tip_sony">Sony: اگر تقویت یا اکولایزر کاری نمی‌کند، Dolby Atmos، DSEE و جلوه‌های مشابه را در تنظیمات صدا خاموش کنید.</string>
+    <string name="tip_dolby">اگر تقویت یا اکولایزر کاری نمی‌کند، در تنظیمات Dolby Atmos، جلوه‌های صدا یا بهبود صدا را پیدا و خاموش کنید.</string>
+    <string name="tip_other_apps">هیچ تغییری نیست؟ روش تقویت را «پیشرفته» کنید و برنامه‌های دیگر اکولایزر یا تقویت را ببندید. سپس در صفحهٔ آزمایش ببینید تقویت به بلندگو می‌رسد یا نه.</string>
+    <string name="tip_battery">خودبه‌خود متوقف می‌شود؟ بسیاری از گوشی‌ها برای صرفه‌جویی در باتری برنامه‌ها را می‌بندند. تنظیمات این برنامه را در پایین باز کنید و استفادهٔ نامحدود از باتری را مجاز کنید.</string>
+    <string name="tip_bluetooth">با بلندگو کار می‌کند ولی با بلوتوث یا مبدل USB نه؟ برخی گوشی‌ها نمی‌توانند جلوه‌ها را روی صدای با وضوح بالا اعمال کنند. کدک بلوتوث ساده‌تری مانند SBC انتخاب کنید یا خروجی با وضوح بالا را خاموش کنید.</string>
+    <string name="panel">پنل صدا</string>
+    <string name="floating_button">دکمهٔ شناور</string>
+    <string name="slot_media">رسانه</string>
+    <string name="slot_apps">برنامه‌های در حال پخش</string>
+    <string name="slot_ring">زنگ</string>
+    <string name="slot_notification">اعلان‌ها</string>
+    <string name="slot_alarm">هشدار</string>
+    <string name="slot_call">تماس</string>
+    <string name="apps_short">برنامه‌ها</string>
+    <string name="open_short">باز کردن</string>
+    <string name="close">بستن</string>
+    <string name="pause_boost">مکث یا ادامهٔ تقویت</string>
+    <string name="boost_app">تقویت %1$s</string>
+    <string name="volume_of">صدای %1$s</string>
+    <string name="remove_app">برداشتن %1$s</string>
+    <string name="needs_dnd">Android از این صدا محافظت می‌کند. می‌توانید دسترسی «مزاحم نشوید» را در تنظیمات، بخش «پنل و دکمه‌های صدا» مجاز کنید.</string>
+    <string name="keys_label">دکمه‌های صدای DownBooster</string>
+    <string name="keys_description">به دکمه‌های صدا اجازه می‌دهد لغزنده‌های DownBooster را باز کنند و موسیقی را کنترل کنند. فقط دکمه‌های صدا را مدیریت می‌کند. نمی‌تواند صفحهٔ شما را بخواند و چیزی به جایی نمی‌فرستد.</string>
+    <string name="keys_explanation">Android فقط به سرویس دسترس‌پذیری اجازهٔ استفاده از دکمه‌های صدا را می‌دهد. DownBooster آن را فقط برای همین دکمه‌ها به کار می‌برد: نمی‌تواند صفحهٔ شما را بخواند و برنامه به اینترنت دسترسی ندارد.\n\nدر صفحهٔ بعد، «دکمه‌های صدای DownBooster» را انتخاب و روشن کنید. اگر Android گفت این تنظیم محدود است، اطلاعات برنامهٔ DownBooster را باز کنید، منوی بالا را بزنید، «مجاز کردن تنظیمات محدودشده» را انتخاب کنید و دوباره امتحان کنید.</string>
+    <string name="apps_title">صدا و تقویت هر برنامه</string>
+    <string name="per_app">انتخاب برنامه‌ها برای تقویت</string>
+    <string name="per_app_hint">خاموش: هرچه می‌شنوید تقویت می‌شود. روشن: هر برنامه می‌تواند با صدای مخصوص خود تقویت شود یا نشود. تا وقتی تقویت روشن است کار می‌کند.</string>
+    <string name="reach_all">هر برنامه‌ای که صدا پخش می‌کند جداگانه قابل کنترل است، جز چند بازی و صداهای سیستم.</string>
+    <string name="reach_front">پخش‌کننده‌هایی که خود را معرفی می‌کنند جداگانه کنترل می‌شوند. برای برنامه‌های دیگر، انتخاب شما تا وقتی برنامه باز است روی همهٔ صداها اعمال می‌شود.</string>
+    <string name="reach_players">اکنون فقط پخش‌کننده‌هایی که خود را به Android معرفی می‌کنند قابل کنترل‌اند. برای دسترسی به برنامه‌های دیگر، پایین را بزنید.</string>
+    <string name="access">دسترسی به برنامه‌های بیشتر</string>
+    <string name="access_hint">دسترسی به داده‌های استفاده به DownBooster نشان می‌دهد کدام برنامه باز است تا انتخاب شما هنگام استفاده از آن اعمال شود. برای هیچ چیز دیگری به کار نمی‌رود.\n\nبرای کنترل جداگانهٔ هر برنامه، حتی در پس‌زمینه، یک بار گوشی را با اشکال‌زدایی USB به رایانه وصل کنید و این را اجرا کنید:\n\n%1$s</string>
+    <string name="usage_access">دسترسی به داده‌های استفاده</string>
+    <string name="copy_command">کپی فرمان</string>
+    <string name="command_copied">فرمان کپی شد</string>
+    <string name="boost_others">تقویت همهٔ برنامه‌های دیگر</string>
+    <string name="boost_others_hint">برای برنامه‌هایی که انتخاب جداگانه ندارند.</string>
+    <string name="add_app">افزودن برنامه</string>
+    <string name="app_playing">در حال پخش</string>
+    <string name="panel_title">پنل صدا و دکمه‌های صدا</string>
+    <string name="panel_hint">پنل با دکمهٔ شناور باز می‌شود و اگر روشن کنید، با دکمه‌های صدا هم.</string>
+    <string name="preview">نمایش پنل</string>
+    <string name="volume_keys">دکمه‌های صدا</string>
+    <string name="key_panel">باز کردن این پنل با دکمه‌های صدا</string>
+    <string name="key_panel_hint">تماس‌ها، صفحهٔ قفل و دوربین همچنان از دکمه‌های صدای Android استفاده می‌کنند.</string>
+    <string name="key_shortcuts">میان‌برهای دکمه‌های صدا</string>
+    <string name="key_shortcuts_hint">برای آهنگ بعدی دکمهٔ افزایش صدا و برای قبلی دکمهٔ کاهش صدا را نگه دارید، یا برای پخش یا مکث هر دو را فشار دهید.</string>
+    <string name="sliders">لغزنده‌ها</string>
+    <string name="sliders_hint">محتوای پنل را اضافه، حذف و مرتب کنید. همچنین می‌توانید نماد یا دکمه‌ای را در خود پنل نگه دارید و بکشید.</string>
+    <string name="dual">لغزندهٔ دوگانه</string>
+    <string name="dual_hint" formatted="false">وقتی صدای خود برنامه زیر 100% است و لغزندهٔ جداگانه ندارد، آن را کنار صدای رسانه نشان می‌دهد.</string>
+    <string name="dnd_access">مجاز کردن دسترسی «مزاحم نشوید»</string>
+    <string name="dnd_hint">فقط برای رساندن صدای زنگ یا اعلان تا حالت بی‌صدا لازم است.</string>
+    <string name="looks">ظاهر پنل</string>
+    <string name="look_color">رنگ</string>
+    <string name="look_light">نور</string>
+    <string name="look_texture">بافت</string>
+    <string name="look_size">اندازه</string>
+    <string name="look_side">سمت</string>
+    <string name="move_up">بالا بردن %1$s</string>
+    <string name="move_down">پایین بردن %1$s</string>
+    <string name="add_slot">افزودن %1$s</string>
+    <string name="no_setting">این گوشی آن صفحهٔ تنظیمات را ندارد.</string>
+    <string name="boost_step">گام دکمهٔ تقویت</string>
+    <string name="volume_step">گام دکمهٔ صدا</string>
+    <string name="step_hint">مقدار تغییر با هر بار فشردن + یا −. گام صدا برای دکمه‌های صدا هم، وقتی پنل را باز می‌کنند، به کار می‌رود.</string>
+    <string name="manner">بی‌صدا کردن رسانه در حالت سکوت</string>
+    <string name="manner_hint">وقتی گوشی در حالت سکوت یا لرزش است، رسانهٔ بلندگو را بی‌صدا می‌کند. تا وقتی تقویت یا پنل دکمه‌های صدا روشن است کار می‌کند.</string>
+    <string name="type_gain">بهره بر حسب dB</string>
+    <string name="eq_bands">تعداد باندها</string>
+    <string name="eq_bands_phone">باندهای همین گوشی (%1$d)</string>
+    <string name="eq_bands_hint">باندهای بیشتر کنترل دقیق‌تری می‌دهند. روش پیشرفته همه را پخش می‌کند و روش‌های دیگر آن‌ها را با باندهای گوشی هماهنگ می‌کنند. در برخی گوشی‌ها پایین‌ترین باندها کمی هم‌پوشانی دارند.</string>
+    <string name="why_dnd">اختیاری. فقط برای رساندن صدای زنگ یا اعلان تا حالت بی‌صدا.</string>
+    <string name="why_usage">اختیاری. فقط برای دیدن اینکه هنگام انتخاب برنامه‌ها برای تقویت، کدام برنامه باز است.</string>
+    <string name="why_dump">اختیاری و فقط با رایانه قابل اعطاست. صدای هر برنامه را پیدا می‌کند تا جداگانه تقویت شوند.</string>
+    <string-array name="panel_colors">
+        <item>رنگ پوسته</item>
+        <item>قرمز</item>
+        <item>نارنجی</item>
+        <item>زرد</item>
+        <item>سبز</item>
+        <item>آبی</item>
+        <item>بنفش</item>
+        <item>سفید</item>
+    </string-array>
+    <string-array name="panel_lights">
+        <item>خاموش</item>
+        <item>درخشش</item>
+        <item>درخشش تپنده</item>
+    </string-array>
+    <string-array name="panel_textures">
+        <item>ساده</item>
+        <item>خط‌ها</item>
+        <item>بافته</item>
+        <item>نقطه‌ها</item>
+    </string-array>
+    <string-array name="panel_sizes">
+        <item>کوچک</item>
+        <item>متوسط</item>
+        <item>بزرگ</item>
+    </string-array>
+    <string-array name="panel_sides">
+        <item>نزدیک‌ترین</item>
+        <item>چپ</item>
+        <item>راست</item>
+    </string-array>
+    <string name="vibe_title">الگوهای لرزش</string>
+    <string name="vibe_hint">روی خط زمان بکشید: از چپ به راست 2 ثانیه است و بالاتر یعنی قوی‌تر. یا با دکمه‌ها بسازید، هر بار یک دهم ثانیه.</string>
+    <string name="vibe_no_strength">روی خط زمان بکشید: از چپ به راست 2 ثانیه است. این گوشی فقط با یک قدرت می‌لرزد، پس ضعیف، متوسط و قوی یکسان حس می‌شوند.</string>
+    <string name="vibe_missing">این گوشی موتور لرزش ندارد، پس الگوها را می‌توان کشید ولی حس نمی‌شوند.</string>
+    <string name="vibe_timeline">خط زمان لرزش</string>
+    <string name="vibe_none">مکث</string>
+    <string name="vibe_low">ضعیف</string>
+    <string name="vibe_mid">متوسط</string>
+    <string name="vibe_high">قوی</string>
+    <string name="vibe_try">امتحان</string>
+    <string name="vibe_clear">پاک کردن</string>
+    <string name="vibe_edit">ویرایش</string>
+    <string name="vibe_full">الگو پر است. می‌تواند 2 ثانیه طول بکشد.</string>
+    <string name="vibe_empty">ابتدا چیزی بکشید.</string>
+    <string name="vibe_nothing">هنوز الگوی ذخیره‌شده‌ای ندارید.</string>
+    <string name="when_on">وقتی تقویت روشن می‌شود</string>
+    <string name="when_off">وقتی تقویت خاموش می‌شود</string>
+    <string name="when_limit">وقتی تقویت به حد خود می‌رسد</string>
+    <string name="vibe_scope">این‌ها فقط برای DownBooster هستند. آهنگ زنگ یا برنامه‌های دیگر را تغییر نمی‌دهند.</string>
+    <string name="voice_title">تغییر صدا</string>
+    <string name="voice_hint">صدای خود را ضبط کنید، جلوه‌ای انتخاب کنید، سپس پخش، ذخیره یا هم‌رسانی کنید. روی ضبط‌های همین‌جا کار می‌کند، نه در تماس‌ها یا برنامه‌های دیگر: Android به برنامه‌ای اجازهٔ تغییر میکروفون آن‌ها را نمی‌دهد.</string>
+    <string name="voice_record">ضبط</string>
+    <string name="voice_stop">توقف ضبط</string>
+    <string name="voice_effect">جلوه</string>
+    <string name="voice_none">هیچ‌کدام</string>
+    <string name="voice_robot">ربات</string>
+    <string name="voice_deep">کلفت</string>
+    <string name="voice_high">نازک</string>
+    <string name="voice_echo">پژواک</string>
+    <string name="voice_lofi">لو-فای</string>
+    <string name="voice_name">%1$s (%2$d:%3$02d)</string>
+    <string name="voice_play">پخش</string>
+    <string name="voice_share">هم‌رسانی</string>
+    <string name="voice_saved">ضبط ذخیره شد</string>
+    <string name="voice_failed">ضبط ناموفق بود. شاید برنامهٔ دیگر یا تماسی از میکروفون استفاده می‌کند.</string>
+    <string name="voice_no_microphone">تغییر صدا به میکروفون نیاز دارد.</string>
+    <string name="voice_delete_all">حذف همهٔ ضبط‌ها</string>
+    <string name="voice_delete_sure">این کار برگشت‌پذیر نیست.</string>
+    <string name="voice_privacy">ضبط‌ها، هرکدام تا 3 دقیقه، در این برنامه می‌مانند تا آن‌ها را حذف یا برنامه را پاک کنید. میکروفون فقط هنگام ضبط روشن است.</string>
+    <string name="why_vibrate">الگوهای لرزشی را که می‌سازید پخش می‌کند.</string>
+    <string name="customize">شخصی‌سازی این صفحه</string>
+    <string name="customize_hint">نمونهٔ کوچک ظاهر نهایی را نشان می‌دهد. کلید روشن/خاموش همیشه بالا می‌ماند.</string>
+    <string name="customize_reset">برگشت به چیدمان اصلی</string>
+    <string name="section_knob">کنترل تقویت</string>
+    <string name="section_quick">دکمه‌های سریع صدا</string>
+    <string name="section_player">نوار پخش در پایین</string>
+    <string name="section_bass">بم و صدای فراگیر</string>
+    <string name="section_presets">پیش‌تنظیم‌های اکولایزر</string>
+    <string name="panel_buttons">دکمه‌های پنل</string>
+    <string name="together_title">پخش هم‌زمان چند برنامه</string>
+    <string name="together_hint">معمولاً با شروع یک برنامه، دیگری مکث می‌کند. برنامه‌های انتخاب‌شده در اینجا دیگر مزاحم بقیه نمی‌شوند و هر دو به پخش ادامه می‌دهند.</string>
+    <string name="together_all">انتخاب همهٔ برنامه‌ها</string>
+    <string name="together_all_sure">همهٔ %1$d برنامه انتخاب می‌شوند. برخی ممکن است پخش نشوند. می‌توانید آن را برگردانید.</string>
+    <string name="together_apply">اعمال</string>
+    <string name="together_off">خاموش کردن و بازگرداندن همه چیز</string>
+    <string name="together_needs">برنامهٔ معمولی اجازهٔ تغییر این را ندارد. یک بار اتصال رایانه با USB لازم است، یا اگر ترجیح می‌دهید برنامهٔ رایگان Shizuku. «اعمال» فرمان را نشان می‌دهد.</string>
+    <string name="together_shizuku">Shizuku در حال اجراست، پس «اعمال» مستقیم کار می‌کند.</string>
+    <string name="together_warning">برخی برنامه‌ها به این شکل پخش نمی‌شوند یا دکمه‌های رسانه را از دست می‌دهند. در این صورت برنامه را بردارید و دوباره اعمال کنید. پیش از حذف DownBooster این را خاموش کنید، چون تنظیم در Android می‌ماند.</string>
+    <string name="together_active">هم‌زمان پخش می‌شود</string>
+    <string name="together_waiting">هنوز اعمال نشده</string>
+    <string name="together_undo_waiting">بازگردانده خواهد شد</string>
+    <string name="together_done">انجام شد</string>
+    <string name="together_failed">برای همهٔ برنامه‌ها کار نکرد. فهرست را بررسی کنید و دوباره امتحان کنید.</string>
+    <string name="together_computer">گوشی را با اشکال‌زدایی USB به رایانه وصل کنید و این را آنجا اجرا کنید. سپس برگردید و «انجام شد» را بزنید تا بعداً بتوان آن را برگرداند.</string>
+    <string name="together_did_it">انجام شد</string>
+    <string name="use_shizuku">استفاده از Shizuku</string>
+    <string name="why_shizuku">اختیاری. فقط اگر از برنامهٔ Shizuku استفاده می‌کنید: به DownBooster اجازه می‌دهد تغییرهای انتخابی شما را از آن بخواهد.</string>
+    <string name="effect_blocked">شاید %1$s کار نکند: Android هنوز جلوه‌های پیش از توقف این برنامه را نگه داشته است. گوشی را دوباره راه‌اندازی کنید یا برنامه‌ها را تک‌تک تقویت کنید.</string>
+    <string name="panel_buttons_hint">آن‌ها را اضافه، حذف یا جابه‌جا کنید. بدون «بستن»، برای بستن پنل بیرون از آن بزنید.</string>
+    <string name="loud_ask">پرسش پیش از عبور از ⁦+12 dB⁩</string>
+    <string name="group_boost">تقویت</string>
+    <string name="group_boost_about">حداکثر، بم، روش</string>
+    <string name="group_volume">بلندی صدا</string>
+    <string name="group_volume_about">حالت سکوت، اندازهٔ هر گام</string>
+    <string name="group_tools">برنامه‌ها و ابزارها</string>
+    <string name="group_tools_about">چند برنامهٔ هم‌زمان، صدای هر برنامه، تغییر صدا</string>
+    <string name="group_panel">کنترل‌های شناور</string>
+    <string name="group_panel_about">دکمهٔ شناور، پنل صدا، دکمه‌های صدا</string>
+    <string name="group_look">ظاهر</string>
+    <string name="group_look_about">زبان، پوسته، چیدمان صفحه، لرزش</string>
+    <string name="group_help">راهنما و درباره</string>
+    <string name="group_help_about">گزارش مشکل، نکته‌ها، پرسش‌ها، مجوز</string>
+    <string name="group_eq_more">گزینه‌های بیشتر اکولایزر</string>
+    <string name="group_eq_more_about">تعداد باندها، پیش‌تنظیم‌های ذخیره‌شده، وارد کردن، کپی</string>
+    <string name="group_sliders_about">انتخاب و ترتیب</string>
+    <string name="group_looks_about">رنگ، نور، بافت، اندازه، سمت</string>
+    <string name="group_keys_about">باز کردن پنل، رد کردن آهنگ‌ها</string>
+    <string name="expanded">بازشده</string>
+    <string name="collapsed">بسته‌شده</string>
+    <string name="add_app_plus">+ افزودن برنامه</string>
+    <string name="access_ways">راه‌های دسترسی به برنامه‌های بیشتر</string>
+    <string name="customize_boost">چیدمان زبانه‌ها و صفحهٔ تقویت</string>
+    <string name="key_app">دکمه‌های صدا برنامهٔ باز را کنترل کنند</string>
+    <string name="key_app_hint" formatted="false">وقتی برنامهٔ تحت کنترل شما باز و در حال پخش است، دکمه‌ها صدای خود آن را تغییر می‌دهند و به صدای رسانه کاری ندارند. در 100% صدای رسانه را زیاد می‌کنند. باید تقویت و «انتخاب برنامه‌ها برای تقویت» روشن باشند و با دسترسی به داده‌های استفاده بهتر کار می‌کند.</string>
+    <string name="tabs">زبانه‌ها</string>
+    <string name="tabs_about">ترتیب تقویت، اکولایزر و آزمایش</string>
+    <string name="tabs_hint">اولی هنگام شروع برنامه باز می‌شود. تقویت و تنظیمات همیشه می‌مانند.</string>
+    <string name="parts">صفحهٔ تقویت</string>
+    <string name="parts_about">پیچ یا نوار، نوار پخش، طیف و ترتیب</string>
+    <string name="group_timer">زمان‌سنج خواب و به خاطر سپردن تقویت</string>
+    <string name="group_timer_about">زمان‌سنج: %1$s · به خاطر سپردن: %2$s</string>
+    <string name="yes_on">روشن</string>
+    <string name="no_sub_bass">بم عمیق خاموش است: این گوشی جلوهٔ لازم را ندارد.</string>
+    <string name="volume">بلندی صدا</string>
+    <string name="theme_amoled">سیاه AMOLED</string>
+    <string name="theme_phone">رنگ‌های کاغذدیواری</string>
+    <string name="theme_midnight">نیمه‌شب</string>
+    <string name="theme_forest">جنگل</string>
+    <string name="theme_plum">آلویی</string>
+    <string name="theme_sunset">غروب</string>
+    <string name="theme_cream">کرم</string>
+    <string name="theme_own">پوستهٔ من</string>
+    <string name="theme_own_about">پس‌زمینه و رنگ اصلی</string>
+    <string name="background">پس‌زمینه</string>
+    <string name="back_amoled">سیاه AMOLED</string>
+    <string name="back_black">سیاه با کارت‌های خاکستری</string>
+    <string name="back_dark">خاکستری تیره</string>
+    <string name="back_midnight">آبی نیمه‌شب</string>
+    <string name="back_forest">سبز جنگلی</string>
+    <string name="back_plum">آلویی</string>
+    <string name="back_coffee">قهوه‌ای</string>
+    <string name="back_light">روشن</string>
+    <string name="back_cream">کرم</string>
+    <string name="back_phone_dark">رنگ‌های کاغذدیواری، تیره</string>
+    <string name="back_phone_light">رنگ‌های کاغذدیواری، روشن</string>
+    <string name="accent">رنگ اصلی</string>
+    <string name="accent_shade">سایه</string>
+    <string name="accent_hint">اگر رنگی روی پس‌زمینه سخت خوانده شود، نزدیک‌ترین سایهٔ خوانا به کار می‌رود.</string>
+    <string-array name="eq_dial_styles">
+        <item>پیچ‌ها</item>
+        <item>نوارها</item>
+    </string-array>
+    <string name="save_preset">ذخیره به‌عنوان پیش‌تنظیم</string>
+    <string name="preset_custom">سفارشی</string>
+    <string name="eq_part_bands">لغزنده‌های باند</string>
+    <string name="eq_part_fine">تنظیم دقیق یک باند</string>
+    <string name="eq_size">ارتفاع لغزنده‌های باند</string>
+    <string name="customize_eq">چیدمان صفحهٔ اکولایزر</string>
+    <string name="customize_eq_hint">نمونهٔ کوچک ظاهر نهایی را نشان می‌دهد. پیش‌تنظیم‌ها و کلید همیشه بالا می‌مانند.</string>
+    <string name="customize_eq_parts">بخش‌های صفحه</string>
+    <string name="customize_eq_parts_about">جابه‌جا، پنهان یا دوباره اضافه کنید</string>
+    <string name="part_card">کارت‌ها</string>
+    <string name="part_bar">دکمه‌ها و نوارهای خالی</string>
+    <string name="part_line">حاشیهٔ کارت‌ها</string>
+    <string name="part_text">نوشته</string>
+    <string name="part_dim">نوشتهٔ کوچک</string>
+    <string name="part_on_accent">نوشته روی رنگ اصلی</string>
+    <string name="part_panel_back">پس‌زمینهٔ پنل</string>
+    <string name="part_panel_bar">دکمه‌ها و نوارهای خالی پنل</string>
+    <string name="part_panel_accent">نوارها و نور پنل</string>
+    <string name="part_panel_text">نوشتهٔ پنل</string>
+    <string name="part_float_back">پس‌زمینهٔ دکمهٔ شناور</string>
+    <string name="part_float_edge">لبهٔ دکمهٔ شناور</string>
+    <string name="part_float_text">نوشتهٔ دکمهٔ شناور</string>
+    <string name="part_widget_back">پس‌زمینهٔ ابزارک</string>
+    <string name="part_widget_text">نوشتهٔ ابزارک</string>
+    <string name="part_widget_level">سطح تقویت ابزارک</string>
+    <string name="exact_colors">رنگ‌های پنل و دکمه (hex)</string>
+    <string name="exact_panel_about">هر رنگی برای پنل و دکمهٔ شناور</string>
+    <string name="exact_page">با تغییر یکی از این‌ها، بخشی از «پوستهٔ من» می‌شود. رنگ‌های «خودکار» با بقیه هماهنگ می‌شوند.</string>
+    <string name="exact_pieces">رنگ‌های پیچ و نوار (hex)</string>
+    <string name="exact_windows">رنگ‌های شناور و ابزارک (hex)</string>
+    <string name="exact_reset">برگرداندن همهٔ رنگ‌ها به خودکار</string>
+    <string name="color_auto">خودکار</string>
+    <string name="color_hint">#RRGGBB</string>
+    <string name="color_hue">فام</string>
+    <string name="color_strength">شدت</string>
+    <string name="color_light">روشنایی</string>
+    <string name="color_format">شش نویسه از 0 تا 9 و A تا F بنویسید، مانند FF3B3B.</string>
+    <string name="color_unseen">نمی‌توان از این استفاده کرد: چیزی نامرئی می‌شود.</string>
+    <string name="color_hard">ممکن است چیزی با این رنگ سخت خوانده شود.</string>
+    <string name="color_fine">خوانا است.</string>
+    <string name="floating_removed">دکمهٔ شناور خاموش شد. می‌توانید دوباره آن را در تنظیمات روشن کنید.</string>
+    <string-array name="boost_shapes">
+        <item>پیچ گرد</item>
+        <item>نوار بزرگ</item>
+    </string-array>
+    <string name="tap_to_play">برای پخش موسیقی بزنید</string>
+    <string name="playing">در حال پخش</string>
+    <string name="theme_ready">پوستهٔ آماده</string>
+    <string name="exact_page_title">رنگ‌های صفحه (hex)</string>
+    <string name="exact_page_about">پس‌زمینه، کارت‌ها، دکمه‌ها و نوشته</string>
+    <string name="exact_pieces_about">تقویت، بم، اکولایزر و طیف</string>
+    <string name="exact_windows_about">پنل صدا، دکمهٔ شناور و ابزارک</string>
+    <string name="floating_hide">فعلاً پنهان شود</string>
+    <string name="floating_off">خاموش کردن</string>
+    <string name="floating_hidden">دکمهٔ شناور پنهان شد. وقتی DownBooster را باز کنید برمی‌گردد.</string>
+    <string name="other_eq">اکولایزر دیگری هم برای %1$s روشن است. اثر آن به انتخاب‌های شما در اینجا اضافه می‌شود، پس تنظیمات شما ممکن است بد صدا بدهد یا بی‌اثر به نظر برسد. آن را در تنظیمات %1$s، معمولاً در بخش اکولایزر، خاموش کنید و دوباره پخش کنید.</string>
+    <string name="open_app">باز کردن %1$s</string>
+    <string name="keep_both">نگه داشتن هر دو</string>
+    <string name="manage_vibes">الگوهای ذخیره‌شدهٔ من</string>
+    <string name="phone_language">استفاده از زبان گوشی</string>
+</resources>

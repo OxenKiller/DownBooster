@@ -1,0 +1,520 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="boost">เร่งเสียง</string>
+    <string name="equalizer">อีควอไลเซอร์</string>
+    <string name="settings">การตั้งค่า</string>
+    <string name="back">กลับ</string>
+    <string name="speaker">ลำโพง</string>
+    <string name="wired">หูฟังแบบมีสาย</string>
+    <string name="bluetooth">บลูทูธ</string>
+    <string name="on_for">เปิดสำหรับ %1$s</string>
+    <string name="off_for">ปิดสำหรับ %1$s</string>
+    <string name="off">ปิด</string>
+    <string name="hear_original">ฟังเสียงเดิม</string>
+    <string name="hear_boosted">ฟังเสียงที่เร่งแล้ว</string>
+    <string name="db">%1$+.1f dB</string>
+    <string name="percent">%1$d%%</string>
+    <string name="hz">%1$s Hz</string>
+    <string name="khz">%1$s kHz</string>
+    <string name="media_volume">ระดับเสียงสื่อ</string>
+    <string name="previous">เพลงก่อนหน้า</string>
+    <string name="play">เล่นหรือหยุดชั่วคราว</string>
+    <string name="next">เพลงถัดไป</string>
+    <string name="less">ลด%1$s</string>
+    <string name="more">เพิ่ม%1$s</string>
+    <string name="band_previous">ย่านที่ต่ำกว่า</string>
+    <string name="band_next">ย่านที่สูงกว่า</string>
+    <string name="band_down">ลดย่านเสียง</string>
+    <string name="band_up">เพิ่มย่านเสียง</string>
+    <string name="presets">ค่าสำเร็จรูป</string>
+    <string name="save">บันทึก</string>
+    <string name="name">ชื่อ</string>
+    <string name="save_hint">การบันทึกด้วยชื่อที่มีอยู่จะแทนที่ของเดิม</string>
+    <string name="copy">คัดลอกเส้นโค้ง</string>
+    <string name="paste">วางเส้นโค้ง</string>
+    <string name="copied">คัดลอกเส้นโค้งแล้ว</string>
+    <string name="paste_failed">ไม่มีเส้นโค้ง GraphicEQ ในคลิปบอร์ด</string>
+    <string name="paste_hint">ลากผ่านแถบเพื่อวาดเส้นโค้ง หรือวางเส้นโค้ง GraphicEQ เช่น ค่าปรับแก้หูฟังจากโครงการ AutoEq</string>
+    <string name="bass">เพิ่มเสียงเบส</string>
+    <string name="surround">เสียงรอบทิศทาง</string>
+    <string name="max_boost">การเร่งเสียงสูงสุด</string>
+    <string name="timer">ตั้งเวลาปิด</string>
+    <string name="minutes">%1$d นาที</string>
+    <string name="outputs_hint">ลำโพง หูฟังแบบมีสาย และบลูทูธ ต่างจำการตั้งค่าเสียงของตัวเอง</string>
+    <string name="setting">%1$s: %2$s</string>
+    <string name="boost_off">ปิดการเร่งเสียงอยู่</string>
+    <string name="boost_level">เร่งเสียง %1$+.1f dB</string>
+    <string name="output_timer">%1$s ปิดใน %2$d นาที</string>
+    <string name="quieter">เบาลง</string>
+    <string name="louder">ดังขึ้น</string>
+    <string name="turn_off">ปิด</string>
+    <string name="channel">ตัวควบคุมการเร่งเสียง</string>
+    <string name="widget_description">เปลี่ยนการเร่งเสียงจากหน้าจอหลัก</string>
+    <string-array name="eq_presets">
+        <item>เรียบ</item>
+        <item>เบส</item>
+        <item>ทุ้มลึก</item>
+        <item>เสียงแหลม</item>
+        <item>เสียงร้อง</item>
+        <item>ร็อก</item>
+        <item>ป๊อป</item>
+        <item>ฮิปฮอป</item>
+        <item>R&amp;B</item>
+        <item>แจ๊ส</item>
+        <item>บลูส์</item>
+        <item>คลาสสิก</item>
+        <item>เปียโน</item>
+        <item>อะคูสติก</item>
+        <item>โฟล์ก</item>
+        <item>คันทรี</item>
+        <item>ลาติน</item>
+        <item>แดนซ์</item>
+        <item>อิเล็กทรอนิกส์</item>
+        <item>เฮฟวีเมทัล</item>
+        <item>เลานจ์</item>
+        <item>ห้องเล็ก</item>
+        <item>ห้องใหญ่</item>
+        <item>ฮอลล์</item>
+    </string-array>
+    <string name="headphone_hint">เสียงรอบทิศทางชัดที่สุดเมื่อใช้หูฟัง ลำโพงโทรศัพท์เล็กเกินกว่าจะเล่นเสียงซับเบสได้</string>
+    <string name="eq_missing">โทรศัพท์นี้ไม่มีอีควอไลเซอร์ที่ DownBooster ใช้ได้</string>
+    <string name="effect_failed">%1$sไม่ทำงาน: โทรศัพท์นี้ปฏิเสธ</string>
+    <string name="effect_taken">%1$sไม่ทำงาน: แอปเสียงอื่นควบคุมอยู่ ปิดแอปนั้น แล้วปิดและเปิด DownBooster ใหม่</string>
+    <string name="engine">วิธีเร่งเสียง</string>
+    <string name="automatic">อัตโนมัติ</string>
+    <string name="loudness_enhancer">มาตรฐาน (LoudnessEnhancer)</string>
+    <string name="dynamics_processing">ขั้นสูง (DynamicsProcessing)</string>
+    <string name="engine_hint">หากการเร่งเสียงหรืออีควอไลเซอร์ไม่มีผล ให้เลือกขั้นสูง Android อาจทำให้อีกวิธีไม่ทำงานเมื่อแอปเพลงใช้อีควอไลเซอร์ของตัวเอง การเปลี่ยนค่านี้จะตั้งการเร่งเสียงกลับเป็น 0 dB</string>
+    <string name="engine_now">กำลังใช้: %1$s</string>
+    <string name="audible_title">ได้ยินเสียงดังขึ้นไหม</string>
+    <string name="audible_message">บางครั้ง Android ไม่สนใจการเร่งเสียงโดยไม่แจ้งแอปนี้ หากเสียงไม่ดังขึ้น DownBooster ใช้วิธีอื่นได้</string>
+    <string name="audible_yes">ใช่</string>
+    <string name="audible_no">ไม่ เปลี่ยนวิธี</string>
+    <string name="check">ทดสอบ</string>
+    <string name="check_hint">วัดว่าลำโพงดังจริงเท่าใด ทั้งแบบเร่งและไม่เร่งเสียง ระบบจะหยุดเพลงชั่วคราวและเล่นเสียงฮัมคงที่ประมาณ 15 วินาทีที่ระดับเสียงสื่อปัจจุบัน วางโทรศัพท์นิ่งๆ ในห้องเงียบ และอย่าบังลำโพงหรือไมโครโฟน</string>
+    <string name="check_start">เริ่มทดสอบเสียง</string>
+    <string name="check_stop">หยุด</string>
+    <string name="check_now">ระดับสด</string>
+    <string name="check_original">เสียงเดิม</string>
+    <string name="check_boosted">เร่งแล้ว</string>
+    <string name="check_idle">เปิดการเร่งเสียงก่อน แล้วเริ่มทดสอบ</string>
+    <string name="check_comparing">กำลังเปรียบเทียบ เสียงฮัมจะสลับระหว่างเสียงเดิมกับเสียงที่เร่งแล้วประมาณ 15 วินาที</string>
+    <string name="check_result">วัดได้ %1$s ตั้งไว้ %2$s</string>
+    <string name="check_works">การเร่งเสียงทำงานอยู่</string>
+    <string name="check_partly">ดังขึ้น แต่น้อยกว่าที่ตั้งไว้ ลำโพงอาจถึงขีดจำกัดหรือห้องมีเสียงดัง ลองลดระดับเสียงสื่อ</string>
+    <string name="check_switch">การเร่งเสียงไปไม่ถึงลำโพง ในการตั้งค่า ให้เปลี่ยนวิธีเร่งเสียงเป็นขั้นสูง แล้วตรวจสอบอีกครั้ง</string>
+    <string name="check_nothing">ไม่มีความต่างที่ชัดเจน ลำโพงอาจถึงขีดจำกัดแล้ว ลดระดับเสียงสื่อแล้วตรวจสอบอีกครั้ง</string>
+    <string name="check_silent">ไมโครโฟนไม่ได้ยินอะไรเลย ตรวจสอบว่าเปิดการเข้าถึงไมโครโฟนในการตั้งค่าด่วนของโทรศัพท์แล้ว</string>
+    <string name="check_failed">ไมโครโฟนหรือลำโพงใช้งานไม่ได้ แอปอื่นหรือสายโทรอาจกำลังใช้อยู่</string>
+    <string name="check_no_permission">การทดสอบเสียงต้องใช้ไมโครโฟน</string>
+    <string name="check_needs_boost">เพิ่มการเร่งเสียงให้ถึงอย่างน้อย +3 dB ก่อน</string>
+    <string name="check_needs_speaker">ใช้ได้เฉพาะกับลำโพงของโทรศัพท์</string>
+    <string name="check_needs_volume">เพิ่มระดับเสียงสื่อเล็กน้อยก่อน</string>
+    <string name="check_noisy">ห้องดังกว่าโทรศัพท์จึงวัดไม่ได้ เพิ่มระดับเสียงสื่อหรือหาที่เงียบกว่านี้ แล้วตรวจสอบอีกครั้ง</string>
+    <string name="check_privacy">วัดเฉพาะความดังเท่านั้น ไม่มีการอัดหรือบันทึกเสียง และแอปนี้เข้าถึงอินเทอร์เน็ตไม่ได้ ระดับเป็นค่าเปรียบเทียบ ไม่ใช่เครื่องวัดเสียงที่สอบเทียบแล้ว</string>
+    <string name="thanks">ตกลง ขอบคุณ!</string>
+    <string name="method_switched">เปลี่ยนไปใช้วิธีอื่นแล้ว</string>
+    <string name="method_switched_message">การเร่งเสียงกลับมาที่ 0 dB แล้ว เพิ่มเป็น %1$s แล้วลองฟังอีกครั้ง</string>
+    <string name="set_boost">ตั้งเป็น %1$s</string>
+    <string name="do_it_myself">ตั้งเอง</string>
+    <string name="sorry">ขออภัย โทรศัพท์นี้ต้องมีการแก้ไข</string>
+    <string name="sorry_message">ไม่มีวิธีใดใช้ได้ รายงานที่มีรุ่นโทรศัพท์ของคุณช่วยให้เราแก้ไขได้</string>
+    <string name="not_now">ไว้ทีหลัง</string>
+    <string name="report">รายงานปัญหา</string>
+    <string name="report_public">การเปิด GitHub จะคัดลอกรายงานนี้ แต่ไม่ส่งอะไรเลย หากต้องการรายงาน ให้วางที่นั่น รายงานบน GitHub เป็นสาธารณะและต้องมีบัญชี GitHub อ่านก่อน:</string>
+    <string name="report_copy_only">ไม่มีการส่งอะไร คุณคัดลอกรายงานนี้ไปแชร์เองได้:</string>
+    <string name="copy_report">คัดลอก</string>
+    <string name="open_github">เปิด GitHub</string>
+    <string name="report_copied">คัดลอกรายงานแล้ว</string>
+    <string name="open_for_more">เปิดแอปเพื่อเพิ่มเกิน +12 dB</string>
+    <string name="floating">ปุ่มลอย</string>
+    <string name="floating_hint">ปุ่มเล็กที่อยู่เหนือแอปอื่นขณะเปิดการเร่งเสียง แตะเพื่อเปิดแถบเลื่อน ลากเพื่อย้าย หรือกดค้างแล้วเลื่อนขึ้นลงเพื่อเปลี่ยนการเร่งเสียง ปล่อยบน × เพื่อซ่อนจนกว่าจะเปิด DownBooster อีกครั้ง หรือบนสัญลักษณ์เปิดปิดเพื่อปิดปุ่ม</string>
+    <string name="floating_permission">อนุญาตให้ DownBooster แสดงทับแอปอื่น แล้วกลับมาที่นี่</string>
+    <string name="limit_note">เพลงส่วนใหญ่ใกล้ระดับสูงสุดอยู่แล้ว การเร่งเกิน +12 dB จึงช่วยเสียงที่เบาเป็นหลัก</string>
+    <string name="loud_title">เพิ่มเกิน +12 dB ไหม</string>
+    <string name="loud_warning">การเร่งมากขนาดนี้อาจทำให้เสียงแตก และทำลายลำโพงกับการได้ยินของคุณ ค่อยๆ เพิ่ม</string>
+    <string name="loud_accept">อนุญาต</string>
+    <string name="loud_decline">อยู่ที่ +12 dB</string>
+    <string name="mute">ปิดเสียง</string>
+    <string name="max">สูงสุด</string>
+    <string name="eq_switch">อีควอไลเซอร์และเบส</string>
+    <string name="manage">ค่าที่ฉันบันทึกไว้</string>
+    <string name="import_file">นำเข้าค่าสำเร็จรูป</string>
+    <string name="export_file">ส่งออกค่าสำเร็จรูป</string>
+    <string name="use_preset">ใช้</string>
+    <string name="replace_preset">แทนที่ด้วยเส้นโค้งปัจจุบัน</string>
+    <string name="rename">เปลี่ยนชื่อ</string>
+    <string name="delete">ลบ</string>
+    <string name="no_saved">คุณยังไม่มีค่าที่บันทึกไว้</string>
+    <string name="name_taken">มีค่าสำเร็จรูปอื่นใช้ชื่อนี้แล้ว</string>
+    <string name="wrong_bands">ค่าสำเร็จรูปนั้นสร้างสำหรับอีควอไลเซอร์อื่น</string>
+    <string name="file_failed">ใช้ไฟล์นั้นไม่ได้</string>
+    <string name="exported">ส่งออกค่าสำเร็จรูปแล้ว</string>
+    <string name="imported">นำเข้าค่าสำเร็จรูปแล้ว: %1$d</string>
+    <string name="sub_bass">ซับเบส</string>
+    <string name="help_for">เกี่ยวกับ%1$s</string>
+    <string name="bass_help">ทำให้เสียงต่ำแน่นขึ้น เช่น กลองและกีตาร์เบส หากเสียงแตกให้ลดลง</string>
+    <string name="sub_bass_help">เพิ่มเฉพาะเสียงที่ทุ้มลึกที่สุด ลำโพงโทรศัพท์เล่นเสียงนี้ไม่ได้ จึงควรใช้หูฟังดีๆ หรือลำโพงใหญ่</string>
+    <string name="surround_help">ทำให้เสียงกว้างขึ้นราวกับเพลงอยู่รอบตัว ใช้ได้กับหูฟังและลำโพง ชัดที่สุดเมื่อใช้หูฟัง</string>
+    <string name="no_surround">เสียงรอบทิศทางปิดอยู่: โทรศัพท์นี้ไม่มีเอฟเฟกต์นั้น</string>
+    <string name="no_bass">เบสปิดอยู่: โทรศัพท์นี้ไม่มีเอฟเฟกต์นั้น</string>
+    <string name="paused">หยุดเร่งเสียงชั่วคราว</string>
+    <string name="turn_on">เปิด</string>
+    <string name="stop">หยุด</string>
+    <string name="memory">จำการเร่งเสียงของฉัน</string>
+    <string name="memory_hint">ปิด: เริ่มที่ 0 dB ทุกครั้ง เปิด: เริ่มที่ค่าล่าสุดของคุณ แต่ไม่เกิน +12 dB</string>
+    <string name="bass_intensity">ความแรงของเบส</string>
+    <string name="vibration">ความแรงของการสั่น</string>
+    <string name="theme">ธีม</string>
+    <string name="theme_black_red">ดำและแดง</string>
+    <string name="theme_light">สว่าง</string>
+    <string name="theme_dark">มืด</string>
+    <string name="theme_system">สว่างหรือมืดตามโทรศัพท์</string>
+    <string name="language">ภาษา</string>
+    <string name="system_language">เหมือนโทรศัพท์</string>
+    <string name="spectrum">แถบสเปกตรัม</string>
+    <string name="spectrum_hint">แถบในหน้าเร่งเสียงที่เคลื่อนไหวตามเพลง วัดก่อนการเร่งเสียง</string>
+    <string name="spectrum_explanation">Android ขอสิทธิ์ไมโครโฟนก่อนที่แอปใดจะดูเสียงที่กำลังเล่นได้ แถบอ่านตัวเพลงเอง ไม่ใช่ไมโครโฟน ไม่มีการอัดหรือบันทึกอะไร และแอปนี้เข้าถึงอินเทอร์เน็ตไม่ได้</string>
+    <string name="spectrum_no_permission">แถบสเปกตรัมต้องใช้สิทธิ์ไมโครโฟน</string>
+    <string name="spectrum_failed">โทรศัพท์นี้ไม่อนุญาตแถบสเปกตรัม</string>
+    <string name="go_on">ต่อไป</string>
+    <string name="faq">คำถามและคำตอบ</string>
+    <string name="permissions">สิทธิ์</string>
+    <string name="source">ซอร์สโค้ด</string>
+    <string name="source_unpublished">ยังไม่ได้เผยแพร่ซอร์สโค้ดทางออนไลน์</string>
+    <string name="license">สัญญาอนุญาต: AGPL-3.0-or-later</string>
+    <string name="why_audio">ใช้การเร่งเสียงและอีควอไลเซอร์ และเปลี่ยนระดับเสียงสื่อ</string>
+    <string name="why_service">คงการเร่งเสียงไว้ขณะใช้แอปอื่น</string>
+    <string name="why_notifications">ไม่บังคับ แสดงตัวควบคุมการเร่งเสียงในการแจ้งเตือน</string>
+    <string name="why_overlay">ไม่บังคับ ใช้เฉพาะปุ่มลอย</string>
+    <string name="why_microphone">ไม่บังคับ ใช้เฉพาะการทดสอบเสียง แถบสเปกตรัม และตัวเปลี่ยนเสียงพูด มีเพียงตัวเปลี่ยนเสียงพูดที่บันทึกเสียง และเฉพาะเมื่อคุณกดอัดเสียง</string>
+    <string name="why_unknown">Android เพิ่มมา แอปนี้ไม่ได้ใช้</string>
+    <string name="no_internet">DownBooster ไม่มีสิทธิ์อินเทอร์เน็ต จึงส่งอะไรไปที่ไหนไม่ได้</string>
+    <string-array name="vibration_levels">
+        <item>ปิด</item>
+        <item>เบา</item>
+        <item>ปานกลาง</item>
+        <item>แรง</item>
+    </string-array>
+    <string-array name="faq">
+        <item>ทำไมเสียงไม่ดังขึ้น</item>
+        <item>โทรศัพท์บางรุ่นไม่สนใจเอฟเฟกต์ของ Android ในการตั้งค่า ให้เปลี่ยนวิธีเร่งเสียงเป็นขั้นสูง แล้ววัดความต่างในหน้าทดสอบ</item>
+        <item>ทำไมเกิน +12 dB แล้วแทบไม่ต่าง</item>
+        <item>เพลงส่วนใหญ่ใกล้ระดับสูงสุดอยู่แล้วจึงไม่มีที่เหลือ การเร่งเพิ่มช่วยวิดีโอและเสียงอัดที่เบาเป็นหลัก</item>
+        <item>ปลอดภัยไหม</item>
+        <item>เสียงดังอาจทำลายการได้ยิน และการเร่งแรงอาจทำลายลำโพงเล็ก ค่อยๆ เพิ่ม และลดลงหากเสียงแตก</item>
+        <item>ปุ่มลัดทำอะไร</item>
+        <item>ไม่เกิน 100% จะตั้งระดับเสียงสื่อโดยไม่เร่ง เกิน 100% จะตั้งเสียงสื่อเต็มที่แล้วเร่งเพิ่ม จนถึงค่าสูงสุดของคุณ</item>
+        <item>ทำไมอีควอไลเซอร์หยุดทำงาน</item>
+        <item>แอปเสียงอื่นอาจเข้าควบคุม หรือแอปเพลงใช้อีควอไลเซอร์ของตัวเอง ปิดแอปอื่นนั้นหรือเลือกขั้นสูง</item>
+        <item>เร่งเสียงสายโทรศัพท์ได้ไหม</item>
+        <item>ไม่ได้ Android ไม่ให้แอปเปลี่ยนเสียงของสายโทร</item>
+        <item>ทำไมเริ่มที่ 0 dB</item>
+        <item>เพื่อไม่ให้เสียงดังทำให้คุณตกใจ คุณเปิดจำการเร่งเสียงของฉันได้ในการตั้งค่า</item>
+    </string-array>
+    <string name="tips">เคล็ดลับสำหรับโทรศัพท์นี้</string>
+    <string name="app_settings">การตั้งค่าแอป</string>
+    <string name="floating_unavailable">โทรศัพท์นี้ไม่ให้แอปแสดงปุ่มลอย</string>
+    <string name="tip_samsung">Samsung: หากเสียงที่เร่งผิดเพี้ยนหรือไม่มีผล ให้เปิด การตั้งค่า &gt; เสียงและการสั่น &gt; คุณภาพเสียงและเอฟเฟกต์ ปิด Dolby Atmos และหากมีตัวเพิ่มคุณภาพ UHQ ให้ตั้งเป็นเพิ่มบิตเท่านั้น แอป Sound Assistant ก็อาจรบกวนได้</string>
+    <string name="tip_xiaomi">Xiaomi, Redmi และ POCO: หากการเร่งเสียงหรืออีควอไลเซอร์ไม่มีผล ให้ค้นหา Dolby Atmos หรือเอฟเฟกต์เสียงในการตั้งค่าแล้วปิด หากหยุดเอง ให้อนุญาตเริ่มอัตโนมัติ และตั้งการประหยัดแบตเตอรี่ของแอปนี้เป็นไม่จำกัด</string>
+    <string name="tip_oppo">OnePlus, OPPO และ realme: หากการเร่งเสียงหรืออีควอไลเซอร์ไม่มีผล ให้ค้นหา Dolby Atmos หรือ OReality ในการตั้งค่าแล้วปิด หากหยุดเอง ให้อนุญาตการทำงานเบื้องหลังในการตั้งค่าแบตเตอรี่ของแอปนี้</string>
+    <string name="tip_huawei">Huawei และ Honor: หากการเร่งเสียงหรืออีควอไลเซอร์ไม่มีผล ให้ค้นหาเอฟเฟกต์เสียง เช่น Histen ในการตั้งค่าแล้วปิด หากหยุดเอง ให้ตั้งแอปนี้เป็นจัดการเองในการเปิดแอป และอนุญาตให้ทำงานเบื้องหลัง</string>
+    <string name="tip_sony">Sony: หากการเร่งเสียงหรืออีควอไลเซอร์ไม่มีผล ให้ปิด Dolby Atmos, DSEE และเอฟเฟกต์คล้ายกันในการตั้งค่าเสียง</string>
+    <string name="tip_dolby">หากการเร่งเสียงหรืออีควอไลเซอร์ไม่มีผล ให้ค้นหา Dolby Atmos เอฟเฟกต์เสียง หรือการปรับปรุงเสียงในการตั้งค่าแล้วปิด</string>
+    <string name="tip_other_apps">ไม่เปลี่ยนเลยใช่ไหม เลือกขั้นสูงเป็นวิธีเร่งเสียง และปิดแอปอีควอไลเซอร์หรือแอปเร่งเสียงอื่น แล้วดูในหน้าทดสอบว่าการเร่งเสียงไปถึงลำโพงหรือไม่</string>
+    <string name="tip_battery">หยุดเองใช่ไหม โทรศัพท์หลายรุ่นปิดแอปเพื่อประหยัดแบตเตอรี่ เปิดการตั้งค่าของแอปนี้ด้านล่างและอนุญาตให้ใช้แบตเตอรี่แบบไม่จำกัด</string>
+    <string name="tip_bluetooth">ใช้กับลำโพงได้ แต่ใช้กับบลูทูธหรืออะแดปเตอร์ USB ไม่ได้ใช่ไหม โทรศัพท์บางรุ่นใส่เอฟเฟกต์ในเสียงความละเอียดสูงไม่ได้ เลือกตัวแปลงสัญญาณบลูทูธที่ง่ายกว่า เช่น SBC หรือปิดเอาต์พุตความละเอียดสูง</string>
+    <string name="panel">แผงเสียง</string>
+    <string name="floating_button">ปุ่มลอย</string>
+    <string name="slot_media">สื่อ</string>
+    <string name="slot_apps">แอปที่กำลังเล่น</string>
+    <string name="slot_ring">เสียงเรียกเข้า</string>
+    <string name="slot_notification">การแจ้งเตือน</string>
+    <string name="slot_alarm">นาฬิกาปลุก</string>
+    <string name="slot_call">สายโทร</string>
+    <string name="apps_short">แอป</string>
+    <string name="open_short">เปิด</string>
+    <string name="close">ปิด</string>
+    <string name="pause_boost">หยุดชั่วคราวหรือเร่งเสียงต่อ</string>
+    <string name="boost_app">เร่งเสียง %1$s</string>
+    <string name="volume_of">ระดับเสียงของ %1$s</string>
+    <string name="remove_app">นำ %1$s ออก</string>
+    <string name="needs_dnd">Android ป้องกันระดับเสียงนี้ไว้ คุณอนุญาตการเข้าถึงโหมดห้ามรบกวนได้ในการตั้งค่า ส่วนแผงและปุ่มปรับระดับเสียง</string>
+    <string name="keys_label">ปุ่มปรับระดับเสียง DownBooster</string>
+    <string name="keys_description">ให้ปุ่มปรับระดับเสียงเปิดแถบเลื่อนของ DownBooster และควบคุมเพลง จัดการเฉพาะปุ่มปรับระดับเสียง อ่านหน้าจอของคุณไม่ได้ และไม่ส่งอะไรไปที่ใด</string>
+    <string name="keys_explanation">Android ให้เฉพาะบริการการช่วยเหลือพิเศษใช้ปุ่มปรับระดับเสียงได้ DownBooster ใช้บริการนี้กับปุ่มเหล่านั้นเท่านั้น อ่านหน้าจอของคุณไม่ได้ และแอปเข้าถึงอินเทอร์เน็ตไม่ได้\n\nในหน้าถัดไป ให้เลือกปุ่มปรับระดับเสียง DownBooster แล้วเปิด หาก Android แจ้งว่าเป็นการตั้งค่าที่จำกัด ให้เปิดข้อมูลแอปของ DownBooster แตะเมนูด้านบน เลือกอนุญาตการตั้งค่าที่จำกัด แล้วลองอีกครั้ง</string>
+    <string name="apps_title">ระดับเสียงและการเร่งแยกตามแอป</string>
+    <string name="per_app">เลือกแอปที่จะเร่งเสียง</string>
+    <string name="per_app_hint">ปิด: เร่งทุกเสียงที่คุณได้ยิน เปิด: เลือกเร่งหรือไม่เร่งแต่ละแอปได้ พร้อมระดับเสียงของตัวเอง ใช้ได้ขณะเปิดการเร่งเสียง</string>
+    <string name="reach_all">ควบคุมแยกได้ทุกแอปที่เล่นเสียง ยกเว้นบางเกมและเสียงของระบบ</string>
+    <string name="reach_front">แอปเล่นเพลงที่แจ้งตัวเองกับระบบจะควบคุมแยกได้ สำหรับแอปอื่น ตัวเลือกของคุณมีผลกับทุกเสียงขณะที่แอปนั้นเปิดอยู่</string>
+    <string name="reach_players">ตอนนี้ควบคุมได้เฉพาะแอปเล่นเพลงที่แจ้งตัวเองกับ Android แตะด้านล่างเพื่อเข้าถึงแอปอื่น</string>
+    <string name="access">เข้าถึงแอปเพิ่มเติม</string>
+    <string name="access_hint">การเข้าถึงข้อมูลการใช้งานทำให้ DownBooster เห็นว่าแอปใดเปิดอยู่ เพื่อให้ตัวเลือกของคุณมีผลขณะใช้แอปนั้น ไม่ใช้เพื่ออย่างอื่น\n\nหากต้องการควบคุมทุกแอปแยกกันแม้ทำงานเบื้องหลัง ให้ต่อโทรศัพท์กับคอมพิวเตอร์หนึ่งครั้งโดยเปิดการแก้ไขข้อบกพร่อง USB แล้วเรียกใช้:\n\n%1$s</string>
+    <string name="usage_access">การเข้าถึงข้อมูลการใช้งาน</string>
+    <string name="copy_command">คัดลอกคำสั่ง</string>
+    <string name="command_copied">คัดลอกคำสั่งแล้ว</string>
+    <string name="boost_others">เร่งเสียงแอปอื่นทั้งหมด</string>
+    <string name="boost_others_hint">สำหรับแอปที่ไม่ได้เลือกค่าเฉพาะ</string>
+    <string name="add_app">เพิ่มแอป</string>
+    <string name="app_playing">กำลังเล่น</string>
+    <string name="panel_title">แผงเสียงและปุ่มปรับระดับเสียง</string>
+    <string name="panel_hint">แผงเปิดจากปุ่มลอย และจากปุ่มปรับระดับเสียงหากคุณเปิดใช้</string>
+    <string name="preview">แสดงแผง</string>
+    <string name="volume_keys">ปุ่มปรับระดับเสียง</string>
+    <string name="key_panel">เปิดแผงนี้ด้วยปุ่มปรับระดับเสียง</string>
+    <string name="key_panel_hint">สายโทร หน้าจอล็อก และกล้องยังใช้ปุ่มปรับระดับเสียงของ Android</string>
+    <string name="key_shortcuts">ทางลัดปุ่มปรับระดับเสียง</string>
+    <string name="key_shortcuts_hint">กดเพิ่มเสียงค้างเพื่อไปเพลงถัดไป กดลดเสียงค้างเพื่อกลับเพลงก่อนหน้า หรือกดทั้งสองปุ่มเพื่อเล่นหรือหยุดชั่วคราว</string>
+    <string name="sliders">แถบเลื่อน</string>
+    <string name="sliders_hint">เพิ่ม นำออก และจัดลำดับสิ่งที่แผงแสดง คุณกดไอคอนหรือปุ่มในแผงค้างไว้แล้วลากก็ได้</string>
+    <string name="dual">แถบเลื่อนคู่</string>
+    <string name="dual_hint" formatted="false">แสดงระดับเสียงของแอปข้างระดับเสียงสื่อเมื่อต่ำกว่า 100% และแอปไม่มีแถบเลื่อนของตัวเอง</string>
+    <string name="dnd_access">อนุญาตการเข้าถึงโหมดห้ามรบกวน</string>
+    <string name="dnd_hint">จำเป็นเฉพาะเมื่อเลื่อนเสียงเรียกเข้าหรือเสียงแจ้งเตือนจนเงียบ</string>
+    <string name="looks">รูปแบบแผง</string>
+    <string name="look_color">สี</string>
+    <string name="look_light">แสง</string>
+    <string name="look_texture">พื้นผิว</string>
+    <string name="look_size">ขนาด</string>
+    <string name="look_side">ด้าน</string>
+    <string name="move_up">ย้าย %1$s ขึ้น</string>
+    <string name="move_down">ย้าย %1$s ลง</string>
+    <string name="add_slot">เพิ่ม %1$s</string>
+    <string name="no_setting">โทรศัพท์นี้ไม่มีหน้าการตั้งค่านั้น</string>
+    <string name="boost_step">ระดับต่อครั้งของปุ่มเร่งเสียง</string>
+    <string name="volume_step">ระดับต่อครั้งของปุ่มปรับเสียง</string>
+    <string name="step_hint">ค่าที่เปลี่ยนเมื่อกด + หรือ − หนึ่งครั้ง ระดับของเสียงใช้กับปุ่มปรับระดับเสียงด้วยเมื่อปุ่มเปิดแผง</string>
+    <string name="manner">ปิดเสียงสื่อในโหมดเงียบ</string>
+    <string name="manner_hint">ปิดเสียงสื่อที่ลำโพงขณะโทรศัพท์อยู่ในโหมดเงียบหรือสั่น ใช้ได้ขณะเปิดการเร่งเสียงหรือแผงปุ่มปรับระดับเสียง</string>
+    <string name="type_gain">อัตราขยายเป็น dB</string>
+    <string name="eq_bands">จำนวนย่านเสียง</string>
+    <string name="eq_bands_phone">ของโทรศัพท์นี้ (%1$d)</string>
+    <string name="eq_bands_hint">ยิ่งมีย่านมากยิ่งปรับได้ละเอียด วิธีขั้นสูงเล่นได้ทุกย่าน วิธีอื่นจะปรับให้เข้ากับย่านของโทรศัพท์ ย่านต่ำสุดซ้อนกันบางส่วนในโทรศัพท์บางรุ่น</string>
+    <string name="why_dnd">ไม่บังคับ ใช้เฉพาะเมื่อเลื่อนเสียงเรียกเข้าหรือเสียงแจ้งเตือนจนเงียบ</string>
+    <string name="why_usage">ไม่บังคับ ใช้เฉพาะเพื่อดูว่าแอปใดเปิดอยู่เมื่อคุณเลือกแอปที่จะเร่งเสียง</string>
+    <string name="why_dump">ไม่บังคับ และให้สิทธิ์ได้จากคอมพิวเตอร์เท่านั้น ใช้หาเสียงของแต่ละแอปเพื่อเร่งแยกกัน</string>
+    <string-array name="panel_colors">
+        <item>สีธีม</item>
+        <item>แดง</item>
+        <item>ส้ม</item>
+        <item>เหลือง</item>
+        <item>เขียว</item>
+        <item>น้ำเงิน</item>
+        <item>ม่วง</item>
+        <item>ขาว</item>
+    </string-array>
+    <string-array name="panel_lights">
+        <item>ปิด</item>
+        <item>เรืองแสง</item>
+        <item>เรืองแสงเป็นจังหวะ</item>
+    </string-array>
+    <string-array name="panel_textures">
+        <item>เรียบ</item>
+        <item>เส้น</item>
+        <item>ลายสาน</item>
+        <item>จุด</item>
+    </string-array>
+    <string-array name="panel_sizes">
+        <item>เล็ก</item>
+        <item>กลาง</item>
+        <item>ใหญ่</item>
+    </string-array>
+    <string-array name="panel_sides">
+        <item>ใกล้ที่สุด</item>
+        <item>ซ้าย</item>
+        <item>ขวา</item>
+    </string-array>
+    <string name="vibe_title">รูปแบบการสั่น</string>
+    <string name="vibe_hint">วาดบนเส้นเวลา: จากซ้ายไปขวาคือ 2 วินาที ยิ่งสูงยิ่งแรง หรือสร้างด้วยปุ่ม ครั้งละหนึ่งในสิบวินาที</string>
+    <string name="vibe_no_strength">วาดบนเส้นเวลา: จากซ้ายไปขวาคือ 2 วินาที โทรศัพท์นี้สั่นได้ระดับเดียว เบา กลาง และแรงจึงรู้สึกเหมือนกัน</string>
+    <string name="vibe_missing">โทรศัพท์นี้ไม่มีมอเตอร์สั่น จึงวาดรูปแบบได้แต่ไม่รู้สึก</string>
+    <string name="vibe_timeline">เส้นเวลาการสั่น</string>
+    <string name="vibe_none">พัก</string>
+    <string name="vibe_low">เบา</string>
+    <string name="vibe_mid">กลาง</string>
+    <string name="vibe_high">แรง</string>
+    <string name="vibe_try">ลองดู</string>
+    <string name="vibe_clear">ล้าง</string>
+    <string name="vibe_edit">แก้ไข</string>
+    <string name="vibe_full">รูปแบบเต็มแล้ว ยาวได้ 2 วินาที</string>
+    <string name="vibe_empty">วาดอะไรสักอย่างก่อน</string>
+    <string name="vibe_nothing">คุณยังไม่มีรูปแบบที่บันทึกไว้</string>
+    <string name="when_on">เมื่อเปิดการเร่งเสียง</string>
+    <string name="when_off">เมื่อปิดการเร่งเสียง</string>
+    <string name="when_limit">เมื่อการเร่งเสียงถึงขีดจำกัด</string>
+    <string name="vibe_scope">ใช้กับ DownBooster เท่านั้น ไม่เปลี่ยนเสียงเรียกเข้าหรือแอปอื่น</string>
+    <string name="voice_title">ตัวเปลี่ยนเสียงพูด</string>
+    <string name="voice_hint">อัดเสียงของคุณ เลือกเอฟเฟกต์ แล้วเล่น บันทึก หรือแชร์ ใช้ได้กับเสียงที่อัดที่นี่ ไม่ใช่ในสายโทรหรือแอปอื่น: Android ไม่ให้แอปเปลี่ยนไมโครโฟนของแอปอื่น</string>
+    <string name="voice_record">อัดเสียง</string>
+    <string name="voice_stop">หยุดอัดเสียง</string>
+    <string name="voice_effect">เอฟเฟกต์</string>
+    <string name="voice_none">ไม่มี</string>
+    <string name="voice_robot">หุ่นยนต์</string>
+    <string name="voice_deep">เสียงทุ้ม</string>
+    <string name="voice_high">เสียงสูง</string>
+    <string name="voice_echo">เสียงสะท้อน</string>
+    <string name="voice_lofi">โลไฟ</string>
+    <string name="voice_name">%1$s (%2$d:%3$02d)</string>
+    <string name="voice_play">เล่น</string>
+    <string name="voice_share">แชร์</string>
+    <string name="voice_saved">บันทึกเสียงแล้ว</string>
+    <string name="voice_failed">อัดเสียงไม่สำเร็จ แอปอื่นหรือสายโทรอาจกำลังใช้ไมโครโฟน</string>
+    <string name="voice_no_microphone">ตัวเปลี่ยนเสียงพูดต้องใช้ไมโครโฟน</string>
+    <string name="voice_delete_all">ลบเสียงที่อัดทั้งหมด</string>
+    <string name="voice_delete_sure">เลิกทำไม่ได้</string>
+    <string name="voice_privacy">เสียงที่อัดอยู่ในแอปนี้ รายการละไม่เกิน 3 นาที จนกว่าคุณจะลบหรือถอนการติดตั้งแอป ไมโครโฟนเปิดเฉพาะขณะอัดเสียง</string>
+    <string name="why_vibrate">เล่นรูปแบบการสั่นที่คุณสร้าง</string>
+    <string name="customize">ปรับแต่งหน้านี้</string>
+    <string name="customize_hint">ภาพย่อแสดงหน้าตาที่จะได้ สวิตช์เปิดปิดอยู่ด้านบนเสมอ</string>
+    <string name="customize_reset">กลับสู่รูปแบบเดิม</string>
+    <string name="section_knob">ตัวปรับการเร่งเสียง</string>
+    <string name="section_quick">ปุ่มลัดระดับเสียง</string>
+    <string name="section_player">แถบเครื่องเล่นด้านล่าง</string>
+    <string name="section_bass">เบสและเสียงรอบทิศทาง</string>
+    <string name="section_presets">ค่าสำเร็จรูปอีควอไลเซอร์</string>
+    <string name="panel_buttons">ปุ่มบนแผง</string>
+    <string name="together_title">เล่นหลายแอปพร้อมกัน</string>
+    <string name="together_hint">ปกติแอปหนึ่งจะหยุดเมื่ออีกแอปเริ่มเล่น แอปที่เลือกที่นี่จะไม่ขัดจังหวะแอปอื่นอีก ทั้งคู่จึงเล่นต่อได้</string>
+    <string name="together_all">เลือกทุกแอป</string>
+    <string name="together_all_sure">จะเลือกทั้งหมด %1$d แอป บางแอปอาจไม่ยอมเล่น คุณเลิกทำได้</string>
+    <string name="together_apply">นำไปใช้</string>
+    <string name="together_off">ปิดและคืนค่าทั้งหมด</string>
+    <string name="together_needs">แอปทั่วไปเปลี่ยนค่านี้ไม่ได้ ต้องต่อคอมพิวเตอร์ผ่าน USB หนึ่งครั้ง หรือใช้แอปฟรี Shizuku หากต้องการ ปุ่มนำไปใช้จะแสดงคำสั่ง</string>
+    <string name="together_shizuku">Shizuku ทำงานอยู่ ปุ่มนำไปใช้จึงทำงานได้ทันที</string>
+    <string name="together_warning">บางแอปไม่ยอมเล่นแบบนี้หรือเสียปุ่มควบคุมสื่อไป หากเป็นเช่นนั้น ให้นำแอปออกแล้วนำไปใช้อีกครั้ง ปิดตัวเลือกนี้ก่อนถอน DownBooster เพราะการตั้งค่าจะคงอยู่ใน Android</string>
+    <string name="together_active">เล่นพร้อมกัน</string>
+    <string name="together_waiting">ยังไม่ได้นำไปใช้</string>
+    <string name="together_undo_waiting">จะคืนค่าเดิม</string>
+    <string name="together_done">เสร็จแล้ว</string>
+    <string name="together_failed">ใช้ไม่ได้กับทุกแอป ตรวจสอบรายการแล้วลองอีกครั้ง</string>
+    <string name="together_computer">ต่อโทรศัพท์กับคอมพิวเตอร์โดยเปิดการแก้ไขข้อบกพร่อง USB แล้วเรียกใช้คำสั่งนี้ที่นั่น จากนั้นกลับมาแตะเสร็จแล้ว เพื่อให้เลิกทำได้ในภายหลัง</string>
+    <string name="together_did_it">เสร็จแล้ว</string>
+    <string name="use_shizuku">ใช้ Shizuku</string>
+    <string name="why_shizuku">ไม่บังคับ เฉพาะเมื่อคุณใช้แอป Shizuku: ให้ DownBooster ขอให้แอปนั้นเปลี่ยนค่าที่คุณเลือก</string>
+    <string name="effect_blocked">%1$sอาจไม่ทำงาน: Android ยังคงเก็บเอฟเฟกต์จากก่อนที่แอปนี้จะถูกหยุดไว้ รีสตาร์ทโทรศัพท์ หรือเร่งเสียงทีละแอปแทน</string>
+    <string name="panel_buttons_hint">เพิ่ม นำออก หรือย้ายได้ หากไม่มีปุ่มปิด ให้แตะที่ใดก็ได้นอกแผงเพื่อปิด</string>
+    <string name="loud_ask">ถามก่อนเพิ่มเกิน +12 dB</string>
+    <string name="group_boost">เร่งเสียง</string>
+    <string name="group_boost_about">ค่าสูงสุด เบส วิธี</string>
+    <string name="group_volume">ระดับเสียง</string>
+    <string name="group_volume_about">โหมดเงียบ ค่าที่เปลี่ยนต่อครั้ง</string>
+    <string name="group_tools">แอปและเครื่องมือ</string>
+    <string name="group_tools_about">หลายแอปพร้อมกัน ระดับเสียงแยกตามแอป ตัวเปลี่ยนเสียงพูด</string>
+    <string name="group_panel">ตัวควบคุมแบบลอย</string>
+    <string name="group_panel_about">ปุ่มลอย แผงเสียง ปุ่มปรับระดับเสียง</string>
+    <string name="group_look">รูปลักษณ์</string>
+    <string name="group_look_about">ภาษา ธีม การจัดหน้า การสั่น</string>
+    <string name="group_help">ความช่วยเหลือและเกี่ยวกับ</string>
+    <string name="group_help_about">รายงานปัญหา เคล็ดลับ คำถาม สัญญาอนุญาต</string>
+    <string name="group_eq_more">ตัวเลือกอีควอไลเซอร์เพิ่มเติม</string>
+    <string name="group_eq_more_about">จำนวนย่าน ค่าที่บันทึกไว้ นำเข้า คัดลอก</string>
+    <string name="group_sliders_about">เลือกและจัดลำดับ</string>
+    <string name="group_looks_about">สี แสง พื้นผิว ขนาด ด้าน</string>
+    <string name="group_keys_about">เปิดแผง ข้ามเพลง</string>
+    <string name="expanded">ขยายอยู่</string>
+    <string name="collapsed">ย่ออยู่</string>
+    <string name="add_app_plus">+ เพิ่มแอป</string>
+    <string name="access_ways">วิธีเข้าถึงแอปเพิ่มเติม</string>
+    <string name="customize_boost">จัดแท็บและหน้าเร่งเสียง</string>
+    <string name="key_app">ปุ่มปรับระดับเสียงควบคุมแอปที่เปิดอยู่</string>
+    <string name="key_app_hint" formatted="false">ขณะที่แอปที่คุณควบคุมเปิดและเล่นอยู่ ปุ่มจะเปลี่ยนระดับเสียงของแอปนั้นและไม่ยุ่งกับระดับเสียงสื่อ เมื่อถึง 100% จะเพิ่มระดับเสียงสื่อ ต้องเปิดการเร่งเสียงและ \"เลือกแอปที่จะเร่งเสียง\" และทำงานได้ดีที่สุดเมื่อให้การเข้าถึงข้อมูลการใช้งาน</string>
+    <string name="tabs">แท็บ</string>
+    <string name="tabs_about">ลำดับของเร่งเสียง อีควอไลเซอร์ และทดสอบ</string>
+    <string name="tabs_hint">แท็บแรกจะเปิดเมื่อเริ่มแอป เร่งเสียงและการตั้งค่าจะอยู่เสมอ</string>
+    <string name="parts">หน้าเร่งเสียง</string>
+    <string name="parts_about">หน้าปัดหรือแถบ แถบเครื่องเล่น สเปกตรัม และลำดับ</string>
+    <string name="group_timer">ตั้งเวลาปิดและจำการเร่งเสียง</string>
+    <string name="group_timer_about">ตั้งเวลา: %1$s · จำค่า: %2$s</string>
+    <string name="yes_on">เปิด</string>
+    <string name="no_sub_bass">ซับเบสปิดอยู่: โทรศัพท์นี้ไม่มีเอฟเฟกต์ที่ต้องใช้</string>
+    <string name="volume">ระดับเสียง</string>
+    <string name="theme_amoled">ดำ AMOLED</string>
+    <string name="theme_phone">สีจากวอลเปเปอร์</string>
+    <string name="theme_midnight">เที่ยงคืน</string>
+    <string name="theme_forest">ป่า</string>
+    <string name="theme_plum">พลัม</string>
+    <string name="theme_sunset">อาทิตย์ตก</string>
+    <string name="theme_cream">ครีม</string>
+    <string name="theme_own">ธีมของฉัน</string>
+    <string name="theme_own_about">พื้นหลังและสีหลัก</string>
+    <string name="background">พื้นหลัง</string>
+    <string name="back_amoled">ดำ AMOLED</string>
+    <string name="back_black">ดำพร้อมการ์ดสีเทา</string>
+    <string name="back_dark">เทาเข้ม</string>
+    <string name="back_midnight">น้ำเงินเที่ยงคืน</string>
+    <string name="back_forest">เขียวป่า</string>
+    <string name="back_plum">พลัม</string>
+    <string name="back_coffee">กาแฟ</string>
+    <string name="back_light">สว่าง</string>
+    <string name="back_cream">ครีม</string>
+    <string name="back_phone_dark">สีจากวอลเปเปอร์ แบบมืด</string>
+    <string name="back_phone_light">สีจากวอลเปเปอร์ แบบสว่าง</string>
+    <string name="accent">สีหลัก</string>
+    <string name="accent_shade">เฉดสี</string>
+    <string name="accent_hint">หากสีอ่านยากบนพื้นหลัง ระบบจะใช้เฉดที่ใกล้ที่สุดซึ่งอ่านได้</string>
+    <string-array name="eq_dial_styles">
+        <item>หน้าปัด</item>
+        <item>แถบ</item>
+    </string-array>
+    <string name="save_preset">บันทึกเป็นค่าสำเร็จรูป</string>
+    <string name="preset_custom">กำหนดเอง</string>
+    <string name="eq_part_bands">แถบเลื่อนย่านเสียง</string>
+    <string name="eq_part_fine">ปรับละเอียดทีละย่าน</string>
+    <string name="eq_size">ความสูงของแถบเลื่อนย่านเสียง</string>
+    <string name="customize_eq">จัดหน้าอีควอไลเซอร์</string>
+    <string name="customize_eq_hint">ภาพย่อแสดงหน้าตาที่จะได้ ค่าสำเร็จรูปและสวิตช์อยู่ด้านบนเสมอ</string>
+    <string name="customize_eq_parts">ส่วนต่างๆ ของหน้า</string>
+    <string name="customize_eq_parts_about">ย้าย ซ่อน หรือนำกลับมา</string>
+    <string name="part_card">การ์ด</string>
+    <string name="part_bar">ปุ่มและแถบว่าง</string>
+    <string name="part_line">ขอบการ์ด</string>
+    <string name="part_text">ข้อความ</string>
+    <string name="part_dim">ข้อความขนาดเล็ก</string>
+    <string name="part_on_accent">ข้อความบนสีหลัก</string>
+    <string name="part_panel_back">พื้นหลังแผง</string>
+    <string name="part_panel_bar">ปุ่มและแถบว่างของแผง</string>
+    <string name="part_panel_accent">แถบและแสงของแผง</string>
+    <string name="part_panel_text">ข้อความของแผง</string>
+    <string name="part_float_back">พื้นหลังปุ่มลอย</string>
+    <string name="part_float_edge">ขอบปุ่มลอย</string>
+    <string name="part_float_text">ข้อความปุ่มลอย</string>
+    <string name="part_widget_back">พื้นหลังวิดเจ็ต</string>
+    <string name="part_widget_text">ข้อความวิดเจ็ต</string>
+    <string name="part_widget_level">ระดับการเร่งเสียงบนวิดเจ็ต</string>
+    <string name="exact_colors">สีแผงและปุ่ม (hex)</string>
+    <string name="exact_panel_about">ใช้สีใดก็ได้กับแผงและปุ่มลอย</string>
+    <string name="exact_page">การเปลี่ยนสีใดสีหนึ่งจะทำให้เป็นส่วนหนึ่งของธีมของฉัน สีที่ตั้งเป็นอัตโนมัติจะปรับตามสีอื่น</string>
+    <string name="exact_pieces">สีหน้าปัดและแถบ (hex)</string>
+    <string name="exact_windows">สีปุ่มลอยและวิดเจ็ต (hex)</string>
+    <string name="exact_reset">คืนทุกสีเป็นอัตโนมัติ</string>
+    <string name="color_auto">อัตโนมัติ</string>
+    <string name="color_hint">#RRGGBB</string>
+    <string name="color_hue">สีสัน</string>
+    <string name="color_strength">ความเข้ม</string>
+    <string name="color_light">ความสว่าง</string>
+    <string name="color_format">พิมพ์หกตัวอักษรจาก 0 ถึง 9 และ A ถึง F เช่น FF3B3B</string>
+    <string name="color_unseen">ใช้ไม่ได้: บางอย่างจะมองไม่เห็น</string>
+    <string name="color_hard">บางอย่างอาจอ่านยากเมื่อใช้สีนี้</string>
+    <string name="color_fine">อ่านง่าย</string>
+    <string name="floating_removed">ปิดปุ่มลอยแล้ว คุณเปิดใหม่ได้ในการตั้งค่า</string>
+    <string-array name="boost_shapes">
+        <item>หน้าปัดกลม</item>
+        <item>แถบใหญ่</item>
+    </string-array>
+    <string name="tap_to_play">แตะเพื่อเล่นเพลง</string>
+    <string name="playing">กำลังเล่น</string>
+    <string name="theme_ready">ธีมสำเร็จรูป</string>
+    <string name="exact_page_title">สีของหน้า (hex)</string>
+    <string name="exact_page_about">พื้นหลัง การ์ด ปุ่ม และข้อความ</string>
+    <string name="exact_pieces_about">เร่งเสียง เบส อีควอไลเซอร์ และสเปกตรัม</string>
+    <string name="exact_windows_about">แผงเสียง ปุ่มลอย และวิดเจ็ต</string>
+    <string name="floating_hide">ซ่อนไว้ก่อน</string>
+    <string name="floating_off">ปิด</string>
+    <string name="floating_hidden">ซ่อนปุ่มลอยแล้ว ปุ่มจะกลับมาเมื่อคุณเปิด DownBooster</string>
+    <string name="other_eq">มีอีควอไลเซอร์อื่นเปิดอยู่สำหรับ %1$s ด้วย โดยจะเพิ่มเข้ากับสิ่งที่คุณเลือกที่นี่ การตั้งค่าของคุณจึงอาจฟังผิดเพี้ยนหรือเหมือนไม่มีผล ปิดในการตั้งค่าของ %1$s ซึ่งมักอยู่ในอีควอไลเซอร์ แล้วเล่นอีกครั้ง</string>
+    <string name="open_app">เปิด %1$s</string>
+    <string name="keep_both">เก็บไว้ทั้งคู่</string>
+    <string name="manage_vibes">รูปแบบที่ฉันบันทึกไว้</string>
+    <string name="phone_language">ใช้ภาษาของโทรศัพท์</string>
+</resources>

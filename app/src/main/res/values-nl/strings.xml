@@ -1,0 +1,520 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="boost">Versterking</string>
+    <string name="equalizer">Equalizer</string>
+    <string name="settings">Instellingen</string>
+    <string name="back">Terug</string>
+    <string name="speaker">luidspreker</string>
+    <string name="wired">bedrade koptelefoon</string>
+    <string name="bluetooth">Bluetooth</string>
+    <string name="on_for">Aan voor %1$s</string>
+    <string name="off_for">Uit voor %1$s</string>
+    <string name="off">Uit</string>
+    <string name="hear_original">Origineel horen</string>
+    <string name="hear_boosted">Versterkt horen</string>
+    <string name="db">%1$+.1f dB</string>
+    <string name="percent">%1$d%%</string>
+    <string name="hz">%1$s Hz</string>
+    <string name="khz">%1$s kHz</string>
+    <string name="media_volume">Mediavolume</string>
+    <string name="previous">Vorig nummer</string>
+    <string name="play">Afspelen of pauzeren</string>
+    <string name="next">Volgend nummer</string>
+    <string name="less">Minder %1$s</string>
+    <string name="more">Meer %1$s</string>
+    <string name="band_previous">Lagere band</string>
+    <string name="band_next">Hogere band</string>
+    <string name="band_down">Band zachter</string>
+    <string name="band_up">Band harder</string>
+    <string name="presets">Presets</string>
+    <string name="save">Opslaan</string>
+    <string name="name">Naam</string>
+    <string name="save_hint">Opslaan onder een bestaande naam vervangt de oude.</string>
+    <string name="copy">Curve kopiëren</string>
+    <string name="paste">Curve plakken</string>
+    <string name="copied">Curve gekopieerd</string>
+    <string name="paste_failed">Er staat geen GraphicEQ-curve op het klembord.</string>
+    <string name="paste_hint">Sleep over de balken om een curve te tekenen, of plak een GraphicEQ-curve, zoals de koptelefooncorrecties van het AutoEq-project.</string>
+    <string name="bass">Basversterking</string>
+    <string name="surround">Virtualizer</string>
+    <string name="max_boost">Maximale versterking</string>
+    <string name="timer">Slaaptimer</string>
+    <string name="minutes">%1$d min</string>
+    <string name="outputs_hint">De luidspreker, bedrade koptelefoon en Bluetooth onthouden elk hun eigen geluidsinstellingen.</string>
+    <string name="setting">%1$s: %2$s</string>
+    <string name="boost_off">Versterking uit</string>
+    <string name="boost_level">Versterking %1$+.1f dB</string>
+    <string name="output_timer">%1$s, uit over %2$d min</string>
+    <string name="quieter">Zachter</string>
+    <string name="louder">Harder</string>
+    <string name="turn_off">Uitzetten</string>
+    <string name="channel">Versterkingsknoppen</string>
+    <string name="widget_description">Verander de versterking vanaf je startscherm</string>
+    <string-array name="eq_presets">
+        <item>Vlak</item>
+        <item>Bas</item>
+        <item>Diep</item>
+        <item>Hoge tonen</item>
+        <item>Zang</item>
+        <item>Rock</item>
+        <item>Pop</item>
+        <item>Hiphop</item>
+        <item>R&amp;B</item>
+        <item>Jazz</item>
+        <item>Blues</item>
+        <item>Klassiek</item>
+        <item>Piano</item>
+        <item>Akoestisch</item>
+        <item>Folk</item>
+        <item>Country</item>
+        <item>Latin</item>
+        <item>Dance</item>
+        <item>Elektronisch</item>
+        <item>Heavy metal</item>
+        <item>Lounge</item>
+        <item>Kleine kamer</item>
+        <item>Grote kamer</item>
+        <item>Zaal</item>
+    </string-array>
+    <string name="headphone_hint">De virtualizer hoor je het best met een koptelefoon. Telefoonluidsprekers zijn te klein voor de allerlaagste bas.</string>
+    <string name="eq_missing">Deze telefoon heeft geen equalizer die DownBooster kan gebruiken.</string>
+    <string name="effect_failed">%1$s werkt niet: deze telefoon weigerde het.</string>
+    <string name="effect_taken">%1$s werkt niet: een andere audio-app heeft de controle overgenomen. Sluit die app en zet DownBooster uit en weer aan.</string>
+    <string name="engine">Versterkingsmethode</string>
+    <string name="automatic">Automatisch</string>
+    <string name="loudness_enhancer">Standaard (LoudnessEnhancer)</string>
+    <string name="dynamics_processing">Geavanceerd (DynamicsProcessing)</string>
+    <string name="engine_hint">Maakt de versterking of equalizer geen verschil, kies dan Geavanceerd. Android kan de andere methode dempen terwijl een muziekapp zijn eigen equalizer gebruikt. Als je dit wijzigt, gaat de versterking terug naar 0 dB.</string>
+    <string name="engine_now">In gebruik: %1$s.</string>
+    <string name="audible_title">Hoor je de versterking?</string>
+    <string name="audible_message">Soms negeert Android de versterking zonder dat aan deze app te melden. Klinkt het niet harder, dan kan DownBooster een andere methode gebruiken.</string>
+    <string name="audible_yes">Ja</string>
+    <string name="audible_no">Nee, andere methode</string>
+    <string name="check">Test</string>
+    <string name="check_hint">Meet hoe hard je luidspreker echt klinkt, met en zonder versterking. Je muziek wordt gepauzeerd en er klinkt ongeveer 15 seconden een gelijkmatige bromtoon op het huidige mediavolume. Houd de telefoon stil in een rustige kamer en bedek de luidspreker en microfoon niet.</string>
+    <string name="check_start">Geluidstest starten</string>
+    <string name="check_stop">Stoppen</string>
+    <string name="check_now">Live niveau</string>
+    <string name="check_original">Origineel</string>
+    <string name="check_boosted">Versterkt</string>
+    <string name="check_idle">Zet de versterking aan en start dan de test.</string>
+    <string name="check_comparing">Vergelijken. De bromtoon wisselt ongeveer 15 seconden tussen origineel en versterkt.</string>
+    <string name="check_result">Gemeten: %1$s, ingesteld: %2$s.</string>
+    <string name="check_works">De versterking werkt.</string>
+    <string name="check_partly">Harder, maar minder dan ingesteld. De luidspreker zit misschien aan zijn grens of de kamer is lawaaiig. Probeer een lager mediavolume.</string>
+    <string name="check_switch">De versterking bereikt de luidspreker niet. Zet in Instellingen de versterkingsmethode op Geavanceerd en controleer opnieuw.</string>
+    <string name="check_nothing">Geen duidelijk verschil. De luidspreker zit misschien aan zijn grens. Verlaag het mediavolume en controleer opnieuw.</string>
+    <string name="check_silent">De microfoon hoort niets. Controleer of microfoontoegang aan staat in de snelle instellingen van je telefoon.</string>
+    <string name="check_failed">De microfoon of luidspreker is niet beschikbaar. Misschien gebruikt een andere app of een gesprek die.</string>
+    <string name="check_no_permission">De geluidstest heeft de microfoon nodig.</string>
+    <string name="check_needs_boost">Zet de versterking eerst op minstens +3 dB.</string>
+    <string name="check_needs_speaker">Dit werkt alleen met de luidspreker van de telefoon.</string>
+    <string name="check_needs_volume">Zet het mediavolume eerst iets hoger.</string>
+    <string name="check_noisy">De kamer is luider dan de telefoon, dus dit kan niet worden gemeten. Verhoog het mediavolume of zoek een stillere plek en controleer opnieuw.</string>
+    <string name="check_privacy">Alleen de geluidssterkte wordt gemeten. Er wordt geen geluid opgenomen of opgeslagen, en deze app heeft geen internettoegang. De niveaus zijn relatief, dit is geen geijkte geluidsmeter.</string>
+    <string name="thanks">Oké, bedankt!</string>
+    <string name="method_switched">Overgeschakeld naar een andere methode</string>
+    <string name="method_switched_message">De versterking staat weer op 0 dB. Zet hem op %1$s en luister opnieuw.</string>
+    <string name="set_boost">%1$s instellen</string>
+    <string name="do_it_myself">Ik doe het zelf</string>
+    <string name="sorry">Sorry, deze telefoon heeft een oplossing nodig</string>
+    <string name="sorry_message">Geen van de methoden werkte. Een melding met je telefoonmodel helpt ons dit op te lossen.</string>
+    <string name="not_now">Niet nu</string>
+    <string name="report">Probleem melden</string>
+    <string name="report_public">Als je GitHub opent, wordt dit rapport gekopieerd, maar er wordt niets verstuurd. Wil je het melden, plak het dan daar. Meldingen op GitHub zijn openbaar en vereisen een GitHub-account. Lees het eerst:</string>
+    <string name="report_copy_only">Er wordt niets verstuurd. Je kunt dit rapport kopiëren en zelf delen:</string>
+    <string name="copy_report">Kopiëren</string>
+    <string name="open_github">GitHub openen</string>
+    <string name="report_copied">Rapport gekopieerd</string>
+    <string name="open_for_more">Open de app om boven +12 dB te gaan.</string>
+    <string name="floating">Zwevende knop</string>
+    <string name="floating_hint">Een kleine knop boven andere apps terwijl de versterking aan staat. Tik erop voor schuifregelaars, sleep om te verplaatsen, of houd vast en veeg omhoog of omlaag om de versterking te veranderen. Laat hem los op het × om hem te verbergen tot je DownBooster weer opent, of op het aan/uit-teken om hem uit te zetten.</string>
+    <string name="floating_permission">Sta toe dat DownBooster boven andere apps verschijnt en kom dan terug.</string>
+    <string name="limit_note">De meeste muziek zit al dicht bij het maximum, dus meer dan +12 dB helpt vooral bij zacht geluid.</string>
+    <string name="loud_title">Boven +12 dB gaan?</string>
+    <string name="loud_warning">Zoveel versterking kan het geluid vervormen en je luidsprekers en gehoor beschadigen. Verhoog langzaam.</string>
+    <string name="loud_accept">Toestaan</string>
+    <string name="loud_decline">Op +12 dB blijven</string>
+    <string name="mute">Dempen</string>
+    <string name="max">Max.</string>
+    <string name="eq_switch">Equalizer en bas</string>
+    <string name="manage">Mijn opgeslagen presets</string>
+    <string name="import_file">Presets importeren</string>
+    <string name="export_file">Presets exporteren</string>
+    <string name="use_preset">Gebruiken</string>
+    <string name="replace_preset">Vervangen door huidige curve</string>
+    <string name="rename">Hernoemen</string>
+    <string name="delete">Verwijderen</string>
+    <string name="no_saved">Je hebt nog geen opgeslagen presets.</string>
+    <string name="name_taken">Een andere preset heeft die naam al.</string>
+    <string name="wrong_bands">Die preset is gemaakt voor een andere equalizer.</string>
+    <string name="file_failed">Dat bestand kon niet worden gebruikt.</string>
+    <string name="exported">Presets geëxporteerd</string>
+    <string name="imported">Geïmporteerde presets: %1$d</string>
+    <string name="sub_bass">Subbas</string>
+    <string name="help_for">Over %1$s</string>
+    <string name="bass_help">Maakt lage tonen sterker, zoals drums en basgitaar. Zet het lager als het geluid kraakt.</string>
+    <string name="sub_bass_help">Versterkt alleen de allerlaagste tonen. Telefoonluidsprekers kunnen die niet weergeven, dus gebruik een goede koptelefoon of een grote luidspreker.</string>
+    <string name="surround_help">Maakt het geluid breder, alsof de muziek om je heen is. Werkt met koptelefoon en luidsprekers, en is met koptelefoon het duidelijkst.</string>
+    <string name="no_surround">Virtualizer is uit: deze telefoon heeft dat effect niet.</string>
+    <string name="no_bass">Bas is uit: deze telefoon heeft dat effect niet.</string>
+    <string name="paused">Versterking gepauzeerd</string>
+    <string name="turn_on">Aanzetten</string>
+    <string name="stop">Stoppen</string>
+    <string name="memory">Mijn versterking onthouden</string>
+    <string name="memory_hint">Uit: elke start is op 0 dB. Aan: begint met je laatste versterking, maar nooit boven +12 dB.</string>
+    <string name="bass_intensity">Sterkte van de bas</string>
+    <string name="vibration">Trilsterkte</string>
+    <string name="theme">Thema</string>
+    <string name="theme_black_red">Zwart en rood</string>
+    <string name="theme_light">Licht</string>
+    <string name="theme_dark">Donker</string>
+    <string name="theme_system">Licht of donker, net als de telefoon</string>
+    <string name="language">Taal</string>
+    <string name="system_language">Zelfde als telefoon</string>
+    <string name="spectrum">Spectrumbalken</string>
+    <string name="spectrum_hint">Balken op de pagina Versterking die de muziek volgen, gemeten vóór de versterking.</string>
+    <string name="spectrum_explanation">Android vraagt om de microfoonrechten voordat een app het afgespeelde geluid mag bekijken. De balken lezen de muziek zelf, niet de microfoon. Er wordt niets opgenomen of opgeslagen, en deze app heeft geen internettoegang.</string>
+    <string name="spectrum_no_permission">De spectrumbalken hebben de microfoonrechten nodig.</string>
+    <string name="spectrum_failed">Deze telefoon staat geen spectrumbalken toe.</string>
+    <string name="go_on">Doorgaan</string>
+    <string name="faq">Vragen en antwoorden</string>
+    <string name="permissions">Rechten</string>
+    <string name="source">Broncode</string>
+    <string name="source_unpublished">De broncode staat nog niet online.</string>
+    <string name="license">Licentie: AGPL-3.0-or-later</string>
+    <string name="why_audio">Past de versterking en equalizer toe en verandert het mediavolume.</string>
+    <string name="why_service">Houdt de versterking aan terwijl je andere apps gebruikt.</string>
+    <string name="why_notifications">Optioneel. Toont de versterkingsknoppen in een melding.</string>
+    <string name="why_overlay">Optioneel. Alleen voor de zwevende knop.</string>
+    <string name="why_microphone">Optioneel. Alleen voor de geluidstest, de spectrumbalken en de stemvervormer. Alleen de stemvervormer slaat geluid op, en alleen als je op Opnemen drukt.</string>
+    <string name="why_unknown">Toegevoegd door Android, niet gebruikt door deze app.</string>
+    <string name="no_internet">DownBooster heeft geen internetrechten en kan dus nergens iets naartoe sturen.</string>
+    <string-array name="vibration_levels">
+        <item>Uit</item>
+        <item>Licht</item>
+        <item>Gemiddeld</item>
+        <item>Sterk</item>
+    </string-array>
+    <string-array name="faq">
+        <item>Waarom klinkt het niet harder?</item>
+        <item>Sommige telefoons negeren het effect dat Android biedt. Zet in Instellingen de versterkingsmethode op Geavanceerd en meet het verschil op de pagina Test.</item>
+        <item>Waarom is er boven +12 dB weinig verschil?</item>
+        <item>De meeste muziek zit al dicht bij het maximum, dus er is geen ruimte meer. Meer versterking helpt vooral bij zachte video\'s en opnamen.</item>
+        <item>Is het veilig?</item>
+        <item>Hard geluid kan je gehoor beschadigen en sterke versterking kan kleine luidsprekers beschadigen. Verhoog langzaam en zet het lager als het kraakt.</item>
+        <item>Wat doen de snelknoppen?</item>
+        <item>Tot 100% stellen ze het mediavolume in zonder versterking. Boven 100% gaat het mediavolume helemaal open en komt er versterking bij, tot jouw maximum.</item>
+        <item>Waarom stopte de equalizer?</item>
+        <item>Misschien heeft een andere audio-app het overgenomen, of gebruikt je muziekapp zijn eigen equalizer. Sluit de andere app of kies Geavanceerd.</item>
+        <item>Versterkt het telefoongesprekken?</item>
+        <item>Nee. Android laat apps het geluid van gesprekken niet veranderen.</item>
+        <item>Waarom begint de versterking op 0 dB?</item>
+        <item>Zodat een harde instelling je nooit verrast. Je kunt Mijn versterking onthouden aanzetten in Instellingen.</item>
+    </string-array>
+    <string name="tips">Tips voor deze telefoon</string>
+    <string name="app_settings">App-instellingen</string>
+    <string name="floating_unavailable">Deze telefoon staat geen zwevende knoppen van apps toe.</string>
+    <string name="tip_samsung">Samsung: klinkt de versterking verkeerd of doet hij niets, open dan Instellingen &gt; Geluid en trillen &gt; Geluidskwaliteit en effecten. Zet Dolby Atmos uit en zet een UHQ-upscaler, als die er is, alleen op bit-upscaling. De app Sound Assistant kan ook storen.</string>
+    <string name="tip_xiaomi">Xiaomi, Redmi en POCO: doet de versterking of equalizer niets, zoek dan in Instellingen naar Dolby Atmos of geluidseffecten en zet ze uit. Stopt de versterking vanzelf, sta dan Automatisch starten toe en zet batterijbesparing voor deze app op geen beperkingen.</string>
+    <string name="tip_oppo">OnePlus, OPPO en realme: doet de versterking of equalizer niets, zoek dan in Instellingen naar Dolby Atmos of OReality en zet het uit. Stopt de versterking vanzelf, sta dan achtergrondactiviteit toe in de batterij-instellingen van deze app.</string>
+    <string name="tip_huawei">Huawei en Honor: doet de versterking of equalizer niets, zoek dan in Instellingen naar geluidseffecten, zoals Histen, en zet ze uit. Stopt de versterking vanzelf, beheer deze app dan handmatig onder App-start en laat hem op de achtergrond werken.</string>
+    <string name="tip_sony">Sony: doet de versterking of equalizer niets, zet dan Dolby Atmos, DSEE en soortgelijke effecten uit in de geluidsinstellingen.</string>
+    <string name="tip_dolby">Doet de versterking of equalizer niets, zoek dan in Instellingen naar Dolby Atmos, geluidseffecten of audioverbetering en zet ze uit.</string>
+    <string name="tip_other_apps">Helemaal geen verschil? Kies Geavanceerd als versterkingsmethode en sluit andere equalizer- of versterkerapps. Kijk daarna op de pagina Test of de versterking je luidspreker bereikt.</string>
+    <string name="tip_battery">Stopt het vanzelf? Veel telefoons sluiten apps om de batterij te sparen. Open hieronder de instellingen van deze app en sta onbeperkt batterijgebruik toe.</string>
+    <string name="tip_bluetooth">Werkt het op de luidspreker maar niet via Bluetooth of een USB-adapter? Sommige telefoons kunnen geen effecten toepassen op geluid met hoge resolutie. Kies een eenvoudigere Bluetooth-codec, zoals SBC, of zet uitvoer met hoge resolutie uit.</string>
+    <string name="panel">Geluidspaneel</string>
+    <string name="floating_button">Zwevende knop</string>
+    <string name="slot_media">Media</string>
+    <string name="slot_apps">Spelende apps</string>
+    <string name="slot_ring">Beltoon</string>
+    <string name="slot_notification">Meldingen</string>
+    <string name="slot_alarm">Wekker</string>
+    <string name="slot_call">Gesprek</string>
+    <string name="apps_short">Apps</string>
+    <string name="open_short">Openen</string>
+    <string name="close">Sluiten</string>
+    <string name="pause_boost">Versterking pauzeren of hervatten</string>
+    <string name="boost_app">Versterking %1$s</string>
+    <string name="volume_of">Volume van %1$s</string>
+    <string name="remove_app">%1$s verwijderen</string>
+    <string name="needs_dnd">Android beschermt dit volume. Je kunt toegang tot Niet storen toestaan bij Instellingen, Paneel en volumeknoppen.</string>
+    <string name="keys_label">DownBooster-volumeknoppen</string>
+    <string name="keys_description">Laat de volumeknoppen de schuifregelaars van DownBooster openen en je muziek bedienen. Verwerkt alleen de volumeknoppen. Kan je scherm niet lezen en stuurt nergens iets naartoe.</string>
+    <string name="keys_explanation">Android laat alleen een toegankelijkheidsservice de volumeknoppen gebruiken. DownBooster gebruikt die voor deze knoppen en niets anders: hij kan je scherm niet lezen, en de app heeft geen internettoegang.\n\nKies op de volgende pagina DownBooster-volumeknoppen en zet het aan. Zegt Android dat dit een beperkte instelling is, open dan de app-info van DownBooster, tik bovenaan op het menu, kies Beperkte instellingen toestaan en probeer het opnieuw.</string>
+    <string name="apps_title">Volume en versterking per app</string>
+    <string name="per_app">Apps kiezen om te versterken</string>
+    <string name="per_app_hint">Uit: alles wat je hoort wordt versterkt. Aan: elke app kan wel of niet versterkt worden, met een eigen volume. Dit werkt terwijl de versterking aan staat.</string>
+    <string name="reach_all">Elke app die geluid afspeelt kan apart worden bediend, behalve enkele games en systeemgeluiden.</string>
+    <string name="reach_front">Muziekspelers die zich aanmelden worden apart bediend. Bij andere apps geldt je keuze voor al het geluid zolang die app open is.</string>
+    <string name="reach_players">Nu kunnen alleen muziekspelers worden bediend die zich bij Android aanmelden. Tik hieronder om andere apps te bereiken.</string>
+    <string name="access">Meer apps bereiken</string>
+    <string name="access_hint">Met toegang tot gebruiksgegevens ziet DownBooster welke app open is, zodat je keuze geldt terwijl je die gebruikt. Het wordt nergens anders voor gebruikt.\n\nOm elke app apart te bedienen, ook op de achtergrond, verbind je de telefoon één keer via USB-foutopsporing met een computer en voer je dit uit:\n\n%1$s</string>
+    <string name="usage_access">Toegang tot gebruiksgegevens</string>
+    <string name="copy_command">Opdracht kopiëren</string>
+    <string name="command_copied">Opdracht gekopieerd</string>
+    <string name="boost_others">Alle andere apps versterken</string>
+    <string name="boost_others_hint">Voor apps zonder eigen keuze.</string>
+    <string name="add_app">App toevoegen</string>
+    <string name="app_playing">Speelt nu</string>
+    <string name="panel_title">Geluidspaneel en volumeknoppen</string>
+    <string name="panel_hint">Het paneel opent met de zwevende knop, en met de volumeknoppen als je dat aanzet.</string>
+    <string name="preview">Paneel tonen</string>
+    <string name="volume_keys">Volumeknoppen</string>
+    <string name="key_panel">Dit paneel openen met de volumeknoppen</string>
+    <string name="key_panel_hint">Bij gesprekken, het vergrendelscherm en de camera blijven de volumeknoppen van Android werken.</string>
+    <string name="key_shortcuts">Snelkoppelingen volumeknoppen</string>
+    <string name="key_shortcuts_hint">Houd harder ingedrukt voor het volgende nummer, zachter voor het vorige, of druk op beide om af te spelen of te pauzeren.</string>
+    <string name="sliders">Schuifregelaars</string>
+    <string name="sliders_hint">Voeg toe, verwijder en orden wat het paneel toont. Je kunt ook een pictogram of knop in het paneel zelf vasthouden en slepen.</string>
+    <string name="dual">Dubbele schuifregelaar</string>
+    <string name="dual_hint" formatted="false">Toont het eigen volume van een app naast het mediavolume als dat onder 100% is en de app geen eigen schuifregelaar heeft.</string>
+    <string name="dnd_access">Toegang tot Niet storen toestaan</string>
+    <string name="dnd_hint">Alleen nodig om het volume van beltoon of meldingen naar stil te schuiven.</string>
+    <string name="looks">Stijl van het paneel</string>
+    <string name="look_color">Kleur</string>
+    <string name="look_light">Licht</string>
+    <string name="look_texture">Structuur</string>
+    <string name="look_size">Grootte</string>
+    <string name="look_side">Kant</string>
+    <string name="move_up">%1$s omhoog</string>
+    <string name="move_down">%1$s omlaag</string>
+    <string name="add_slot">%1$s toevoegen</string>
+    <string name="no_setting">Deze telefoon heeft die instellingenpagina niet.</string>
+    <string name="boost_step">Stap van de versterkingsknoppen</string>
+    <string name="volume_step">Stap van de volumeknoppen</string>
+    <string name="step_hint">Hoeveel één druk op + of − verandert. De volumestap geldt ook voor de volumeknoppen als die het paneel openen.</string>
+    <string name="manner">Media dempen in stille modus</string>
+    <string name="manner_hint">Dempt media op de luidspreker terwijl de telefoon op stil of trillen staat. Werkt terwijl de versterking of het volumeknoppenpaneel aan staat.</string>
+    <string name="type_gain">Versterking in dB</string>
+    <string name="eq_bands">Aantal banden</string>
+    <string name="eq_bands_phone">Die van de telefoon (%1$d)</string>
+    <string name="eq_bands_hint">Meer banden geven fijnere controle. De methode Geavanceerd speelt ze allemaal; andere methoden passen ze aan de banden van de telefoon aan. Op sommige telefoons overlappen de laagste banden deels.</string>
+    <string name="why_dnd">Optioneel. Alleen om het volume van beltoon of meldingen naar stil te schuiven.</string>
+    <string name="why_usage">Optioneel. Alleen om te zien welke app open is als je apps kiest om te versterken.</string>
+    <string name="why_dump">Optioneel, en alleen een computer kan dit verlenen. Vindt het geluid van elke app, om apps apart te versterken.</string>
+    <string-array name="panel_colors">
+        <item>Themakleur</item>
+        <item>Rood</item>
+        <item>Oranje</item>
+        <item>Geel</item>
+        <item>Groen</item>
+        <item>Blauw</item>
+        <item>Paars</item>
+        <item>Wit</item>
+    </string-array>
+    <string-array name="panel_lights">
+        <item>Uit</item>
+        <item>Gloed</item>
+        <item>Ademende gloed</item>
+    </string-array>
+    <string-array name="panel_textures">
+        <item>Effen</item>
+        <item>Lijnen</item>
+        <item>Weefsel</item>
+        <item>Stippen</item>
+    </string-array>
+    <string-array name="panel_sizes">
+        <item>Klein</item>
+        <item>Middel</item>
+        <item>Groot</item>
+    </string-array>
+    <string-array name="panel_sides">
+        <item>Dichtstbij</item>
+        <item>Links</item>
+        <item>Rechts</item>
+    </string-array>
+    <string name="vibe_title">Trilpatronen</string>
+    <string name="vibe_hint">Teken op de tijdlijn: van links naar rechts is 2 seconden, hoger is sterker. Of bouw het met de knoppen, steeds een tiende seconde.</string>
+    <string name="vibe_no_strength">Teken op de tijdlijn: van links naar rechts is 2 seconden. Deze telefoon trilt maar op één sterkte, dus zwak, middel en sterk voelen hetzelfde.</string>
+    <string name="vibe_missing">Deze telefoon heeft geen trilmotor, dus patronen kun je wel tekenen maar niet voelen.</string>
+    <string name="vibe_timeline">Tijdlijn van de trilling</string>
+    <string name="vibe_none">Pauze</string>
+    <string name="vibe_low">Zwak</string>
+    <string name="vibe_mid">Middel</string>
+    <string name="vibe_high">Sterk</string>
+    <string name="vibe_try">Proberen</string>
+    <string name="vibe_clear">Wissen</string>
+    <string name="vibe_edit">Bewerken</string>
+    <string name="vibe_full">Het patroon is vol. Het kan 2 seconden duren.</string>
+    <string name="vibe_empty">Teken eerst iets.</string>
+    <string name="vibe_nothing">Je hebt nog geen opgeslagen patronen.</string>
+    <string name="when_on">Als de versterking aangaat</string>
+    <string name="when_off">Als de versterking uitgaat</string>
+    <string name="when_limit">Als de versterking de grens bereikt</string>
+    <string name="vibe_scope">Deze zijn alleen voor DownBooster. Je beltoon en andere apps veranderen niet.</string>
+    <string name="voice_title">Stemvervormer</string>
+    <string name="voice_hint">Neem je stem op, kies een effect en speel, bewaar of deel hem. Het werkt met opnamen die je hier maakt, niet in gesprekken of andere apps: Android laat een app hun microfoon niet veranderen.</string>
+    <string name="voice_record">Opnemen</string>
+    <string name="voice_stop">Opname stoppen</string>
+    <string name="voice_effect">Effect</string>
+    <string name="voice_none">Geen</string>
+    <string name="voice_robot">Robot</string>
+    <string name="voice_deep">Laag</string>
+    <string name="voice_high">Hoog</string>
+    <string name="voice_echo">Echo</string>
+    <string name="voice_lofi">Lo-fi</string>
+    <string name="voice_name">%1$s (%2$d:%3$02d)</string>
+    <string name="voice_play">Afspelen</string>
+    <string name="voice_share">Delen</string>
+    <string name="voice_saved">Opname opgeslagen</string>
+    <string name="voice_failed">Opnemen mislukt. Misschien gebruikt een andere app of een gesprek de microfoon.</string>
+    <string name="voice_no_microphone">De stemvervormer heeft de microfoon nodig.</string>
+    <string name="voice_delete_all">Alle opnamen verwijderen</string>
+    <string name="voice_delete_sure">Dit kan niet ongedaan worden gemaakt.</string>
+    <string name="voice_privacy">Opnamen blijven in deze app, elk maximaal 3 minuten, tot je ze verwijdert of de app verwijdert. De microfoon staat alleen aan tijdens het opnemen.</string>
+    <string name="why_vibrate">Speelt de trilpatronen die je maakt.</string>
+    <string name="customize">Deze pagina aanpassen</string>
+    <string name="customize_hint">De kleine kopie toont hoe het eruit zal zien. De aan/uit-schakelaar blijft altijd bovenaan.</string>
+    <string name="customize_reset">Terug naar de oorspronkelijke indeling</string>
+    <string name="section_knob">Versterkingsregelaar</string>
+    <string name="section_quick">Snelle volumeknoppen</string>
+    <string name="section_player">Spelerbalk onderaan</string>
+    <string name="section_bass">Bas en virtualizer</string>
+    <string name="section_presets">Equalizerpresets</string>
+    <string name="panel_buttons">Paneelknoppen</string>
+    <string name="together_title">Meerdere apps tegelijk afspelen</string>
+    <string name="together_hint">Normaal pauzeert een app als een andere begint. Apps die je hier kiest onderbreken de andere niet meer, dus beide blijven spelen.</string>
+    <string name="together_all">Alle apps kiezen</string>
+    <string name="together_all_sure">Dit kiest alle %1$d apps. Sommige weigeren misschien te spelen. Je kunt het ongedaan maken.</string>
+    <string name="together_apply">Toepassen</string>
+    <string name="together_off">Uitzetten en alles herstellen</string>
+    <string name="together_needs">Een gewone app mag dit niet veranderen. Er is één keer een computer via USB nodig, of de gratis app Shizuku als je dat liever hebt. Toepassen toont de opdracht.</string>
+    <string name="together_shizuku">Shizuku is actief, dus Toepassen werkt direct.</string>
+    <string name="together_warning">Sommige apps weigeren zo te spelen of verliezen hun mediaknoppen. Verwijder dan de app en pas opnieuw toe. Zet dit uit voordat je DownBooster verwijdert, want de instelling blijft in Android.</string>
+    <string name="together_active">speelt mee</string>
+    <string name="together_waiting">nog niet toegepast</string>
+    <string name="together_undo_waiting">wordt hersteld</string>
+    <string name="together_done">Klaar</string>
+    <string name="together_failed">Dat werkte niet voor elke app. Controleer de lijst en probeer het opnieuw.</string>
+    <string name="together_computer">Verbind de telefoon via USB-foutopsporing met een computer en voer dit daar uit. Kom dan terug en tik op Klaar, zodat het later ongedaan kan worden gemaakt.</string>
+    <string name="together_did_it">Klaar</string>
+    <string name="use_shizuku">Shizuku gebruiken</string>
+    <string name="why_shizuku">Optioneel. Alleen als je de app Shizuku gebruikt: laat DownBooster die vragen om de wijzigingen die jij kiest.</string>
+    <string name="effect_blocked">%1$s werkt misschien niet: Android houdt nog effecten vast van voordat deze app werd gestopt. Start de telefoon opnieuw of versterk losse apps.</string>
+    <string name="panel_buttons_hint">Voeg toe, verwijder of verplaats ze. Zonder Sluiten tik je ergens buiten het paneel om het te sluiten.</string>
+    <string name="loud_ask">Vragen voordat je boven +12 dB gaat</string>
+    <string name="group_boost">Versterking</string>
+    <string name="group_boost_about">Maximum, bas, methode</string>
+    <string name="group_volume">Volume</string>
+    <string name="group_volume_about">Stille modus, grootte van elke stap</string>
+    <string name="group_tools">Apps en hulpmiddelen</string>
+    <string name="group_tools_about">Meerdere apps tegelijk, volume per app, stemvervormer</string>
+    <string name="group_panel">Zwevende bediening</string>
+    <string name="group_panel_about">Zwevende knop, geluidspaneel, volumeknoppen</string>
+    <string name="group_look">Uiterlijk</string>
+    <string name="group_look_about">Taal, thema, pagina-indeling, trillen</string>
+    <string name="group_help">Hulp en info</string>
+    <string name="group_help_about">Probleem melden, tips, vragen, licentie</string>
+    <string name="group_eq_more">Meer equalizeropties</string>
+    <string name="group_eq_more_about">Aantal banden, opgeslagen presets, importeren, kopiëren</string>
+    <string name="group_sliders_about">Kiezen en ordenen</string>
+    <string name="group_looks_about">Kleur, licht, structuur, grootte, kant</string>
+    <string name="group_keys_about">Paneel openen, nummers overslaan</string>
+    <string name="expanded">Uitgeklapt</string>
+    <string name="collapsed">Ingeklapt</string>
+    <string name="add_app_plus">+ App toevoegen</string>
+    <string name="access_ways">Manieren om meer apps te bereiken</string>
+    <string name="customize_boost">Tabbladen en de pagina Versterking indelen</string>
+    <string name="key_app">Volumeknoppen bedienen de open app</string>
+    <string name="key_app_hint" formatted="false">Terwijl een app die je bedient open is en speelt, veranderen de knoppen het volume van die app en blijft het mediavolume gelijk. Bij 100% verhogen ze het mediavolume. Hiervoor moeten de versterking en \"Apps kiezen om te versterken\" aan staan, en het werkt het best met toegang tot gebruiksgegevens.</string>
+    <string name="tabs">Tabbladen</string>
+    <string name="tabs_about">Volgorde van Versterking, Equalizer en Test</string>
+    <string name="tabs_hint">De eerste opent als je de app start. Versterking en Instellingen blijven altijd.</string>
+    <string name="parts">Pagina Versterking</string>
+    <string name="parts_about">Draaiknop of balk, spelerbalk, spectrum en de volgorde</string>
+    <string name="group_timer">Slaaptimer en versterking onthouden</string>
+    <string name="group_timer_about">Timer: %1$s · Onthouden: %2$s</string>
+    <string name="yes_on">Aan</string>
+    <string name="no_sub_bass">Subbas is uit: deze telefoon heeft het benodigde effect niet.</string>
+    <string name="volume">Volume</string>
+    <string name="theme_amoled">AMOLED-zwart</string>
+    <string name="theme_phone">Achtergrondkleuren</string>
+    <string name="theme_midnight">Middernacht</string>
+    <string name="theme_forest">Bos</string>
+    <string name="theme_plum">Pruim</string>
+    <string name="theme_sunset">Zonsondergang</string>
+    <string name="theme_cream">Crème</string>
+    <string name="theme_own">Mijn thema</string>
+    <string name="theme_own_about">Achtergrond en hoofdkleur</string>
+    <string name="background">Achtergrond</string>
+    <string name="back_amoled">AMOLED-zwart</string>
+    <string name="back_black">Zwart met grijze kaarten</string>
+    <string name="back_dark">Donkergrijs</string>
+    <string name="back_midnight">Middernachtblauw</string>
+    <string name="back_forest">Bosgroen</string>
+    <string name="back_plum">Pruim</string>
+    <string name="back_coffee">Koffie</string>
+    <string name="back_light">Licht</string>
+    <string name="back_cream">Crème</string>
+    <string name="back_phone_dark">Achtergrondkleuren, donker</string>
+    <string name="back_phone_light">Achtergrondkleuren, licht</string>
+    <string name="accent">Hoofdkleur</string>
+    <string name="accent_shade">Tint</string>
+    <string name="accent_hint">Als een kleur slecht leesbaar is op de achtergrond, wordt de dichtstbijzijnde leesbare tint gebruikt.</string>
+    <string-array name="eq_dial_styles">
+        <item>Draaiknoppen</item>
+        <item>Balken</item>
+    </string-array>
+    <string name="save_preset">Opslaan als preset</string>
+    <string name="preset_custom">Aangepast</string>
+    <string name="eq_part_bands">Schuifregelaars per band</string>
+    <string name="eq_part_fine">Eén band nauwkeurig instellen</string>
+    <string name="eq_size">Hoogte van de bandregelaars</string>
+    <string name="customize_eq">De pagina Equalizer indelen</string>
+    <string name="customize_eq_hint">De kleine kopie toont hoe het eruit zal zien. De presets en de schakelaar blijven altijd bovenaan.</string>
+    <string name="customize_eq_parts">Onderdelen van de pagina</string>
+    <string name="customize_eq_parts_about">Verplaats ze, verberg ze of haal ze terug</string>
+    <string name="part_card">Kaarten</string>
+    <string name="part_bar">Knoppen en lege balken</string>
+    <string name="part_line">Randen van kaarten</string>
+    <string name="part_text">Tekst</string>
+    <string name="part_dim">Kleine tekst</string>
+    <string name="part_on_accent">Tekst op de hoofdkleur</string>
+    <string name="part_panel_back">Achtergrond van het paneel</string>
+    <string name="part_panel_bar">Knoppen en lege balken van het paneel</string>
+    <string name="part_panel_accent">Balken en licht van het paneel</string>
+    <string name="part_panel_text">Tekst van het paneel</string>
+    <string name="part_float_back">Achtergrond van de zwevende knop</string>
+    <string name="part_float_edge">Rand van de zwevende knop</string>
+    <string name="part_float_text">Tekst van de zwevende knop</string>
+    <string name="part_widget_back">Achtergrond van de widget</string>
+    <string name="part_widget_text">Tekst van de widget</string>
+    <string name="part_widget_level">Versterkingsniveau van de widget</string>
+    <string name="exact_colors">Kleuren van paneel en knop (hex)</string>
+    <string name="exact_panel_about">Elke kleur voor het paneel en de zwevende knop</string>
+    <string name="exact_page">Als je er een verandert, hoort die bij Mijn thema. Kleuren op Automatisch passen zich aan de andere aan.</string>
+    <string name="exact_pieces">Kleuren van draaiknoppen en balken (hex)</string>
+    <string name="exact_windows">Zwevende en widgetkleuren (hex)</string>
+    <string name="exact_reset">Alle kleuren weer automatisch</string>
+    <string name="color_auto">Automatisch</string>
+    <string name="color_hint">#RRGGBB</string>
+    <string name="color_hue">Kleurtoon</string>
+    <string name="color_strength">Verzadiging</string>
+    <string name="color_light">Helderheid</string>
+    <string name="color_format">Typ zes tekens van 0 tot 9 en A tot F, zoals FF3B3B.</string>
+    <string name="color_unseen">Dit kan niet: iets zou onzichtbaar worden.</string>
+    <string name="color_hard">Met deze kleur kan iets slecht leesbaar zijn.</string>
+    <string name="color_fine">Goed leesbaar.</string>
+    <string name="floating_removed">Zwevende knop uitgezet. Je kunt hem weer aanzetten in Instellingen.</string>
+    <string-array name="boost_shapes">
+        <item>Ronde draaiknop</item>
+        <item>Grote balk</item>
+    </string-array>
+    <string name="tap_to_play">Tik om muziek af te spelen</string>
+    <string name="playing">Speelt nu</string>
+    <string name="theme_ready">Kant-en-klaar thema</string>
+    <string name="exact_page_title">Paginakleuren (hex)</string>
+    <string name="exact_page_about">Achtergrond, kaarten, knoppen en tekst</string>
+    <string name="exact_pieces_about">Versterking, bas, equalizer en spectrum</string>
+    <string name="exact_windows_about">Geluidspaneel, zwevende knop en widget</string>
+    <string name="floating_hide">Voorlopig verbergen</string>
+    <string name="floating_off">Uitzetten</string>
+    <string name="floating_hidden">Zwevende knop verborgen. Hij komt terug als je DownBooster opent.</string>
+    <string name="other_eq">Er staat ook een andere equalizer aan voor %1$s. Die komt bovenop wat je hier kiest, dus je instellingen kunnen verkeerd klinken of niets lijken te doen. Zet hem uit in de instellingen van %1$s, meestal onder Equalizer, en speel opnieuw af.</string>
+    <string name="open_app">%1$s openen</string>
+    <string name="keep_both">Beide houden</string>
+    <string name="manage_vibes">Mijn opgeslagen patronen</string>
+    <string name="phone_language">Taal van de telefoon gebruiken</string>
+</resources>

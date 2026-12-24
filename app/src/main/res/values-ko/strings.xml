@@ -1,0 +1,520 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="boost">증폭</string>
+    <string name="equalizer">이퀄라이저</string>
+    <string name="settings">설정</string>
+    <string name="back">뒤로</string>
+    <string name="speaker">스피커</string>
+    <string name="wired">유선 헤드폰</string>
+    <string name="bluetooth">블루투스</string>
+    <string name="on_for">%1$s에서 켜짐</string>
+    <string name="off_for">%1$s에서 꺼짐</string>
+    <string name="off">꺼짐</string>
+    <string name="hear_original">원본 듣기</string>
+    <string name="hear_boosted">증폭된 소리 듣기</string>
+    <string name="db">%1$+.1f dB</string>
+    <string name="percent">%1$d%%</string>
+    <string name="hz">%1$s Hz</string>
+    <string name="khz">%1$s kHz</string>
+    <string name="media_volume">미디어 음량</string>
+    <string name="previous">이전 곡</string>
+    <string name="play">재생 또는 일시중지</string>
+    <string name="next">다음 곡</string>
+    <string name="less">%1$s 줄이기</string>
+    <string name="more">%1$s 늘리기</string>
+    <string name="band_previous">낮은 대역</string>
+    <string name="band_next">높은 대역</string>
+    <string name="band_down">대역 낮추기</string>
+    <string name="band_up">대역 높이기</string>
+    <string name="presets">프리셋</string>
+    <string name="save">저장</string>
+    <string name="name">이름</string>
+    <string name="save_hint">기존 이름으로 저장하면 이전 항목을 대체합니다.</string>
+    <string name="copy">곡선 복사</string>
+    <string name="paste">곡선 붙여넣기</string>
+    <string name="copied">곡선을 복사했습니다</string>
+    <string name="paste_failed">클립보드에 GraphicEQ 곡선이 없습니다.</string>
+    <string name="paste_hint">막대 위로 드래그해 곡선을 그리거나, AutoEq 프로젝트의 헤드폰 보정 같은 GraphicEQ 곡선을 붙여넣으세요.</string>
+    <string name="bass">저음 강화</string>
+    <string name="surround">가상 서라운드</string>
+    <string name="max_boost">최대 증폭</string>
+    <string name="timer">취침 타이머</string>
+    <string name="minutes">%1$d분</string>
+    <string name="outputs_hint">스피커, 유선 헤드폰, 블루투스는 각각 소리 설정을 따로 기억합니다.</string>
+    <string name="setting">%1$s: %2$s</string>
+    <string name="boost_off">증폭 꺼짐</string>
+    <string name="boost_level">증폭 %1$+.1f dB</string>
+    <string name="output_timer">%1$s, %2$d분 후 꺼짐</string>
+    <string name="quieter">작게</string>
+    <string name="louder">크게</string>
+    <string name="turn_off">끄기</string>
+    <string name="channel">증폭 조절</string>
+    <string name="widget_description">홈 화면에서 증폭을 변경하세요</string>
+    <string-array name="eq_presets">
+        <item>플랫</item>
+        <item>저음</item>
+        <item>깊은 저음</item>
+        <item>고음</item>
+        <item>보컬</item>
+        <item>록</item>
+        <item>팝</item>
+        <item>힙합</item>
+        <item>R&amp;B</item>
+        <item>재즈</item>
+        <item>블루스</item>
+        <item>클래식</item>
+        <item>피아노</item>
+        <item>어쿠스틱</item>
+        <item>포크</item>
+        <item>컨트리</item>
+        <item>라틴</item>
+        <item>댄스</item>
+        <item>일렉트로닉</item>
+        <item>헤비메탈</item>
+        <item>라운지</item>
+        <item>작은 방</item>
+        <item>큰 방</item>
+        <item>홀</item>
+    </string-array>
+    <string name="headphone_hint">가상 서라운드는 헤드폰에서 가장 뚜렷합니다. 휴대전화 스피커는 너무 작아 초저음을 재생할 수 없습니다.</string>
+    <string name="eq_missing">이 휴대전화에는 DownBooster가 사용할 수 있는 이퀄라이저가 없습니다.</string>
+    <string name="effect_failed">%1$s 작동 안 함: 이 휴대전화에서 거부했습니다.</string>
+    <string name="effect_taken">%1$s 작동 안 함: 다른 오디오 앱이 제어하고 있습니다. 그 앱을 닫은 다음 DownBooster를 껐다가 켜세요.</string>
+    <string name="engine">증폭 방식</string>
+    <string name="automatic">자동</string>
+    <string name="loudness_enhancer">표준 (LoudnessEnhancer)</string>
+    <string name="dynamics_processing">고급 (DynamicsProcessing)</string>
+    <string name="engine_hint">증폭이나 이퀄라이저가 효과가 없으면 고급을 선택하세요. 음악 앱이 자체 이퀄라이저를 쓰는 동안 Android가 다른 방식을 무력화할 수 있습니다. 변경하면 증폭이 0 dB로 돌아갑니다.</string>
+    <string name="engine_now">사용 중: %1$s</string>
+    <string name="audible_title">증폭이 들리나요?</string>
+    <string name="audible_message">Android가 이 앱에 알리지 않고 증폭을 무시할 때가 있습니다. 소리가 더 크지 않으면 DownBooster가 다른 방식을 사용할 수 있습니다.</string>
+    <string name="audible_yes">예</string>
+    <string name="audible_no">아니요, 방식 변경</string>
+    <string name="check">테스트</string>
+    <string name="check_hint">증폭을 켰을 때와 껐을 때 스피커의 실제 크기를 측정합니다. 음악을 일시중지하고 현재 미디어 음량으로 약 15초간 일정한 소리를 재생합니다. 조용한 방에서 휴대전화를 움직이지 말고 스피커와 마이크를 가리지 마세요.</string>
+    <string name="check_start">소리 테스트 시작</string>
+    <string name="check_stop">중지</string>
+    <string name="check_now">실시간 레벨</string>
+    <string name="check_original">원본</string>
+    <string name="check_boosted">증폭됨</string>
+    <string name="check_idle">증폭을 켠 다음 테스트를 시작하세요.</string>
+    <string name="check_comparing">비교 중입니다. 약 15초 동안 원본과 증폭된 소리가 번갈아 나옵니다.</string>
+    <string name="check_result">측정값 %1$s, 설정값 %2$s.</string>
+    <string name="check_works">증폭이 작동하고 있습니다.</string>
+    <string name="check_partly">더 크지만 설정값보다 작습니다. 스피커가 한계이거나 방이 시끄러울 수 있습니다. 미디어 음량을 낮춰 보세요.</string>
+    <string name="check_switch">증폭이 스피커에 전달되지 않습니다. 설정에서 증폭 방식을 고급으로 바꾼 다음 다시 확인하세요.</string>
+    <string name="check_nothing">뚜렷한 차이가 없습니다. 스피커가 한계일 수 있습니다. 미디어 음량을 낮추고 다시 확인하세요.</string>
+    <string name="check_silent">마이크에 아무 소리도 들리지 않습니다. 휴대전화의 빠른 설정에서 마이크 액세스가 켜져 있는지 확인하세요.</string>
+    <string name="check_failed">마이크나 스피커를 사용할 수 없습니다. 다른 앱이나 통화에서 사용 중일 수 있습니다.</string>
+    <string name="check_no_permission">소리 테스트에는 마이크가 필요합니다.</string>
+    <string name="check_needs_boost">먼저 증폭을 +3 dB 이상으로 올리세요.</string>
+    <string name="check_needs_speaker">휴대전화 스피커에서만 작동합니다.</string>
+    <string name="check_needs_volume">먼저 미디어 음량을 조금 올리세요.</string>
+    <string name="check_noisy">방이 휴대전화보다 시끄러워 측정할 수 없습니다. 미디어 음량을 올리거나 더 조용한 곳에서 다시 확인하세요.</string>
+    <string name="check_privacy">소리의 크기만 측정합니다. 소리를 녹음하거나 저장하지 않으며, 이 앱은 인터넷에 접근할 수 없습니다. 레벨은 상대값이며 보정된 소음계가 아닙니다.</string>
+    <string name="thanks">네, 고마워요!</string>
+    <string name="method_switched">다른 방식으로 전환했습니다</string>
+    <string name="method_switched_message">증폭이 0 dB로 돌아갔습니다. 이제 %1$s까지 올리고 다시 들어 보세요.</string>
+    <string name="set_boost">%1$s로 설정</string>
+    <string name="do_it_myself">직접 할게요</string>
+    <string name="sorry">죄송합니다. 이 휴대전화는 수정이 필요합니다</string>
+    <string name="sorry_message">두 방식 모두 작동하지 않았습니다. 휴대전화 모델이 담긴 보고서가 문제 해결에 도움이 됩니다.</string>
+    <string name="not_now">나중에</string>
+    <string name="report">문제 신고</string>
+    <string name="report_public">GitHub를 열면 이 보고서가 복사되지만 아무것도 전송되지 않습니다. 신고하려면 그곳에 붙여넣으세요. GitHub 신고는 공개되며 GitHub 계정이 필요합니다. 먼저 읽어 보세요:</string>
+    <string name="report_copy_only">아무것도 전송되지 않습니다. 이 보고서를 복사해 직접 공유할 수 있습니다:</string>
+    <string name="copy_report">복사</string>
+    <string name="open_github">GitHub 열기</string>
+    <string name="report_copied">보고서를 복사했습니다</string>
+    <string name="open_for_more">+12 dB를 넘기려면 앱을 여세요.</string>
+    <string name="floating">플로팅 버튼</string>
+    <string name="floating_hint">증폭이 켜져 있는 동안 다른 앱 위에 표시되는 작은 버튼입니다. 탭하면 슬라이더가 열리고, 드래그하면 이동하며, 길게 누른 채 위아래로 밀면 증폭이 바뀝니다. ×에 놓으면 DownBooster를 다시 열 때까지 숨겨지고, 전원 표시에 놓으면 꺼집니다.</string>
+    <string name="floating_permission">DownBooster가 다른 앱 위에 표시되도록 허용한 다음 돌아오세요.</string>
+    <string name="limit_note">대부분의 음악은 이미 최대에 가까워서 +12 dB를 넘는 증폭은 주로 작은 소리에 도움이 됩니다.</string>
+    <string name="loud_title">+12 dB를 넘길까요?</string>
+    <string name="loud_warning">이 정도로 증폭하면 소리가 왜곡되고 스피커와 청력이 손상될 수 있습니다. 천천히 올리세요.</string>
+    <string name="loud_accept">허용</string>
+    <string name="loud_decline">+12 dB 유지</string>
+    <string name="mute">음소거</string>
+    <string name="max">최대</string>
+    <string name="eq_switch">이퀄라이저와 저음</string>
+    <string name="manage">저장한 프리셋</string>
+    <string name="import_file">프리셋 가져오기</string>
+    <string name="export_file">프리셋 내보내기</string>
+    <string name="use_preset">사용</string>
+    <string name="replace_preset">현재 곡선으로 바꾸기</string>
+    <string name="rename">이름 변경</string>
+    <string name="delete">삭제</string>
+    <string name="no_saved">아직 저장한 프리셋이 없습니다.</string>
+    <string name="name_taken">같은 이름의 프리셋이 이미 있습니다.</string>
+    <string name="wrong_bands">다른 이퀄라이저용으로 만든 프리셋입니다.</string>
+    <string name="file_failed">그 파일은 사용할 수 없습니다.</string>
+    <string name="exported">프리셋을 내보냈습니다</string>
+    <string name="imported">가져온 프리셋: %1$d</string>
+    <string name="sub_bass">초저음</string>
+    <string name="help_for">%1$s 정보</string>
+    <string name="bass_help">드럼과 베이스 기타 같은 낮은 음을 강하게 합니다. 소리가 갈라지면 낮추세요.</string>
+    <string name="sub_bass_help">가장 깊은 음만 높입니다. 휴대전화 스피커는 이 음을 재생할 수 없으니 좋은 헤드폰이나 큰 스피커를 사용하세요.</string>
+    <string name="surround_help">음악이 주위를 감싸듯 소리를 넓힙니다. 헤드폰과 스피커에서 모두 작동하며 헤드폰에서 가장 뚜렷합니다.</string>
+    <string name="no_surround">가상 서라운드 꺼짐: 이 휴대전화에는 해당 효과가 없습니다.</string>
+    <string name="no_bass">저음 꺼짐: 이 휴대전화에는 해당 효과가 없습니다.</string>
+    <string name="paused">증폭 일시중지됨</string>
+    <string name="turn_on">켜기</string>
+    <string name="stop">중지</string>
+    <string name="memory">증폭 기억</string>
+    <string name="memory_hint">끄면 항상 0 dB에서 시작합니다. 켜면 마지막 증폭값에서 시작하지만 +12 dB를 넘지 않습니다.</string>
+    <string name="bass_intensity">저음 강도</string>
+    <string name="vibration">진동 세기</string>
+    <string name="theme">테마</string>
+    <string name="theme_black_red">검정과 빨강</string>
+    <string name="theme_light">밝게</string>
+    <string name="theme_dark">어둡게</string>
+    <string name="theme_system">휴대전화에 맞춰 밝게 또는 어둡게</string>
+    <string name="language">언어</string>
+    <string name="system_language">휴대전화와 동일</string>
+    <string name="spectrum">스펙트럼 막대</string>
+    <string name="spectrum_hint">증폭 페이지에서 음악을 따라 움직이는 막대로, 증폭 전에 측정합니다.</string>
+    <string name="spectrum_explanation">앱이 재생 중인 소리를 살펴보려면 Android의 마이크 권한이 필요합니다. 막대는 마이크가 아니라 음악 자체를 읽습니다. 아무것도 녹음하거나 저장하지 않으며, 이 앱은 인터넷에 접근할 수 없습니다.</string>
+    <string name="spectrum_no_permission">스펙트럼 막대에는 마이크 권한이 필요합니다.</string>
+    <string name="spectrum_failed">이 휴대전화에서는 스펙트럼 막대를 사용할 수 없습니다.</string>
+    <string name="go_on">계속</string>
+    <string name="faq">질문과 답변</string>
+    <string name="permissions">권한</string>
+    <string name="source">소스 코드</string>
+    <string name="source_unpublished">소스 코드는 아직 온라인에 공개되지 않았습니다.</string>
+    <string name="license">라이선스: AGPL-3.0-or-later</string>
+    <string name="why_audio">증폭과 이퀄라이저를 적용하고 미디어 음량을 변경합니다.</string>
+    <string name="why_service">다른 앱을 사용하는 동안 증폭을 유지합니다.</string>
+    <string name="why_notifications">선택 사항. 알림에 증폭 조절을 표시합니다.</string>
+    <string name="why_overlay">선택 사항. 플로팅 버튼에만 사용합니다.</string>
+    <string name="why_microphone">선택 사항. 소리 테스트, 스펙트럼 막대, 음성 변조에만 사용합니다. 음성 변조만 소리를 저장하며, 녹음을 누를 때만 저장합니다.</string>
+    <string name="why_unknown">Android가 추가한 권한으로 이 앱은 사용하지 않습니다.</string>
+    <string name="no_internet">DownBooster에는 인터넷 권한이 없어 어디에도 아무것도 보낼 수 없습니다.</string>
+    <string-array name="vibration_levels">
+        <item>꺼짐</item>
+        <item>약하게</item>
+        <item>보통</item>
+        <item>강하게</item>
+    </string-array>
+    <string-array name="faq">
+        <item>왜 더 커지지 않나요?</item>
+        <item>일부 휴대전화는 Android의 효과를 무시합니다. 설정에서 증폭 방식을 고급으로 바꾼 다음 테스트 페이지에서 차이를 측정하세요.</item>
+        <item>+12 dB를 넘으면 왜 차이가 적나요?</item>
+        <item>대부분의 음악은 이미 최대에 가까워 여유가 없습니다. 더 증폭하면 주로 소리가 작은 동영상과 녹음에 도움이 됩니다.</item>
+        <item>안전한가요?</item>
+        <item>큰 소리는 청력을, 강한 증폭은 작은 스피커를 손상시킬 수 있습니다. 천천히 올리고 소리가 갈라지면 낮추세요.</item>
+        <item>빠른 버튼은 무엇을 하나요?</item>
+        <item>100%까지는 증폭 없이 미디어 음량을 설정합니다. 100%를 넘으면 미디어 음량을 최대로 하고 설정한 최대값까지 증폭을 더합니다.</item>
+        <item>이퀄라이저가 왜 멈췄나요?</item>
+        <item>다른 오디오 앱이 제어하거나 음악 앱이 자체 이퀄라이저를 사용하는 것일 수 있습니다. 다른 앱을 닫거나 고급을 선택하세요.</item>
+        <item>통화도 증폭되나요?</item>
+        <item>아니요. Android는 앱이 통화 소리를 바꾸도록 허용하지 않습니다.</item>
+        <item>증폭이 왜 0 dB에서 시작하나요?</item>
+        <item>큰 소리에 놀라지 않도록 하기 위해서입니다. 설정에서 증폭 기억을 켤 수 있습니다.</item>
+    </string-array>
+    <string name="tips">이 휴대전화를 위한 팁</string>
+    <string name="app_settings">앱 설정</string>
+    <string name="floating_unavailable">이 휴대전화는 앱의 플로팅 버튼 표시를 허용하지 않습니다.</string>
+    <string name="tip_samsung">삼성: 증폭 소리가 이상하거나 효과가 없으면 설정 &gt; 소리 및 진동 &gt; 음질 및 음향 효과를 여세요. Dolby Atmos를 끄고, UHQ 업스케일러가 있으면 비트 업스케일링만 사용하세요. Sound Assistant 앱도 영향을 줄 수 있습니다.</string>
+    <string name="tip_xiaomi">Xiaomi, Redmi, POCO: 증폭이나 이퀄라이저가 효과가 없으면 설정에서 Dolby Atmos 또는 음향 효과를 검색해 끄세요. 증폭이 저절로 멈추면 자동 시작을 허용하고 이 앱의 배터리 절약을 제한 없음으로 설정하세요.</string>
+    <string name="tip_oppo">OnePlus, OPPO, realme: 증폭이나 이퀄라이저가 효과가 없으면 설정에서 Dolby Atmos 또는 OReality를 검색해 끄세요. 증폭이 저절로 멈추면 이 앱의 배터리 설정에서 백그라운드 활동을 허용하세요.</string>
+    <string name="tip_huawei">Huawei, Honor: 증폭이나 이퀄라이저가 효과가 없으면 설정에서 Histen 같은 음향 효과를 검색해 끄세요. 증폭이 저절로 멈추면 앱 실행 관리에서 이 앱을 수동 관리로 바꾸고 백그라운드 실행을 허용하세요.</string>
+    <string name="tip_sony">Sony: 증폭이나 이퀄라이저가 효과가 없으면 소리 설정에서 Dolby Atmos, DSEE 및 비슷한 효과를 끄세요.</string>
+    <string name="tip_dolby">증폭이나 이퀄라이저가 효과가 없으면 설정에서 Dolby Atmos, 음향 효과 또는 오디오 향상을 검색해 끄세요.</string>
+    <string name="tip_other_apps">전혀 변화가 없나요? 증폭 방식을 고급으로 선택하고 다른 이퀄라이저나 증폭 앱을 닫으세요. 그런 다음 테스트 페이지에서 증폭이 스피커에 전달되는지 확인하세요.</string>
+    <string name="tip_battery">저절로 멈추나요? 많은 휴대전화가 배터리를 아끼려고 앱을 닫습니다. 아래에서 이 앱의 설정을 열고 배터리 무제한 사용을 허용하세요.</string>
+    <string name="tip_bluetooth">스피커에서는 되는데 블루투스나 USB 어댑터에서는 안 되나요? 일부 휴대전화는 고해상도 소리에 효과를 적용할 수 없습니다. SBC 같은 단순한 블루투스 코덱을 선택하거나 고해상도 출력을 끄세요.</string>
+    <string name="panel">사운드 패널</string>
+    <string name="floating_button">플로팅 버튼</string>
+    <string name="slot_media">미디어</string>
+    <string name="slot_apps">재생 중인 앱</string>
+    <string name="slot_ring">벨소리</string>
+    <string name="slot_notification">알림</string>
+    <string name="slot_alarm">알람</string>
+    <string name="slot_call">통화</string>
+    <string name="apps_short">앱</string>
+    <string name="open_short">열기</string>
+    <string name="close">닫기</string>
+    <string name="pause_boost">증폭 일시중지 또는 계속</string>
+    <string name="boost_app">증폭 %1$s</string>
+    <string name="volume_of">%1$s 음량</string>
+    <string name="remove_app">%1$s 제거</string>
+    <string name="needs_dnd">Android가 이 음량을 보호합니다. 설정의 패널 및 음량 버튼에서 방해 금지 액세스를 허용할 수 있습니다.</string>
+    <string name="keys_label">DownBooster 음량 버튼</string>
+    <string name="keys_description">음량 버튼으로 DownBooster 슬라이더를 열고 음악을 제어하게 합니다. 음량 버튼만 처리합니다. 화면을 읽을 수 없고 어디에도 아무것도 보내지 않습니다.</string>
+    <string name="keys_explanation">Android는 접근성 서비스만 음량 버튼을 사용할 수 있게 합니다. DownBooster는 이 버튼에만 사용합니다. 화면을 읽을 수 없고, 앱은 인터넷에 접근할 수 없습니다.\n\n다음 페이지에서 DownBooster 음량 버튼을 선택하고 켜세요. Android에서 제한된 설정이라고 하면 DownBooster의 앱 정보를 열고 상단 메뉴를 탭한 뒤 제한된 설정 허용을 선택하고 다시 시도하세요.</string>
+    <string name="apps_title">앱별 음량과 증폭</string>
+    <string name="per_app">증폭할 앱 선택</string>
+    <string name="per_app_hint">끄면 들리는 모든 소리가 증폭됩니다. 켜면 앱마다 증폭 여부와 음량을 따로 정할 수 있습니다. 증폭이 켜져 있는 동안 작동합니다.</string>
+    <string name="reach_all">일부 게임과 시스템 소리를 제외하고 소리를 내는 모든 앱을 따로 제어할 수 있습니다.</string>
+    <string name="reach_front">자신을 알리는 음악 플레이어는 따로 제어됩니다. 다른 앱은 그 앱이 열려 있는 동안 선택이 모든 소리에 적용됩니다.</string>
+    <string name="reach_players">지금은 Android에 자신을 알리는 음악 플레이어만 제어할 수 있습니다. 다른 앱도 제어하려면 아래를 탭하세요.</string>
+    <string name="access">더 많은 앱 제어</string>
+    <string name="access_hint">사용 정보 액세스를 허용하면 DownBooster가 어떤 앱이 열려 있는지 알 수 있어 그 앱을 쓰는 동안 선택이 적용됩니다. 다른 용도로는 사용하지 않습니다.\n\n백그라운드에서도 모든 앱을 따로 제어하려면 USB 디버깅으로 휴대전화를 컴퓨터에 한 번 연결하고 다음을 실행하세요:\n\n%1$s</string>
+    <string name="usage_access">사용 정보 액세스</string>
+    <string name="copy_command">명령어 복사</string>
+    <string name="command_copied">명령어를 복사했습니다</string>
+    <string name="boost_others">다른 모든 앱 증폭</string>
+    <string name="boost_others_hint">따로 선택하지 않은 앱에 적용됩니다.</string>
+    <string name="add_app">앱 추가</string>
+    <string name="app_playing">지금 재생 중</string>
+    <string name="panel_title">사운드 패널 및 음량 버튼</string>
+    <string name="panel_hint">패널은 플로팅 버튼으로 열리며, 켜면 음량 버튼으로도 열립니다.</string>
+    <string name="preview">패널 표시</string>
+    <string name="volume_keys">음량 버튼</string>
+    <string name="key_panel">음량 버튼으로 이 패널 열기</string>
+    <string name="key_panel_hint">통화, 잠금 화면, 카메라에서는 Android의 기본 음량 버튼이 유지됩니다.</string>
+    <string name="key_shortcuts">음량 버튼 단축 동작</string>
+    <string name="key_shortcuts_hint">음량 높이기를 길게 누르면 다음 곡, 음량 낮추기를 길게 누르면 이전 곡, 둘 다 누르면 재생 또는 일시중지됩니다.</string>
+    <string name="sliders">슬라이더</string>
+    <string name="sliders_hint">패널에 표시할 항목을 추가, 제거, 정렬하세요. 패널에서 아이콘이나 버튼을 길게 눌러 드래그할 수도 있습니다.</string>
+    <string name="dual">듀얼 슬라이더</string>
+    <string name="dual_hint" formatted="false">앱 자체 음량이 100% 미만이고 전용 슬라이더가 없을 때 미디어 음량 옆에 표시합니다.</string>
+    <string name="dnd_access">방해 금지 액세스 허용</string>
+    <string name="dnd_hint">벨소리나 알림 음량을 무음까지 내릴 때만 필요합니다.</string>
+    <string name="looks">패널 스타일</string>
+    <string name="look_color">색상</string>
+    <string name="look_light">조명</string>
+    <string name="look_texture">질감</string>
+    <string name="look_size">크기</string>
+    <string name="look_side">위치</string>
+    <string name="move_up">%1$s 위로 이동</string>
+    <string name="move_down">%1$s 아래로 이동</string>
+    <string name="add_slot">%1$s 추가</string>
+    <string name="no_setting">이 휴대전화에는 해당 설정 페이지가 없습니다.</string>
+    <string name="boost_step">증폭 버튼 단위</string>
+    <string name="volume_step">음량 버튼 단위</string>
+    <string name="step_hint">+ 또는 −를 한 번 누를 때 바뀌는 양입니다. 음량 버튼으로 패널을 열 때도 음량 단위가 적용됩니다.</string>
+    <string name="manner">무음 모드에서 미디어 음소거</string>
+    <string name="manner_hint">휴대전화가 무음 또는 진동일 때 스피커의 미디어를 음소거합니다. 증폭이나 음량 버튼 패널이 켜져 있는 동안 작동합니다.</string>
+    <string name="type_gain">게인 (dB)</string>
+    <string name="eq_bands">대역 수</string>
+    <string name="eq_bands_phone">이 휴대전화의 대역 (%1$d)</string>
+    <string name="eq_bands_hint">대역이 많을수록 세밀하게 조절할 수 있습니다. 고급 방식은 모든 대역을 재생하고, 다른 방식은 휴대전화의 대역에 맞춥니다. 일부 휴대전화에서는 가장 낮은 대역이 조금 겹칩니다.</string>
+    <string name="why_dnd">선택 사항. 벨소리나 알림 음량을 무음까지 내리는 데만 사용합니다.</string>
+    <string name="why_usage">선택 사항. 증폭할 앱을 선택할 때 어떤 앱이 열려 있는지 확인하는 데만 사용합니다.</string>
+    <string name="why_dump">선택 사항이며 컴퓨터로만 허용할 수 있습니다. 앱을 따로 증폭할 수 있도록 각 앱의 소리를 찾습니다.</string>
+    <string-array name="panel_colors">
+        <item>테마 색상</item>
+        <item>빨강</item>
+        <item>주황</item>
+        <item>노랑</item>
+        <item>초록</item>
+        <item>파랑</item>
+        <item>보라</item>
+        <item>흰색</item>
+    </string-array>
+    <string-array name="panel_lights">
+        <item>꺼짐</item>
+        <item>빛남</item>
+        <item>숨 쉬는 빛</item>
+    </string-array>
+    <string-array name="panel_textures">
+        <item>단색</item>
+        <item>선</item>
+        <item>직조</item>
+        <item>점</item>
+    </string-array>
+    <string-array name="panel_sizes">
+        <item>작게</item>
+        <item>중간</item>
+        <item>크게</item>
+    </string-array>
+    <string-array name="panel_sides">
+        <item>가까운 쪽</item>
+        <item>왼쪽</item>
+        <item>오른쪽</item>
+    </string-array>
+    <string name="vibe_title">진동 패턴</string>
+    <string name="vibe_hint">타임라인에 그리세요. 왼쪽에서 오른쪽까지 2초이고 높을수록 강합니다. 버튼으로 0.1초씩 만들 수도 있습니다.</string>
+    <string name="vibe_no_strength">타임라인에 그리세요. 왼쪽에서 오른쪽까지 2초입니다. 이 휴대전화는 한 가지 세기로만 진동하므로 약함, 중간, 강함이 똑같이 느껴집니다.</string>
+    <string name="vibe_missing">이 휴대전화에는 진동 모터가 없어 패턴을 그릴 수는 있지만 느낄 수는 없습니다.</string>
+    <string name="vibe_timeline">진동 타임라인</string>
+    <string name="vibe_none">쉼</string>
+    <string name="vibe_low">약함</string>
+    <string name="vibe_mid">중간</string>
+    <string name="vibe_high">강함</string>
+    <string name="vibe_try">사용해 보기</string>
+    <string name="vibe_clear">지우기</string>
+    <string name="vibe_edit">수정</string>
+    <string name="vibe_full">패턴이 가득 찼습니다. 최대 2초입니다.</string>
+    <string name="vibe_empty">먼저 무언가를 그리세요.</string>
+    <string name="vibe_nothing">아직 저장한 패턴이 없습니다.</string>
+    <string name="when_on">증폭이 켜질 때</string>
+    <string name="when_off">증폭이 꺼질 때</string>
+    <string name="when_limit">증폭이 한계에 도달할 때</string>
+    <string name="vibe_scope">DownBooster에만 적용됩니다. 벨소리나 다른 앱은 바뀌지 않습니다.</string>
+    <string name="voice_title">음성 변조</string>
+    <string name="voice_hint">목소리를 녹음하고 효과를 선택한 다음 재생, 저장 또는 공유하세요. 여기서 만든 녹음에만 적용되며 통화나 다른 앱에서는 작동하지 않습니다. Android는 앱이 다른 앱의 마이크를 바꾸도록 허용하지 않습니다.</string>
+    <string name="voice_record">녹음</string>
+    <string name="voice_stop">녹음 중지</string>
+    <string name="voice_effect">효과</string>
+    <string name="voice_none">없음</string>
+    <string name="voice_robot">로봇</string>
+    <string name="voice_deep">낮은 목소리</string>
+    <string name="voice_high">높은 목소리</string>
+    <string name="voice_echo">메아리</string>
+    <string name="voice_lofi">로파이</string>
+    <string name="voice_name">%1$s (%2$d:%3$02d)</string>
+    <string name="voice_play">재생</string>
+    <string name="voice_share">공유</string>
+    <string name="voice_saved">녹음을 저장했습니다</string>
+    <string name="voice_failed">녹음하지 못했습니다. 다른 앱이나 통화에서 마이크를 사용 중일 수 있습니다.</string>
+    <string name="voice_no_microphone">음성 변조에는 마이크가 필요합니다.</string>
+    <string name="voice_delete_all">모든 녹음 삭제</string>
+    <string name="voice_delete_sure">되돌릴 수 없습니다.</string>
+    <string name="voice_privacy">녹음은 삭제하거나 앱을 제거할 때까지 각각 최대 3분씩 이 앱에 남습니다. 마이크는 녹음하는 동안에만 켜집니다.</string>
+    <string name="why_vibrate">직접 만든 진동 패턴을 재생합니다.</string>
+    <string name="customize">이 페이지 맞춤설정</string>
+    <string name="customize_hint">작은 미리보기로 결과를 확인할 수 있습니다. 켜기/끄기 스위치는 항상 맨 위에 있습니다.</string>
+    <string name="customize_reset">원래 배치로 되돌리기</string>
+    <string name="section_knob">증폭 조절 장치</string>
+    <string name="section_quick">빠른 음량 버튼</string>
+    <string name="section_player">하단 플레이어 바</string>
+    <string name="section_bass">저음과 가상 서라운드</string>
+    <string name="section_presets">이퀄라이저 프리셋</string>
+    <string name="panel_buttons">패널 버튼</string>
+    <string name="together_title">여러 앱 동시 재생</string>
+    <string name="together_hint">보통 한 앱이 시작되면 다른 앱이 일시중지됩니다. 여기서 선택한 앱은 다른 앱을 중단시키지 않아 둘 다 계속 재생됩니다.</string>
+    <string name="together_all">모든 앱 선택</string>
+    <string name="together_all_sure">앱 %1$d개를 모두 선택합니다. 일부는 재생되지 않을 수 있습니다. 되돌릴 수 있습니다.</string>
+    <string name="together_apply">적용</string>
+    <string name="together_off">끄고 모두 복원</string>
+    <string name="together_needs">일반 앱은 이 설정을 바꿀 수 없습니다. 컴퓨터를 USB로 한 번 연결하거나, 원하면 무료 Shizuku 앱을 사용하세요. 적용을 누르면 명령어가 표시됩니다.</string>
+    <string name="together_shizuku">Shizuku가 실행 중이므로 적용이 바로 작동합니다.</string>
+    <string name="together_warning">일부 앱은 이런 재생을 거부하거나 미디어 버튼이 사라집니다. 그럴 때는 앱을 제거하고 다시 적용하세요. 설정이 Android에 남으므로 DownBooster를 삭제하기 전에 이 기능을 끄세요.</string>
+    <string name="together_active">함께 재생됨</string>
+    <string name="together_waiting">아직 적용 안 됨</string>
+    <string name="together_undo_waiting">복원 예정</string>
+    <string name="together_done">완료</string>
+    <string name="together_failed">일부 앱에서는 작동하지 않았습니다. 목록을 확인하고 다시 시도하세요.</string>
+    <string name="together_computer">USB 디버깅으로 휴대전화를 컴퓨터에 연결하고 컴퓨터에서 이것을 실행하세요. 그런 다음 돌아와 완료를 탭하면 나중에 되돌릴 수 있습니다.</string>
+    <string name="together_did_it">완료</string>
+    <string name="use_shizuku">Shizuku 사용</string>
+    <string name="why_shizuku">선택 사항. Shizuku 앱을 사용할 때만 필요합니다. 선택한 변경을 DownBooster가 Shizuku에 요청할 수 있게 합니다.</string>
+    <string name="effect_blocked">%1$s 작동이 안 될 수 있습니다. 앱이 중지되기 전의 효과를 Android가 아직 붙잡고 있습니다. 휴대전화를 다시 시작하거나 앱을 하나씩 증폭하세요.</string>
+    <string name="panel_buttons_hint">추가, 제거 또는 이동하세요. 닫기 버튼이 없으면 패널 바깥을 탭해 닫으세요.</string>
+    <string name="loud_ask">+12 dB를 넘기 전에 확인</string>
+    <string name="group_boost">증폭</string>
+    <string name="group_boost_about">최대값, 저음, 방식</string>
+    <string name="group_volume">음량</string>
+    <string name="group_volume_about">무음 모드, 조절 단위</string>
+    <string name="group_tools">앱과 도구</string>
+    <string name="group_tools_about">여러 앱 동시 재생, 앱별 음량, 음성 변조</string>
+    <string name="group_panel">플로팅 컨트롤</string>
+    <string name="group_panel_about">플로팅 버튼, 사운드 패널, 음량 버튼</string>
+    <string name="group_look">모양과 느낌</string>
+    <string name="group_look_about">언어, 테마, 페이지 배치, 진동</string>
+    <string name="group_help">도움말 및 정보</string>
+    <string name="group_help_about">문제 신고, 팁, 질문, 라이선스</string>
+    <string name="group_eq_more">이퀄라이저 옵션 더보기</string>
+    <string name="group_eq_more_about">대역 수, 저장한 프리셋, 가져오기, 복사</string>
+    <string name="group_sliders_about">선택 및 정렬</string>
+    <string name="group_looks_about">색상, 조명, 질감, 크기, 위치</string>
+    <string name="group_keys_about">패널 열기, 곡 넘기기</string>
+    <string name="expanded">펼쳐짐</string>
+    <string name="collapsed">접힘</string>
+    <string name="add_app_plus">+ 앱 추가</string>
+    <string name="access_ways">더 많은 앱을 제어하는 방법</string>
+    <string name="customize_boost">탭과 증폭 페이지 정렬</string>
+    <string name="key_app">음량 버튼으로 열린 앱 제어</string>
+    <string name="key_app_hint" formatted="false">제어하는 앱이 열려 재생 중이면 버튼이 그 앱의 음량을 바꾸고 미디어 음량은 그대로 둡니다. 100%가 되면 미디어 음량을 올립니다. 증폭과 \'증폭할 앱 선택\'이 켜져 있어야 하며, 사용 정보 액세스를 허용하면 가장 잘 작동합니다.</string>
+    <string name="tabs">탭</string>
+    <string name="tabs_about">증폭, 이퀄라이저, 테스트 순서</string>
+    <string name="tabs_hint">앱을 시작하면 첫 번째 탭이 열립니다. 증폭과 설정은 항상 유지됩니다.</string>
+    <string name="parts">증폭 페이지</string>
+    <string name="parts_about">다이얼 또는 막대, 플레이어 바, 스펙트럼, 순서</string>
+    <string name="group_timer">취침 타이머와 증폭 기억</string>
+    <string name="group_timer_about">타이머: %1$s · 기억: %2$s</string>
+    <string name="yes_on">켜짐</string>
+    <string name="no_sub_bass">초저음 꺼짐: 이 휴대전화에는 필요한 효과가 없습니다.</string>
+    <string name="volume">음량</string>
+    <string name="theme_amoled">AMOLED 블랙</string>
+    <string name="theme_phone">배경화면 색상</string>
+    <string name="theme_midnight">미드나이트</string>
+    <string name="theme_forest">숲</string>
+    <string name="theme_plum">자두</string>
+    <string name="theme_sunset">노을</string>
+    <string name="theme_cream">크림</string>
+    <string name="theme_own">내 테마</string>
+    <string name="theme_own_about">배경과 기본 색상</string>
+    <string name="background">배경</string>
+    <string name="back_amoled">AMOLED 블랙</string>
+    <string name="back_black">회색 카드가 있는 검정</string>
+    <string name="back_dark">진한 회색</string>
+    <string name="back_midnight">미드나이트 블루</string>
+    <string name="back_forest">짙은 초록</string>
+    <string name="back_plum">자두</string>
+    <string name="back_coffee">커피</string>
+    <string name="back_light">밝게</string>
+    <string name="back_cream">크림</string>
+    <string name="back_phone_dark">배경화면 색상, 어둡게</string>
+    <string name="back_phone_light">배경화면 색상, 밝게</string>
+    <string name="accent">기본 색상</string>
+    <string name="accent_shade">명암</string>
+    <string name="accent_hint">배경에서 읽기 어려운 색상이면 가장 가까운 읽기 쉬운 명암을 사용합니다.</string>
+    <string-array name="eq_dial_styles">
+        <item>다이얼</item>
+        <item>막대</item>
+    </string-array>
+    <string name="save_preset">프리셋으로 저장</string>
+    <string name="preset_custom">사용자 지정</string>
+    <string name="eq_part_bands">대역 슬라이더</string>
+    <string name="eq_part_fine">한 대역 미세 조정</string>
+    <string name="eq_size">대역 슬라이더 높이</string>
+    <string name="customize_eq">이퀄라이저 페이지 정렬</string>
+    <string name="customize_eq_hint">작은 미리보기로 결과를 확인할 수 있습니다. 프리셋과 스위치는 항상 맨 위에 있습니다.</string>
+    <string name="customize_eq_parts">페이지 구성 요소</string>
+    <string name="customize_eq_parts_about">이동하거나 숨기거나 다시 표시하세요</string>
+    <string name="part_card">카드</string>
+    <string name="part_bar">버튼과 빈 막대</string>
+    <string name="part_line">카드 테두리</string>
+    <string name="part_text">텍스트</string>
+    <string name="part_dim">작은 텍스트</string>
+    <string name="part_on_accent">기본 색상 위의 텍스트</string>
+    <string name="part_panel_back">패널 배경</string>
+    <string name="part_panel_bar">패널 버튼과 빈 막대</string>
+    <string name="part_panel_accent">패널 막대와 조명</string>
+    <string name="part_panel_text">패널 텍스트</string>
+    <string name="part_float_back">플로팅 버튼 배경</string>
+    <string name="part_float_edge">플로팅 버튼 테두리</string>
+    <string name="part_float_text">플로팅 버튼 텍스트</string>
+    <string name="part_widget_back">위젯 배경</string>
+    <string name="part_widget_text">위젯 텍스트</string>
+    <string name="part_widget_level">위젯 증폭 레벨</string>
+    <string name="exact_colors">패널 및 버튼 색상 (hex)</string>
+    <string name="exact_panel_about">패널과 플로팅 버튼에 원하는 색상 사용</string>
+    <string name="exact_page">이 중 하나를 바꾸면 내 테마에 포함됩니다. 자동으로 둔 색상은 나머지에 맞춰집니다.</string>
+    <string name="exact_pieces">다이얼 및 막대 색상 (hex)</string>
+    <string name="exact_windows">플로팅 버튼 및 위젯 색상 (hex)</string>
+    <string name="exact_reset">모든 색상을 자동으로 되돌리기</string>
+    <string name="color_auto">자동</string>
+    <string name="color_hint">#RRGGBB</string>
+    <string name="color_hue">색조</string>
+    <string name="color_strength">채도</string>
+    <string name="color_light">밝기</string>
+    <string name="color_format">0~9와 A~F로 여섯 글자를 입력하세요. 예: FF3B3B</string>
+    <string name="color_unseen">사용할 수 없습니다. 보이지 않게 되는 부분이 있습니다.</string>
+    <string name="color_hard">이 색상으로는 읽기 어려운 부분이 있을 수 있습니다.</string>
+    <string name="color_fine">읽기 쉽습니다.</string>
+    <string name="floating_removed">플로팅 버튼을 껐습니다. 설정에서 다시 켤 수 있습니다.</string>
+    <string-array name="boost_shapes">
+        <item>둥근 다이얼</item>
+        <item>큰 막대</item>
+    </string-array>
+    <string name="tap_to_play">탭하여 음악 재생</string>
+    <string name="playing">지금 재생 중</string>
+    <string name="theme_ready">준비된 테마</string>
+    <string name="exact_page_title">페이지 색상 (hex)</string>
+    <string name="exact_page_about">배경, 카드, 버튼, 텍스트</string>
+    <string name="exact_pieces_about">증폭, 저음, 이퀄라이저, 스펙트럼</string>
+    <string name="exact_windows_about">사운드 패널, 플로팅 버튼, 위젯</string>
+    <string name="floating_hide">지금은 숨기기</string>
+    <string name="floating_off">끄기</string>
+    <string name="floating_hidden">플로팅 버튼을 숨겼습니다. DownBooster를 열면 다시 나타납니다.</string>
+    <string name="other_eq">%1$s에 다른 이퀄라이저도 켜져 있습니다. 여기서 선택한 값에 더해지므로 설정이 이상하게 들리거나 효과가 없는 것처럼 보일 수 있습니다. %1$s 설정(보통 이퀄라이저 항목)에서 끈 다음 다시 재생하세요.</string>
+    <string name="open_app">%1$s 열기</string>
+    <string name="keep_both">둘 다 유지</string>
+    <string name="manage_vibes">저장한 패턴</string>
+    <string name="phone_language">휴대전화 언어 사용</string>
+</resources>

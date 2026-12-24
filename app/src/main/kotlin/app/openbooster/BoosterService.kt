@@ -24,6 +24,10 @@ class BoosterService : Service() {
     private val floating by lazy { FloatingButton(this) }
     private var lastStartId = 0
     private var stopping = false
+    /** Has the texts in the language that is chosen now, which can change while this runs. */
+    private val words get() = Language.wrap(this)
+    /** What the notification, widget and tile show now. */
+    private var shown: List<Any?>? = null
 
     // Dragging a slider causes bursts of changes, and Android drops rapid notification updates.
     private val listener: () -> Unit = {
@@ -31,15 +35,13 @@ class BoosterService : Service() {
         if (Booster.on) handler.postDelayed(refreshLater, 200) else refresh()
     }
 
-    override fun attachBaseContext(base: Context) = super.attachBaseContext(Language.wrap(base))
-
     override fun onBind(intent: Intent?) = null
 
     override fun onCreate() {
         super.onCreate()
         Booster.init(this)
         getSystemService(NotificationManager::class.java).createNotificationChannel(
-            NotificationChannel(CHANNEL, getString(R.string.channel), NotificationManager.IMPORTANCE_LOW)
+            NotificationChannel(CHANNEL, words.getString(R.string.channel), NotificationManager.IMPORTANCE_LOW)
                 .apply { setShowBadge(false) }
         )
         Manner.start(this)
@@ -85,47 +87,61 @@ class BoosterService : Service() {
         val from = if (Booster.on) Booster.sound.boost else 0f
         Booster.change(Booster.sound.copy(boost = from + by))
         if (from + by > Booster.WARN_ABOVE_DB && !Booster.loudAllowed && Booster.maxBoost > Booster.WARN_ABOVE_DB) {
-            Toast.makeText(this, R.string.open_for_more, Toast.LENGTH_SHORT).show()
+            Toast.makeText(this, words.getText(R.string.open_for_more), Toast.LENGTH_SHORT).show()
         }
     }
 
     private fun refresh() {
+        val manager = getSystemService(NotificationManager::class.java)
+        floating.refresh()
+        val new = listOf(
+            Booster.on, Booster.sound.boost, levelText(words), statusText(), Booster.bypassed, Theme.key(this),
+            resources.configuration.uiMode, manager.areNotificationsEnabled(),
+        )
+        if (Booster.on && new == shown) return
+        shown = new
         if (Booster.on) {
-            getSystemService(NotificationManager::class.java).notify(ID, notification())
+            manager.notify(ID, notification())
         } else {
             stopping = true
             stopForeground(STOP_FOREGROUND_REMOVE)
             // With an id, this is ignored if another start is already on its way.
             stopSelf(lastStartId)
         }
-        floating.refresh()
         BoosterWidget.refresh(this)
         BoosterTile.refresh(this)
     }
 
+    /** Any problem, or the output with the sleep timer. */
+    private fun statusText(): String {
+        val words = words
+        val output = words.getString(Booster.output.label)
+        val minutes = Booster.timerMinutes
+        return when {
+            Booster.problems.isNotEmpty() -> problemText(words)
+            minutes > 0 -> words.getString(R.string.output_timer, output, minutes)
+            else -> output
+        }
+    }
+
     private fun notification(): Notification {
+        val words = words
         val open = PendingIntent.getActivity(
             this, 0, Intent(this, MainActivity::class.java), PendingIntent.FLAG_IMMUTABLE
         )
         fun action(label: Int, action: String) = Notification.Action.Builder(
-            null as Icon?, getString(label), pending(this, action)
+            null as Icon?, words.getString(label), pending(this, action)
         ).build()
-        val output = getString(Booster.output.label)
-        val minutes = Booster.timerMinutes
-        val text = when {
-            Booster.problems.isNotEmpty() -> problemText(this)
-            minutes > 0 -> getString(R.string.output_timer, output, minutes)
-            else -> output
-        }
+        val text = statusText()
         val views = RemoteViews(packageName, R.layout.notification).apply {
-            setTextViewText(R.id.note_title, levelText(this@BoosterService))
+            setTextViewText(R.id.note_title, levelText(words))
             setTextViewText(R.id.note_text, text)
             setOnClickPendingIntent(R.id.note_down, pending(this@BoosterService, DOWN))
             setOnClickPendingIntent(R.id.note_up, pending(this@BoosterService, UP))
         }
         return Notification.Builder(this, CHANNEL)
             .setSmallIcon(R.drawable.ic_boost)
-            .setContentTitle(levelText(this))
+            .setContentTitle(levelText(words))
             .setContentText(text)
             .setCustomContentView(views)
             .setCustomBigContentView(views)

@@ -4,24 +4,37 @@ package app.openbooster
 import android.app.LocaleManager
 import android.content.Context
 import android.content.res.Configuration
+import android.content.res.Resources
 import android.os.Build
 import android.os.LocaleList
+import java.text.DecimalFormatSymbols
 import java.util.Locale
 
 /**
- * The app's language. To add one: translate res/values/strings.xml into res/values-xx/,
- * then add "xx" to [ALL] and to res/xml/locales.xml.
+ * The app's language. To add one: write its texts with tools/languages.py,
+ * then add its tag to [ALL] and to res/xml/locales.xml.
  */
 object Language {
     const val SYSTEM = ""
-    val ALL = listOf(SYSTEM, "en", "es")
+
+    /** Every translation in the app, ordered by the name each language gives itself. */
+    val ALL = listOf(SYSTEM) + listOf(
+        "en", "es", "pt-BR", "fr", "de", "it", "ru", "uk", "pl", "nl", "tr", "id", "vi", "ar", "fa", "he", "hi",
+        "zh-Hans", "zh-Hant", "ja", "ko", "ro", "cs", "sv", "el", "th", "bn", "ur",
+    ).sortedBy { name(it).lowercase() }
 
     fun chosen(c: Context): String =
         if (Build.VERSION.SDK_INT >= 33) {
-            c.getSystemService(LocaleManager::class.java).applicationLocales.let { if (it.isEmpty) SYSTEM else it[0].language }
+            c.getSystemService(LocaleManager::class.java).applicationLocales.let { if (it.isEmpty) SYSTEM else known(it[0]) }
         } else {
             lookPrefs(c).getString("language", SYSTEM).orEmpty()
         }
+
+    /** Android may give back a longer or older form of the tag, such as zh-Hant-TW or iw. */
+    private fun known(locale: Locale): String {
+        val matches = ALL.filter { it != SYSTEM && Locale.forLanguageTag(it).language == locale.language }
+        return matches.find { Locale.forLanguageTag(it).script == locale.script } ?: matches.firstOrNull() ?: SYSTEM
+    }
 
     /** Returns true when the screen must be recreated by the caller. */
     fun choose(c: Context, tag: String): Boolean {
@@ -33,14 +46,35 @@ object Language {
         return true
     }
 
-    /** Applies the choice on Android 12 and older, which can't do it for us. */
+    /**
+     * Applies the choice on Android 12 and older, which can't do it for us. Everywhere, writes numbers
+     * with the digits 0 to 9, because only some would change to those of the language.
+     */
     fun wrap(c: Context): Context {
-        if (Build.VERSION.SDK_INT >= 33) return c
-        val tag = chosen(c).ifEmpty { return c }
-        return c.createConfigurationContext(Configuration().apply { setLocale(Locale.forLanguageTag(tag)) })
+        val now = c.resources.configuration.locales[0]
+        val chosen = if (Build.VERSION.SDK_INT >= 33) SYSTEM else chosen(c)
+        val wanted = withPlainDigits(if (chosen == SYSTEM) now else Locale.forLanguageTag(chosen))
+        if (wanted == now) return c
+        return c.createConfigurationContext(Configuration().apply { setLocale(wanted) })
+    }
+
+    private fun withPlainDigits(l: Locale) =
+        if (DecimalFormatSymbols.getInstance(l).zeroDigit == '0') l
+        else Locale.Builder().setLocale(l).setUnicodeLocaleKeyword("nu", "latn").build()
+
+    /** Changes whenever the texts of [c] would be in another language. */
+    fun key(c: Context): String = c.resources.configuration.locales.toLanguageTags() + if (Build.VERSION.SDK_INT >= 33) "" else chosen(c)
+
+    /** A text in the phone's own language, for someone who can't read the one the app is in. */
+    fun phoneText(c: Context, text: Int): String {
+        val phone = if (Build.VERSION.SDK_INT >= 33) c.getSystemService(LocaleManager::class.java).systemLocales
+        else Resources.getSystem().configuration.locales
+        return c.createConfigurationContext(Configuration().apply { setLocales(phone) }).getString(text)
     }
 
     /** Each language in its own words. */
-    fun name(tag: String): String =
-        Locale.forLanguageTag(tag).let { l -> l.getDisplayLanguage(l).replaceFirstChar { it.titlecase(l) } }
+    fun name(tag: String): String = Locale.forLanguageTag(tag).let { l ->
+        val name = if (l.script.isEmpty() && l.country.isEmpty()) l.getDisplayLanguage(l) else l.getDisplayName(l)
+        name.replaceFirstChar { it.titlecase(l) }
+    }
 }
