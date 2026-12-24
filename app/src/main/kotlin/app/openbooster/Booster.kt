@@ -160,12 +160,11 @@ object Booster {
 
     /** Applies and remembers [new], turning the booster on if needed. */
     fun change(new: Sound) {
-        val before = sound.boost
+        val before = sound
         sound = limited(new)
-        if (on && new.boost > sound.boost && before < sound.boost) Vibes.happened(context, Vibes.Event.LIMIT)
-        if (!on) Vibes.happened(context, Vibes.Event.ON)
+        if (on && new.boost > sound.boost && before.boost < sound.boost) Vibes.happened(context, Vibes.Event.LIMIT)
         boosts[output] = sound.boost
-        unsaved = true
+        if (sound != before) unsaved = true
         if (on) applySoon() else {
             on = true
             switched()
@@ -175,6 +174,7 @@ object Booster {
 
     private var switchedAt = 0L
     private val settle = Runnable {
+        Vibes.happened(context, if (on) Vibes.Event.ON else Vibes.Event.OFF)
         if (on) {
             apply(stayPaused = true)
             lookForOthers()
@@ -183,7 +183,7 @@ object Booster {
 
     /**
      * Makes the effects follow [on]: at once, or after a pause while it is being switched back and
-     * forth. Making and removing effects is slow, and only the last position can be heard.
+     * forth. Making and removing effects is slow, and only the last position can be heard or felt.
      */
     private fun switched() {
         val now = SystemClock.uptimeMillis()
@@ -211,19 +211,13 @@ object Booster {
     fun setBoost(c: Context, db: Float) {
         val wasOn = on
         change(sound.copy(boost = db))
-        if (wasOn) return
-        try {
-            BoosterService.keepAlive(c)
-        } catch (e: IllegalStateException) { // Android refuses this in some background states.
-            Log.w("OpenBooster", "Can't start in the background", e)
-            turnOff()
-        }
+        if (!wasOn) BoosterService.keepAlive(c)
     }
 
     /** Releases every effect, always [atOnce] if asked to. The next start is at 0 dB again, unless booster memory is on. */
     fun turnOff(atOnce: Boolean = false) {
         val was = on
-        if (on) Vibes.happened(context, Vibes.Event.OFF)
+        if (was && atOnce) Vibes.happened(context, Vibes.Event.OFF)
         saveSound()
         on = false
         boosts.clear()

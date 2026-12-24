@@ -52,7 +52,7 @@ abstract class PageActivity : Activity() {
 
     /** Bring one control up to date each. */
     protected val updates = mutableListOf<() -> Unit>()
-    private val listener = ::show
+    private val listener = NextFrame(::show)
     private val volumeObserver = VolumeObserver(handler, ::show)
 
     override fun attachBaseContext(base: Context) = super.attachBaseContext(Theme.base(Language.wrap(base)))
@@ -88,12 +88,21 @@ abstract class PageActivity : Activity() {
         Booster.listeners += listener
         contentResolver.registerContentObserver(Settings.System.CONTENT_URI, true, volumeObserver)
         Booster.refresh()
+        listener.cancel()
+        show() // At once, so that the first picture is already right.
+    }
+
+    /** Android puts switches back to where they were before, for example, the phone was turned. That may be out of date. */
+    override fun onRestoreInstanceState(state: Bundle) {
+        super.onRestoreInstanceState(state)
+        show()
     }
 
     override fun onStop() {
         started = false
         open--
         Booster.listeners -= listener
+        listener.cancel()
         contentResolver.unregisterContentObserver(volumeObserver)
         volumeObserver.cancel()
         Booster.refresh()
@@ -465,12 +474,14 @@ abstract class PageActivity : Activity() {
         Booster.change(sound)
         if (Booster.on && !wasOn) {
             BoosterService.keepAlive(this)
-            askForNotifications()
+            // Not at once: the question would catch the next taps of someone who is still tapping.
+            handler.removeCallbacks(askForNotifications)
+            handler.postDelayed(askForNotifications, 600)
         }
     }
 
-    protected fun askForNotifications() {
-        if (Build.VERSION.SDK_INT >= 33 &&
+    private val askForNotifications = Runnable {
+        if (started && Booster.on && Build.VERSION.SDK_INT >= 33 &&
             checkSelfPermission(Manifest.permission.POST_NOTIFICATIONS) != PackageManager.PERMISSION_GRANTED
         ) requestPermissions(arrayOf(Manifest.permission.POST_NOTIFICATIONS), 0)
     }

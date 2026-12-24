@@ -13,6 +13,7 @@ import android.graphics.drawable.Icon
 import android.os.Build
 import android.os.Handler
 import android.os.Looper
+import android.util.Log
 import android.widget.RemoteViews
 import android.widget.Toast
 
@@ -70,9 +71,14 @@ class BoosterService : Service() {
         } else {
             startForeground(ID, n)
         }
-        refresh()
-        alive = Booster.on
-        return if (Booster.on) START_STICKY else START_NOT_STICKY
+        alive = true
+        if (Booster.on) refresh() else {
+            // Already off again. Stops a little later, because someone may still be switching back and forth.
+            listener()
+            BoosterWidget.refresh(this)
+            BoosterTile.refresh(this)
+        }
+        return START_STICKY
     }
 
     override fun onDestroy() {
@@ -175,9 +181,15 @@ class BoosterService : Service() {
         /** True while the service runs and isn't about to stop, so that it notices changes by itself. */
         private var alive = false
 
-        /** Starts the service, if needed, after the booster was turned on. */
+        /** Starts the service, if needed, after the booster was turned on. Turns it off again if that isn't possible. */
         fun keepAlive(c: Context) {
-            if (!alive) send(c, KEEP_ALIVE)
+            if (alive) return
+            try {
+                send(c, KEEP_ALIVE)
+            } catch (e: IllegalStateException) { // Android refuses this in the background, such as for a tap just before leaving.
+                Log.w("OpenBooster", "Can't start in the background", e)
+                Booster.turnOff()
+            }
         }
 
         fun send(c: Context, action: String) {

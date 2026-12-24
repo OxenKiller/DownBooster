@@ -35,7 +35,7 @@ class Panel(private val base: Context, private val type: Int, private val onHide
     private val windows = base.getSystemService(WindowManager::class.java)
     private val handler = Handler(Looper.getMainLooper())
     private val hideLater = Runnable { hide() }
-    private val listener: () -> Unit = { refresh() }
+    private val listener = NextFrame(::refresh)
     private val volumes = VolumeObserver(handler, ::refresh)
     private var context: Context = base
     private var view: View? = null
@@ -99,6 +99,7 @@ class Panel(private val base: Context, private val type: Int, private val onHide
         view = null
         handler.removeCallbacks(hideLater)
         Booster.listeners -= listener
+        listener.cancel()
         base.contentResolver.unregisterContentObserver(volumes)
         volumes.cancel()
         bars.clear()
