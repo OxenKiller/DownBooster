@@ -13,6 +13,7 @@ import android.os.Looper
 import android.provider.Settings
 import android.text.TextUtils
 import android.util.Log
+import android.util.TypedValue
 import android.view.Gravity
 import android.view.HapticFeedbackConstants
 import android.view.MotionEvent
@@ -176,7 +177,7 @@ class Panel(private val base: Context, private val type: Int, private val onHide
             isHorizontalScrollBarEnabled = false
             addView(row)
         }, LinearLayout.LayoutParams(LinearLayout.LayoutParams.WRAP_CONTENT, LinearLayout.LayoutParams.WRAP_CONTENT).apply { gravity = Gravity.CENTER_HORIZONTAL })
-        val buttons = LinearLayout(context)
+        val buttons = LinearLayout(context).apply { isBaselineAligned = false }
         val choices = Options.buttons.map { button ->
             button to action(button.label) {
                 when (button) {
@@ -194,7 +195,10 @@ class Panel(private val base: Context, private val type: Int, private val onHide
             buttons.addView(view)
             movable(view, view, button, choices, { Options.buttons }) { Options.buttons = it }
         }
-        all.addView(buttons, LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT).apply { topMargin = dp(8) })
+        all.addView(buttons, LinearLayout.LayoutParams(LinearLayout.LayoutParams.WRAP_CONTENT, LinearLayout.LayoutParams.WRAP_CONTENT).apply {
+            topMargin = dp(8)
+            gravity = Gravity.CENTER_HORIZONTAL
+        })
         return all
     }
 
@@ -339,9 +343,10 @@ class Panel(private val base: Context, private val type: Int, private val onHide
             gravity = Gravity.CENTER
             maxLines = 1
             ellipsize = TextUtils.TruncateAt.END
+            shrinkToFit(11)
             setTextColor(context.themeColor(R.attr.obTextDim))
             importantForAccessibility = View.IMPORTANT_FOR_ACCESSIBILITY_NO // The slider says it.
-            layoutParams = LinearLayout.LayoutParams(dp(maxOf(56, (56 * scale).toInt())), LinearLayout.LayoutParams.WRAP_CONTENT)
+            layoutParams = LinearLayout.LayoutParams(dp(maxOf(56, (56 * scale).toInt())), dp(18))
         }
         return LinearLayout(context).apply {
             orientation = LinearLayout.VERTICAL
@@ -355,11 +360,19 @@ class Panel(private val base: Context, private val type: Int, private val onHide
 
     private fun action(label: Int, action: () -> Unit) = Button(context, null, 0, R.style.Quick).apply {
         setText(label)
+        maxLines = 1
+        setPadding(dp(6), 0, dp(6), 0)
+        setAutoSizeTextTypeWithDefaults(TextView.AUTO_SIZE_TEXT_TYPE_NONE) // The panel grows with long words instead.
+        textSize = 10f
         minWidth = 0
         setOnClickListener { action() }
-        layoutParams = LinearLayout.LayoutParams(0, dp(44), 1f).apply { setMargins(dp(2), 0, dp(2), 0) }
-        minimumWidth = dp(56)
+        layoutParams = LinearLayout.LayoutParams(LinearLayout.LayoutParams.WRAP_CONTENT, dp(44)).apply { setMargins(dp(2), 0, dp(2), 0) }
+        minimumWidth = dp(36)
     }
+
+    /** Some languages need long words where there is little room. */
+    private fun TextView.shrinkToFit(largest: Int) =
+        setAutoSizeTextTypeUniformWithConfiguration(6, largest, 1, TypedValue.COMPLEX_UNIT_SP)
 
     private fun open(screen: Class<*>) {
         hide()

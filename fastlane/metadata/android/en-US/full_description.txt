@@ -1,0 +1,24 @@
+Turn your phone up past 100%, shape the sound, and keep it private.
+
+DownBooster is a free, open-source volume booster, equalizer and sound panel. It has no ads, no trackers, no accounts and nothing to buy. It doesn't even have permission to use the internet, so nothing can leave your phone.
+
+Louder
+- Boost by up to +30 dB, for everything or only for the apps you choose
+- Give each app a volume of its own
+- Measure your speaker with and without the boost, to see that it works
+
+Your sound
+- Equalizer with 5 to 31 bands and 24 presets, plus your own
+- Bass boost, sub-bass and virtualizer
+- Separate settings for the speaker, wired headphones and Bluetooth
+
+Always in reach
+- Floating button and sound panel above other apps
+- Volume keys, notification, widget and Quick Settings tile
+
+Yours
+- 11 themes, or any color for every part
+- Move, add or remove tabs, sliders and buttons
+- 28 languages, all built in
+
+Start low: high boost can damage your hearing and small speakers. Phones handle sound differently, so some sounds or phones may not get louder. Phone calls are not boosted.

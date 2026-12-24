@@ -148,6 +148,8 @@ needed for anything else, except that playing apps at the same time needs one of
 - Android can silence the standard boost method while a music app uses effects of its own. The
   **Advanced (DynamicsProcessing)** method avoids that on most phones.
 - Some phones accept an effect but ignore it. Some sound skips effects, and phone calls are not boosted.
+- On older Android versions, force-closing another equalizer while it runs can block every booster until
+  the phone restarts. Seen on Android 9.
 - The virtualizer is subtle, and meant for headphones.
 - If Android stops the app while it boosts single apps, the playing app keeps that boost until you open
   DownBooster again. Older Android versions can also block the normal boost until the phone restarts;
