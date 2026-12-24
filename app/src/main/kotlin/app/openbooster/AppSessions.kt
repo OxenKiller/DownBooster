@@ -54,8 +54,15 @@ class AppSessions(private val context: Context, private val onChange: () -> Unit
                 return
             }
             if (session <= 0 || (app != null && !believable(app, if (Build.VERSION.SDK_INT >= 34) sentFromUid else Process.INVALID_UID))) return
+            // No app may take over or silence what another one announced, or push the others off the list.
+            val owner = announced[session]
+            if (app != null && owner != null && owner != app) return
             announced.remove(session)
-            if (intent.action == AudioEffect.ACTION_OPEN_AUDIO_EFFECT_CONTROL_SESSION && app != null) announced[session] = app
+            if (intent.action == AudioEffect.ACTION_OPEN_AUDIO_EFFECT_CONTROL_SESSION && app != null) {
+                val its = announced.filterValues { it == app }.keys
+                if (its.size >= MOST_EACH) announced.remove(its.first())
+                announced[session] = app
+            }
             while (announced.size > MOST) announced.remove(announced.keys.first())
             refresh()
         }
@@ -192,6 +199,8 @@ class AppSessions(private val context: Context, private val onChange: () -> Unit
         private const val TAG = "OpenBooster"
         /** Phones have room for only so many effects. */
         private const val MOST = 24
+        /** Announced by one app at the same time. Players have one or two. */
+        private const val MOST_EACH = 4
         private const val USER_RANGE = 100_000
         private const val NO_ICON = "uid:"
         private const val SESSION = "sessionId:"

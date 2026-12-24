@@ -1,0 +1,3 @@
+- Safer: no app can take over, silence or crowd out what a music player announces.
+- Safer: other apps can't slip their screens in between DownBooster's (Android 9 and 10).
+- A broken or malicious preset file no longer closes the app.

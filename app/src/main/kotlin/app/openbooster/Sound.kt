@@ -167,7 +167,11 @@ object Eq {
 
     /** @throws JSONException when this isn't a preset file. */
     fun fromFile(text: String, bands: EqBands): Map<String, List<Float>> {
-        val json = JSONObject(text)
+        val json = try {
+            JSONObject(text)
+        } catch (e: StackOverflowError) { // Made with thousands of brackets inside each other.
+            throw JSONException("Nested too deeply")
+        }
         if (json.optString("format") != FILE_FORMAT) throw JSONException("Not a preset file")
         val presets = json.getJSONObject("presets")
         return presets.keys().asSequence().take(500).associate { name ->
