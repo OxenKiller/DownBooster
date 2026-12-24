@@ -101,12 +101,29 @@ abstract class PageActivity : Activity() {
     }
 
     /** Called whenever anything may have changed. */
-    protected open fun show() = updates.forEach { it() }
+    protected open fun show() {
+        var i = 0
+        while (i < updates.size) updates[i++]() // Opening a card for the first time adds more.
+    }
 
     /** Adds to [updates] something inside [parent]. A closed card waits until it is opened, which updates everything again. */
     protected fun update(parent: Int, action: () -> Unit) {
         val holder = findViewById<View>(parent)
-        updates += { if (holder.tag != GROUP || holder.visibility == View.VISIBLE) action() }
+        updates += { if (holder.tag != GROUP || opened(holder)) action() }
+    }
+
+    /**
+     * Whether neither [card] nor the page that it is on is closed. Android makes the whole window
+     * invisible, but not gone, while another app is in front, and it must be current on return.
+     */
+    private fun opened(card: View) = generateSequence(card) { it.parent as? View }.none { it.visibility == View.GONE }
+
+    /** What to put in each card once it is opened. */
+    private val waiting = mutableMapOf<Int, () -> Unit>()
+
+    /** Fills the card [group] with [add] the first time that it is open, so that the page appears faster. */
+    protected fun whenOpen(group: Int, add: () -> Unit) {
+        waiting[group] = add
     }
 
     /** Setting even the same text makes Android measure the page again. */
@@ -223,6 +240,7 @@ abstract class PageActivity : Activity() {
         }
         updates += {
             val open = key in Options.openGroups
+            if (open) waiting.remove(id)?.invoke()
             body.visibility = if (open) View.VISIBLE else View.GONE
             card.findViewById<View>(R.id.group_arrow).rotation = if (open) 180f else 0f
             about.put(summary())

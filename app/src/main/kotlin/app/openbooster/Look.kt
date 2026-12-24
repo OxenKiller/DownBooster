@@ -22,6 +22,9 @@ object Language {
         "zh-Hans", "zh-Hant", "ja", "ko", "ro", "cs", "sv", "el", "th", "bn", "ur",
     )
 
+    /** How many entries [ALL] has, known without the slow part. */
+    val count get() = TAGS.size + 1
+
     /** Every translation in the app, ordered by the name each language gives itself. Slow to find out, so only when asked for. */
     val ALL by lazy { listOf(SYSTEM) + TAGS.sortedBy { name(it).lowercase() } }
 

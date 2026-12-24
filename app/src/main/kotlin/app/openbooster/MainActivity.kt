@@ -394,77 +394,91 @@ class MainActivity : BoostPage() {
         fun card(key: String, title: Int, icon: Int, about: Int) = group(R.id.page_settings, key, title, icon) { getString(about) }
 
         val boosting = card("boost", R.string.group_boost, R.drawable.ic_boost, R.string.group_boost_about)
-        choice(boosting, R.string.max_boost, MAX_BOOSTS, { Booster.maxBoost }, { Booster.changeSettings(maxBoost = it) }, format = ::db)
-        choice(boosting, R.string.bass_intensity, BASS_LEVELS, { Booster.bassDb }, { Booster.changeSettings(bassDb = it) }, format = ::db)
-        toggle(boosting, R.string.loud_ask, { !Booster.loudAllowed }) { Booster.allowLoud(!it) }
-        choice(
-            boosting, R.string.engine, Engine.entries.indices.toList(),
-            { Booster.engine.ordinal }, { Booster.changeSettings(engine = Engine.entries[it]) },
-        ) { getString(Engine.entries[it].label) }
-        val engineNote = note(boosting, R.string.engine_hint)
-        update(boosting) {
-            val hint = getString(R.string.engine_hint)
-            engineNote.put(Booster.activeEngine?.let {
-                hint + " " + getString(R.string.engine_now, getString(it.label))
-            } ?: hint)
+        whenOpen(boosting) {
+            choice(boosting, R.string.max_boost, MAX_BOOSTS, { Booster.maxBoost }, { Booster.changeSettings(maxBoost = it) }, format = ::db)
+            choice(boosting, R.string.bass_intensity, BASS_LEVELS, { Booster.bassDb }, { Booster.changeSettings(bassDb = it) }, format = ::db)
+            toggle(boosting, R.string.loud_ask, { !Booster.loudAllowed }) { Booster.allowLoud(!it) }
+            choice(
+                boosting, R.string.engine, Engine.entries.indices.toList(),
+                { Booster.engine.ordinal }, { Booster.changeSettings(engine = Engine.entries[it]) },
+            ) { getString(Engine.entries[it].label) }
+            val engineNote = note(boosting, R.string.engine_hint)
+            update(boosting) {
+                val hint = getString(R.string.engine_hint)
+                engineNote.put(Booster.activeEngine?.let {
+                    hint + " " + getString(R.string.engine_now, getString(it.label))
+                } ?: hint)
+            }
+            note(boosting, R.string.outputs_hint)
         }
-        note(boosting, R.string.outputs_hint)
 
         // Its heading shows both settings, so they can be found and read without opening it.
         fun timer(minutes: Int) = if (minutes > 0) getString(R.string.minutes, minutes) else getString(R.string.off)
         val saving = group(R.id.page_settings, "timer", R.string.group_timer, R.drawable.ic_timer) {
             getString(R.string.group_timer_about, timer(Booster.timerMinutes), getString(if (Booster.memory) R.string.yes_on else R.string.off))
         }
-        choice(saving, R.string.timer, TIMERS, { Booster.timerMinutes }, Booster::setTimer, { Booster.on }, ::timer)
-        toggle(saving, R.string.memory, { Booster.memory }) { Booster.changeSettings(memory = it) }
-        note(saving, R.string.memory_hint)
+        whenOpen(saving) {
+            choice(saving, R.string.timer, TIMERS, { Booster.timerMinutes }, Booster::setTimer, { Booster.on }, ::timer)
+            toggle(saving, R.string.memory, { Booster.memory }) { Booster.changeSettings(memory = it) }
+            note(saving, R.string.memory_hint)
+        }
 
         val volume = card("volume", R.string.group_volume, R.drawable.ic_volume, R.string.group_volume_about)
-        toggle(volume, R.string.manner, { Options.manner }) { Options.manner = it }
-        note(volume, R.string.manner_hint)
-        choice(volume, R.string.boost_step, BOOST_STEPS, { Options.boostStep }, { Options.boostStep = it }) {
-            getString(R.string.db, it / 10f)
+        whenOpen(volume) {
+            toggle(volume, R.string.manner, { Options.manner }) { Options.manner = it }
+            note(volume, R.string.manner_hint)
+            choice(volume, R.string.boost_step, BOOST_STEPS, { Options.boostStep }, { Options.boostStep = it }) {
+                getString(R.string.db, it / 10f)
+            }
+            choice(volume, R.string.volume_step, VOLUME_STEPS, { Options.volumeStep }, { Options.volumeStep = it }) { it.toString() }
+            note(volume, R.string.step_hint)
         }
-        choice(volume, R.string.volume_step, VOLUME_STEPS, { Options.volumeStep }, { Options.volumeStep = it }) { it.toString() }
-        note(volume, R.string.step_hint)
 
         val panel = card("panel", R.string.group_panel, R.drawable.ic_panel, R.string.group_panel_about)
-        toggle(panel, R.string.floating, { Booster.floating && FloatingButton.allowed(this) }, ::setFloating)
-        note(panel, R.string.floating_hint)
-        button(panel, { getString(R.string.panel_title) }) { open(PanelActivity::class.java) }
+        whenOpen(panel) {
+            toggle(panel, R.string.floating, { Booster.floating && FloatingButton.allowed(this) }, ::setFloating)
+            note(panel, R.string.floating_hint)
+            button(panel, { getString(R.string.panel_title) }) { open(PanelActivity::class.java) }
+        }
 
         val look = card("look", R.string.group_look, R.drawable.ic_look, R.string.group_look_about)
-        choice(look, R.string.language, Language.ALL.indices.toList(), { Language.ALL.indexOf(Language.chosen(this)) }, {
-            if (Language.choose(this, Language.ALL[it])) recreate() else show()
-        }) { i -> Language.ALL.getOrNull(i)?.ifEmpty { null }?.let(Language::name) ?: getString(R.string.system_language) }
-        val inPhoneLanguage by lazy { Language.phoneText(this, R.string.phone_language) }
-        val phoneLanguage = button(look, { inPhoneLanguage }) {
-            if (Language.choose(this, Language.SYSTEM)) recreate() else show()
+        whenOpen(look) {
+            choice(look, R.string.language, List(Language.count) { it }, { Language.ALL.indexOf(Language.chosen(this)) }, {
+                if (Language.choose(this, Language.ALL[it])) recreate() else show()
+            }) { i -> Language.ALL.getOrNull(i)?.ifEmpty { null }?.let(Language::name) ?: getString(R.string.system_language) }
+            val inPhoneLanguage by lazy { Language.phoneText(this, R.string.phone_language) }
+            val phoneLanguage = button(look, { inPhoneLanguage }) {
+                if (Language.choose(this, Language.SYSTEM)) recreate() else show()
+            }
+            update(look) { phoneLanguage.visibility = if (Language.chosen(this) == Language.SYSTEM) View.GONE else View.VISIBLE }
+            button(look, { setting(R.string.theme, getString(Theme.chosen(this).label)) }) { open(ThemeActivity::class.java) }
+            button(look, { getString(R.string.customize_eq) }) { openCustomize(Tab.EQUALIZER) }
+            button(look, { getString(R.string.customize_boost) }) { openCustomize(Tab.BOOST) }
+            val strengths = resources.getStringArray(R.array.vibration_levels)
+            choice(look, R.string.vibration, strengths.indices.toList(), { Booster.vibration }, {
+                Booster.changeSettings(vibration = it)
+                tick(boost)
+            }) { strengths[it] }
+            button(look, { getString(R.string.vibe_title) }) { open(VibrationActivity::class.java) }
         }
-        update(look) { phoneLanguage.visibility = if (Language.chosen(this) == Language.SYSTEM) View.GONE else View.VISIBLE }
-        button(look, { setting(R.string.theme, getString(Theme.chosen(this).label)) }) { open(ThemeActivity::class.java) }
-        button(look, { getString(R.string.customize_eq) }) { openCustomize(Tab.EQUALIZER) }
-        button(look, { getString(R.string.customize_boost) }) { openCustomize(Tab.BOOST) }
-        val strengths = resources.getStringArray(R.array.vibration_levels)
-        choice(look, R.string.vibration, strengths.indices.toList(), { Booster.vibration }, {
-            Booster.changeSettings(vibration = it)
-            tick(boost)
-        }) { strengths[it] }
-        button(look, { getString(R.string.vibe_title) }) { open(VibrationActivity::class.java) }
 
         val tools = card("tools", R.string.group_tools, R.drawable.ic_apps, R.string.group_tools_about)
-        button(tools, { getString(R.string.together_title) }) { open(TogetherActivity::class.java) }
-        button(tools, { getString(R.string.apps_title) }) { open(AppsActivity::class.java) }
-        button(tools, { getString(R.string.voice_title) }) { open(VoiceActivity::class.java) }
+        whenOpen(tools) {
+            button(tools, { getString(R.string.together_title) }) { open(TogetherActivity::class.java) }
+            button(tools, { getString(R.string.apps_title) }) { open(AppsActivity::class.java) }
+            button(tools, { getString(R.string.voice_title) }) { open(VoiceActivity::class.java) }
+        }
 
         val help = card("help", R.string.group_help, R.drawable.ic_help, R.string.group_help_about)
-        button(help, { getString(R.string.report) }) { report() }
-        button(help, { getString(R.string.tips) }) { phoneTips() }
-        button(help, { getString(R.string.faq) }) { message(R.string.faq, pairs(resources.getStringArray(R.array.faq).toList())) }
-        button(help, { getString(R.string.permissions) }) { message(R.string.permissions, permissionList()) }
-        button(help, { getString(R.string.source) }) { openSource() }
-        button(help, { getString(R.string.license) }) {
-            message(R.string.license, resources.openRawResource(R.raw.license).bufferedReader().use { it.readText() })
+        whenOpen(help) {
+            button(help, { getString(R.string.report) }) { report() }
+            button(help, { getString(R.string.tips) }) { phoneTips() }
+            button(help, { getString(R.string.faq) }) { message(R.string.faq, pairs(resources.getStringArray(R.array.faq).toList())) }
+            button(help, { getString(R.string.permissions) }) { message(R.string.permissions, permissionList()) }
+            button(help, { getString(R.string.source) }) { openSource() }
+            button(help, { getString(R.string.license) }) {
+                message(R.string.license, resources.openRawResource(R.raw.license).bufferedReader().use { it.readText() })
+            }
         }
     }
 
