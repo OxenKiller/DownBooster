@@ -1,0 +1,127 @@
+Salvar com um nome existente substitui o anterior.
+Arraste pelas barras para desenhar uma curva ou cole uma curva GraphicEQ, como as correções para fones do projeto AutoEq.
+O alto-falante, os fones com fio e o Bluetooth lembram cada um os próprios ajustes de som.
+O virtualizador é mais perceptível em fones. Os alto-falantes de celular são pequenos demais para tocar subgraves.
+%1$s não está funcionando: este celular recusou.
+%1$s não está funcionando: outro app de áudio assumiu o controle. Feche esse app e depois desligue e ligue o DownBooster.
+Se o reforço ou o equalizador não fizer diferença, escolha Avançado. O Android pode silenciar o outro método enquanto um app de música usa o próprio equalizador. Mudar isto volta o reforço para 0 dB.
+Às vezes o Android ignora o reforço sem avisar este app. Se o som não ficar mais alto, o DownBooster pode usar outro método.
+Mede o volume real do alto-falante, com e sem o reforço. Pausa sua música e toca um zumbido constante por cerca de 15 segundos no volume de mídia atual. Deixe o celular parado em um lugar silencioso e não cubra o alto-falante nem o microfone.
+Comparando. O zumbido vai alternar entre original e com reforço por cerca de 15 segundos.
+Mais alto, mas menos do que o ajustado. O alto-falante pode estar no limite ou o ambiente é barulhento. Tente um volume de mídia menor.
+O reforço não chega ao alto-falante. Em Configurações, mude o método de reforço para Avançado e verifique de novo.
+Sem diferença clara. O alto-falante pode estar no limite. Diminua o volume de mídia e verifique de novo.
+O microfone não ouve nada. Verifique se o acesso ao microfone está ligado nas configurações rápidas do celular.
+O microfone ou o alto-falante não está disponível. Outro app ou uma ligação pode estar usando.
+Primeiro aumente o reforço para pelo menos +3 dB.
+Isto só funciona com o alto-falante do celular.
+Primeiro aumente um pouco o volume de mídia.
+O ambiente está mais alto que o celular, então não dá para medir. Aumente o volume de mídia ou vá para um lugar mais silencioso e verifique de novo.
+Só o volume é medido. Nenhum som é gravado ou salvo, e este app não tem acesso à internet. Os níveis são relativos, não de um medidor calibrado.
+O reforço voltou para 0 dB. Agora aumente para %1$s e ouça de novo.
+Nenhum dos métodos funcionou. Um relatório com o modelo do seu celular nos ajuda a corrigir.
+Abrir o GitHub copia este relatório, mas não envia nada. Se quiser relatar, cole lá. Os relatos no GitHub são públicos e exigem uma conta. Leia antes:
+Nada é enviado. Você pode copiar este relatório e compartilhar por conta própria:
+Um pequeno botão sobre os outros apps enquanto o reforço está ligado. Toque para ver os controles, arraste para mover ou segure e deslize para cima ou para baixo para mudar o reforço. Solte sobre o × para ocultá-lo até abrir o DownBooster de novo, ou sobre o símbolo de energia para desligá-lo.
+Permita que o DownBooster apareça sobre outros apps e depois volte aqui.
+Um reforço tão grande pode distorcer o som e danificar os alto-falantes e a sua audição. Aumente devagar.
+Essa predefinição foi feita para outro equalizador.
+Deixa as notas graves mais fortes, como bateria e baixo. Se o som estalar, diminua.
+Aumenta só as notas mais graves de todas. Alto-falantes de celular não conseguem tocá-las, então use bons fones ou uma caixa grande.
+Deixa o som mais amplo, como se a música estivesse à sua volta. Funciona em fones e alto-falantes e é mais perceptível em fones.
+Deixa a fala baixa mais alta e segura sons altos repentinos. Bom para filmes, podcasts e tarde da noite.
+O virtualizador está desligado: este celular não tem esse efeito.
+Os graves estão desligados: este celular não tem esse efeito.
+Desligado: sempre começa em 0 dB. Ligado: começa no seu último reforço, mas nunca acima de +12 dB.
+Barras na página Reforço que acompanham a música, medidas antes do reforço.
+O Android pede a permissão do microfone antes que qualquer app possa analisar o som que está tocando. As barras leem a própria música, não o microfone. Nada é gravado ou salvo, e este app não tem acesso à internet.
+As barras de espectro precisam da permissão do microfone.
+Este celular não permite barras de espectro.
+O código-fonte ainda não foi publicado na internet.
+Aplica o reforço e o equalizador e muda o volume de mídia.
+Mantém o reforço ligado enquanto você usa outros apps.
+Opcional. Mostra os controles de reforço em uma notificação.
+Opcional. Só para o teste de som, as barras de espectro e o modificador de voz. Só o modificador de voz salva som, e apenas quando você toca em Gravar.
+O DownBooster não tem a permissão de internet, então não pode enviar nada a lugar nenhum.
+Este celular não deixa os apps mostrarem botões flutuantes.
+Samsung: se o reforço soar errado ou não fizer nada, abra Configurações > Sons e vibração > Qualidade de som e efeitos. Desligue o Dolby Atmos e, se houver um amplificador UHQ, deixe apenas a ampliação de bits. O app Sound Assistant também pode interferir.
+Xiaomi, Redmi e POCO: se o reforço ou o equalizador não fizer nada, procure Dolby Atmos ou efeitos sonoros em Configurações e desligue. Se o reforço parar sozinho, permita o Início automático e deixe a economia de bateria deste app sem restrições.
+OnePlus, OPPO e realme: se o reforço ou o equalizador não fizer nada, procure Dolby Atmos ou OReality em Configurações e desligue. Se o reforço parar sozinho, permita a atividade em segundo plano nas configurações de bateria deste app.
+Huawei e Honor: se o reforço ou o equalizador não fizer nada, procure efeitos sonoros, como o Histen, em Configurações e desligue. Se o reforço parar sozinho, defina o gerenciamento manual deste app em Inicialização de apps e permita que rode em segundo plano.
+Sony: se o reforço ou o equalizador não fizer nada, desligue o Dolby Atmos, o DSEE e efeitos parecidos nas configurações de som.
+Se o reforço ou o equalizador não fizer nada, procure Dolby Atmos, efeitos sonoros ou melhoria de áudio em Configurações e desligue.
+Nenhuma mudança? Escolha Avançado como método de reforço e feche outros apps de equalizador ou de volume. Depois use a página Teste para ver se o reforço chega ao alto-falante.
+Para sozinho? Muitos celulares fecham apps para poupar bateria. Abra abaixo as configurações deste app e permita o uso de bateria sem restrições.
+Funciona no alto-falante, mas não no Bluetooth ou em um adaptador USB? Alguns celulares não conseguem aplicar efeitos a som de alta resolução. Escolha um codec Bluetooth mais simples, como SBC, ou desligue a saída de alta resolução.
+O Android protege este volume. Você pode permitir o acesso ao Não perturbe em Configurações, Painel e teclas de volume.
+O Android só deixa um serviço de acessibilidade usar as teclas de volume. O DownBooster o usa para essas teclas e nada mais: não pode ler sua tela, e o app não tem acesso à internet.\n\nNa próxima página, escolha Teclas de volume do DownBooster e ligue. Se o Android disser que é uma configuração restrita, abra as Informações do app DownBooster, toque no menu no topo e escolha Permitir configurações restritas; depois tente de novo.
+Desligado: tudo o que você ouve é reforçado. Ligado: cada app pode ser reforçado ou não, com volume próprio. Funciona enquanto o reforço está ligado.
+Cada app que toca som pode ser controlado separadamente, exceto alguns jogos e sons do sistema.
+Players de música que se anunciam são controlados separadamente. Para outros apps, sua escolha vale para todo o som enquanto o app está aberto.
+Agora só é possível controlar players de música que se anunciam ao Android. Toque abaixo para alcançar outros apps.
+O acesso ao uso deixa o DownBooster ver qual app está aberto, para aplicar sua escolha enquanto você o usa. Não serve para mais nada.\n\nPara controlar cada app separadamente, mesmo em segundo plano, conecte o celular uma vez a um computador com depuração USB e execute:\n\n%1$s
+O painel abre pelo botão flutuante e também pelas teclas de volume, se você ligar essa opção.
+Ligações, tela de bloqueio e câmera mantêm as teclas de volume do Android.
+Segure aumentar volume para a próxima faixa, diminuir volume para a anterior, ou pressione as duas para reproduzir ou pausar.
+Adicione, remova e reordene o que o painel mostra. Você também pode segurar um ícone ou botão no próprio painel e arrastar.
+Mostra o volume próprio de um app ao lado do volume de mídia quando está abaixo de 100% e o app não tem um controle próprio.
+Só é necessário para levar o volume do toque ou das notificações até o silencioso.
+Este celular não tem essa página de configurações.
+Quanto muda ao tocar uma vez em + ou −. O passo do volume também vale para as teclas de volume quando abrem o painel.
+Silencia a mídia no alto-falante enquanto o celular está no silencioso ou em vibrar. Funciona enquanto o reforço ou o painel das teclas de volume está ligado.
+Mais bandas dão um controle mais fino. O método Avançado toca todas; outros métodos as adaptam às bandas do próprio celular. As bandas mais graves se sobrepõem em parte em alguns celulares.
+Opcional. Só para levar o volume do toque ou das notificações até o silencioso.
+Opcional. Só para ver qual app está aberto quando você escolhe apps para reforçar.
+Opcional, e só um computador pode conceder. Encontra o som de cada app, para reforçar apps separadamente.
+Desenhe na linha do tempo: da esquerda para a direita são 2 segundos, mais alto é mais forte. Ou monte com os botões, um décimo de segundo por vez.
+Desenhe na linha do tempo: da esquerda para a direita são 2 segundos. Este celular só vibra com uma força, então fraca, média e forte parecem iguais.
+Este celular não tem motor de vibração, então os padrões podem ser desenhados, mas não sentidos.
+O padrão está cheio. Pode durar 2 segundos.
+Valem só para o DownBooster. Não mudam seu toque nem outros apps.
+Grave sua voz, escolha um efeito e depois ouça, salve ou compartilhe. Funciona com gravações feitas aqui, não em ligações nem em outros apps: o Android não deixa um app mudar o microfone deles.
+A gravação falhou. Outro app ou uma ligação pode estar usando o microfone.
+As gravações ficam neste app, com até 3 minutos cada, até você excluí-las ou remover o app. O microfone só fica ligado enquanto você grava.
+A cópia pequena mostra como vai ficar. O botão de ligar sempre fica no topo.
+Normalmente um app pausa quando outro começa. Os apps escolhidos aqui não interrompem mais os outros, então ambos continuam tocando.
+Isto escolhe todos os %1$d apps. Alguns podem se recusar a tocar. Você pode desfazer.
+Um app comum não tem permissão para mudar isto. É preciso conectar um computador por USB uma vez ou, se preferir, usar o app gratuito Shizuku. Aplicar mostra o comando.
+O Shizuku está ativo, então Aplicar funciona direto.
+Alguns apps se recusam a tocar assim ou perdem os botões de mídia. Se isso acontecer, remova o app e aplique de novo. Desligue isto antes de remover o DownBooster, porque o ajuste fica no Android.
+Não funcionou para todos os apps. Verifique a lista e tente de novo.
+Conecte o celular a um computador com depuração USB e execute isto lá. Depois volte e toque em Pronto, para poder desfazer mais tarde.
+Opcional. Só se você usa o app Shizuku: deixa o DownBooster pedir a ele as mudanças que você escolher.
+%1$s pode não estar funcionando: o Android ainda guarda efeitos de antes de este app ser encerrado. Reinicie o celular ou reforce apps individuais.
+Adicione, remova ou mova. Sem Fechar, toque em qualquer lugar fora do painel para fechá-lo.
+Vários apps ao mesmo tempo, volume por app, modificador de voz
+Botão flutuante, painel de som, teclas de volume
+Relatar um problema, dicas, perguntas, licença
+Número de bandas, predefinições salvas, importar, copiar
+Enquanto um app que você controla está aberto e tocando, as teclas mudam o volume dele e não mexem no volume de mídia. Em 100%, aumentam o volume de mídia. Exige o reforço e "Escolher apps para reforçar" ligados e funciona melhor com o acesso ao uso.
+A primeira abre quando você inicia o app. Reforço e Configurações sempre ficam.
+Dial ou barra, barra do player, espectro e a ordem
+Os subgraves estão desligados: este celular não tem o efeito necessário.
+Se uma cor for difícil de ler no fundo, é usado o tom legível mais próximo.
+A cópia pequena mostra como vai ficar. As predefinições e o botão de ligar sempre ficam no topo.
+Qualquer cor para o painel e o botão flutuante
+Mudar uma delas a torna parte de Meu tema. As cores deixadas em Automático se adaptam às outras.
+Digite seis caracteres de 0 a 9 e de A a F, como FF3B3B.
+Não dá para usar: algo ficaria invisível.
+Algo pode ficar difícil de ler com esta cor.
+Botão flutuante desligado. Você pode ligá-lo de novo em Configurações.
+Botão flutuante oculto. Ele volta quando você abrir o DownBooster.
+Outro equalizador também está ligado para %1$s. Ele se soma ao que você escolhe aqui, então seus ajustes podem soar errados ou parecer não fazer nada. Desligue-o nas configurações de %1$s, geralmente em Equalizador, e toque de novo.
+Isso apaga todas as configurações, predefinições salvas, padrões de vibração e gravações de voz e inicia o app como se fosse recém-instalado. Não é possível desfazer. Exporte ou compartilhe antes o que quiser manter. As permissões do Android não mudam.
+Por que não fica mais alto?
+Alguns celulares ignoram o efeito que o Android oferece. Em Configurações, mude o método de reforço para Avançado e use a página Teste para medir a diferença.
+Por que há pouca diferença acima de +12 dB?
+A maioria das músicas já está perto do máximo, então não sobra espaço. Mais reforço ajuda principalmente vídeos e gravações baixos.
+É seguro?
+Som alto pode danificar a sua audição, e um reforço forte pode danificar alto-falantes pequenos. Aumente devagar e diminua se estalar.
+O que fazem os botões rápidos?
+Até 100% eles ajustam o volume de mídia sem reforço. Acima de 100%, usam o volume de mídia no máximo mais o reforço, até o seu limite.
+Por que o equalizador parou?
+Outro app de áudio pode ter assumido o controle ou seu app de música usa o próprio equalizador. Feche o outro app ou escolha Avançado.
+Ele reforça as ligações?
+Não. O Android não deixa os apps mudarem o som das ligações.
+Por que o reforço começa em 0 dB?
+Para que um ajuste alto nunca surpreenda você. Você pode ligar Lembrar meu reforço em Configurações.

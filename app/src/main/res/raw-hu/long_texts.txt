@@ -1,0 +1,127 @@
+Ha már létezik ilyen név, a mentés lecseréli.
+Húzd végig az ujjad a sávokon görbe rajzolásához, vagy illessz be egy GraphicEQ-görbét, például az AutoEq projekt fejhallgató-korrekcióit.
+A hangszóró, a vezetékes fejhallgató és a Bluetooth mind megjegyzi a saját hangbeállításait.
+A virtualizáló fejhallgatón a legtisztább. A telefonok hangszórói túl kicsik a mélybasszushoz.
+%1$s nem működik: ez a telefon elutasította.
+%1$s nem működik: egy másik hangalkalmazás átvette az irányítást. Zárd be azt az alkalmazást, majd kapcsold ki és be a DownBoostert.
+Ha az erősítésnek vagy a hangszínszabályzónak nincs hatása, válaszd a Haladó módot. Az Android elnémíthatja a másik módot, amíg egy zenelejátszó a saját hangszínszabályzóját használja. A módosítás visszaállítja az erősítést 0 dB-re.
+Az Android néha figyelmen kívül hagyja az erősítést anélkül, hogy jelezné. Ha nem hangosabb, a DownBooster más módot is használhat.
+Megméri, milyen hangos valójában a hangszóró erősítéssel és anélkül. Szünetelteti a zenét, és kb. 15 másodpercig egyenletes zúgást játszik le a jelenlegi médiahangerőn. Tartsd a telefont mozdulatlanul egy csendes szobában, és ne takard el a hangszórót vagy a mikrofont.
+Összehasonlítás. A zúgás kb. 15 másodpercig váltogat az eredeti és az erősített között.
+Hangosabb, de kevésbé, mint a beállított érték. Lehet, hogy a hangszóró elérte a határát, vagy zajos a szoba. Próbáld kisebb médiahangerővel.
+Az erősítés nem jut el a hangszóróhoz. A Beállításokban válaszd a Haladó erősítési módot, majd ellenőrizd újra.
+Nincs egyértelmű különbség. Lehet, hogy a hangszóró elérte a határát. Vedd lejjebb a médiahangerőt, és ellenőrizd újra.
+A mikrofon nem hall semmit. Nézd meg a telefon gyorsbeállításaiban, hogy be van-e kapcsolva a mikrofon-hozzáférés.
+A mikrofon vagy a hangszóró nem érhető el. Lehet, hogy egy másik alkalmazás vagy hívás használja.
+Előbb vedd fel az erősítést legalább +3 dB-re.
+Ez csak a telefon hangszórójával működik.
+Előbb vedd kicsit feljebb a médiahangerőt.
+A szoba hangosabb a telefonnál, ezért ez nem mérhető. Vedd feljebb a médiahangerőt, vagy keress csendesebb helyet, majd ellenőrizd újra.
+Csak a hangerőt méri. Semmilyen hangot nem rögzít vagy ment, és az alkalmazásnak nincs internet-hozzáférése. A szintek viszonylagosak, ez nem hitelesített hangszintmérő.
+Az erősítés ismét 0 dB. Most vedd fel %1$s értékre, és hallgasd meg újra.
+Egyik mód sem működött. Egy jelentés a telefon típusával segít a javításban.
+A GitHub megnyitása vágólapra másolja a jelentést, de semmit sem küld el. Ha be szeretnéd küldeni, ott illeszd be. A GitHub-jelentések nyilvánosak, és GitHub-fiók kell hozzájuk. Előbb olvasd el:
+Semmit sem küldünk el. Másolhatod ezt a jelentést, és te oszthatod meg:
+Kis gomb a többi alkalmazás fölött, amíg az erősítő be van kapcsolva. Koppints rá a csúszkákhoz, húzd az áthelyezéshez, vagy tartsd nyomva és húzd fel vagy le az erősítés módosításához. Ejtsd az × jelre, ha el szeretnéd rejteni a DownBooster következő megnyitásáig, vagy a bekapcsolás jelre, ha ki szeretnéd kapcsolni.
+Engedélyezd, hogy a DownBooster más alkalmazások fölött jelenjen meg, majd gyere vissza.
+Ekkora erősítés torzíthatja a hangot, és károsíthatja a hangszórót és a hallásodat. Lassan emeld.
+Ez a hangzás másik hangszínszabályzóhoz készült.
+Kiemeli a mély hangokat, például a dobot és a basszusgitárt. Ha recseg a hang, vedd lejjebb.
+Csak a legmélyebb hangokat emeli ki. A telefon hangszórója ezeket nem tudja lejátszani, ezért használj jó fejhallgatót vagy nagy hangszórót.
+Szélesebbé teszi a hangot, mintha körülvenne a zene. Fejhallgatón és hangszórón is működik, fejhallgatón a legtisztább.
+Hangosabbá teszi a halk beszédet, és visszafogja a hirtelen hangos hangokat. Jó filmekhez, podcastokhoz és késő estére.
+A virtualizáló ki van kapcsolva: ezen a telefonon nincs ilyen effekt.
+A basszus ki van kapcsolva: ezen a telefonon nincs ilyen effekt.
+Ki: minden indulás 0 dB. Be: az utolsó erősítéssel indul, de sosem +12 dB fölött.
+Sávok az Erősítés oldalon, amelyek a zenét követik; az erősítés előtt mérve.
+Az Android mikrofonengedélyt kér, mielőtt egy alkalmazás láthatná a lejátszott hangot. A sávok magát a zenét olvassák, nem a mikrofont. Semmit sem rögzítünk vagy mentünk, és az alkalmazásnak nincs internet-hozzáférése.
+A spektrumsávokhoz mikrofonengedély kell.
+Ez a telefon nem engedi a spektrumsávokat.
+A forráskód még nincs közzétéve az interneten.
+Alkalmazza az erősítést és a hangszínszabályzót, és módosítja a médiahangerőt.
+Bekapcsolva tartja az erősítést, amíg más alkalmazásokat használsz.
+Nem kötelező. Értesítésben mutatja az erősítés vezérlőit.
+Nem kötelező. Csak a hangteszthez, a spektrumsávokhoz és a hangváltoztatóhoz. Csak a hangváltoztató ment hangot, és csak akkor, ha megnyomod a Felvétel gombot.
+A DownBoosternek nincs internetengedélye, ezért sehová sem tud semmit küldeni.
+Ez a telefon nem engedi az alkalmazásoknak a lebegő gombokat.
+Samsung: ha az erősítés rosszul szól vagy nincs hatása, nyisd meg: Beállítások > Hangok és rezgés > Hangminőség és effektusok. Kapcsold ki a Dolby Atmost, és ha van UHQ felskálázó, állítsd csak bitfelskálázásra. A Sound Assistant alkalmazás is zavarhatja.
+Xiaomi, Redmi és POCO: ha az erősítésnek vagy a hangszínszabályzónak nincs hatása, keresd meg a Beállításokban a Dolby Atmost vagy a hangeffekteket, és kapcsold ki. Ha az erősítő magától leáll, engedélyezd az Automatikus indítást, és az akkumulátorkímélőt állítsd korlátozás nélkülire ennél az alkalmazásnál.
+OnePlus, OPPO és realme: ha az erősítésnek vagy a hangszínszabályzónak nincs hatása, keresd meg a Beállításokban a Dolby Atmost vagy az OReality funkciót, és kapcsold ki. Ha az erősítő magától leáll, engedélyezd a háttértevékenységet az alkalmazás akkumulátor-beállításaiban.
+Huawei és Honor: ha az erősítésnek vagy a hangszínszabályzónak nincs hatása, keresd meg a Beállításokban a hangeffekteket, például a Histent, és kapcsold ki. Ha az erősítő magától leáll, az Alkalmazásindítás alatt állítsd kézi kezelésre ezt az alkalmazást, és engedélyezd a háttérben futást.
+Sony: ha az erősítésnek vagy a hangszínszabályzónak nincs hatása, kapcsold ki a Dolby Atmost, a DSEE-t és a hasonló effekteket a hangbeállításokban.
+Ha az erősítésnek vagy a hangszínszabályzónak nincs hatása, keresd meg a Beállításokban a Dolby Atmost, a hangeffekteket vagy a hangjavítást, és kapcsold ki.
+Semmi változás? Válaszd a Haladó erősítési módot, és zárd be a többi hangszínszabályzó vagy erősítő alkalmazást. Ezután a Teszt oldalon nézd meg, eljut-e az erősítés a hangszóróhoz.
+Magától leáll? Sok telefon bezárja az alkalmazásokat, hogy kímélje az akkumulátort. Nyisd meg lent az alkalmazás beállításait, és engedélyezd a korlátlan akkumulátorhasználatot.
+A hangszórón működik, de Bluetoothon vagy USB-adapteren nem? Egyes telefonok nem tudnak effektet alkalmazni a nagy felbontású hangra. Válassz egyszerűbb Bluetooth-kodeket, például SBC-t, vagy kapcsold ki a nagy felbontású kimenetet.
+Ezt a hangerőt az Android védi. A Ne zavarjanak hozzáférést itt engedélyezheted: Beállítások, Panel és hangerőgombok.
+Az Android csak kisegítő szolgáltatásnak engedi a hangerőgombok használatát. A DownBooster csak ezekhez a gombokhoz használja: nem látja a képernyődet, és nincs internet-hozzáférése.\n\nA következő oldalon válaszd a DownBooster hangerőgombok lehetőséget, és kapcsold be. Ha az Android szerint ez korlátozott beállítás, nyisd meg a DownBooster alkalmazásinformációit, koppints a felső menüre, válaszd a Korlátozott beállítások engedélyezése lehetőséget, majd próbáld újra.
+Ki: minden erősítve szól. Be: minden alkalmazásnál megadhatod az erősítést és a saját hangerőt. Bekapcsolt erősítő mellett működik.
+Minden hangot lejátszó alkalmazás külön vezérelhető, néhány játék és rendszerhang kivételével.
+A magukat bejelentő zenelejátszók külön vezérelhetők. Más alkalmazásoknál a választásod minden hangra érvényes, amíg az az alkalmazás meg van nyitva.
+Most csak az Androidnak bejelentkező zenelejátszók vezérelhetők. Koppints lent a többi alkalmazás eléréséhez.
+A használati hozzáféréssel a DownBooster látja, melyik alkalmazás van megnyitva, így a választásod használat közben érvényes. Másra nem használja.\n\nHa minden alkalmazást külön, a háttérben is vezérelni szeretnél, csatlakoztasd egyszer a telefont számítógéphez USB-hibakereséssel, és futtasd ezt:\n\n%1$s
+A panel a lebegő gombbal nyílik meg, és a hangerőgombokkal is, ha bekapcsolod.
+Hívás közben, a zárolási képernyőn és a kamerában az Android saját hangerőgombjai maradnak.
+Tartsd nyomva a hangosítást a következő, a halkítást az előző számhoz, vagy nyomd meg mindkettőt a lejátszáshoz vagy szünethez.
+Adj hozzá, távolíts el vagy rendezz át bármit a panelen. Egy ikont vagy gombot magán a panelen is nyomva tarthatsz és áthúzhatsz.
+Az alkalmazás saját hangerejét mutatja a médiahangerő mellett, ha 100% alatt van, és az alkalmazásnak nincs saját csúszkája.
+Csak ahhoz kell, hogy a csengő vagy az értesítések hangerejét némára húzd.
+Ezen a telefonon nincs ilyen beállítási oldal.
+Ennyit változtat egy koppintás a + vagy − gombra. A hangerő lépése a hangerőgombokra is érvényes, ha azok a panelt nyitják meg.
+Elnémítja a médiát a hangszórón, amíg a telefon néma vagy rezgő módban van. Bekapcsolt erősítő vagy hangerőgomb-panel mellett működik.
+Több sáv finomabb szabályozást ad. A Haladó mód mindet lejátssza; a többi mód a telefon saját sávjaihoz igazítja. A legmélyebb sávok egyes telefonokon részben átfedik egymást.
+Nem kötelező. Csak ahhoz, hogy a csengő vagy az értesítések hangerejét némára húzd.
+Nem kötelező. Csak ahhoz, hogy lássa, melyik alkalmazás van megnyitva, ha alkalmazásonként erősítesz.
+Nem kötelező, és csak számítógépről adható meg. Megkeresi az egyes alkalmazások hangját, hogy külön lehessen erősíteni.
+Rajzolj az idővonalra: balról jobbra 2 másodperc, a magasabb erősebb. Vagy építsd fel a gombokkal, tizedmásodpercenként.
+Rajzolj az idővonalra: balról jobbra 2 másodperc. Ez a telefon csak egyféle erővel rezeg, ezért a gyenge, közepes és erős ugyanolyan.
+Ebben a telefonban nincs rezgőmotor, így a minták megrajzolhatók, de nem érezhetők.
+A minta megtelt. Legfeljebb 2 másodperces lehet.
+Ezek csak a DownBoosterre vonatkoznak. Nem módosítják a csengőhangot vagy más alkalmazásokat.
+Vedd fel a hangod, válassz effektet, majd játszd le, mentsd vagy oszd meg. Az itt készült felvételeken működik, hívásokon és más alkalmazásokban nem: az Android nem engedi, hogy egy alkalmazás módosítsa mások mikrofonját.
+A felvétel nem sikerült. Lehet, hogy egy másik alkalmazás vagy hívás használja a mikrofont.
+A felvételek ebben az alkalmazásban maradnak, egyenként legfeljebb 3 percesek, amíg nem törlöd őket vagy az alkalmazást. A mikrofon csak felvétel közben van bekapcsolva.
+A kis másolat mutatja, hogyan fog kinézni. A be- és kikapcsoló mindig felül marad.
+Általában az egyik alkalmazás szünetel, ha elindul egy másik. Az itt kiválasztottak nem szakítják meg a többit, így mindkettő szól tovább.
+Ez mind a(z) %1$d alkalmazást kiválasztja. Egyesek nem fognak lejátszani. Visszavonhatod.
+Egy átlagos alkalmazás ezt nem módosíthatja. Egyszer USB-n csatlakoztatott számítógép kell hozzá, vagy ha jobban tetszik, az ingyenes Shizuku alkalmazás. Az Alkalmazás gomb megmutatja a parancsot.
+A Shizuku fut, így az Alkalmazás gomb közvetlenül működik.
+Egyes alkalmazások így nem játszanak le, vagy elvesztik a médiagombjaikat. Ilyenkor vedd ki az alkalmazást, és alkalmazd újra. Kapcsold ki ezt a DownBooster eltávolítása előtt, mert a beállítás az Androidban marad.
+Nem minden alkalmazásnál sikerült. Nézd meg a listát, és próbáld újra.
+Csatlakoztasd a telefont számítógéphez USB-hibakereséssel, és ott futtasd ezt. Utána gyere vissza, és koppints a Kész gombra, hogy később visszavonható legyen.
+Nem kötelező. Csak ha a Shizuku alkalmazást használod: a DownBooster ezen keresztül kéri az általad választott módosításokat.
+%1$s talán nem működik: az Android még az alkalmazás leállítása előtti effekteket tartja. Indítsd újra a telefont, vagy erősíts egyes alkalmazásokat.
+Add hozzá, távolítsd el vagy helyezd át őket. Bezárás gomb nélkül koppints a panelen kívülre a bezáráshoz.
+Több alkalmazás egyszerre, külön hangerő, hangváltoztató
+Lebegő gomb, hangpanel, hangerőgombok
+Hibajelentés, tippek, kérdések, licenc
+Sávok száma, mentett hangzások, importálás, másolás
+Amíg egy általad vezérelt alkalmazás meg van nyitva és szól, a gombok annak hangerejét állítják, a médiahangerőt nem. 100% esetén a médiahangerőt emelik. Kell hozzá a bekapcsolt erősítő és az „Erősítendő alkalmazások”, és használati hozzáféréssel működik a legjobban.
+Az első nyílik meg induláskor. Az Erősítés és a Beállítások mindig megmarad.
+Tárcsa vagy sáv, lejátszósáv, spektrum és a sorrend
+A mélybasszus ki van kapcsolva: ezen a telefonon nincs meg a szükséges effekt.
+Ha egy szín nehezen olvasható a háttéren, a legközelebbi olvasható árnyalatot használjuk.
+A kis másolat mutatja, hogyan fog kinézni. A hangzások és a kapcsoló mindig felül marad.
+Bármilyen szín a panelhez és a lebegő gombhoz
+Ha ezek közül módosítasz egyet, a Saját témám része lesz. Az Automatikuson hagyott színek a többihez igazodnak.
+Írj be hat jegyet 0–9 és A–F között, például FF3B3B.
+Ez nem használható: valami láthatatlanná válna.
+Ezzel a színnel valami nehezen olvasható lehet.
+Lebegő gomb kikapcsolva. A Beállításokban újra bekapcsolhatod.
+Lebegő gomb elrejtve. A DownBooster megnyitásakor visszatér.
+Egy másik hangszínszabályzó is be van kapcsolva itt: %1$s. Hozzáadódik ahhoz, amit itt választasz, ezért a beállításaid rosszul szólhatnak, vagy hatástalannak tűnhetnek. Kapcsold ki itt: %1$s, a beállításokban, általában a Hangszínszabályzó alatt, majd játszd le újra.
+Ez törli az összes beállítást, mentett hangzást, rezgésmintát és hangfelvételt, majd úgy indítja el az alkalmazást, mintha most telepítetted volna. Nem vonható vissza. Előbb exportáld vagy oszd meg, amit meg szeretnél tartani. Az Android-engedélyek megmaradnak.
+Miért nem hangosabb?
+Egyes telefonok figyelmen kívül hagyják az Android effektjét. A Beállításokban válaszd a Haladó erősítési módot, majd a Teszt oldalon mérd meg a különbséget.
+Miért kicsi a különbség +12 dB fölött?
+A legtöbb zene már a maximum közelében van, így nem marad hely. A nagyobb erősítés főleg a halk videókon és felvételeken segít.
+Biztonságos?
+A hangos hang károsíthatja a hallásodat, az erős erősítés pedig a kis hangszórókat. Lassan emeld, és vedd lejjebb, ha recseg.
+Mit csinálnak a gyorsgombok?
+Legfeljebb 100% esetén a médiahangerőt állítják erősítés nélkül. 100% fölött teljes médiahangerőt és erősítést állítanak be, a megadott maximumig.
+Miért állt le a hangszínszabályzó?
+Lehet, hogy egy másik hangalkalmazás vette át, vagy a zenelejátszód a saját hangszínszabályzóját használja. Zárd be a másik alkalmazást, vagy válaszd a Haladó módot.
+A telefonhívásokat is erősíti?
+Nem. Az Android nem engedi, hogy alkalmazások módosítsák a hívások hangját.
+Miért 0 dB-ről indul az erősítés?
+Hogy egy hangos beállítás sose érjen meglepetésként. A Beállításokban bekapcsolhatod az Erősítés megjegyzését.

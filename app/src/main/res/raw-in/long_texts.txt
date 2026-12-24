@@ -1,0 +1,127 @@
+Menyimpan dengan nama yang sudah ada akan menggantikannya.
+Geser di atas bilah untuk menggambar kurva, atau tempel kurva GraphicEQ, misalnya koreksi headphone dari proyek AutoEq.
+Speaker, headphone kabel, dan Bluetooth masing-masing mengingat setelan suaranya sendiri.
+Virtualizer paling jelas di headphone. Speaker ponsel terlalu kecil untuk memutar sub-bass.
+%1$s tidak berfungsi: ponsel ini menolaknya.
+%1$s tidak berfungsi: aplikasi audio lain mengambil kendali. Tutup aplikasi itu, lalu matikan dan nyalakan DownBooster.
+Jika penguatan atau ekualiser tidak berpengaruh, pilih Lanjutan. Android bisa membungkam metode lain saat aplikasi musik memakai ekualisernya sendiri. Mengubah ini mengembalikan penguatan ke 0 dB.
+Terkadang Android mengabaikan penguatan tanpa memberi tahu aplikasi ini. Jika suara tidak lebih keras, DownBooster bisa memakai metode lain.
+Mengukur seberapa keras speaker sebenarnya, dengan dan tanpa penguatan. Musik dijeda dan dengung stabil diputar sekitar 15 detik pada volume media saat ini. Diamkan ponsel di ruangan yang tenang, dan jangan tutupi speaker atau mikrofon.
+Membandingkan. Dengung akan bergantian antara asli dan dikuatkan selama sekitar 15 detik.
+Lebih keras, tetapi kurang dari yang disetel. Speaker mungkin sudah di batasnya, atau ruangan bising. Coba volume media lebih rendah.
+Penguatan tidak sampai ke speaker. Di Setelan, ubah metode penguatan ke Lanjutan, lalu periksa lagi.
+Tidak ada perbedaan yang jelas. Speaker mungkin sudah di batasnya. Turunkan volume media dan periksa lagi.
+Mikrofon tidak mendengar apa pun. Periksa apakah akses mikrofon aktif di setelan cepat ponsel.
+Mikrofon atau speaker tidak tersedia. Mungkin sedang dipakai aplikasi lain atau panggilan.
+Naikkan penguatan ke minimal +3 dB dulu.
+Ini hanya berfungsi dengan speaker ponsel.
+Naikkan sedikit volume media dulu.
+Ruangan lebih keras daripada ponsel, jadi ini tidak bisa diukur. Naikkan volume media atau cari tempat yang lebih tenang, lalu periksa lagi.
+Hanya kekerasan suara yang diukur. Tidak ada suara yang direkam atau disimpan, dan aplikasi ini tidak punya akses internet. Level bersifat relatif, bukan alat ukur terkalibrasi.
+Penguatan kembali ke 0 dB. Sekarang naikkan ke %1$s dan dengarkan lagi.
+Kedua metode tidak berhasil. Laporan berisi model ponsel Anda membantu kami memperbaikinya.
+Membuka GitHub akan menyalin laporan ini, tetapi tidak mengirim apa pun. Jika ingin melaporkan, tempelkan di sana. Laporan GitHub bersifat publik dan memerlukan akun GitHub. Baca dulu:
+Tidak ada yang dikirim. Anda bisa menyalin laporan ini dan membagikannya sendiri:
+Tombol kecil di atas aplikasi lain saat penguatan aktif. Ketuk untuk penggeser, seret untuk memindahkan, atau tahan dan geser ke atas atau bawah untuk mengubah penguatan. Lepaskan di × untuk menyembunyikannya sampai DownBooster dibuka lagi, atau di simbol daya untuk mematikannya.
+Izinkan DownBooster tampil di atas aplikasi lain, lalu kembali ke sini.
+Penguatan sebesar ini bisa membuat suara pecah serta merusak speaker dan pendengaran. Naikkan perlahan.
+Preset itu dibuat untuk ekualiser lain.
+Memperkuat nada rendah, seperti drum dan gitar bass. Jika suara pecah, turunkan.
+Hanya menaikkan nada yang paling dalam. Speaker ponsel tidak bisa memutarnya, jadi pakai headphone bagus atau speaker besar.
+Membuat suara lebih luas, seolah musik ada di sekitar Anda. Berfungsi di headphone dan speaker, dan paling jelas di headphone.
+Membuat ucapan pelan lebih keras dan menahan suara keras yang tiba-tiba. Cocok untuk film, podcast, dan larut malam.
+Virtualizer nonaktif: ponsel ini tidak punya efek itu.
+Bass nonaktif: ponsel ini tidak punya efek itu.
+Nonaktif: selalu mulai dari 0 dB. Aktif: mulai dari penguatan terakhir, tetapi tidak pernah di atas +12 dB.
+Bilah di halaman Penguat yang mengikuti musik, diukur sebelum penguatan.
+Android meminta izin mikrofon sebelum aplikasi boleh melihat suara yang diputar. Bilah membaca musik itu sendiri, bukan mikrofon. Tidak ada yang direkam atau disimpan, dan aplikasi ini tidak punya akses internet.
+Bilah spektrum memerlukan izin mikrofon.
+Ponsel ini tidak mengizinkan bilah spektrum.
+Kode sumber belum diterbitkan secara online.
+Menerapkan penguatan dan ekualiser, serta mengubah volume media.
+Menjaga penguatan tetap aktif saat Anda memakai aplikasi lain.
+Opsional. Menampilkan kontrol penguatan di notifikasi.
+Opsional. Hanya untuk tes suara, bilah spektrum, dan pengubah suara. Hanya pengubah suara yang menyimpan suara, dan hanya saat Anda menekan Rekam.
+DownBooster tidak punya izin internet, jadi tidak bisa mengirim apa pun ke mana pun.
+Ponsel ini tidak mengizinkan aplikasi menampilkan tombol mengambang.
+Samsung: jika penguatan terdengar aneh atau tidak berpengaruh, buka Pengaturan > Suara dan getaran > Kualitas suara dan efek. Matikan Dolby Atmos, dan jika ada UHQ upscaler, setel hanya ke peningkatan bit. Aplikasi Sound Assistant juga bisa mengganggu.
+Xiaomi, Redmi, dan POCO: jika penguatan atau ekualiser tidak berpengaruh, cari Dolby Atmos atau efek suara di Setelan dan matikan. Jika penguatan berhenti sendiri, izinkan Mulai otomatis dan setel penghemat baterai aplikasi ini ke tanpa batasan.
+OnePlus, OPPO, dan realme: jika penguatan atau ekualiser tidak berpengaruh, cari Dolby Atmos atau OReality di Setelan dan matikan. Jika penguatan berhenti sendiri, izinkan aktivitas latar belakang di setelan baterai aplikasi ini.
+Huawei dan Honor: jika penguatan atau ekualiser tidak berpengaruh, cari efek suara, seperti Histen, di Setelan dan matikan. Jika penguatan berhenti sendiri, kelola aplikasi ini secara manual di Peluncuran aplikasi dan izinkan berjalan di latar belakang.
+Sony: jika penguatan atau ekualiser tidak berpengaruh, matikan Dolby Atmos, DSEE, dan efek serupa di setelan suara.
+Jika penguatan atau ekualiser tidak berpengaruh, cari Dolby Atmos, efek suara, atau peningkatan audio di Setelan dan matikan.
+Tidak ada perubahan sama sekali? Pilih Lanjutan sebagai metode penguatan, dan tutup aplikasi ekualiser atau penguat lain. Lalu lihat di halaman Tes apakah penguatan sampai ke speaker.
+Berhenti sendiri? Banyak ponsel menutup aplikasi untuk menghemat baterai. Buka setelan aplikasi ini di bawah dan izinkan pemakaian baterai tanpa batasan.
+Berfungsi di speaker tetapi tidak di Bluetooth atau adaptor USB? Beberapa ponsel tidak bisa menerapkan efek pada suara resolusi tinggi. Pilih codec Bluetooth yang lebih sederhana, seperti SBC, atau matikan keluaran resolusi tinggi.
+Android melindungi volume ini. Anda bisa mengizinkan akses Jangan Ganggu di Setelan, Panel dan tombol volume.
+Android hanya mengizinkan layanan aksesibilitas memakai tombol volume. DownBooster memakainya untuk tombol itu saja: tidak bisa membaca layar Anda, dan aplikasi ini tidak punya akses internet.\n\nDi halaman berikutnya, pilih Tombol volume DownBooster dan aktifkan. Jika Android menyebutnya setelan terbatas, buka Info aplikasi DownBooster, ketuk menu di atas, pilih Izinkan setelan terbatas, lalu coba lagi.
+Nonaktif: semua yang Anda dengar dikuatkan. Aktif: tiap aplikasi bisa dikuatkan atau tidak, dengan volumenya sendiri. Ini berfungsi saat penguatan aktif.
+Setiap aplikasi yang memutar suara bisa dikontrol terpisah, kecuali beberapa game dan suara sistem.
+Pemutar musik yang mengumumkan diri dikontrol terpisah. Untuk aplikasi lain, pilihan Anda berlaku untuk semua suara selama aplikasi itu terbuka.
+Sekarang hanya pemutar musik yang mengumumkan diri ke Android yang bisa dikontrol. Ketuk di bawah untuk menjangkau aplikasi lain.
+Akses penggunaan membuat DownBooster tahu aplikasi mana yang terbuka, sehingga pilihan Anda berlaku saat memakainya. Tidak dipakai untuk hal lain.\n\nUntuk mengontrol setiap aplikasi secara terpisah, bahkan di latar belakang, hubungkan ponsel sekali ke komputer dengan proses debug USB dan jalankan:\n\n%1$s
+Panel terbuka dari tombol mengambang, dan dari tombol volume jika Anda mengaktifkannya.
+Panggilan, layar kunci, dan kamera tetap memakai tombol volume Android.
+Tahan volume naik untuk lagu berikutnya, volume turun untuk sebelumnya, atau tekan keduanya untuk memutar atau menjeda.
+Tambah, hapus, dan urutkan isi panel. Anda juga bisa menahan ikon atau tombol di panel itu sendiri lalu menyeretnya.
+Menampilkan volume aplikasi sendiri di samping volume media saat di bawah 100% dan aplikasi tidak punya penggeser sendiri.
+Hanya diperlukan untuk menggeser volume dering atau notifikasi sampai senyap.
+Ponsel ini tidak punya halaman setelan itu.
+Besar perubahan untuk satu tekanan + atau −. Langkah volume juga berlaku untuk tombol volume saat membuka panel.
+Membisukan media di speaker saat ponsel dalam mode senyap atau getar. Berfungsi saat penguatan atau panel tombol volume aktif.
+Lebih banyak pita memberi kontrol lebih halus. Metode Lanjutan memutar semuanya; metode lain menyesuaikannya dengan pita ponsel. Pita terendah sebagian tumpang tindih di beberapa ponsel.
+Opsional. Hanya untuk menggeser volume dering atau notifikasi sampai senyap.
+Opsional. Hanya untuk melihat aplikasi mana yang terbuka saat Anda memilih aplikasi yang dikuatkan.
+Opsional, dan hanya bisa diberikan lewat komputer. Menemukan suara tiap aplikasi, untuk menguatkannya secara terpisah.
+Gambar di garis waktu: kiri ke kanan adalah 2 detik, makin tinggi makin kuat. Atau susun dengan tombol, sepersepuluh detik setiap kali.
+Gambar di garis waktu: kiri ke kanan adalah 2 detik. Ponsel ini hanya bergetar dengan satu kekuatan, jadi lemah, sedang, dan kuat terasa sama.
+Ponsel ini tidak punya motor getar, jadi pola bisa digambar tetapi tidak terasa.
+Pola sudah penuh. Lamanya bisa 2 detik.
+Ini hanya untuk DownBooster. Nada dering dan aplikasi lain tidak berubah.
+Rekam suara Anda, pilih efek, lalu putar, simpan, atau bagikan. Berfungsi untuk rekaman yang dibuat di sini, bukan di panggilan atau aplikasi lain: Android tidak mengizinkan aplikasi mengubah mikrofon mereka.
+Perekaman gagal. Mungkin aplikasi lain atau panggilan sedang memakai mikrofon.
+Rekaman tetap di aplikasi ini, masing-masing sampai 3 menit, sampai Anda menghapusnya atau mencopot aplikasi. Mikrofon hanya aktif saat Anda merekam.
+Salinan kecil menunjukkan hasilnya. Sakelar utama selalu berada di atas.
+Biasanya satu aplikasi berhenti saat yang lain mulai. Aplikasi yang dipilih di sini tidak lagi menyela yang lain, jadi keduanya terus memutar.
+Ini memilih semua %1$d aplikasi. Beberapa mungkin menolak memutar. Anda bisa membatalkannya.
+Aplikasi biasa tidak boleh mengubah ini. Perlu komputer yang dihubungkan sekali lewat USB, atau aplikasi gratis Shizuku jika Anda mau. Terapkan akan menampilkan perintahnya.
+Shizuku sedang berjalan, jadi Terapkan langsung berfungsi.
+Beberapa aplikasi menolak memutar dengan cara ini, atau kehilangan tombol medianya. Jika terjadi, hapus aplikasi itu dan terapkan lagi. Matikan ini sebelum mencopot DownBooster, karena setelannya tetap ada di Android.
+Itu tidak berhasil untuk semua aplikasi. Periksa daftarnya dan coba lagi.
+Hubungkan ponsel ke komputer dengan proses debug USB dan jalankan ini di sana. Lalu kembali dan ketuk Selesai, agar bisa dibatalkan nanti.
+Opsional. Hanya jika Anda memakai aplikasi Shizuku: DownBooster bisa memintanya melakukan perubahan yang Anda pilih.
+%1$s mungkin tidak berfungsi: Android masih menahan efek dari sebelum aplikasi ini dihentikan. Mulai ulang ponsel, atau kuatkan aplikasi satu per satu.
+Tambah, hapus, atau pindahkan. Tanpa Tutup, ketuk di mana saja di luar panel untuk menutupnya.
+Beberapa aplikasi sekaligus, volume per aplikasi, pengubah suara
+Tombol mengambang, panel suara, tombol volume
+Laporkan masalah, tips, pertanyaan, lisensi
+Jumlah pita, preset tersimpan, impor, salin
+Saat aplikasi yang Anda kontrol terbuka dan memutar suara, tombol mengubah volumenya sendiri dan membiarkan volume media. Pada 100% tombol menaikkan volume media. Penguatan dan "Pilih aplikasi yang dikuatkan" harus aktif, dan paling baik dengan akses penggunaan.
+Yang pertama terbuka saat aplikasi dimulai. Penguat dan Setelan selalu ada.
+Putaran atau bilah, bilah pemutar, spektrum, dan urutannya
+Sub-bass nonaktif: ponsel ini tidak punya efek yang diperlukan.
+Jika warna sulit dibaca di latar, corak terdekat yang terbaca akan dipakai.
+Salinan kecil menunjukkan hasilnya. Preset dan sakelar selalu berada di atas.
+Warna apa pun untuk panel dan tombol mengambang
+Mengubah salah satunya menjadikannya bagian dari Tema saya. Warna yang dibiarkan Otomatis menyesuaikan dengan yang lain.
+Ketik enam karakter dari 0 sampai 9 dan A sampai F, misalnya FF3B3B.
+Ini tidak bisa dipakai: sesuatu akan jadi tidak terlihat.
+Sesuatu mungkin sulit dibaca dengan warna ini.
+Tombol mengambang dimatikan. Anda bisa mengaktifkannya lagi di Setelan.
+Tombol mengambang disembunyikan. Tombol kembali saat Anda membuka DownBooster.
+Ekualiser lain juga aktif untuk %1$s. Efeknya ditambahkan ke pilihan Anda di sini, jadi setelan Anda bisa terdengar salah atau seperti tidak berpengaruh. Matikan di setelan %1$s, biasanya di bagian Ekualiser, lalu putar lagi.
+Semua setelan, preset tersimpan, pola getaran, dan rekaman suara akan dihapus, lalu aplikasi dimulai seperti baru dipasang. Tindakan ini tidak dapat dibatalkan. Ekspor atau bagikan dulu yang ingin Anda simpan. Izin Android tidak berubah.
+Mengapa tidak lebih keras?
+Beberapa ponsel mengabaikan efek yang ditawarkan Android. Di Setelan, ubah metode penguatan ke Lanjutan, lalu ukur perbedaannya di halaman Tes.
+Mengapa di atas +12 dB hampir tidak berbeda?
+Kebanyakan musik sudah mendekati maksimum, jadi tidak ada ruang tersisa. Penguatan lebih besar terutama membantu video dan rekaman yang pelan.
+Apakah aman?
+Suara keras bisa merusak pendengaran, dan penguatan besar bisa merusak speaker kecil. Naikkan perlahan dan turunkan jika pecah.
+Apa fungsi tombol cepat?
+Sampai 100% tombol itu mengatur volume media tanpa penguatan. Di atas 100%, volume media penuh ditambah penguatan, sampai batas maksimum Anda.
+Mengapa ekualiser berhenti?
+Mungkin aplikasi audio lain mengambil alih, atau aplikasi musik Anda memakai ekualisernya sendiri. Tutup aplikasi lain itu, atau pilih Lanjutan.
+Apakah panggilan telepon dikuatkan?
+Tidak. Android tidak mengizinkan aplikasi mengubah suara panggilan.
+Mengapa penguatan mulai dari 0 dB?
+Agar setelan keras tidak pernah mengagetkan Anda. Anda bisa mengaktifkan Ingat penguatan saya di Setelan.

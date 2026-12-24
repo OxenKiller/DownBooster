@@ -1,0 +1,397 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="boost">Kuchaytirish</string>
+    <string name="equalizer">Ekvalayzer</string>
+    <string name="settings">Sozlamalar</string>
+    <string name="back">Orqaga</string>
+    <string name="speaker">karnay</string>
+    <string name="wired">simli quloqchin</string>
+    <string name="bluetooth">Bluetooth</string>
+    <string name="on_for">Yoqilgan: %1$s</string>
+    <string name="off_for">Oʻchirilgan: %1$s</string>
+    <string name="off">Oʻchiq</string>
+    <string name="hear_original">Asl tovush</string>
+    <string name="hear_boosted">Kuchaytirilgan</string>
+    <string name="db">%1$+.1f dB</string>
+    <string name="percent">%1$d%%</string>
+    <string name="hz">%1$s Hz</string>
+    <string name="khz">%1$s kHz</string>
+    <string name="media_volume">Media tovushi</string>
+    <string name="previous">Oldingi trek</string>
+    <string name="play">Ijro yoki pauza</string>
+    <string name="next">Keyingi trek</string>
+    <string name="less">%1$s: kamaytirish</string>
+    <string name="more">%1$s: oshirish</string>
+    <string name="band_previous">Pastroq chastota</string>
+    <string name="band_next">Yuqoriroq chastota</string>
+    <string name="band_down">Chastotani pasaytirish</string>
+    <string name="band_up">Chastotani koʻtarish</string>
+    <string name="presets">Tayyor sozlamalar</string>
+    <string name="save">Saqlash</string>
+    <string name="name">Nomi</string>
+    <string name="copy">Egri chiziqni nusxalash</string>
+    <string name="paste">Egri chiziqni qoʻyish</string>
+    <string name="copied">Egri chiziq nusxalandi</string>
+    <string name="paste_failed">Buferda GraphicEQ egri chizigʻi yoʻq.</string>
+    <string name="bass">Bas kuchi</string>
+    <string name="surround">Virtualizator</string>
+    <string name="max_boost">Eng yuqori kuchaytirish</string>
+    <string name="timer">Uyqu taymeri</string>
+    <string name="minutes">%1$d daq</string>
+    <string name="setting">%1$s: %2$s</string>
+    <string name="boost_off">Kuchaytirish oʻchiq</string>
+    <string name="boost_level">Kuchaytirish %1$+.1f dB</string>
+    <string name="output_timer">%1$s, %2$d daqiqadan keyin oʻchadi</string>
+    <string name="quieter">Pastroq</string>
+    <string name="louder">Balandroq</string>
+    <string name="turn_off">Oʻchirish</string>
+    <string name="channel">Kuchaytirish boshqaruvi</string>
+    <string name="widget_description">Kuchaytirishni bosh ekrandan oʻzgartiring</string>
+    <string-array name="eq_presets">
+        <item>Tekis</item>
+        <item>Bas</item>
+        <item>Chuqur</item>
+        <item>Yuqori tovushlar</item>
+        <item>Vokal</item>
+        <item>Rok</item>
+        <item>Pop</item>
+        <item>Hip-hop</item>
+        <item>R&amp;B</item>
+        <item>Jaz</item>
+        <item>Blyuz</item>
+        <item>Klassika</item>
+        <item>Pianino</item>
+        <item>Akustik</item>
+        <item>Folk</item>
+        <item>Kantri</item>
+        <item>Lotin</item>
+        <item>Raqs</item>
+        <item>Elektron</item>
+        <item>Hevi-metal</item>
+        <item>Launj</item>
+        <item>Kichik xona</item>
+        <item>Katta xona</item>
+        <item>Zal</item>
+    </string-array>
+    <string name="eq_missing">Bu telefonda DownBooster foydalana oladigan ekvalayzer yoʻq.</string>
+    <string name="engine">Kuchaytirish usuli</string>
+    <string name="automatic">Avtomatik</string>
+    <string name="loudness_enhancer">Oddiy (LoudnessEnhancer)</string>
+    <string name="dynamics_processing">Kengaytirilgan (DynamicsProcessing)</string>
+    <string name="engine_now">Ishlatilmoqda: %1$s.</string>
+    <string name="audible_title">Tovush kuchayganini eshityapsizmi?</string>
+    <string name="audible_yes">Ha</string>
+    <string name="audible_no">Yoʻq, usulni almashtirish</string>
+    <string name="check">Sinov</string>
+    <string name="check_start">Tovush sinovini boshlash</string>
+    <string name="check_stop">Toʻxtatish</string>
+    <string name="check_now">Hozirgi daraja</string>
+    <string name="check_original">Asl</string>
+    <string name="check_boosted">Kuchaytirilgan</string>
+    <string name="check_idle">Kuchaytirishni yoqing, keyin sinovni boshlang.</string>
+    <string name="check_result">Oʻlchandi: %1$s, sozlangan kuchaytirish: %2$s.</string>
+    <string name="check_works">Kuchaytirish ishlayapti.</string>
+    <string name="check_no_permission">Tovush sinovi uchun mikrofon kerak.</string>
+    <string name="thanks">Yaxshi, rahmat!</string>
+    <string name="method_switched">Boshqa usulga oʻtildi</string>
+    <string name="set_boost">%1$s ga sozlash</string>
+    <string name="do_it_myself">Oʻzim qilaman</string>
+    <string name="sorry">Kechirasiz, bu telefon uchun tuzatish kerak</string>
+    <string name="not_now">Hozir emas</string>
+    <string name="report">Muammo haqida xabar berish</string>
+    <string name="copy_report">Nusxalash</string>
+    <string name="open_github">GitHubni ochish</string>
+    <string name="report_copied">Hisobot nusxalandi</string>
+    <string name="open_for_more">+12 dB dan oshirish uchun ilovani oching.</string>
+    <string name="floating">Suzuvchi tugma</string>
+    <string name="limit_note">Koʻp musiqa allaqachon eng yuqori darajaga yaqin, shuning uchun +12 dB dan ortigʻi asosan past tovushlarga yordam beradi.</string>
+    <string name="loud_title">+12 dB dan oshirilsinmi?</string>
+    <string name="loud_accept">Ruxsat berish</string>
+    <string name="loud_decline">+12 dB da qolish</string>
+    <string name="mute">Ovozsiz</string>
+    <string name="max">Maks.</string>
+    <string name="eq_switch">Ekvalayzer va bas</string>
+    <string name="manage">Saqlangan sozlamalarim</string>
+    <string name="import_file">Sozlamalarni import qilish</string>
+    <string name="export_file">Sozlamalarni eksport qilish</string>
+    <string name="use_preset">Qoʻllash</string>
+    <string name="replace_preset">Hozirgi egri chiziq bilan almashtirish</string>
+    <string name="rename">Nomini oʻzgartirish</string>
+    <string name="delete">Oʻchirib tashlash</string>
+    <string name="no_saved">Hali saqlangan sozlamalar yoʻq.</string>
+    <string name="name_taken">Boshqa sozlama allaqachon shu nomda.</string>
+    <string name="file_failed">Bu fayldan foydalanib boʻlmadi.</string>
+    <string name="exported">Sozlamalar eksport qilindi</string>
+    <string name="imported">Import qilingan sozlamalar: %1$d</string>
+    <string name="sub_bass">Sub-bas</string>
+    <string name="help_for">%1$s haqida</string>
+    <string name="clear_voices">Aniq ovozlar</string>
+    <string name="paused">Kuchaytirish pauzada</string>
+    <string name="turn_on">Yoqish</string>
+    <string name="stop">Toʻxtatish</string>
+    <string name="memory">Kuchaytirishni eslab qolish</string>
+    <string name="bass_intensity">Bas kuchliligi</string>
+    <string name="vibration">Tebranish kuchi</string>
+    <string name="theme">Mavzu</string>
+    <string name="theme_black_red">Qora va qizil</string>
+    <string name="theme_light">Yorugʻ</string>
+    <string name="theme_dark">Qorongʻi</string>
+    <string name="theme_system">Yorugʻ yoki qorongʻi, telefondagidek</string>
+    <string name="language">Til</string>
+    <string name="system_language">Telefondagidek</string>
+    <string name="spectrum">Spektr ustunlari</string>
+    <string name="go_on">Davom etish</string>
+    <string name="faq">Savol va javoblar</string>
+    <string name="permissions">Ruxsatlar</string>
+    <string name="source">Dastur kodi</string>
+    <string name="license">Litsenziya: AGPL-3.0-or-later</string>
+    <string name="why_overlay">Ixtiyoriy. Faqat suzuvchi tugma uchun.</string>
+    <string name="why_unknown">Android qoʻshgan, bu ilova undan foydalanmaydi.</string>
+    <string-array name="vibration_levels">
+        <item>Oʻchiq</item>
+        <item>Yengil</item>
+        <item>Oʻrtacha</item>
+        <item>Kuchli</item>
+    </string-array>
+    <string name="tips">Bu telefon uchun maslahatlar</string>
+    <string name="app_settings">Ilova sozlamalari</string>
+    <string name="background_start">Fonda ishga tushish</string>
+    <string name="panel">Tovush paneli</string>
+    <string name="floating_button">Suzuvchi tugma</string>
+    <string name="slot_media">Media</string>
+    <string name="slot_apps">Ijro etayotgan ilovalar</string>
+    <string name="slot_ring">Jiringlash</string>
+    <string name="slot_notification">Bildirishnomalar</string>
+    <string name="slot_alarm">Budilnik</string>
+    <string name="slot_call">Qoʻngʻiroq</string>
+    <string name="apps_short">Ilovalar</string>
+    <string name="open_short">Ochish</string>
+    <string name="close">Yopish</string>
+    <string name="pause_boost">Kuchaytirishni pauza qilish yoki davom ettirish</string>
+    <string name="boost_app">Kuchaytirish: %1$s</string>
+    <string name="volume_of">Tovush balandligi: %1$s</string>
+    <string name="remove_app">Olib tashlash: %1$s</string>
+    <string name="keys_label">DownBooster tovush tugmalari</string>
+    <string name="keys_description">Tovush tugmalari bilan DownBooster slayderlarini ochish va musiqani boshqarish imkonini beradi. Faqat tovush tugmalarini boshqaradi. Ekraningizni oʻqiy olmaydi va hech qayerga hech narsa yubormaydi.</string>
+    <string name="apps_title">Har bir ilova uchun tovush va kuchaytirish</string>
+    <string name="per_app">Kuchaytiriladigan ilovalarni tanlash</string>
+    <string name="access">Koʻproq ilovalarga yetish</string>
+    <string name="usage_access">Foydalanish maʼlumotlariga ruxsat</string>
+    <string name="copy_command">Buyruqni nusxalash</string>
+    <string name="command_copied">Buyruq nusxalandi</string>
+    <string name="boost_others">Qolgan barcha ilovalarni kuchaytirish</string>
+    <string name="boost_others_hint">Oʻz tanlovi yoʻq ilovalar uchun.</string>
+    <string name="add_app">Ilova qoʻshish</string>
+    <string name="app_playing">Hozir ijro etilmoqda</string>
+    <string name="panel_title">Tovush paneli va tovush tugmalari</string>
+    <string name="preview">Panelni koʻrsatish</string>
+    <string name="volume_keys">Tovush tugmalari</string>
+    <string name="key_panel">Bu panelni tovush tugmalari bilan ochish</string>
+    <string name="key_shortcuts">Tovush tugmalari yorliqlari</string>
+    <string name="sliders">Slayderlar</string>
+    <string name="dual">Qoʻsh slayder</string>
+    <string name="dnd_access">“Bezovta qilinmasin” rejimiga ruxsat berish</string>
+    <string name="looks">Panel uslubi</string>
+    <string name="look_color">Rang</string>
+    <string name="look_light">Nur</string>
+    <string name="look_texture">Tekstura</string>
+    <string name="look_size">Oʻlcham</string>
+    <string name="look_side">Tomon</string>
+    <string name="move_up">%1$s: yuqoriga</string>
+    <string name="move_down">%1$s: pastga</string>
+    <string name="add_slot">Qoʻshish: %1$s</string>
+    <string name="boost_step">Kuchaytirish tugmasi qadami</string>
+    <string name="volume_step">Tovush tugmasi qadami</string>
+    <string name="manner">Ovozsiz rejimda media tovushini oʻchirish</string>
+    <string name="type_gain">Kuchaytirish, dB</string>
+    <string name="eq_bands">Chastotalar soni</string>
+    <string name="eq_bands_phone">Telefonning oʻziniki (%1$d)</string>
+    <string-array name="panel_colors">
+        <item>Mavzu rangi</item>
+        <item>Qizil</item>
+        <item>Toʻq sariq</item>
+        <item>Sariq</item>
+        <item>Yashil</item>
+        <item>Koʻk</item>
+        <item>Binafsha</item>
+        <item>Oq</item>
+    </string-array>
+    <string-array name="panel_lights">
+        <item>Yoʻq</item>
+        <item>Nurlanish</item>
+        <item>Nafas oluvchi nur</item>
+    </string-array>
+    <string-array name="panel_textures">
+        <item>Tekis</item>
+        <item>Chiziqlar</item>
+        <item>Toʻqima</item>
+        <item>Nuqtalar</item>
+    </string-array>
+    <string-array name="panel_sizes">
+        <item>Kichik</item>
+        <item>Oʻrtacha</item>
+        <item>Katta</item>
+    </string-array>
+    <string-array name="panel_sides">
+        <item>Eng yaqin</item>
+        <item>Chap</item>
+        <item>Oʻng</item>
+    </string-array>
+    <string name="vibe_title">Tebranish naqshlari</string>
+    <string name="vibe_timeline">Tebranish vaqt chizigʻi</string>
+    <string name="vibe_none">Pauza</string>
+    <string name="vibe_low">Past</string>
+    <string name="vibe_mid">Oʻrta</string>
+    <string name="vibe_high">Yuqori</string>
+    <string name="vibe_try">Sinab koʻrish</string>
+    <string name="vibe_clear">Tozalash</string>
+    <string name="vibe_edit">Tahrirlash</string>
+    <string name="vibe_empty">Avval biror narsa chizing.</string>
+    <string name="vibe_nothing">Hali saqlangan naqshlar yoʻq.</string>
+    <string name="when_on">Kuchaytirgich yoqilganda</string>
+    <string name="when_off">Kuchaytirgich oʻchirilganda</string>
+    <string name="when_limit">Kuchaytirish chegaraga yetganda</string>
+    <string name="voice_title">Ovoz oʻzgartirgich</string>
+    <string name="voice_record">Yozib olish</string>
+    <string name="voice_stop">Yozishni toʻxtatish</string>
+    <string name="voice_effect">Effekt</string>
+    <string name="voice_none">Yoʻq</string>
+    <string name="voice_robot">Robot</string>
+    <string name="voice_deep">Yoʻgʻon</string>
+    <string name="voice_high">Ingichka</string>
+    <string name="voice_echo">Aks sado</string>
+    <string name="voice_lofi">Lo-fi</string>
+    <string name="voice_name">%1$s (%2$d:%3$02d)</string>
+    <string name="voice_play">Ijro etish</string>
+    <string name="voice_share">Ulashish</string>
+    <string name="voice_saved">Yozuv saqlandi</string>
+    <string name="voice_no_microphone">Ovoz oʻzgartirgichga mikrofon kerak.</string>
+    <string name="voice_delete_all">Barcha yozuvlarni oʻchirib tashlash</string>
+    <string name="voice_delete_sure">Buni ortga qaytarib boʻlmaydi.</string>
+    <string name="why_vibrate">Siz yaratgan tebranish naqshlarini ijro etadi.</string>
+    <string name="customize">Bu sahifani moslash</string>
+    <string name="customize_reset">Asl joylashuvga qaytish</string>
+    <string name="section_knob">Kuchaytirish boshqaruvi</string>
+    <string name="section_quick">Tezkor tovush tugmalari</string>
+    <string name="section_player">Pastdagi pleyer paneli</string>
+    <string name="section_bass">Bas va virtualizator</string>
+    <string name="section_presets">Ekvalayzer sozlamalari</string>
+    <string name="panel_buttons">Panel tugmalari</string>
+    <string name="together_title">Bir nechta ilovani birga ijro etish</string>
+    <string name="together_all">Barcha ilovalarni tanlash</string>
+    <string name="together_apply">Qoʻllash</string>
+    <string name="together_off">Oʻchirish va hammasini tiklash</string>
+    <string name="together_active">birga ijro etiladi</string>
+    <string name="together_waiting">hali qoʻllanmagan</string>
+    <string name="together_undo_waiting">tiklanadi</string>
+    <string name="together_done">Tayyor</string>
+    <string name="together_did_it">Tayyor</string>
+    <string name="use_shizuku">Shizuku orqali</string>
+    <string name="loud_ask">+12 dB dan oshishdan oldin soʻrash</string>
+    <string name="group_boost">Kuchaytirish</string>
+    <string name="group_boost_about">Eng yuqori daraja, bas, usul</string>
+    <string name="group_volume">Tovush balandligi</string>
+    <string name="group_volume_about">Ovozsiz rejim, har bir qadam oʻlchami</string>
+    <string name="group_tools">Ilovalar va vositalar</string>
+    <string name="group_panel">Suzuvchi boshqaruv</string>
+    <string name="group_look">Koʻrinish</string>
+    <string name="group_look_about">Til, mavzu, sahifa joylashuvi, tebranish</string>
+    <string name="group_help">Yordam va ilova haqida</string>
+    <string name="group_eq_more">Boshqa ekvalayzer sozlamalari</string>
+    <string name="group_sliders_about">Tanlash va tartiblash</string>
+    <string name="group_looks_about">Rang, nur, tekstura, oʻlcham, tomon</string>
+    <string name="group_keys_about">Panelni ochish, treklarni oʻtkazish</string>
+    <string name="expanded">Ochilgan</string>
+    <string name="collapsed">Yigʻilgan</string>
+    <string name="add_app_plus">+ Ilova qoʻshish</string>
+    <string name="access_ways">Koʻproq ilovalarga yetish yoʻllari</string>
+    <string name="customize_boost">Varaqlar va Kuchaytirish sahifasini tartiblash</string>
+    <string name="key_app">Tovush tugmalari ochiq ilovani boshqaradi</string>
+    <string name="tabs">Varaqlar</string>
+    <string name="tabs_about">Kuchaytirish, Ekvalayzer va Sinov tartibi</string>
+    <string name="parts">Kuchaytirish sahifasi</string>
+    <string name="group_timer">Uyqu taymeri va kuchaytirishni eslab qolish</string>
+    <string name="group_timer_about">Taymer: %1$s · Eslab qolish: %2$s</string>
+    <string name="yes_on">Yoniq</string>
+    <string name="volume">Tovush balandligi</string>
+    <string name="theme_amoled">AMOLED qora</string>
+    <string name="theme_phone">Fon rasmi ranglari</string>
+    <string name="theme_midnight">Yarim tun</string>
+    <string name="theme_forest">Oʻrmon</string>
+    <string name="theme_plum">Olxoʻri</string>
+    <string name="theme_sunset">Quyosh botishi</string>
+    <string name="theme_cream">Krem</string>
+    <string name="theme_own">Mening mavzuim</string>
+    <string name="theme_own_about">Fon va asosiy rang</string>
+    <string name="background">Fon</string>
+    <string name="back_amoled">AMOLED qora</string>
+    <string name="back_black">Qora, kulrang kartalar bilan</string>
+    <string name="back_dark">Toʻq kulrang</string>
+    <string name="back_midnight">Tungi koʻk</string>
+    <string name="back_forest">Oʻrmon yashili</string>
+    <string name="back_plum">Olxoʻri</string>
+    <string name="back_coffee">Qahva</string>
+    <string name="back_light">Yorugʻ</string>
+    <string name="back_cream">Krem</string>
+    <string name="back_phone_dark">Fon rasmi ranglari, qorongʻi</string>
+    <string name="back_phone_light">Fon rasmi ranglari, yorugʻ</string>
+    <string name="accent">Asosiy rang</string>
+    <string name="accent_shade">Tus</string>
+    <string-array name="eq_dial_styles">
+        <item>Aylana regulyatorlar</item>
+        <item>Ustunlar</item>
+    </string-array>
+    <string name="save_preset">Sozlama sifatida saqlash</string>
+    <string name="preset_custom">Maxsus</string>
+    <string name="eq_part_bands">Chastota slayderlari</string>
+    <string name="eq_part_fine">Bitta chastotani aniq sozlash</string>
+    <string name="eq_size">Chastota slayderlari balandligi</string>
+    <string name="customize_eq">Ekvalayzer sahifasini tartiblash</string>
+    <string name="customize_eq_parts">Sahifa qismlari</string>
+    <string name="customize_eq_parts_about">Koʻchiring, yashiring yoki qaytaring</string>
+    <string name="part_card">Kartalar</string>
+    <string name="part_bar">Tugmalar va boʻsh ustunlar</string>
+    <string name="part_line">Karta chegaralari</string>
+    <string name="part_text">Matn</string>
+    <string name="part_dim">Kichik matn</string>
+    <string name="part_on_accent">Asosiy rangdagi matn</string>
+    <string name="part_panel_back">Panel foni</string>
+    <string name="part_panel_bar">Panel tugmalari va boʻsh ustunlari</string>
+    <string name="part_panel_accent">Panel ustunlari va nuri</string>
+    <string name="part_panel_text">Panel matni</string>
+    <string name="part_float_back">Suzuvchi tugma foni</string>
+    <string name="part_float_edge">Suzuvchi tugma cheti</string>
+    <string name="part_float_text">Suzuvchi tugma matni</string>
+    <string name="part_widget_back">Vidjet foni</string>
+    <string name="part_widget_text">Vidjet matni</string>
+    <string name="part_widget_level">Vidjetdagi kuchaytirish darajasi</string>
+    <string name="exact_colors">Panel va tugma ranglari (hex)</string>
+    <string name="exact_pieces">Regulyator va ustun ranglari (hex)</string>
+    <string name="exact_windows">Suzuvchi tugma va vidjet ranglari (hex)</string>
+    <string name="exact_reset">Barcha ranglarni avtomatikka qaytarish</string>
+    <string name="color_auto">Avtomatik</string>
+    <string name="color_hint">#RRGGBB</string>
+    <string name="color_hue">Rang tusi</string>
+    <string name="color_strength">Toʻyinganlik</string>
+    <string name="color_light">Yorqinlik</string>
+    <string name="color_fine">Oson oʻqiladi.</string>
+    <string-array name="boost_shapes">
+        <item>Aylana regulyator</item>
+        <item>Katta ustun</item>
+    </string-array>
+    <string name="tap_to_play">Musiqa uchun bosing</string>
+    <string name="playing">Hozir ijro etilmoqda</string>
+    <string name="theme_ready">Tayyor mavzu</string>
+    <string name="exact_page_title">Sahifa ranglari (hex)</string>
+    <string name="exact_page_about">Fon, kartalar, tugmalar va matn</string>
+    <string name="exact_pieces_about">Kuchaytirish, bas, ekvalayzer va spektr</string>
+    <string name="exact_windows_about">Tovush paneli, suzuvchi tugma va vidjet</string>
+    <string name="floating_hide">Hozircha yashirish</string>
+    <string name="floating_off">Oʻchirish</string>
+    <string name="open_app">%1$s ilovasini ochish</string>
+    <string name="keep_both">Ikkalasini qoldirish</string>
+    <string name="manage_vibes">Saqlangan naqshlarim</string>
+    <string name="phone_language">Telefon tilidan foydalanish</string>
+    <string name="reset_app">Ilovani asl holiga qaytarish</string>
+    <string name="reset_now">Oʻchirib, qayta boshlash</string>
+</resources>

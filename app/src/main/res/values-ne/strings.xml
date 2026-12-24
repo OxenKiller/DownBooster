@@ -1,0 +1,397 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="boost">बूस्ट</string>
+    <string name="equalizer">इक्वलाइजर</string>
+    <string name="settings">सेटिङ</string>
+    <string name="back">पछाडि</string>
+    <string name="speaker">स्पिकर</string>
+    <string name="wired">तारवाला हेडफोन</string>
+    <string name="bluetooth">ब्लुटुथ</string>
+    <string name="on_for">%1$s मा खुला</string>
+    <string name="off_for">%1$s मा बन्द</string>
+    <string name="off">बन्द</string>
+    <string name="hear_original">मूल सुन्नुहोस्</string>
+    <string name="hear_boosted">बूस्ट सुन्नुहोस्</string>
+    <string name="db">%1$+.1f dB</string>
+    <string name="percent">%1$d%%</string>
+    <string name="hz">%1$s Hz</string>
+    <string name="khz">%1$s kHz</string>
+    <string name="media_volume">मिडिया भोल्युम</string>
+    <string name="previous">अघिल्लो गीत</string>
+    <string name="play">बजाउनुहोस् वा रोक्नुहोस्</string>
+    <string name="next">अर्को गीत</string>
+    <string name="less">%1$s घटाउनुहोस्</string>
+    <string name="more">%1$s बढाउनुहोस्</string>
+    <string name="band_previous">तल्लो ब्यान्ड</string>
+    <string name="band_next">माथिल्लो ब्यान्ड</string>
+    <string name="band_down">ब्यान्ड घटाउनुहोस्</string>
+    <string name="band_up">ब्यान्ड बढाउनुहोस्</string>
+    <string name="presets">प्रिसेटहरू</string>
+    <string name="save">सेभ गर्नुहोस्</string>
+    <string name="name">नाम</string>
+    <string name="copy">कर्भ कपी गर्नुहोस्</string>
+    <string name="paste">कर्भ पेस्ट गर्नुहोस्</string>
+    <string name="copied">कर्भ कपी भयो</string>
+    <string name="paste_failed">क्लिपबोर्डमा GraphicEQ कर्भ छैन।</string>
+    <string name="bass">बेस बूस्ट</string>
+    <string name="surround">भर्चुअलाइजर</string>
+    <string name="max_boost">अधिकतम बूस्ट</string>
+    <string name="timer">स्लिप टाइमर</string>
+    <string name="minutes">%1$d मिनेट</string>
+    <string name="setting">%1$s: %2$s</string>
+    <string name="boost_off">बूस्ट बन्द</string>
+    <string name="boost_level">बूस्ट %1$+.1f dB</string>
+    <string name="output_timer">%1$s, %2$d मिनेटमा बन्द हुन्छ</string>
+    <string name="quieter">सानो आवाज</string>
+    <string name="louder">ठूलो आवाज</string>
+    <string name="turn_off">बन्द गर्नुहोस्</string>
+    <string name="channel">बूस्ट नियन्त्रण</string>
+    <string name="widget_description">होम स्क्रिनबाटै बूस्ट बदल्नुहोस्</string>
+    <string-array name="eq_presets">
+        <item>समतल</item>
+        <item>बेस</item>
+        <item>गहिरो</item>
+        <item>ट्रेबल</item>
+        <item>गायन</item>
+        <item>रक</item>
+        <item>पप</item>
+        <item>हिप हप</item>
+        <item>R&amp;B</item>
+        <item>ज्याज</item>
+        <item>ब्लुज</item>
+        <item>शास्त्रीय</item>
+        <item>पियानो</item>
+        <item>अकुस्टिक</item>
+        <item>लोक</item>
+        <item>कन्ट्री</item>
+        <item>ल्याटिन</item>
+        <item>डान्स</item>
+        <item>इलेक्ट्रोनिक</item>
+        <item>हेभी मेटल</item>
+        <item>लाउन्ज</item>
+        <item>सानो कोठा</item>
+        <item>ठूलो कोठा</item>
+        <item>हल</item>
+    </string-array>
+    <string name="eq_missing">यो फोनमा DownBooster ले प्रयोग गर्न सक्ने इक्वलाइजर छैन।</string>
+    <string name="engine">बूस्ट विधि</string>
+    <string name="automatic">स्वचालित</string>
+    <string name="loudness_enhancer">सामान्य (LoudnessEnhancer)</string>
+    <string name="dynamics_processing">उन्नत (DynamicsProcessing)</string>
+    <string name="engine_now">प्रयोगमा: %1$s।</string>
+    <string name="audible_title">के तपाईंलाई बूस्ट सुनिन्छ?</string>
+    <string name="audible_yes">सुनिन्छ</string>
+    <string name="audible_no">सुनिँदैन, विधि बदल्नुहोस्</string>
+    <string name="check">परीक्षण</string>
+    <string name="check_start">आवाज परीक्षण सुरु गर्नुहोस्</string>
+    <string name="check_stop">रोक्नुहोस्</string>
+    <string name="check_now">अहिलेको स्तर</string>
+    <string name="check_original">मूल</string>
+    <string name="check_boosted">बूस्ट गरिएको</string>
+    <string name="check_idle">बूस्ट खोल्नुहोस्, त्यसपछि परीक्षण सुरु गर्नुहोस्।</string>
+    <string name="check_result">मापन: %1$s, बूस्ट सेटिङ: %2$s।</string>
+    <string name="check_works">बूस्टले काम गरिरहेको छ।</string>
+    <string name="check_no_permission">आवाज परीक्षणलाई माइक्रोफोन चाहिन्छ।</string>
+    <string name="thanks">हुन्छ, धन्यवाद!</string>
+    <string name="method_switched">अर्को विधिमा बदलियो</string>
+    <string name="set_boost">%1$s मा राख्नुहोस्</string>
+    <string name="do_it_myself">म आफैँ गर्छु</string>
+    <string name="sorry">माफ गर्नुहोस्, यो फोनका लागि सुधार चाहिन्छ</string>
+    <string name="not_now">अहिले होइन</string>
+    <string name="report">समस्या रिपोर्ट गर्नुहोस्</string>
+    <string name="copy_report">कपी गर्नुहोस्</string>
+    <string name="open_github">GitHub खोल्नुहोस्</string>
+    <string name="report_copied">रिपोर्ट कपी भयो</string>
+    <string name="open_for_more">+12 dB भन्दा माथि जान एप खोल्नुहोस्।</string>
+    <string name="floating">तैरिने बटन</string>
+    <string name="limit_note">धेरैजसो सङ्गीत पहिल्यै अधिकतम नजिक हुन्छ, त्यसैले +12 dB भन्दा बढी बूस्टले मुख्यतया सानो आवाजलाई मद्दत गर्छ।</string>
+    <string name="loud_title">+12 dB भन्दा माथि जाने?</string>
+    <string name="loud_accept">अनुमति दिनुहोस्</string>
+    <string name="loud_decline">+12 dB मै रहनुहोस्</string>
+    <string name="mute">म्युट</string>
+    <string name="max">अधिकतम</string>
+    <string name="eq_switch">इक्वलाइजर र बेस</string>
+    <string name="manage">मेरा सेभ गरिएका प्रिसेट</string>
+    <string name="import_file">प्रिसेट इम्पोर्ट गर्नुहोस्</string>
+    <string name="export_file">प्रिसेट एक्सपोर्ट गर्नुहोस्</string>
+    <string name="use_preset">प्रयोग गर्नुहोस्</string>
+    <string name="replace_preset">अहिलेको कर्भले बदल्नुहोस्</string>
+    <string name="rename">नाम बदल्नुहोस्</string>
+    <string name="delete">मेटाउनुहोस्</string>
+    <string name="no_saved">अहिलेसम्म कुनै प्रिसेट सेभ गरिएको छैन।</string>
+    <string name="name_taken">अर्को प्रिसेटको नाम पहिल्यै यही छ।</string>
+    <string name="file_failed">त्यो फाइल प्रयोग गर्न सकिएन।</string>
+    <string name="exported">प्रिसेट एक्सपोर्ट भयो</string>
+    <string name="imported">इम्पोर्ट गरिएका प्रिसेट: %1$d</string>
+    <string name="sub_bass">सब-बेस</string>
+    <string name="help_for">%1$s बारे</string>
+    <string name="clear_voices">प्रस्ट आवाज</string>
+    <string name="paused">बूस्ट रोकिएको छ</string>
+    <string name="turn_on">खोल्नुहोस्</string>
+    <string name="stop">रोक्नुहोस्</string>
+    <string name="memory">मेरो बूस्ट सम्झनुहोस्</string>
+    <string name="bass_intensity">बेसको तीव्रता</string>
+    <string name="vibration">कम्पनको शक्ति</string>
+    <string name="theme">थिम</string>
+    <string name="theme_black_red">कालो र रातो</string>
+    <string name="theme_light">उज्यालो</string>
+    <string name="theme_dark">अँध्यारो</string>
+    <string name="theme_system">फोनजस्तै उज्यालो वा अँध्यारो</string>
+    <string name="language">भाषा</string>
+    <string name="system_language">फोनकै जस्तो</string>
+    <string name="spectrum">स्पेक्ट्रम पट्टीहरू</string>
+    <string name="go_on">जारी राख्नुहोस्</string>
+    <string name="faq">प्रश्न र उत्तर</string>
+    <string name="permissions">अनुमतिहरू</string>
+    <string name="source">सोर्स कोड</string>
+    <string name="license">लाइसेन्स: AGPL-3.0-or-later</string>
+    <string name="why_overlay">ऐच्छिक। तैरिने बटनका लागि मात्र।</string>
+    <string name="why_unknown">Android ले थपेको, यो एपले प्रयोग गर्दैन।</string>
+    <string-array name="vibration_levels">
+        <item>बन्द</item>
+        <item>हल्का</item>
+        <item>मध्यम</item>
+        <item>कडा</item>
+    </string-array>
+    <string name="tips">यो फोनका लागि सुझाव</string>
+    <string name="app_settings">एपको सेटिङ</string>
+    <string name="background_start">पृष्ठभूमिमा सुरु</string>
+    <string name="panel">साउन्ड प्यानल</string>
+    <string name="floating_button">तैरिने बटन</string>
+    <string name="slot_media">मिडिया</string>
+    <string name="slot_apps">बजिरहेका एप</string>
+    <string name="slot_ring">रिङ</string>
+    <string name="slot_notification">सूचना</string>
+    <string name="slot_alarm">अलार्म</string>
+    <string name="slot_call">कल</string>
+    <string name="apps_short">एपहरू</string>
+    <string name="open_short">खोल्नुहोस्</string>
+    <string name="close">बन्द गर्नुहोस्</string>
+    <string name="pause_boost">बूस्ट रोक्नुहोस् वा जारी राख्नुहोस्</string>
+    <string name="boost_app">%1$s बूस्ट गर्नुहोस्</string>
+    <string name="volume_of">%1$s को भोल्युम</string>
+    <string name="remove_app">%1$s हटाउनुहोस्</string>
+    <string name="keys_label">DownBooster भोल्युम बटन</string>
+    <string name="keys_description">भोल्युम बटनले DownBooster का स्लाइडर खोल्न र सङ्गीत नियन्त्रण गर्न दिन्छ। यसले भोल्युम बटन मात्र हेर्छ। यसले तपाईंको स्क्रिन पढ्न सक्दैन र कतै केही पठाउँदैन।</string>
+    <string name="apps_title">प्रत्येक एपको भोल्युम र बूस्ट</string>
+    <string name="per_app">बूस्ट गर्ने एप छान्नुहोस्</string>
+    <string name="access">थप एपसम्म पुग्नुहोस्</string>
+    <string name="usage_access">प्रयोगसम्बन्धी पहुँच</string>
+    <string name="copy_command">कमान्ड कपी गर्नुहोस्</string>
+    <string name="command_copied">कमान्ड कपी भयो</string>
+    <string name="boost_others">अरू सबै एप बूस्ट गर्नुहोस्</string>
+    <string name="boost_others_hint">आफ्नै छनोट नभएका एपका लागि।</string>
+    <string name="add_app">एप थप्नुहोस्</string>
+    <string name="app_playing">अहिले बजिरहेको छ</string>
+    <string name="panel_title">साउन्ड प्यानल र भोल्युम बटन</string>
+    <string name="preview">प्यानल देखाउनुहोस्</string>
+    <string name="volume_keys">भोल्युम बटन</string>
+    <string name="key_panel">भोल्युम बटनले यो प्यानल खोल्नुहोस्</string>
+    <string name="key_shortcuts">भोल्युम बटनका सर्टकट</string>
+    <string name="sliders">स्लाइडरहरू</string>
+    <string name="dual">दोहोरो स्लाइडर</string>
+    <string name="dnd_access">\"बाधा नपुर्‍याउनुहोस्\" को पहुँच दिनुहोस्</string>
+    <string name="looks">प्यानलको शैली</string>
+    <string name="look_color">रङ</string>
+    <string name="look_light">प्रकाश</string>
+    <string name="look_texture">बनावट</string>
+    <string name="look_size">आकार</string>
+    <string name="look_side">छेउ</string>
+    <string name="move_up">%1$s माथि सार्नुहोस्</string>
+    <string name="move_down">%1$s तल सार्नुहोस्</string>
+    <string name="add_slot">%1$s थप्नुहोस्</string>
+    <string name="boost_step">बूस्ट बटनको चरण</string>
+    <string name="volume_step">भोल्युम बटनको चरण</string>
+    <string name="manner">साइलेन्ट मोडमा मिडिया म्युट गर्नुहोस्</string>
+    <string name="type_gain">dB मा वृद्धि</string>
+    <string name="eq_bands">ब्यान्डको सङ्ख्या</string>
+    <string name="eq_bands_phone">फोनकै आफ्नै (%1$d)</string>
+    <string-array name="panel_colors">
+        <item>थिमको रङ</item>
+        <item>रातो</item>
+        <item>सुन्तला</item>
+        <item>पहेँलो</item>
+        <item>हरियो</item>
+        <item>निलो</item>
+        <item>बैजनी</item>
+        <item>सेतो</item>
+    </string-array>
+    <string-array name="panel_lights">
+        <item>बन्द</item>
+        <item>चमक</item>
+        <item>सास फेर्ने चमक</item>
+    </string-array>
+    <string-array name="panel_textures">
+        <item>सादा</item>
+        <item>धर्सा</item>
+        <item>बुनाइ</item>
+        <item>थोप्ला</item>
+    </string-array>
+    <string-array name="panel_sizes">
+        <item>सानो</item>
+        <item>मध्यम</item>
+        <item>ठूलो</item>
+    </string-array>
+    <string-array name="panel_sides">
+        <item>नजिकको</item>
+        <item>बायाँ</item>
+        <item>दायाँ</item>
+    </string-array>
+    <string name="vibe_title">कम्पनका ढाँचा</string>
+    <string name="vibe_timeline">कम्पनको टाइमलाइन</string>
+    <string name="vibe_none">विराम</string>
+    <string name="vibe_low">कम</string>
+    <string name="vibe_mid">मध्यम</string>
+    <string name="vibe_high">बढी</string>
+    <string name="vibe_try">परीक्षण गर्नुहोस्</string>
+    <string name="vibe_clear">खाली गर्नुहोस्</string>
+    <string name="vibe_edit">सम्पादन गर्नुहोस्</string>
+    <string name="vibe_empty">पहिले केही कोर्नुहोस्।</string>
+    <string name="vibe_nothing">अहिलेसम्म कुनै ढाँचा सेभ गरिएको छैन।</string>
+    <string name="when_on">बूस्टर खुल्दा</string>
+    <string name="when_off">बूस्टर बन्द हुँदा</string>
+    <string name="when_limit">बूस्ट सीमामा पुग्दा</string>
+    <string name="voice_title">आवाज परिवर्तक</string>
+    <string name="voice_record">रेकर्ड गर्नुहोस्</string>
+    <string name="voice_stop">रेकर्ड रोक्नुहोस्</string>
+    <string name="voice_effect">प्रभाव</string>
+    <string name="voice_none">कुनै पनि होइन</string>
+    <string name="voice_robot">रोबोट</string>
+    <string name="voice_deep">गहिरो</string>
+    <string name="voice_high">मसिनो</string>
+    <string name="voice_echo">प्रतिध्वनि</string>
+    <string name="voice_lofi">Lo-fi</string>
+    <string name="voice_name">%1$s (%2$d:%3$02d)</string>
+    <string name="voice_play">बजाउनुहोस्</string>
+    <string name="voice_share">सेयर गर्नुहोस्</string>
+    <string name="voice_saved">रेकर्डिङ सेभ भयो</string>
+    <string name="voice_no_microphone">आवाज परिवर्तकलाई माइक्रोफोन चाहिन्छ।</string>
+    <string name="voice_delete_all">सबै रेकर्डिङ मेटाउनुहोस्</string>
+    <string name="voice_delete_sure">यो फिर्ता गर्न सकिँदैन।</string>
+    <string name="why_vibrate">तपाईंले बनाएका कम्पनका ढाँचा बजाउँछ।</string>
+    <string name="customize">यो पृष्ठ आफ्नो अनुकूल बनाउनुहोस्</string>
+    <string name="customize_reset">मूल सजावटमा फर्कनुहोस्</string>
+    <string name="section_knob">बूस्ट नियन्त्रण</string>
+    <string name="section_quick">छिटो भोल्युम बटन</string>
+    <string name="section_player">तलको प्लेयर पट्टी</string>
+    <string name="section_bass">बेस र भर्चुअलाइजर</string>
+    <string name="section_presets">इक्वलाइजर प्रिसेट</string>
+    <string name="panel_buttons">प्यानलका बटन</string>
+    <string name="together_title">एकैपटक धेरै एप बजाउनुहोस्</string>
+    <string name="together_all">सबै एप छान्नुहोस्</string>
+    <string name="together_apply">लागू गर्नुहोस्</string>
+    <string name="together_off">बन्द गरी सबै पहिलेजस्तै बनाउनुहोस्</string>
+    <string name="together_active">सँगै बज्छ</string>
+    <string name="together_waiting">अझै लागू भएको छैन</string>
+    <string name="together_undo_waiting">पहिलेजस्तै हुनेछ</string>
+    <string name="together_done">भयो</string>
+    <string name="together_did_it">भयो</string>
+    <string name="use_shizuku">Shizuku प्रयोग गर्नुहोस्</string>
+    <string name="loud_ask">+12 dB भन्दा माथि जानुअघि सोध्नुहोस्</string>
+    <string name="group_boost">बूस्ट</string>
+    <string name="group_boost_about">अधिकतम, बेस, विधि</string>
+    <string name="group_volume">भोल्युम</string>
+    <string name="group_volume_about">साइलेन्ट मोड, प्रत्येक चरणको आकार</string>
+    <string name="group_tools">एप र औजार</string>
+    <string name="group_panel">तैरिने नियन्त्रण</string>
+    <string name="group_look">रूप र अनुभव</string>
+    <string name="group_look_about">भाषा, थिम, पृष्ठ सजावट, कम्पन</string>
+    <string name="group_help">मद्दत र जानकारी</string>
+    <string name="group_eq_more">थप इक्वलाइजर विकल्प</string>
+    <string name="group_sliders_about">छान्नुहोस् र क्रम मिलाउनुहोस्</string>
+    <string name="group_looks_about">रङ, प्रकाश, बनावट, आकार, छेउ</string>
+    <string name="group_keys_about">प्यानल खोल्नुहोस्, गीत बदल्नुहोस्</string>
+    <string name="expanded">खोलिएको</string>
+    <string name="collapsed">खुम्च्याइएको</string>
+    <string name="add_app_plus">+ एप थप्नुहोस्</string>
+    <string name="access_ways">थप एपसम्म पुग्ने तरिका</string>
+    <string name="customize_boost">ट्याब र बूस्ट पृष्ठ मिलाउनुहोस्</string>
+    <string name="key_app">भोल्युम बटनले खुला एप नियन्त्रण गर्छ</string>
+    <string name="tabs">ट्याबहरू</string>
+    <string name="tabs_about">बूस्ट, इक्वलाइजर र परीक्षणको क्रम</string>
+    <string name="parts">बूस्ट पृष्ठ</string>
+    <string name="group_timer">स्लिप टाइमर र बूस्ट सम्झने</string>
+    <string name="group_timer_about">टाइमर: %1$s · सम्झने: %2$s</string>
+    <string name="yes_on">खुला</string>
+    <string name="volume">भोल्युम</string>
+    <string name="theme_amoled">AMOLED कालो</string>
+    <string name="theme_phone">वालपेपरका रङ</string>
+    <string name="theme_midnight">मध्यरात</string>
+    <string name="theme_forest">जङ्गल</string>
+    <string name="theme_plum">आलुबखडा</string>
+    <string name="theme_sunset">सूर्यास्त</string>
+    <string name="theme_cream">क्रिम</string>
+    <string name="theme_own">मेरो थिम</string>
+    <string name="theme_own_about">पृष्ठभूमि र मुख्य रङ</string>
+    <string name="background">पृष्ठभूमि</string>
+    <string name="back_amoled">AMOLED कालो</string>
+    <string name="back_black">खरानी कार्डसहित कालो</string>
+    <string name="back_dark">गाढा खरानी</string>
+    <string name="back_midnight">मध्यरातको निलो</string>
+    <string name="back_forest">जङ्गली हरियो</string>
+    <string name="back_plum">आलुबखडा</string>
+    <string name="back_coffee">कफी</string>
+    <string name="back_light">उज्यालो</string>
+    <string name="back_cream">क्रिम</string>
+    <string name="back_phone_dark">वालपेपरका रङ, अँध्यारो</string>
+    <string name="back_phone_light">वालपेपरका रङ, उज्यालो</string>
+    <string name="accent">मुख्य रङ</string>
+    <string name="accent_shade">आभा</string>
+    <string-array name="eq_dial_styles">
+        <item>डायलहरू</item>
+        <item>पट्टीहरू</item>
+    </string-array>
+    <string name="save_preset">प्रिसेटका रूपमा सेभ गर्नुहोस्</string>
+    <string name="preset_custom">अनुकूलित</string>
+    <string name="eq_part_bands">ब्यान्ड स्लाइडर</string>
+    <string name="eq_part_fine">एउटा ब्यान्ड मसिनोसँग मिलाउनुहोस्</string>
+    <string name="eq_size">ब्यान्ड स्लाइडरको उचाइ</string>
+    <string name="customize_eq">इक्वलाइजर पृष्ठ मिलाउनुहोस्</string>
+    <string name="customize_eq_parts">पृष्ठका भागहरू</string>
+    <string name="customize_eq_parts_about">सार्नुहोस्, लुकाउनुहोस् वा फिर्ता ल्याउनुहोस्</string>
+    <string name="part_card">कार्डहरू</string>
+    <string name="part_bar">बटन र खाली पट्टी</string>
+    <string name="part_line">कार्डका किनारा</string>
+    <string name="part_text">पाठ</string>
+    <string name="part_dim">सानो पाठ</string>
+    <string name="part_on_accent">मुख्य रङमाथिको पाठ</string>
+    <string name="part_panel_back">प्यानलको पृष्ठभूमि</string>
+    <string name="part_panel_bar">प्यानलका बटन र खाली पट्टी</string>
+    <string name="part_panel_accent">प्यानलका पट्टी र प्रकाश</string>
+    <string name="part_panel_text">प्यानलको पाठ</string>
+    <string name="part_float_back">तैरिने बटनको पृष्ठभूमि</string>
+    <string name="part_float_edge">तैरिने बटनको किनारा</string>
+    <string name="part_float_text">तैरिने बटनको पाठ</string>
+    <string name="part_widget_back">विजेटको पृष्ठभूमि</string>
+    <string name="part_widget_text">विजेटको पाठ</string>
+    <string name="part_widget_level">विजेटमा बूस्ट स्तर</string>
+    <string name="exact_colors">प्यानल र बटनका रङ (hex)</string>
+    <string name="exact_pieces">डायल र पट्टीका रङ (hex)</string>
+    <string name="exact_windows">तैरिने बटन र विजेटका रङ (hex)</string>
+    <string name="exact_reset">सबै रङ फेरि स्वचालित बनाउनुहोस्</string>
+    <string name="color_auto">स्वचालित</string>
+    <string name="color_hint">#RRGGBB</string>
+    <string name="color_hue">वर्ण</string>
+    <string name="color_strength">गाढापन</string>
+    <string name="color_light">चमक</string>
+    <string name="color_fine">सजिलै पढिन्छ।</string>
+    <string-array name="boost_shapes">
+        <item>गोलो डायल</item>
+        <item>ठूलो पट्टी</item>
+    </string-array>
+    <string name="tap_to_play">सङ्गीत बजाउन ट्याप गर्नुहोस्</string>
+    <string name="playing">अहिले बजिरहेको छ</string>
+    <string name="theme_ready">तयारी थिम</string>
+    <string name="exact_page_title">पृष्ठका रङ (hex)</string>
+    <string name="exact_page_about">पृष्ठभूमि, कार्ड, बटन र पाठ</string>
+    <string name="exact_pieces_about">बूस्ट, बेस, इक्वलाइजर र स्पेक्ट्रम</string>
+    <string name="exact_windows_about">साउन्ड प्यानल, तैरिने बटन र विजेट</string>
+    <string name="floating_hide">अहिलेलाई लुकाउनुहोस्</string>
+    <string name="floating_off">बन्द गर्नुहोस्</string>
+    <string name="open_app">%1$s खोल्नुहोस्</string>
+    <string name="keep_both">दुवै राख्नुहोस्</string>
+    <string name="manage_vibes">मेरा सेभ गरिएका ढाँचा</string>
+    <string name="phone_language">फोनको भाषा प्रयोग गर्नुहोस्</string>
+    <string name="reset_app">एप रिसेट गर्नुहोस्</string>
+    <string name="reset_now">मेटाएर पुनः सुरु गर्नुहोस्</string>
+</resources>

@@ -1,0 +1,127 @@
+Enregistrer sous un nom existant le remplace.
+Glissez sur les barres pour dessiner une courbe, ou collez une courbe GraphicEQ, comme les corrections de casque du projet AutoEq.
+Le haut-parleur, le casque filaire et le Bluetooth gardent chacun leurs propres réglages de son.
+Le virtualiseur s'entend mieux au casque. Les haut-parleurs de téléphone sont trop petits pour les infrabasses.
+%1$s ne fonctionne pas : ce téléphone l'a refusé.
+%1$s ne fonctionne pas : une autre appli audio a pris le contrôle. Fermez-la, puis désactivez et réactivez DownBooster.
+Si l'amplification ou l'égaliseur ne change rien, choisissez Avancée. Android peut couper l'autre méthode quand une appli de musique utilise son propre égaliseur. Ce changement remet l'amplification à 0 dB.
+Android ignore parfois l'amplification sans prévenir cette appli. Si le son n'est pas plus fort, DownBooster peut utiliser une autre méthode.
+Mesure le volume réel de votre haut-parleur, avec et sans amplification. Le test met votre musique en pause et joue un bourdonnement continu pendant environ 15 secondes au volume multimédia actuel. Laissez le téléphone immobile dans une pièce calme, sans couvrir le haut-parleur ni le micro.
+Comparaison en cours. Le bourdonnement alterne entre original et amplifié pendant environ 15 secondes.
+Plus fort, mais moins que prévu. Le haut-parleur est peut-être à sa limite, ou la pièce est bruyante. Essayez un volume multimédia plus bas.
+L'amplification n'atteint pas le haut-parleur. Dans Paramètres, passez la méthode d'amplification sur Avancée, puis vérifiez à nouveau.
+Pas de différence nette. Le haut-parleur est peut-être à sa limite. Baissez le volume multimédia et vérifiez à nouveau.
+Le micro n'entend rien. Vérifiez que l'accès au micro est activé dans les réglages rapides du téléphone.
+Le micro ou le haut-parleur n'est pas disponible. Une autre appli ou un appel l'utilise peut-être.
+Montez d'abord l'amplification à au moins +3 dB.
+Cela ne fonctionne qu'avec le haut-parleur du téléphone.
+Montez d'abord un peu le volume multimédia.
+La pièce est plus bruyante que le téléphone, la mesure est impossible. Montez le volume multimédia ou trouvez un endroit plus calme, puis vérifiez à nouveau.
+Seul le volume est mesuré. Aucun son n'est enregistré ni conservé, et cette appli n'a pas accès à Internet. Les niveaux sont relatifs, ce n'est pas un sonomètre étalonné.
+L'amplification est revenue à 0 dB. Montez-la à %1$s et écoutez à nouveau.
+Aucune méthode n'a fonctionné. Un rapport avec le modèle de votre téléphone nous aide à corriger cela.
+Ouvrir GitHub copie ce rapport, mais n'envoie rien. Pour le signaler, collez-le là-bas. Les rapports GitHub sont publics et demandent un compte GitHub. Lisez-le d'abord :
+Rien n'est envoyé. Vous pouvez copier ce rapport et le partager vous-même :
+Un petit bouton au-dessus des autres applis quand l'amplification est active. Touchez-le pour les curseurs, faites-le glisser pour le déplacer, ou maintenez-le et glissez vers le haut ou le bas pour changer l'amplification. Déposez-le sur le × pour le masquer jusqu'à la prochaine ouverture de DownBooster, ou sur le symbole marche/arrêt pour le désactiver.
+Autorisez DownBooster à s'afficher par-dessus les autres applis, puis revenez.
+Une telle amplification peut déformer le son et abîmer vos haut-parleurs et votre audition. Montez doucement.
+Ce préréglage a été créé pour un autre égaliseur.
+Renforce les notes graves, comme la batterie et la basse. Si le son grésille, baissez.
+Renforce uniquement les notes les plus graves. Les haut-parleurs de téléphone ne peuvent pas les jouer : utilisez un bon casque ou une grande enceinte.
+Élargit le son, comme si la musique vous entourait. Fonctionne au casque et sur haut-parleurs, et s'entend mieux au casque.
+Rend les voix faibles plus fortes et retient les sons forts soudains. Idéal pour les films, les podcasts et tard le soir.
+Le virtualiseur est désactivé : ce téléphone n'a pas cet effet.
+Les basses sont désactivées : ce téléphone n'a pas cet effet.
+Désactivé : toujours à 0 dB au départ. Activé : reprend la dernière amplification, mais jamais au-dessus de +12 dB.
+Des barres sur la page Amplification qui suivent la musique, mesurées avant l'amplification.
+Android demande l'autorisation du micro avant qu'une appli puisse analyser le son en cours. Les barres lisent la musique elle-même, pas le micro. Rien n'est enregistré ni conservé, et cette appli n'a pas accès à Internet.
+Les barres de spectre ont besoin de l'autorisation du micro.
+Ce téléphone ne permet pas les barres de spectre.
+Le code source n'est pas encore publié en ligne.
+Applique l'amplification et l'égaliseur, et change le volume multimédia.
+Garde l'amplification active pendant que vous utilisez d'autres applis.
+Facultatif. Affiche les commandes d'amplification dans une notification.
+Facultatif. Uniquement pour le test sonore, les barres de spectre et le modificateur de voix. Seul le modificateur de voix enregistre du son, et seulement quand vous touchez Enregistrer.
+DownBooster n'a pas l'autorisation d'accès à Internet et ne peut donc rien envoyer nulle part.
+Ce téléphone n'autorise pas les boutons flottants.
+Samsung : si l'amplification sonne mal ou ne fait rien, ouvrez Paramètres > Sons et vibrations > Qualité audio et effets. Désactivez Dolby Atmos et, s'il y a une conversion UHQ, réglez-la sur les bits uniquement. L'appli Sound Assistant peut aussi interférer.
+Xiaomi, Redmi et POCO : si l'amplification ou l'égaliseur ne fait rien, cherchez Dolby Atmos ou effets sonores dans Paramètres et désactivez-les. Si l'amplification s'arrête seule, autorisez le démarrage automatique et réglez l'économie de batterie de cette appli sur aucune restriction.
+OnePlus, OPPO et realme : si l'amplification ou l'égaliseur ne fait rien, cherchez Dolby Atmos ou OReality dans Paramètres et désactivez-le. Si l'amplification s'arrête seule, autorisez l'activité en arrière-plan dans les réglages de batterie de cette appli.
+Huawei et Honor : si l'amplification ou l'égaliseur ne fait rien, cherchez les effets sonores, comme Histen, dans Paramètres et désactivez-les. Si l'amplification s'arrête seule, passez cette appli en gestion manuelle dans Lancement d'applis et autorisez l'exécution en arrière-plan.
+Sony : si l'amplification ou l'égaliseur ne fait rien, désactivez Dolby Atmos, DSEE et les effets similaires dans les paramètres de son.
+Si l'amplification ou l'égaliseur ne fait rien, cherchez Dolby Atmos, effets sonores ou amélioration audio dans Paramètres et désactivez-les.
+Aucun changement ? Choisissez Avancée comme méthode d'amplification et fermez les autres applis d'égaliseur ou d'amplification. Vérifiez ensuite sur la page Test si l'amplification atteint le haut-parleur.
+Elle s'arrête seule ? Beaucoup de téléphones ferment les applis pour économiser la batterie. Ouvrez ci-dessous les paramètres de cette appli et autorisez l'utilisation de la batterie sans restriction.
+Cela marche sur le haut-parleur, mais pas en Bluetooth ou avec un adaptateur USB ? Certains téléphones ne peuvent pas appliquer d'effets au son haute résolution. Choisissez un codec Bluetooth plus simple, comme SBC, ou désactivez la sortie haute résolution.
+Android protège ce volume. Vous pouvez autoriser l'accès à Ne pas déranger dans Paramètres, Panneau et touches de volume.
+Android ne laisse qu'un service d'accessibilité utiliser les touches de volume. DownBooster l'utilise pour ces touches et rien d'autre : il ne peut pas lire votre écran, et l'appli n'a pas accès à Internet.\n\nSur la page suivante, choisissez Touches de volume DownBooster et activez-le. Si Android dit que c'est un paramètre restreint, ouvrez Infos sur l'appli pour DownBooster, touchez le menu en haut, choisissez Autoriser les paramètres restreints, puis réessayez.
+Désactivé : tout ce que vous entendez est amplifié. Activé : chaque appli peut être amplifiée ou non, avec son propre volume. Fonctionne quand l'amplification est active.
+Chaque appli qui joue du son peut être contrôlée séparément, sauf quelques jeux et sons système.
+Les lecteurs de musique qui s'annoncent sont contrôlés séparément. Pour les autres applis, votre choix s'applique à tout le son pendant que l'appli est ouverte.
+Pour l'instant, seuls les lecteurs de musique qui s'annoncent à Android peuvent être contrôlés. Touchez ci-dessous pour atteindre d'autres applis.
+L'accès aux données d'utilisation permet à DownBooster de voir quelle appli est ouverte, pour appliquer votre choix pendant que vous l'utilisez. Il ne sert à rien d'autre.\n\nPour contrôler chaque appli séparément, même en arrière-plan, connectez une fois le téléphone à un ordinateur avec le débogage USB et lancez :\n\n%1$s
+Le panneau s'ouvre avec le bouton flottant, et avec les touches de volume si vous activez cette option.
+Les appels, l'écran de verrouillage et l'appareil photo gardent les touches de volume d'Android.
+Maintenez volume haut pour la piste suivante, volume bas pour la précédente, ou appuyez sur les deux pour lecture ou pause.
+Ajoutez, retirez et réorganisez ce que montre le panneau. Vous pouvez aussi maintenir une icône ou un bouton dans le panneau et le faire glisser.
+Affiche le volume propre d'une appli à côté du volume multimédia quand il est sous 100 % et que l'appli n'a pas son propre curseur.
+Nécessaire uniquement pour baisser la sonnerie ou les notifications jusqu'au silence.
+Ce téléphone n'a pas cette page de paramètres.
+Ce que change un appui sur + ou −. Le pas du volume s'applique aussi aux touches de volume quand elles ouvrent le panneau.
+Coupe le son multimédia du haut-parleur quand le téléphone est en silencieux ou en vibreur. Fonctionne quand l'amplification ou le panneau des touches de volume est actif.
+Plus de bandes donnent un contrôle plus fin. La méthode Avancée les joue toutes ; les autres les adaptent aux bandes du téléphone. Les bandes les plus graves se chevauchent en partie sur certains téléphones.
+Facultatif. Uniquement pour baisser la sonnerie ou les notifications jusqu'au silence.
+Facultatif. Uniquement pour voir quelle appli est ouverte quand vous choisissez les applis à amplifier.
+Facultatif, et seul un ordinateur peut l'accorder. Trouve le son de chaque appli, pour les amplifier séparément.
+Dessinez sur la frise : de gauche à droite, 2 secondes ; plus haut, c'est plus fort. Ou composez avec les boutons, un dixième de seconde à la fois.
+Dessinez sur la frise : de gauche à droite, 2 secondes. Ce téléphone ne vibre qu'à une seule force : faible, moyenne et forte se ressentent pareil.
+Ce téléphone n'a pas de vibreur : les motifs peuvent être dessinés, mais pas ressentis.
+Le motif est plein. Il peut durer 2 secondes.
+Uniquement pour DownBooster. Votre sonnerie et les autres applis ne changent pas.
+Enregistrez votre voix, choisissez un effet, puis écoutez, enregistrez ou partagez. Fonctionne avec les enregistrements faits ici, pas pendant les appels ni dans d'autres applis : Android ne laisse pas une appli modifier leur micro.
+Échec de l'enregistrement. Une autre appli ou un appel utilise peut-être le micro.
+Les enregistrements restent dans cette appli, 3 minutes maximum chacun, jusqu'à ce que vous les supprimiez ou retiriez l'appli. Le micro n'est actif que pendant l'enregistrement.
+La petite copie montre le résultat. L'interrupteur reste toujours en haut.
+Normalement, une appli se met en pause quand une autre démarre. Les applis choisies ici n'interrompent plus les autres : les deux continuent.
+Cela choisit les %1$d applis. Certaines peuvent refuser de jouer. Vous pouvez annuler ce choix.
+Une appli normale n'a pas le droit de changer cela. Il faut un ordinateur connecté une fois en USB, ou l'appli gratuite Shizuku si vous préférez. Appliquer affiche la commande.
+Shizuku est actif, Appliquer fonctionne donc directement.
+Certaines applis refusent de jouer ainsi ou perdent leurs boutons multimédias. Dans ce cas, retirez l'appli et appliquez à nouveau. Désactivez cette option avant de supprimer DownBooster, car le réglage reste dans Android.
+Cela n'a pas marché pour toutes les applis. Vérifiez la liste et réessayez.
+Connectez le téléphone à un ordinateur avec le débogage USB et lancez ceci là-bas. Revenez ensuite et touchez Terminé, pour pouvoir annuler plus tard.
+Facultatif. Uniquement si vous utilisez l'appli Shizuku : permet à DownBooster de lui demander les changements que vous choisissez.
+%1$s ne fonctionne peut-être pas : Android garde encore des effets d'avant l'arrêt de cette appli. Redémarrez le téléphone, ou amplifiez des applis séparément.
+Ajoutez-les, retirez-les ou déplacez-les. Sans Fermer, touchez n'importe où hors du panneau pour le fermer.
+Plusieurs applis à la fois, volume par appli, modificateur de voix
+Bouton flottant, panneau de son, touches de volume
+Signaler un problème, conseils, questions, licence
+Nombre de bandes, préréglages enregistrés, importer, copier
+Quand une appli que vous contrôlez est ouverte et joue du son, les touches changent son propre volume sans toucher au volume multimédia. À 100 %, elles montent le volume multimédia. L'amplification et « Choisir les applis à amplifier » doivent être activées ; c'est mieux avec l'accès aux données d'utilisation.
+Le premier s'ouvre au démarrage de l'appli. Amplification et Paramètres restent toujours.
+Cadran ou barre, barre de lecture, spectre et ordre
+Les infrabasses sont désactivées : ce téléphone n'a pas l'effet nécessaire.
+Si une couleur est difficile à lire sur le fond, la nuance lisible la plus proche est utilisée.
+La petite copie montre le résultat. Les préréglages et l'interrupteur restent toujours en haut.
+N'importe quelle couleur pour le panneau et le bouton flottant
+Modifier une de ces couleurs l'ajoute à Mon thème. Les couleurs laissées sur Automatique s'adaptent aux autres.
+Tapez six caractères de 0 à 9 et de A à F, comme FF3B3B.
+Impossible : quelque chose deviendrait invisible.
+Quelque chose peut être difficile à lire avec cette couleur.
+Bouton flottant désactivé. Vous pouvez le réactiver dans Paramètres.
+Bouton flottant masqué. Il revient quand vous ouvrez DownBooster.
+Un autre égaliseur est aussi actif pour %1$s. Il s'ajoute à vos choix ici : vos réglages peuvent sonner faux ou sembler sans effet. Désactivez-le dans les paramètres de %1$s, souvent sous Égaliseur, puis relancez la lecture.
+Tous les réglages, préréglages enregistrés, motifs de vibration et enregistrements vocaux seront supprimés, puis l'appli redémarrera comme si elle venait d'être installée. Cette action est irréversible. Exportez ou partagez d'abord ce que vous voulez garder. Les autorisations Android ne changent pas.
+Pourquoi le son n'est-il pas plus fort ?
+Certains téléphones ignorent l'effet qu'offre Android. Dans Paramètres, passez la méthode d'amplification sur Avancée, puis mesurez la différence sur la page Test.
+Pourquoi si peu de différence au-dessus de +12 dB ?
+La plupart des musiques sont déjà proches du maximum, il ne reste plus de marge. Plus d'amplification aide surtout les vidéos et enregistrements faibles.
+Est-ce sans danger ?
+Un son fort peut abîmer votre audition, et une forte amplification peut endommager les petits haut-parleurs. Montez doucement et baissez si ça grésille.
+Que font les boutons rapides ?
+Jusqu'à 100 %, ils règlent le volume multimédia sans amplification. Au-dessus, ils mettent le volume au maximum et ajoutent de l'amplification, jusqu'à votre limite.
+Pourquoi l'égaliseur s'est-il arrêté ?
+Une autre appli audio a peut-être pris le relais, ou votre appli de musique utilise son propre égaliseur. Fermez l'autre appli ou choisissez Avancée.
+Amplifie-t-elle les appels ?
+Non. Android ne laisse pas les applis modifier le son des appels.
+Pourquoi l'amplification démarre-t-elle à 0 dB ?
+Pour qu'un réglage fort ne vous surprenne jamais. Vous pouvez activer Mémoriser mon amplification dans Paramètres.

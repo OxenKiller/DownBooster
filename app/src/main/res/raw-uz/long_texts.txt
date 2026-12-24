@@ -1,0 +1,127 @@
+Mavjud nom bilan saqlansa, eskisi almashtiriladi.
+Egri chiziq chizish uchun ustunlar ustidan suring yoki GraphicEQ egri chizigʻini qoʻying, masalan, AutoEq loyihasidagi quloqchin tuzatishlarini.
+Karnay, simli quloqchin va Bluetooth har biri oʻz tovush sozlamalarini eslab qoladi.
+Virtualizator quloqchinda eng aniq eshitiladi. Telefon karnaylari sub-bas uchun juda kichik.
+%1$s ishlamayapti: bu telefon uni rad etdi.
+%1$s ishlamayapti: boshqaruvni boshqa audio ilova egallagan. Oʻsha ilovani yoping, keyin DownBoosterni oʻchirib yoqing.
+Kuchaytirish yoki ekvalayzer farq qilmasa, Kengaytirilgan usulni tanlang. Musiqa ilovasi oʻz ekvalayzeridan foydalanayotganda Android boshqa usulni oʻchirib qoʻyishi mumkin. Buni oʻzgartirish kuchaytirishni 0 dB ga qaytaradi.
+Android baʼzan kuchaytirishni ilovaga aytmasdan eʼtiborsiz qoldiradi. Tovush balandroq boʻlmasa, DownBooster boshqa usuldan foydalanishi mumkin.
+Karnayingiz aslida qanchalik baland ekanini kuchaytirgich bilan va usiz oʻlchaydi. Musiqangizni pauza qilib, hozirgi media tovushida taxminan 15 soniya bir xil gʻoʻngʻillash ijro etadi. Telefonni sokin xonada qimirlatmay tuting, karnay va mikrofonni yopmang.
+Taqqoslanmoqda. Gʻoʻngʻillash taxminan 15 soniya davomida asl va kuchaytirilgan holat orasida almashadi.
+Balandroq, lekin sozlangandan kam. Karnay chegarasiga yetgan yoki xona shovqinli boʻlishi mumkin. Media tovushini pasaytirib koʻring.
+Kuchaytirish karnayga yetib bormayapti. Sozlamalarda kuchaytirish usulini Kengaytirilganga oʻzgartiring va qayta tekshiring.
+Aniq farq yoʻq. Karnay chegarasiga yetgan boʻlishi mumkin. Media tovushini pasaytirib, qayta tekshiring.
+Mikrofon hech narsa eshitmayapti. Telefonning tezkor sozlamalarida mikrofonga ruxsat yoqilganini tekshiring.
+Mikrofon yoki karnay band. Undan boshqa ilova yoki qoʻngʻiroq foydalanayotgan boʻlishi mumkin.
+Avval kuchaytirishni kamida +3 dB ga koʻtaring.
+Bu faqat telefon karnayi bilan ishlaydi.
+Avval media tovushini biroz koʻtaring.
+Xona telefondan balandroq, shuning uchun oʻlchab boʻlmaydi. Media tovushini koʻtaring yoki tinchroq joy topib, qayta tekshiring.
+Faqat tovush balandligi oʻlchanadi. Hech qanday tovush yozib olinmaydi yoki saqlanmaydi, bu ilovaning internetga ruxsati yoʻq. Darajalar nisbiy, bu aniq oʻlchov asbobi emas.
+Kuchaytirish yana 0 dB da. Endi uni %1$s gacha koʻtarib, qayta tinglang.
+Hech bir usul ishlamadi. Telefon modelingiz koʻrsatilgan hisobot buni tuzatishga yordam beradi.
+GitHub ochilganda bu hisobot nusxalanadi, lekin hech narsa yuborilmaydi. Xabar bermoqchi boʻlsangiz, uni oʻsha yerga qoʻying. GitHub hisobotlari hammaga ochiq va GitHub hisobi kerak. Avval oʻqib chiqing:
+Hech narsa yuborilmaydi. Bu hisobotni nusxalab, oʻzingiz ulashishingiz mumkin:
+Kuchaytirgich yoniq paytda boshqa ilovalar ustidagi kichik tugma. Slayderlar uchun bosing, koʻchirish uchun suring yoki bosib turib yuqoriga yoxud pastga surib kuchaytirishni oʻzgartiring. DownBoosterni qayta ochguningizcha yashirish uchun × ustiga, butunlay oʻchirish uchun quvvat belgisi ustiga qoʻyib yuboring.
+DownBoosterga boshqa ilovalar ustida koʻrinishga ruxsat bering, keyin qaytib keling.
+Bunchalik kuchaytirish tovushni buzishi, karnay va eshitish qobiliyatingizga zarar yetkazishi mumkin. Sekin koʻtaring.
+Bu sozlama boshqa ekvalayzer uchun yaratilgan.
+Nogʻora va bas-gitara kabi past tovushlarni kuchaytiradi. Tovush xirillasa, pasaytiring.
+Faqat eng chuqur tovushlarni koʻtaradi. Telefon karnaylari ularni chiqara olmaydi, yaxshi quloqchin yoki katta karnaydan foydalaning.
+Tovushni kengaytiradi, goʻyo musiqa atrofingizda. Quloqchin va karnaylarda ishlaydi, quloqchinda eng aniq eshitiladi.
+Past nutqni balandroq qiladi va toʻsatdan chiqqan baland tovushlarni ushlab turadi. Filmlar, podkastlar va kechki payt uchun yaxshi.
+Virtualizator oʻchiq: bu telefonda bunday effekt yoʻq.
+Bas oʻchiq: bu telefonda bunday effekt yoʻq.
+Oʻchiq: har safar 0 dB dan boshlanadi. Yoniq: oxirgi kuchaytirishdan boshlanadi, lekin hech qachon +12 dB dan yuqori emas.
+Kuchaytirish sahifasidagi musiqaga ergashuvchi ustunlar, kuchaytirishdan oldin oʻlchanadi.
+Biror ilova ijro etilayotgan tovushni koʻrishidan oldin Android mikrofon ruxsatini soʻraydi. Ustunlar mikrofonni emas, musiqaning oʻzini oʻqiydi. Hech narsa yozib olinmaydi yoki saqlanmaydi, bu ilovaning internetga ruxsati yoʻq.
+Spektr ustunlari uchun mikrofon ruxsati kerak.
+Bu telefon spektr ustunlariga ruxsat bermaydi.
+Dastur kodi hali internetda eʼlon qilinmagan.
+Kuchaytirish va ekvalayzerni qoʻllaydi, media tovushini oʻzgartiradi.
+Boshqa ilovalardan foydalanayotganingizda kuchaytirishni yoniq saqlaydi.
+Ixtiyoriy. Kuchaytirish boshqaruvini bildirishnomada koʻrsatadi.
+Ixtiyoriy. Faqat tovush sinovi, spektr ustunlari va ovoz oʻzgartirgich uchun. Tovushni faqat ovoz oʻzgartirgich saqlaydi, u ham faqat “Yozib olish” bosilganda.
+DownBoosterda internet ruxsati yoʻq, shuning uchun u hech qayerga hech narsa yubora olmaydi.
+Bu telefon ilovalarga suzuvchi tugma koʻrsatishga ruxsat bermaydi.
+Samsung: kuchaytirish notoʻgʻri eshitilsa yoki ishlamasa, Sozlamalar > Tovush va tebranish > Tovush sifati va effektlar boʻlimini oching. Dolby Atmos ni oʻchiring, UHQ yaxshilagich boʻlsa, uni faqat bit uchun sozlang. Sound Assistant ilovasi ham xalaqit berishi mumkin.
+Xiaomi, Redmi va POCO: kuchaytirish yoki ekvalayzer ishlamasa, Sozlamalardan Dolby Atmos yoki tovush effektlarini qidirib, oʻchiring. Kuchaytirgich oʻzi toʻxtab qolsa, avtomatik ishga tushishga ruxsat bering va bu ilova uchun batareya tejashni cheklovsiz qiling.
+OnePlus, OPPO va realme: kuchaytirish yoki ekvalayzer ishlamasa, Sozlamalardan Dolby Atmos yoki OReality ni qidirib, oʻchiring. Kuchaytirgich oʻzi toʻxtab qolsa, ilovaning batareya sozlamalarida fonda ishlashga ruxsat bering.
+Huawei va Honor: kuchaytirish yoki ekvalayzer ishlamasa, Sozlamalardan Histen kabi tovush effektlarini qidirib, oʻchiring. Kuchaytirgich oʻzi toʻxtab qolsa, ilovalarni ishga tushirish boʻlimida bu ilovani qoʻlda boshqarishga oʻtkazing va fonda ishlashiga ruxsat bering.
+Sony: kuchaytirish yoki ekvalayzer ishlamasa, tovush sozlamalarida Dolby Atmos, DSEE va shunga oʻxshash effektlarni oʻchiring.
+Kuchaytirish yoki ekvalayzer ishlamasa, Sozlamalardan Dolby Atmos, tovush effektlari yoki tovushni yaxshilashni qidirib, oʻchiring.
+Umuman oʻzgarish yoʻqmi? Kengaytirilgan usulni tanlang va boshqa ekvalayzer yoki kuchaytirgich ilovalarini yoping. Keyin Sinov sahifasida kuchaytirish karnayga yetayotganini koʻring.
+Oʻzi toʻxtab qolyaptimi? Koʻp telefonlar batareyani tejash uchun ilovalarni yopadi. Quyida ilova sozlamalarini ochib, batareyadan cheklovsiz foydalanishga ruxsat bering.
+Karnayda ishlaydi, lekin Bluetooth yoki USB adapterda ishlamayaptimi? Baʼzi telefonlar yuqori aniqlikdagi tovushga effekt qoʻllay olmaydi. SBC kabi oddiyroq Bluetooth kodekini tanlang yoki yuqori aniqlikdagi chiqishni oʻchiring.
+Android bu tovushni himoya qiladi. “Bezovta qilinmasin” rejimiga ruxsatni Sozlamalar, Tovush paneli va tovush tugmalari boʻlimida berishingiz mumkin.
+Android tovush tugmalaridan foydalanishga faqat maxsus imkoniyatlar xizmatiga ruxsat beradi. DownBooster undan faqat shu tugmalar uchun foydalanadi: ekraningizni oʻqiy olmaydi va ilovaning internetga ruxsati yoʻq.\n\nKeyingi sahifada DownBooster tovush tugmalarini tanlab, yoqing. Android bu cheklangan sozlama desa, DownBooster uchun Ilova haqida sahifasini oching, yuqoridagi menyuni bosib, cheklangan sozlamalarga ruxsat bering va qayta urinib koʻring.
+Oʻchiq: eshitgan hamma narsangiz kuchaytiriladi. Yoniq: har bir ilovani kuchaytirish yoki kuchaytirmaslik va alohida tovush berish mumkin. Kuchaytirgich yoniq paytda ishlaydi.
+Bir nechta oʻyin va tizim tovushlaridan tashqari, tovush chiqaradigan har bir ilovani alohida boshqarish mumkin.
+Oʻzini bildiradigan musiqa pleyerlari alohida boshqariladi. Boshqa ilovalarda tanlovingiz ilova ochiq paytdagi barcha tovushga taʼsir qiladi.
+Hozir faqat Androidga oʻzini bildiradigan musiqa pleyerlarini boshqarish mumkin. Boshqa ilovalar uchun quyini bosing.
+Foydalanish maʼlumotlariga ruxsat DownBoosterga qaysi ilova ochiqligini koʻrsatadi, shunda tanlovingiz undan foydalanayotganda ishlaydi. Boshqa hech narsaga ishlatilmaydi.\n\nHar bir ilovani, hatto fonda ham, alohida boshqarish uchun telefonni USB orqali nosozliklarni tuzatish yoqilgan holda kompyuterga bir marta ulang va buni bajaring:\n\n%1$s
+Panel suzuvchi tugmadan ochiladi, yoqsangiz, tovush tugmalaridan ham.
+Qoʻngʻiroq paytida, qulflangan ekranda va kamerada tovush tugmalari odatdagidek ishlaydi.
+Keyingi trek uchun tovushni oshirish, oldingisi uchun pasaytirish tugmasini bosib turing; ijro yoki pauza uchun ikkalasini bosing.
+Panelda koʻrinadigan narsalarni qoʻshing, olib tashlang va tartiblang. Panelning oʻzidagi belgi yoki tugmani bosib turib surish ham mumkin.
+Ilovaning oʻz tovushi 100% dan past boʻlsa va alohida slayderi boʻlmasa, uni media tovushi yonida koʻrsatadi.
+Faqat jiringlash yoki bildirishnoma tovushini ovozsizgacha tushirish uchun kerak.
+Bu telefonda bunday sozlamalar sahifasi yoʻq.
++ yoki − tugmasi bir bosilganda qancha oʻzgarishi. Tovush qadami panelni ochadigan tovush tugmalariga ham tegishli.
+Telefon ovozsiz yoki tebranish rejimida boʻlganda karnaydagi media tovushini oʻchiradi. Kuchaytirgich yoki tovush tugmalari paneli yoniq paytda ishlaydi.
+Chastotalar koʻp boʻlsa, boshqaruv aniqroq boʻladi. Kengaytirilgan usul hammasini ijro etadi; boshqa usullar ularni telefonning oʻz chastotalariga moslaydi. Baʼzi telefonlarda eng past chastotalar qisman ustma-ust tushadi.
+Ixtiyoriy. Faqat jiringlash yoki bildirishnoma tovushini ovozsizgacha tushirish uchun.
+Ixtiyoriy. Faqat kuchaytiriladigan ilovalarni tanlaganingizda qaysi ilova ochiqligini koʻrish uchun.
+Ixtiyoriy, uni faqat kompyuter bera oladi. Ilovalarni alohida kuchaytirish uchun har birining tovushini topadi.
+Vaqt chizigʻida chizing: chapdan oʻngga 2 soniya, qancha baland boʻlsa, shuncha kuchli. Yoki tugmalar bilan, soniyaning oʻndan biri boʻyicha tuzing.
+Vaqt chizigʻida chizing: chapdan oʻngga 2 soniya. Bu telefon faqat bir xil kuchda tebranadi, shuning uchun past, oʻrta va yuqori bir xil seziladi.
+Bu telefonda tebranish motori yoʻq, naqshlarni chizish mumkin, lekin sezib boʻlmaydi.
+Naqsh toʻldi. U 2 soniya davom etishi mumkin.
+Bular faqat DownBooster uchun. Jiringlash ohangi yoki boshqa ilovalarni oʻzgartirmaydi.
+Ovozingizni yozib oling, effekt tanlang, keyin ijro eting, saqlang yoki ulashing. Bu faqat shu yerda yozilgan ovozlarda ishlaydi, qoʻngʻiroqlarda yoki boshqa ilovalarda emas: Android ularning mikrofonini oʻzgartirishga ruxsat bermaydi.
+Yozib olish amalga oshmadi. Mikrofondan boshqa ilova yoki qoʻngʻiroq foydalanayotgan boʻlishi mumkin.
+Yozuvlar, har biri 3 daqiqagacha, siz ularni yoki ilovani oʻchirib tashlaguningizcha shu ilovada qoladi. Mikrofon faqat yozib olayotganda yoniq.
+Kichik nusxa qanday koʻrinishini koʻrsatadi. Yoqish tugmasi doim yuqorida qoladi.
+Odatda biri boshlansa, boshqa ilova pauza boʻladi. Bu yerda tanlangan ilovalar boshqalarni toʻxtatmaydi, shuning uchun ikkalasi ham ijroni davom ettiradi.
+Bu barcha %1$d ta ilovani tanlaydi. Baʼzilari ijro etmasligi mumkin. Buni bekor qila olasiz.
+Oddiy ilovaga buni oʻzgartirish taqiqlangan. Buning uchun USB orqali bir marta ulangan kompyuter yoki xohlasangiz, bepul Shizuku ilovasi kerak. Qoʻllash tugmasi buyruqni koʻrsatadi.
+Shizuku ishlab turibdi, shuning uchun Qoʻllash darhol ishlaydi.
+Baʼzi ilovalar bunday ijro etishni rad etadi yoki media tugmalarini yoʻqotadi. Shunday boʻlsa, ilovani olib tashlab, qayta qoʻllang. DownBoosterni oʻchirib tashlashdan oldin buni oʻchiring, chunki sozlama Androidda qoladi.
+Bu barcha ilovalarda ishlamadi. Roʻyxatni tekshirib, qayta urinib koʻring.
+Telefonni USB orqali nosozliklarni tuzatish yoqilgan holda kompyuterga ulang va buni oʻsha yerda bajaring. Keyin qaytib, Tayyor tugmasini bosing, shunda keyin bekor qilish mumkin boʻladi.
+Ixtiyoriy. Faqat Shizuku ilovasidan foydalansangiz: DownBooster undan siz tanlagan oʻzgarishlarni soʻrashi mumkin.
+%1$s ishlamayotgan boʻlishi mumkin: Android bu ilova toʻxtatilishidan oldingi effektlarni hali ushlab turibdi. Telefonni qayta yoqing yoki oʻrniga alohida ilovalarni kuchaytiring.
+Qoʻshing, olib tashlang yoki koʻchiring. Yopish tugmasi boʻlmasa, panelni yopish uchun uning tashqarisiga bosing.
+Bir nechta ilova birga, har bir ilova tovushi, ovoz oʻzgartirgich
+Suzuvchi tugma, tovush paneli, tovush tugmalari
+Muammo haqida xabar, maslahatlar, savollar, litsenziya
+Chastotalar soni, saqlangan sozlamalar, import, nusxalash
+Siz boshqaradigan ilova ochiq va ijro etayotganda tugmalar uning oʻz tovushini oʻzgartiradi, media tovushiga tegmaydi. 100% ga yetganda media tovushini oshiradi. Kuchaytirgich va "Kuchaytiriladigan ilovalarni tanlash" yoniq boʻlishi kerak, foydalanish maʼlumotlariga ruxsat bilan eng yaxshi ishlaydi.
+Ilova ochilganda birinchisi ochiladi. Kuchaytirish va Sozlamalar doim qoladi.
+Regulyator yoki ustun, pleyer paneli, spektr va tartib
+Sub-bas oʻchiq: bu telefonda kerakli effekt yoʻq.
+Rangni fonda oʻqish qiyin boʻlsa, eng yaqin oʻqiladigan tus ishlatiladi.
+Kichik nusxa qanday koʻrinishini koʻrsatadi. Tayyor sozlamalar va tugma doim yuqorida qoladi.
+Panel va suzuvchi tugma uchun istalgan rang
+Bulardan birini oʻzgartirsangiz, u Mening mavzuim qismiga aylanadi. Avtomatik qoldirilgan ranglar boshqalarga moslashadi.
+0 dan 9 gacha va A dan F gacha olti belgi yozing, masalan FF3B3B.
+Bundan foydalanib boʻlmaydi: nimadir koʻrinmay qoladi.
+Bu rang bilan nimanidir oʻqish qiyin boʻlishi mumkin.
+Suzuvchi tugma oʻchirildi. Uni Sozlamalarda qayta yoqishingiz mumkin.
+Suzuvchi tugma yashirildi. DownBoosterni ochganingizda qaytadi.
+%1$s uchun boshqa ekvalayzer ham yoqilgan. U bu yerda tanlaganingiz ustiga qoʻshiladi, shuning uchun sozlamalaringiz notoʻgʻri eshitilishi yoki ishlamayotgandek tuyulishi mumkin. Uni %1$s sozlamalarida, odatda Ekvalayzer boʻlimida oʻchiring va qayta ijro eting.
+Bu barcha sozlamalar, saqlangan sozlamalar toʻplamlari, tebranish naqshlari va ovoz yozuvlarini oʻchirib tashlaydi, keyin ilovani yangi oʻrnatilgandek boshlaydi. Buni ortga qaytarib boʻlmaydi. Avval saqlamoqchi boʻlganlaringizni eksport qiling yoki ulashing. Android ruxsatlari oʻzgarmaydi.
+Nega tovush balandroq emas?
+Baʼzi telefonlar Android taklif qiladigan effektni eʼtiborsiz qoldiradi. Sozlamalarda kuchaytirish usulini Kengaytirilganga oʻzgartiring, keyin Sinov sahifasida farqni oʻlchang.
+Nega +12 dB dan yuqorida farq kam?
+Koʻp musiqa allaqachon eng yuqori darajaga yaqin, joy qolmagan. Koʻproq kuchaytirish asosan past tovushli video va yozuvlarga yordam beradi.
+Bu xavfsizmi?
+Baland tovush eshitish qobiliyatingizga, kuchli kuchaytirish esa kichik karnaylarga zarar yetkazishi mumkin. Sekin koʻtaring, xirillasa, pasaytiring.
+Tezkor tugmalar nima qiladi?
+100% gacha ular kuchaytirishsiz media tovushini sozlaydi. 100% dan yuqorida toʻliq media tovushi va siz belgilagan chegaragacha kuchaytirishni sozlaydi.
+Nega ekvalayzer toʻxtadi?
+Boshqaruvni boshqa audio ilova egallagan yoki musiqa ilovangiz oʻz ekvalayzeridan foydalanayotgan boʻlishi mumkin. Boshqa ilovani yoping yoki Kengaytirilgan usulni tanlang.
+Telefon qoʻngʻiroqlarini kuchaytiradimi?
+Yoʻq. Android ilovalarga qoʻngʻiroq tovushini oʻzgartirishga ruxsat bermaydi.
+Nega kuchaytirish 0 dB dan boshlanadi?
+Baland tovush sizni hech qachon choʻchitmasligi uchun. Sozlamalarda Kuchaytirishni eslab qolishni yoqishingiz mumkin.

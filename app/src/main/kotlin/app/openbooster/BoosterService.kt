@@ -43,7 +43,7 @@ class BoosterService : Service() {
         super.onCreate()
         Booster.init(this)
         getSystemService(NotificationManager::class.java).createNotificationChannel(
-            NotificationChannel(CHANNEL, words.getString(R.string.channel), NotificationManager.IMPORTANCE_LOW)
+            NotificationChannel(CHANNEL, words.say(R.string.channel), NotificationManager.IMPORTANCE_LOW)
                 .apply { setShowBadge(false) }
         )
         Manner.start(this)
@@ -127,11 +127,11 @@ class BoosterService : Service() {
     /** Any problem, or the output with the sleep timer. */
     private fun statusText(): String {
         val words = words
-        val output = words.getString(Booster.output.label)
+        val output = words.say(Booster.output.label)
         val minutes = Booster.timerMinutes
         return when {
             Booster.problems.isNotEmpty() -> problemText(words)
-            minutes > 0 -> words.getString(R.string.output_timer, output, minutes)
+            minutes > 0 -> words.say(R.string.output_timer, output, minutes)
             else -> output
         }
     }
@@ -142,7 +142,7 @@ class BoosterService : Service() {
             this, 0, Intent(this, MainActivity::class.java), PendingIntent.FLAG_IMMUTABLE
         )
         fun action(label: Int, action: String) = Notification.Action.Builder(
-            null as Icon?, words.getString(label), pending(this, action)
+            null as Icon?, words.say(label), pending(this, action)
         ).build()
         val text = statusText()
         val views = RemoteViews(packageName, R.layout.notification).apply {
@@ -203,12 +203,12 @@ class BoosterService : Service() {
         )
 
         fun problemText(c: Context) = Booster.problems.entries.joinToString("\n") { (kind, problem) ->
-            c.getString(problem.text, c.getString(kind.label))
+            c.say(problem.text, c.say(kind.label))
         }
 
         fun levelText(c: Context): String =
-            if (Booster.bypassed) c.getString(R.string.paused)
-            else if (Booster.on) c.getString(R.string.boost_level, Booster.sound.boost)
-            else c.getString(R.string.boost_off)
+            if (Booster.bypassed) c.say(R.string.paused)
+            else if (Booster.on) c.say(R.string.boost_level, Booster.sound.boost)
+            else c.say(R.string.boost_off)
     }
 }

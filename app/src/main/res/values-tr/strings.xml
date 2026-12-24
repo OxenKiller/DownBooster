@@ -29,18 +29,15 @@
     <string name="presets">Hazır ayarlar</string>
     <string name="save">Kaydet</string>
     <string name="name">Ad</string>
-    <string name="save_hint">Var olan bir adla kaydetmek eskisinin yerine geçer.</string>
     <string name="copy">Eğriyi kopyala</string>
     <string name="paste">Eğriyi yapıştır</string>
     <string name="copied">Eğri kopyalandı</string>
     <string name="paste_failed">Panoda GraphicEQ eğrisi yok.</string>
-    <string name="paste_hint">Eğri çizmek için çubukların üzerinde sürükleyin ya da AutoEq projesindeki kulaklık düzeltmeleri gibi bir GraphicEQ eğrisi yapıştırın.</string>
     <string name="bass">Bas güçlendirme</string>
     <string name="surround">Sanallaştırıcı</string>
     <string name="max_boost">En yüksek güçlendirme</string>
     <string name="timer">Uyku zamanlayıcısı</string>
     <string name="minutes">%1$d dk</string>
-    <string name="outputs_hint">Hoparlör, kablolu kulaklık ve Bluetooth kendi ses ayarlarını ayrı ayrı hatırlar.</string>
     <string name="setting">%1$s: %2$s</string>
     <string name="boost_off">Güçlendirme kapalı</string>
     <string name="boost_level">Güçlendirme %1$+.1f dB</string>
@@ -76,63 +73,39 @@
         <item>Büyük oda</item>
         <item>Salon</item>
     </string-array>
-    <string name="headphone_hint">Sanallaştırıcı en iyi kulaklıkta duyulur. Telefon hoparlörleri alt basları çalamayacak kadar küçüktür.</string>
     <string name="eq_missing">Bu telefonda DownBooster\'ın kullanabileceği bir ekolayzer yok.</string>
-    <string name="effect_failed">%1$s çalışmıyor: bu telefon reddetti.</string>
-    <string name="effect_taken">%1$s çalışmıyor: denetimi başka bir ses uygulaması aldı. O uygulamayı kapatın, sonra DownBooster\'ı kapatıp açın.</string>
     <string name="engine">Güçlendirme yöntemi</string>
     <string name="automatic">Otomatik</string>
     <string name="loudness_enhancer">Standart (LoudnessEnhancer)</string>
     <string name="dynamics_processing">Gelişmiş (DynamicsProcessing)</string>
-    <string name="engine_hint">Güçlendirme veya ekolayzer fark yaratmıyorsa Gelişmiş\'i seçin. Bir müzik uygulaması kendi ekolayzerini kullanırken Android diğer yöntemi susturabilir. Bunu değiştirmek güçlendirmeyi 0 dB\'ye döndürür.</string>
     <string name="engine_now">Kullanılan: %1$s.</string>
     <string name="audible_title">Güçlendirmeyi duyabiliyor musunuz?</string>
-    <string name="audible_message">Android bazen güçlendirmeyi bu uygulamaya bildirmeden yok sayar. Ses daha yüksek değilse DownBooster başka bir yöntem kullanabilir.</string>
     <string name="audible_yes">Evet</string>
     <string name="audible_no">Hayır, yöntemi değiştir</string>
     <string name="check">Test</string>
-    <string name="check_hint">Hoparlörünüzün güçlendirmeli ve güçlendirmesiz gerçekte ne kadar yüksek olduğunu ölçer. Müziğinizi duraklatır ve şu anki medya sesinde yaklaşık 15 saniye sabit bir uğultu çalar. Telefonu sessiz bir odada sabit tutun, hoparlörü ve mikrofonu kapatmayın.</string>
     <string name="check_start">Ses testini başlat</string>
     <string name="check_stop">Durdur</string>
     <string name="check_now">Anlık düzey</string>
     <string name="check_original">Orijinal</string>
     <string name="check_boosted">Güçlendirilmiş</string>
     <string name="check_idle">Güçlendirmeyi açın, sonra testi başlatın.</string>
-    <string name="check_comparing">Karşılaştırılıyor. Uğultu yaklaşık 15 saniye boyunca orijinal ile güçlendirilmiş arasında geçiş yapacak.</string>
     <string name="check_result">Ölçülen: %1$s, ayarlanan: %2$s.</string>
     <string name="check_works">Güçlendirme çalışıyor.</string>
-    <string name="check_partly">Daha yüksek, ama ayarlanandan az. Hoparlör sınırında olabilir ya da oda gürültülüdür. Medya sesini kısıp deneyin.</string>
-    <string name="check_switch">Güçlendirme hoparlöre ulaşmıyor. Ayarlar\'da güçlendirme yöntemini Gelişmiş yapın ve yeniden denetleyin.</string>
-    <string name="check_nothing">Belirgin bir fark yok. Hoparlör sınırında olabilir. Medya sesini kısın ve yeniden denetleyin.</string>
-    <string name="check_silent">Mikrofon hiçbir şey duymuyor. Telefonunuzun hızlı ayarlarında mikrofon erişiminin açık olduğunu denetleyin.</string>
-    <string name="check_failed">Mikrofon veya hoparlör kullanılamıyor. Başka bir uygulama ya da arama kullanıyor olabilir.</string>
     <string name="check_no_permission">Ses testi için mikrofon gerekir.</string>
-    <string name="check_needs_boost">Önce güçlendirmeyi en az +3 dB yapın.</string>
-    <string name="check_needs_speaker">Bu yalnızca telefonun hoparlörüyle çalışır.</string>
-    <string name="check_needs_volume">Önce medya sesini biraz açın.</string>
-    <string name="check_noisy">Oda telefondan daha gürültülü, bu yüzden ölçülemiyor. Medya sesini açın veya daha sessiz bir yer bulup yeniden denetleyin.</string>
-    <string name="check_privacy">Yalnızca ses yüksekliği ölçülür. Hiçbir ses kaydedilmez veya saklanmaz ve bu uygulamanın internet erişimi yoktur. Düzeyler görelidir, kalibre edilmiş bir ses ölçer değildir.</string>
     <string name="thanks">Tamam, teşekkürler!</string>
     <string name="method_switched">Başka bir yönteme geçildi</string>
-    <string name="method_switched_message">Güçlendirme 0 dB\'ye döndü. Şimdi %1$s değerine çıkarıp yeniden dinleyin.</string>
     <string name="set_boost">%1$s yap</string>
     <string name="do_it_myself">Kendim yaparım</string>
     <string name="sorry">Üzgünüz, bu telefon için bir düzeltme gerekiyor</string>
-    <string name="sorry_message">İki yöntem de işe yaramadı. Telefon modelinizi içeren bir rapor bunu düzeltmemize yardımcı olur.</string>
     <string name="not_now">Şimdi değil</string>
     <string name="report">Sorun bildir</string>
-    <string name="report_public">GitHub\'ı açmak bu raporu kopyalar ama hiçbir şey göndermez. Bildirmek isterseniz oraya yapıştırın. GitHub bildirimleri herkese açıktır ve GitHub hesabı gerektirir. Önce okuyun:</string>
-    <string name="report_copy_only">Hiçbir şey gönderilmez. Bu raporu kopyalayıp kendiniz paylaşabilirsiniz:</string>
     <string name="copy_report">Kopyala</string>
     <string name="open_github">GitHub\'ı aç</string>
     <string name="report_copied">Rapor kopyalandı</string>
     <string name="open_for_more">+12 dB üzerine çıkmak için uygulamayı açın.</string>
     <string name="floating">Kayan düğme</string>
-    <string name="floating_hint">Güçlendirme açıkken diğer uygulamaların üzerinde duran küçük bir düğme. Kaydırıcılar için dokunun, taşımak için sürükleyin ya da basılı tutup yukarı veya aşağı kaydırarak güçlendirmeyi değiştirin. DownBooster\'ı yeniden açana kadar gizlemek için × üzerine, kapatmak için güç simgesine bırakın.</string>
-    <string name="floating_permission">DownBooster\'ın diğer uygulamaların üzerinde görünmesine izin verin, sonra geri dönün.</string>
     <string name="limit_note">Çoğu müzik zaten en yüksek düzeye yakındır, bu yüzden +12 dB üzeri daha çok sessiz seslere yarar.</string>
     <string name="loud_title">+12 dB üzerine çıkılsın mı?</string>
-    <string name="loud_warning">Bu kadar güçlendirme sesi bozabilir, hoparlörlerinize ve işitmenize zarar verebilir. Yavaşça artırın.</string>
     <string name="loud_accept">İzin ver</string>
     <string name="loud_decline">+12 dB\'de kal</string>
     <string name="mute">Sessiz</string>
@@ -147,24 +120,16 @@
     <string name="delete">Sil</string>
     <string name="no_saved">Henüz kayıtlı hazır ayarınız yok.</string>
     <string name="name_taken">Başka bir hazır ayar zaten bu adı taşıyor.</string>
-    <string name="wrong_bands">Bu hazır ayar farklı bir ekolayzer için yapılmış.</string>
     <string name="file_failed">Bu dosya kullanılamadı.</string>
     <string name="exported">Hazır ayarlar dışa aktarıldı</string>
     <string name="imported">İçe aktarılan hazır ayar: %1$d</string>
     <string name="sub_bass">Alt bas</string>
     <string name="help_for">%1$s hakkında</string>
-    <string name="bass_help">Davul ve bas gitar gibi alçak notaları güçlendirir. Ses çatırdarsa kısın.</string>
-    <string name="sub_bass_help">Yalnızca en derin notaları yükseltir. Telefon hoparlörleri bunları çalamaz; iyi bir kulaklık veya büyük bir hoparlör kullanın.</string>
-    <string name="surround_help">Müzik çevrenizdeymiş gibi sesi genişletir. Kulaklıkta ve hoparlörlerde çalışır, en iyi kulaklıkta duyulur.</string>
     <string name="clear_voices">Net sesler</string>
-    <string name="clear_voices_about">Kısık konuşmaları yükseltir ve ani yüksek sesleri bastırır. Filmler, podcast\'ler ve geç saatler için iyidir.</string>
-    <string name="no_surround">Sanallaştırıcı kapalı: bu telefonda bu efekt yok.</string>
-    <string name="no_bass">Bas kapalı: bu telefonda bu efekt yok.</string>
     <string name="paused">Güçlendirme duraklatıldı</string>
     <string name="turn_on">Aç</string>
     <string name="stop">Durdur</string>
     <string name="memory">Güçlendirmemi hatırla</string>
-    <string name="memory_hint">Kapalı: her açılış 0 dB\'den başlar. Açık: son güçlendirmenizle başlar, ama asla +12 dB\'yi aşmaz.</string>
     <string name="bass_intensity">Bas yoğunluğu</string>
     <string name="vibration">Titreşim gücü</string>
     <string name="theme">Tema</string>
@@ -175,58 +140,22 @@
     <string name="language">Dil</string>
     <string name="system_language">Telefonla aynı</string>
     <string name="spectrum">Spektrum çubukları</string>
-    <string name="spectrum_hint">Güçlendirme sayfasında müziği izleyen çubuklar; güçlendirmeden önce ölçülür.</string>
-    <string name="spectrum_explanation">Android, bir uygulama çalan sesi inceleyebilmeden önce mikrofon izni ister. Çubuklar mikrofonu değil, müziğin kendisini okur. Hiçbir şey kaydedilmez veya saklanmaz ve bu uygulamanın internet erişimi yoktur.</string>
-    <string name="spectrum_no_permission">Spektrum çubukları için mikrofon izni gerekir.</string>
-    <string name="spectrum_failed">Bu telefon spektrum çubuklarına izin vermiyor.</string>
     <string name="go_on">Devam</string>
     <string name="faq">Sorular ve yanıtlar</string>
     <string name="permissions">İzinler</string>
     <string name="source">Kaynak kodu</string>
-    <string name="source_unpublished">Kaynak kodu henüz internette yayımlanmadı.</string>
     <string name="license">Lisans: AGPL-3.0-or-later</string>
-    <string name="why_audio">Güçlendirmeyi ve ekolayzeri uygular, medya sesini değiştirir.</string>
-    <string name="why_service">Siz başka uygulamalar kullanırken güçlendirmeyi açık tutar.</string>
-    <string name="why_notifications">İsteğe bağlı. Güçlendirme denetimlerini bir bildirimde gösterir.</string>
     <string name="why_overlay">İsteğe bağlı. Yalnızca kayan düğme için.</string>
-    <string name="why_microphone">İsteğe bağlı. Yalnızca ses testi, spektrum çubukları ve ses değiştirici için. Yalnızca ses değiştirici ses saklar, o da yalnızca Kaydet\'e bastığınızda.</string>
     <string name="why_unknown">Android tarafından eklenir, bu uygulama kullanmaz.</string>
-    <string name="no_internet">DownBooster\'ın internet izni yoktur, bu yüzden hiçbir yere hiçbir şey gönderemez.</string>
     <string-array name="vibration_levels">
         <item>Kapalı</item>
         <item>Hafif</item>
         <item>Orta</item>
         <item>Güçlü</item>
     </string-array>
-    <string-array name="faq">
-        <item>Neden daha yüksek değil?</item>
-        <item>Bazı telefonlar Android\'in sunduğu efekti yok sayar. Ayarlar\'da güçlendirme yöntemini Gelişmiş yapın, sonra Test sayfasında farkı ölçün.</item>
-        <item>+12 dB üzerinde neden az fark var?</item>
-        <item>Çoğu müzik zaten en yüksek düzeye yakındır, yer kalmaz. Daha fazla güçlendirme daha çok sessiz video ve kayıtlara yarar.</item>
-        <item>Güvenli mi?</item>
-        <item>Yüksek ses işitmenize, güçlü güçlendirme de küçük hoparlörlere zarar verebilir. Yavaşça artırın, çatırdarsa kısın.</item>
-        <item>Hızlı düğmeler ne yapar?</item>
-        <item>%100\'e kadar medya sesini güçlendirmesiz ayarlar. %100\'ün üzerinde medya sesini sonuna kadar açar ve sınırınıza kadar güçlendirme ekler.</item>
-        <item>Ekolayzer neden durdu?</item>
-        <item>Denetimi başka bir ses uygulaması almış olabilir ya da müzik uygulamanız kendi ekolayzerini kullanıyordur. Diğer uygulamayı kapatın veya Gelişmiş\'i seçin.</item>
-        <item>Telefon görüşmelerini güçlendirir mi?</item>
-        <item>Hayır. Android, uygulamaların arama sesini değiştirmesine izin vermez.</item>
-        <item>Güçlendirme neden 0 dB\'den başlıyor?</item>
-        <item>Yüksek bir ayar sizi hiç şaşırtmasın diye. Ayarlar\'dan Güçlendirmemi hatırla\'yı açabilirsiniz.</item>
-    </string-array>
     <string name="tips">Bu telefon için ipuçları</string>
     <string name="app_settings">Uygulama ayarları</string>
     <string name="background_start">Arka planda başlatma</string>
-    <string name="floating_unavailable">Bu telefon uygulamaların kayan düğme göstermesine izin vermiyor.</string>
-    <string name="tip_samsung">Samsung: güçlendirme bozuk geliyorsa veya hiçbir şey yapmıyorsa Ayarlar &gt; Sesler ve titreşim &gt; Ses kalitesi ve efektler bölümünü açın. Dolby Atmos\'u kapatın; UHQ yükseltici varsa yalnızca bit yükseltmeye ayarlayın. Sound Assistant uygulaması da karışabilir.</string>
-    <string name="tip_xiaomi">Xiaomi, Redmi ve POCO: güçlendirme veya ekolayzer hiçbir şey yapmıyorsa Ayarlar\'da Dolby Atmos veya ses efektlerini arayıp kapatın. Güçlendirme kendiliğinden duruyorsa Otomatik başlatma\'ya izin verin ve bu uygulamanın pil tasarrufunu kısıtlama yok olarak ayarlayın.</string>
-    <string name="tip_oppo">OnePlus, OPPO ve realme: güçlendirme veya ekolayzer hiçbir şey yapmıyorsa Ayarlar\'da Dolby Atmos veya OReality\'yi arayıp kapatın. Güçlendirme kendiliğinden duruyorsa bu uygulamanın pil ayarlarında arka plan etkinliğine izin verin.</string>
-    <string name="tip_huawei">Huawei ve Honor: güçlendirme veya ekolayzer hiçbir şey yapmıyorsa Ayarlar\'da Histen gibi ses efektlerini arayıp kapatın. Güçlendirme kendiliğinden duruyorsa Uygulama başlatma bölümünde bu uygulamayı elle yönetilecek şekilde ayarlayın ve arka planda çalışmasına izin verin.</string>
-    <string name="tip_sony">Sony: güçlendirme veya ekolayzer hiçbir şey yapmıyorsa ses ayarlarında Dolby Atmos, DSEE ve benzeri efektleri kapatın.</string>
-    <string name="tip_dolby">Güçlendirme veya ekolayzer hiçbir şey yapmıyorsa Ayarlar\'da Dolby Atmos, ses efektleri veya ses iyileştirmeyi arayıp kapatın.</string>
-    <string name="tip_other_apps">Hiç değişiklik yok mu? Güçlendirme yöntemi olarak Gelişmiş\'i seçin ve diğer ekolayzer veya güçlendirici uygulamaları kapatın. Sonra Test sayfasında güçlendirmenin hoparlöre ulaşıp ulaşmadığına bakın.</string>
-    <string name="tip_battery">Kendiliğinden mi duruyor? Birçok telefon pil tasarrufu için uygulamaları kapatır. Aşağıdan bu uygulamanın ayarlarını açın ve sınırsız pil kullanımına izin verin.</string>
-    <string name="tip_bluetooth">Hoparlörde çalışıyor ama Bluetooth\'ta veya USB adaptöründe çalışmıyor mu? Bazı telefonlar yüksek çözünürlüklü sese efekt uygulayamaz. SBC gibi daha basit bir Bluetooth codec\'i seçin veya yüksek çözünürlüklü çıkışı kapatın.</string>
     <string name="panel">Ses paneli</string>
     <string name="floating_button">Kayan düğme</string>
     <string name="slot_media">Medya</string>
@@ -242,18 +171,11 @@
     <string name="boost_app">Güçlendirme %1$s</string>
     <string name="volume_of">%1$s ses düzeyi</string>
     <string name="remove_app">%1$s öğesini kaldır</string>
-    <string name="needs_dnd">Android bu ses düzeyini korur. Ayarlar, Panel ve ses tuşları bölümünde Rahatsız Etmeyin erişimine izin verebilirsiniz.</string>
     <string name="keys_label">DownBooster ses tuşları</string>
     <string name="keys_description">Ses tuşlarının DownBooster kaydırıcılarını açmasını ve müziğinizi yönetmesini sağlar. Yalnızca ses tuşlarını işler. Ekranınızı okuyamaz ve hiçbir yere hiçbir şey göndermez.</string>
-    <string name="keys_explanation">Android, ses tuşlarını yalnızca bir erişilebilirlik hizmetinin kullanmasına izin verir. DownBooster bunu yalnızca bu tuşlar için kullanır: ekranınızı okuyamaz ve uygulamanın internet erişimi yoktur.\n\nSonraki sayfada DownBooster ses tuşları\'nı seçip açın. Android bunun kısıtlı bir ayar olduğunu söylerse DownBooster\'ın uygulama bilgilerini açın, üstteki menüye dokunun, Kısıtlanmış ayarlara izin ver\'i seçin ve yeniden deneyin.</string>
     <string name="apps_title">Uygulama başına ses ve güçlendirme</string>
     <string name="per_app">Güçlendirilecek uygulamaları seç</string>
-    <string name="per_app_hint">Kapalı: duyduğunuz her şey güçlendirilir. Açık: her uygulama kendi ses düzeyiyle güçlendirilebilir veya güçlendirilmeyebilir. Güçlendirme açıkken çalışır.</string>
-    <string name="reach_all">Bazı oyunlar ve sistem sesleri dışında, ses çalan her uygulama ayrı ayrı yönetilebilir.</string>
-    <string name="reach_front">Kendini bildiren müzik çalarlar ayrı yönetilir. Diğer uygulamalarda seçiminiz, uygulama açıkken tüm sese uygulanır.</string>
-    <string name="reach_players">Şu anda yalnızca kendini Android\'e bildiren müzik çalarlar yönetilebilir. Diğer uygulamalara ulaşmak için aşağıya dokunun.</string>
     <string name="access">Daha çok uygulamaya ulaş</string>
-    <string name="access_hint">Kullanım erişimi, DownBooster\'ın hangi uygulamanın açık olduğunu görmesini sağlar; böylece seçiminiz onu kullanırken uygulanır. Başka hiçbir şey için kullanılmaz.\n\nHer uygulamayı arka planda bile ayrı yönetmek için telefonu bir kez USB hata ayıklama ile bilgisayara bağlayıp şunu çalıştırın:\n\n%1$s</string>
     <string name="usage_access">Kullanım erişimi</string>
     <string name="copy_command">Komutu kopyala</string>
     <string name="command_copied">Komut kopyalandı</string>
@@ -262,19 +184,13 @@
     <string name="add_app">Uygulama ekle</string>
     <string name="app_playing">Şimdi çalıyor</string>
     <string name="panel_title">Ses paneli ve ses tuşları</string>
-    <string name="panel_hint">Panel, kayan düğmeyle ve isterseniz ses tuşlarıyla açılır.</string>
     <string name="preview">Paneli göster</string>
     <string name="volume_keys">Ses tuşları</string>
     <string name="key_panel">Bu paneli ses tuşlarıyla aç</string>
-    <string name="key_panel_hint">Aramalar, kilit ekranı ve kamera Android\'in kendi ses tuşlarını kullanmaya devam eder.</string>
     <string name="key_shortcuts">Ses tuşu kısayolları</string>
-    <string name="key_shortcuts_hint">Sonraki parça için ses açmayı, önceki için ses kısmayı basılı tutun; oynatmak veya duraklatmak için ikisine birden basın.</string>
     <string name="sliders">Kaydırıcılar</string>
-    <string name="sliders_hint">Panelde görünenleri ekleyin, kaldırın ve sıralayın. Panelin içinde bir simgeyi veya düğmeyi basılı tutup sürükleyebilirsiniz de.</string>
     <string name="dual">Çift kaydırıcı</string>
-    <string name="dual_hint" formatted="false">Bir uygulamanın sesi %100\'ün altındaysa ve kendi kaydırıcısı yoksa, medya sesinin yanında gösterir.</string>
     <string name="dnd_access">Rahatsız Etmeyin erişimine izin ver</string>
-    <string name="dnd_hint">Yalnızca zil veya bildirim sesini sessize kadar kısmak için gerekir.</string>
     <string name="looks">Panel stili</string>
     <string name="look_color">Renk</string>
     <string name="look_light">Işık</string>
@@ -284,19 +200,12 @@
     <string name="move_up">%1$s yukarı taşı</string>
     <string name="move_down">%1$s aşağı taşı</string>
     <string name="add_slot">%1$s ekle</string>
-    <string name="no_setting">Bu telefonda o ayar sayfası yok.</string>
     <string name="boost_step">Güçlendirme düğmesi adımı</string>
     <string name="volume_step">Ses düğmesi adımı</string>
-    <string name="step_hint">+ veya − düğmesine bir basışın ne kadar değiştirdiği. Ses adımı, paneli açtıklarında ses tuşları için de geçerlidir.</string>
     <string name="manner">Sessiz modda medyayı sustur</string>
-    <string name="manner_hint">Telefon sessizde veya titreşimdeyken hoparlördeki medyayı susturur. Güçlendirme veya ses tuşu paneli açıkken çalışır.</string>
     <string name="type_gain">dB cinsinden kazanç</string>
     <string name="eq_bands">Bant sayısı</string>
     <string name="eq_bands_phone">Telefonun kendi bantları (%1$d)</string>
-    <string name="eq_bands_hint">Daha çok bant daha ince ayar sağlar. Gelişmiş yöntem hepsini çalar; diğerleri telefonun bantlarına uydurur. Bazı telefonlarda en düşük bantlar kısmen çakışır.</string>
-    <string name="why_dnd">İsteğe bağlı. Yalnızca zil veya bildirim sesini sessize kadar kısmak için.</string>
-    <string name="why_usage">İsteğe bağlı. Yalnızca güçlendirilecek uygulamaları seçerken hangi uygulamanın açık olduğunu görmek için.</string>
-    <string name="why_dump">İsteğe bağlı ve yalnızca bir bilgisayar verebilir. Uygulamaları ayrı güçlendirmek için her birinin sesini bulur.</string>
     <string-array name="panel_colors">
         <item>Tema rengi</item>
         <item>Kırmızı</item>
@@ -329,9 +238,6 @@
         <item>Sağ</item>
     </string-array>
     <string name="vibe_title">Titreşim desenleri</string>
-    <string name="vibe_hint">Zaman çizgisine çizin: soldan sağa 2 saniyedir, yukarısı daha güçlüdür. Ya da düğmelerle, saniyenin onda biri kadar parçalarla oluşturun.</string>
-    <string name="vibe_no_strength">Zaman çizgisine çizin: soldan sağa 2 saniyedir. Bu telefon tek güçte titreşebilir, bu yüzden zayıf, orta ve güçlü aynı hissedilir.</string>
-    <string name="vibe_missing">Bu telefonda titreşim motoru yok; desenler çizilebilir ama hissedilmez.</string>
     <string name="vibe_timeline">Titreşim zaman çizgisi</string>
     <string name="vibe_none">Ara</string>
     <string name="vibe_low">Zayıf</string>
@@ -340,15 +246,12 @@
     <string name="vibe_try">Dene</string>
     <string name="vibe_clear">Temizle</string>
     <string name="vibe_edit">Düzenle</string>
-    <string name="vibe_full">Desen dolu. En çok 2 saniye sürebilir.</string>
     <string name="vibe_empty">Önce bir şey çizin.</string>
     <string name="vibe_nothing">Henüz kayıtlı deseniniz yok.</string>
     <string name="when_on">Güçlendirme açıldığında</string>
     <string name="when_off">Güçlendirme kapandığında</string>
     <string name="when_limit">Güçlendirme sınırına ulaştığında</string>
-    <string name="vibe_scope">Bunlar yalnızca DownBooster içindir. Zil sesinizi veya diğer uygulamaları değiştirmez.</string>
     <string name="voice_title">Ses değiştirici</string>
-    <string name="voice_hint">Sesinizi kaydedin, bir efekt seçin, sonra dinleyin, saklayın veya paylaşın. Burada yapılan kayıtlarda çalışır, aramalarda veya diğer uygulamalarda çalışmaz: Android bir uygulamanın onların mikrofonunu değiştirmesine izin vermez.</string>
     <string name="voice_record">Kaydet</string>
     <string name="voice_stop">Kaydı durdur</string>
     <string name="voice_effect">Efekt</string>
@@ -362,14 +265,11 @@
     <string name="voice_play">Oynat</string>
     <string name="voice_share">Paylaş</string>
     <string name="voice_saved">Kayıt saklandı</string>
-    <string name="voice_failed">Kayıt başarısız oldu. Mikrofonu başka bir uygulama veya arama kullanıyor olabilir.</string>
     <string name="voice_no_microphone">Ses değiştirici için mikrofon gerekir.</string>
     <string name="voice_delete_all">Tüm kayıtları sil</string>
     <string name="voice_delete_sure">Bu geri alınamaz.</string>
-    <string name="voice_privacy">Kayıtlar, siz silene veya uygulamayı kaldırana kadar bu uygulamada kalır; her biri en çok 3 dakikadır. Mikrofon yalnızca kayıt sırasında açıktır.</string>
     <string name="why_vibrate">Oluşturduğunuz titreşim desenlerini çalar.</string>
     <string name="customize">Bu sayfayı özelleştir</string>
-    <string name="customize_hint">Küçük kopya nasıl görüneceğini gösterir. Açma/kapama düğmesi her zaman üstte kalır.</string>
     <string name="customize_reset">Özgün düzene dön</string>
     <string name="section_knob">Güçlendirme denetimi</string>
     <string name="section_quick">Hızlı ses düğmeleri</string>
@@ -378,40 +278,26 @@
     <string name="section_presets">Ekolayzer hazır ayarları</string>
     <string name="panel_buttons">Panel düğmeleri</string>
     <string name="together_title">Birden çok uygulamayı aynı anda çal</string>
-    <string name="together_hint">Normalde biri başlayınca diğer uygulama duraklar. Burada seçilen uygulamalar artık diğerlerini kesmez, ikisi de çalmaya devam eder.</string>
     <string name="together_all">Tüm uygulamaları seç</string>
-    <string name="together_all_sure">Bu, %1$d uygulamanın tümünü seçer. Bazıları çalmayı reddedebilir. Geri alabilirsiniz.</string>
     <string name="together_apply">Uygula</string>
     <string name="together_off">Kapat ve her şeyi geri yükle</string>
-    <string name="together_needs">Normal bir uygulamanın bunu değiştirmesine izin verilmez. Bir kez USB ile bağlanan bir bilgisayar ya da isterseniz ücretsiz Shizuku uygulaması gerekir. Uygula komutu gösterir.</string>
-    <string name="together_shizuku">Shizuku çalışıyor, bu yüzden Uygula doğrudan çalışır.</string>
-    <string name="together_warning">Bazı uygulamalar böyle çalmayı reddeder veya medya düğmelerini kaybeder. Öyle olursa uygulamayı kaldırıp yeniden uygulayın. Ayar Android\'de kaldığı için DownBooster\'ı kaldırmadan önce bunu kapatın.</string>
     <string name="together_active">birlikte çalıyor</string>
     <string name="together_waiting">henüz uygulanmadı</string>
     <string name="together_undo_waiting">geri yüklenecek</string>
     <string name="together_done">Bitti</string>
-    <string name="together_failed">Bu her uygulamada işe yaramadı. Listeye bakıp yeniden deneyin.</string>
-    <string name="together_computer">Telefonu USB hata ayıklama ile bir bilgisayara bağlayıp bunu orada çalıştırın. Sonra geri dönüp Bitti\'ye dokunun ki daha sonra geri alınabilsin.</string>
     <string name="together_did_it">Bitti</string>
     <string name="use_shizuku">Shizuku\'yu kullan</string>
-    <string name="why_shizuku">İsteğe bağlı. Yalnızca Shizuku uygulamasını kullanıyorsanız: DownBooster\'ın seçtiğiniz değişiklikleri ondan istemesini sağlar.</string>
-    <string name="effect_blocked">%1$s çalışmıyor olabilir: Android, bu uygulama durdurulmadan önceki efektleri hâlâ tutuyor. Telefonu yeniden başlatın veya uygulamaları tek tek güçlendirin.</string>
-    <string name="panel_buttons_hint">Ekleyin, kaldırın veya taşıyın. Kapat düğmesi yoksa paneli kapatmak için dışında bir yere dokunun.</string>
     <string name="loud_ask">+12 dB üzerine çıkmadan önce sor</string>
     <string name="group_boost">Güçlendirme</string>
     <string name="group_boost_about">Sınır, bas, yöntem</string>
     <string name="group_volume">Ses düzeyi</string>
     <string name="group_volume_about">Sessiz mod, her adımın boyutu</string>
     <string name="group_tools">Uygulamalar ve araçlar</string>
-    <string name="group_tools_about">Aynı anda birden çok uygulama, uygulama başına ses, ses değiştirici</string>
     <string name="group_panel">Kayan denetimler</string>
-    <string name="group_panel_about">Kayan düğme, ses paneli, ses tuşları</string>
     <string name="group_look">Görünüm</string>
     <string name="group_look_about">Dil, tema, sayfa düzeni, titreşim</string>
     <string name="group_help">Yardım ve hakkında</string>
-    <string name="group_help_about">Sorun bildir, ipuçları, sorular, lisans</string>
     <string name="group_eq_more">Diğer ekolayzer seçenekleri</string>
-    <string name="group_eq_more_about">Bant sayısı, kayıtlı ayarlar, içe aktarma, kopyalama</string>
     <string name="group_sliders_about">Seç ve sırala</string>
     <string name="group_looks_about">Renk, ışık, doku, boyut, taraf</string>
     <string name="group_keys_about">Paneli aç, parça atla</string>
@@ -421,16 +307,12 @@
     <string name="access_ways">Daha çok uygulamaya ulaşmanın yolları</string>
     <string name="customize_boost">Sekmeleri ve Güçlendirme sayfasını düzenle</string>
     <string name="key_app">Ses tuşları açık uygulamayı yönetsin</string>
-    <string name="key_app_hint" formatted="false">Yönettiğiniz bir uygulama açıkken ve çalarken tuşlar onun sesini değiştirir, medya sesine dokunmaz. %100\'de medya sesini yükseltir. Güçlendirmenin ve \"Güçlendirilecek uygulamaları seç\" ayarının açık olması gerekir; en iyi kullanım erişimiyle çalışır.</string>
     <string name="tabs">Sekmeler</string>
     <string name="tabs_about">Güçlendirme, Ekolayzer ve Test sırası</string>
-    <string name="tabs_hint">İlki uygulamayı başlattığınızda açılır. Güçlendirme ve Ayarlar her zaman kalır.</string>
     <string name="parts">Güçlendirme sayfası</string>
-    <string name="parts_about">Kadran veya çubuk, oynatıcı çubuğu, spektrum ve sıra</string>
     <string name="group_timer">Uyku zamanlayıcısı ve güçlendirmeyi hatırlama</string>
     <string name="group_timer_about">Zamanlayıcı: %1$s · Hatırla: %2$s</string>
     <string name="yes_on">Açık</string>
-    <string name="no_sub_bass">Alt bas kapalı: bu telefonda gereken efekt yok.</string>
     <string name="volume">Ses düzeyi</string>
     <string name="theme_amoled">AMOLED siyahı</string>
     <string name="theme_phone">Duvar kâğıdı renkleri</string>
@@ -455,7 +337,6 @@
     <string name="back_phone_light">Duvar kâğıdı renkleri, açık</string>
     <string name="accent">Ana renk</string>
     <string name="accent_shade">Ton</string>
-    <string name="accent_hint">Bir renk arka planda zor okunacaksa en yakın okunabilir ton kullanılır.</string>
     <string-array name="eq_dial_styles">
         <item>Kadranlar</item>
         <item>Çubuklar</item>
@@ -466,7 +347,6 @@
     <string name="eq_part_fine">Tek bandı ince ayarla</string>
     <string name="eq_size">Bant kaydırıcılarının yüksekliği</string>
     <string name="customize_eq">Ekolayzer sayfasını düzenle</string>
-    <string name="customize_eq_hint">Küçük kopya nasıl görüneceğini gösterir. Hazır ayarlar ve düğme her zaman üstte kalır.</string>
     <string name="customize_eq_parts">Sayfanın bölümleri</string>
     <string name="customize_eq_parts_about">Taşıyın, gizleyin veya geri getirin</string>
     <string name="part_card">Kartlar</string>
@@ -486,8 +366,6 @@
     <string name="part_widget_text">Widget metni</string>
     <string name="part_widget_level">Widget güçlendirme düzeyi</string>
     <string name="exact_colors">Panel ve düğme renkleri (hex)</string>
-    <string name="exact_panel_about">Panel ve kayan düğme için istediğiniz renk</string>
-    <string name="exact_page">Bunlardan birini değiştirmek onu Temam\'ın parçası yapar. Otomatik\'te bırakılan renkler diğerlerine uyar.</string>
     <string name="exact_pieces">Kadran ve çubuk renkleri (hex)</string>
     <string name="exact_windows">Kayan düğme ve widget renkleri (hex)</string>
     <string name="exact_reset">Tüm renkleri otomatiğe döndür</string>
@@ -496,11 +374,7 @@
     <string name="color_hue">Renk tonu</string>
     <string name="color_strength">Yoğunluk</string>
     <string name="color_light">Parlaklık</string>
-    <string name="color_format">0-9 ve A-F arasından altı karakter yazın, örneğin FF3B3B.</string>
-    <string name="color_unseen">Bu kullanılamaz: bir şey görünmez olurdu.</string>
-    <string name="color_hard">Bu renkle bir şeyi okumak zor olabilir.</string>
     <string name="color_fine">Kolay okunuyor.</string>
-    <string name="floating_removed">Kayan düğme kapatıldı. Ayarlar\'dan yeniden açabilirsiniz.</string>
     <string-array name="boost_shapes">
         <item>Yuvarlak kadran</item>
         <item>Büyük çubuk</item>
@@ -514,13 +388,10 @@
     <string name="exact_windows_about">Ses paneli, kayan düğme ve widget</string>
     <string name="floating_hide">Şimdilik gizle</string>
     <string name="floating_off">Kapat</string>
-    <string name="floating_hidden">Kayan düğme gizlendi. DownBooster\'ı açtığınızda geri gelir.</string>
-    <string name="other_eq">%1$s için başka bir ekolayzer de açık. Burada seçtiklerinize eklenir, bu yüzden ayarlarınız yanlış gelebilir veya hiçbir şey yapmıyor gibi görünebilir. %1$s ayarlarında, genellikle Ekolayzer altında kapatın ve yeniden çalın.</string>
     <string name="open_app">%1$s uygulamasını aç</string>
     <string name="keep_both">İkisini de tut</string>
     <string name="manage_vibes">Kayıtlı desenlerim</string>
     <string name="phone_language">Telefonun dilini kullan</string>
     <string name="reset_app">Uygulamayı sıfırla</string>
-    <string name="reset_message">Tüm ayarlar, kayıtlı hazır ayarlar, titreşim desenleri ve ses kayıtları silinir, ardından uygulama yeni yüklenmiş gibi başlar. Bu işlem geri alınamaz. Saklamak istediklerinizi önce dışa aktarın veya paylaşın. Android izinleri olduğu gibi kalır.</string>
     <string name="reset_now">Sil ve yeniden başlat</string>
 </resources>

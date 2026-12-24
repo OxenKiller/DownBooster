@@ -1,0 +1,127 @@
+Var olan bir adla kaydetmek eskisinin yerine geçer.
+Eğri çizmek için çubukların üzerinde sürükleyin ya da AutoEq projesindeki kulaklık düzeltmeleri gibi bir GraphicEQ eğrisi yapıştırın.
+Hoparlör, kablolu kulaklık ve Bluetooth kendi ses ayarlarını ayrı ayrı hatırlar.
+Sanallaştırıcı en iyi kulaklıkta duyulur. Telefon hoparlörleri alt basları çalamayacak kadar küçüktür.
+%1$s çalışmıyor: bu telefon reddetti.
+%1$s çalışmıyor: denetimi başka bir ses uygulaması aldı. O uygulamayı kapatın, sonra DownBooster'ı kapatıp açın.
+Güçlendirme veya ekolayzer fark yaratmıyorsa Gelişmiş'i seçin. Bir müzik uygulaması kendi ekolayzerini kullanırken Android diğer yöntemi susturabilir. Bunu değiştirmek güçlendirmeyi 0 dB'ye döndürür.
+Android bazen güçlendirmeyi bu uygulamaya bildirmeden yok sayar. Ses daha yüksek değilse DownBooster başka bir yöntem kullanabilir.
+Hoparlörünüzün güçlendirmeli ve güçlendirmesiz gerçekte ne kadar yüksek olduğunu ölçer. Müziğinizi duraklatır ve şu anki medya sesinde yaklaşık 15 saniye sabit bir uğultu çalar. Telefonu sessiz bir odada sabit tutun, hoparlörü ve mikrofonu kapatmayın.
+Karşılaştırılıyor. Uğultu yaklaşık 15 saniye boyunca orijinal ile güçlendirilmiş arasında geçiş yapacak.
+Daha yüksek, ama ayarlanandan az. Hoparlör sınırında olabilir ya da oda gürültülüdür. Medya sesini kısıp deneyin.
+Güçlendirme hoparlöre ulaşmıyor. Ayarlar'da güçlendirme yöntemini Gelişmiş yapın ve yeniden denetleyin.
+Belirgin bir fark yok. Hoparlör sınırında olabilir. Medya sesini kısın ve yeniden denetleyin.
+Mikrofon hiçbir şey duymuyor. Telefonunuzun hızlı ayarlarında mikrofon erişiminin açık olduğunu denetleyin.
+Mikrofon veya hoparlör kullanılamıyor. Başka bir uygulama ya da arama kullanıyor olabilir.
+Önce güçlendirmeyi en az +3 dB yapın.
+Bu yalnızca telefonun hoparlörüyle çalışır.
+Önce medya sesini biraz açın.
+Oda telefondan daha gürültülü, bu yüzden ölçülemiyor. Medya sesini açın veya daha sessiz bir yer bulup yeniden denetleyin.
+Yalnızca ses yüksekliği ölçülür. Hiçbir ses kaydedilmez veya saklanmaz ve bu uygulamanın internet erişimi yoktur. Düzeyler görelidir, kalibre edilmiş bir ses ölçer değildir.
+Güçlendirme 0 dB'ye döndü. Şimdi %1$s değerine çıkarıp yeniden dinleyin.
+İki yöntem de işe yaramadı. Telefon modelinizi içeren bir rapor bunu düzeltmemize yardımcı olur.
+GitHub'ı açmak bu raporu kopyalar ama hiçbir şey göndermez. Bildirmek isterseniz oraya yapıştırın. GitHub bildirimleri herkese açıktır ve GitHub hesabı gerektirir. Önce okuyun:
+Hiçbir şey gönderilmez. Bu raporu kopyalayıp kendiniz paylaşabilirsiniz:
+Güçlendirme açıkken diğer uygulamaların üzerinde duran küçük bir düğme. Kaydırıcılar için dokunun, taşımak için sürükleyin ya da basılı tutup yukarı veya aşağı kaydırarak güçlendirmeyi değiştirin. DownBooster'ı yeniden açana kadar gizlemek için × üzerine, kapatmak için güç simgesine bırakın.
+DownBooster'ın diğer uygulamaların üzerinde görünmesine izin verin, sonra geri dönün.
+Bu kadar güçlendirme sesi bozabilir, hoparlörlerinize ve işitmenize zarar verebilir. Yavaşça artırın.
+Bu hazır ayar farklı bir ekolayzer için yapılmış.
+Davul ve bas gitar gibi alçak notaları güçlendirir. Ses çatırdarsa kısın.
+Yalnızca en derin notaları yükseltir. Telefon hoparlörleri bunları çalamaz; iyi bir kulaklık veya büyük bir hoparlör kullanın.
+Müzik çevrenizdeymiş gibi sesi genişletir. Kulaklıkta ve hoparlörlerde çalışır, en iyi kulaklıkta duyulur.
+Kısık konuşmaları yükseltir ve ani yüksek sesleri bastırır. Filmler, podcast'ler ve geç saatler için iyidir.
+Sanallaştırıcı kapalı: bu telefonda bu efekt yok.
+Bas kapalı: bu telefonda bu efekt yok.
+Kapalı: her açılış 0 dB'den başlar. Açık: son güçlendirmenizle başlar, ama asla +12 dB'yi aşmaz.
+Güçlendirme sayfasında müziği izleyen çubuklar; güçlendirmeden önce ölçülür.
+Android, bir uygulama çalan sesi inceleyebilmeden önce mikrofon izni ister. Çubuklar mikrofonu değil, müziğin kendisini okur. Hiçbir şey kaydedilmez veya saklanmaz ve bu uygulamanın internet erişimi yoktur.
+Spektrum çubukları için mikrofon izni gerekir.
+Bu telefon spektrum çubuklarına izin vermiyor.
+Kaynak kodu henüz internette yayımlanmadı.
+Güçlendirmeyi ve ekolayzeri uygular, medya sesini değiştirir.
+Siz başka uygulamalar kullanırken güçlendirmeyi açık tutar.
+İsteğe bağlı. Güçlendirme denetimlerini bir bildirimde gösterir.
+İsteğe bağlı. Yalnızca ses testi, spektrum çubukları ve ses değiştirici için. Yalnızca ses değiştirici ses saklar, o da yalnızca Kaydet'e bastığınızda.
+DownBooster'ın internet izni yoktur, bu yüzden hiçbir yere hiçbir şey gönderemez.
+Bu telefon uygulamaların kayan düğme göstermesine izin vermiyor.
+Samsung: güçlendirme bozuk geliyorsa veya hiçbir şey yapmıyorsa Ayarlar > Sesler ve titreşim > Ses kalitesi ve efektler bölümünü açın. Dolby Atmos'u kapatın; UHQ yükseltici varsa yalnızca bit yükseltmeye ayarlayın. Sound Assistant uygulaması da karışabilir.
+Xiaomi, Redmi ve POCO: güçlendirme veya ekolayzer hiçbir şey yapmıyorsa Ayarlar'da Dolby Atmos veya ses efektlerini arayıp kapatın. Güçlendirme kendiliğinden duruyorsa Otomatik başlatma'ya izin verin ve bu uygulamanın pil tasarrufunu kısıtlama yok olarak ayarlayın.
+OnePlus, OPPO ve realme: güçlendirme veya ekolayzer hiçbir şey yapmıyorsa Ayarlar'da Dolby Atmos veya OReality'yi arayıp kapatın. Güçlendirme kendiliğinden duruyorsa bu uygulamanın pil ayarlarında arka plan etkinliğine izin verin.
+Huawei ve Honor: güçlendirme veya ekolayzer hiçbir şey yapmıyorsa Ayarlar'da Histen gibi ses efektlerini arayıp kapatın. Güçlendirme kendiliğinden duruyorsa Uygulama başlatma bölümünde bu uygulamayı elle yönetilecek şekilde ayarlayın ve arka planda çalışmasına izin verin.
+Sony: güçlendirme veya ekolayzer hiçbir şey yapmıyorsa ses ayarlarında Dolby Atmos, DSEE ve benzeri efektleri kapatın.
+Güçlendirme veya ekolayzer hiçbir şey yapmıyorsa Ayarlar'da Dolby Atmos, ses efektleri veya ses iyileştirmeyi arayıp kapatın.
+Hiç değişiklik yok mu? Güçlendirme yöntemi olarak Gelişmiş'i seçin ve diğer ekolayzer veya güçlendirici uygulamaları kapatın. Sonra Test sayfasında güçlendirmenin hoparlöre ulaşıp ulaşmadığına bakın.
+Kendiliğinden mi duruyor? Birçok telefon pil tasarrufu için uygulamaları kapatır. Aşağıdan bu uygulamanın ayarlarını açın ve sınırsız pil kullanımına izin verin.
+Hoparlörde çalışıyor ama Bluetooth'ta veya USB adaptöründe çalışmıyor mu? Bazı telefonlar yüksek çözünürlüklü sese efekt uygulayamaz. SBC gibi daha basit bir Bluetooth codec'i seçin veya yüksek çözünürlüklü çıkışı kapatın.
+Android bu ses düzeyini korur. Ayarlar, Panel ve ses tuşları bölümünde Rahatsız Etmeyin erişimine izin verebilirsiniz.
+Android, ses tuşlarını yalnızca bir erişilebilirlik hizmetinin kullanmasına izin verir. DownBooster bunu yalnızca bu tuşlar için kullanır: ekranınızı okuyamaz ve uygulamanın internet erişimi yoktur.\n\nSonraki sayfada DownBooster ses tuşları'nı seçip açın. Android bunun kısıtlı bir ayar olduğunu söylerse DownBooster'ın uygulama bilgilerini açın, üstteki menüye dokunun, Kısıtlanmış ayarlara izin ver'i seçin ve yeniden deneyin.
+Kapalı: duyduğunuz her şey güçlendirilir. Açık: her uygulama kendi ses düzeyiyle güçlendirilebilir veya güçlendirilmeyebilir. Güçlendirme açıkken çalışır.
+Bazı oyunlar ve sistem sesleri dışında, ses çalan her uygulama ayrı ayrı yönetilebilir.
+Kendini bildiren müzik çalarlar ayrı yönetilir. Diğer uygulamalarda seçiminiz, uygulama açıkken tüm sese uygulanır.
+Şu anda yalnızca kendini Android'e bildiren müzik çalarlar yönetilebilir. Diğer uygulamalara ulaşmak için aşağıya dokunun.
+Kullanım erişimi, DownBooster'ın hangi uygulamanın açık olduğunu görmesini sağlar; böylece seçiminiz onu kullanırken uygulanır. Başka hiçbir şey için kullanılmaz.\n\nHer uygulamayı arka planda bile ayrı yönetmek için telefonu bir kez USB hata ayıklama ile bilgisayara bağlayıp şunu çalıştırın:\n\n%1$s
+Panel, kayan düğmeyle ve isterseniz ses tuşlarıyla açılır.
+Aramalar, kilit ekranı ve kamera Android'in kendi ses tuşlarını kullanmaya devam eder.
+Sonraki parça için ses açmayı, önceki için ses kısmayı basılı tutun; oynatmak veya duraklatmak için ikisine birden basın.
+Panelde görünenleri ekleyin, kaldırın ve sıralayın. Panelin içinde bir simgeyi veya düğmeyi basılı tutup sürükleyebilirsiniz de.
+Bir uygulamanın sesi %100'ün altındaysa ve kendi kaydırıcısı yoksa, medya sesinin yanında gösterir.
+Yalnızca zil veya bildirim sesini sessize kadar kısmak için gerekir.
+Bu telefonda o ayar sayfası yok.
++ veya − düğmesine bir basışın ne kadar değiştirdiği. Ses adımı, paneli açtıklarında ses tuşları için de geçerlidir.
+Telefon sessizde veya titreşimdeyken hoparlördeki medyayı susturur. Güçlendirme veya ses tuşu paneli açıkken çalışır.
+Daha çok bant daha ince ayar sağlar. Gelişmiş yöntem hepsini çalar; diğerleri telefonun bantlarına uydurur. Bazı telefonlarda en düşük bantlar kısmen çakışır.
+İsteğe bağlı. Yalnızca zil veya bildirim sesini sessize kadar kısmak için.
+İsteğe bağlı. Yalnızca güçlendirilecek uygulamaları seçerken hangi uygulamanın açık olduğunu görmek için.
+İsteğe bağlı ve yalnızca bir bilgisayar verebilir. Uygulamaları ayrı güçlendirmek için her birinin sesini bulur.
+Zaman çizgisine çizin: soldan sağa 2 saniyedir, yukarısı daha güçlüdür. Ya da düğmelerle, saniyenin onda biri kadar parçalarla oluşturun.
+Zaman çizgisine çizin: soldan sağa 2 saniyedir. Bu telefon tek güçte titreşebilir, bu yüzden zayıf, orta ve güçlü aynı hissedilir.
+Bu telefonda titreşim motoru yok; desenler çizilebilir ama hissedilmez.
+Desen dolu. En çok 2 saniye sürebilir.
+Bunlar yalnızca DownBooster içindir. Zil sesinizi veya diğer uygulamaları değiştirmez.
+Sesinizi kaydedin, bir efekt seçin, sonra dinleyin, saklayın veya paylaşın. Burada yapılan kayıtlarda çalışır, aramalarda veya diğer uygulamalarda çalışmaz: Android bir uygulamanın onların mikrofonunu değiştirmesine izin vermez.
+Kayıt başarısız oldu. Mikrofonu başka bir uygulama veya arama kullanıyor olabilir.
+Kayıtlar, siz silene veya uygulamayı kaldırana kadar bu uygulamada kalır; her biri en çok 3 dakikadır. Mikrofon yalnızca kayıt sırasında açıktır.
+Küçük kopya nasıl görüneceğini gösterir. Açma/kapama düğmesi her zaman üstte kalır.
+Normalde biri başlayınca diğer uygulama duraklar. Burada seçilen uygulamalar artık diğerlerini kesmez, ikisi de çalmaya devam eder.
+Bu, %1$d uygulamanın tümünü seçer. Bazıları çalmayı reddedebilir. Geri alabilirsiniz.
+Normal bir uygulamanın bunu değiştirmesine izin verilmez. Bir kez USB ile bağlanan bir bilgisayar ya da isterseniz ücretsiz Shizuku uygulaması gerekir. Uygula komutu gösterir.
+Shizuku çalışıyor, bu yüzden Uygula doğrudan çalışır.
+Bazı uygulamalar böyle çalmayı reddeder veya medya düğmelerini kaybeder. Öyle olursa uygulamayı kaldırıp yeniden uygulayın. Ayar Android'de kaldığı için DownBooster'ı kaldırmadan önce bunu kapatın.
+Bu her uygulamada işe yaramadı. Listeye bakıp yeniden deneyin.
+Telefonu USB hata ayıklama ile bir bilgisayara bağlayıp bunu orada çalıştırın. Sonra geri dönüp Bitti'ye dokunun ki daha sonra geri alınabilsin.
+İsteğe bağlı. Yalnızca Shizuku uygulamasını kullanıyorsanız: DownBooster'ın seçtiğiniz değişiklikleri ondan istemesini sağlar.
+%1$s çalışmıyor olabilir: Android, bu uygulama durdurulmadan önceki efektleri hâlâ tutuyor. Telefonu yeniden başlatın veya uygulamaları tek tek güçlendirin.
+Ekleyin, kaldırın veya taşıyın. Kapat düğmesi yoksa paneli kapatmak için dışında bir yere dokunun.
+Aynı anda birden çok uygulama, uygulama başına ses, ses değiştirici
+Kayan düğme, ses paneli, ses tuşları
+Sorun bildir, ipuçları, sorular, lisans
+Bant sayısı, kayıtlı ayarlar, içe aktarma, kopyalama
+Yönettiğiniz bir uygulama açıkken ve çalarken tuşlar onun sesini değiştirir, medya sesine dokunmaz. %100'de medya sesini yükseltir. Güçlendirmenin ve "Güçlendirilecek uygulamaları seç" ayarının açık olması gerekir; en iyi kullanım erişimiyle çalışır.
+İlki uygulamayı başlattığınızda açılır. Güçlendirme ve Ayarlar her zaman kalır.
+Kadran veya çubuk, oynatıcı çubuğu, spektrum ve sıra
+Alt bas kapalı: bu telefonda gereken efekt yok.
+Bir renk arka planda zor okunacaksa en yakın okunabilir ton kullanılır.
+Küçük kopya nasıl görüneceğini gösterir. Hazır ayarlar ve düğme her zaman üstte kalır.
+Panel ve kayan düğme için istediğiniz renk
+Bunlardan birini değiştirmek onu Temam'ın parçası yapar. Otomatik'te bırakılan renkler diğerlerine uyar.
+0-9 ve A-F arasından altı karakter yazın, örneğin FF3B3B.
+Bu kullanılamaz: bir şey görünmez olurdu.
+Bu renkle bir şeyi okumak zor olabilir.
+Kayan düğme kapatıldı. Ayarlar'dan yeniden açabilirsiniz.
+Kayan düğme gizlendi. DownBooster'ı açtığınızda geri gelir.
+%1$s için başka bir ekolayzer de açık. Burada seçtiklerinize eklenir, bu yüzden ayarlarınız yanlış gelebilir veya hiçbir şey yapmıyor gibi görünebilir. %1$s ayarlarında, genellikle Ekolayzer altında kapatın ve yeniden çalın.
+Tüm ayarlar, kayıtlı hazır ayarlar, titreşim desenleri ve ses kayıtları silinir, ardından uygulama yeni yüklenmiş gibi başlar. Bu işlem geri alınamaz. Saklamak istediklerinizi önce dışa aktarın veya paylaşın. Android izinleri olduğu gibi kalır.
+Neden daha yüksek değil?
+Bazı telefonlar Android'in sunduğu efekti yok sayar. Ayarlar'da güçlendirme yöntemini Gelişmiş yapın, sonra Test sayfasında farkı ölçün.
++12 dB üzerinde neden az fark var?
+Çoğu müzik zaten en yüksek düzeye yakındır, yer kalmaz. Daha fazla güçlendirme daha çok sessiz video ve kayıtlara yarar.
+Güvenli mi?
+Yüksek ses işitmenize, güçlü güçlendirme de küçük hoparlörlere zarar verebilir. Yavaşça artırın, çatırdarsa kısın.
+Hızlı düğmeler ne yapar?
+%100'e kadar medya sesini güçlendirmesiz ayarlar. %100'ün üzerinde medya sesini sonuna kadar açar ve sınırınıza kadar güçlendirme ekler.
+Ekolayzer neden durdu?
+Denetimi başka bir ses uygulaması almış olabilir ya da müzik uygulamanız kendi ekolayzerini kullanıyordur. Diğer uygulamayı kapatın veya Gelişmiş'i seçin.
+Telefon görüşmelerini güçlendirir mi?
+Hayır. Android, uygulamaların arama sesini değiştirmesine izin vermez.
+Güçlendirme neden 0 dB'den başlıyor?
+Yüksek bir ayar sizi hiç şaşırtmasın diye. Ayarlar'dan Güçlendirmemi hatırla'yı açabilirsiniz.

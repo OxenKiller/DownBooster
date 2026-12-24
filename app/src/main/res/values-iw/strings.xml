@@ -29,18 +29,15 @@
     <string name="presets">הגדרות מוכנות</string>
     <string name="save">שמירה</string>
     <string name="name">שם</string>
-    <string name="save_hint">שמירה בשם קיים מחליפה את הקודם.</string>
     <string name="copy">העתקת עקומה</string>
     <string name="paste">הדבקת עקומה</string>
     <string name="copied">העקומה הועתקה</string>
     <string name="paste_failed">אין בלוח עקומת GraphicEQ.</string>
-    <string name="paste_hint">אפשר לגרור על הפסים כדי לצייר עקומה, או להדביק עקומת GraphicEQ, למשל תיקוני אוזניות מפרויקט AutoEq.</string>
     <string name="bass">הגברת בס</string>
     <string name="surround">צליל היקפי</string>
     <string name="max_boost">הגברה מרבית</string>
     <string name="timer">טיימר שינה</string>
     <string name="minutes">%1$d דק׳</string>
-    <string name="outputs_hint">הרמקול, האוזניות החוטיות וה־Bluetooth זוכרים כל אחד את הגדרות הצליל שלו.</string>
     <string name="setting">%1$s: %2$s</string>
     <string name="boost_off">ההגברה כבויה</string>
     <string name="boost_level">הגברה ⁦%1$+.1f dB⁩</string>
@@ -76,63 +73,39 @@
         <item>חדר גדול</item>
         <item>אולם</item>
     </string-array>
-    <string name="headphone_hint">הצליל ההיקפי ברור במיוחד באוזניות. רמקולים של טלפונים קטנים מדי לבס עמוק.</string>
     <string name="eq_missing">אין בטלפון הזה אקולייזר ש־DownBooster יכול להשתמש בו.</string>
-    <string name="effect_failed">%1$s לא פועל: הטלפון סירב.</string>
-    <string name="effect_taken">%1$s לא פועל: אפליקציית שמע אחרת השתלטה. צריך לסגור אותה ואז לכבות ולהפעיל את DownBooster.</string>
     <string name="engine">שיטת הגברה</string>
     <string name="automatic">אוטומטי</string>
     <string name="loudness_enhancer">רגיל (LoudnessEnhancer)</string>
     <string name="dynamics_processing">מתקדם (DynamicsProcessing)</string>
-    <string name="engine_hint">אם ההגברה או האקולייזר לא משנים דבר, כדאי לבחור במתקדם. Android עלול להשתיק את השיטה האחרת כשאפליקציית מוזיקה משתמשת באקולייזר משלה. שינוי כאן מחזיר את ההגברה ל־⁦0 dB⁩.</string>
     <string name="engine_now">בשימוש: %1$s.</string>
     <string name="audible_title">ההגברה נשמעת?</string>
-    <string name="audible_message">לפעמים Android מתעלם מההגברה בלי להודיע לאפליקציה. אם הצליל לא חזק יותר, DownBooster יכול להשתמש בשיטה אחרת.</string>
     <string name="audible_yes">כן</string>
     <string name="audible_no">לא, להחליף שיטה</string>
     <string name="check">בדיקה</string>
-    <string name="check_hint">מודד כמה חזק הרמקול באמת, עם הגברה ובלעדיה. המוזיקה מושהית וזמזום אחיד מושמע כ־15 שניות בעוצמת המדיה הנוכחית. צריך להשאיר את הטלפון ללא תזוזה בחדר שקט, ולא לכסות את הרמקול או המיקרופון.</string>
     <string name="check_start">התחלת בדיקת הצליל</string>
     <string name="check_stop">עצירה</string>
     <string name="check_now">רמה בזמן אמת</string>
     <string name="check_original">מקור</string>
     <string name="check_boosted">מוגבר</string>
     <string name="check_idle">צריך להפעיל את ההגברה ואז להתחיל את הבדיקה.</string>
-    <string name="check_comparing">בהשוואה. הזמזום יתחלף בין מקור למוגבר במשך כ־15 שניות.</string>
     <string name="check_result">נמדד: %1$s, הוגדר: %2$s.</string>
     <string name="check_works">ההגברה פועלת.</string>
-    <string name="check_partly">חזק יותר, אבל פחות מהמוגדר. ייתכן שהרמקול בקצה היכולת או שהחדר רועש. כדאי לנסות עוצמת מדיה נמוכה יותר.</string>
-    <string name="check_switch">ההגברה לא מגיעה לרמקול. בהגדרות, צריך לשנות את שיטת ההגברה למתקדם ולבדוק שוב.</string>
-    <string name="check_nothing">אין הבדל ברור. ייתכן שהרמקול בקצה היכולת. כדאי להנמיך את עוצמת המדיה ולבדוק שוב.</string>
-    <string name="check_silent">המיקרופון לא שומע דבר. כדאי לבדוק שהגישה למיקרופון פועלת בהגדרות המהירות של הטלפון.</string>
-    <string name="check_failed">המיקרופון או הרמקול אינם זמינים. ייתכן שאפליקציה אחרת או שיחה משתמשות בהם.</string>
     <string name="check_no_permission">בדיקת הצליל צריכה את המיקרופון.</string>
-    <string name="check_needs_boost">קודם צריך להעלות את ההגברה ל־⁦+3 dB⁩ לפחות.</string>
-    <string name="check_needs_speaker">זה פועל רק עם רמקול הטלפון.</string>
-    <string name="check_needs_volume">קודם צריך להעלות מעט את עוצמת המדיה.</string>
-    <string name="check_noisy">החדר רועש יותר מהטלפון ולכן אי אפשר למדוד. כדאי להעלות את עוצמת המדיה או למצוא מקום שקט יותר ולבדוק שוב.</string>
-    <string name="check_privacy">רק העוצמה נמדדת. שום צליל לא מוקלט או נשמר, ולאפליקציה אין גישה לאינטרנט. הרמות יחסיות, לא מד רעש מכויל.</string>
     <string name="thanks">בסדר, תודה!</string>
     <string name="method_switched">הוחלפה שיטה</string>
-    <string name="method_switched_message">ההגברה חזרה ל־⁦0 dB⁩. עכשיו אפשר להעלות ל־%1$s ולהאזין שוב.</string>
     <string name="set_boost">לקבוע %1$s</string>
     <string name="do_it_myself">אגדיר בעצמי</string>
     <string name="sorry">מצטערים, הטלפון הזה צריך תיקון</string>
-    <string name="sorry_message">אף שיטה לא עבדה. דיווח עם דגם הטלפון יעזור לנו לתקן.</string>
     <string name="not_now">לא עכשיו</string>
     <string name="report">דיווח על בעיה</string>
-    <string name="report_public">פתיחת GitHub מעתיקה את הדיווח אבל לא שולחת דבר. כדי לדווח צריך להדביק אותו שם. דיווחים ב־GitHub הם ציבוריים ודורשים חשבון GitHub. כדאי לקרוא קודם:</string>
-    <string name="report_copy_only">שום דבר לא נשלח. אפשר להעתיק את הדיווח ולשתף אותו בעצמכם:</string>
     <string name="copy_report">העתקה</string>
     <string name="open_github">פתיחת GitHub</string>
     <string name="report_copied">הדיווח הועתק</string>
     <string name="open_for_more">כדי לעבור את ⁦+12 dB⁩ צריך לפתוח את האפליקציה.</string>
     <string name="floating">כפתור צף</string>
-    <string name="floating_hint">כפתור קטן מעל אפליקציות אחרות כשההגברה פועלת. הקשה פותחת מחוונים, גרירה מזיזה, ולחיצה ארוכה עם החלקה למעלה או למטה משנה את ההגברה. שחרור על × מסתיר אותו עד לפתיחה הבאה של DownBooster, ושחרור על סמל ההפעלה מכבה אותו.</string>
-    <string name="floating_permission">צריך לאפשר ל־DownBooster להופיע מעל אפליקציות אחרות ואז לחזור.</string>
     <string name="limit_note">רוב המוזיקה כבר קרובה למקסימום, ולכן הגברה מעל ⁦+12 dB⁩ עוזרת בעיקר לשמע חלש.</string>
     <string name="loud_title">לעבור את ⁦+12 dB⁩?</string>
-    <string name="loud_warning">הגברה כזו עלולה לעוות את הצליל ולפגוע ברמקולים ובשמיעה. כדאי להעלות לאט.</string>
     <string name="loud_accept">אישור</string>
     <string name="loud_decline">להישאר ב־⁦+12 dB⁩</string>
     <string name="mute">השתקה</string>
@@ -147,24 +120,16 @@
     <string name="delete">מחיקה</string>
     <string name="no_saved">עדיין אין הגדרות שמורות.</string>
     <string name="name_taken">כבר יש הגדרה בשם הזה.</string>
-    <string name="wrong_bands">ההגדרה הזו נוצרה לאקולייזר אחר.</string>
     <string name="file_failed">לא ניתן להשתמש בקובץ הזה.</string>
     <string name="exported">ההגדרות יוצאו</string>
     <string name="imported">הגדרות שיובאו: %1$d</string>
     <string name="sub_bass">בס עמוק</string>
     <string name="help_for">מידע על %1$s</string>
-    <string name="bass_help">מחזק צלילים נמוכים, כמו תופים וגיטרת בס. אם הצליל מתפצפץ, כדאי להנמיך.</string>
-    <string name="sub_bass_help">מגביר רק את הצלילים העמוקים ביותר. רמקולים של טלפונים לא יכולים להשמיע אותם, לכן כדאי להשתמש באוזניות טובות או ברמקול גדול.</string>
-    <string name="surround_help">הופך את הצליל לרחב יותר, כאילו המוזיקה מסביב. פועל באוזניות וברמקולים, וברור במיוחד באוזניות.</string>
     <string name="clear_voices">קולות ברורים</string>
-    <string name="clear_voices_about">מגביר דיבור שקט ומרסן צלילים חזקים פתאומיים. מתאים לסרטים, לפודקאסטים ולשעות הלילה המאוחרות.</string>
-    <string name="no_surround">הצליל ההיקפי כבוי: אין לטלפון הזה את האפקט.</string>
-    <string name="no_bass">הבס כבוי: אין לטלפון הזה את האפקט.</string>
     <string name="paused">ההגברה מושהית</string>
     <string name="turn_on">הפעלה</string>
     <string name="stop">עצירה</string>
     <string name="memory">לזכור את ההגברה</string>
-    <string name="memory_hint">כבוי: תמיד מתחיל ב־⁦0 dB⁩. פועל: מתחיל בהגברה האחרונה, אבל אף פעם לא מעל ⁦+12 dB⁩.</string>
     <string name="bass_intensity">עוצמת הבס</string>
     <string name="vibration">עוצמת הרטט</string>
     <string name="theme">ערכת נושא</string>
@@ -175,58 +140,22 @@
     <string name="language">שפה</string>
     <string name="system_language">כמו בטלפון</string>
     <string name="spectrum">פסי ספקטרום</string>
-    <string name="spectrum_hint">פסים בדף ההגברה שעוקבים אחרי המוזיקה, נמדדים לפני ההגברה.</string>
-    <string name="spectrum_explanation">Android דורש הרשאת מיקרופון לפני שאפליקציה יכולה לבחון את הצליל המושמע. הפסים קוראים את המוזיקה עצמה, לא את המיקרופון. שום דבר לא מוקלט או נשמר, ולאפליקציה אין גישה לאינטרנט.</string>
-    <string name="spectrum_no_permission">פסי הספקטרום צריכים הרשאת מיקרופון.</string>
-    <string name="spectrum_failed">הטלפון הזה לא מאפשר פסי ספקטרום.</string>
     <string name="go_on">המשך</string>
     <string name="faq">שאלות ותשובות</string>
     <string name="permissions">הרשאות</string>
     <string name="source">קוד מקור</string>
-    <string name="source_unpublished">קוד המקור עדיין לא פורסם ברשת.</string>
     <string name="license">רישיון: AGPL-3.0-or-later</string>
-    <string name="why_audio">מפעיל את ההגברה והאקולייזר ומשנה את עוצמת המדיה.</string>
-    <string name="why_service">שומר על ההגברה פעילה בזמן שימוש באפליקציות אחרות.</string>
-    <string name="why_notifications">אופציונלי. מציג את פקדי ההגברה בהתראה.</string>
     <string name="why_overlay">אופציונלי. רק לכפתור הצף.</string>
-    <string name="why_microphone">אופציונלי. רק לבדיקת הצליל, לפסי הספקטרום ולמשנה הקול. רק משנה הקול שומר צליל, ורק בלחיצה על ״הקלטה״.</string>
     <string name="why_unknown">נוסף על ידי Android, לא בשימוש האפליקציה.</string>
-    <string name="no_internet">ל־DownBooster אין הרשאת אינטרנט, ולכן הוא לא יכול לשלוח שום דבר לשום מקום.</string>
     <string-array name="vibration_levels">
         <item>כבוי</item>
         <item>קל</item>
         <item>בינוני</item>
         <item>חזק</item>
     </string-array>
-    <string-array name="faq">
-        <item>למה זה לא חזק יותר?</item>
-        <item>יש טלפונים שמתעלמים מהאפקט ש־Android מציע. בהגדרות, כדאי לשנות את שיטת ההגברה למתקדם ואז למדוד את ההבדל בדף הבדיקה.</item>
-        <item>למה ההבדל קטן מעל ⁦+12 dB⁩?</item>
-        <item>רוב המוזיקה כבר קרובה למקסימום ולא נשאר מקום. הגברה נוספת עוזרת בעיקר לסרטונים ולהקלטות חלשים.</item>
-        <item>זה בטוח?</item>
-        <item>צליל חזק עלול לפגוע בשמיעה, והגברה חזקה עלולה לפגוע ברמקולים קטנים. כדאי להעלות לאט ולהנמיך אם מתפצפץ.</item>
-        <item>מה עושים הכפתורים המהירים?</item>
-        <item>עד 100% הם קובעים את עוצמת המדיה בלי הגברה. מעל 100% הם קובעים עוצמה מלאה ומוסיפים הגברה, עד למקסימום שלך.</item>
-        <item>למה האקולייזר הפסיק?</item>
-        <item>ייתכן שאפליקציית שמע אחרת השתלטה, או שאפליקציית המוזיקה משתמשת באקולייזר משלה. אפשר לסגור את האפליקציה האחרת או לבחור במתקדם.</item>
-        <item>האם שיחות טלפון מוגברות?</item>
-        <item>לא. Android לא מאפשר לאפליקציות לשנות את צליל השיחות.</item>
-        <item>למה ההגברה מתחילה ב־⁦0 dB⁩?</item>
-        <item>כדי שעוצמה גבוהה לעולם לא תפתיע. אפשר להפעיל את ״לזכור את ההגברה״ בהגדרות.</item>
-    </string-array>
     <string name="tips">טיפים לטלפון הזה</string>
     <string name="app_settings">הגדרות האפליקציה</string>
     <string name="background_start">הפעלה ברקע</string>
-    <string name="floating_unavailable">הטלפון הזה לא מאפשר לאפליקציות להציג כפתורים צפים.</string>
-    <string name="tip_samsung">Samsung: אם ההגברה נשמעת לא טוב או לא עושה דבר, פותחים הגדרות &gt; צלילים ורטט &gt; איכות צליל ואפקטים. מכבים את Dolby Atmos, ואם יש משדרג UHQ מגדירים אותו לשדרוג סיביות בלבד. גם אפליקציית Sound Assistant עלולה להפריע.</string>
-    <string name="tip_xiaomi">Xiaomi, Redmi ו־POCO: אם ההגברה או האקולייזר לא עושים דבר, מחפשים בהגדרות Dolby Atmos או אפקטי צליל ומכבים. אם ההגברה נעצרת מעצמה, מאפשרים הפעלה אוטומטית ומגדירים את חיסכון הסוללה של האפליקציה ל״ללא הגבלות״.</string>
-    <string name="tip_oppo">OnePlus, OPPO ו־realme: אם ההגברה או האקולייזר לא עושים דבר, מחפשים בהגדרות Dolby Atmos או OReality ומכבים. אם ההגברה נעצרת מעצמה, מאפשרים פעילות ברקע בהגדרות הסוללה של האפליקציה.</string>
-    <string name="tip_huawei">Huawei ו־Honor: אם ההגברה או האקולייזר לא עושים דבר, מחפשים בהגדרות אפקטי צליל כמו Histen ומכבים. אם ההגברה נעצרת מעצמה, מגדירים ניהול ידני לאפליקציה בהפעלת אפליקציות ומאפשרים לה לפעול ברקע.</string>
-    <string name="tip_sony">Sony: אם ההגברה או האקולייזר לא עושים דבר, מכבים בהגדרות הצליל את Dolby Atmos, ‏DSEE ואפקטים דומים.</string>
-    <string name="tip_dolby">אם ההגברה או האקולייזר לא עושים דבר, מחפשים בהגדרות Dolby Atmos, אפקטי צליל או שיפור שמע ומכבים.</string>
-    <string name="tip_other_apps">אין שום שינוי? כדאי לבחור במתקדם כשיטת ההגברה ולסגור אפליקציות אקולייזר או הגברה אחרות. אחר כך אפשר לראות בדף הבדיקה אם ההגברה מגיעה לרמקול.</string>
-    <string name="tip_battery">נעצר מעצמו? טלפונים רבים סוגרים אפליקציות כדי לחסוך בסוללה. פותחים למטה את הגדרות האפליקציה ומאפשרים שימוש לא מוגבל בסוללה.</string>
-    <string name="tip_bluetooth">פועל ברמקול אבל לא ב־Bluetooth או במתאם USB? יש טלפונים שלא יכולים להפעיל אפקטים על צליל ברזולוציה גבוהה. כדאי לבחור מקודד Bluetooth פשוט יותר, כמו SBC, או לכבות פלט ברזולוציה גבוהה.</string>
     <string name="panel">לוח צליל</string>
     <string name="floating_button">כפתור צף</string>
     <string name="slot_media">מדיה</string>
@@ -242,18 +171,11 @@
     <string name="boost_app">הגברה %1$s</string>
     <string name="volume_of">עוצמה של %1$s</string>
     <string name="remove_app">הסרת %1$s</string>
-    <string name="needs_dnd">Android מגן על העוצמה הזו. אפשר לאשר גישה ל״נא לא להפריע״ בהגדרות, תחת ״לוח ולחצני עוצמה״.</string>
     <string name="keys_label">לחצני העוצמה של DownBooster</string>
     <string name="keys_description">מאפשר ללחצני העוצמה לפתוח את המחוונים של DownBooster ולשלוט במוזיקה. מטפל רק בלחצני העוצמה. לא יכול לקרוא את המסך ולא שולח דבר לשום מקום.</string>
-    <string name="keys_explanation">Android מאפשר רק לשירות נגישות להשתמש בלחצני העוצמה. DownBooster משתמש בו רק ללחצנים האלה: הוא לא יכול לקרוא את המסך, ולאפליקציה אין גישה לאינטרנט.\n\nבדף הבא, בוחרים ב״לחצני העוצמה של DownBooster״ ומפעילים. אם Android אומר שזו הגדרה מוגבלת, פותחים את פרטי האפליקציה של DownBooster, מקישים על התפריט למעלה, בוחרים באישור הגדרות מוגבלות ומנסים שוב.</string>
     <string name="apps_title">עוצמה והגברה לכל אפליקציה</string>
     <string name="per_app">בחירת אפליקציות להגברה</string>
-    <string name="per_app_hint">כבוי: כל מה ששומעים מוגבר. פועל: אפשר להגביר כל אפליקציה או לא, עם עוצמה משלה. זה פועל כשההגברה פעילה.</string>
-    <string name="reach_all">אפשר לשלוט בנפרד בכל אפליקציה שמשמיעה צליל, חוץ מכמה משחקים וצלילי מערכת.</string>
-    <string name="reach_front">נגני מוזיקה שמודיעים על עצמם נשלטים בנפרד. באפליקציות אחרות, הבחירה חלה על כל הצליל כל עוד האפליקציה פתוחה.</string>
-    <string name="reach_players">כרגע אפשר לשלוט רק בנגני מוזיקה שמודיעים על עצמם ל־Android. אפשר להקיש למטה כדי להגיע לאפליקציות נוספות.</string>
     <string name="access">להגיע לעוד אפליקציות</string>
-    <string name="access_hint">גישה לנתוני שימוש מאפשרת ל־DownBooster לראות איזו אפליקציה פתוחה, כדי שהבחירה תחול בזמן השימוש בה. היא לא משמשת לשום דבר אחר.\n\nכדי לשלוט בכל אפליקציה בנפרד, גם ברקע, מחברים את הטלפון פעם אחת למחשב עם ניפוי באגים ב־USB ומריצים:\n\n%1$s</string>
     <string name="usage_access">גישה לנתוני שימוש</string>
     <string name="copy_command">העתקת הפקודה</string>
     <string name="command_copied">הפקודה הועתקה</string>
@@ -262,19 +184,13 @@
     <string name="add_app">הוספת אפליקציה</string>
     <string name="app_playing">מתנגן עכשיו</string>
     <string name="panel_title">לוח צליל ולחצני עוצמה</string>
-    <string name="panel_hint">הלוח נפתח מהכפתור הצף, וגם מלחצני העוצמה אם מפעילים זאת.</string>
     <string name="preview">הצגת הלוח</string>
     <string name="volume_keys">לחצני עוצמה</string>
     <string name="key_panel">פתיחת הלוח בלחצני העוצמה</string>
-    <string name="key_panel_hint">בשיחות, במסך הנעילה ובמצלמה נשארים לחצני העוצמה של Android.</string>
     <string name="key_shortcuts">קיצורי דרך בלחצני העוצמה</string>
-    <string name="key_shortcuts_hint">לחיצה ארוכה על הגברה לרצועה הבאה, על הנמכה לקודמת, או לחיצה על שניהם להפעלה או השהיה.</string>
     <string name="sliders">מחוונים</string>
-    <string name="sliders_hint">אפשר להוסיף, להסיר ולסדר את מה שהלוח מציג. אפשר גם ללחוץ לחיצה ארוכה על סמל או כפתור בלוח עצמו ולגרור.</string>
     <string name="dual">מחוון כפול</string>
-    <string name="dual_hint" formatted="false">מציג את העוצמה של האפליקציה ליד עוצמת המדיה כשהיא מתחת ל־100% ואין לאפליקציה מחוון משלה.</string>
     <string name="dnd_access">אישור גישה ל״נא לא להפריע״</string>
-    <string name="dnd_hint">נדרש רק כדי להנמיך את עוצמת הצלצול או ההתראות עד לשקט.</string>
     <string name="looks">סגנון הלוח</string>
     <string name="look_color">צבע</string>
     <string name="look_light">אור</string>
@@ -284,19 +200,12 @@
     <string name="move_up">הזזת %1$s למעלה</string>
     <string name="move_down">הזזת %1$s למטה</string>
     <string name="add_slot">הוספת %1$s</string>
-    <string name="no_setting">אין בטלפון הזה את דף ההגדרות הזה.</string>
     <string name="boost_step">גודל צעד של כפתורי ההגברה</string>
     <string name="volume_step">גודל צעד של כפתורי העוצמה</string>
-    <string name="step_hint">כמה משנה לחיצה אחת על + או −. צעד העוצמה חל גם על לחצני העוצמה כשהם פותחים את הלוח.</string>
     <string name="manner">השתקת מדיה במצב שקט</string>
-    <string name="manner_hint">משתיק מדיה ברמקול כשהטלפון במצב שקט או רטט. פועל כשההגברה או לוח לחצני העוצמה פעילים.</string>
     <string name="type_gain">הגברה ב־dB</string>
     <string name="eq_bands">מספר התחומים</string>
     <string name="eq_bands_phone">של הטלפון (%1$d)</string>
-    <string name="eq_bands_hint">יותר תחומים נותנים שליטה עדינה יותר. השיטה המתקדמת משמיעה את כולם; שיטות אחרות מתאימות אותם לתחומי הטלפון. בחלק מהטלפונים התחומים הנמוכים ביותר חופפים חלקית.</string>
-    <string name="why_dnd">אופציונלי. רק כדי להנמיך את עוצמת הצלצול או ההתראות עד לשקט.</string>
-    <string name="why_usage">אופציונלי. רק כדי לראות איזו אפליקציה פתוחה כשבוחרים אפליקציות להגברה.</string>
-    <string name="why_dump">אופציונלי, ורק מחשב יכול להעניק. מוצא את הצליל של כל אפליקציה, כדי להגביר אפליקציות בנפרד.</string>
     <string-array name="panel_colors">
         <item>צבע ערכת הנושא</item>
         <item>אדום</item>
@@ -329,9 +238,6 @@
         <item>ימין</item>
     </string-array>
     <string name="vibe_title">דפוסי רטט</string>
-    <string name="vibe_hint">מציירים על ציר הזמן: משמאל לימין 2 שניות, גבוה יותר חזק יותר. או בונים עם הכפתורים, עשירית שנייה בכל פעם.</string>
-    <string name="vibe_no_strength">מציירים על ציר הזמן: משמאל לימין 2 שניות. הטלפון הזה רוטט רק בעוצמה אחת, ולכן חלש, בינוני וחזק מרגישים אותו דבר.</string>
-    <string name="vibe_missing">אין לטלפון הזה מנוע רטט, לכן אפשר לצייר דפוסים אבל לא להרגיש אותם.</string>
     <string name="vibe_timeline">ציר זמן של הרטט</string>
     <string name="vibe_none">הפסקה</string>
     <string name="vibe_low">חלש</string>
@@ -340,15 +246,12 @@
     <string name="vibe_try">ניסיון</string>
     <string name="vibe_clear">ניקוי</string>
     <string name="vibe_edit">עריכה</string>
-    <string name="vibe_full">הדפוס מלא. הוא יכול להימשך 2 שניות.</string>
     <string name="vibe_empty">קודם צריך לצייר משהו.</string>
     <string name="vibe_nothing">עדיין אין דפוסים שמורים.</string>
     <string name="when_on">כשההגברה נדלקת</string>
     <string name="when_off">כשההגברה נכבית</string>
     <string name="when_limit">כשההגברה מגיעה לגבול</string>
-    <string name="vibe_scope">אלה רק עבור DownBooster. הם לא משנים את הצלצול או אפליקציות אחרות.</string>
     <string name="voice_title">משנה קול</string>
-    <string name="voice_hint">מקליטים את הקול, בוחרים אפקט ואז משמיעים, שומרים או משתפים. פועל על הקלטות שנעשו כאן, לא בשיחות או באפליקציות אחרות: Android לא מאפשר לאפליקציה לשנות את המיקרופון שלהן.</string>
     <string name="voice_record">הקלטה</string>
     <string name="voice_stop">עצירת ההקלטה</string>
     <string name="voice_effect">אפקט</string>
@@ -362,14 +265,11 @@
     <string name="voice_play">השמעה</string>
     <string name="voice_share">שיתוף</string>
     <string name="voice_saved">ההקלטה נשמרה</string>
-    <string name="voice_failed">ההקלטה נכשלה. ייתכן שאפליקציה אחרת או שיחה משתמשות במיקרופון.</string>
     <string name="voice_no_microphone">משנה הקול צריך את המיקרופון.</string>
     <string name="voice_delete_all">מחיקת כל ההקלטות</string>
     <string name="voice_delete_sure">אי אפשר לבטל את זה.</string>
-    <string name="voice_privacy">ההקלטות נשארות באפליקציה, עד 3 דקות כל אחת, עד למחיקתן או להסרת האפליקציה. המיקרופון פועל רק בזמן ההקלטה.</string>
     <string name="why_vibrate">מפעיל את דפוסי הרטט שיצרת.</string>
     <string name="customize">התאמה אישית של הדף</string>
-    <string name="customize_hint">העותק הקטן מראה איך זה ייראה. מתג ההפעלה תמיד נשאר למעלה.</string>
     <string name="customize_reset">חזרה לפריסה המקורית</string>
     <string name="section_knob">פקד ההגברה</string>
     <string name="section_quick">כפתורי עוצמה מהירים</string>
@@ -378,40 +278,26 @@
     <string name="section_presets">הגדרות אקולייזר מוכנות</string>
     <string name="panel_buttons">כפתורי הלוח</string>
     <string name="together_title">ניגון כמה אפליקציות יחד</string>
-    <string name="together_hint">בדרך כלל אפליקציה אחת נעצרת כשאחרת מתחילה. אפליקציות שנבחרו כאן כבר לא קוטעות אחרות, ולכן שתיהן ממשיכות לנגן.</string>
     <string name="together_all">בחירת כל האפליקציות</string>
-    <string name="together_all_sure">זה בוחר את כל %1$d האפליקציות. ייתכן שחלקן יסרבו לנגן. אפשר לבטל.</string>
     <string name="together_apply">החלה</string>
     <string name="together_off">כיבוי ושחזור הכול</string>
-    <string name="together_needs">אפליקציה רגילה לא רשאית לשנות את זה. נדרש מחשב שמחובר פעם אחת ב־USB, או האפליקציה החינמית Shizuku אם מעדיפים. ״החלה״ מציגה את הפקודה.</string>
-    <string name="together_shizuku">Shizuku פועל, ולכן ״החלה״ עובדת ישירות.</string>
-    <string name="together_warning">יש אפליקציות שמסרבות לנגן כך או מאבדות את כפתורי המדיה. אם זה קורה, מסירים את האפליקציה ומחילים שוב. צריך לכבות את זה לפני הסרת DownBooster, כי ההגדרה נשארת ב־Android.</string>
     <string name="together_active">מנגנת יחד</string>
     <string name="together_waiting">עדיין לא הוחל</string>
     <string name="together_undo_waiting">ישוחזר</string>
     <string name="together_done">סיום</string>
-    <string name="together_failed">זה לא עבד לכל האפליקציות. כדאי לבדוק את הרשימה ולנסות שוב.</string>
-    <string name="together_computer">מחברים את הטלפון למחשב עם ניפוי באגים ב־USB ומריצים את זה שם. אחר כך חוזרים ומקישים על ״סיום״, כדי שאפשר יהיה לבטל בהמשך.</string>
     <string name="together_did_it">סיום</string>
     <string name="use_shizuku">שימוש ב־Shizuku</string>
-    <string name="why_shizuku">אופציונלי. רק אם משתמשים באפליקציה Shizuku: מאפשר ל־DownBooster לבקש ממנה את השינויים שנבחרו.</string>
-    <string name="effect_blocked">ייתכן ש־%1$s לא פועל: Android עדיין מחזיק אפקטים מלפני עצירת האפליקציה. כדאי להפעיל מחדש את הטלפון או להגביר אפליקציות בודדות.</string>
-    <string name="panel_buttons_hint">אפשר להוסיף, להסיר או להזיז. בלי ״סגירה״, מקישים מחוץ ללוח כדי לסגור אותו.</string>
     <string name="loud_ask">לשאול לפני מעבר של ⁦+12 dB⁩</string>
     <string name="group_boost">הגברה</string>
     <string name="group_boost_about">מקסימום, בס, שיטה</string>
     <string name="group_volume">עוצמה</string>
     <string name="group_volume_about">מצב שקט, גודל כל צעד</string>
     <string name="group_tools">אפליקציות וכלים</string>
-    <string name="group_tools_about">כמה אפליקציות יחד, עוצמה לכל אפליקציה, משנה קול</string>
     <string name="group_panel">פקדים צפים</string>
-    <string name="group_panel_about">כפתור צף, לוח צליל, לחצני עוצמה</string>
     <string name="group_look">מראה ותחושה</string>
     <string name="group_look_about">שפה, ערכת נושא, פריסה, רטט</string>
     <string name="group_help">עזרה ואודות</string>
-    <string name="group_help_about">דיווח על בעיה, טיפים, שאלות, רישיון</string>
     <string name="group_eq_more">עוד אפשרויות אקולייזר</string>
-    <string name="group_eq_more_about">מספר תחומים, הגדרות שמורות, ייבוא, העתקה</string>
     <string name="group_sliders_about">בחירה וסידור</string>
     <string name="group_looks_about">צבע, אור, מרקם, גודל, צד</string>
     <string name="group_keys_about">פתיחת הלוח, דילוג בין רצועות</string>
@@ -421,16 +307,12 @@
     <string name="access_ways">דרכים להגיע לעוד אפליקציות</string>
     <string name="customize_boost">סידור הלשוניות ודף ההגברה</string>
     <string name="key_app">לחצני העוצמה שולטים באפליקציה הפתוחה</string>
-    <string name="key_app_hint" formatted="false">כשאפליקציה בשליטתך פתוחה ומנגנת, הלחצנים משנים את העוצמה שלה ולא נוגעים בעוצמת המדיה. ב־100% הם מעלים את עוצמת המדיה. ההגברה ו״בחירת אפליקציות להגברה״ צריכות לפעול, והכי טוב עם גישה לנתוני שימוש.</string>
     <string name="tabs">לשוניות</string>
     <string name="tabs_about">הסדר של הגברה, אקולייזר ובדיקה</string>
-    <string name="tabs_hint">הראשונה נפתחת בהפעלת האפליקציה. הגברה והגדרות תמיד נשארות.</string>
     <string name="parts">דף ההגברה</string>
-    <string name="parts_about">חוגה או פס, סרגל נגן, ספקטרום והסדר</string>
     <string name="group_timer">טיימר שינה וזכירת ההגברה</string>
     <string name="group_timer_about">טיימר: %1$s · זכירה: %2$s</string>
     <string name="yes_on">פועל</string>
-    <string name="no_sub_bass">הבס העמוק כבוי: אין לטלפון הזה את האפקט הדרוש.</string>
     <string name="volume">עוצמה</string>
     <string name="theme_amoled">שחור AMOLED</string>
     <string name="theme_phone">צבעי הטפט</string>
@@ -455,7 +337,6 @@
     <string name="back_phone_light">צבעי הטפט, בהיר</string>
     <string name="accent">צבע ראשי</string>
     <string name="accent_shade">גוון</string>
-    <string name="accent_hint">אם קשה לקרוא צבע על הרקע, נבחר הגוון הקריא הקרוב ביותר.</string>
     <string-array name="eq_dial_styles">
         <item>חוגות</item>
         <item>פסים</item>
@@ -466,7 +347,6 @@
     <string name="eq_part_fine">כוונון עדין של תחום אחד</string>
     <string name="eq_size">גובה מחווני התחומים</string>
     <string name="customize_eq">סידור דף האקולייזר</string>
-    <string name="customize_eq_hint">העותק הקטן מראה איך זה ייראה. ההגדרות המוכנות והמתג תמיד נשארים למעלה.</string>
     <string name="customize_eq_parts">חלקי הדף</string>
     <string name="customize_eq_parts_about">אפשר להזיז, להסתיר או להחזיר אותם</string>
     <string name="part_card">כרטיסים</string>
@@ -486,8 +366,6 @@
     <string name="part_widget_text">טקסט הווידג׳ט</string>
     <string name="part_widget_level">רמת ההגברה בווידג׳ט</string>
     <string name="exact_colors">צבעי הלוח והכפתור (hex)</string>
-    <string name="exact_panel_about">כל צבע ללוח ולכפתור הצף</string>
-    <string name="exact_page">שינוי של אחד מהם הופך אותו לחלק מ״ערכת הנושא שלי״. צבעים שנשארו על אוטומטי מתאימים את עצמם לאחרים.</string>
     <string name="exact_pieces">צבעי חוגות ופסים (hex)</string>
     <string name="exact_windows">צבעי הכפתור והווידג׳ט (hex)</string>
     <string name="exact_reset">החזרת כל הצבעים לאוטומטי</string>
@@ -496,11 +374,7 @@
     <string name="color_hue">גוון צבע</string>
     <string name="color_strength">עוצמת צבע</string>
     <string name="color_light">בהירות</string>
-    <string name="color_format">צריך להקליד שישה תווים מ־0 עד 9 ומ־A עד F, למשל FF3B3B.</string>
-    <string name="color_unseen">אי אפשר להשתמש בזה: משהו יהפוך לבלתי נראה.</string>
-    <string name="color_hard">ייתכן שיהיה קשה לקרוא משהו בצבע הזה.</string>
     <string name="color_fine">קל לקריאה.</string>
-    <string name="floating_removed">הכפתור הצף כובה. אפשר להפעיל אותו שוב בהגדרות.</string>
     <string-array name="boost_shapes">
         <item>חוגה עגולה</item>
         <item>פס גדול</item>
@@ -514,13 +388,10 @@
     <string name="exact_windows_about">לוח צליל, כפתור צף ווידג׳ט</string>
     <string name="floating_hide">להסתיר בינתיים</string>
     <string name="floating_off">כיבוי</string>
-    <string name="floating_hidden">הכפתור הצף הוסתר. הוא יחזור בפתיחת DownBooster.</string>
-    <string name="other_eq">גם אקולייזר אחר פועל עבור %1$s. הוא מתווסף למה שבחרת כאן, ולכן ההגדרות עלולות להישמע לא נכון או להיראות חסרות השפעה. צריך לכבות אותו בהגדרות של %1$s, בדרך כלל תחת אקולייזר, ואז לנגן שוב.</string>
     <string name="open_app">פתיחת %1$s</string>
     <string name="keep_both">להשאיר את שניהם</string>
     <string name="manage_vibes">הדפוסים השמורים שלי</string>
     <string name="phone_language">שימוש בשפת הטלפון</string>
     <string name="reset_app">איפוס האפליקציה</string>
-    <string name="reset_message">פעולה זו מוחקת את כל ההגדרות, ההגדרות המוכנות השמורות, דפוסי הרטט וההקלטות הקוליות, ואז מפעילה את האפליקציה כאילו הותקנה עכשיו. אי אפשר לבטל את הפעולה. כדאי לייצא או לשתף קודם את מה שרוצים לשמור. הרשאות Android לא ישתנו.</string>
     <string name="reset_now">מחיקה והפעלה מחדש</string>
 </resources>

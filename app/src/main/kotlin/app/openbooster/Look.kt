@@ -20,7 +20,7 @@ object Language {
     private val TAGS = listOf(
         "en", "es", "pt-BR", "fr", "de", "it", "ru", "uk", "pl", "nl", "tr", "id", "vi", "ar", "fa", "he", "hi",
         "zh-Hans", "zh-Hant", "ja", "ko", "ro", "cs", "sv", "el", "th", "bn", "ur",
-        "ms", "sw", "hu", "bg", "sr", "sr-Latn",
+        "ms", "sw", "hu", "bg", "sr", "sr-Latn", "da", "nb", "uz", "ne",
     )
 
     /** How many entries [ALL] has, known without the slow part. */
@@ -75,7 +75,7 @@ object Language {
     fun phoneText(c: Context, text: Int): String {
         val phone = if (Build.VERSION.SDK_INT >= 33) c.getSystemService(LocaleManager::class.java).systemLocales
         else Resources.getSystem().configuration.locales
-        return c.createConfigurationContext(Configuration().apply { setLocales(phone) }).getString(text)
+        return c.createConfigurationContext(Configuration().apply { setLocales(phone) }).say(text)
     }
 
     /** Each language in its own words. */

@@ -29,18 +29,15 @@
     <string name="presets">Готова подешавања</string>
     <string name="save">Сачувај</string>
     <string name="name">Име</string>
-    <string name="save_hint">Чување под постојећим именом га замењује.</string>
     <string name="copy">Копирај криву</string>
     <string name="paste">Налепи криву</string>
     <string name="copied">Крива је копирана</string>
     <string name="paste_failed">У клипборду нема GraphicEQ криве.</string>
-    <string name="paste_hint">Превуците преко трака да нацртате криву или налепите GraphicEQ криву, на пример корекције за слушалице из пројекта AutoEq.</string>
     <string name="bass">Појачање баса</string>
     <string name="surround">Виртуелизатор</string>
     <string name="max_boost">Највеће појачање</string>
     <string name="timer">Тајмер за спавање</string>
     <string name="minutes">%1$d мин</string>
-    <string name="outputs_hint">Звучник, жичне слушалице и Bluetooth памте свако своја подешавања звука.</string>
     <string name="setting">%1$s: %2$s</string>
     <string name="boost_off">Појачање искључено</string>
     <string name="boost_level">Појачање %1$+.1f dB</string>
@@ -76,63 +73,39 @@
         <item>Велика соба</item>
         <item>Дворана</item>
     </string-array>
-    <string name="headphone_hint">Виртуелизатор се најјасније чује на слушалицама. Звучници телефона су премали за дубоки бас.</string>
     <string name="eq_missing">Овај телефон нема еквилајзер који DownBooster може да користи.</string>
-    <string name="effect_failed">%1$s не ради: телефон је то одбио.</string>
-    <string name="effect_taken">%1$s не ради: друга аудио апликација је преузела контролу. Затворите је, па искључите и укључите DownBooster.</string>
     <string name="engine">Начин појачања</string>
     <string name="automatic">Аутоматски</string>
     <string name="loudness_enhancer">Стандардни (LoudnessEnhancer)</string>
     <string name="dynamics_processing">Напредни (DynamicsProcessing)</string>
-    <string name="engine_hint">Ако појачање или еквилајзер немају ефекта, изаберите Напредни. Android може да утиша други начин док музичка апликација користи свој еквилајзер. Промена враћа појачање на 0 dB.</string>
     <string name="engine_now">Користи се: %1$s.</string>
     <string name="audible_title">Да ли чујете појачање?</string>
-    <string name="audible_message">Android понекад занемари појачање, а да то не јави апликацији. Ако није гласније, DownBooster може да користи други начин.</string>
     <string name="audible_yes">Да</string>
     <string name="audible_no">Не, промени начин</string>
     <string name="check">Тест</string>
-    <string name="check_hint">Мери колико је звучник заиста гласан, са појачањем и без њега. Паузира музику и око 15 секунди пушта равномерно зујање на тренутној јачини медија. Држите телефон мирно у тихој соби и не заклањајте звучник ни микрофон.</string>
     <string name="check_start">Започни тест звука</string>
     <string name="check_stop">Заустави</string>
     <string name="check_now">Тренутни ниво</string>
     <string name="check_original">Оригинал</string>
     <string name="check_boosted">Појачано</string>
     <string name="check_idle">Укључите појачање, па започните тест.</string>
-    <string name="check_comparing">Поређење. Зујање ће се око 15 секунди смењивати између оригинала и појачаног.</string>
     <string name="check_result">Измерено %1$s, подешено појачање %2$s.</string>
     <string name="check_works">Појачање ради.</string>
-    <string name="check_partly">Гласније, али мање од подешеног. Звучник је можда на граници или је соба бучна. Пробајте са мањом јачином медија.</string>
-    <string name="check_switch">Појачање не стиже до звучника. У Подешавањима промените начин појачања у Напредни, па проверите поново.</string>
-    <string name="check_nothing">Нема јасне разлике. Звучник је можда на граници. Смањите јачину медија и проверите поново.</string>
-    <string name="check_silent">Микрофон ништа не чује. Проверите да ли је приступ микрофону укључен у брзим подешавањима телефона.</string>
-    <string name="check_failed">Микрофон или звучник није доступан. Можда га користи друга апликација или позив.</string>
     <string name="check_no_permission">За тест звука је потребан микрофон.</string>
-    <string name="check_needs_boost">Прво појачајте на најмање +3 dB.</string>
-    <string name="check_needs_speaker">Ово ради само са звучником телефона.</string>
-    <string name="check_needs_volume">Прво мало повећајте јачину медија.</string>
-    <string name="check_noisy">Соба је гласнија од телефона, па ово не може да се измери. Повећајте јачину медија или нађите тише место, па проверите поново.</string>
-    <string name="check_privacy">Мери се само гласноћа. Звук се не снима и не чува, а апликација нема приступ интернету. Нивои су релативни, ово није калибрисан мерач звука.</string>
     <string name="thanks">У реду, хвала!</string>
     <string name="method_switched">Пребачено на други начин</string>
-    <string name="method_switched_message">Појачање је поново 0 dB. Сада га подигните на %1$s и послушајте опет.</string>
     <string name="set_boost">Постави %1$s</string>
     <string name="do_it_myself">Урадићу ручно</string>
     <string name="sorry">Жао нам је, овом телефону треба поправка</string>
-    <string name="sorry_message">Ниједан начин није успео. Извештај са моделом телефона нам помаже да то поправимо.</string>
     <string name="not_now">Не сада</string>
     <string name="report">Пријави проблем</string>
-    <string name="report_public">Отварање GitHub-а копира овај извештај, али ништа не шаље. Ако желите да га пријавите, налепите га тамо. Пријаве на GitHub-у су јавне и потребан је GitHub налог. Прво га прочитајте:</string>
-    <string name="report_copy_only">Ништа се не шаље. Можете да копирате извештај и сами га поделите:</string>
     <string name="copy_report">Копирај</string>
     <string name="open_github">Отвори GitHub</string>
     <string name="report_copied">Извештај је копиран</string>
     <string name="open_for_more">Отворите апликацију за више од +12 dB.</string>
     <string name="floating">Плутајуће дугме</string>
-    <string name="floating_hint">Мало дугме изнад других апликација док је појачивач укључен. Додирните га за клизаче, превуците га да га померите или га држите и превуците горе или доле да промените појачање. Спустите га на × да га сакријете док поново не отворите DownBooster или на знак за напајање да га искључите.</string>
-    <string name="floating_permission">Дозволите да се DownBooster приказује преко других апликација, па се вратите.</string>
     <string name="limit_note">Већина музике је већ близу максимума, па појачање преко +12 dB углавном помаже код тихог звука.</string>
     <string name="loud_title">Преко +12 dB?</string>
-    <string name="loud_warning">Оволико појачање може да изобличи звук и да оштети звучнике и слух. Појачавајте полако.</string>
     <string name="loud_accept">Дозволи</string>
     <string name="loud_decline">Остани на +12 dB</string>
     <string name="mute">Без звука</string>
@@ -147,24 +120,16 @@
     <string name="delete">Избриши</string>
     <string name="no_saved">Још немате сачуваних подешавања.</string>
     <string name="name_taken">Друго подешавање већ има то име.</string>
-    <string name="wrong_bands">То подешавање је направљено за другачији еквилајзер.</string>
     <string name="file_failed">Та датотека не може да се користи.</string>
     <string name="exported">Подешавања су извезена</string>
     <string name="imported">Увезено подешавања: %1$d</string>
     <string name="sub_bass">Дубоки бас</string>
     <string name="help_for">О ставци: %1$s</string>
-    <string name="bass_help">Појачава ниске тонове, као што су бубњеви и бас гитара. Ако звук крцка, смањите га.</string>
-    <string name="sub_bass_help">Подиже само најдубље тонове. Звучници телефона не могу да их пусте, па користите добре слушалице или велики звучник.</string>
-    <string name="surround_help">Чини звук ширим, као да је музика свуда око вас. Ради на слушалицама и звучницима, а најјасније на слушалицама.</string>
     <string name="clear_voices">Јасни гласови</string>
-    <string name="clear_voices_about">Појачава тих говор и задржава изненадне гласне звуке. Добро за филмове, подкасте и касне вечери.</string>
-    <string name="no_surround">Виртуелизатор је искључен: овај телефон нема тај ефекат.</string>
-    <string name="no_bass">Бас је искључен: овај телефон нема тај ефекат.</string>
     <string name="paused">Појачање је паузирано</string>
     <string name="turn_on">Укључи</string>
     <string name="stop">Заустави</string>
     <string name="memory">Запамти моје појачање</string>
-    <string name="memory_hint">Искључено: сваки почетак је на 0 dB. Укључено: почиње од последњег појачања, али никад преко +12 dB.</string>
     <string name="bass_intensity">Јачина баса</string>
     <string name="vibration">Јачина вибрације</string>
     <string name="theme">Тема</string>
@@ -175,58 +140,22 @@
     <string name="language">Језик</string>
     <string name="system_language">Као телефон</string>
     <string name="spectrum">Траке спектра</string>
-    <string name="spectrum_hint">Траке на страници Појачање које прате музику, мерене пре појачања.</string>
-    <string name="spectrum_explanation">Android тражи дозволу за микрофон пре него што апликација сме да види звук који се пушта. Траке читају саму музику, а не микрофон. Ништа се не снима и не чува, а апликација нема приступ интернету.</string>
-    <string name="spectrum_no_permission">За траке спектра је потребна дозвола за микрофон.</string>
-    <string name="spectrum_failed">Овај телефон не дозвољава траке спектра.</string>
     <string name="go_on">Настави</string>
     <string name="faq">Питања и одговори</string>
     <string name="permissions">Дозволе</string>
     <string name="source">Изворни код</string>
-    <string name="source_unpublished">Изворни код још није објављен на интернету.</string>
     <string name="license">Лиценца: AGPL-3.0-or-later</string>
-    <string name="why_audio">Примењује појачање и еквилајзер и мења јачину медија.</string>
-    <string name="why_service">Одржава појачање укљученим док користите друге апликације.</string>
-    <string name="why_notifications">Опционо. Приказује контроле појачања у обавештењу.</string>
     <string name="why_overlay">Опционо. Само за плутајуће дугме.</string>
-    <string name="why_microphone">Опционо. Само за тест звука, траке спектра и мењач гласа. Само мењач гласа чува звук, и то само када притиснете Сними.</string>
     <string name="why_unknown">Додао Android, ова апликација то не користи.</string>
-    <string name="no_internet">DownBooster нема дозволу за интернет, па ништа нигде не може да пошаље.</string>
     <string-array name="vibration_levels">
         <item>Искључено</item>
         <item>Слаба</item>
         <item>Средња</item>
         <item>Јака</item>
     </string-array>
-    <string-array name="faq">
-        <item>Зашто није гласније?</item>
-        <item>Неки телефони занемарују ефекат који Android нуди. У Подешавањима промените начин појачања у Напредни, па на страници Тест измерите разлику.</item>
-        <item>Зашто је разлика преко +12 dB мала?</item>
-        <item>Већина музике је већ близу максимума, па више нема простора. Веће појачање углавном помаже код тихих снимака.</item>
-        <item>Да ли је безбедно?</item>
-        <item>Гласан звук може да оштети слух, а јако појачање мале звучнике. Појачавајте полако и смањите ако крцка.</item>
-        <item>Шта раде брза дугмад?</item>
-        <item>До 100% постављају јачину медија без појачања. Преко 100% постављају пуну јачину медија и појачање, до вашег максимума.</item>
-        <item>Зашто је еквилајзер престао да ради?</item>
-        <item>Можда је друга аудио апликација преузела контролу или музичка апликација користи свој еквилајзер. Затворите другу апликацију или изаберите Напредни.</item>
-        <item>Да ли појачава телефонске позиве?</item>
-        <item>Не. Android не дозвољава апликацијама да мењају звук позива.</item>
-        <item>Зашто појачање почиње од 0 dB?</item>
-        <item>Да вас гласно подешавање никад не изненади. У Подешавањима можете да укључите Запамти моје појачање.</item>
-    </string-array>
     <string name="tips">Савети за овај телефон</string>
     <string name="app_settings">Подешавања апликације</string>
     <string name="background_start">Рад у позадини</string>
-    <string name="floating_unavailable">Овај телефон не дозвољава плутајућу дугмад.</string>
-    <string name="tip_samsung">Samsung: ако појачање звучи лоше или нема ефекта, отворите Подешавања &gt; Звукови и вибрација &gt; Квалитет звука и ефекти. Искључите Dolby Atmos, а ако постоји UHQ побољшање, поставите га само на битове. Сметњу може да прави и апликација Sound Assistant.</string>
-    <string name="tip_xiaomi">Xiaomi, Redmi и POCO: ако појачање или еквилајзер немају ефекта, у Подешавањима потражите Dolby Atmos или звучне ефекте и искључите их. Ако појачивач сам престаје да ради, дозволите аутоматско покретање и уштеду батерије за ову апликацију поставите на без ограничења.</string>
-    <string name="tip_oppo">OnePlus, OPPO и realme: ако појачање или еквилајзер немају ефекта, у Подешавањима потражите Dolby Atmos или OReality и искључите их. Ако појачивач сам престаје да ради, дозволите рад у позадини у подешавањима батерије ове апликације.</string>
-    <string name="tip_huawei">Huawei и Honor: ако појачање или еквилајзер немају ефекта, у Подешавањима потражите звучне ефекте, као што је Histen, и искључите их. Ако појачивач сам престаје да ради, у Покретању апликација поставите ручно управљање за ову апликацију и дозволите јој рад у позадини.</string>
-    <string name="tip_sony">Sony: ако појачање или еквилајзер немају ефекта, искључите Dolby Atmos, DSEE и сличне ефекте у подешавањима звука.</string>
-    <string name="tip_dolby">Ако појачање или еквилајзер немају ефекта, у Подешавањима потражите Dolby Atmos, звучне ефекте или побољшање звука и искључите их.</string>
-    <string name="tip_other_apps">Нема никакве промене? Изаберите Напредни начин појачања и затворите друге еквилајзере и појачиваче. Затим на страници Тест проверите да ли појачање стиже до звучника.</string>
-    <string name="tip_battery">Сам престаје да ради? Многи телефони затварају апликације да би уштедели батерију. Отворите подешавања ове апликације испод и дозволите неограничену потрошњу батерије.</string>
-    <string name="tip_bluetooth">Ради на звучнику, али не и преко Bluetooth-а или USB адаптера? Неки телефони не могу да примене ефекте на звук високе резолуције. Изаберите једноставнији Bluetooth кодек, на пример SBC, или искључите излаз високе резолуције.</string>
     <string name="panel">Панел звука</string>
     <string name="floating_button">Плутајуће дугме</string>
     <string name="slot_media">Медији</string>
@@ -242,18 +171,11 @@
     <string name="boost_app">Појачај: %1$s</string>
     <string name="volume_of">Јачина: %1$s</string>
     <string name="remove_app">Уклони: %1$s</string>
-    <string name="needs_dnd">Android штити ову јачину. Приступ режиму Не узнемиравај можете да дозволите у Подешавањима, Панел и тастери за јачину.</string>
     <string name="keys_label">DownBooster тастери за јачину</string>
     <string name="keys_description">Омогућава да тастери за јачину отварају клизаче DownBooster-а и управљају музиком. Обрађује само те тастере. Не може да чита екран и ништа нигде не шаље.</string>
-    <string name="keys_explanation">Android само услузи приступачности дозвољава да користи тастере за јачину. DownBooster је користи само за те тастере: не може да чита екран и нема приступ интернету.\n\nНа следећој страници изаберите DownBooster тастери за јачину и укључите. Ако Android каже да је подешавање ограничено, отворите информације о апликацији DownBooster, додирните мени на врху и изаберите дозволу за ограничена подешавања, па пробајте поново.</string>
     <string name="apps_title">Јачина и појачање по апликацији</string>
     <string name="per_app">Изабери апликације за појачање</string>
-    <string name="per_app_hint">Искључено: појачава се све што чујете. Укључено: свака апликација може да се појача или не, са својом јачином. Ради док је појачивач укључен.</string>
-    <string name="reach_all">Сваком апликацијом која пушта звук може посебно да се управља, осим неким играма и системским звуковима.</string>
-    <string name="reach_front">Музичким плејерима који се пријављују управља се посебно. За друге апликације ваш избор важи за сав звук док је та апликација отворена.</string>
-    <string name="reach_players">Сада може да се управља само музичким плејерима који се пријављују Android-у. Додирните испод за приступ другим апликацијама.</string>
     <string name="access">Приступи већем броју апликација</string>
-    <string name="access_hint">Приступ коришћењу омогућава DownBooster-у да види која је апликација отворена, па ваш избор важи док је користите. Не користи се ни за шта друго.\n\nЗа посебно управљање сваком апликацијом, чак и у позадини, једном повежите телефон са рачунаром уз USB отклањање грешака и покрените:\n\n%1$s</string>
     <string name="usage_access">Приступ коришћењу</string>
     <string name="copy_command">Копирај команду</string>
     <string name="command_copied">Команда је копирана</string>
@@ -262,19 +184,13 @@
     <string name="add_app">Додај апликацију</string>
     <string name="app_playing">Сада свира</string>
     <string name="panel_title">Панел звука и тастери за јачину</string>
-    <string name="panel_hint">Панел се отвара плутајућим дугметом, а ако то укључите, и тастерима за јачину.</string>
     <string name="preview">Прикажи панел</string>
     <string name="volume_keys">Тастери за јачину</string>
     <string name="key_panel">Отвори овај панел тастерима за јачину</string>
-    <string name="key_panel_hint">Током позива, на закључаном екрану и у камери тастери раде као и иначе у Android-у.</string>
     <string name="key_shortcuts">Пречице на тастерима за јачину</string>
-    <string name="key_shortcuts_hint">Држите појачавање за следећу песму, смањивање за претходну или притисните оба за пуштање или паузу.</string>
     <string name="sliders">Клизачи</string>
-    <string name="sliders_hint">Додајте, уклоните и распоредите оно што панел приказује. Можете и да држите икону или дугме у самом панелу и да га превучете.</string>
     <string name="dual">Двоструки клизач</string>
-    <string name="dual_hint" formatted="false">Приказује јачину апликације поред јачине медија када је испод 100% и када апликација нема свој клизач.</string>
     <string name="dnd_access">Дозволи приступ режиму Не узнемиравај</string>
-    <string name="dnd_hint">Потребно само да се звоно или обавештења превуку до нечујног.</string>
     <string name="looks">Стил панела</string>
     <string name="look_color">Боја</string>
     <string name="look_light">Светло</string>
@@ -284,19 +200,12 @@
     <string name="move_up">Помери нагоре: %1$s</string>
     <string name="move_down">Помери надоле: %1$s</string>
     <string name="add_slot">Додај: %1$s</string>
-    <string name="no_setting">Овај телефон нема ту страницу подешавања.</string>
     <string name="boost_step">Корак дугмета за појачање</string>
     <string name="volume_step">Корак дугмета за јачину</string>
-    <string name="step_hint">Колико мења један притисак на + или −. Корак јачине важи и за тастере за јачину када отварају панел.</string>
     <string name="manner">Утишај медије у нечујном режиму</string>
-    <string name="manner_hint">Утишава медије на звучнику док је телефон у нечујном режиму или на вибрацији. Ради док је укључен појачивач или панел са тастерима за јачину.</string>
     <string name="type_gain">Појачање у dB</string>
     <string name="eq_bands">Број опсега</string>
     <string name="eq_bands_phone">Од телефона (%1$d)</string>
-    <string name="eq_bands_hint">Више опсега даје финију контролу. Напредни начин их пушта све; други их прилагођавају опсезима телефона. Најнижи опсези се на неким телефонима делимично преклапају.</string>
-    <string name="why_dnd">Опционо. Само да се звоно или обавештења превуку до нечујног.</string>
-    <string name="why_usage">Опционо. Само да се види која је апликација отворена када бирате апликације за појачање.</string>
-    <string name="why_dump">Опционо, а може да га додели само рачунар. Проналази звук сваке апликације да би се појачавале посебно.</string>
     <string-array name="panel_colors">
         <item>Боја теме</item>
         <item>Црвена</item>
@@ -329,9 +238,6 @@
         <item>Десно</item>
     </string-array>
     <string name="vibe_title">Обрасци вибрације</string>
-    <string name="vibe_hint">Цртајте по временској линији: слева надесно су 2 секунде, више је јаче. Или га сложите дугмадима, по десетинку секунде.</string>
-    <string name="vibe_no_strength">Цртајте по временској линији: слева надесно су 2 секунде. Овај телефон вибрира само једном јачином, па су слабо, средње и јако исти.</string>
-    <string name="vibe_missing">Овај телефон нема мотор за вибрацију, па обрасци могу да се цртају, али не и да се осете.</string>
     <string name="vibe_timeline">Временска линија вибрације</string>
     <string name="vibe_none">Пауза</string>
     <string name="vibe_low">Слабо</string>
@@ -340,15 +246,12 @@
     <string name="vibe_try">Пробај</string>
     <string name="vibe_clear">Обриши све</string>
     <string name="vibe_edit">Измени</string>
-    <string name="vibe_full">Образац је пун. Може да траје 2 секунде.</string>
     <string name="vibe_empty">Прво нешто нацртајте.</string>
     <string name="vibe_nothing">Још немате сачуваних образаца.</string>
     <string name="when_on">Када се појачивач укључи</string>
     <string name="when_off">Када се појачивач искључи</string>
     <string name="when_limit">Када појачање достигне границу</string>
-    <string name="vibe_scope">Ово је само за DownBooster. Не мења мелодију звона ни друге апликације.</string>
     <string name="voice_title">Мењач гласа</string>
-    <string name="voice_hint">Снимите глас, изаберите ефекат, па га пустите, сачувајте или поделите. Ради на снимцима направљеним овде, а не у позивима ни у другим апликацијама: Android не дозвољава апликацији да мења њихов микрофон.</string>
     <string name="voice_record">Сними</string>
     <string name="voice_stop">Заустави снимање</string>
     <string name="voice_effect">Ефекат</string>
@@ -362,14 +265,11 @@
     <string name="voice_play">Пусти</string>
     <string name="voice_share">Подели</string>
     <string name="voice_saved">Снимак је сачуван</string>
-    <string name="voice_failed">Снимање није успело. Микрофон можда користи друга апликација или позив.</string>
     <string name="voice_no_microphone">За мењач гласа је потребан микрофон.</string>
     <string name="voice_delete_all">Избриши све снимке</string>
     <string name="voice_delete_sure">Ово не може да се опозове.</string>
-    <string name="voice_privacy">Снимци остају у овој апликацији, до 3 минута сваки, док их не избришете или не уклоните апликацију. Микрофон је укључен само док снимате.</string>
     <string name="why_vibrate">Пушта обрасце вибрације које направите.</string>
     <string name="customize">Прилагоди ову страницу</string>
-    <string name="customize_hint">Мала копија показује како ће изгледати. Прекидач за укључивање увек остаје на врху.</string>
     <string name="customize_reset">Врати првобитни распоред</string>
     <string name="section_knob">Контрола појачања</string>
     <string name="section_quick">Брза дугмад за јачину</string>
@@ -378,40 +278,26 @@
     <string name="section_presets">Готова подешавања еквилајзера</string>
     <string name="panel_buttons">Дугмад панела</string>
     <string name="together_title">Више апликација истовремено</string>
-    <string name="together_hint">Обично се једна апликација паузира када друга почне. Овде изабране више не прекидају остале, па обе настављају да свирају.</string>
     <string name="together_all">Изабери све апликације</string>
-    <string name="together_all_sure">Ово бира све апликације (%1$d). Неке ће можда одбити да свирају. Можете да опозовете.</string>
     <string name="together_apply">Примени</string>
     <string name="together_off">Искључи и врати све</string>
-    <string name="together_needs">Обична апликација не сме ово да мења. Потребан је рачунар једном повезан преко USB-а или, ако више волите, бесплатна апликација Shizuku. Примени приказује команду.</string>
-    <string name="together_shizuku">Shizuku ради, па Примени делује директно.</string>
-    <string name="together_warning">Неке апликације одбијају да свирају овако или губе дугмад за медије. Тада уклоните апликацију и примените поново. Искључите ово пре уклањања DownBooster-а, јер подешавање остаје у Android-у.</string>
     <string name="together_active">свира заједно</string>
     <string name="together_waiting">још није примењено</string>
     <string name="together_undo_waiting">биће враћено</string>
     <string name="together_done">Готово</string>
-    <string name="together_failed">Није успело за сваку апликацију. Проверите листу и пробајте поново.</string>
-    <string name="together_computer">Повежите телефон са рачунаром уз USB отклањање грешака и тамо покрените ово. Затим се вратите и додирните Готово, да би касније могло да се опозове.</string>
     <string name="together_did_it">Готово</string>
     <string name="use_shizuku">Користи Shizuku</string>
-    <string name="why_shizuku">Опционо. Само ако користите апликацију Shizuku: омогућава DownBooster-у да од ње тражи измене које изаберете.</string>
-    <string name="effect_blocked">%1$s можда не ради: Android још држи ефекте од пре заустављања апликације. Поново покрените телефон или појачавајте појединачне апликације.</string>
-    <string name="panel_buttons_hint">Додајте их, уклоните или померите. Без дугмета Затвори, додирните било где ван панела да га затворите.</string>
     <string name="loud_ask">Питај пре преласка +12 dB</string>
     <string name="group_boost">Појачање</string>
     <string name="group_boost_about">Максимум, бас, начин</string>
     <string name="group_volume">Јачина звука</string>
     <string name="group_volume_about">Нечујни режим, величина корака</string>
     <string name="group_tools">Апликације и алати</string>
-    <string name="group_tools_about">Више апликација одједном, јачина по апликацији, мењач гласа</string>
     <string name="group_panel">Плутајуће контроле</string>
-    <string name="group_panel_about">Плутајуће дугме, панел звука, тастери за јачину</string>
     <string name="group_look">Изглед и осећај</string>
     <string name="group_look_about">Језик, тема, распоред, вибрација</string>
     <string name="group_help">Помоћ и информације</string>
-    <string name="group_help_about">Пријава проблема, савети, питања, лиценца</string>
     <string name="group_eq_more">Још опција еквилајзера</string>
-    <string name="group_eq_more_about">Број опсега, сачувана подешавања, увоз, копирање</string>
     <string name="group_sliders_about">Изабери и распореди</string>
     <string name="group_looks_about">Боја, светло, текстура, величина, страна</string>
     <string name="group_keys_about">Отварање панела, промена песама</string>
@@ -421,16 +307,12 @@
     <string name="access_ways">Начини за приступ другим апликацијама</string>
     <string name="customize_boost">Распореди картице и страницу Појачање</string>
     <string name="key_app">Тастери за јачину управљају отвореном апликацијом</string>
-    <string name="key_app_hint" formatted="false">Док је апликација којом управљате отворена и свира, тастери мењају њену јачину, а не јачину медија. На 100% појачавају медије. Потребно је да су појачивач и „Изабери апликације за појачање“ укључени, а најбоље ради са приступом коришћењу.</string>
     <string name="tabs">Картице</string>
     <string name="tabs_about">Редослед за Појачање, Еквилајзер и Тест</string>
-    <string name="tabs_hint">Прва се отвара при покретању апликације. Појачање и Подешавања увек остају.</string>
     <string name="parts">Страница Појачање</string>
-    <string name="parts_about">Точкић или трака, трака плејера, спектар и редослед</string>
     <string name="group_timer">Тајмер за спавање и памћење</string>
     <string name="group_timer_about">Тајмер: %1$s · Памћење: %2$s</string>
     <string name="yes_on">Укључено</string>
-    <string name="no_sub_bass">Дубоки бас је искључен: овај телефон нема потребан ефекат.</string>
     <string name="volume">Јачина звука</string>
     <string name="theme_amoled">AMOLED црна</string>
     <string name="theme_phone">Боје позадине телефона</string>
@@ -455,7 +337,6 @@
     <string name="back_phone_light">Боје позадине телефона, светле</string>
     <string name="accent">Главна боја</string>
     <string name="accent_shade">Нијанса</string>
-    <string name="accent_hint">Ако се боја тешко чита на позадини, користи се најближа читљива нијанса.</string>
     <string-array name="eq_dial_styles">
         <item>Точкићи</item>
         <item>Траке</item>
@@ -466,7 +347,6 @@
     <string name="eq_part_fine">Фино подеси један опсег</string>
     <string name="eq_size">Висина клизача опсега</string>
     <string name="customize_eq">Распореди страницу Еквилајзер</string>
-    <string name="customize_eq_hint">Мала копија показује како ће изгледати. Готова подешавања и прекидач увек остају на врху.</string>
     <string name="customize_eq_parts">Делови странице</string>
     <string name="customize_eq_parts_about">Померите их, сакријте или вратите</string>
     <string name="part_card">Картице садржаја</string>
@@ -486,8 +366,6 @@
     <string name="part_widget_text">Текст виџета</string>
     <string name="part_widget_level">Ниво појачања у виџету</string>
     <string name="exact_colors">Боје панела и дугмета (hex)</string>
-    <string name="exact_panel_about">Било која боја за панел и плутајуће дугме</string>
-    <string name="exact_page">Промена неке од ових боја чини је делом Моје теме. Боје остављене на Аутоматски прилагођавају се осталима.</string>
     <string name="exact_pieces">Боје точкића и трака (hex)</string>
     <string name="exact_windows">Боје дугмета и виџета (hex)</string>
     <string name="exact_reset">Све боје поново аутоматски</string>
@@ -496,11 +374,7 @@
     <string name="color_hue">Тон</string>
     <string name="color_strength">Засићеност</string>
     <string name="color_light">Осветљеност</string>
-    <string name="color_format">Унесите шест знакова од 0 до 9 и од A до F, на пример FF3B3B.</string>
-    <string name="color_unseen">Ово не може да се користи: нешто би постало невидљиво.</string>
-    <string name="color_hard">Нешто би се са овом бојом могло тешко читати.</string>
     <string name="color_fine">Лако се чита.</string>
-    <string name="floating_removed">Плутајуће дугме је искључено. Можете поново да га укључите у Подешавањима.</string>
     <string-array name="boost_shapes">
         <item>Округли точкић</item>
         <item>Велика трака</item>
@@ -514,13 +388,10 @@
     <string name="exact_windows_about">Панел звука, плутајуће дугме и виџет</string>
     <string name="floating_hide">Сакриј за сада</string>
     <string name="floating_off">Искључи</string>
-    <string name="floating_hidden">Плутајуће дугме је сакривено. Враћа се када отворите DownBooster.</string>
-    <string name="other_eq">И други еквилајзер је укључен за %1$s. Додаје се на оно што овде изаберете, па подешавања могу да звуче лоше или као да немају ефекта. Искључите га у подешавањима апликације %1$s, обично под Еквилајзер, па поново пустите.</string>
     <string name="open_app">Отвори %1$s</string>
     <string name="keep_both">Задржи оба</string>
     <string name="manage_vibes">Моји сачувани обрасци</string>
     <string name="phone_language">Користи језик телефона</string>
     <string name="reset_app">Ресетуј апликацију</string>
-    <string name="reset_message">Ово брише сва подешавања, сачуване криве, обрасце вибрације и снимке гласа, па покреће апликацију као да је тек инсталирана. Не може да се опозове. Прво извезите или поделите оно што желите да задржите. Android дозволе остају исте.</string>
     <string name="reset_now">Избриши и покрени поново</string>
 </resources>

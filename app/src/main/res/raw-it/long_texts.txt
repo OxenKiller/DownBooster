@@ -1,0 +1,127 @@
+Se salvi con un nome esistente, lo sostituisci.
+Trascina sulle barre per disegnare una curva, oppure incolla una curva GraphicEQ, come le correzioni per cuffie del progetto AutoEq.
+Altoparlante, cuffie con filo e Bluetooth ricordano ognuno le proprie impostazioni audio.
+Il virtualizzatore si sente meglio in cuffia. Gli altoparlanti dei telefoni sono troppo piccoli per i sub-bassi.
+%1$s non funziona: questo telefono lo ha rifiutato.
+%1$s non funziona: un'altra app audio ha preso il controllo. Chiudila, poi disattiva e riattiva DownBooster.
+Se l'amplificazione o l'equalizzatore non cambia nulla, scegli Avanzato. Android può zittire l'altro metodo mentre un'app musicale usa il proprio equalizzatore. Cambiando metodo l'amplificazione torna a 0 dB.
+A volte Android ignora l'amplificazione senza dirlo a questa app. Se il suono non è più forte, DownBooster può usare un altro metodo.
+Misura quanto è forte davvero l'altoparlante, con e senza amplificazione. Mette in pausa la musica e riproduce un ronzio costante per circa 15 secondi al volume attuale. Tieni fermo il telefono in una stanza silenziosa e non coprire altoparlante e microfono.
+Confronto in corso. Il ronzio passerà da originale ad amplificato per circa 15 secondi.
+Più forte, ma meno di quanto impostato. L'altoparlante potrebbe essere al limite o la stanza è rumorosa. Prova con un volume più basso.
+L'amplificazione non arriva all'altoparlante. In Impostazioni scegli il metodo Avanzato, poi controlla di nuovo.
+Nessuna differenza chiara. L'altoparlante potrebbe essere al limite. Abbassa il volume e controlla di nuovo.
+Il microfono non sente nulla. Controlla che l'accesso al microfono sia attivo nelle impostazioni rapide del telefono.
+Il microfono o l'altoparlante non è disponibile. Forse lo sta usando un'altra app o una chiamata.
+Prima porta l'amplificazione almeno a +3 dB.
+Funziona solo con l'altoparlante del telefono.
+Prima alza un po' il volume.
+La stanza è più rumorosa del telefono, quindi non si può misurare. Alza il volume o trova un posto più silenzioso, poi controlla di nuovo.
+Viene misurato solo il volume. Nessun suono viene registrato o salvato e questa app non ha accesso a Internet. I livelli sono relativi, non è un fonometro calibrato.
+L'amplificazione è tornata a 0 dB. Ora portala a %1$s e ascolta di nuovo.
+Nessun metodo ha funzionato. Una segnalazione con il modello del telefono ci aiuta a risolvere.
+Aprendo GitHub il rapporto viene copiato, ma non viene inviato nulla. Se vuoi segnalarlo, incollalo lì. Le segnalazioni su GitHub sono pubbliche e richiedono un account GitHub. Prima leggilo:
+Non viene inviato nulla. Puoi copiare questo rapporto e condividerlo come vuoi:
+Un piccolo pulsante sopra le altre app mentre l'amplificazione è attiva. Toccalo per i cursori, trascinalo per spostarlo, oppure tienilo premuto e scorri in su o in giù per cambiare l'amplificazione. Rilascialo sulla × per nasconderlo finché non riapri DownBooster, o sul simbolo di accensione per disattivarlo.
+Consenti a DownBooster di mostrarsi sopra le altre app, poi torna qui.
+Un'amplificazione così alta può distorcere il suono e danneggiare gli altoparlanti e l'udito. Alzala lentamente.
+Questo preset è stato creato per un altro equalizzatore.
+Rende più forti le note basse, come batteria e basso. Se il suono gracchia, abbassalo.
+Alza solo le note più profonde. Gli altoparlanti dei telefoni non riescono a riprodurle, quindi usa buone cuffie o una cassa grande.
+Rende il suono più ampio, come se la musica fosse intorno a te. Funziona con cuffie e altoparlanti, e si sente meglio in cuffia.
+Alza il parlato debole e frena i suoni forti improvvisi. Ideale per film, podcast e la sera tardi.
+Il virtualizzatore è disattivato: questo telefono non ha l'effetto.
+I bassi sono disattivati: questo telefono non ha l'effetto.
+Disattivato: ogni avvio parte da 0 dB. Attivo: parte dall'ultima amplificazione, ma mai sopra +12 dB.
+Barre nella pagina Amplifica che seguono la musica, misurate prima dell'amplificazione.
+Android chiede l'autorizzazione al microfono prima che un'app possa analizzare il suono in riproduzione. Le barre leggono la musica stessa, non il microfono. Nulla viene registrato o salvato e questa app non ha accesso a Internet.
+Le barre dello spettro hanno bisogno dell'autorizzazione al microfono.
+Questo telefono non consente le barre dello spettro.
+Il codice sorgente non è ancora pubblicato online.
+Applica amplificazione ed equalizzatore e cambia il volume dei contenuti multimediali.
+Mantiene attiva l'amplificazione mentre usi altre app.
+Facoltativa. Mostra i comandi di amplificazione in una notifica.
+Facoltativa. Solo per il test audio, le barre dello spettro e il modificatore di voce. Solo il modificatore di voce salva audio, e solo quando tocchi Registra.
+DownBooster non ha l'autorizzazione a Internet, quindi non può inviare nulla da nessuna parte.
+Questo telefono non consente alle app di mostrare pulsanti mobili.
+Samsung: se l'amplificazione suona male o non fa nulla, apri Impostazioni > Suoni e vibrazione > Qualità audio ed effetti. Disattiva Dolby Atmos e, se c'è un upscaler UHQ, impostalo solo sull'upscaling dei bit. Anche l'app Sound Assistant può interferire.
+Xiaomi, Redmi e POCO: se l'amplificazione o l'equalizzatore non fa nulla, cerca Dolby Atmos o effetti sonori in Impostazioni e disattivali. Se l'amplificazione si ferma da sola, consenti l'avvio automatico e imposta il risparmio batteria di questa app su nessuna restrizione.
+OnePlus, OPPO e realme: se l'amplificazione o l'equalizzatore non fa nulla, cerca Dolby Atmos o OReality in Impostazioni e disattivalo. Se l'amplificazione si ferma da sola, consenti l'attività in background nelle impostazioni della batteria di questa app.
+Huawei e Honor: se l'amplificazione o l'equalizzatore non fa nulla, cerca gli effetti sonori, come Histen, in Impostazioni e disattivali. Se l'amplificazione si ferma da sola, imposta la gestione manuale di questa app in Avvio app e consentile di funzionare in background.
+Sony: se l'amplificazione o l'equalizzatore non fa nulla, disattiva Dolby Atmos, DSEE ed effetti simili nelle impostazioni audio.
+Se l'amplificazione o l'equalizzatore non fa nulla, cerca Dolby Atmos, effetti sonori o miglioramento audio in Impostazioni e disattivali.
+Nessun cambiamento? Scegli Avanzato come metodo e chiudi altre app di equalizzazione o amplificazione. Poi usa la pagina Test per vedere se l'amplificazione arriva all'altoparlante.
+Si ferma da sola? Molti telefoni chiudono le app per risparmiare batteria. Apri qui sotto le impostazioni di questa app e consenti l'uso della batteria senza restrizioni.
+Funziona con l'altoparlante ma non con il Bluetooth o un adattatore USB? Alcuni telefoni non possono applicare effetti all'audio ad alta risoluzione. Scegli un codec Bluetooth più semplice, come SBC, o disattiva l'uscita ad alta risoluzione.
+Android protegge questo volume. Puoi consentire l'accesso a Non disturbare in Impostazioni, Pannello e tasti volume.
+Android permette solo a un servizio di accessibilità di usare i tasti volume. DownBooster lo usa per quei tasti e nient'altro: non può leggere lo schermo e l'app non ha accesso a Internet.\n\nNella pagina successiva scegli Tasti volume di DownBooster e attivalo. Se Android dice che è un'impostazione con restrizioni, apri Informazioni app di DownBooster, tocca il menu in alto, scegli Consenti impostazioni con restrizioni e riprova.
+Disattivato: tutto ciò che senti è amplificato. Attivo: ogni app può essere amplificata o no, con un volume proprio. Funziona mentre l'amplificazione è attiva.
+Ogni app che riproduce audio si può controllare separatamente, tranne alcuni giochi e suoni di sistema.
+I lettori musicali che si annunciano sono controllati separatamente. Per le altre app, la tua scelta vale per tutto l'audio mentre l'app è aperta.
+Ora si possono controllare solo i lettori musicali che si annunciano ad Android. Tocca qui sotto per raggiungere altre app.
+L'accesso ai dati di utilizzo permette a DownBooster di vedere quale app è aperta, così la tua scelta vale mentre la usi. Non serve ad altro.\n\nPer controllare ogni app separatamente, anche in background, collega una volta il telefono a un computer con il debug USB ed esegui:\n\n%1$s
+Il pannello si apre dal pulsante mobile e, se attivi l'opzione, dai tasti volume.
+Chiamate, schermata di blocco e fotocamera mantengono i tasti volume di Android.
+Tieni premuto volume su per il brano successivo, volume giù per il precedente, o premili entrambi per riprodurre o mettere in pausa.
+Aggiungi, rimuovi e riordina ciò che mostra il pannello. Puoi anche tenere premuta un'icona o un pulsante nel pannello e trascinarlo.
+Mostra il volume proprio di un'app accanto a quello multimediale quando è sotto il 100% e l'app non ha un cursore suo.
+Serve solo per portare il volume di suoneria o notifiche fino a silenzioso.
+Questo telefono non ha quella pagina delle impostazioni.
+Quanto cambia con un tocco su + o −. Il passo del volume vale anche per i tasti volume quando aprono il pannello.
+Silenzia i contenuti multimediali dall'altoparlante mentre il telefono è in silenzioso o vibrazione. Funziona mentre l'amplificazione o il pannello dei tasti volume è attivo.
+Più bande danno un controllo più fine. Il metodo Avanzato le riproduce tutte; gli altri le adattano alle bande del telefono. Su alcuni telefoni le bande più basse si sovrappongono in parte.
+Facoltativa. Solo per portare il volume di suoneria o notifiche fino a silenzioso.
+Facoltativa. Solo per vedere quale app è aperta quando scegli le app da amplificare.
+Facoltativa, e solo un computer può concederla. Trova l'audio di ogni app, per amplificarle separatamente.
+Disegna sulla linea del tempo: da sinistra a destra sono 2 secondi, più in alto è più forte. Oppure costruiscilo con i pulsanti, un decimo di secondo alla volta.
+Disegna sulla linea del tempo: da sinistra a destra sono 2 secondi. Questo telefono vibra con una sola forza, quindi debole, media e forte si sentono uguali.
+Questo telefono non ha un motore di vibrazione: gli schemi si possono disegnare ma non sentire.
+Lo schema è pieno. Può durare 2 secondi.
+Valgono solo per DownBooster. Non cambiano la suoneria né le altre app.
+Registra la tua voce, scegli un effetto, poi ascoltala, salvala o condividila. Funziona con le registrazioni fatte qui, non nelle chiamate o in altre app: Android non permette a un'app di modificare il loro microfono.
+Registrazione non riuscita. Forse un'altra app o una chiamata sta usando il microfono.
+Le registrazioni restano in questa app, fino a 3 minuti ciascuna, finché non le elimini o rimuovi l'app. Il microfono è attivo solo mentre registri.
+La piccola copia mostra come sarà. L'interruttore resta sempre in alto.
+Di solito un'app si mette in pausa quando ne parte un'altra. Le app scelte qui non interrompono più le altre, così continuano entrambe.
+Verranno scelte tutte le %1$d app. Alcune potrebbero rifiutarsi di riprodurre. Puoi annullare.
+Un'app normale non può cambiare questa impostazione. Serve un computer collegato una volta via USB, o l'app gratuita Shizuku se preferisci. Applica mostra il comando.
+Shizuku è attivo, quindi Applica funziona direttamente.
+Alcune app si rifiutano di riprodurre così o perdono i pulsanti multimediali. In quel caso rimuovi l'app e applica di nuovo. Disattiva questa opzione prima di rimuovere DownBooster, perché l'impostazione resta in Android.
+Non ha funzionato per tutte le app. Controlla l'elenco e riprova.
+Collega il telefono a un computer con il debug USB ed esegui questo comando lì. Poi torna e tocca Fatto, così si potrà annullare in seguito.
+Facoltativa. Solo se usi l'app Shizuku: permette a DownBooster di chiederle le modifiche che scegli.
+%1$s potrebbe non funzionare: Android conserva ancora effetti di prima che questa app venisse chiusa. Riavvia il telefono o amplifica singole app.
+Aggiungili, rimuovili o spostali. Senza Chiudi, tocca fuori dal pannello per chiuderlo.
+Più app insieme, volume per app, modificatore di voce
+Pulsante mobile, pannello audio, tasti volume
+Segnala un problema, consigli, domande, licenza
+Numero di bande, preset salvati, importa, copia
+Mentre un'app che controlli è aperta e in riproduzione, i tasti cambiano il suo volume e lasciano stare quello multimediale. Al 100% alzano il volume multimediale. Servono l'amplificazione e "Scegli le app da amplificare" attivi, e funziona meglio con l'accesso ai dati di utilizzo.
+La prima si apre all'avvio dell'app. Amplifica e Impostazioni restano sempre.
+Manopola o barra, barra di riproduzione, spettro e ordine
+I sub-bassi sono disattivati: questo telefono non ha l'effetto necessario.
+Se un colore sarebbe difficile da leggere sullo sfondo, si usa la tonalità leggibile più vicina.
+La piccola copia mostra come sarà. I preset e l'interruttore restano sempre in alto.
+Qualsiasi colore per il pannello e il pulsante mobile
+Se ne cambi uno, entra a far parte di Il mio tema. I colori lasciati su Automatico si adattano agli altri.
+Scrivi sei caratteri da 0 a 9 e da A a F, come FF3B3B.
+Non si può usare: qualcosa diventerebbe invisibile.
+Con questo colore qualcosa potrebbe essere difficile da leggere.
+Pulsante mobile disattivato. Puoi riattivarlo in Impostazioni.
+Pulsante mobile nascosto. Torna quando apri DownBooster.
+Anche un altro equalizzatore è attivo per %1$s. Si somma a ciò che scegli qui, quindi le tue impostazioni possono suonare male o sembrare senza effetto. Disattivalo nelle impostazioni di %1$s, di solito in Equalizzatore, poi riavvia la riproduzione.
+Verranno eliminati tutte le impostazioni, i preset salvati, gli schemi di vibrazione e le registrazioni vocali, poi l'app si avvierà come appena installata. L'operazione non può essere annullata. Prima esporta o condividi ciò che vuoi conservare. Le autorizzazioni di Android non cambiano.
+Perché non è più forte?
+Alcuni telefoni ignorano l'effetto offerto da Android. In Impostazioni scegli il metodo Avanzato, poi misura la differenza nella pagina Test.
+Perché c'è poca differenza sopra +12 dB?
+La maggior parte della musica è già vicina al massimo e non resta spazio. Più amplificazione aiuta soprattutto video e registrazioni a basso volume.
+È sicuro?
+Il suono forte può danneggiare l'udito e una forte amplificazione può danneggiare gli altoparlanti piccoli. Alza lentamente e abbassa se gracchia.
+Cosa fanno i pulsanti rapidi?
+Fino al 100% impostano il volume senza amplificazione. Sopra il 100% usano il volume massimo più l'amplificazione, fino al tuo limite.
+Perché l'equalizzatore si è fermato?
+Forse un'altra app audio ha preso il controllo, o la tua app musicale usa il proprio equalizzatore. Chiudi l'altra app o scegli Avanzato.
+Amplifica le telefonate?
+No. Android non permette alle app di modificare l'audio delle chiamate.
+Perché l'amplificazione parte da 0 dB?
+Così un livello alto non ti sorprende mai. Puoi attivare Ricorda la mia amplificazione in Impostazioni.

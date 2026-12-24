@@ -1,0 +1,127 @@
+Zapis pod istniejącą nazwą zastąpi poprzedni.
+Przeciągnij po słupkach, aby narysować krzywą, lub wklej krzywą GraphicEQ, na przykład korekcję słuchawek z projektu AutoEq.
+Głośnik, słuchawki przewodowe i Bluetooth mają osobne, zapamiętane ustawienia dźwięku.
+Wirtualizator najlepiej słychać w słuchawkach. Głośniki telefonów są za małe na najniższe basy.
+Nie działa: %1$s. Telefon odrzucił ten efekt.
+Nie działa: %1$s. Kontrolę przejęła inna aplikacja audio. Zamknij ją, a potem wyłącz i włącz DownBooster.
+Jeśli wzmocnienie lub korektor nic nie zmienia, wybierz metodę zaawansowaną. Android może wyciszać tę drugą, gdy aplikacja muzyczna używa własnego korektora. Zmiana metody przywraca wzmocnienie do 0 dB.
+Czasem Android ignoruje wzmocnienie i nie informuje o tym aplikacji. Jeśli dźwięk nie jest głośniejszy, DownBooster może użyć innej metody.
+Mierzy, jak głośno naprawdę gra głośnik, ze wzmocnieniem i bez. Wstrzyma muzykę i przez około 15 sekund będzie odtwarzać jednostajny dźwięk z obecną głośnością multimediów. Trzymaj telefon nieruchomo w cichym pomieszczeniu i nie zasłaniaj głośnika ani mikrofonu.
+Porównywanie. Dźwięk będzie przez około 15 sekund przełączać się między oryginalnym a wzmocnionym.
+Głośniej, ale mniej niż ustawiono. Głośnik może być na granicy możliwości albo w pokoju jest głośno. Spróbuj z mniejszą głośnością multimediów.
+Wzmocnienie nie dociera do głośnika. W ustawieniach zmień metodę wzmocnienia na zaawansowaną i sprawdź ponownie.
+Brak wyraźnej różnicy. Głośnik może być na granicy możliwości. Zmniejsz głośność multimediów i sprawdź ponownie.
+Mikrofon nic nie słyszy. Sprawdź, czy dostęp do mikrofonu jest włączony w szybkich ustawieniach telefonu.
+Mikrofon lub głośnik jest niedostępny. Może używać go inna aplikacja lub połączenie.
+Najpierw zwiększ wzmocnienie do co najmniej +3 dB.
+To działa tylko z głośnikiem telefonu.
+Najpierw trochę zwiększ głośność multimediów.
+W pokoju jest głośniej niż z telefonu, więc nie da się tego zmierzyć. Zwiększ głośność lub znajdź cichsze miejsce i sprawdź ponownie.
+Mierzona jest tylko głośność. Żaden dźwięk nie jest nagrywany ani zapisywany, a aplikacja nie ma dostępu do internetu. Poziomy są względne, to nie jest skalibrowany miernik.
+Wzmocnienie wróciło do 0 dB. Zwiększ je do %1$s i posłuchaj ponownie.
+Żadna metoda nie zadziałała. Raport z modelem telefonu pomoże nam to naprawić.
+Otwarcie GitHuba kopiuje ten raport, ale niczego nie wysyła. Jeśli chcesz go zgłosić, wklej go tam. Zgłoszenia na GitHubie są publiczne i wymagają konta. Najpierw przeczytaj:
+Nic nie jest wysyłane. Możesz skopiować ten raport i udostępnić go samodzielnie:
+Mały przycisk nad innymi aplikacjami, gdy wzmocnienie jest włączone. Dotknij, aby zobaczyć suwaki, przeciągnij, aby przenieść, albo przytrzymaj i przesuń w górę lub w dół, aby zmienić wzmocnienie. Upuść na ×, aby ukryć do następnego otwarcia DownBooster, lub na symbolu zasilania, aby wyłączyć.
+Zezwól DownBooster na wyświetlanie nad innymi aplikacjami, a potem wróć.
+Tak duże wzmocnienie może zniekształcić dźwięk oraz uszkodzić głośniki i słuch. Zwiększaj powoli.
+Ten preset powstał dla innego korektora.
+Wzmacnia niskie dźwięki, takie jak perkusja i gitara basowa. Jeśli dźwięk trzeszczy, zmniejsz.
+Podnosi tylko najniższe dźwięki. Głośniki telefonów ich nie odtworzą, więc użyj dobrych słuchawek lub dużego głośnika.
+Poszerza dźwięk, jakby muzyka była wokół ciebie. Działa w słuchawkach i na głośnikach, a najlepiej słychać go w słuchawkach.
+Pogłaśnia cichą mowę i powstrzymuje nagłe głośne dźwięki. Dobre do filmów, podcastów i późnych wieczorów.
+Wirtualizator jest wyłączony: ten telefon nie ma tego efektu.
+Basy są wyłączone: ten telefon nie ma tego efektu.
+Wył.: każdy start od 0 dB. Wł.: start od ostatniego wzmocnienia, ale nigdy powyżej +12 dB.
+Słupki na stronie Wzmocnienie, które podążają za muzyką, mierzone przed wzmocnieniem.
+Android wymaga uprawnienia do mikrofonu, zanim aplikacja będzie mogła analizować odtwarzany dźwięk. Słupki odczytują samą muzykę, nie mikrofon. Nic nie jest nagrywane ani zapisywane, a aplikacja nie ma dostępu do internetu.
+Słupki widma wymagają uprawnienia do mikrofonu.
+Ten telefon nie pozwala na słupki widma.
+Kod źródłowy nie jest jeszcze opublikowany w internecie.
+Stosuje wzmocnienie i korektor oraz zmienia głośność multimediów.
+Utrzymuje wzmocnienie, gdy używasz innych aplikacji.
+Opcjonalne. Pokazuje sterowanie wzmocnieniem w powiadomieniu.
+Opcjonalne. Tylko do testu dźwięku, słupków widma i zmieniacza głosu. Dźwięk zapisuje tylko zmieniacz głosu i tylko wtedy, gdy naciśniesz Nagraj.
+DownBooster nie ma uprawnienia do internetu, więc nie może niczego nigdzie wysłać.
+Ten telefon nie pozwala aplikacjom na pływające przyciski.
+Samsung: jeśli wzmocnienie brzmi źle lub nic nie robi, otwórz Ustawienia > Dźwięk i wibracja > Jakość dźwięku i efekty. Wyłącz Dolby Atmos, a jeśli jest skalowanie UHQ, ustaw tylko skalowanie bitów. Aplikacja Sound Assistant też może przeszkadzać.
+Xiaomi, Redmi i POCO: jeśli wzmocnienie lub korektor nic nie robi, wyszukaj w ustawieniach Dolby Atmos lub efekty dźwiękowe i je wyłącz. Jeśli wzmocnienie samo się zatrzymuje, zezwól na autostart i ustaw oszczędzanie baterii tej aplikacji na brak ograniczeń.
+OnePlus, OPPO i realme: jeśli wzmocnienie lub korektor nic nie robi, wyszukaj w ustawieniach Dolby Atmos lub OReality i wyłącz. Jeśli wzmocnienie samo się zatrzymuje, zezwól na działanie w tle w ustawieniach baterii tej aplikacji.
+Huawei i Honor: jeśli wzmocnienie lub korektor nic nie robi, wyszukaj w ustawieniach efekty dźwiękowe, na przykład Histen, i je wyłącz. Jeśli wzmocnienie samo się zatrzymuje, ustaw ręczne zarządzanie tą aplikacją w sekcji uruchamiania aplikacji i zezwól na działanie w tle.
+Sony: jeśli wzmocnienie lub korektor nic nie robi, wyłącz Dolby Atmos, DSEE i podobne efekty w ustawieniach dźwięku.
+Jeśli wzmocnienie lub korektor nic nie robi, wyszukaj w ustawieniach Dolby Atmos, efekty dźwiękowe lub ulepszanie dźwięku i je wyłącz.
+Zupełnie bez zmian? Wybierz zaawansowaną metodę wzmocnienia i zamknij inne korektory i wzmacniacze. Potem sprawdź na stronie Test, czy wzmocnienie dociera do głośnika.
+Samo się zatrzymuje? Wiele telefonów zamyka aplikacje, by oszczędzać baterię. Otwórz poniżej ustawienia tej aplikacji i zezwól na nieograniczone użycie baterii.
+Działa na głośniku, ale nie przez Bluetooth lub adapter USB? Niektóre telefony nie potrafią stosować efektów do dźwięku wysokiej rozdzielczości. Wybierz prostszy kodek Bluetooth, na przykład SBC, lub wyłącz wyjście wysokiej rozdzielczości.
+Android chroni tę głośność. Dostęp do trybu Nie przeszkadzać możesz włączyć w Ustawieniach, sekcja Panel i przyciski głośności.
+Android pozwala używać przycisków głośności tylko usłudze ułatwień dostępu. DownBooster używa jej wyłącznie do tych przycisków: nie może odczytywać ekranu, a aplikacja nie ma dostępu do internetu.\n\nNa następnej stronie wybierz Przyciski głośności DownBooster i włącz. Jeśli Android powie, że to ustawienie jest ograniczone, otwórz informacje o aplikacji DownBooster, dotknij menu u góry, wybierz Zezwól na ustawienia z ograniczeniami i spróbuj ponownie.
+Wył.: wzmacniane jest wszystko, co słyszysz. Wł.: każdą aplikację można wzmocnić lub nie, z osobną głośnością. Działa, gdy wzmocnienie jest włączone.
+Każdą aplikacją odtwarzającą dźwięk można sterować osobno, oprócz niektórych gier i dźwięków systemu.
+Odtwarzacze muzyki, które się zgłaszają, są sterowane osobno. W przypadku innych aplikacji wybór dotyczy całego dźwięku, gdy aplikacja jest otwarta.
+Teraz można sterować tylko odtwarzaczami, które zgłaszają się Androidowi. Dotknij poniżej, aby objąć inne aplikacje.
+Dostęp do danych o użyciu pozwala DownBooster widzieć, która aplikacja jest otwarta, aby stosować twój wybór, gdy jej używasz. Nie służy do niczego innego.\n\nAby sterować każdą aplikacją osobno, także w tle, podłącz raz telefon do komputera z debugowaniem USB i uruchom:\n\n%1$s
+Panel otwiera się pływającym przyciskiem, a po włączeniu także przyciskami głośności.
+Podczas połączeń, na ekranie blokady i w aparacie działają zwykłe przyciski głośności Androida.
+Przytrzymaj zwiększanie głośności, aby przejść do następnego utworu, zmniejszanie, aby wrócić do poprzedniego, albo naciśnij oba, aby odtworzyć lub wstrzymać.
+Dodawaj, usuwaj i układaj elementy panelu. Możesz też przytrzymać ikonę lub przycisk w samym panelu i przeciągnąć.
+Pokazuje głośność aplikacji obok głośności multimediów, gdy jest poniżej 100% i aplikacja nie ma własnego suwaka.
+Potrzebne tylko do ściszenia dzwonka lub powiadomień do zera.
+Ten telefon nie ma tej strony ustawień.
+O ile zmienia jedno naciśnięcie + lub −. Krok głośności dotyczy też przycisków głośności, gdy otwierają panel.
+Wycisza multimedia na głośniku, gdy telefon jest wyciszony lub w trybie wibracji. Działa, gdy włączone jest wzmocnienie lub panel przycisków głośności.
+Więcej pasm to dokładniejsza regulacja. Metoda zaawansowana odtwarza wszystkie; inne dopasowują je do pasm telefonu. Na niektórych telefonach najniższe pasma częściowo się nakładają.
+Opcjonalne. Tylko do ściszenia dzwonka lub powiadomień do zera.
+Opcjonalne. Tylko aby widzieć, która aplikacja jest otwarta, gdy wybierasz aplikacje do wzmocnienia.
+Opcjonalne i może je nadać tylko komputer. Znajduje dźwięk każdej aplikacji, aby wzmacniać je osobno.
+Rysuj na osi czasu: od lewej do prawej to 2 sekundy, wyżej znaczy mocniej. Albo ułóż wzór przyciskami, po jednej dziesiątej sekundy.
+Rysuj na osi czasu: od lewej do prawej to 2 sekundy. Ten telefon wibruje tylko z jedną siłą, więc słabo, średnio i mocno odczujesz tak samo.
+Ten telefon nie ma silnika wibracji, więc wzory można rysować, ale nie poczuć.
+Wzór jest pełny. Może trwać 2 sekundy.
+Dotyczą tylko DownBooster. Nie zmieniają dzwonka ani innych aplikacji.
+Nagraj głos, wybierz efekt, a potem odtwórz, zapisz lub udostępnij. Działa z nagraniami zrobionymi tutaj, nie w rozmowach ani innych aplikacjach: Android nie pozwala aplikacji zmieniać ich mikrofonu.
+Nagrywanie nie powiodło się. Mikrofonu może używać inna aplikacja lub połączenie.
+Nagrania zostają w tej aplikacji, do 3 minut każde, dopóki ich nie usuniesz lub nie odinstalujesz aplikacji. Mikrofon działa tylko podczas nagrywania.
+Mała kopia pokazuje, jak to będzie wyglądać. Włącznik zawsze zostaje u góry.
+Zwykle jedna aplikacja milknie, gdy zaczyna grać inna. Wybrane tu aplikacje nie przerywają już innym, więc obie grają dalej.
+To wybierze wszystkie aplikacje: %1$d. Niektóre mogą odmówić odtwarzania. Możesz to cofnąć.
+Zwykła aplikacja nie może tego zmienić. Trzeba raz podłączyć komputer przez USB albo, jeśli wolisz, użyć darmowej aplikacji Shizuku. Zastosuj pokaże polecenie.
+Shizuku działa, więc Zastosuj zadziała od razu.
+Niektóre aplikacje odmawiają takiego odtwarzania lub tracą przyciski multimediów. Wtedy usuń aplikację z listy i zastosuj ponownie. Wyłącz to przed odinstalowaniem DownBooster, bo ustawienie zostaje w Androidzie.
+Nie zadziałało dla każdej aplikacji. Sprawdź listę i spróbuj ponownie.
+Podłącz telefon do komputera z debugowaniem USB i uruchom to tam. Potem wróć i dotknij Gotowe, aby można było to później cofnąć.
+Opcjonalne. Tylko jeśli używasz aplikacji Shizuku: pozwala DownBooster prosić ją o wybrane przez ciebie zmiany.
+Może nie działać: %1$s. Android nadal trzyma efekty sprzed zatrzymania tej aplikacji. Uruchom telefon ponownie lub wzmacniaj pojedyncze aplikacje.
+Dodawaj, usuwaj lub przenoś. Bez przycisku Zamknij dotknij gdziekolwiek poza panelem, aby go zamknąć.
+Kilka aplikacji naraz, głośność aplikacji, zmieniacz głosu
+Pływający przycisk, panel dźwięku, przyciski głośności
+Zgłoś problem, wskazówki, pytania, licencja
+Liczba pasm, zapisane presety, import, kopiowanie
+Gdy sterowana przez ciebie aplikacja jest otwarta i gra, przyciski zmieniają jej głośność i nie ruszają głośności multimediów. Przy 100% zwiększają głośność multimediów. Wymaga włączenia wzmocnienia i „Wybieraj aplikacje do wzmocnienia”, a najlepiej działa z dostępem do danych o użyciu.
+Pierwsza otwiera się po uruchomieniu aplikacji. Wzmocnienie i Ustawienia zawsze zostają.
+Pokrętło lub pasek, pasek odtwarzacza, widmo i kolejność
+Subbas jest wyłączony: ten telefon nie ma potrzebnego efektu.
+Jeśli kolor byłby słabo czytelny na tle, używany jest najbliższy czytelny odcień.
+Mała kopia pokazuje, jak to będzie wyglądać. Presety i włącznik zawsze zostają u góry.
+Dowolny kolor panelu i pływającego przycisku
+Zmiana jednego z nich dodaje go do Mojego motywu. Kolory ustawione automatycznie dopasowują się do pozostałych.
+Wpisz sześć znaków od 0 do 9 i od A do F, na przykład FF3B3B.
+Nie można tego użyć: coś stałoby się niewidoczne.
+Z tym kolorem coś może być słabo czytelne.
+Pływający przycisk wyłączony. Możesz go znów włączyć w ustawieniach.
+Pływający przycisk ukryty. Wróci, gdy otworzysz DownBooster.
+Dla aplikacji %1$s działa też inny korektor. Dodaje się do twoich ustawień, więc mogą brzmieć źle lub wydawać się bez efektu. Wyłącz go w ustawieniach aplikacji %1$s, zwykle w sekcji Korektor, i odtwórz ponownie.
+Spowoduje to usunięcie wszystkich ustawień, zapisanych presetów, wzorów wibracji i nagrań głosu, a potem aplikacja uruchomi się jak nowo zainstalowana. Tego nie można cofnąć. Najpierw wyeksportuj lub udostępnij to, co chcesz zachować. Uprawnienia Androida pozostaną bez zmian.
+Dlaczego nie jest głośniej?
+Niektóre telefony ignorują efekt oferowany przez Androida. W ustawieniach zmień metodę wzmocnienia na zaawansowaną i zmierz różnicę na stronie Test.
+Dlaczego powyżej +12 dB różnica jest mała?
+Większość muzyki jest już blisko maksimum i nie ma zapasu. Większe wzmocnienie pomaga głównie cichym filmom i nagraniom.
+Czy to bezpieczne?
+Głośny dźwięk może uszkodzić słuch, a mocne wzmocnienie małe głośniki. Zwiększaj powoli i zmniejsz, jeśli trzeszczy.
+Co robią szybkie przyciski?
+Do 100% ustawiają głośność multimediów bez wzmocnienia. Powyżej 100% ustawiają pełną głośność i dodają wzmocnienie, aż do twojego maksimum.
+Dlaczego korektor przestał działać?
+Kontrolę mogła przejąć inna aplikacja audio albo aplikacja muzyczna używa własnego korektora. Zamknij inną aplikację lub wybierz metodę zaawansowaną.
+Czy wzmacnia rozmowy telefoniczne?
+Nie. Android nie pozwala aplikacjom zmieniać dźwięku połączeń.
+Dlaczego wzmocnienie zaczyna się od 0 dB?
+Żeby głośne ustawienie nigdy cię nie zaskoczyło. W ustawieniach możesz włączyć Pamiętaj wzmocnienie.

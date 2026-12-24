@@ -36,7 +36,7 @@ class AppsActivity : PageActivity() {
         findViewById<ViewGroup>(page).addView(list)
 
         val reach = group(page, "reach", R.string.access, R.drawable.ic_apps) {
-            getString(
+            say(
                 when {
                     AppSessions.seesAll(this) -> R.string.reach_all
                     FrontApp.allowed(this) -> R.string.reach_front
@@ -45,8 +45,8 @@ class AppsActivity : PageActivity() {
             )
         }
         val reachCard = findViewById<View>(reach).parent as View
-        button(reach, { getString(R.string.access_ways) }) { access() }
-        val shizuku = button(reach, { getString(R.string.use_shizuku) }, { Helper.available && !AppSessions.seesAll(this) }) { useShizuku() }
+        button(reach, { say(R.string.access_ways) }) { access() }
+        val shizuku = button(reach, { say(R.string.use_shizuku) }, { Helper.available && !AppSessions.seesAll(this) }) { useShizuku() }
         note(reach, R.string.boost_others_hint)
         updates += {
             switch.put(Booster.boostOthers)
@@ -80,14 +80,14 @@ class AppsActivity : PageActivity() {
         val switch = row.findViewById<Switch>(R.id.app_boost)
         val bar = row.findViewById<LevelBar>(R.id.app_volume)
         bar.form = LevelBar.Form.WIDE
-        bar.name = getString(R.string.volume)
+        bar.name = say(R.string.volume)
         val state = row.findViewById<TextView>(R.id.app_state)
         val remove = row.findViewById<View>(R.id.app_remove)
         switch.isSaveEnabled = false
         switch.text = name
-        switch.contentDescription = getString(R.string.boost_app, name)
-        bar.contentDescription = getString(R.string.volume_of, name)
-        remove.contentDescription = getString(R.string.remove_app, name)
+        switch.contentDescription = say(R.string.boost_app, name)
+        bar.contentDescription = say(R.string.volume_of, name)
+        remove.contentDescription = say(R.string.remove_app, name)
         switch.setOnClickListener { Booster.choose(app, Booster.choiceFor(app).copy(boost = switch.isChecked)) }
         switch.countEveryTap()
         bar.onSlide = {
@@ -98,7 +98,7 @@ class AppsActivity : PageActivity() {
             val choice = Booster.choiceFor(app)
             switch.put(choice.boost)
             bar.value = choice.volume
-            bar.text = getString(R.string.percent, choice.volume)
+            bar.text = say(R.string.percent, choice.volume)
             state.setText(R.string.app_playing)
             state.visibility = if (app in Booster.playing) View.VISIBLE else View.GONE
             remove.visibility = if (app in Booster.apps) View.VISIBLE else View.INVISIBLE
@@ -125,7 +125,7 @@ class AppsActivity : PageActivity() {
         val command = AppSessions.command(this)
         AlertDialog.Builder(this)
             .setTitle(R.string.access)
-            .setMessage(getString(R.string.access_hint, command))
+            .setMessage(say(R.string.access_hint, command))
             .setPositiveButton(R.string.usage_access) { _, _ -> openSetting(Settings.ACTION_USAGE_ACCESS_SETTINGS, forThisApp = true) }
             .setNeutralButton(R.string.copy_command) { _, _ ->
                 clipboard().setPrimaryClip(ClipData.newPlainText("adb", command))

@@ -147,7 +147,7 @@ abstract class PageActivity : Activity() {
 
     protected fun slider(
         parent: Int, label: Int, range: IntRange, step: Int,
-        get: () -> Int, set: (Int) -> Unit, press: () -> Int = { step }, name: String = getString(label), format: (Int) -> String,
+        get: () -> Int, set: (Int) -> Unit, press: () -> Int = { step }, name: String = say(label), format: (Int) -> String,
     ) {
         val row = add(parent, R.layout.slider)
         val bar = row.findViewById<LevelBar>(R.id.bar)
@@ -159,7 +159,7 @@ abstract class PageActivity : Activity() {
             set(range.first + it * step)
         }
         fun nudge(id: Int, by: Int, description: Int) = row.findViewById<View>(id).run {
-            contentDescription = getString(description, name)
+            contentDescription = say(description, name)
             setOnClickListener {
                 val new = (get() + by * press()).coerceIn(range)
                 if (new != get()) Vibes.turned(context, (new - range.first) / (range.last - range.first).toFloat())
@@ -181,11 +181,11 @@ abstract class PageActivity : Activity() {
         val bar = add(parent, R.layout.level) as LevelBar
         bar.form = LevelBar.Form.WIDE
         bar.readOnly = true
-        bar.name = getString(label)
+        bar.name = say(label)
         bar.contentDescription = bar.name
         bar.max = 90
         return { db ->
-            bar.text = if (db == null) "–" else getString(R.string.db, db)
+            bar.text = if (db == null) "–" else say(R.string.db, db)
             bar.value = if (db == null) 0 else (db + 90).toInt().coerceIn(0, 90)
         }
     }
@@ -200,7 +200,7 @@ abstract class PageActivity : Activity() {
     }
 
     /** "Name: value", with the value in color. */
-    protected fun setting(title: Int, value: String) = SpannableString(getString(R.string.setting, getString(title), value)).apply {
+    protected fun setting(title: Int, value: String) = SpannableString(say(R.string.setting, say(title), value)).apply {
         val at = lastIndexOf(value)
         if (at >= 0) setSpan(ForegroundColorSpan(themeColor(R.attr.obAccent)), at, at + value.length, 0)
     }
@@ -263,9 +263,9 @@ abstract class PageActivity : Activity() {
             body.visibility = if (open) View.VISIBLE else View.GONE
             card.findViewById<View>(R.id.group_arrow).rotation = if (open) 180f else 0f
             about.put(summary())
-            val state = getString(if (open) R.string.expanded else R.string.collapsed)
+            val state = say(if (open) R.string.expanded else R.string.collapsed)
             if (Build.VERSION.SDK_INT >= 30) head.stateDescription = state
-            else head.contentDescription = "${getString(title)}, ${about.text}, $state"
+            else head.contentDescription = "${say(title)}, ${about.text}, $state"
         }
         return id
     }
@@ -282,7 +282,7 @@ abstract class PageActivity : Activity() {
                 setBounds(0, 0, size, size)
             }
             row.setCompoundDrawablesRelative(null, null, dot, null)
-            setting(part.label, Theme.exact(this, part)?.let(ColorDialog::hex) ?: getString(R.string.color_auto))
+            setting(part.label, Theme.exact(this, part)?.let(ColorDialog::hex) ?: say(R.string.color_auto))
         }) {
             ColorDialog(this, part) { color ->
                 Theme.paint(this, part, color)
@@ -293,7 +293,7 @@ abstract class PageActivity : Activity() {
         }
     }
 
-    protected fun note(parent: Int, text: Int) = (add(parent, R.layout.note) as TextView).apply { setText(text) }
+    protected fun note(parent: Int, text: Int) = (add(parent, R.layout.note) as TextView).apply { setText(say(text)) }
 
     protected fun add(parent: Int, layout: Int): View {
         val group = findViewById<ViewGroup>(parent)
@@ -305,7 +305,7 @@ abstract class PageActivity : Activity() {
         countEveryTap()
     }
 
-    protected fun toast(text: Int) = Toast.makeText(this, text, Toast.LENGTH_LONG).show()
+    protected fun toast(text: Int) = Toast.makeText(this, say(text), Toast.LENGTH_LONG).show()
 
     protected fun avoidSystemBars() {
         if (Build.VERSION.SDK_INT < 30) return
@@ -322,7 +322,7 @@ abstract class PageActivity : Activity() {
 
     protected fun askName(title: Int, hint: Int?, current: String = "", action: (String) -> Unit) {
         val name = EditText(this).apply {
-            this.hint = getString(R.string.name)
+            this.hint = say(R.string.name)
             inputType = InputType.TYPE_CLASS_TEXT or InputType.TYPE_TEXT_FLAG_CAP_SENTENCES
             setText(current)
             setSelection(current.length)
@@ -345,7 +345,7 @@ abstract class PageActivity : Activity() {
             .setView(box)
             .setPositiveButton(R.string.save) { _, _ -> action() }
             .setNegativeButton(android.R.string.cancel, null)
-            .apply { if (hint != null) setMessage(hint) }
+            .apply { if (hint != null) setMessage(say(hint)) }
             .create()
             .apply { window?.setSoftInputMode(WindowManager.LayoutParams.SOFT_INPUT_STATE_ALWAYS_VISIBLE) }
             .show()
@@ -402,7 +402,7 @@ abstract class PageActivity : Activity() {
                 setCompoundDrawablesRelativeWithIntrinsicBounds(picture, null, null, null)
             }
             fun control(id: Int, description: Int, enabled: Boolean, new: () -> List<T>) = row.findViewById<Button>(id).apply {
-                contentDescription = getString(description, name(item))
+                contentDescription = say(description, name(item))
                 isEnabled = enabled
                 alpha = if (enabled) 1f else 0.25f
                 setOnClickListener { set(new()) }

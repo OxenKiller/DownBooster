@@ -1,0 +1,127 @@
+Čuvanje pod postojećim imenom ga zamenjuje.
+Prevucite preko traka da nacrtate krivu ili nalepite GraphicEQ krivu, na primer korekcije za slušalice iz projekta AutoEq.
+Zvučnik, žične slušalice i Bluetooth pamte svako svoja podešavanja zvuka.
+Virtuelizator se najjasnije čuje na slušalicama. Zvučnici telefona su premali za duboki bas.
+%1$s ne radi: telefon je to odbio.
+%1$s ne radi: druga audio aplikacija je preuzela kontrolu. Zatvorite je, pa isključite i uključite DownBooster.
+Ako pojačanje ili ekvilajzer nemaju efekta, izaberite Napredni. Android može da utiša drugi način dok muzička aplikacija koristi svoj ekvilajzer. Promena vraća pojačanje na 0 dB.
+Android ponekad zanemari pojačanje, a da to ne javi aplikaciji. Ako nije glasnije, DownBooster može da koristi drugi način.
+Meri koliko je zvučnik zaista glasan, sa pojačanjem i bez njega. Pauzira muziku i oko 15 sekundi pušta ravnomerno zujanje na trenutnoj jačini medija. Držite telefon mirno u tihoj sobi i ne zaklanjajte zvučnik ni mikrofon.
+Poređenje. Zujanje će se oko 15 sekundi smenjivati između originala i pojačanog.
+Glasnije, ali manje od podešenog. Zvučnik je možda na granici ili je soba bučna. Probajte sa manjom jačinom medija.
+Pojačanje ne stiže do zvučnika. U Podešavanjima promenite način pojačanja u Napredni, pa proverite ponovo.
+Nema jasne razlike. Zvučnik je možda na granici. Smanjite jačinu medija i proverite ponovo.
+Mikrofon ništa ne čuje. Proverite da li je pristup mikrofonu uključen u brzim podešavanjima telefona.
+Mikrofon ili zvučnik nije dostupan. Možda ga koristi druga aplikacija ili poziv.
+Prvo pojačajte na najmanje +3 dB.
+Ovo radi samo sa zvučnikom telefona.
+Prvo malo povećajte jačinu medija.
+Soba je glasnija od telefona, pa ovo ne može da se izmeri. Povećajte jačinu medija ili nađite tiše mesto, pa proverite ponovo.
+Meri se samo glasnoća. Zvuk se ne snima i ne čuva, a aplikacija nema pristup internetu. Nivoi su relativni, ovo nije kalibrisan merač zvuka.
+Pojačanje je ponovo 0 dB. Sada ga podignite na %1$s i poslušajte opet.
+Nijedan način nije uspeo. Izveštaj sa modelom telefona nam pomaže da to popravimo.
+Otvaranje GitHub-a kopira ovaj izveštaj, ali ništa ne šalje. Ako želite da ga prijavite, nalepite ga tamo. Prijave na GitHub-u su javne i potreban je GitHub nalog. Prvo ga pročitajte:
+Ništa se ne šalje. Možete da kopirate izveštaj i sami ga podelite:
+Malo dugme iznad drugih aplikacija dok je pojačivač uključen. Dodirnite ga za klizače, prevucite ga da ga pomerite ili ga držite i prevucite gore ili dole da promenite pojačanje. Spustite ga na × da ga sakrijete dok ponovo ne otvorite DownBooster ili na znak za napajanje da ga isključite.
+Dozvolite da se DownBooster prikazuje preko drugih aplikacija, pa se vratite.
+Ovoliko pojačanje može da izobliči zvuk i da ošteti zvučnike i sluh. Pojačavajte polako.
+To podešavanje je napravljeno za drugačiji ekvilajzer.
+Pojačava niske tonove, kao što su bubnjevi i bas gitara. Ako zvuk krcka, smanjite ga.
+Podiže samo najdublje tonove. Zvučnici telefona ne mogu da ih puste, pa koristite dobre slušalice ili veliki zvučnik.
+Čini zvuk širim, kao da je muzika svuda oko vas. Radi na slušalicama i zvučnicima, a najjasnije na slušalicama.
+Pojačava tih govor i zadržava iznenadne glasne zvuke. Dobro za filmove, podkaste i kasne večeri.
+Virtuelizator je isključen: ovaj telefon nema taj efekat.
+Bas je isključen: ovaj telefon nema taj efekat.
+Isključeno: svaki početak je na 0 dB. Uključeno: počinje od poslednjeg pojačanja, ali nikad preko +12 dB.
+Trake na stranici Pojačanje koje prate muziku, merene pre pojačanja.
+Android traži dozvolu za mikrofon pre nego što aplikacija sme da vidi zvuk koji se pušta. Trake čitaju samu muziku, a ne mikrofon. Ništa se ne snima i ne čuva, a aplikacija nema pristup internetu.
+Za trake spektra je potrebna dozvola za mikrofon.
+Ovaj telefon ne dozvoljava trake spektra.
+Izvorni kod još nije objavljen na internetu.
+Primenjuje pojačanje i ekvilajzer i menja jačinu medija.
+Održava pojačanje uključenim dok koristite druge aplikacije.
+Opciono. Prikazuje kontrole pojačanja u obaveštenju.
+Opciono. Samo za test zvuka, trake spektra i menjač glasa. Samo menjač glasa čuva zvuk, i to samo kada pritisnete Snimi.
+DownBooster nema dozvolu za internet, pa ništa nigde ne može da pošalje.
+Ovaj telefon ne dozvoljava plutajuću dugmad.
+Samsung: ako pojačanje zvuči loše ili nema efekta, otvorite Podešavanja > Zvukovi i vibracija > Kvalitet zvuka i efekti. Isključite Dolby Atmos, a ako postoji UHQ poboljšanje, postavite ga samo na bitove. Smetnju može da pravi i aplikacija Sound Assistant.
+Xiaomi, Redmi i POCO: ako pojačanje ili ekvilajzer nemaju efekta, u Podešavanjima potražite Dolby Atmos ili zvučne efekte i isključite ih. Ako pojačivač sam prestaje da radi, dozvolite automatsko pokretanje i uštedu baterije za ovu aplikaciju postavite na bez ograničenja.
+OnePlus, OPPO i realme: ako pojačanje ili ekvilajzer nemaju efekta, u Podešavanjima potražite Dolby Atmos ili OReality i isključite ih. Ako pojačivač sam prestaje da radi, dozvolite rad u pozadini u podešavanjima baterije ove aplikacije.
+Huawei i Honor: ako pojačanje ili ekvilajzer nemaju efekta, u Podešavanjima potražite zvučne efekte, kao što je Histen, i isključite ih. Ako pojačivač sam prestaje da radi, u Pokretanju aplikacija postavite ručno upravljanje za ovu aplikaciju i dozvolite joj rad u pozadini.
+Sony: ako pojačanje ili ekvilajzer nemaju efekta, isključite Dolby Atmos, DSEE i slične efekte u podešavanjima zvuka.
+Ako pojačanje ili ekvilajzer nemaju efekta, u Podešavanjima potražite Dolby Atmos, zvučne efekte ili poboljšanje zvuka i isključite ih.
+Nema nikakve promene? Izaberite Napredni način pojačanja i zatvorite druge ekvilajzere i pojačivače. Zatim na stranici Test proverite da li pojačanje stiže do zvučnika.
+Sam prestaje da radi? Mnogi telefoni zatvaraju aplikacije da bi uštedeli bateriju. Otvorite podešavanja ove aplikacije ispod i dozvolite neograničenu potrošnju baterije.
+Radi na zvučniku, ali ne i preko Bluetooth-a ili USB adaptera? Neki telefoni ne mogu da primene efekte na zvuk visoke rezolucije. Izaberite jednostavniji Bluetooth kodek, na primer SBC, ili isključite izlaz visoke rezolucije.
+Android štiti ovu jačinu. Pristup režimu Ne uznemiravaj možete da dozvolite u Podešavanjima, Panel i tasteri za jačinu.
+Android samo usluzi pristupačnosti dozvoljava da koristi tastere za jačinu. DownBooster je koristi samo za te tastere: ne može da čita ekran i nema pristup internetu.\n\nNa sledećoj stranici izaberite DownBooster tasteri za jačinu i uključite. Ako Android kaže da je podešavanje ograničeno, otvorite informacije o aplikaciji DownBooster, dodirnite meni na vrhu i izaberite dozvolu za ograničena podešavanja, pa probajte ponovo.
+Isključeno: pojačava se sve što čujete. Uključeno: svaka aplikacija može da se pojača ili ne, sa svojom jačinom. Radi dok je pojačivač uključen.
+Svakom aplikacijom koja pušta zvuk može posebno da se upravlja, osim nekim igrama i sistemskim zvukovima.
+Muzičkim plejerima koji se prijavljuju upravlja se posebno. Za druge aplikacije vaš izbor važi za sav zvuk dok je ta aplikacija otvorena.
+Sada može da se upravlja samo muzičkim plejerima koji se prijavljuju Android-u. Dodirnite ispod za pristup drugim aplikacijama.
+Pristup korišćenju omogućava DownBooster-u da vidi koja je aplikacija otvorena, pa vaš izbor važi dok je koristite. Ne koristi se ni za šta drugo.\n\nZa posebno upravljanje svakom aplikacijom, čak i u pozadini, jednom povežite telefon sa računarom uz USB otklanjanje grešaka i pokrenite:\n\n%1$s
+Panel se otvara plutajućim dugmetom, a ako to uključite, i tasterima za jačinu.
+Tokom poziva, na zaključanom ekranu i u kameri tasteri rade kao i inače u Android-u.
+Držite pojačavanje za sledeću pesmu, smanjivanje za prethodnu ili pritisnite oba za puštanje ili pauzu.
+Dodajte, uklonite i rasporedite ono što panel prikazuje. Možete i da držite ikonu ili dugme u samom panelu i da ga prevučete.
+Prikazuje jačinu aplikacije pored jačine medija kada je ispod 100% i kada aplikacija nema svoj klizač.
+Potrebno samo da se zvono ili obaveštenja prevuku do nečujnog.
+Ovaj telefon nema tu stranicu podešavanja.
+Koliko menja jedan pritisak na + ili −. Korak jačine važi i za tastere za jačinu kada otvaraju panel.
+Utišava medije na zvučniku dok je telefon u nečujnom režimu ili na vibraciji. Radi dok je uključen pojačivač ili panel sa tasterima za jačinu.
+Više opsega daje finiju kontrolu. Napredni način ih pušta sve; drugi ih prilagođavaju opsezima telefona. Najniži opsezi se na nekim telefonima delimično preklapaju.
+Opciono. Samo da se zvono ili obaveštenja prevuku do nečujnog.
+Opciono. Samo da se vidi koja je aplikacija otvorena kada birate aplikacije za pojačanje.
+Opciono, a može da ga dodeli samo računar. Pronalazi zvuk svake aplikacije da bi se pojačavale posebno.
+Crtajte po vremenskoj liniji: sleva nadesno su 2 sekunde, više je jače. Ili ga složite dugmadima, po desetinku sekunde.
+Crtajte po vremenskoj liniji: sleva nadesno su 2 sekunde. Ovaj telefon vibrira samo jednom jačinom, pa su slabo, srednje i jako isti.
+Ovaj telefon nema motor za vibraciju, pa obrasci mogu da se crtaju, ali ne i da se osete.
+Obrazac je pun. Može da traje 2 sekunde.
+Ovo je samo za DownBooster. Ne menja melodiju zvona ni druge aplikacije.
+Snimite glas, izaberite efekat, pa ga pustite, sačuvajte ili podelite. Radi na snimcima napravljenim ovde, a ne u pozivima ni u drugim aplikacijama: Android ne dozvoljava aplikaciji da menja njihov mikrofon.
+Snimanje nije uspelo. Mikrofon možda koristi druga aplikacija ili poziv.
+Snimci ostaju u ovoj aplikaciji, do 3 minuta svaki, dok ih ne izbrišete ili ne uklonite aplikaciju. Mikrofon je uključen samo dok snimate.
+Mala kopija pokazuje kako će izgledati. Prekidač za uključivanje uvek ostaje na vrhu.
+Obično se jedna aplikacija pauzira kada druga počne. Ovde izabrane više ne prekidaju ostale, pa obe nastavljaju da sviraju.
+Ovo bira sve aplikacije (%1$d). Neke će možda odbiti da sviraju. Možete da opozovete.
+Obična aplikacija ne sme ovo da menja. Potreban je računar jednom povezan preko USB-a ili, ako više volite, besplatna aplikacija Shizuku. Primeni prikazuje komandu.
+Shizuku radi, pa Primeni deluje direktno.
+Neke aplikacije odbijaju da sviraju ovako ili gube dugmad za medije. Tada uklonite aplikaciju i primenite ponovo. Isključite ovo pre uklanjanja DownBooster-a, jer podešavanje ostaje u Android-u.
+Nije uspelo za svaku aplikaciju. Proverite listu i probajte ponovo.
+Povežite telefon sa računarom uz USB otklanjanje grešaka i tamo pokrenite ovo. Zatim se vratite i dodirnite Gotovo, da bi kasnije moglo da se opozove.
+Opciono. Samo ako koristite aplikaciju Shizuku: omogućava DownBooster-u da od nje traži izmene koje izaberete.
+%1$s možda ne radi: Android još drži efekte od pre zaustavljanja aplikacije. Ponovo pokrenite telefon ili pojačavajte pojedinačne aplikacije.
+Dodajte ih, uklonite ili pomerite. Bez dugmeta Zatvori, dodirnite bilo gde van panela da ga zatvorite.
+Više aplikacija odjednom, jačina po aplikaciji, menjač glasa
+Plutajuće dugme, panel zvuka, tasteri za jačinu
+Prijava problema, saveti, pitanja, licenca
+Broj opsega, sačuvana podešavanja, uvoz, kopiranje
+Dok je aplikacija kojom upravljate otvorena i svira, tasteri menjaju njenu jačinu, a ne jačinu medija. Na 100% pojačavaju medije. Potrebno je da su pojačivač i „Izaberi aplikacije za pojačanje“ uključeni, a najbolje radi sa pristupom korišćenju.
+Prva se otvara pri pokretanju aplikacije. Pojačanje i Podešavanja uvek ostaju.
+Točkić ili traka, traka plejera, spektar i redosled
+Duboki bas je isključen: ovaj telefon nema potreban efekat.
+Ako se boja teško čita na pozadini, koristi se najbliža čitljiva nijansa.
+Mala kopija pokazuje kako će izgledati. Gotova podešavanja i prekidač uvek ostaju na vrhu.
+Bilo koja boja za panel i plutajuće dugme
+Promena neke od ovih boja čini je delom Moje teme. Boje ostavljene na Automatski prilagođavaju se ostalima.
+Unesite šest znakova od 0 do 9 i od A do F, na primer FF3B3B.
+Ovo ne može da se koristi: nešto bi postalo nevidljivo.
+Nešto bi se sa ovom bojom moglo teško čitati.
+Plutajuće dugme je isključeno. Možete ponovo da ga uključite u Podešavanjima.
+Plutajuće dugme je sakriveno. Vraća se kada otvorite DownBooster.
+I drugi ekvilajzer je uključen za %1$s. Dodaje se na ono što ovde izaberete, pa podešavanja mogu da zvuče loše ili kao da nemaju efekta. Isključite ga u podešavanjima aplikacije %1$s, obično pod Ekvilajzer, pa ponovo pustite.
+Ovo briše sva podešavanja, sačuvane krive, obrasce vibracije i snimke glasa, pa pokreće aplikaciju kao da je tek instalirana. Ne može da se opozove. Prvo izvezite ili podelite ono što želite da zadržite. Android dozvole ostaju iste.
+Zašto nije glasnije?
+Neki telefoni zanemaruju efekat koji Android nudi. U Podešavanjima promenite način pojačanja u Napredni, pa na stranici Test izmerite razliku.
+Zašto je razlika preko +12 dB mala?
+Većina muzike je već blizu maksimuma, pa više nema prostora. Veće pojačanje uglavnom pomaže kod tihih snimaka.
+Da li je bezbedno?
+Glasan zvuk može da ošteti sluh, a jako pojačanje male zvučnike. Pojačavajte polako i smanjite ako krcka.
+Šta rade brza dugmad?
+Do 100% postavljaju jačinu medija bez pojačanja. Preko 100% postavljaju punu jačinu medija i pojačanje, do vašeg maksimuma.
+Zašto je ekvilajzer prestao da radi?
+Možda je druga audio aplikacija preuzela kontrolu ili muzička aplikacija koristi svoj ekvilajzer. Zatvorite drugu aplikaciju ili izaberite Napredni.
+Da li pojačava telefonske pozive?
+Ne. Android ne dozvoljava aplikacijama da menjaju zvuk poziva.
+Zašto pojačanje počinje od 0 dB?
+Da vas glasno podešavanje nikad ne iznenadi. U Podešavanjima možete da uključite Zapamti moje pojačanje.

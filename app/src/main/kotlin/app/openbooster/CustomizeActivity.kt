@@ -24,11 +24,11 @@ class CustomizeActivity : BoostPage() {
         val page = openPage(R.string.customize)
         if (intent.getStringExtra(TAB) == Tab.EQUALIZER.name) return arrangeEqualizer(page)
         note(page, R.string.customize_hint)
-        val tabs = group(page, "tabs", R.string.tabs, R.drawable.ic_tabs) { getString(R.string.tabs_about) }
+        val tabs = group(page, "tabs", R.string.tabs, R.drawable.ic_tabs) { say(R.string.tabs_about) }
         note(tabs, R.string.tabs_hint)
         tabList = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
         findViewById<ViewGroup>(tabs).addView(tabList)
-        val parts = group(page, "parts", R.string.parts, R.drawable.ic_boost) { getString(R.string.parts_about) }
+        val parts = group(page, "parts", R.string.parts, R.drawable.ic_boost) { say(R.string.parts_about) }
         val shapes = resources.getStringArray(R.array.boost_shapes)
         choice(parts, R.string.section_knob, listOf(0, 1), { if (Options.boostBar) 1 else 0 }, { Options.boostBar = it == 1 }) { shapes[it] }
         toggle(parts, R.string.section_player, { Options.playerBar }) { Options.playerBar = it }
@@ -36,7 +36,7 @@ class CustomizeActivity : BoostPage() {
         note(parts, R.string.spectrum_hint)
         list = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
         findViewById<ViewGroup>(parts).addView(list)
-        button(page, { getString(R.string.customize_reset) }, { shown(Options.sections) != shown(Options.DEFAULT_SECTIONS) || Options.tabs != Tab.entries || Options.boostBar || !Options.playerBar }) {
+        button(page, { say(R.string.customize_reset) }, { shown(Options.sections) != shown(Options.DEFAULT_SECTIONS) || Options.tabs != Tab.entries || Options.boostBar || !Options.playerBar }) {
             Options.sections = Options.DEFAULT_SECTIONS
             Options.tabs = Tab.entries
             Options.boostBar = false
@@ -55,7 +55,7 @@ class CustomizeActivity : BoostPage() {
 
     private fun arrangeEqualizer(page: Int) {
         note(page, R.string.customize_eq_hint)
-        val parts = group(page, "eqParts", R.string.customize_eq_parts, R.drawable.ic_boost) { getString(R.string.customize_eq_parts_about) }
+        val parts = group(page, "eqParts", R.string.customize_eq_parts, R.drawable.ic_boost) { say(R.string.customize_eq_parts_about) }
         val rows = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
         findViewById<ViewGroup>(parts).addView(rows)
         eqList = rows
@@ -64,7 +64,7 @@ class CustomizeActivity : BoostPage() {
         val sizes = resources.getStringArray(R.array.panel_sizes)
         choice(page, R.string.eq_size, sizes.indices.toList(), { Options.eqSize }, { Options.eqSize = it }) { sizes[it] }
         bandCount(page)
-        button(page, { getString(R.string.customize_reset) }, { Options.eqParts != EqPart.entries || Options.eqBars || Options.eqSize != 1 }) {
+        button(page, { say(R.string.customize_reset) }, { Options.eqParts != EqPart.entries || Options.eqBars || Options.eqSize != 1 }) {
             Options.eqParts = EqPart.entries
             Options.eqBars = false
             Options.eqSize = 1
@@ -78,20 +78,20 @@ class CustomizeActivity : BoostPage() {
         eqList?.let { rows ->
             if (Options.eqParts != listedEq) {
                 listedEq = Options.eqParts
-                order(rows, EqPart.entries, Options.eqParts, { getString(it.label) }, { null }) { Options.eqParts = it }
+                order(rows, EqPart.entries, Options.eqParts, { say(it.label) }, { null }) { Options.eqParts = it }
             }
             return super.show()
         }
         if (Options.tabs != listedTabs) {
             if (listedTabs != null) preview.smoothScrollTo(0, 0)
             listedTabs = Options.tabs
-            order(tabList, Tab.entries - Tab.SETTINGS, Options.tabs - Tab.SETTINGS, { getString(it.label) }, { null }, canRemove = Tab::canHide) { Options.tabs = it }
+            order(tabList, Tab.entries - Tab.SETTINGS, Options.tabs - Tab.SETTINGS, { say(it.label) }, { null }, canRemove = Tab::canHide) { Options.tabs = it }
         }
         val before = listed
         val now = shown(Options.sections)
         if (now != before) {
             listed = now
-            order(list, shown(Section.entries), now, { getString(it.label) }, { null }) {
+            order(list, shown(Section.entries), now, { say(it.label) }, { null }) {
                 if (spectrumOn() && Section.SPECTRUM !in it) useSpectrum(false) // First, so that its row goes too.
                 Options.sections = it
             }
@@ -121,7 +121,7 @@ class CustomizeActivity : BoostPage() {
         if (!on || canListen()) return useSpectrum(on)
         AlertDialog.Builder(this)
             .setTitle(R.string.spectrum)
-            .setMessage(R.string.spectrum_explanation)
+            .setMessage(say(R.string.spectrum_explanation))
             .setPositiveButton(R.string.go_on) { _, _ ->
                 requestPermissions(arrayOf(Manifest.permission.RECORD_AUDIO), 0)
             }

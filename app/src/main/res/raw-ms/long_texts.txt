@@ -1,0 +1,127 @@
+Menyimpan dengan nama sedia ada akan menggantikannya.
+Seret merentasi bar untuk melukis lengkung, atau tampal lengkung GraphicEQ, seperti pembetulan fon kepala daripada projek AutoEq.
+Pembesar suara, fon kepala berwayar dan Bluetooth masing-masing mengingati tetapan bunyi sendiri.
+Virtualizer paling jelas pada fon kepala. Pembesar suara telefon terlalu kecil untuk memainkan sub-bes.
+%1$s tidak berfungsi: telefon ini menolaknya.
+%1$s tidak berfungsi: apl audio lain telah mengambil alih kawalan. Tutup apl itu, kemudian matikan dan hidupkan semula DownBooster.
+Jika penguat atau ekualiser tiada kesan, pilih Lanjutan. Android boleh menyenyapkan kaedah yang satu lagi semasa apl muzik menggunakan ekualisernya sendiri. Mengubah ini menetapkan penguatan kembali ke 0 dB.
+Android kadangkala mengabaikan penguatan tanpa memberitahu apl ini. Jika bunyinya tidak lebih kuat, DownBooster boleh menggunakan kaedah lain.
+Mengukur kekuatan sebenar pembesar suara anda, dengan dan tanpa penguat. Ia menjeda muzik anda dan memainkan dengung tetap selama kira-kira 15 saat pada kelantangan media semasa. Pastikan telefon tidak bergerak di dalam bilik yang senyap, dan jangan tutup pembesar suara atau mikrofon.
+Sedang membandingkan. Dengung akan bertukar antara asal dan dikuatkan selama kira-kira 15 saat.
+Lebih kuat, tetapi kurang daripada yang ditetapkan. Pembesar suara mungkin sudah di hadnya, atau bilik bising. Cuba kelantangan media yang lebih rendah.
+Penguatan tidak sampai ke pembesar suara. Dalam Tetapan, tukar kaedah penguatan kepada Lanjutan, kemudian semak semula.
+Tiada perbezaan jelas. Pembesar suara mungkin sudah di hadnya. Rendahkan kelantangan media dan semak semula.
+Mikrofon tidak mendengar apa-apa. Pastikan akses mikrofon dihidupkan dalam tetapan pantas telefon anda.
+Mikrofon atau pembesar suara tidak tersedia. Apl lain atau panggilan mungkin sedang menggunakannya.
+Naikkan penguatan sekurang-kurangnya kepada +3 dB dahulu.
+Ini hanya berfungsi dengan pembesar suara telefon.
+Naikkan sedikit kelantangan media dahulu.
+Bilik lebih kuat daripada telefon, jadi ini tidak dapat diukur. Naikkan kelantangan media atau cari tempat yang lebih senyap, kemudian semak semula.
+Hanya kekuatan bunyi diukur. Tiada bunyi dirakam atau disimpan, dan apl ini tiada akses internet. Aras adalah relatif, bukan meter bunyi yang ditentukur.
+Penguatan kembali pada 0 dB. Sekarang naikkan kepada %1$s dan dengar semula.
+Kedua-dua kaedah tidak berfungsi. Laporan dengan model telefon anda membantu kami membaikinya.
+Membuka GitHub akan menyalin laporan ini, tetapi tidak menghantar apa-apa. Jika anda mahu melaporkannya, tampalkannya di sana. Laporan GitHub adalah awam dan memerlukan akaun GitHub. Baca dahulu:
+Tiada apa-apa dihantar. Anda boleh menyalin laporan ini dan berkongsi sendiri:
+Butang kecil di atas apl lain semasa penguat hidup. Ketik untuk peluncur, seret untuk mengalihkannya, atau tahan dan luncurkan ke atas atau bawah untuk mengubah penguatan. Lepaskan pada × untuk menyembunyikannya sehingga anda membuka DownBooster semula, atau pada tanda kuasa untuk mematikannya.
+Benarkan DownBooster dipaparkan di atas apl lain, kemudian kembali ke sini.
+Penguatan sebanyak ini boleh memesongkan bunyi, dan boleh merosakkan pembesar suara dan pendengaran anda. Naikkan perlahan-lahan.
+Pratetap itu dibuat untuk ekualiser yang berbeza.
+Menguatkan nada rendah, seperti dram dan gitar bes. Jika bunyi berkeretak, rendahkannya.
+Menaikkan nada yang paling dalam sahaja. Pembesar suara telefon tidak dapat memainkannya, jadi gunakan fon kepala yang baik atau pembesar suara besar.
+Menjadikan bunyi lebih luas, seolah-olah muzik berada di sekeliling anda. Berfungsi pada fon kepala dan pembesar suara, dan paling jelas pada fon kepala.
+Menguatkan pertuturan perlahan dan menahan bunyi kuat yang tiba-tiba. Sesuai untuk filem, podcast dan lewat malam.
+Virtualizer mati: telefon ini tiada kesan itu.
+Bes mati: telefon ini tiada kesan itu.
+Mati: setiap permulaan pada 0 dB. Hidup: bermula pada penguatan terakhir anda, tetapi tidak melebihi +12 dB.
+Bar pada halaman Penguat yang mengikut muzik, diukur sebelum penguatan.
+Android meminta kebenaran mikrofon sebelum mana-mana apl boleh melihat bunyi yang dimainkan. Bar membaca muzik itu sendiri, bukan mikrofon. Tiada apa-apa dirakam atau disimpan, dan apl ini tiada akses internet.
+Bar spektrum memerlukan kebenaran mikrofon.
+Telefon ini tidak membenarkan bar spektrum.
+Kod sumber belum diterbitkan dalam talian.
+Menggunakan penguat dan ekualiser, serta mengubah kelantangan media.
+Mengekalkan penguat hidup semasa anda menggunakan apl lain.
+Pilihan. Memaparkan kawalan penguat dalam pemberitahuan.
+Pilihan. Hanya untuk ujian bunyi, bar spektrum dan penukar suara. Hanya penukar suara menyimpan bunyi, dan hanya apabila anda menekan Rakam.
+DownBooster tiada kebenaran internet, jadi ia tidak boleh menghantar apa-apa ke mana-mana.
+Telefon ini tidak membenarkan apl memaparkan butang terapung.
+Samsung: jika penguatan berbunyi pelik atau tiada kesan, buka Tetapan > Bunyi dan getaran > Kualiti dan kesan bunyi. Matikan Dolby Atmos, dan jika ada peningkat UHQ, tetapkannya kepada peningkatan bit sahaja. Apl Sound Assistant juga boleh mengganggu.
+Xiaomi, Redmi dan POCO: jika penguat atau ekualiser tiada kesan, cari Dolby Atmos atau kesan bunyi dalam Tetapan dan matikannya. Jika penguat berhenti sendiri, benarkan Automula dan tetapkan penjimat bateri untuk apl ini kepada tiada sekatan.
+OnePlus, OPPO dan realme: jika penguat atau ekualiser tiada kesan, cari Dolby Atmos atau OReality dalam Tetapan dan matikannya. Jika penguat berhenti sendiri, benarkan aktiviti latar belakang untuk apl ini dalam tetapan baterinya.
+Huawei dan Honor: jika penguat atau ekualiser tiada kesan, cari kesan bunyi seperti Histen dalam Tetapan dan matikannya. Jika penguat berhenti sendiri, tetapkan apl ini untuk diurus secara manual di bawah Pelancaran apl dan benarkan ia berjalan di latar belakang.
+Sony: jika penguat atau ekualiser tiada kesan, matikan Dolby Atmos, DSEE dan kesan audio yang serupa dalam tetapan bunyi.
+Jika penguat atau ekualiser tiada kesan, cari Dolby Atmos, kesan bunyi atau peningkatan audio dalam Tetapan dan matikannya.
+Tiada perubahan langsung? Pilih Lanjutan sebagai kaedah penguatan, dan tutup apl ekualiser atau penguat lain. Kemudian gunakan halaman Ujian untuk melihat sama ada penguatan sampai ke pembesar suara anda.
+Berhenti sendiri? Banyak telefon menutup apl untuk menjimatkan bateri. Buka tetapan apl ini di bawah dan benarkan penggunaan bateri tanpa sekatan.
+Berfungsi pada pembesar suara tetapi tidak pada Bluetooth atau penyesuai USB? Sesetengah telefon tidak dapat menggunakan kesan pada bunyi resolusi tinggi. Pilih codec Bluetooth yang lebih ringkas, seperti SBC, atau matikan output resolusi tinggi.
+Android melindungi kelantangan ini. Anda boleh membenarkan akses Jangan Ganggu di bawah Tetapan, Panel dan kekunci kelantangan.
+Android hanya membenarkan perkhidmatan kebolehcapaian menggunakan kekunci kelantangan. DownBooster menggunakannya untuk kekunci itu sahaja: ia tidak boleh membaca skrin anda, dan apl ini tiada akses internet.\n\nPada halaman seterusnya, pilih Kekunci kelantangan DownBooster dan hidupkannya. Jika Android mengatakan ia tetapan terhad, buka Maklumat apl untuk DownBooster, ketik menu di bahagian atas dan pilih Benarkan tetapan terhad, kemudian cuba lagi.
+Mati: semua yang anda dengar dikuatkan. Hidup: setiap apl boleh dikuatkan atau tidak, dengan kelantangannya sendiri. Ini berfungsi semasa penguat hidup.
+Setiap apl yang memainkan bunyi boleh dikawal secara berasingan, kecuali beberapa permainan dan bunyi sistem.
+Pemain muzik yang memperkenalkan diri dikawal secara berasingan. Untuk apl lain, pilihan anda digunakan pada semua bunyi semasa apl itu terbuka.
+Kini hanya pemain muzik yang memperkenalkan diri kepada Android boleh dikawal. Ketik di bawah untuk mencapai apl lain.
+Akses penggunaan membolehkan DownBooster melihat apl yang terbuka, supaya pilihan anda digunakan semasa anda memakainya. Ia tidak digunakan untuk perkara lain.\n\nUntuk mengawal setiap apl secara berasingan, walaupun di latar belakang, sambungkan telefon ke komputer dengan penyahpepijatan USB sekali dan jalankan:\n\n%1$s
+Panel dibuka dari butang terapung, dan dari kekunci kelantangan jika anda menghidupkannya.
+Panggilan, skrin kunci dan kamera mengekalkan kekunci kelantangan Android.
+Tahan kelantangan naik untuk lagu seterusnya, tahan kelantangan turun untuk lagu sebelumnya, atau tekan kedua-duanya untuk main atau jeda.
+Tambah, alih keluar dan susun semula paparan panel. Anda juga boleh menahan ikon atau butang dalam panel dan menyeretnya.
+Memaparkan kelantangan apl di sebelah kelantangan media apabila ia di bawah 100% dan apl itu tiada peluncur sendiri.
+Hanya diperlukan untuk meluncurkan kelantangan deringan atau pemberitahuan ke senyap.
+Telefon ini tiada halaman tetapan itu.
+Perubahan bagi setiap tekanan butang + atau −. Langkah kelantangan juga digunakan pada kekunci kelantangan apabila ia membuka panel.
+Menyenyapkan media pada pembesar suara semasa telefon dalam mod senyap atau getar. Berfungsi semasa penguat atau panel kekunci kelantangan hidup.
+Lebih banyak jalur memberi kawalan lebih halus. Kaedah Lanjutan memainkan kesemuanya; kaedah lain menyesuaikannya dengan jalur telefon. Jalur terendah bertindih sebahagiannya pada sesetengah telefon.
+Pilihan. Hanya untuk meluncurkan kelantangan deringan atau pemberitahuan ke senyap.
+Pilihan. Hanya untuk melihat apl yang terbuka apabila anda memilih apl untuk dikuatkan.
+Pilihan, dan hanya komputer boleh memberikannya. Mencari bunyi setiap apl, untuk menguatkan apl secara berasingan.
+Lukis pada garis masa: kiri ke kanan ialah 2 saat, lebih tinggi lebih kuat. Atau bina dengan butang, sepersepuluh saat setiap kali.
+Lukis pada garis masa: kiri ke kanan ialah 2 saat. Telefon ini hanya boleh bergetar pada satu kekuatan, jadi rendah, tengah dan tinggi terasa sama.
+Telefon ini tiada motor getaran, jadi corak boleh dilukis tetapi tidak dirasai.
+Corak sudah penuh. Ia boleh bertahan 2 saat.
+Ini hanya untuk DownBooster. Ia tidak mengubah nada dering anda atau apl lain.
+Rakam suara anda, pilih kesan, kemudian main, simpan atau kongsi. Ia berfungsi pada rakaman yang dibuat di sini, bukan pada panggilan atau dalam apl lain: Android tidak membenarkan apl mengubah mikrofon apl lain.
+Rakaman gagal. Apl lain atau panggilan mungkin sedang menggunakan mikrofon.
+Rakaman kekal dalam apl ini, sehingga 3 minit setiap satu, sehingga anda memadamnya atau membuang apl. Mikrofon hanya hidup semasa anda merakam.
+Salinan kecil menunjukkan rupanya nanti. Suis hidup/mati sentiasa kekal di atas.
+Biasanya satu apl berhenti seketika apabila apl lain bermula. Apl yang dipilih di sini tidak lagi mengganggu yang lain, jadi kedua-duanya terus bermain.
+Ini memilih kesemua %1$d apl. Sesetengahnya mungkin enggan bermain. Anda boleh membuat asalnya.
+Apl biasa tidak dibenarkan mengubah ini. Ia memerlukan komputer yang disambungkan sekali melalui USB, atau apl Shizuku percuma jika anda mahu. Gunakan akan memaparkan perintahnya.
+Shizuku sedang berjalan, jadi Gunakan berfungsi terus.
+Sesetengah apl enggan bermain begini, atau kehilangan butang medianya. Jika itu berlaku, alih keluar apl dan gunakan semula. Matikan ini sebelum membuang DownBooster, kerana tetapan kekal dalam Android.
+Itu tidak berjaya untuk setiap apl. Semak senarai dan cuba lagi.
+Sambungkan telefon ke komputer dengan penyahpepijatan USB dan jalankan ini di sana. Kemudian kembali dan ketik Selesai, supaya ia boleh dibuat asal nanti.
+Pilihan. Hanya jika anda menggunakan apl Shizuku: membolehkan DownBooster memintanya membuat perubahan yang anda pilih.
+%1$s mungkin tidak berfungsi: Android masih memegang kesan dari sebelum apl ini dihentikan. Mulakan semula telefon, atau kuatkan apl satu demi satu.
+Tambah, alih keluar atau alihkannya. Tanpa Tutup, ketik di mana-mana di luar panel untuk menutupnya.
+Beberapa apl serentak, kelantangan setiap apl, penukar suara
+Butang terapung, panel bunyi, kekunci kelantangan
+Laporkan isu, petua, soalan, lesen
+Bilangan jalur, pratetap disimpan, import, salin
+Semasa apl yang anda kawal terbuka dan bermain, kekunci mengubah kelantangannya sendiri dan tidak menyentuh kelantangan media. Pada 100%, ia menaikkan kelantangan media. Memerlukan penguat dan "Pilih apl untuk dikuatkan" dihidupkan, dan paling baik dengan akses penggunaan.
+Yang pertama dibuka apabila anda memulakan apl. Penguat dan Tetapan sentiasa kekal.
+Dail atau bar, bar pemain, spektrum, dan susunannya
+Sub-bes mati: telefon ini tiada kesan yang diperlukannya.
+Jika sesuatu warna sukar dibaca pada latar belakang, rona terdekat yang boleh dibaca digunakan.
+Salinan kecil menunjukkan rupanya nanti. Pratetap dan suis sentiasa kekal di atas.
+Sebarang warna untuk panel dan butang terapung
+Mengubah salah satu daripadanya menjadikannya sebahagian daripada Tema saya. Warna yang dibiarkan pada Automatik menyesuaikan diri dengan yang lain.
+Taip enam digit daripada 0 hingga 9 dan A hingga F, seperti FF3B3B.
+Ini tidak boleh digunakan: sesuatu akan menjadi tidak kelihatan.
+Sesuatu mungkin sukar dibaca dengan warna ini.
+Butang terapung dimatikan. Anda boleh menghidupkannya semula dalam Tetapan.
+Butang terapung disembunyikan. Ia kembali apabila anda membuka DownBooster.
+Ekualiser lain juga hidup untuk %1$s. Ia bertambah pada pilihan anda di sini, jadi tetapan anda boleh berbunyi pelik atau seolah-olah tiada kesan. Matikannya dalam tetapan %1$s, biasanya di bawah Ekualiser, kemudian main semula.
+Ini memadam semua tetapan, pratetap yang disimpan, corak getaran dan rakaman suara, kemudian memulakan apl seolah-olah baru dipasang. Anda tidak boleh membuat asal. Eksport atau kongsi dahulu apa yang mahu disimpan. Kebenaran Android kekal seperti sedia ada.
+Mengapa tidak lebih kuat?
+Sesetengah telefon mengabaikan kesan yang disediakan Android. Dalam Tetapan, tukar kaedah penguatan kepada Lanjutan, kemudian gunakan halaman Ujian untuk mengukur perbezaannya.
+Mengapa perbezaannya kecil melebihi +12 dB?
+Kebanyakan muzik sudah hampir maksimum, jadi tiada ruang lagi. Penguatan lebih terutamanya membantu video dan rakaman yang perlahan.
+Adakah ia selamat?
+Bunyi kuat boleh merosakkan pendengaran anda, dan penguatan tinggi boleh merosakkan pembesar suara kecil. Naikkan perlahan-lahan dan rendahkan jika berkeretak.
+Apakah fungsi butang pantas?
+Sehingga 100%, ia menetapkan kelantangan media tanpa penguatan. Melebihi 100%, ia menetapkan kelantangan media penuh serta penguatan, sehingga maksimum anda.
+Mengapa ekualiser berhenti?
+Apl audio lain mungkin telah mengambil alih, atau apl muzik anda menggunakan ekualisernya sendiri. Tutup apl lain itu, atau pilih Lanjutan.
+Adakah ia menguatkan panggilan telefon?
+Tidak. Android tidak membenarkan apl mengubah bunyi panggilan.
+Mengapa penguatan bermula pada 0 dB?
+Supaya tetapan yang kuat tidak mengejutkan anda. Anda boleh menghidupkan Ingat penguatan saya dalam Tetapan.

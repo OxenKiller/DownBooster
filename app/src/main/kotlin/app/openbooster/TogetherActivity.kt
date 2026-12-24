@@ -22,12 +22,12 @@ class TogetherActivity : PageActivity() {
         note(page, R.string.together_hint)
         list = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
         findViewById<ViewGroup>(page).addView(list)
-        button(page, { getString(R.string.add_app) }, { !busy }) { pickApps() }
-        button(page, { getString(R.string.together_all) }, { !busy }) { chooseAll() }
-        button(page, { getString(R.string.together_apply) }, { !busy && Together.changes(true).isNotEmpty() }) { change(true) }
-        button(page, { getString(R.string.together_off) }, { !busy && Together.originals.isNotEmpty() }) { change(false) }
+        button(page, { say(R.string.add_app) }, { !busy }) { pickApps() }
+        button(page, { say(R.string.together_all) }, { !busy }) { chooseAll() }
+        button(page, { say(R.string.together_apply) }, { !busy && Together.changes(true).isNotEmpty() }) { change(true) }
+        button(page, { say(R.string.together_off) }, { !busy && Together.originals.isNotEmpty() }) { change(false) }
         val state = note(page, R.string.together_needs)
-        updates += { state.setText(if (Helper.available) R.string.together_shizuku else R.string.together_needs) }
+        updates += { state.setText(say(if (Helper.available) R.string.together_shizuku else R.string.together_needs)) }
         note(page, R.string.together_warning)
     }
 
@@ -54,12 +54,12 @@ class TogetherActivity : PageActivity() {
         val row = layoutInflater.inflate(R.layout.slot_row, list, false)
         list.addView(row)
         val name = Apps.name(this, app)
-        row.findViewById<TextView>(R.id.slot_name).text = getString(R.string.setting, name, getString(state))
+        row.findViewById<TextView>(R.id.slot_name).text = say(R.string.setting, name, say(state))
         row.findViewById<Button>(R.id.slot_up).visibility = android.view.View.GONE
         row.findViewById<Button>(R.id.slot_down).visibility = android.view.View.GONE
         row.findViewById<Button>(R.id.slot_toggle).apply {
             text = if (chosen) "×" else "+"
-            contentDescription = getString(if (chosen) R.string.remove_app else R.string.add_slot, name)
+            contentDescription = say(if (chosen) R.string.remove_app else R.string.add_slot, name)
             setOnClickListener { Together.apps = if (chosen) Together.apps - app else Together.apps + app }
         }
     }
@@ -82,7 +82,7 @@ class TogetherActivity : PageActivity() {
         val apps = Apps.all(this).toSet()
         runOnUiThread {
             if (isFinishing) return@runOnUiThread
-            AlertDialog.Builder(this).setTitle(R.string.together_all).setMessage(getString(R.string.together_all_sure, apps.size))
+            AlertDialog.Builder(this).setTitle(R.string.together_all).setMessage(say(R.string.together_all_sure, apps.size))
                 .setPositiveButton(android.R.string.ok) { _, _ -> Together.apps = apps }
                 .setNegativeButton(android.R.string.cancel, null).show()
         }
@@ -113,7 +113,7 @@ class TogetherActivity : PageActivity() {
         // Read before the user runs the command.
         val before = changes.keys.associateWith { Together.mode(this, it) ?: Together.USUAL }
         AlertDialog.Builder(this).setTitle(if (on) R.string.together_apply else R.string.together_off)
-            .setMessage(getString(R.string.together_computer) + "\n\n" + text)
+            .setMessage(say(R.string.together_computer) + "\n\n" + text)
             .setPositiveButton(R.string.copy_command) { _, _ ->
                 clipboard().setPrimaryClip(ClipData.newPlainText("adb", text))
                 toast(R.string.command_copied)

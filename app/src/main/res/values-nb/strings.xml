@@ -1,0 +1,397 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="boost">Forsterk</string>
+    <string name="equalizer">Equalizer</string>
+    <string name="settings">Innstillinger</string>
+    <string name="back">Tilbake</string>
+    <string name="speaker">høyttaler</string>
+    <string name="wired">hodetelefoner med kabel</string>
+    <string name="bluetooth">Bluetooth</string>
+    <string name="on_for">På for %1$s</string>
+    <string name="off_for">Av for %1$s</string>
+    <string name="off">Av</string>
+    <string name="hear_original">Hør original</string>
+    <string name="hear_boosted">Hør forsterket</string>
+    <string name="db">%1$+.1f dB</string>
+    <string name="percent">%1$d%%</string>
+    <string name="hz">%1$s Hz</string>
+    <string name="khz">%1$s kHz</string>
+    <string name="media_volume">Medievolum</string>
+    <string name="previous">Forrige spor</string>
+    <string name="play">Spill av eller pause</string>
+    <string name="next">Neste spor</string>
+    <string name="less">Mindre %1$s</string>
+    <string name="more">Mer %1$s</string>
+    <string name="band_previous">Lavere bånd</string>
+    <string name="band_next">Høyere bånd</string>
+    <string name="band_down">Skru ned bånd</string>
+    <string name="band_up">Skru opp bånd</string>
+    <string name="presets">Forvalg</string>
+    <string name="save">Lagre</string>
+    <string name="name">Navn</string>
+    <string name="copy">Kopier kurve</string>
+    <string name="paste">Lim inn kurve</string>
+    <string name="copied">Kurven er kopiert</string>
+    <string name="paste_failed">Det er ingen GraphicEQ-kurve på utklippstavlen.</string>
+    <string name="bass">Bassforsterkning</string>
+    <string name="surround">Virtualizer</string>
+    <string name="max_boost">Største forsterkning</string>
+    <string name="timer">Innsovningstimer</string>
+    <string name="minutes">%1$d min</string>
+    <string name="setting">%1$s: %2$s</string>
+    <string name="boost_off">Forsterkning av</string>
+    <string name="boost_level">Forsterkning %1$+.1f dB</string>
+    <string name="output_timer">%1$s, av om %2$d min</string>
+    <string name="quieter">Lavere</string>
+    <string name="louder">Høyere</string>
+    <string name="turn_off">Slå av</string>
+    <string name="channel">Styring av forsterkning</string>
+    <string name="widget_description">Endre forsterkningen fra startskjermen</string>
+    <string-array name="eq_presets">
+        <item>Flat</item>
+        <item>Bass</item>
+        <item>Dyp</item>
+        <item>Diskant</item>
+        <item>Vokal</item>
+        <item>Rock</item>
+        <item>Pop</item>
+        <item>Hiphop</item>
+        <item>R&amp;B</item>
+        <item>Jazz</item>
+        <item>Blues</item>
+        <item>Klassisk</item>
+        <item>Piano</item>
+        <item>Akustisk</item>
+        <item>Folkemusikk</item>
+        <item>Country</item>
+        <item>Latin</item>
+        <item>Dance</item>
+        <item>Elektronisk</item>
+        <item>Heavy metal</item>
+        <item>Lounge</item>
+        <item>Lite rom</item>
+        <item>Stort rom</item>
+        <item>Sal</item>
+    </string-array>
+    <string name="eq_missing">Denne telefonen har ingen equalizer som DownBooster kan bruke.</string>
+    <string name="engine">Forsterkningsmetode</string>
+    <string name="automatic">Automatisk</string>
+    <string name="loudness_enhancer">Standard (LoudnessEnhancer)</string>
+    <string name="dynamics_processing">Avansert (DynamicsProcessing)</string>
+    <string name="engine_now">I bruk: %1$s.</string>
+    <string name="audible_title">Hører du forsterkningen?</string>
+    <string name="audible_yes">Ja</string>
+    <string name="audible_no">Nei, bytt metode</string>
+    <string name="check">Test</string>
+    <string name="check_start">Start lydtesten</string>
+    <string name="check_stop">Stopp</string>
+    <string name="check_now">Nivå nå</string>
+    <string name="check_original">Original</string>
+    <string name="check_boosted">Forsterket</string>
+    <string name="check_idle">Slå på forsterkningen, og start så testen.</string>
+    <string name="check_result">Målt %1$s, forsterkning satt til %2$s.</string>
+    <string name="check_works">Forsterkningen virker.</string>
+    <string name="check_no_permission">Lydtesten trenger mikrofonen.</string>
+    <string name="thanks">Ok, takk!</string>
+    <string name="method_switched">Byttet til en annen metode</string>
+    <string name="set_boost">Sett til %1$s</string>
+    <string name="do_it_myself">Jeg gjør det selv</string>
+    <string name="sorry">Beklager, denne telefonen trenger en rettelse</string>
+    <string name="not_now">Ikke nå</string>
+    <string name="report">Rapporter et problem</string>
+    <string name="copy_report">Kopier</string>
+    <string name="open_github">Åpne GitHub</string>
+    <string name="report_copied">Rapporten er kopiert</string>
+    <string name="open_for_more">Åpne appen for å gå over +12 dB.</string>
+    <string name="floating">Flytende knapp</string>
+    <string name="limit_note">Det meste av musikk er allerede nær maksimum, så forsterkning over +12 dB hjelper mest på svak lyd.</string>
+    <string name="loud_title">Over +12 dB?</string>
+    <string name="loud_accept">Tillat</string>
+    <string name="loud_decline">Bli på +12 dB</string>
+    <string name="mute">Demp</string>
+    <string name="max">Maks.</string>
+    <string name="eq_switch">Equalizer og bass</string>
+    <string name="manage">Mine lagrede forvalg</string>
+    <string name="import_file">Importer forvalg</string>
+    <string name="export_file">Eksporter forvalg</string>
+    <string name="use_preset">Bruk</string>
+    <string name="replace_preset">Erstatt med gjeldende kurve</string>
+    <string name="rename">Gi nytt navn</string>
+    <string name="delete">Slett</string>
+    <string name="no_saved">Du har ingen lagrede forvalg ennå.</string>
+    <string name="name_taken">Et annet forvalg har allerede det navnet.</string>
+    <string name="file_failed">Filen kunne ikke brukes.</string>
+    <string name="exported">Forvalg eksportert</string>
+    <string name="imported">Importerte forvalg: %1$d</string>
+    <string name="sub_bass">Dypbass</string>
+    <string name="help_for">Om %1$s</string>
+    <string name="clear_voices">Tydelige stemmer</string>
+    <string name="paused">Forsterkning på pause</string>
+    <string name="turn_on">Slå på</string>
+    <string name="stop">Stopp</string>
+    <string name="memory">Husk forsterkningen min</string>
+    <string name="bass_intensity">Basstyrke</string>
+    <string name="vibration">Vibrasjonsstyrke</string>
+    <string name="theme">Tema</string>
+    <string name="theme_black_red">Svart og rødt</string>
+    <string name="theme_light">Lyst</string>
+    <string name="theme_dark">Mørkt</string>
+    <string name="theme_system">Lyst eller mørkt, som telefonen</string>
+    <string name="language">Språk</string>
+    <string name="system_language">Som telefonen</string>
+    <string name="spectrum">Spektrumsøyler</string>
+    <string name="go_on">Fortsett</string>
+    <string name="faq">Spørsmål og svar</string>
+    <string name="permissions">Tillatelser</string>
+    <string name="source">Kildekode</string>
+    <string name="license">Lisens: AGPL-3.0-or-later</string>
+    <string name="why_overlay">Valgfri. Bare for den flytende knappen.</string>
+    <string name="why_unknown">Lagt til av Android, brukes ikke av denne appen.</string>
+    <string-array name="vibration_levels">
+        <item>Av</item>
+        <item>Lett</item>
+        <item>Middels</item>
+        <item>Kraftig</item>
+    </string-array>
+    <string name="tips">Tips for denne telefonen</string>
+    <string name="app_settings">Appinnstillinger</string>
+    <string name="background_start">Start i bakgrunnen</string>
+    <string name="panel">Lydpanel</string>
+    <string name="floating_button">Flytende knapp</string>
+    <string name="slot_media">Medier</string>
+    <string name="slot_apps">Apper som spiller</string>
+    <string name="slot_ring">Ringelyd</string>
+    <string name="slot_notification">Varsler</string>
+    <string name="slot_alarm">Alarm</string>
+    <string name="slot_call">Samtale</string>
+    <string name="apps_short">Apper</string>
+    <string name="open_short">Åpne</string>
+    <string name="close">Lukk</string>
+    <string name="pause_boost">Sett forsterkningen på pause eller fortsett</string>
+    <string name="boost_app">Forsterk %1$s</string>
+    <string name="volume_of">Volum for %1$s</string>
+    <string name="remove_app">Fjern %1$s</string>
+    <string name="keys_label">DownBoosters volumknapper</string>
+    <string name="keys_description">Lar volumknappene åpne DownBoosters glidebrytere og styre musikken din. Den håndterer bare volumknappene. Den kan ikke lese skjermen din og sender ingenting noe sted.</string>
+    <string name="apps_title">Volum og forsterkning per app</string>
+    <string name="per_app">Velg apper som skal forsterkes</string>
+    <string name="access">Nå flere apper</string>
+    <string name="usage_access">Tilgang til bruksdata</string>
+    <string name="copy_command">Kopier kommando</string>
+    <string name="command_copied">Kommandoen er kopiert</string>
+    <string name="boost_others">Forsterk alle andre apper</string>
+    <string name="boost_others_hint">For apper uten et eget valg.</string>
+    <string name="add_app">Legg til en app</string>
+    <string name="app_playing">Spiller nå</string>
+    <string name="panel_title">Lydpanel og volumknapper</string>
+    <string name="preview">Vis panelet</string>
+    <string name="volume_keys">Volumknapper</string>
+    <string name="key_panel">Åpne dette panelet med volumknappene</string>
+    <string name="key_shortcuts">Snarveier med volumknappene</string>
+    <string name="sliders">Glidebrytere</string>
+    <string name="dual">Dobbel glidebryter</string>
+    <string name="dnd_access">Tillat tilgang til Ikke forstyrr</string>
+    <string name="looks">Panelets stil</string>
+    <string name="look_color">Farge</string>
+    <string name="look_light">Lys</string>
+    <string name="look_texture">Struktur</string>
+    <string name="look_size">Størrelse</string>
+    <string name="look_side">Side</string>
+    <string name="move_up">Flytt %1$s opp</string>
+    <string name="move_down">Flytt %1$s ned</string>
+    <string name="add_slot">Legg til %1$s</string>
+    <string name="boost_step">Trinn for forsterkningsknapp</string>
+    <string name="volume_step">Trinn for volumknapp</string>
+    <string name="manner">Demp medier i lydløs modus</string>
+    <string name="type_gain">Forsterkning i dB</string>
+    <string name="eq_bands">Antall bånd</string>
+    <string name="eq_bands_phone">Telefonens egne (%1$d)</string>
+    <string-array name="panel_colors">
+        <item>Temafarge</item>
+        <item>Rød</item>
+        <item>Oransje</item>
+        <item>Gul</item>
+        <item>Grønn</item>
+        <item>Blå</item>
+        <item>Lilla</item>
+        <item>Hvit</item>
+    </string-array>
+    <string-array name="panel_lights">
+        <item>Av</item>
+        <item>Glød</item>
+        <item>Pulserende glød</item>
+    </string-array>
+    <string-array name="panel_textures">
+        <item>Ensfarget</item>
+        <item>Linjer</item>
+        <item>Vevd</item>
+        <item>Prikker</item>
+    </string-array>
+    <string-array name="panel_sizes">
+        <item>Liten</item>
+        <item>Middels</item>
+        <item>Stor</item>
+    </string-array>
+    <string-array name="panel_sides">
+        <item>Nærmeste</item>
+        <item>Venstre</item>
+        <item>Høyre</item>
+    </string-array>
+    <string name="vibe_title">Vibrasjonsmønstre</string>
+    <string name="vibe_timeline">Tidslinje for vibrasjon</string>
+    <string name="vibe_none">Pause</string>
+    <string name="vibe_low">Lav</string>
+    <string name="vibe_mid">Middels</string>
+    <string name="vibe_high">Høy</string>
+    <string name="vibe_try">Prøv</string>
+    <string name="vibe_clear">Tøm</string>
+    <string name="vibe_edit">Rediger</string>
+    <string name="vibe_empty">Tegn noe først.</string>
+    <string name="vibe_nothing">Du har ingen lagrede mønstre ennå.</string>
+    <string name="when_on">Når forsterkeren slås på</string>
+    <string name="when_off">Når forsterkeren slås av</string>
+    <string name="when_limit">Når forsterkningen når grensen</string>
+    <string name="voice_title">Stemmeforvrenger</string>
+    <string name="voice_record">Ta opp</string>
+    <string name="voice_stop">Stopp opptak</string>
+    <string name="voice_effect">Effekt</string>
+    <string name="voice_none">Ingen</string>
+    <string name="voice_robot">Robot</string>
+    <string name="voice_deep">Dyp</string>
+    <string name="voice_high">Lys</string>
+    <string name="voice_echo">Ekko</string>
+    <string name="voice_lofi">Lo-fi</string>
+    <string name="voice_name">%1$s (%2$d:%3$02d)</string>
+    <string name="voice_play">Spill av</string>
+    <string name="voice_share">Del</string>
+    <string name="voice_saved">Opptaket er lagret</string>
+    <string name="voice_no_microphone">Stemmeforvrengeren trenger mikrofonen.</string>
+    <string name="voice_delete_all">Slett alle opptak</string>
+    <string name="voice_delete_sure">Dette kan ikke angres.</string>
+    <string name="why_vibrate">Spiller av vibrasjonsmønstrene du lager.</string>
+    <string name="customize">Tilpass denne siden</string>
+    <string name="customize_reset">Tilbake til opprinnelig oppsett</string>
+    <string name="section_knob">Forsterkningskontroll</string>
+    <string name="section_quick">Hurtigknapper for volum</string>
+    <string name="section_player">Avspillerlinje nederst</string>
+    <string name="section_bass">Bass og virtualizer</string>
+    <string name="section_presets">Equalizer-forvalg</string>
+    <string name="panel_buttons">Panelknapper</string>
+    <string name="together_title">Spill av flere apper samtidig</string>
+    <string name="together_all">Velg alle apper</string>
+    <string name="together_apply">Bruk nå</string>
+    <string name="together_off">Slå av og gjenopprett alt</string>
+    <string name="together_active">spiller med</string>
+    <string name="together_waiting">ikke tatt i bruk ennå</string>
+    <string name="together_undo_waiting">blir gjenopprettet</string>
+    <string name="together_done">Ferdig</string>
+    <string name="together_did_it">Ferdig</string>
+    <string name="use_shizuku">Bruk Shizuku</string>
+    <string name="loud_ask">Spør før den går over +12 dB</string>
+    <string name="group_boost">Forsterk</string>
+    <string name="group_boost_about">Maksimum, bass, metode</string>
+    <string name="group_volume">Volum</string>
+    <string name="group_volume_about">Lydløs modus, størrelse på hvert trinn</string>
+    <string name="group_tools">Apper og verktøy</string>
+    <string name="group_panel">Flytende kontroller</string>
+    <string name="group_look">Utseende</string>
+    <string name="group_look_about">Språk, tema, sideoppsett, vibrasjon</string>
+    <string name="group_help">Hjelp og om</string>
+    <string name="group_eq_more">Flere equalizer-valg</string>
+    <string name="group_sliders_about">Velg og endre rekkefølge</string>
+    <string name="group_looks_about">Farge, lys, struktur, størrelse, side</string>
+    <string name="group_keys_about">Åpne panelet, hopp over spor</string>
+    <string name="expanded">Utvidet</string>
+    <string name="collapsed">Skjult</string>
+    <string name="add_app_plus">+ Legg til en app</string>
+    <string name="access_ways">Måter å nå flere apper på</string>
+    <string name="customize_boost">Ordne fanene og siden Forsterk</string>
+    <string name="key_app">Volumknappene styrer den åpne appen</string>
+    <string name="tabs">Faner</string>
+    <string name="tabs_about">Rekkefølge på Forsterk, Equalizer og Test</string>
+    <string name="parts">Siden Forsterk</string>
+    <string name="group_timer">Innsovningstimer og husk forsterkning</string>
+    <string name="group_timer_about">Timer: %1$s · Husk: %2$s</string>
+    <string name="yes_on">På</string>
+    <string name="volume">Volum</string>
+    <string name="theme_amoled">AMOLED-svart</string>
+    <string name="theme_phone">Bakgrunnsbildets farger</string>
+    <string name="theme_midnight">Midnatt</string>
+    <string name="theme_forest">Skog</string>
+    <string name="theme_plum">Plomme</string>
+    <string name="theme_sunset">Solnedgang</string>
+    <string name="theme_cream">Krem</string>
+    <string name="theme_own">Mitt tema</string>
+    <string name="theme_own_about">Bakgrunn og hovedfarge</string>
+    <string name="background">Bakgrunn</string>
+    <string name="back_amoled">AMOLED-svart</string>
+    <string name="back_black">Svart med grå kort</string>
+    <string name="back_dark">Mørkegrå</string>
+    <string name="back_midnight">Midnattsblå</string>
+    <string name="back_forest">Skoggrønn</string>
+    <string name="back_plum">Plomme</string>
+    <string name="back_coffee">Kaffe</string>
+    <string name="back_light">Lyst</string>
+    <string name="back_cream">Krem</string>
+    <string name="back_phone_dark">Bakgrunnsbildets farger, mørk</string>
+    <string name="back_phone_light">Bakgrunnsbildets farger, lys</string>
+    <string name="accent">Hovedfarge</string>
+    <string name="accent_shade">Nyanse</string>
+    <string-array name="eq_dial_styles">
+        <item>Dreieknapper</item>
+        <item>Søyler</item>
+    </string-array>
+    <string name="save_preset">Lagre som forvalg</string>
+    <string name="preset_custom">Egendefinert</string>
+    <string name="eq_part_bands">Glidebrytere for bånd</string>
+    <string name="eq_part_fine">Finjuster ett bånd</string>
+    <string name="eq_size">Høyde på båndenes glidebrytere</string>
+    <string name="customize_eq">Ordne siden Equalizer</string>
+    <string name="customize_eq_parts">Deler av siden</string>
+    <string name="customize_eq_parts_about">Flytt dem, skjul dem eller hent dem tilbake</string>
+    <string name="part_card">Kort</string>
+    <string name="part_bar">Knapper og tomme søyler</string>
+    <string name="part_line">Kantene på kortene</string>
+    <string name="part_text">Tekst</string>
+    <string name="part_dim">Liten tekst</string>
+    <string name="part_on_accent">Tekst på hovedfargen</string>
+    <string name="part_panel_back">Panelets bakgrunn</string>
+    <string name="part_panel_bar">Panelets knapper og tomme søyler</string>
+    <string name="part_panel_accent">Panelets søyler og lys</string>
+    <string name="part_panel_text">Panelets tekst</string>
+    <string name="part_float_back">Den flytende knappens bakgrunn</string>
+    <string name="part_float_edge">Den flytende knappens kant</string>
+    <string name="part_float_text">Den flytende knappens tekst</string>
+    <string name="part_widget_back">Modulens bakgrunn</string>
+    <string name="part_widget_text">Modulens tekst</string>
+    <string name="part_widget_level">Modulens forsterkningsnivå</string>
+    <string name="exact_colors">Farger på panel og knapp (hex)</string>
+    <string name="exact_pieces">Farger på dreieknapper og søyler (hex)</string>
+    <string name="exact_windows">Farger på flytende knapp og modul (hex)</string>
+    <string name="exact_reset">Alle farger tilbake til automatisk</string>
+    <string name="color_auto">Automatisk</string>
+    <string name="color_hint">#RRGGBB</string>
+    <string name="color_hue">Fargetone</string>
+    <string name="color_strength">Styrke</string>
+    <string name="color_light">Lysstyrke</string>
+    <string name="color_fine">Lett å lese.</string>
+    <string-array name="boost_shapes">
+        <item>Rund dreieknapp</item>
+        <item>Stor søyle</item>
+    </string-array>
+    <string name="tap_to_play">Trykk for å spille musikk</string>
+    <string name="playing">Spiller nå</string>
+    <string name="theme_ready">Ferdig tema</string>
+    <string name="exact_page_title">Sidens farger (hex)</string>
+    <string name="exact_page_about">Bakgrunn, kort, knapper og tekst</string>
+    <string name="exact_pieces_about">Forsterkning, bass, equalizer og spektrum</string>
+    <string name="exact_windows_about">Lydpanel, flytende knapp og modul</string>
+    <string name="floating_hide">Skjul foreløpig</string>
+    <string name="floating_off">Slå av</string>
+    <string name="open_app">Åpne %1$s</string>
+    <string name="keep_both">Behold begge</string>
+    <string name="manage_vibes">Mine lagrede mønstre</string>
+    <string name="phone_language">Bruk telefonens språk</string>
+    <string name="reset_app">Tilbakestill appen</string>
+    <string name="reset_now">Slett og start på nytt</string>
+</resources>

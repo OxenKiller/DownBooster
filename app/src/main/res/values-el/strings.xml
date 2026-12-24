@@ -29,18 +29,15 @@
     <string name="presets">Προεπιλογές</string>
     <string name="save">Αποθήκευση</string>
     <string name="name">Όνομα</string>
-    <string name="save_hint">Η αποθήκευση με υπάρχον όνομα το αντικαθιστά.</string>
     <string name="copy">Αντιγραφή καμπύλης</string>
     <string name="paste">Επικόλληση καμπύλης</string>
     <string name="copied">Η καμπύλη αντιγράφηκε</string>
     <string name="paste_failed">Δεν υπάρχει καμπύλη GraphicEQ στο πρόχειρο.</string>
-    <string name="paste_hint">Σύρε πάνω στις μπάρες για να σχεδιάσεις καμπύλη ή επικόλλησε μια καμπύλη GraphicEQ, όπως τις διορθώσεις ακουστικών του έργου AutoEq.</string>
     <string name="bass">Ενίσχυση μπάσων</string>
     <string name="surround">Ήχος χώρου</string>
     <string name="max_boost">Μέγιστη ενίσχυση</string>
     <string name="timer">Χρονοδιακόπτης ύπνου</string>
     <string name="minutes">%1$d λεπ.</string>
-    <string name="outputs_hint">Το ηχείο, τα ενσύρματα ακουστικά και το Bluetooth θυμούνται το καθένα τις δικές του ρυθμίσεις ήχου.</string>
     <string name="setting">%1$s: %2$s</string>
     <string name="boost_off">Ενίσχυση ανενεργή</string>
     <string name="boost_level">Ενίσχυση %1$+.1f dB</string>
@@ -76,63 +73,39 @@
         <item>Μεγάλο δωμάτιο</item>
         <item>Αίθουσα</item>
     </string-array>
-    <string name="headphone_hint">Ο ήχος χώρου ακούγεται καλύτερα με ακουστικά. Τα ηχεία των τηλεφώνων είναι πολύ μικρά για υπομπάσα.</string>
     <string name="eq_missing">Αυτό το τηλέφωνο δεν διαθέτει ισοσταθμιστή που να μπορεί να χρησιμοποιήσει το DownBooster.</string>
-    <string name="effect_failed">Δεν λειτουργεί: %1$s. Το τηλέφωνο το απέρριψε.</string>
-    <string name="effect_taken">Δεν λειτουργεί: %1$s. Άλλη εφαρμογή ήχου πήρε τον έλεγχο. Κλείσε την και μετά απενεργοποίησε και ενεργοποίησε το DownBooster.</string>
     <string name="engine">Μέθοδος ενίσχυσης</string>
     <string name="automatic">Αυτόματα</string>
     <string name="loudness_enhancer">Τυπική (LoudnessEnhancer)</string>
     <string name="dynamics_processing">Προηγμένη (DynamicsProcessing)</string>
-    <string name="engine_hint">Αν η ενίσχυση ή ο ισοσταθμιστής δεν κάνει διαφορά, επίλεξε Προηγμένη. Το Android μπορεί να ακυρώνει την άλλη μέθοδο όταν μια εφαρμογή μουσικής χρησιμοποιεί δικό της ισοσταθμιστή. Η αλλαγή επαναφέρει την ενίσχυση στα 0 dB.</string>
     <string name="engine_now">Σε χρήση: %1$s.</string>
     <string name="audible_title">Ακούς την ενίσχυση;</string>
-    <string name="audible_message">Μερικές φορές το Android αγνοεί την ενίσχυση χωρίς να ενημερώσει την εφαρμογή. Αν ο ήχος δεν δυνάμωσε, το DownBooster μπορεί να χρησιμοποιήσει άλλη μέθοδο.</string>
     <string name="audible_yes">Ναι</string>
     <string name="audible_no">Όχι, αλλαγή μεθόδου</string>
     <string name="check">Δοκιμή</string>
-    <string name="check_hint">Μετρά πόσο δυνατό είναι πραγματικά το ηχείο, με και χωρίς ενίσχυση. Διακόπτει προσωρινά τη μουσική και παίζει έναν σταθερό βόμβο για περίπου 15 δευτερόλεπτα στην τρέχουσα ένταση πολυμέσων. Κράτα το τηλέφωνο ακίνητο σε ήσυχο δωμάτιο και μην καλύπτεις το ηχείο ή το μικρόφωνο.</string>
     <string name="check_start">Έναρξη δοκιμής ήχου</string>
     <string name="check_stop">Διακοπή</string>
     <string name="check_now">Τρέχουσα στάθμη</string>
     <string name="check_original">Αρχικό</string>
     <string name="check_boosted">Ενισχυμένο</string>
     <string name="check_idle">Ενεργοποίησε την ενίσχυση και μετά ξεκίνα τη δοκιμή.</string>
-    <string name="check_comparing">Γίνεται σύγκριση. Ο βόμβος θα εναλλάσσεται μεταξύ αρχικού και ενισχυμένου για περίπου 15 δευτερόλεπτα.</string>
     <string name="check_result">Μετρήθηκε: %1$s, ορίστηκε: %2$s.</string>
     <string name="check_works">Η ενίσχυση λειτουργεί.</string>
-    <string name="check_partly">Πιο δυνατά, αλλά λιγότερο από όσο ορίστηκε. Ίσως το ηχείο είναι στο όριό του ή το δωμάτιο έχει θόρυβο. Δοκίμασε χαμηλότερη ένταση πολυμέσων.</string>
-    <string name="check_switch">Η ενίσχυση δεν φτάνει στο ηχείο. Στις Ρυθμίσεις, άλλαξε τη μέθοδο ενίσχυσης σε Προηγμένη και έλεγξε ξανά.</string>
-    <string name="check_nothing">Καμία σαφής διαφορά. Ίσως το ηχείο είναι στο όριό του. Χαμήλωσε την ένταση πολυμέσων και έλεγξε ξανά.</string>
-    <string name="check_silent">Το μικρόφωνο δεν ακούει τίποτα. Έλεγξε ότι η πρόσβαση στο μικρόφωνο είναι ενεργή στις γρήγορες ρυθμίσεις του τηλεφώνου.</string>
-    <string name="check_failed">Το μικρόφωνο ή το ηχείο δεν είναι διαθέσιμο. Ίσως το χρησιμοποιεί άλλη εφαρμογή ή κλήση.</string>
     <string name="check_no_permission">Η δοκιμή ήχου χρειάζεται το μικρόφωνο.</string>
-    <string name="check_needs_boost">Ανέβασε πρώτα την ενίσχυση τουλάχιστον στα +3 dB.</string>
-    <string name="check_needs_speaker">Λειτουργεί μόνο με το ηχείο του τηλεφώνου.</string>
-    <string name="check_needs_volume">Ανέβασε πρώτα λίγο την ένταση πολυμέσων.</string>
-    <string name="check_noisy">Το δωμάτιο έχει περισσότερο θόρυβο από το τηλέφωνο και δεν γίνεται μέτρηση. Ανέβασε την ένταση πολυμέσων ή βρες πιο ήσυχο μέρος και έλεγξε ξανά.</string>
-    <string name="check_privacy">Μετριέται μόνο η ένταση. Κανένας ήχος δεν ηχογραφείται ούτε αποθηκεύεται, και η εφαρμογή δεν έχει πρόσβαση στο διαδίκτυο. Οι στάθμες είναι σχετικές, όχι από βαθμονομημένο ηχόμετρο.</string>
     <string name="thanks">Εντάξει, ευχαριστώ!</string>
     <string name="method_switched">Έγινε αλλαγή σε άλλη μέθοδο</string>
-    <string name="method_switched_message">Η ενίσχυση επέστρεψε στα 0 dB. Ανέβασέ την τώρα στα %1$s και άκουσε ξανά.</string>
     <string name="set_boost">Ορισμός %1$s</string>
     <string name="do_it_myself">Θα το ρυθμίσω εγώ</string>
     <string name="sorry">Λυπούμαστε, αυτό το τηλέφωνο χρειάζεται διόρθωση</string>
-    <string name="sorry_message">Καμία μέθοδος δεν λειτούργησε. Μια αναφορά με το μοντέλο του τηλεφώνου μάς βοηθά να το διορθώσουμε.</string>
     <string name="not_now">Όχι τώρα</string>
     <string name="report">Αναφορά προβλήματος</string>
-    <string name="report_public">Το άνοιγμα του GitHub αντιγράφει την αναφορά, αλλά δεν στέλνει τίποτα. Αν θέλεις να την υποβάλεις, επικόλλησέ την εκεί. Οι αναφορές στο GitHub είναι δημόσιες και χρειάζονται λογαριασμό GitHub. Διάβασέ την πρώτα:</string>
-    <string name="report_copy_only">Δεν στέλνεται τίποτα. Μπορείς να αντιγράψεις την αναφορά και να την κοινοποιήσεις εσύ:</string>
     <string name="copy_report">Αντιγραφή</string>
     <string name="open_github">Άνοιγμα GitHub</string>
     <string name="report_copied">Η αναφορά αντιγράφηκε</string>
     <string name="open_for_more">Άνοιξε την εφαρμογή για να ξεπεράσεις τα +12 dB.</string>
     <string name="floating">Αιωρούμενο κουμπί</string>
-    <string name="floating_hint">Ένα μικρό κουμπί πάνω από άλλες εφαρμογές όσο η ενίσχυση είναι ενεργή. Πάτησέ το για ρυθμιστικά, σύρε το για μετακίνηση ή κράτα το πατημένο και σύρε πάνω ή κάτω για να αλλάξεις την ενίσχυση. Άφησέ το στο × για να κρυφτεί μέχρι να ανοίξεις ξανά το DownBooster ή στο σύμβολο λειτουργίας για να απενεργοποιηθεί.</string>
-    <string name="floating_permission">Επίτρεψε στο DownBooster να εμφανίζεται πάνω από άλλες εφαρμογές και μετά επέστρεψε.</string>
     <string name="limit_note">Η περισσότερη μουσική είναι ήδη κοντά στο μέγιστο, οπότε πάνω από +12 dB βοηθά κυρίως τον χαμηλό ήχο.</string>
     <string name="loud_title">Πάνω από +12 dB;</string>
-    <string name="loud_warning">Τόση ενίσχυση μπορεί να παραμορφώσει τον ήχο και να βλάψει τα ηχεία και την ακοή σου. Ανέβασέ την αργά.</string>
     <string name="loud_accept">Να επιτρέπεται</string>
     <string name="loud_decline">Παραμονή στα +12 dB</string>
     <string name="mute">Σίγαση</string>
@@ -147,24 +120,16 @@
     <string name="delete">Διαγραφή</string>
     <string name="no_saved">Δεν έχεις ακόμη αποθηκευμένες προεπιλογές.</string>
     <string name="name_taken">Μια άλλη προεπιλογή έχει ήδη αυτό το όνομα.</string>
-    <string name="wrong_bands">Η προεπιλογή φτιάχτηκε για διαφορετικό ισοσταθμιστή.</string>
     <string name="file_failed">Δεν ήταν δυνατή η χρήση του αρχείου.</string>
     <string name="exported">Οι προεπιλογές εξήχθησαν</string>
     <string name="imported">Προεπιλογές που εισήχθησαν: %1$d</string>
     <string name="sub_bass">Υπομπάσα</string>
     <string name="help_for">Πληροφορίες: %1$s</string>
-    <string name="bass_help">Δυναμώνει τις χαμηλές νότες, όπως ντραμς και μπάσο. Αν ο ήχος τρίζει, χαμήλωσέ το.</string>
-    <string name="sub_bass_help">Ανεβάζει μόνο τις πιο βαθιές νότες. Τα ηχεία των τηλεφώνων δεν μπορούν να τις παίξουν, γι\' αυτό χρησιμοποίησε καλά ακουστικά ή μεγάλο ηχείο.</string>
-    <string name="surround_help">Κάνει τον ήχο πιο ευρύ, σαν να είναι η μουσική γύρω σου. Λειτουργεί με ακουστικά και ηχεία και ακούγεται καλύτερα με ακουστικά.</string>
     <string name="clear_voices">Καθαρές φωνές</string>
-    <string name="clear_voices_about">Δυναμώνει τη σιγανή ομιλία και συγκρατεί τους ξαφνικούς δυνατούς ήχους. Για ταινίες, podcast και αργά το βράδυ.</string>
-    <string name="no_surround">Ο ήχος χώρου είναι ανενεργός: το τηλέφωνο δεν έχει αυτό το εφέ.</string>
-    <string name="no_bass">Τα μπάσα είναι ανενεργά: το τηλέφωνο δεν έχει αυτό το εφέ.</string>
     <string name="paused">Ενίσχυση σε παύση</string>
     <string name="turn_on">Ενεργοποίηση</string>
     <string name="stop">Διακοπή</string>
     <string name="memory">Απομνημόνευση ενίσχυσης</string>
-    <string name="memory_hint">Ανενεργό: ξεκινά πάντα στα 0 dB. Ενεργό: ξεκινά από την τελευταία ενίσχυση, αλλά ποτέ πάνω από +12 dB.</string>
     <string name="bass_intensity">Ένταση μπάσων</string>
     <string name="vibration">Ισχύς δόνησης</string>
     <string name="theme">Θέμα</string>
@@ -175,58 +140,22 @@
     <string name="language">Γλώσσα</string>
     <string name="system_language">Ίδια με το τηλέφωνο</string>
     <string name="spectrum">Μπάρες φάσματος</string>
-    <string name="spectrum_hint">Μπάρες στη σελίδα Ενίσχυση που ακολουθούν τη μουσική, μετρημένες πριν από την ενίσχυση.</string>
-    <string name="spectrum_explanation">Το Android ζητά την άδεια μικροφώνου πριν μια εφαρμογή μπορέσει να αναλύσει τον ήχο που παίζει. Οι μπάρες διαβάζουν την ίδια τη μουσική, όχι το μικρόφωνο. Τίποτα δεν ηχογραφείται ούτε αποθηκεύεται, και η εφαρμογή δεν έχει πρόσβαση στο διαδίκτυο.</string>
-    <string name="spectrum_no_permission">Οι μπάρες φάσματος χρειάζονται την άδεια μικροφώνου.</string>
-    <string name="spectrum_failed">Αυτό το τηλέφωνο δεν επιτρέπει μπάρες φάσματος.</string>
     <string name="go_on">Συνέχεια</string>
     <string name="faq">Ερωτήσεις και απαντήσεις</string>
     <string name="permissions">Άδειες</string>
     <string name="source">Πηγαίος κώδικας</string>
-    <string name="source_unpublished">Ο πηγαίος κώδικας δεν έχει δημοσιευτεί ακόμη στο διαδίκτυο.</string>
     <string name="license">Άδεια χρήσης: AGPL-3.0-or-later</string>
-    <string name="why_audio">Εφαρμόζει την ενίσχυση και τον ισοσταθμιστή και αλλάζει την ένταση πολυμέσων.</string>
-    <string name="why_service">Διατηρεί την ενίσχυση ενεργή όσο χρησιμοποιείς άλλες εφαρμογές.</string>
-    <string name="why_notifications">Προαιρετική. Εμφανίζει τα χειριστήρια ενίσχυσης σε ειδοποίηση.</string>
     <string name="why_overlay">Προαιρετική. Μόνο για το αιωρούμενο κουμπί.</string>
-    <string name="why_microphone">Προαιρετική. Μόνο για τη δοκιμή ήχου, τις μπάρες φάσματος και την αλλαγή φωνής. Μόνο η αλλαγή φωνής αποθηκεύει ήχο και μόνο όταν πατάς Ηχογράφηση.</string>
     <string name="why_unknown">Προστέθηκε από το Android, δεν χρησιμοποιείται από την εφαρμογή.</string>
-    <string name="no_internet">Το DownBooster δεν έχει άδεια διαδικτύου, άρα δεν μπορεί να στείλει τίποτα πουθενά.</string>
     <string-array name="vibration_levels">
         <item>Ανενεργή</item>
         <item>Ελαφριά</item>
         <item>Μέτρια</item>
         <item>Δυνατή</item>
     </string-array>
-    <string-array name="faq">
-        <item>Γιατί δεν ακούγεται πιο δυνατά;</item>
-        <item>Ορισμένα τηλέφωνα αγνοούν το εφέ που προσφέρει το Android. Στις Ρυθμίσεις, άλλαξε τη μέθοδο ενίσχυσης σε Προηγμένη και μέτρησε τη διαφορά στη σελίδα Δοκιμή.</item>
-        <item>Γιατί η διαφορά είναι μικρή πάνω από +12 dB;</item>
-        <item>Η περισσότερη μουσική είναι ήδη κοντά στο μέγιστο και δεν μένει περιθώριο. Η επιπλέον ενίσχυση βοηθά κυρίως βίντεο και ηχογραφήσεις με χαμηλό ήχο.</item>
-        <item>Είναι ασφαλές;</item>
-        <item>Ο δυνατός ήχος μπορεί να βλάψει την ακοή σου και η μεγάλη ενίσχυση τα μικρά ηχεία. Ανέβαζε αργά και χαμήλωνε αν τρίζει.</item>
-        <item>Τι κάνουν τα γρήγορα κουμπιά;</item>
-        <item>Έως το 100% ορίζουν την ένταση πολυμέσων χωρίς ενίσχυση. Πάνω από 100% βάζουν πλήρη ένταση και προσθέτουν ενίσχυση, έως το μέγιστό σου.</item>
-        <item>Γιατί σταμάτησε ο ισοσταθμιστής;</item>
-        <item>Ίσως πήρε τον έλεγχο άλλη εφαρμογή ήχου ή η εφαρμογή μουσικής χρησιμοποιεί δικό της ισοσταθμιστή. Κλείσε την άλλη εφαρμογή ή επίλεξε Προηγμένη.</item>
-        <item>Ενισχύει τις τηλεφωνικές κλήσεις;</item>
-        <item>Όχι. Το Android δεν επιτρέπει στις εφαρμογές να αλλάζουν τον ήχο των κλήσεων.</item>
-        <item>Γιατί η ενίσχυση ξεκινά στα 0 dB;</item>
-        <item>Για να μη σε ξαφνιάσει ποτέ ένας δυνατός ήχος. Μπορείς να ενεργοποιήσεις την Απομνημόνευση ενίσχυσης στις Ρυθμίσεις.</item>
-    </string-array>
     <string name="tips">Συμβουλές για αυτό το τηλέφωνο</string>
     <string name="app_settings">Ρυθμίσεις εφαρμογής</string>
     <string name="background_start">Εκκίνηση στο παρασκήνιο</string>
-    <string name="floating_unavailable">Αυτό το τηλέφωνο δεν επιτρέπει αιωρούμενα κουμπιά εφαρμογών.</string>
-    <string name="tip_samsung">Samsung: αν η ενίσχυση ακούγεται λάθος ή δεν κάνει τίποτα, άνοιξε Ρυθμίσεις &gt; Ήχοι και δόνηση &gt; Ποιότητα ήχου και εφέ. Απενεργοποίησε το Dolby Atmos και, αν υπάρχει αναβάθμιση UHQ, όρισέ τη μόνο σε αναβάθμιση bit. Μπορεί να παρεμβαίνει και η εφαρμογή Sound Assistant.</string>
-    <string name="tip_xiaomi">Xiaomi, Redmi και POCO: αν η ενίσχυση ή ο ισοσταθμιστής δεν κάνει τίποτα, αναζήτησε στις Ρυθμίσεις Dolby Atmos ή ηχητικά εφέ και απενεργοποίησέ τα. Αν η ενίσχυση σταματά μόνη της, επίτρεψε την αυτόματη έναρξη και όρισε την εξοικονόμηση μπαταρίας της εφαρμογής σε χωρίς περιορισμούς.</string>
-    <string name="tip_oppo">OnePlus, OPPO και realme: αν η ενίσχυση ή ο ισοσταθμιστής δεν κάνει τίποτα, αναζήτησε στις Ρυθμίσεις Dolby Atmos ή OReality και απενεργοποίησέ το. Αν η ενίσχυση σταματά μόνη της, επίτρεψε τη δραστηριότητα στο παρασκήνιο στις ρυθμίσεις μπαταρίας της εφαρμογής.</string>
-    <string name="tip_huawei">Huawei και Honor: αν η ενίσχυση ή ο ισοσταθμιστής δεν κάνει τίποτα, αναζήτησε στις Ρυθμίσεις ηχητικά εφέ, όπως το Histen, και απενεργοποίησέ τα. Αν η ενίσχυση σταματά μόνη της, όρισε μη αυτόματη διαχείριση της εφαρμογής στην Εκκίνηση εφαρμογών και επίτρεψε την εκτέλεση στο παρασκήνιο.</string>
-    <string name="tip_sony">Sony: αν η ενίσχυση ή ο ισοσταθμιστής δεν κάνει τίποτα, απενεργοποίησε τα Dolby Atmos, DSEE και παρόμοια εφέ στις ρυθμίσεις ήχου.</string>
-    <string name="tip_dolby">Αν η ενίσχυση ή ο ισοσταθμιστής δεν κάνει τίποτα, αναζήτησε στις Ρυθμίσεις Dolby Atmos, ηχητικά εφέ ή βελτίωση ήχου και απενεργοποίησέ τα.</string>
-    <string name="tip_other_apps">Καμία αλλαγή; Επίλεξε Προηγμένη ως μέθοδο ενίσχυσης και κλείσε άλλες εφαρμογές ισοστάθμισης ή ενίσχυσης. Μετά δες στη σελίδα Δοκιμή αν η ενίσχυση φτάνει στο ηχείο.</string>
-    <string name="tip_battery">Σταματά μόνη της; Πολλά τηλέφωνα κλείνουν εφαρμογές για εξοικονόμηση μπαταρίας. Άνοιξε παρακάτω τις ρυθμίσεις της εφαρμογής και επίτρεψε απεριόριστη χρήση μπαταρίας.</string>
-    <string name="tip_bluetooth">Λειτουργεί στο ηχείο αλλά όχι με Bluetooth ή προσαρμογέα USB; Ορισμένα τηλέφωνα δεν μπορούν να εφαρμόσουν εφέ σε ήχο υψηλής ανάλυσης. Επίλεξε απλούστερο κωδικοποιητή Bluetooth, όπως SBC, ή απενεργοποίησε την έξοδο υψηλής ανάλυσης.</string>
     <string name="panel">Πίνακας ήχου</string>
     <string name="floating_button">Αιωρούμενο κουμπί</string>
     <string name="slot_media">Πολυμέσα</string>
@@ -242,18 +171,11 @@
     <string name="boost_app">Ενίσχυση %1$s</string>
     <string name="volume_of">Ένταση: %1$s</string>
     <string name="remove_app">Αφαίρεση: %1$s</string>
-    <string name="needs_dnd">Το Android προστατεύει αυτήν την ένταση. Μπορείς να επιτρέψεις την πρόσβαση στο Μην ενοχλείτε στις Ρυθμίσεις, Πίνακας και πλήκτρα έντασης.</string>
     <string name="keys_label">Πλήκτρα έντασης DownBooster</string>
     <string name="keys_description">Επιτρέπει στα πλήκτρα έντασης να ανοίγουν τα ρυθμιστικά του DownBooster και να ελέγχουν τη μουσική. Χειρίζεται μόνο τα πλήκτρα έντασης. Δεν μπορεί να διαβάσει την οθόνη σου και δεν στέλνει τίποτα πουθενά.</string>
-    <string name="keys_explanation">Το Android επιτρέπει μόνο σε υπηρεσία προσβασιμότητας να χρησιμοποιεί τα πλήκτρα έντασης. Το DownBooster τη χρησιμοποιεί μόνο για αυτά τα πλήκτρα: δεν μπορεί να διαβάσει την οθόνη σου και η εφαρμογή δεν έχει πρόσβαση στο διαδίκτυο.\n\nΣτην επόμενη σελίδα, επίλεξε Πλήκτρα έντασης DownBooster και ενεργοποίησέ το. Αν το Android πει ότι είναι περιορισμένη ρύθμιση, άνοιξε τις πληροφορίες εφαρμογής του DownBooster, πάτησε το μενού στο επάνω μέρος, επίλεξε να επιτρέπονται οι περιορισμένες ρυθμίσεις και δοκίμασε ξανά.</string>
     <string name="apps_title">Ένταση και ενίσχυση ανά εφαρμογή</string>
     <string name="per_app">Επιλογή εφαρμογών για ενίσχυση</string>
-    <string name="per_app_hint">Ανενεργό: ενισχύεται ό,τι ακούς. Ενεργό: κάθε εφαρμογή μπορεί να ενισχύεται ή όχι, με δική της ένταση. Λειτουργεί όσο η ενίσχυση είναι ενεργή.</string>
-    <string name="reach_all">Κάθε εφαρμογή που παίζει ήχο ελέγχεται ξεχωριστά, εκτός από μερικά παιχνίδια και ήχους συστήματος.</string>
-    <string name="reach_front">Οι εφαρμογές μουσικής που δηλώνουν την παρουσία τους ελέγχονται ξεχωριστά. Για τις άλλες, η επιλογή σου ισχύει για όλο τον ήχο όσο η εφαρμογή είναι ανοιχτή.</string>
-    <string name="reach_players">Τώρα ελέγχονται μόνο οι εφαρμογές μουσικής που δηλώνουν την παρουσία τους στο Android. Πάτησε παρακάτω για πρόσβαση σε άλλες εφαρμογές.</string>
     <string name="access">Πρόσβαση σε περισσότερες εφαρμογές</string>
-    <string name="access_hint">Η πρόσβαση χρήσης δείχνει στο DownBooster ποια εφαρμογή είναι ανοιχτή, ώστε η επιλογή σου να ισχύει όσο τη χρησιμοποιείς. Δεν χρησιμοποιείται για τίποτε άλλο.\n\nΓια να ελέγχεις κάθε εφαρμογή ξεχωριστά, ακόμη και στο παρασκήνιο, σύνδεσε μία φορά το τηλέφωνο σε υπολογιστή με εντοπισμό σφαλμάτων USB και εκτέλεσε:\n\n%1$s</string>
     <string name="usage_access">Πρόσβαση χρήσης</string>
     <string name="copy_command">Αντιγραφή εντολής</string>
     <string name="command_copied">Η εντολή αντιγράφηκε</string>
@@ -262,19 +184,13 @@
     <string name="add_app">Προσθήκη εφαρμογής</string>
     <string name="app_playing">Παίζει τώρα</string>
     <string name="panel_title">Πίνακας ήχου και πλήκτρα έντασης</string>
-    <string name="panel_hint">Ο πίνακας ανοίγει από το αιωρούμενο κουμπί και, αν το ενεργοποιήσεις, από τα πλήκτρα έντασης.</string>
     <string name="preview">Εμφάνιση πίνακα</string>
     <string name="volume_keys">Πλήκτρα έντασης</string>
     <string name="key_panel">Άνοιγμα πίνακα με τα πλήκτρα έντασης</string>
-    <string name="key_panel_hint">Οι κλήσεις, η οθόνη κλειδώματος και η κάμερα διατηρούν τα πλήκτρα έντασης του Android.</string>
     <string name="key_shortcuts">Συντομεύσεις πλήκτρων έντασης</string>
-    <string name="key_shortcuts_hint">Κράτα πατημένη την αύξηση έντασης για το επόμενο κομμάτι, τη μείωση για το προηγούμενο ή πάτησε και τα δύο για αναπαραγωγή ή παύση.</string>
     <string name="sliders">Ρυθμιστικά</string>
-    <string name="sliders_hint">Πρόσθεσε, αφαίρεσε και βάλε σε σειρά όσα δείχνει ο πίνακας. Μπορείς επίσης να κρατήσεις πατημένο ένα εικονίδιο ή κουμπί στον πίνακα και να το σύρεις.</string>
     <string name="dual">Διπλό ρυθμιστικό</string>
-    <string name="dual_hint" formatted="false">Δείχνει την ένταση μιας εφαρμογής δίπλα στην ένταση πολυμέσων όταν είναι κάτω από 100% και η εφαρμογή δεν έχει δικό της ρυθμιστικό.</string>
     <string name="dnd_access">Να επιτρέπεται η πρόσβαση στο Μην ενοχλείτε</string>
-    <string name="dnd_hint">Χρειάζεται μόνο για να κατεβεί η ένταση κουδουνίσματος ή ειδοποιήσεων στο αθόρυβο.</string>
     <string name="looks">Στιλ πίνακα</string>
     <string name="look_color">Χρώμα</string>
     <string name="look_light">Φως</string>
@@ -284,19 +200,12 @@
     <string name="move_up">Μετακίνηση πάνω: %1$s</string>
     <string name="move_down">Μετακίνηση κάτω: %1$s</string>
     <string name="add_slot">Προσθήκη: %1$s</string>
-    <string name="no_setting">Αυτό το τηλέφωνο δεν έχει αυτήν τη σελίδα ρυθμίσεων.</string>
     <string name="boost_step">Βήμα κουμπιών ενίσχυσης</string>
     <string name="volume_step">Βήμα κουμπιών έντασης</string>
-    <string name="step_hint">Πόσο αλλάζει ένα πάτημα του + ή του −. Το βήμα έντασης ισχύει και για τα πλήκτρα έντασης όταν ανοίγουν τον πίνακα.</string>
     <string name="manner">Σίγαση πολυμέσων στην αθόρυβη λειτουργία</string>
-    <string name="manner_hint">Κάνει σίγαση των πολυμέσων στο ηχείο όσο το τηλέφωνο είναι στο αθόρυβο ή στη δόνηση. Λειτουργεί όσο είναι ενεργή η ενίσχυση ή ο πίνακας των πλήκτρων έντασης.</string>
     <string name="type_gain">Απολαβή σε dB</string>
     <string name="eq_bands">Αριθμός ζωνών</string>
     <string name="eq_bands_phone">Του τηλεφώνου (%1$d)</string>
-    <string name="eq_bands_hint">Περισσότερες ζώνες δίνουν πιο λεπτό έλεγχο. Η Προηγμένη μέθοδος τις παίζει όλες· οι άλλες τις προσαρμόζουν στις ζώνες του τηλεφώνου. Σε ορισμένα τηλέφωνα οι χαμηλότερες ζώνες επικαλύπτονται εν μέρει.</string>
-    <string name="why_dnd">Προαιρετική. Μόνο για να κατεβεί η ένταση κουδουνίσματος ή ειδοποιήσεων στο αθόρυβο.</string>
-    <string name="why_usage">Προαιρετική. Μόνο για να φαίνεται ποια εφαρμογή είναι ανοιχτή όταν επιλέγεις εφαρμογές για ενίσχυση.</string>
-    <string name="why_dump">Προαιρετική και παρέχεται μόνο από υπολογιστή. Βρίσκει τον ήχο κάθε εφαρμογής, για ξεχωριστή ενίσχυση.</string>
     <string-array name="panel_colors">
         <item>Χρώμα θέματος</item>
         <item>Κόκκινο</item>
@@ -329,9 +238,6 @@
         <item>Δεξιά</item>
     </string-array>
     <string name="vibe_title">Μοτίβα δόνησης</string>
-    <string name="vibe_hint">Σχεδίασε στη γραμμή χρόνου: από αριστερά προς τα δεξιά είναι 2 δευτερόλεπτα, πιο ψηλά σημαίνει πιο δυνατά. Ή φτιάξ\' το με τα κουμπιά, ένα δέκατο του δευτερολέπτου τη φορά.</string>
-    <string name="vibe_no_strength">Σχεδίασε στη γραμμή χρόνου: από αριστερά προς τα δεξιά είναι 2 δευτερόλεπτα. Το τηλέφωνο δονείται με μία μόνο ισχύ, οπότε ασθενής, μέτρια και δυνατή είναι ίδιες.</string>
-    <string name="vibe_missing">Αυτό το τηλέφωνο δεν έχει μοτέρ δόνησης, οπότε τα μοτίβα σχεδιάζονται αλλά δεν γίνονται αισθητά.</string>
     <string name="vibe_timeline">Γραμμή χρόνου δόνησης</string>
     <string name="vibe_none">Παύση</string>
     <string name="vibe_low">Ασθενής</string>
@@ -340,15 +246,12 @@
     <string name="vibe_try">Δοκίμασέ το</string>
     <string name="vibe_clear">Εκκαθάριση</string>
     <string name="vibe_edit">Επεξεργασία</string>
-    <string name="vibe_full">Το μοτίβο είναι πλήρες. Μπορεί να διαρκεί 2 δευτερόλεπτα.</string>
     <string name="vibe_empty">Σχεδίασε πρώτα κάτι.</string>
     <string name="vibe_nothing">Δεν έχεις ακόμη αποθηκευμένα μοτίβα.</string>
     <string name="when_on">Όταν ενεργοποιείται η ενίσχυση</string>
     <string name="when_off">Όταν απενεργοποιείται η ενίσχυση</string>
     <string name="when_limit">Όταν η ενίσχυση φτάνει στο όριο</string>
-    <string name="vibe_scope">Αφορούν μόνο το DownBooster. Δεν αλλάζουν τον ήχο κλήσης ή άλλες εφαρμογές.</string>
     <string name="voice_title">Αλλαγή φωνής</string>
-    <string name="voice_hint">Ηχογράφησε τη φωνή σου, επίλεξε εφέ και μετά παίξε, αποθήκευσε ή κοινοποίησε. Λειτουργεί με ηχογραφήσεις που γίνονται εδώ, όχι σε κλήσεις ή άλλες εφαρμογές: το Android δεν επιτρέπει σε μια εφαρμογή να αλλάζει το μικρόφωνό τους.</string>
     <string name="voice_record">Ηχογράφηση</string>
     <string name="voice_stop">Διακοπή ηχογράφησης</string>
     <string name="voice_effect">Εφέ</string>
@@ -362,14 +265,11 @@
     <string name="voice_play">Αναπαραγωγή</string>
     <string name="voice_share">Κοινοποίηση</string>
     <string name="voice_saved">Η ηχογράφηση αποθηκεύτηκε</string>
-    <string name="voice_failed">Η ηχογράφηση απέτυχε. Ίσως άλλη εφαρμογή ή κλήση χρησιμοποιεί το μικρόφωνο.</string>
     <string name="voice_no_microphone">Η αλλαγή φωνής χρειάζεται το μικρόφωνο.</string>
     <string name="voice_delete_all">Διαγραφή όλων των ηχογραφήσεων</string>
     <string name="voice_delete_sure">Αυτό δεν αναιρείται.</string>
-    <string name="voice_privacy">Οι ηχογραφήσεις μένουν στην εφαρμογή, έως 3 λεπτά η καθεμία, μέχρι να τις διαγράψεις ή να καταργήσεις την εφαρμογή. Το μικρόφωνο είναι ενεργό μόνο όσο ηχογραφείς.</string>
     <string name="why_vibrate">Παίζει τα μοτίβα δόνησης που φτιάχνεις.</string>
     <string name="customize">Προσαρμογή αυτής της σελίδας</string>
-    <string name="customize_hint">Το μικρό αντίγραφο δείχνει πώς θα φαίνεται. Ο διακόπτης μένει πάντα πάνω.</string>
     <string name="customize_reset">Επιστροφή στην αρχική διάταξη</string>
     <string name="section_knob">Χειριστήριο ενίσχυσης</string>
     <string name="section_quick">Γρήγορα κουμπιά έντασης</string>
@@ -378,40 +278,26 @@
     <string name="section_presets">Προεπιλογές ισοσταθμιστή</string>
     <string name="panel_buttons">Κουμπιά πίνακα</string>
     <string name="together_title">Αναπαραγωγή πολλών εφαρμογών μαζί</string>
-    <string name="together_hint">Κανονικά μια εφαρμογή σταματά όταν ξεκινά άλλη. Όσες επιλέξεις εδώ δεν διακόπτουν πια τις άλλες, οπότε συνεχίζουν και οι δύο.</string>
     <string name="together_all">Επιλογή όλων των εφαρμογών</string>
-    <string name="together_all_sure">Επιλέγονται και οι %1$d εφαρμογές. Ορισμένες μπορεί να αρνηθούν να παίξουν. Μπορείς να το αναιρέσεις.</string>
     <string name="together_apply">Εφαρμογή αλλαγών</string>
     <string name="together_off">Απενεργοποίηση και επαναφορά όλων</string>
-    <string name="together_needs">Μια απλή εφαρμογή δεν επιτρέπεται να το αλλάξει. Χρειάζεται υπολογιστής συνδεδεμένος μία φορά με USB ή, αν προτιμάς, η δωρεάν εφαρμογή Shizuku. Το κουμπί Εφαρμογή αλλαγών δείχνει την εντολή.</string>
-    <string name="together_shizuku">Το Shizuku εκτελείται, οπότε το κουμπί Εφαρμογή αλλαγών λειτουργεί απευθείας.</string>
-    <string name="together_warning">Ορισμένες εφαρμογές αρνούνται να παίξουν έτσι ή χάνουν τα κουμπιά πολυμέσων. Τότε αφαίρεσε την εφαρμογή και εφάρμοσε ξανά τις αλλαγές. Απενεργοποίησέ το πριν καταργήσεις το DownBooster, γιατί η ρύθμιση μένει στο Android.</string>
     <string name="together_active">παίζει ταυτόχρονα</string>
     <string name="together_waiting">δεν εφαρμόστηκε ακόμη</string>
     <string name="together_undo_waiting">θα επαναφερθεί</string>
     <string name="together_done">Τέλος</string>
-    <string name="together_failed">Δεν λειτούργησε για όλες τις εφαρμογές. Έλεγξε τη λίστα και δοκίμασε ξανά.</string>
-    <string name="together_computer">Σύνδεσε το τηλέφωνο σε υπολογιστή με εντοπισμό σφαλμάτων USB και εκτέλεσε αυτό εκεί. Μετά επέστρεψε και πάτησε Τέλος, ώστε να μπορεί να αναιρεθεί αργότερα.</string>
     <string name="together_did_it">Τέλος</string>
     <string name="use_shizuku">Χρήση Shizuku</string>
-    <string name="why_shizuku">Προαιρετική. Μόνο αν χρησιμοποιείς την εφαρμογή Shizuku: το DownBooster μπορεί να της ζητά τις αλλαγές που επιλέγεις.</string>
-    <string name="effect_blocked">Ίσως δεν λειτουργεί: %1$s. Το Android κρατά ακόμη εφέ από πριν σταματήσει η εφαρμογή. Επανεκκίνησε το τηλέφωνο ή ενίσχυσε μεμονωμένες εφαρμογές.</string>
-    <string name="panel_buttons_hint">Πρόσθεσε, αφαίρεσε ή μετακίνησέ τα. Χωρίς το Κλείσιμο, πάτησε οπουδήποτε έξω από τον πίνακα για να κλείσει.</string>
     <string name="loud_ask">Ερώτηση πριν από τα +12 dB</string>
     <string name="group_boost">Ενίσχυση</string>
     <string name="group_boost_about">Μέγιστο, μπάσα, μέθοδος</string>
     <string name="group_volume">Ένταση ήχου</string>
     <string name="group_volume_about">Αθόρυβη λειτουργία, μέγεθος βημάτων</string>
     <string name="group_tools">Εφαρμογές και εργαλεία</string>
-    <string name="group_tools_about">Πολλές εφαρμογές μαζί, ένταση ανά εφαρμογή, αλλαγή φωνής</string>
     <string name="group_panel">Αιωρούμενα χειριστήρια</string>
-    <string name="group_panel_about">Αιωρούμενο κουμπί, πίνακας ήχου, πλήκτρα έντασης</string>
     <string name="group_look">Εμφάνιση</string>
     <string name="group_look_about">Γλώσσα, θέμα, διάταξη σελίδας, δόνηση</string>
     <string name="group_help">Βοήθεια και πληροφορίες</string>
-    <string name="group_help_about">Αναφορά προβλήματος, συμβουλές, ερωτήσεις, άδεια χρήσης</string>
     <string name="group_eq_more">Περισσότερες επιλογές ισοσταθμιστή</string>
-    <string name="group_eq_more_about">Αριθμός ζωνών, αποθηκευμένες προεπιλογές, εισαγωγή, αντιγραφή</string>
     <string name="group_sliders_about">Επιλογή και σειρά</string>
     <string name="group_looks_about">Χρώμα, φως, υφή, μέγεθος, πλευρά</string>
     <string name="group_keys_about">Άνοιγμα πίνακα, αλλαγή κομματιού</string>
@@ -421,16 +307,12 @@
     <string name="access_ways">Τρόποι πρόσβασης σε περισσότερες εφαρμογές</string>
     <string name="customize_boost">Διάταξη καρτελών και σελίδας Ενίσχυση</string>
     <string name="key_app">Τα πλήκτρα έντασης ελέγχουν την ανοιχτή εφαρμογή</string>
-    <string name="key_app_hint" formatted="false">Όσο μια εφαρμογή που ελέγχεις είναι ανοιχτή και παίζει, τα πλήκτρα αλλάζουν τη δική της ένταση και δεν πειράζουν την ένταση πολυμέσων. Στο 100% ανεβάζουν την ένταση πολυμέσων. Πρέπει να είναι ενεργά η ενίσχυση και η «Επιλογή εφαρμογών για ενίσχυση»· λειτουργεί καλύτερα με πρόσβαση χρήσης.</string>
     <string name="tabs">Καρτέλες</string>
     <string name="tabs_about">Σειρά για Ενίσχυση, Ισοσταθμιστή και Δοκιμή</string>
-    <string name="tabs_hint">Η πρώτη ανοίγει όταν ξεκινάς την εφαρμογή. Η Ενίσχυση και οι Ρυθμίσεις μένουν πάντα.</string>
     <string name="parts">Σελίδα Ενίσχυση</string>
-    <string name="parts_about">Καντράν ή μπάρα, μπάρα αναπαραγωγής, φάσμα και σειρά</string>
     <string name="group_timer">Χρονοδιακόπτης και απομνημόνευση ενίσχυσης</string>
     <string name="group_timer_about">Χρονοδιακόπτης: %1$s · Απομνημόνευση: %2$s</string>
     <string name="yes_on">Ενεργό</string>
-    <string name="no_sub_bass">Τα υπομπάσα είναι ανενεργά: το τηλέφωνο δεν έχει το απαιτούμενο εφέ.</string>
     <string name="volume">Ένταση ήχου</string>
     <string name="theme_amoled">Μαύρο AMOLED</string>
     <string name="theme_phone">Χρώματα ταπετσαρίας</string>
@@ -455,7 +337,6 @@
     <string name="back_phone_light">Χρώματα ταπετσαρίας, φωτεινά</string>
     <string name="accent">Κύριο χρώμα</string>
     <string name="accent_shade">Απόχρωση</string>
-    <string name="accent_hint">Αν ένα χρώμα διαβάζεται δύσκολα στο φόντο, χρησιμοποιείται η πλησιέστερη ευανάγνωστη απόχρωση.</string>
     <string-array name="eq_dial_styles">
         <item>Καντράν</item>
         <item>Μπάρες</item>
@@ -466,7 +347,6 @@
     <string name="eq_part_fine">Λεπτή ρύθμιση μίας ζώνης</string>
     <string name="eq_size">Ύψος ρυθμιστικών ζωνών</string>
     <string name="customize_eq">Διάταξη σελίδας Ισοσταθμιστής</string>
-    <string name="customize_eq_hint">Το μικρό αντίγραφο δείχνει πώς θα φαίνεται. Οι προεπιλογές και ο διακόπτης μένουν πάντα πάνω.</string>
     <string name="customize_eq_parts">Μέρη της σελίδας</string>
     <string name="customize_eq_parts_about">Μετακίνησε, κρύψε ή επανάφερέ τα</string>
     <string name="part_card">Κάρτες</string>
@@ -486,8 +366,6 @@
     <string name="part_widget_text">Κείμενο γραφικού στοιχείου</string>
     <string name="part_widget_level">Στάθμη ενίσχυσης γραφικού στοιχείου</string>
     <string name="exact_colors">Χρώματα πίνακα και κουμπιού (hex)</string>
-    <string name="exact_panel_about">Οποιοδήποτε χρώμα για τον πίνακα και το αιωρούμενο κουμπί</string>
-    <string name="exact_page">Αν αλλάξεις ένα από αυτά, γίνεται μέρος του «Το θέμα μου». Τα χρώματα που μένουν στο Αυτόματα προσαρμόζονται στα υπόλοιπα.</string>
     <string name="exact_pieces">Χρώματα καντράν και μπάρας (hex)</string>
     <string name="exact_windows">Χρώματα κουμπιού και γραφικού στοιχείου (hex)</string>
     <string name="exact_reset">Επαναφορά όλων των χρωμάτων στο αυτόματο</string>
@@ -496,11 +374,7 @@
     <string name="color_hue">Τόνος</string>
     <string name="color_strength">Κορεσμός</string>
     <string name="color_light">Φωτεινότητα</string>
-    <string name="color_format">Γράψε έξι χαρακτήρες από 0 έως 9 και A έως F, όπως FF3B3B.</string>
-    <string name="color_unseen">Δεν μπορεί να χρησιμοποιηθεί: κάτι θα γινόταν αόρατο.</string>
-    <string name="color_hard">Κάτι μπορεί να διαβάζεται δύσκολα με αυτό το χρώμα.</string>
     <string name="color_fine">Διαβάζεται εύκολα.</string>
-    <string name="floating_removed">Το αιωρούμενο κουμπί απενεργοποιήθηκε. Μπορείς να το ενεργοποιήσεις ξανά στις Ρυθμίσεις.</string>
     <string-array name="boost_shapes">
         <item>Στρογγυλό καντράν</item>
         <item>Μεγάλη μπάρα</item>
@@ -514,13 +388,10 @@
     <string name="exact_windows_about">Πίνακας ήχου, αιωρούμενο κουμπί και γραφικό στοιχείο</string>
     <string name="floating_hide">Απόκρυψη προς το παρόν</string>
     <string name="floating_off">Απενεργοποίηση</string>
-    <string name="floating_hidden">Το αιωρούμενο κουμπί κρύφτηκε. Επιστρέφει όταν ανοίξεις το DownBooster.</string>
-    <string name="other_eq">Είναι ενεργός και άλλος ισοσταθμιστής για %1$s. Προστίθεται σε όσα επιλέγεις εδώ, οπότε οι ρυθμίσεις μπορεί να ακούγονται λάθος ή να μοιάζουν χωρίς αποτέλεσμα. Απενεργοποίησέ τον στις ρυθμίσεις της εφαρμογής %1$s, συνήθως στον Ισοσταθμιστή, και παίξε ξανά.</string>
     <string name="open_app">Άνοιγμα: %1$s</string>
     <string name="keep_both">Διατήρηση και των δύο</string>
     <string name="manage_vibes">Τα αποθηκευμένα μοτίβα μου</string>
     <string name="phone_language">Χρήση της γλώσσας του τηλεφώνου</string>
     <string name="reset_app">Επαναφορά εφαρμογής</string>
-    <string name="reset_message">Θα διαγραφούν όλες οι ρυθμίσεις, οι αποθηκευμένες προεπιλογές, τα μοτίβα δόνησης και οι ηχογραφήσεις φωνής και η εφαρμογή θα ξεκινήσει σαν να εγκαταστάθηκε μόλις τώρα. Δεν μπορεί να αναιρεθεί. Εξαγάγετε ή κοινοποιήστε πρώτα ό,τι θέλετε να κρατήσετε. Οι άδειες Android δεν αλλάζουν.</string>
     <string name="reset_now">Διαγραφή και επανεκκίνηση</string>
 </resources>

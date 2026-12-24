@@ -32,15 +32,15 @@ class VoiceActivity : PageActivity() {
         savedInstanceState?.getString("saving")?.let { saving = File(voices.folder, File(it).name) }
         val page = openPage(R.string.voice_title)
         note(page, R.string.voice_hint)
-        button(page, { getString(if (voices.isRecording) R.string.voice_stop else R.string.voice_record) }) { toggleRecording() }
+        button(page, { say(if (voices.isRecording) R.string.voice_stop else R.string.voice_record) }) { toggleRecording() }
         choice(page, R.string.voice_effect, VoiceFx.entries.indices.toList(), { fx.ordinal }, {
             fx = VoiceFx.entries[it]
             stopPlaying()
             show()
-        }) { getString(VoiceFx.entries[it].label) }
+        }) { say(VoiceFx.entries[it].label) }
         list = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
         findViewById<ViewGroup>(page).addView(list)
-        button(page, { getString(R.string.voice_delete_all) }, { voices.all.isNotEmpty() && !voices.isRecording }) {
+        button(page, { say(R.string.voice_delete_all) }, { voices.all.isNotEmpty() && !voices.isRecording }) {
             confirm(R.string.voice_delete_all) {
                 stopPlaying()
                 voices.all.forEach { it.delete() }
@@ -95,9 +95,9 @@ class VoiceActivity : PageActivity() {
             val time = Date(file.nameWithoutExtension.toLongOrNull() ?: file.lastModified())
             val name = DateFormat.getMediumDateFormat(this).format(time) + ", " + DateFormat.getTimeFormat(this).format(time)
             val seconds = voices.seconds(file)
-            row.findViewById<TextView>(R.id.voice_name).text = getString(R.string.voice_name, name, seconds / 60, seconds % 60)
+            row.findViewById<TextView>(R.id.voice_name).text = say(R.string.voice_name, name, seconds / 60, seconds % 60)
             fun action(id: Int, label: Int, action: () -> Unit) = row.findViewById<Button>(id).apply {
-                contentDescription = getString(label) + ", " + name
+                contentDescription = say(label) + ", " + name
                 setOnClickListener { action() }
             }
             action(R.id.voice_play, if (file == playing) R.string.stop else R.string.voice_play) { play(file) }
@@ -115,7 +115,7 @@ class VoiceActivity : PageActivity() {
     }
 
     private fun confirm(title: Int, action: () -> Unit) {
-        AlertDialog.Builder(this).setTitle(title).setMessage(R.string.voice_delete_sure)
+        AlertDialog.Builder(this).setTitle(title).setMessage(say(R.string.voice_delete_sure))
             .setPositiveButton(R.string.delete) { _, _ ->
                 action()
                 listVoices()
@@ -175,7 +175,7 @@ class VoiceActivity : PageActivity() {
             val send = Intent(Intent.ACTION_SEND).setType("audio/wav").putExtra(Intent.EXTRA_STREAM, uri)
                 .addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
             send.clipData = ClipData.newRawUri(name, uri) // Carries the permission to the chosen app.
-            startActivity(Intent.createChooser(send, getString(R.string.voice_share)))
+            startActivity(Intent.createChooser(send, say(R.string.voice_share)))
         }
     }
 }

@@ -29,18 +29,15 @@
     <string name="presets">Mẫu có sẵn</string>
     <string name="save">Lưu</string>
     <string name="name">Tên</string>
-    <string name="save_hint">Lưu bằng tên đã có sẽ thay thế mẫu cũ.</string>
     <string name="copy">Sao chép đường cong</string>
     <string name="paste">Dán đường cong</string>
     <string name="copied">Đã sao chép đường cong</string>
     <string name="paste_failed">Bảng nhớ tạm không có đường cong GraphicEQ.</string>
-    <string name="paste_hint">Kéo ngang các thanh để vẽ đường cong, hoặc dán đường cong GraphicEQ, chẳng hạn bản hiệu chỉnh tai nghe của dự án AutoEq.</string>
     <string name="bass">Tăng âm trầm</string>
     <string name="surround">Bộ tạo âm vòm</string>
     <string name="max_boost">Mức khuếch đại tối đa</string>
     <string name="timer">Hẹn giờ tắt</string>
     <string name="minutes">%1$d phút</string>
-    <string name="outputs_hint">Loa, tai nghe có dây và Bluetooth đều nhớ cài đặt âm thanh riêng.</string>
     <string name="setting">%1$s: %2$s</string>
     <string name="boost_off">Khuếch đại đang tắt</string>
     <string name="boost_level">Khuếch đại %1$+.1f dB</string>
@@ -76,63 +73,39 @@
         <item>Phòng lớn</item>
         <item>Hội trường</item>
     </string-array>
-    <string name="headphone_hint">Bộ tạo âm vòm nghe rõ nhất bằng tai nghe. Loa điện thoại quá nhỏ để phát âm siêu trầm.</string>
     <string name="eq_missing">Điện thoại này không có bộ chỉnh âm mà DownBooster dùng được.</string>
-    <string name="effect_failed">%1$s không hoạt động: điện thoại này đã từ chối.</string>
-    <string name="effect_taken">%1$s không hoạt động: một ứng dụng âm thanh khác đã giành quyền điều khiển. Hãy đóng ứng dụng đó, rồi tắt và bật lại DownBooster.</string>
     <string name="engine">Phương thức khuếch đại</string>
     <string name="automatic">Tự động</string>
     <string name="loudness_enhancer">Tiêu chuẩn (LoudnessEnhancer)</string>
     <string name="dynamics_processing">Nâng cao (DynamicsProcessing)</string>
-    <string name="engine_hint">Nếu khuếch đại hoặc bộ chỉnh âm không có tác dụng, hãy chọn Nâng cao. Android có thể làm phương thức kia mất tác dụng khi ứng dụng nhạc dùng bộ chỉnh âm riêng. Thay đổi mục này sẽ đưa mức khuếch đại về 0 dB.</string>
     <string name="engine_now">Đang dùng: %1$s.</string>
     <string name="audible_title">Bạn có nghe thấy khuếch đại không?</string>
-    <string name="audible_message">Đôi khi Android bỏ qua khuếch đại mà không báo cho ứng dụng này. Nếu âm thanh không to hơn, DownBooster có thể dùng phương thức khác.</string>
     <string name="audible_yes">Có</string>
     <string name="audible_no">Không, đổi phương thức</string>
     <string name="check">Kiểm tra</string>
-    <string name="check_hint">Đo độ to thực tế của loa khi có và không có khuếch đại. Nhạc sẽ tạm dừng và một tiếng ù đều phát khoảng 15 giây ở âm lượng hiện tại. Để yên điện thoại trong phòng yên tĩnh, đừng che loa hoặc micrô.</string>
     <string name="check_start">Bắt đầu kiểm tra âm thanh</string>
     <string name="check_stop">Dừng</string>
     <string name="check_now">Mức trực tiếp</string>
     <string name="check_original">Gốc</string>
     <string name="check_boosted">Khuếch đại</string>
     <string name="check_idle">Hãy bật khuếch đại rồi bắt đầu kiểm tra.</string>
-    <string name="check_comparing">Đang so sánh. Tiếng ù sẽ chuyển qua lại giữa gốc và khuếch đại trong khoảng 15 giây.</string>
     <string name="check_result">Đo được: %1$s, đã đặt: %2$s.</string>
     <string name="check_works">Khuếch đại đang hoạt động.</string>
-    <string name="check_partly">To hơn nhưng thấp hơn mức đã đặt. Có thể loa đã đến giới hạn hoặc phòng ồn. Hãy thử giảm âm lượng nội dung.</string>
-    <string name="check_switch">Khuếch đại không tới được loa. Trong Cài đặt, đổi phương thức khuếch đại sang Nâng cao rồi kiểm tra lại.</string>
-    <string name="check_nothing">Không có khác biệt rõ ràng. Có thể loa đã đến giới hạn. Hãy giảm âm lượng nội dung và kiểm tra lại.</string>
-    <string name="check_silent">Micrô không nghe thấy gì. Hãy xem quyền truy cập micrô đã bật trong cài đặt nhanh của điện thoại chưa.</string>
-    <string name="check_failed">Micrô hoặc loa hiện không dùng được. Có thể ứng dụng khác hoặc cuộc gọi đang dùng.</string>
     <string name="check_no_permission">Bài kiểm tra âm thanh cần micrô.</string>
-    <string name="check_needs_boost">Trước tiên hãy tăng khuếch đại lên ít nhất +3 dB.</string>
-    <string name="check_needs_speaker">Tính năng này chỉ hoạt động với loa điện thoại.</string>
-    <string name="check_needs_volume">Trước tiên hãy tăng âm lượng nội dung một chút.</string>
-    <string name="check_noisy">Phòng ồn hơn điện thoại nên không đo được. Hãy tăng âm lượng hoặc tìm nơi yên tĩnh hơn rồi kiểm tra lại.</string>
-    <string name="check_privacy">Chỉ đo độ to. Không có âm thanh nào được ghi hay lưu, và ứng dụng này không có quyền truy cập internet. Các mức chỉ là tương đối, không phải máy đo đã hiệu chuẩn.</string>
     <string name="thanks">Được rồi, cảm ơn!</string>
     <string name="method_switched">Đã chuyển sang phương thức khác</string>
-    <string name="method_switched_message">Khuếch đại đã về 0 dB. Bây giờ hãy tăng lên %1$s và nghe lại.</string>
     <string name="set_boost">Đặt %1$s</string>
     <string name="do_it_myself">Tôi sẽ tự chỉnh</string>
     <string name="sorry">Rất tiếc, điện thoại này cần được sửa lỗi</string>
-    <string name="sorry_message">Cả hai phương thức đều không hoạt động. Báo cáo kèm kiểu điện thoại của bạn sẽ giúp chúng tôi sửa lỗi.</string>
     <string name="not_now">Để sau</string>
     <string name="report">Báo cáo sự cố</string>
-    <string name="report_public">Mở GitHub sẽ sao chép báo cáo này nhưng không gửi gì cả. Nếu muốn báo cáo, hãy dán vào đó. Báo cáo trên GitHub là công khai và cần tài khoản GitHub. Hãy đọc trước:</string>
-    <string name="report_copy_only">Không có gì được gửi đi. Bạn có thể sao chép báo cáo này và tự chia sẻ:</string>
     <string name="copy_report">Sao chép</string>
     <string name="open_github">Mở GitHub</string>
     <string name="report_copied">Đã sao chép báo cáo</string>
     <string name="open_for_more">Mở ứng dụng để vượt quá +12 dB.</string>
     <string name="floating">Nút nổi</string>
-    <string name="floating_hint">Một nút nhỏ nằm trên các ứng dụng khác khi khuếch đại đang bật. Chạm để mở thanh trượt, kéo để di chuyển, hoặc giữ rồi trượt lên xuống để đổi mức khuếch đại. Thả vào × để ẩn cho đến khi mở lại DownBooster, hoặc vào biểu tượng nguồn để tắt.</string>
-    <string name="floating_permission">Hãy cho phép DownBooster hiển thị trên các ứng dụng khác rồi quay lại.</string>
     <string name="limit_note">Hầu hết nhạc đã gần mức tối đa, nên khuếch đại quá +12 dB chủ yếu giúp âm thanh nhỏ.</string>
     <string name="loud_title">Vượt quá +12 dB?</string>
-    <string name="loud_warning">Khuếch đại nhiều như vậy có thể làm méo tiếng, hỏng loa và hại thính giác. Hãy tăng từ từ.</string>
     <string name="loud_accept">Cho phép</string>
     <string name="loud_decline">Giữ ở +12 dB</string>
     <string name="mute">Tắt tiếng</string>
@@ -147,24 +120,16 @@
     <string name="delete">Xóa</string>
     <string name="no_saved">Bạn chưa lưu mẫu nào.</string>
     <string name="name_taken">Đã có mẫu khác dùng tên đó.</string>
-    <string name="wrong_bands">Mẫu đó được tạo cho bộ chỉnh âm khác.</string>
     <string name="file_failed">Không dùng được tệp đó.</string>
     <string name="exported">Đã xuất mẫu</string>
     <string name="imported">Số mẫu đã nhập: %1$d</string>
     <string name="sub_bass">Âm siêu trầm</string>
     <string name="help_for">Giới thiệu về %1$s</string>
-    <string name="bass_help">Làm các nốt trầm mạnh hơn, như trống và guitar bass. Nếu tiếng bị rè, hãy giảm xuống.</string>
-    <string name="sub_bass_help">Chỉ nâng những nốt trầm sâu nhất. Loa điện thoại không phát được, nên hãy dùng tai nghe tốt hoặc loa lớn.</string>
-    <string name="surround_help">Làm âm thanh rộng hơn, như thể nhạc ở quanh bạn. Dùng được với tai nghe và loa, rõ nhất bằng tai nghe.</string>
     <string name="clear_voices">Giọng nói rõ</string>
-    <string name="clear_voices_about">Làm lời nói nhỏ to hơn và kìm lại âm thanh lớn đột ngột. Phù hợp để xem phim, nghe podcast và lúc đêm khuya.</string>
-    <string name="no_surround">Bộ tạo âm vòm đang tắt: điện thoại này không có hiệu ứng đó.</string>
-    <string name="no_bass">Âm trầm đang tắt: điện thoại này không có hiệu ứng đó.</string>
     <string name="paused">Đã tạm dừng khuếch đại</string>
     <string name="turn_on">Bật</string>
     <string name="stop">Dừng</string>
     <string name="memory">Nhớ mức khuếch đại</string>
-    <string name="memory_hint">Tắt: luôn bắt đầu ở 0 dB. Bật: bắt đầu ở mức gần nhất, nhưng không bao giờ quá +12 dB.</string>
     <string name="bass_intensity">Cường độ âm trầm</string>
     <string name="vibration">Độ mạnh của rung</string>
     <string name="theme">Giao diện</string>
@@ -175,58 +140,22 @@
     <string name="language">Ngôn ngữ</string>
     <string name="system_language">Giống điện thoại</string>
     <string name="spectrum">Thanh phổ âm</string>
-    <string name="spectrum_hint">Các thanh trên trang Khuếch đại chạy theo nhạc, đo trước khi khuếch đại.</string>
-    <string name="spectrum_explanation">Android yêu cầu quyền micrô trước khi ứng dụng được xem âm thanh đang phát. Các thanh đọc chính bản nhạc, không phải micrô. Không có gì được ghi hay lưu, và ứng dụng này không có quyền truy cập internet.</string>
-    <string name="spectrum_no_permission">Thanh phổ âm cần quyền micrô.</string>
-    <string name="spectrum_failed">Điện thoại này không cho phép thanh phổ âm.</string>
     <string name="go_on">Tiếp tục</string>
     <string name="faq">Hỏi và đáp</string>
     <string name="permissions">Quyền</string>
     <string name="source">Mã nguồn</string>
-    <string name="source_unpublished">Mã nguồn chưa được đăng trên mạng.</string>
     <string name="license">Giấy phép: AGPL-3.0-or-later</string>
-    <string name="why_audio">Áp dụng khuếch đại và bộ chỉnh âm, đồng thời đổi âm lượng nội dung.</string>
-    <string name="why_service">Giữ khuếch đại hoạt động khi bạn dùng ứng dụng khác.</string>
-    <string name="why_notifications">Không bắt buộc. Hiện điều khiển khuếch đại trong thông báo.</string>
     <string name="why_overlay">Không bắt buộc. Chỉ dành cho nút nổi.</string>
-    <string name="why_microphone">Không bắt buộc. Chỉ dành cho kiểm tra âm thanh, thanh phổ âm và đổi giọng. Chỉ tính năng đổi giọng lưu âm thanh, và chỉ khi bạn nhấn Ghi âm.</string>
     <string name="why_unknown">Do Android thêm vào, ứng dụng này không dùng.</string>
-    <string name="no_internet">DownBooster không có quyền internet nên không thể gửi gì đi đâu.</string>
     <string-array name="vibration_levels">
         <item>Tắt</item>
         <item>Nhẹ</item>
         <item>Vừa</item>
         <item>Mạnh</item>
     </string-array>
-    <string-array name="faq">
-        <item>Vì sao không to hơn?</item>
-        <item>Một số điện thoại bỏ qua hiệu ứng của Android. Trong Cài đặt, đổi phương thức khuếch đại sang Nâng cao, rồi dùng trang Kiểm tra để đo sự khác biệt.</item>
-        <item>Vì sao trên +12 dB ít khác biệt?</item>
-        <item>Hầu hết nhạc đã gần mức tối đa nên không còn khoảng trống. Khuếch đại thêm chủ yếu giúp video và bản ghi nhỏ tiếng.</item>
-        <item>Có an toàn không?</item>
-        <item>Âm thanh lớn có thể hại thính giác, và khuếch đại mạnh có thể làm hỏng loa nhỏ. Hãy tăng từ từ và giảm nếu bị rè.</item>
-        <item>Các nút nhanh làm gì?</item>
-        <item>Đến 100% chúng đặt âm lượng nội dung mà không khuếch đại. Trên 100% chúng đặt âm lượng tối đa cộng thêm khuếch đại, đến mức tối đa của bạn.</item>
-        <item>Vì sao bộ chỉnh âm ngừng hoạt động?</item>
-        <item>Có thể ứng dụng âm thanh khác đã giành quyền, hoặc ứng dụng nhạc dùng bộ chỉnh âm riêng. Hãy đóng ứng dụng kia hoặc chọn Nâng cao.</item>
-        <item>Có khuếch đại cuộc gọi không?</item>
-        <item>Không. Android không cho ứng dụng thay đổi âm thanh cuộc gọi.</item>
-        <item>Vì sao khuếch đại bắt đầu ở 0 dB?</item>
-        <item>Để mức to không bao giờ làm bạn giật mình. Bạn có thể bật Nhớ mức khuếch đại trong Cài đặt.</item>
-    </string-array>
     <string name="tips">Mẹo cho điện thoại này</string>
     <string name="app_settings">Cài đặt ứng dụng</string>
     <string name="background_start">Khởi động nền</string>
-    <string name="floating_unavailable">Điện thoại này không cho ứng dụng hiện nút nổi.</string>
-    <string name="tip_samsung">Samsung: nếu khuếch đại nghe không đúng hoặc không có tác dụng, mở Cài đặt &gt; Âm thanh và rung &gt; Chất lượng âm thanh và hiệu ứng. Tắt Dolby Atmos, và nếu có bộ nâng cấp UHQ thì chỉ đặt nâng cấp bit. Ứng dụng Sound Assistant cũng có thể gây ảnh hưởng.</string>
-    <string name="tip_xiaomi">Xiaomi, Redmi và POCO: nếu khuếch đại hoặc bộ chỉnh âm không có tác dụng, tìm Dolby Atmos hoặc hiệu ứng âm thanh trong Cài đặt và tắt đi. Nếu khuếch đại tự dừng, hãy cho phép Tự khởi chạy và đặt tiết kiệm pin của ứng dụng này thành không hạn chế.</string>
-    <string name="tip_oppo">OnePlus, OPPO và realme: nếu khuếch đại hoặc bộ chỉnh âm không có tác dụng, tìm Dolby Atmos hoặc OReality trong Cài đặt và tắt đi. Nếu khuếch đại tự dừng, hãy cho phép hoạt động nền trong cài đặt pin của ứng dụng này.</string>
-    <string name="tip_huawei">Huawei và Honor: nếu khuếch đại hoặc bộ chỉnh âm không có tác dụng, tìm hiệu ứng âm thanh, chẳng hạn Histen, trong Cài đặt và tắt đi. Nếu khuếch đại tự dừng, hãy đặt ứng dụng này thành quản lý thủ công trong mục Khởi chạy ứng dụng và cho phép chạy nền.</string>
-    <string name="tip_sony">Sony: nếu khuếch đại hoặc bộ chỉnh âm không có tác dụng, hãy tắt Dolby Atmos, DSEE và các hiệu ứng tương tự trong cài đặt âm thanh.</string>
-    <string name="tip_dolby">Nếu khuếch đại hoặc bộ chỉnh âm không có tác dụng, tìm Dolby Atmos, hiệu ứng âm thanh hoặc cải thiện âm thanh trong Cài đặt và tắt đi.</string>
-    <string name="tip_other_apps">Không thay đổi gì? Chọn Nâng cao làm phương thức khuếch đại và đóng các ứng dụng chỉnh âm hoặc khuếch đại khác. Sau đó dùng trang Kiểm tra để xem khuếch đại có tới loa không.</string>
-    <string name="tip_battery">Tự dừng? Nhiều điện thoại đóng ứng dụng để tiết kiệm pin. Mở cài đặt của ứng dụng này bên dưới và cho phép dùng pin không hạn chế.</string>
-    <string name="tip_bluetooth">Dùng được với loa nhưng không được với Bluetooth hoặc bộ chuyển USB? Một số điện thoại không áp dụng được hiệu ứng cho âm thanh độ phân giải cao. Hãy chọn codec Bluetooth đơn giản hơn, như SBC, hoặc tắt đầu ra độ phân giải cao.</string>
     <string name="panel">Bảng âm thanh</string>
     <string name="floating_button">Nút nổi</string>
     <string name="slot_media">Nội dung</string>
@@ -242,18 +171,11 @@
     <string name="boost_app">Khuếch đại %1$s</string>
     <string name="volume_of">Âm lượng của %1$s</string>
     <string name="remove_app">Bỏ %1$s</string>
-    <string name="needs_dnd">Android bảo vệ âm lượng này. Bạn có thể cho phép quyền Không làm phiền trong Cài đặt, mục Bảng và phím âm lượng.</string>
     <string name="keys_label">Phím âm lượng DownBooster</string>
     <string name="keys_description">Cho phép phím âm lượng mở thanh trượt của DownBooster và điều khiển nhạc. Chỉ xử lý phím âm lượng. Không thể đọc màn hình và không gửi gì đi đâu.</string>
-    <string name="keys_explanation">Android chỉ cho dịch vụ hỗ trợ tiếp cận dùng phím âm lượng. DownBooster chỉ dùng dịch vụ này cho các phím đó: nó không thể đọc màn hình của bạn, và ứng dụng không có quyền truy cập internet.\n\nỞ trang tiếp theo, chọn Phím âm lượng DownBooster và bật lên. Nếu Android báo đây là chế độ cài đặt bị hạn chế, mở Thông tin ứng dụng của DownBooster, chạm menu ở trên cùng, chọn Cho phép chế độ cài đặt bị hạn chế rồi thử lại.</string>
     <string name="apps_title">Âm lượng và khuếch đại từng ứng dụng</string>
     <string name="per_app">Chọn ứng dụng để khuếch đại</string>
-    <string name="per_app_hint">Tắt: khuếch đại mọi thứ bạn nghe. Bật: mỗi ứng dụng có thể được khuếch đại hoặc không, với âm lượng riêng. Hoạt động khi khuếch đại đang bật.</string>
-    <string name="reach_all">Mọi ứng dụng phát âm thanh đều điều khiển riêng được, trừ vài trò chơi và âm thanh hệ thống.</string>
-    <string name="reach_front">Trình phát nhạc tự thông báo được điều khiển riêng. Với ứng dụng khác, lựa chọn của bạn áp dụng cho mọi âm thanh khi ứng dụng đó đang mở.</string>
-    <string name="reach_players">Hiện chỉ điều khiển được trình phát nhạc tự thông báo với Android. Chạm bên dưới để với tới ứng dụng khác.</string>
     <string name="access">Với tới nhiều ứng dụng hơn</string>
-    <string name="access_hint">Quyền truy cập dữ liệu sử dụng cho DownBooster biết ứng dụng nào đang mở, để lựa chọn của bạn có hiệu lực khi dùng ứng dụng đó. Không dùng cho việc gì khác.\n\nĐể điều khiển riêng từng ứng dụng, kể cả khi chạy nền, hãy kết nối điện thoại với máy tính một lần bằng gỡ lỗi USB và chạy:\n\n%1$s</string>
     <string name="usage_access">Quyền truy cập dữ liệu sử dụng</string>
     <string name="copy_command">Sao chép lệnh</string>
     <string name="command_copied">Đã sao chép lệnh</string>
@@ -262,19 +184,13 @@
     <string name="add_app">Thêm ứng dụng</string>
     <string name="app_playing">Đang phát</string>
     <string name="panel_title">Bảng âm thanh và phím âm lượng</string>
-    <string name="panel_hint">Bảng mở từ nút nổi, và từ phím âm lượng nếu bạn bật tùy chọn đó.</string>
     <string name="preview">Hiện bảng</string>
     <string name="volume_keys">Phím âm lượng</string>
     <string name="key_panel">Mở bảng này bằng phím âm lượng</string>
-    <string name="key_panel_hint">Cuộc gọi, màn hình khóa và máy ảnh vẫn dùng phím âm lượng của Android.</string>
     <string name="key_shortcuts">Lối tắt phím âm lượng</string>
-    <string name="key_shortcuts_hint">Giữ tăng âm lượng để sang bài tiếp theo, giảm âm lượng để về bài trước, hoặc nhấn cả hai để phát hoặc tạm dừng.</string>
     <string name="sliders">Thanh trượt</string>
-    <string name="sliders_hint">Thêm, bỏ và sắp xếp những gì bảng hiển thị. Bạn cũng có thể giữ một biểu tượng hoặc nút ngay trong bảng rồi kéo.</string>
     <string name="dual">Thanh trượt đôi</string>
-    <string name="dual_hint" formatted="false">Hiện âm lượng riêng của ứng dụng cạnh âm lượng nội dung khi dưới 100% và ứng dụng không có thanh trượt riêng.</string>
     <string name="dnd_access">Cho phép quyền Không làm phiền</string>
-    <string name="dnd_hint">Chỉ cần để kéo âm lượng chuông hoặc thông báo về im lặng.</string>
     <string name="looks">Kiểu bảng</string>
     <string name="look_color">Màu</string>
     <string name="look_light">Ánh sáng</string>
@@ -284,19 +200,12 @@
     <string name="move_up">Chuyển %1$s lên</string>
     <string name="move_down">Chuyển %1$s xuống</string>
     <string name="add_slot">Thêm %1$s</string>
-    <string name="no_setting">Điện thoại này không có trang cài đặt đó.</string>
     <string name="boost_step">Bước của nút khuếch đại</string>
     <string name="volume_step">Bước của nút âm lượng</string>
-    <string name="step_hint">Mức thay đổi mỗi lần nhấn + hoặc −. Bước âm lượng cũng áp dụng cho phím âm lượng khi chúng mở bảng.</string>
     <string name="manner">Tắt tiếng nội dung ở chế độ im lặng</string>
-    <string name="manner_hint">Tắt tiếng nội dung trên loa khi điện thoại ở chế độ im lặng hoặc rung. Hoạt động khi khuếch đại hoặc bảng phím âm lượng đang bật.</string>
     <string name="type_gain">Độ tăng theo dB</string>
     <string name="eq_bands">Số dải</string>
     <string name="eq_bands_phone">Của điện thoại này (%1$d)</string>
-    <string name="eq_bands_hint">Càng nhiều dải càng chỉnh tinh hơn. Phương thức Nâng cao phát tất cả; phương thức khác khớp chúng vào các dải của điện thoại. Trên một số điện thoại, các dải thấp nhất chồng lên nhau một phần.</string>
-    <string name="why_dnd">Không bắt buộc. Chỉ để kéo âm lượng chuông hoặc thông báo về im lặng.</string>
-    <string name="why_usage">Không bắt buộc. Chỉ để biết ứng dụng nào đang mở khi bạn chọn ứng dụng để khuếch đại.</string>
-    <string name="why_dump">Không bắt buộc, và chỉ máy tính mới cấp được. Tìm âm thanh của từng ứng dụng để khuếch đại riêng.</string>
     <string-array name="panel_colors">
         <item>Màu giao diện</item>
         <item>Đỏ</item>
@@ -329,9 +238,6 @@
         <item>Phải</item>
     </string-array>
     <string name="vibe_title">Mẫu rung</string>
-    <string name="vibe_hint">Vẽ trên dòng thời gian: từ trái sang phải là 2 giây, càng cao càng mạnh. Hoặc tạo bằng các nút, mỗi lần một phần mười giây.</string>
-    <string name="vibe_no_strength">Vẽ trên dòng thời gian: từ trái sang phải là 2 giây. Điện thoại này chỉ rung được một mức, nên yếu, vừa và mạnh đều như nhau.</string>
-    <string name="vibe_missing">Điện thoại này không có mô-tơ rung nên có thể vẽ mẫu nhưng không cảm nhận được.</string>
     <string name="vibe_timeline">Dòng thời gian rung</string>
     <string name="vibe_none">Nghỉ</string>
     <string name="vibe_low">Yếu</string>
@@ -340,15 +246,12 @@
     <string name="vibe_try">Thử</string>
     <string name="vibe_clear">Xóa hết</string>
     <string name="vibe_edit">Sửa</string>
-    <string name="vibe_full">Mẫu đã đầy. Mẫu dài tối đa 2 giây.</string>
     <string name="vibe_empty">Hãy vẽ gì đó trước.</string>
     <string name="vibe_nothing">Bạn chưa lưu mẫu rung nào.</string>
     <string name="when_on">Khi khuếch đại bật</string>
     <string name="when_off">Khi khuếch đại tắt</string>
     <string name="when_limit">Khi khuếch đại chạm giới hạn</string>
-    <string name="vibe_scope">Chỉ dành cho DownBooster. Nhạc chuông và ứng dụng khác không thay đổi.</string>
     <string name="voice_title">Đổi giọng</string>
-    <string name="voice_hint">Ghi giọng của bạn, chọn hiệu ứng, rồi phát, lưu hoặc chia sẻ. Dùng được với bản ghi tạo ở đây, không dùng trong cuộc gọi hay ứng dụng khác: Android không cho ứng dụng thay đổi micrô của chúng.</string>
     <string name="voice_record">Ghi âm</string>
     <string name="voice_stop">Dừng ghi</string>
     <string name="voice_effect">Hiệu ứng</string>
@@ -362,14 +265,11 @@
     <string name="voice_play">Phát</string>
     <string name="voice_share">Chia sẻ</string>
     <string name="voice_saved">Đã lưu bản ghi</string>
-    <string name="voice_failed">Ghi âm không thành công. Có thể ứng dụng khác hoặc cuộc gọi đang dùng micrô.</string>
     <string name="voice_no_microphone">Tính năng đổi giọng cần micrô.</string>
     <string name="voice_delete_all">Xóa tất cả bản ghi</string>
     <string name="voice_delete_sure">Không thể hoàn tác việc này.</string>
-    <string name="voice_privacy">Bản ghi nằm trong ứng dụng này, mỗi bản tối đa 3 phút, cho đến khi bạn xóa chúng hoặc gỡ ứng dụng. Micrô chỉ bật khi bạn ghi âm.</string>
     <string name="why_vibrate">Phát các mẫu rung bạn tạo.</string>
     <string name="customize">Tùy chỉnh trang này</string>
-    <string name="customize_hint">Bản thu nhỏ cho thấy trang sẽ trông thế nào. Công tắc bật/tắt luôn ở trên cùng.</string>
     <string name="customize_reset">Về bố cục ban đầu</string>
     <string name="section_knob">Điều khiển khuếch đại</string>
     <string name="section_quick">Nút âm lượng nhanh</string>
@@ -378,40 +278,26 @@
     <string name="section_presets">Mẫu bộ chỉnh âm</string>
     <string name="panel_buttons">Nút của bảng</string>
     <string name="together_title">Phát nhiều ứng dụng cùng lúc</string>
-    <string name="together_hint">Bình thường một ứng dụng tạm dừng khi ứng dụng khác bắt đầu. Ứng dụng được chọn ở đây không còn ngắt ứng dụng khác nên cả hai cùng phát.</string>
     <string name="together_all">Chọn tất cả ứng dụng</string>
-    <string name="together_all_sure">Thao tác này chọn cả %1$d ứng dụng. Một số có thể không chịu phát. Bạn có thể hoàn tác.</string>
     <string name="together_apply">Áp dụng</string>
     <string name="together_off">Tắt và khôi phục tất cả</string>
-    <string name="together_needs">Ứng dụng thường không được phép thay đổi mục này. Cần kết nối máy tính một lần qua USB, hoặc dùng ứng dụng miễn phí Shizuku nếu bạn thích. Áp dụng sẽ hiện lệnh.</string>
-    <string name="together_shizuku">Shizuku đang chạy nên Áp dụng hoạt động trực tiếp.</string>
-    <string name="together_warning">Một số ứng dụng không chịu phát kiểu này hoặc mất nút điều khiển nội dung. Nếu vậy, hãy bỏ ứng dụng đó và áp dụng lại. Hãy tắt mục này trước khi gỡ DownBooster, vì cài đặt vẫn nằm lại trong Android.</string>
     <string name="together_active">phát cùng</string>
     <string name="together_waiting">chưa áp dụng</string>
     <string name="together_undo_waiting">sẽ được khôi phục</string>
     <string name="together_done">Xong</string>
-    <string name="together_failed">Không thành công với mọi ứng dụng. Hãy xem danh sách và thử lại.</string>
-    <string name="together_computer">Kết nối điện thoại với máy tính bằng gỡ lỗi USB và chạy lệnh này ở đó. Sau đó quay lại và chạm Xong để có thể hoàn tác về sau.</string>
     <string name="together_did_it">Xong</string>
     <string name="use_shizuku">Dùng Shizuku</string>
-    <string name="why_shizuku">Không bắt buộc. Chỉ khi bạn dùng ứng dụng Shizuku: cho DownBooster nhờ nó thực hiện những thay đổi bạn chọn.</string>
-    <string name="effect_blocked">%1$s có thể không hoạt động: Android vẫn giữ hiệu ứng từ trước khi ứng dụng này bị dừng. Hãy khởi động lại điện thoại, hoặc khuếch đại từng ứng dụng.</string>
-    <string name="panel_buttons_hint">Thêm, bỏ hoặc di chuyển chúng. Nếu không có nút Đóng, chạm bên ngoài bảng để đóng.</string>
     <string name="loud_ask">Hỏi trước khi vượt quá +12 dB</string>
     <string name="group_boost">Khuếch đại</string>
     <string name="group_boost_about">Tối đa, âm trầm, phương thức</string>
     <string name="group_volume">Âm lượng</string>
     <string name="group_volume_about">Chế độ im lặng, độ lớn mỗi bước</string>
     <string name="group_tools">Ứng dụng và công cụ</string>
-    <string name="group_tools_about">Nhiều ứng dụng cùng lúc, âm lượng từng ứng dụng, đổi giọng</string>
     <string name="group_panel">Điều khiển nổi</string>
-    <string name="group_panel_about">Nút nổi, bảng âm thanh, phím âm lượng</string>
     <string name="group_look">Giao diện và cảm giác</string>
     <string name="group_look_about">Ngôn ngữ, giao diện, bố cục, rung</string>
     <string name="group_help">Trợ giúp và giới thiệu</string>
-    <string name="group_help_about">Báo cáo sự cố, mẹo, câu hỏi, giấy phép</string>
     <string name="group_eq_more">Thêm tùy chọn bộ chỉnh âm</string>
-    <string name="group_eq_more_about">Số dải, mẫu đã lưu, nhập, sao chép</string>
     <string name="group_sliders_about">Chọn và sắp xếp</string>
     <string name="group_looks_about">Màu, ánh sáng, họa tiết, kích thước, bên</string>
     <string name="group_keys_about">Mở bảng, chuyển bài</string>
@@ -421,16 +307,12 @@
     <string name="access_ways">Cách với tới nhiều ứng dụng hơn</string>
     <string name="customize_boost">Sắp xếp các thẻ và trang Khuếch đại</string>
     <string name="key_app">Phím âm lượng điều khiển ứng dụng đang mở</string>
-    <string name="key_app_hint" formatted="false">Khi ứng dụng bạn điều khiển đang mở và phát, các phím đổi âm lượng riêng của nó và giữ nguyên âm lượng nội dung. Ở 100% chúng tăng âm lượng nội dung. Cần bật khuếch đại và \"Chọn ứng dụng để khuếch đại\", tốt nhất khi có quyền truy cập dữ liệu sử dụng.</string>
     <string name="tabs">Thẻ</string>
     <string name="tabs_about">Thứ tự của Khuếch đại, Bộ chỉnh âm và Kiểm tra</string>
-    <string name="tabs_hint">Thẻ đầu tiên mở khi bạn khởi động ứng dụng. Khuếch đại và Cài đặt luôn được giữ lại.</string>
     <string name="parts">Trang Khuếch đại</string>
-    <string name="parts_about">Núm hoặc thanh, thanh trình phát, phổ âm và thứ tự</string>
     <string name="group_timer">Hẹn giờ tắt và nhớ khuếch đại</string>
     <string name="group_timer_about">Hẹn giờ: %1$s · Nhớ: %2$s</string>
     <string name="yes_on">Bật</string>
-    <string name="no_sub_bass">Âm siêu trầm đang tắt: điện thoại này không có hiệu ứng cần thiết.</string>
     <string name="volume">Âm lượng</string>
     <string name="theme_amoled">Đen AMOLED</string>
     <string name="theme_phone">Màu hình nền</string>
@@ -455,7 +337,6 @@
     <string name="back_phone_light">Màu hình nền, sáng</string>
     <string name="accent">Màu chính</string>
     <string name="accent_shade">Sắc độ</string>
-    <string name="accent_hint">Nếu một màu khó đọc trên nền, sắc độ dễ đọc gần nhất sẽ được dùng.</string>
     <string-array name="eq_dial_styles">
         <item>Núm xoay</item>
         <item>Thanh</item>
@@ -466,7 +347,6 @@
     <string name="eq_part_fine">Chỉnh tinh một dải</string>
     <string name="eq_size">Chiều cao thanh trượt dải</string>
     <string name="customize_eq">Sắp xếp trang Bộ chỉnh âm</string>
-    <string name="customize_eq_hint">Bản thu nhỏ cho thấy trang sẽ trông thế nào. Mẫu và công tắc luôn ở trên cùng.</string>
     <string name="customize_eq_parts">Các phần của trang</string>
     <string name="customize_eq_parts_about">Di chuyển, ẩn hoặc đưa chúng trở lại</string>
     <string name="part_card">Thẻ nội dung</string>
@@ -486,8 +366,6 @@
     <string name="part_widget_text">Chữ tiện ích</string>
     <string name="part_widget_level">Mức khuếch đại trên tiện ích</string>
     <string name="exact_colors">Màu bảng và nút (hex)</string>
-    <string name="exact_panel_about">Màu bất kỳ cho bảng và nút nổi</string>
-    <string name="exact_page">Đổi một màu ở đây sẽ đưa nó vào Giao diện của tôi. Màu để Tự động sẽ hợp theo các màu khác.</string>
     <string name="exact_pieces">Màu núm và thanh (hex)</string>
     <string name="exact_windows">Màu nút nổi và tiện ích (hex)</string>
     <string name="exact_reset">Đưa mọi màu về tự động</string>
@@ -496,11 +374,7 @@
     <string name="color_hue">Tông màu</string>
     <string name="color_strength">Độ đậm</string>
     <string name="color_light">Độ sáng</string>
-    <string name="color_format">Nhập sáu ký tự từ 0 đến 9 và A đến F, ví dụ FF3B3B.</string>
-    <string name="color_unseen">Không dùng được: có thứ sẽ trở nên vô hình.</string>
-    <string name="color_hard">Có thể có chỗ khó đọc với màu này.</string>
     <string name="color_fine">Dễ đọc.</string>
-    <string name="floating_removed">Đã tắt nút nổi. Bạn có thể bật lại trong Cài đặt.</string>
     <string-array name="boost_shapes">
         <item>Núm tròn</item>
         <item>Thanh lớn</item>
@@ -514,13 +388,10 @@
     <string name="exact_windows_about">Bảng âm thanh, nút nổi và tiện ích</string>
     <string name="floating_hide">Tạm ẩn</string>
     <string name="floating_off">Tắt</string>
-    <string name="floating_hidden">Đã ẩn nút nổi. Nút sẽ trở lại khi bạn mở DownBooster.</string>
-    <string name="other_eq">Một bộ chỉnh âm khác cũng đang bật cho %1$s. Nó cộng thêm vào lựa chọn của bạn ở đây, nên cài đặt của bạn có thể nghe sai hoặc như không có tác dụng. Hãy tắt nó trong cài đặt của %1$s, thường ở mục Bộ chỉnh âm, rồi phát lại.</string>
     <string name="open_app">Mở %1$s</string>
     <string name="keep_both">Giữ cả hai</string>
     <string name="manage_vibes">Mẫu rung đã lưu của tôi</string>
     <string name="phone_language">Dùng ngôn ngữ của điện thoại</string>
     <string name="reset_app">Đặt lại ứng dụng</string>
-    <string name="reset_message">Thao tác này xóa mọi cài đặt, mẫu đã lưu, mẫu rung và bản ghi âm giọng nói, rồi khởi động ứng dụng như mới cài đặt. Bạn không thể hoàn tác. Hãy xuất hoặc chia sẻ trước những gì bạn muốn giữ. Các quyền Android vẫn giữ nguyên.</string>
     <string name="reset_now">Xóa và khởi động lại</string>
 </resources>

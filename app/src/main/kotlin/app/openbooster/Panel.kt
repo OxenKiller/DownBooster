@@ -67,7 +67,7 @@ class Panel(private val base: Context, private val type: Int, private val onHide
             PixelFormat.TRANSLUCENT,
         ).apply {
             gravity = Gravity.CENTER_VERTICAL or if (onLeft) Gravity.LEFT else Gravity.RIGHT
-            title = context.getString(R.string.panel)
+            title = context.say(R.string.panel)
             windowAnimations = if (onLeft) R.style.PanelLeftMotion else R.style.PanelRightMotion
         }
         val frame = Frame(context)
@@ -251,8 +251,8 @@ class Panel(private val base: Context, private val type: Int, private val onHide
         val max = Booster.maxBoost * 2
         var wanted = 0
         return column(
-            context.getString(R.string.boost), context.getDrawable(R.drawable.ic_boost), true,
-            iconHint = context.getString(R.string.pause_boost),
+            context.say(R.string.boost), context.getDrawable(R.drawable.ic_boost), true,
+            iconHint = context.say(R.string.pause_boost),
             onIcon = { if (Booster.on) Booster.compare(!Booster.bypassed) else Booster.start(base) },
             onRelease = {
                 if (wanted / 2f > Booster.sound.boost) Toast.makeText(context, R.string.open_for_more, Toast.LENGTH_SHORT).show()
@@ -265,13 +265,13 @@ class Panel(private val base: Context, private val type: Int, private val onHide
             bar.max = max
             bar.value = Math.round(Booster.sound.boost * 2)
             bar.lit = Booster.on && !Booster.bypassed
-            bar.text = context.getString(R.string.db, Booster.sound.boost)
+            bar.text = context.say(R.string.db, Booster.sound.boost)
         }
     }
 
     private fun volume(slot: Slot, stream: Int): View {
         return column(
-            context.getString(slot.label), context.getDrawable(slot.icon), true, slim = dual.takeIf { slot == Slot.MEDIA },
+            context.say(slot.label), context.getDrawable(slot.icon), true, slim = dual.takeIf { slot == Slot.MEDIA },
             onSlide = { setVolume(stream, it) },
         ) { bar ->
             bar.min = audio.getStreamMinVolume(stream)
@@ -286,14 +286,14 @@ class Panel(private val base: Context, private val type: Int, private val onHide
         val name = Apps.name(context, app)
         return column(
             name, Apps.icon(context, app), false,
-            iconHint = context.getString(R.string.boost_app, name),
+            iconHint = context.say(R.string.boost_app, name),
             onIcon = { Booster.choiceFor(app).let { Booster.choose(app, it.copy(boost = !it.boost)) } },
             onSlide = { Booster.choose(app, Booster.choiceFor(app).copy(volume = it)) },
         ) { bar ->
             val choice = Booster.choiceFor(app)
             bar.value = choice.volume
             bar.lit = choice.boost
-            bar.text = context.getString(R.string.percent, choice.volume)
+            bar.text = context.say(R.string.percent, choice.volume)
         }
     }
 
@@ -322,7 +322,7 @@ class Panel(private val base: Context, private val type: Int, private val onHide
             if (slim != null) addView(bar(Apps.name(context, slim), 22, { Booster.choose(slim, Booster.choiceFor(slim).copy(volume = it)) }, {}) {
                 val volume = Booster.choiceFor(slim).volume
                 it.value = volume
-                it.text = context.getString(R.string.percent, volume)
+                it.text = context.say(R.string.percent, volume)
             })
         }
         val picture = ImageButton(context, null, android.R.attr.borderlessButtonStyle).apply {
@@ -389,7 +389,7 @@ class Panel(private val base: Context, private val type: Int, private val onHide
         } catch (e: SecurityException) {
             // Android protects silence and Do Not Disturb.
             Log.w("OpenBooster", "Volume change refused", e)
-            Toast.makeText(context, R.string.needs_dnd, Toast.LENGTH_LONG).show()
+            Toast.makeText(context, context.say(R.string.needs_dnd), Toast.LENGTH_LONG).show()
         }
         refresh()
     }

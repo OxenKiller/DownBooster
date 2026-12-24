@@ -3,7 +3,7 @@
 """Helps to translate the app without any online service.
 
   languages.py list             numbered English texts to translate, one per line
-  languages.py add TAG FILE     writes res/values-TAG from lines "number|translation"
+  languages.py add TAG FILE     writes res/values-TAG and res/raw-TAG from lines "number|translation"
   languages.py check            fails if a language misses a text or breaks a placeholder
 
 Texts that are the same in English and in Spanish share a number. In the lines, \\n is a line break.
@@ -21,10 +21,29 @@ LEVEL = re.compile(r"[-+\u2212]?(?:\d+|%1\$[+]?[.]1f) dB")  # Would be scrambled
 SAME = {"app_name", "github_project"}  # Never translated.
 
 
+def long_names():
+    """The texts of values/long.xml, whose translations are lines in raw-TAG/long_texts.txt."""
+    return list(parse(RES / "values/long.xml")[0]) if (RES / "values/long.xml").exists() else []
+
+
 def read(folder):
     """Every text by name; items of a list are called name#0, name#1 and so on."""
+    texts, plain = parse(RES / folder / "strings.xml")
+    if folder == "values":
+        more, more_plain = parse(RES / "values/long.xml") if long_names() else ({}, set())
+        return texts | more, plain | more_plain
+    file = RES / folder.replace("values", "raw") / "long_texts.txt"
+    if file.exists():
+        lines = file.read_text().split("\n")[:-1]
+        if len(lines) != len(long_names()):
+            sys.exit(f"{file}: {len(lines)} lines instead of {len(long_names())}")
+        texts |= dict(zip(long_names(), lines))
+    return texts, plain
+
+
+def parse(file):
     texts, plain = {}, set()
-    for node in ET.parse(RES / folder / "strings.xml").getroot():
+    for node in ET.parse(file).getroot():
         if node.get("translatable") == "false" or node.get("name") in SAME:
             continue
         if node.get("formatted") == "false":
@@ -71,8 +90,9 @@ def add(tag, file):
         lines = {i: LEVEL.sub("\u2066\\g<0>\u2069", text) for i, text in lines.items()}
     texts = {name: lines[i] for i, (_, names) in enumerate(everything, 1) for name in names}
     plain = read("values")[1]
+    long = long_names()
     out, arrays = [], {}
-    for name in read("values")[0]:
+    for name in parse(RES / "values/strings.xml")[0]:
         base, _, item = name.partition("#")
         if item:
             arrays.setdefault(base, []).append(texts[name])
@@ -91,6 +111,9 @@ def add(tag, file):
     path = RES / f"values-{FOLDERS.get(tag, tag)}" / "strings.xml"
     path.parent.mkdir(exist_ok=True)
     path.write_text(f'<?xml version="1.0" encoding="utf-8"?>\n<resources>\n{body}</resources>\n')
+    file = RES / f"raw-{FOLDERS.get(tag, tag)}" / "long_texts.txt"
+    file.parent.mkdir(exist_ok=True)
+    file.write_text("".join(texts[name] + "\n" for name in long))
 
 
 def check():
@@ -116,6 +139,16 @@ def check():
     for place, listed in (("Look.kt", set(re.findall('"(.*?)"', picker))), ("locales.xml", set(system))):
         for tag in sorted(tags ^ listed):
             print(f"{place}: {tag} is listed or translated, but not both")
+            bad += 1
+    code = {p.name: p.read_text() for p in (RES.parent / "kotlin/app/openbooster").glob("*.kt")}
+    listed = re.findall(r"R\.string\.(\w+)", code["LongTexts.kt"].split("intArrayOf(")[1].split("\n    )")[0])
+    if listed != [n for n in long_names() if "#" not in n]:
+        print("LongTexts.kt: IDS is not in the order of values/long.xml")
+        bad += 1
+    shows = re.compile(r"(?:getString|getText|setText|setMessage|setTitle)\((?:(?!say\()[^\n])*?R\.string\.(\w+)")
+    for file, text in code.items():
+        for name in set(shows.findall(text)) & set(long_names()):
+            print(f"{file}: {name} is a long text, so show it with say()")
             bad += 1
     print(f"{len(folders) + 1} languages, {len(english)} texts each, {bad} problems")
     sys.exit(bad > 0)

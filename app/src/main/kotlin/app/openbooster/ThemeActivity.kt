@@ -15,13 +15,13 @@ class ThemeActivity : BoostPage() {
         val page = openPage(R.string.theme)
         addThemes(page)
 
-        val own = group(page, "ownTheme", R.string.theme_own, R.drawable.ic_look) { getString(R.string.theme_own_about) }
+        val own = group(page, "ownTheme", R.string.theme_own, R.drawable.ic_look) { say(R.string.theme_own_about) }
         val backgrounds = Background.entries.filter { it.available }
         choice(own, R.string.background, backgrounds.indices.toList(), { backgrounds.indexOf(Theme.chosen(this).background(this)) }, {
             Theme.chooseOwn(this, background = backgrounds[it])
             Theme.clear(this, Part.entries.filter { p -> p.place == Part.Place.PAGE && p != Part.ACCENT })
             recreate()
-        }) { backgrounds.getOrNull(it)?.let { b -> getString(b.label) }.orEmpty() }
+        }) { backgrounds.getOrNull(it)?.let { b -> say(b.label) }.orEmpty() }
 
         val colors = Accent.colors(this)
         val accent = Theme.chosen(this).accent(this).takeIf { it != Accent.PLAIN } ?: Accent.of(0)
@@ -47,7 +47,7 @@ class ThemeActivity : BoostPage() {
         colorGroup(page, "pageColors", R.string.exact_page_title, R.string.exact_page_about, Part.Place.PAGE).let { note(it, R.string.exact_page) }
         colorGroup(page, "pieceColors", R.string.exact_pieces, R.string.exact_pieces_about, Part.Place.PIECE)
         colorGroup(page, "windowColors", R.string.exact_windows, R.string.exact_windows_about, Part.Place.PANEL, Part.Place.FLOAT, Part.Place.WIDGET)
-        button(page, { getString(R.string.exact_reset) }, { Part.entries.any { Theme.exact(this, it) != null } }) {
+        button(page, { say(R.string.exact_reset) }, { Part.entries.any { Theme.exact(this, it) != null } }) {
             Theme.clear(this, Part.entries)
             BoosterWidget.refresh(this)
             Booster.refresh()
@@ -60,7 +60,7 @@ class ThemeActivity : BoostPage() {
 
     private fun palette(parent: Int, label: Int, start: Int, choose: (Int) -> Unit) = (add(parent, R.layout.palette) as LevelBar).apply {
         form = LevelBar.Form.WIDE
-        contentDescription = getString(label)
+        contentDescription = say(label)
         max = if (label == R.string.accent) Accent.HUES else Accent.SHADES - 1
         value = start
         text = "${start + 1}"
@@ -71,7 +71,7 @@ class ThemeActivity : BoostPage() {
     }
 
     private fun colorGroup(page: Int, key: String, title: Int, about: Int, vararg places: Part.Place): Int {
-        val card = group(page, key, title, R.drawable.ic_look) { getString(about) }
+        val card = group(page, key, title, R.drawable.ic_look) { say(about) }
         for (part in Part.entries) if (part.place in places) colorRow(card, part)
         return card
     }
@@ -79,7 +79,7 @@ class ThemeActivity : BoostPage() {
     /** A drop-down with a dot in each theme's colors. */
     private fun addThemes(page: Int) {
         lateinit var row: Button
-        row = button(page, { setting(R.string.theme_ready, getString(Theme.chosen(this).label)) }) {
+        row = button(page, { setting(R.string.theme_ready, say(Theme.chosen(this).label)) }) {
             val menu = PopupMenu(this, row, Gravity.END)
             val themes = Theme.entries.filter { it.available && (it != Theme.OWN || Theme.hasOwn(this)) }
             themes.forEachIndexed { i, theme -> menu.menu.add(1, i, i, theme.label).icon = dot(theme) }

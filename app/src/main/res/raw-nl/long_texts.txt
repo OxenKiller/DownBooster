@@ -1,0 +1,127 @@
+Opslaan onder een bestaande naam vervangt de oude.
+Sleep over de balken om een curve te tekenen, of plak een GraphicEQ-curve, zoals de koptelefooncorrecties van het AutoEq-project.
+De luidspreker, bedrade koptelefoon en Bluetooth onthouden elk hun eigen geluidsinstellingen.
+De virtualizer hoor je het best met een koptelefoon. Telefoonluidsprekers zijn te klein voor de allerlaagste bas.
+%1$s werkt niet: deze telefoon weigerde het.
+%1$s werkt niet: een andere audio-app heeft de controle overgenomen. Sluit die app en zet DownBooster uit en weer aan.
+Maakt de versterking of equalizer geen verschil, kies dan Geavanceerd. Android kan de andere methode dempen terwijl een muziekapp zijn eigen equalizer gebruikt. Als je dit wijzigt, gaat de versterking terug naar 0 dB.
+Soms negeert Android de versterking zonder dat aan deze app te melden. Klinkt het niet harder, dan kan DownBooster een andere methode gebruiken.
+Meet hoe hard je luidspreker echt klinkt, met en zonder versterking. Je muziek wordt gepauzeerd en er klinkt ongeveer 15 seconden een gelijkmatige bromtoon op het huidige mediavolume. Houd de telefoon stil in een rustige kamer en bedek de luidspreker en microfoon niet.
+Vergelijken. De bromtoon wisselt ongeveer 15 seconden tussen origineel en versterkt.
+Harder, maar minder dan ingesteld. De luidspreker zit misschien aan zijn grens of de kamer is lawaaiig. Probeer een lager mediavolume.
+De versterking bereikt de luidspreker niet. Zet in Instellingen de versterkingsmethode op Geavanceerd en controleer opnieuw.
+Geen duidelijk verschil. De luidspreker zit misschien aan zijn grens. Verlaag het mediavolume en controleer opnieuw.
+De microfoon hoort niets. Controleer of microfoontoegang aan staat in de snelle instellingen van je telefoon.
+De microfoon of luidspreker is niet beschikbaar. Misschien gebruikt een andere app of een gesprek die.
+Zet de versterking eerst op minstens +3 dB.
+Dit werkt alleen met de luidspreker van de telefoon.
+Zet het mediavolume eerst iets hoger.
+De kamer is luider dan de telefoon, dus dit kan niet worden gemeten. Verhoog het mediavolume of zoek een stillere plek en controleer opnieuw.
+Alleen de geluidssterkte wordt gemeten. Er wordt geen geluid opgenomen of opgeslagen, en deze app heeft geen internettoegang. De niveaus zijn relatief, dit is geen geijkte geluidsmeter.
+De versterking staat weer op 0 dB. Zet hem op %1$s en luister opnieuw.
+Geen van de methoden werkte. Een melding met je telefoonmodel helpt ons dit op te lossen.
+Als je GitHub opent, wordt dit rapport gekopieerd, maar er wordt niets verstuurd. Wil je het melden, plak het dan daar. Meldingen op GitHub zijn openbaar en vereisen een GitHub-account. Lees het eerst:
+Er wordt niets verstuurd. Je kunt dit rapport kopiëren en zelf delen:
+Een kleine knop boven andere apps terwijl de versterking aan staat. Tik erop voor schuifregelaars, sleep om te verplaatsen, of houd vast en veeg omhoog of omlaag om de versterking te veranderen. Laat hem los op het × om hem te verbergen tot je DownBooster weer opent, of op het aan/uit-teken om hem uit te zetten.
+Sta toe dat DownBooster boven andere apps verschijnt en kom dan terug.
+Zoveel versterking kan het geluid vervormen en je luidsprekers en gehoor beschadigen. Verhoog langzaam.
+Die preset is gemaakt voor een andere equalizer.
+Maakt lage tonen sterker, zoals drums en basgitaar. Zet het lager als het geluid kraakt.
+Versterkt alleen de allerlaagste tonen. Telefoonluidsprekers kunnen die niet weergeven, dus gebruik een goede koptelefoon of een grote luidspreker.
+Maakt het geluid breder, alsof de muziek om je heen is. Werkt met koptelefoon en luidsprekers, en is met koptelefoon het duidelijkst.
+Maakt zachte spraak luider en houdt plotselinge harde geluiden tegen. Goed voor films, podcasts en late avonden.
+Virtualizer is uit: deze telefoon heeft dat effect niet.
+Bas is uit: deze telefoon heeft dat effect niet.
+Uit: elke start is op 0 dB. Aan: begint met je laatste versterking, maar nooit boven +12 dB.
+Balken op de pagina Versterking die de muziek volgen, gemeten vóór de versterking.
+Android vraagt om de microfoonrechten voordat een app het afgespeelde geluid mag bekijken. De balken lezen de muziek zelf, niet de microfoon. Er wordt niets opgenomen of opgeslagen, en deze app heeft geen internettoegang.
+De spectrumbalken hebben de microfoonrechten nodig.
+Deze telefoon staat geen spectrumbalken toe.
+De broncode staat nog niet online.
+Past de versterking en equalizer toe en verandert het mediavolume.
+Houdt de versterking aan terwijl je andere apps gebruikt.
+Optioneel. Toont de versterkingsknoppen in een melding.
+Optioneel. Alleen voor de geluidstest, de spectrumbalken en de stemvervormer. Alleen de stemvervormer slaat geluid op, en alleen als je op Opnemen drukt.
+DownBooster heeft geen internetrechten en kan dus nergens iets naartoe sturen.
+Deze telefoon staat geen zwevende knoppen van apps toe.
+Samsung: klinkt de versterking verkeerd of doet hij niets, open dan Instellingen > Geluid en trillen > Geluidskwaliteit en effecten. Zet Dolby Atmos uit en zet een UHQ-upscaler, als die er is, alleen op bit-upscaling. De app Sound Assistant kan ook storen.
+Xiaomi, Redmi en POCO: doet de versterking of equalizer niets, zoek dan in Instellingen naar Dolby Atmos of geluidseffecten en zet ze uit. Stopt de versterking vanzelf, sta dan Automatisch starten toe en zet batterijbesparing voor deze app op geen beperkingen.
+OnePlus, OPPO en realme: doet de versterking of equalizer niets, zoek dan in Instellingen naar Dolby Atmos of OReality en zet het uit. Stopt de versterking vanzelf, sta dan achtergrondactiviteit toe in de batterij-instellingen van deze app.
+Huawei en Honor: doet de versterking of equalizer niets, zoek dan in Instellingen naar geluidseffecten, zoals Histen, en zet ze uit. Stopt de versterking vanzelf, beheer deze app dan handmatig onder App-start en laat hem op de achtergrond werken.
+Sony: doet de versterking of equalizer niets, zet dan Dolby Atmos, DSEE en soortgelijke effecten uit in de geluidsinstellingen.
+Doet de versterking of equalizer niets, zoek dan in Instellingen naar Dolby Atmos, geluidseffecten of audioverbetering en zet ze uit.
+Helemaal geen verschil? Kies Geavanceerd als versterkingsmethode en sluit andere equalizer- of versterkerapps. Kijk daarna op de pagina Test of de versterking je luidspreker bereikt.
+Stopt het vanzelf? Veel telefoons sluiten apps om de batterij te sparen. Open hieronder de instellingen van deze app en sta onbeperkt batterijgebruik toe.
+Werkt het op de luidspreker maar niet via Bluetooth of een USB-adapter? Sommige telefoons kunnen geen effecten toepassen op geluid met hoge resolutie. Kies een eenvoudigere Bluetooth-codec, zoals SBC, of zet uitvoer met hoge resolutie uit.
+Android beschermt dit volume. Je kunt toegang tot Niet storen toestaan bij Instellingen, Paneel en volumeknoppen.
+Android laat alleen een toegankelijkheidsservice de volumeknoppen gebruiken. DownBooster gebruikt die voor deze knoppen en niets anders: hij kan je scherm niet lezen, en de app heeft geen internettoegang.\n\nKies op de volgende pagina DownBooster-volumeknoppen en zet het aan. Zegt Android dat dit een beperkte instelling is, open dan de app-info van DownBooster, tik bovenaan op het menu, kies Beperkte instellingen toestaan en probeer het opnieuw.
+Uit: alles wat je hoort wordt versterkt. Aan: elke app kan wel of niet versterkt worden, met een eigen volume. Dit werkt terwijl de versterking aan staat.
+Elke app die geluid afspeelt kan apart worden bediend, behalve enkele games en systeemgeluiden.
+Muziekspelers die zich aanmelden worden apart bediend. Bij andere apps geldt je keuze voor al het geluid zolang die app open is.
+Nu kunnen alleen muziekspelers worden bediend die zich bij Android aanmelden. Tik hieronder om andere apps te bereiken.
+Met toegang tot gebruiksgegevens ziet DownBooster welke app open is, zodat je keuze geldt terwijl je die gebruikt. Het wordt nergens anders voor gebruikt.\n\nOm elke app apart te bedienen, ook op de achtergrond, verbind je de telefoon één keer via USB-foutopsporing met een computer en voer je dit uit:\n\n%1$s
+Het paneel opent met de zwevende knop, en met de volumeknoppen als je dat aanzet.
+Bij gesprekken, het vergrendelscherm en de camera blijven de volumeknoppen van Android werken.
+Houd harder ingedrukt voor het volgende nummer, zachter voor het vorige, of druk op beide om af te spelen of te pauzeren.
+Voeg toe, verwijder en orden wat het paneel toont. Je kunt ook een pictogram of knop in het paneel zelf vasthouden en slepen.
+Toont het eigen volume van een app naast het mediavolume als dat onder 100% is en de app geen eigen schuifregelaar heeft.
+Alleen nodig om het volume van beltoon of meldingen naar stil te schuiven.
+Deze telefoon heeft die instellingenpagina niet.
+Hoeveel één druk op + of − verandert. De volumestap geldt ook voor de volumeknoppen als die het paneel openen.
+Dempt media op de luidspreker terwijl de telefoon op stil of trillen staat. Werkt terwijl de versterking of het volumeknoppenpaneel aan staat.
+Meer banden geven fijnere controle. De methode Geavanceerd speelt ze allemaal; andere methoden passen ze aan de banden van de telefoon aan. Op sommige telefoons overlappen de laagste banden deels.
+Optioneel. Alleen om het volume van beltoon of meldingen naar stil te schuiven.
+Optioneel. Alleen om te zien welke app open is als je apps kiest om te versterken.
+Optioneel, en alleen een computer kan dit verlenen. Vindt het geluid van elke app, om apps apart te versterken.
+Teken op de tijdlijn: van links naar rechts is 2 seconden, hoger is sterker. Of bouw het met de knoppen, steeds een tiende seconde.
+Teken op de tijdlijn: van links naar rechts is 2 seconden. Deze telefoon trilt maar op één sterkte, dus zwak, middel en sterk voelen hetzelfde.
+Deze telefoon heeft geen trilmotor, dus patronen kun je wel tekenen maar niet voelen.
+Het patroon is vol. Het kan 2 seconden duren.
+Deze zijn alleen voor DownBooster. Je beltoon en andere apps veranderen niet.
+Neem je stem op, kies een effect en speel, bewaar of deel hem. Het werkt met opnamen die je hier maakt, niet in gesprekken of andere apps: Android laat een app hun microfoon niet veranderen.
+Opnemen mislukt. Misschien gebruikt een andere app of een gesprek de microfoon.
+Opnamen blijven in deze app, elk maximaal 3 minuten, tot je ze verwijdert of de app verwijdert. De microfoon staat alleen aan tijdens het opnemen.
+De kleine kopie toont hoe het eruit zal zien. De aan/uit-schakelaar blijft altijd bovenaan.
+Normaal pauzeert een app als een andere begint. Apps die je hier kiest onderbreken de andere niet meer, dus beide blijven spelen.
+Dit kiest alle %1$d apps. Sommige weigeren misschien te spelen. Je kunt het ongedaan maken.
+Een gewone app mag dit niet veranderen. Er is één keer een computer via USB nodig, of de gratis app Shizuku als je dat liever hebt. Toepassen toont de opdracht.
+Shizuku is actief, dus Toepassen werkt direct.
+Sommige apps weigeren zo te spelen of verliezen hun mediaknoppen. Verwijder dan de app en pas opnieuw toe. Zet dit uit voordat je DownBooster verwijdert, want de instelling blijft in Android.
+Dat werkte niet voor elke app. Controleer de lijst en probeer het opnieuw.
+Verbind de telefoon via USB-foutopsporing met een computer en voer dit daar uit. Kom dan terug en tik op Klaar, zodat het later ongedaan kan worden gemaakt.
+Optioneel. Alleen als je de app Shizuku gebruikt: laat DownBooster die vragen om de wijzigingen die jij kiest.
+%1$s werkt misschien niet: Android houdt nog effecten vast van voordat deze app werd gestopt. Start de telefoon opnieuw of versterk losse apps.
+Voeg toe, verwijder of verplaats ze. Zonder Sluiten tik je ergens buiten het paneel om het te sluiten.
+Meerdere apps tegelijk, volume per app, stemvervormer
+Zwevende knop, geluidspaneel, volumeknoppen
+Probleem melden, tips, vragen, licentie
+Aantal banden, opgeslagen presets, importeren, kopiëren
+Terwijl een app die je bedient open is en speelt, veranderen de knoppen het volume van die app en blijft het mediavolume gelijk. Bij 100% verhogen ze het mediavolume. Hiervoor moeten de versterking en "Apps kiezen om te versterken" aan staan, en het werkt het best met toegang tot gebruiksgegevens.
+De eerste opent als je de app start. Versterking en Instellingen blijven altijd.
+Draaiknop of balk, spelerbalk, spectrum en de volgorde
+Subbas is uit: deze telefoon heeft het benodigde effect niet.
+Als een kleur slecht leesbaar is op de achtergrond, wordt de dichtstbijzijnde leesbare tint gebruikt.
+De kleine kopie toont hoe het eruit zal zien. De presets en de schakelaar blijven altijd bovenaan.
+Elke kleur voor het paneel en de zwevende knop
+Als je er een verandert, hoort die bij Mijn thema. Kleuren op Automatisch passen zich aan de andere aan.
+Typ zes tekens van 0 tot 9 en A tot F, zoals FF3B3B.
+Dit kan niet: iets zou onzichtbaar worden.
+Met deze kleur kan iets slecht leesbaar zijn.
+Zwevende knop uitgezet. Je kunt hem weer aanzetten in Instellingen.
+Zwevende knop verborgen. Hij komt terug als je DownBooster opent.
+Er staat ook een andere equalizer aan voor %1$s. Die komt bovenop wat je hier kiest, dus je instellingen kunnen verkeerd klinken of niets lijken te doen. Zet hem uit in de instellingen van %1$s, meestal onder Equalizer, en speel opnieuw af.
+Alle instellingen, opgeslagen presets, trilpatronen en spraakopnamen worden verwijderd. Daarna start de app alsof die net is geïnstalleerd. Dit kan niet ongedaan worden gemaakt. Exporteer of deel eerst wat je wilt bewaren. Android-machtigingen blijven zoals ze zijn.
+Waarom klinkt het niet harder?
+Sommige telefoons negeren het effect dat Android biedt. Zet in Instellingen de versterkingsmethode op Geavanceerd en meet het verschil op de pagina Test.
+Waarom is er boven +12 dB weinig verschil?
+De meeste muziek zit al dicht bij het maximum, dus er is geen ruimte meer. Meer versterking helpt vooral bij zachte video's en opnamen.
+Is het veilig?
+Hard geluid kan je gehoor beschadigen en sterke versterking kan kleine luidsprekers beschadigen. Verhoog langzaam en zet het lager als het kraakt.
+Wat doen de snelknoppen?
+Tot 100% stellen ze het mediavolume in zonder versterking. Boven 100% gaat het mediavolume helemaal open en komt er versterking bij, tot jouw maximum.
+Waarom stopte de equalizer?
+Misschien heeft een andere audio-app het overgenomen, of gebruikt je muziekapp zijn eigen equalizer. Sluit de andere app of kies Geavanceerd.
+Versterkt het telefoongesprekken?
+Nee. Android laat apps het geluid van gesprekken niet veranderen.
+Waarom begint de versterking op 0 dB?
+Zodat een harde instelling je nooit verrast. Je kunt Mijn versterking onthouden aanzetten in Instellingen.

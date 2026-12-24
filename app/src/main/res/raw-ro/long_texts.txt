@@ -1,0 +1,127 @@
+Salvarea cu un nume existent îl înlocuiește.
+Trage peste bare pentru a desena o curbă sau lipește o curbă GraphicEQ, cum ar fi corecțiile pentru căști din proiectul AutoEq.
+Difuzorul, căștile cu fir și Bluetooth își țin minte fiecare propriile setări de sunet.
+Virtualizatorul se aude cel mai bine în căști. Difuzoarele telefoanelor sunt prea mici pentru sub-bas.
+%1$s nu funcționează: telefonul a refuzat.
+%1$s nu funcționează: altă aplicație audio a preluat controlul. Închide-o, apoi oprește și pornește DownBooster.
+Dacă amplificarea sau egalizatorul nu are efect, alege Avansată. Android poate anula cealaltă metodă cât timp o aplicație de muzică își folosește propriul egalizator. Schimbarea readuce amplificarea la 0 dB.
+Uneori Android ignoră amplificarea fără să anunțe aplicația. Dacă sunetul nu e mai tare, DownBooster poate folosi altă metodă.
+Măsoară cât de tare este de fapt difuzorul, cu și fără amplificare. Pune muzica pe pauză și redă un zumzet constant timp de aproximativ 15 secunde la volumul media actual. Ține telefonul nemișcat într-o cameră liniștită și nu acoperi difuzorul sau microfonul.
+Se compară. Zumzetul va alterna între original și amplificat timp de aproximativ 15 secunde.
+Mai tare, dar sub valoarea setată. Difuzorul poate fi la limită sau camera e zgomotoasă. Încearcă un volum media mai mic.
+Amplificarea nu ajunge la difuzor. În Setări, schimbă metoda de amplificare la Avansată, apoi verifică din nou.
+Nicio diferență clară. Difuzorul poate fi la limită. Redu volumul media și verifică din nou.
+Microfonul nu aude nimic. Verifică dacă accesul la microfon este pornit în setările rapide ale telefonului.
+Microfonul sau difuzorul nu este disponibil. Poate îl folosește altă aplicație sau un apel.
+Mai întâi ridică amplificarea la cel puțin +3 dB.
+Funcționează doar cu difuzorul telefonului.
+Mai întâi ridică puțin volumul media.
+Camera e mai zgomotoasă decât telefonul, deci nu se poate măsura. Mărește volumul media sau găsește un loc mai liniștit, apoi verifică din nou.
+Se măsoară doar intensitatea. Niciun sunet nu este înregistrat sau salvat, iar aplicația nu are acces la internet. Nivelurile sunt relative, nu un sonometru calibrat.
+Amplificarea a revenit la 0 dB. Ridic-o acum la %1$s și ascultă din nou.
+Nicio metodă nu a funcționat. Un raport cu modelul telefonului ne ajută să rezolvăm.
+Deschiderea GitHub copiază acest raport, dar nu trimite nimic. Dacă vrei să îl raportezi, lipește-l acolo. Rapoartele de pe GitHub sunt publice și necesită un cont GitHub. Citește-l mai întâi:
+Nu se trimite nimic. Poți copia acest raport și îl poți distribui singur:
+Un buton mic deasupra altor aplicații cât timp amplificarea e pornită. Atinge-l pentru glisoare, trage-l pentru a-l muta sau ține-l apăsat și glisează în sus ori în jos pentru a schimba amplificarea. Lasă-l pe × pentru a-l ascunde până redeschizi DownBooster sau pe simbolul de pornire pentru a-l opri.
+Permite ca DownBooster să apară deasupra altor aplicații, apoi revino.
+O amplificare atât de mare poate distorsiona sunetul și poate afecta difuzoarele și auzul. Ridic-o încet.
+Presetarea a fost făcută pentru alt egalizator.
+Întărește notele joase, precum tobele și chitara bas. Dacă sunetul pârâie, redu.
+Ridică doar cele mai profunde note. Difuzoarele telefoanelor nu le pot reda, așa că folosește căști bune sau o boxă mare.
+Lărgește sunetul, ca și cum muzica ar fi în jurul tău. Funcționează în căști și pe difuzoare și se aude cel mai bine în căști.
+Face vorbirea slabă mai puternică și reține sunetele puternice bruște. Bun pentru filme, podcasturi și serile târzii.
+Virtualizatorul este oprit: telefonul nu are acest efect.
+Basul este oprit: telefonul nu are acest efect.
+Oprit: pornește mereu de la 0 dB. Pornit: începe de la ultima amplificare, dar niciodată peste +12 dB.
+Bare pe pagina Amplificare care urmează muzica, măsurate înainte de amplificare.
+Android cere permisiunea pentru microfon înainte ca o aplicație să poată analiza sunetul redat. Barele citesc muzica în sine, nu microfonul. Nimic nu este înregistrat sau salvat, iar aplicația nu are acces la internet.
+Barele de spectru au nevoie de permisiunea pentru microfon.
+Acest telefon nu permite barele de spectru.
+Codul sursă nu este încă publicat online.
+Aplică amplificarea și egalizatorul și schimbă volumul media.
+Menține amplificarea pornită cât folosești alte aplicații.
+Opțional. Afișează comenzile de amplificare într-o notificare.
+Opțional. Doar pentru testul de sunet, barele de spectru și modificatorul de voce. Doar modificatorul de voce salvează sunet, și numai când apeși Înregistrează.
+DownBooster nu are permisiunea pentru internet, deci nu poate trimite nimic nicăieri.
+Acest telefon nu permite aplicațiilor să afișeze butoane flotante.
+Samsung: dacă amplificarea sună greșit sau nu face nimic, deschide Setări > Sunete și vibrații > Calitate sunet și efecte. Oprește Dolby Atmos, iar dacă există un upscaler UHQ, setează-l doar pe creșterea biților. Și aplicația Sound Assistant poate interfera.
+Xiaomi, Redmi și POCO: dacă amplificarea sau egalizatorul nu face nimic, caută Dolby Atmos sau efecte sonore în Setări și oprește-le. Dacă amplificarea se oprește singură, permite pornirea automată și setează economisirea bateriei pentru această aplicație la fără restricții.
+OnePlus, OPPO și realme: dacă amplificarea sau egalizatorul nu face nimic, caută Dolby Atmos sau OReality în Setări și oprește-l. Dacă amplificarea se oprește singură, permite activitatea în fundal în setările de baterie ale aplicației.
+Huawei și Honor: dacă amplificarea sau egalizatorul nu face nimic, caută efecte sonore, precum Histen, în Setări și oprește-le. Dacă amplificarea se oprește singură, setează gestionarea manuală a aplicației în Lansare aplicații și permite rularea în fundal.
+Sony: dacă amplificarea sau egalizatorul nu face nimic, oprește Dolby Atmos, DSEE și efectele similare din setările de sunet.
+Dacă amplificarea sau egalizatorul nu face nimic, caută Dolby Atmos, efecte sonore sau îmbunătățire audio în Setări și oprește-le.
+Nicio schimbare? Alege Avansată ca metodă de amplificare și închide alte aplicații de egalizare sau amplificare. Apoi vezi pe pagina Test dacă amplificarea ajunge la difuzor.
+Se oprește singură? Multe telefoane închid aplicațiile pentru a economisi bateria. Deschide mai jos setările aplicației și permite utilizarea nerestricționată a bateriei.
+Merge pe difuzor, dar nu prin Bluetooth sau un adaptor USB? Unele telefoane nu pot aplica efecte sunetului de înaltă rezoluție. Alege un codec Bluetooth mai simplu, precum SBC, sau oprește ieșirea de înaltă rezoluție.
+Android protejează acest volum. Poți permite accesul la Nu deranja în Setări, Panou și butoane de volum.
+Android permite doar unui serviciu de accesibilitate să folosească butoanele de volum. DownBooster îl folosește doar pentru aceste butoane: nu poate citi ecranul, iar aplicația nu are acces la internet.\n\nPe pagina următoare, alege Butoanele de volum DownBooster și pornește-l. Dacă Android spune că este o setare restricționată, deschide informațiile aplicației DownBooster, atinge meniul de sus, alege Permite setările restricționate, apoi încearcă din nou.
+Oprit: tot ce auzi este amplificat. Pornit: fiecare aplicație poate fi amplificată sau nu, cu volumul ei. Funcționează cât timp amplificarea e pornită.
+Orice aplicație care redă sunet poate fi controlată separat, cu excepția unor jocuri și sunete de sistem.
+Playerele de muzică ce se anunță sunt controlate separat. Pentru alte aplicații, alegerea ta se aplică întregului sunet cât timp aplicația e deschisă.
+Acum pot fi controlate doar playerele de muzică ce se anunță sistemului Android. Atinge mai jos pentru a ajunge la alte aplicații.
+Accesul la utilizare îi arată lui DownBooster ce aplicație e deschisă, ca alegerea ta să se aplice cât o folosești. Nu este folosit pentru nimic altceva.\n\nPentru a controla separat fiecare aplicație, chiar și în fundal, conectează o dată telefonul la un computer cu depanarea USB și rulează:\n\n%1$s
+Panoul se deschide din butonul flotant și, dacă pornești opțiunea, din butoanele de volum.
+Apelurile, ecranul de blocare și camera păstrează butoanele de volum ale Android.
+Ține apăsat volum plus pentru piesa următoare, volum minus pentru cea anterioară sau apasă ambele pentru redare ori pauză.
+Adaugă, elimină și reordonează ce arată panoul. Poți și să ții apăsat pe o pictogramă sau un buton din panou și să tragi.
+Arată volumul propriu al aplicației lângă volumul media când este sub 100% și aplicația nu are glisor propriu.
+Necesar doar pentru a coborî volumul soneriei sau al notificărilor până la silențios.
+Acest telefon nu are acea pagină de setări.
+Cât schimbă o apăsare pe + sau −. Pasul de volum se aplică și butoanelor de volum când deschid panoul.
+Oprește sunetul media pe difuzor cât timp telefonul este pe silențios sau vibrații. Funcționează cât amplificarea sau panoul butoanelor de volum e pornit.
+Mai multe benzi oferă un control mai fin. Metoda Avansată le redă pe toate; celelalte le potrivesc cu benzile telefonului. Pe unele telefoane, cele mai joase benzi se suprapun parțial.
+Opțional. Doar pentru a coborî volumul soneriei sau al notificărilor până la silențios.
+Opțional. Doar pentru a vedea ce aplicație e deschisă când alegi aplicațiile de amplificat.
+Opțional și poate fi acordată doar de pe un computer. Găsește sunetul fiecărei aplicații, pentru a le amplifica separat.
+Desenează pe axa timpului: de la stânga la dreapta sunt 2 secunde, mai sus înseamnă mai puternic. Sau construiește-l din butoane, câte o zecime de secundă.
+Desenează pe axa timpului: de la stânga la dreapta sunt 2 secunde. Acest telefon vibrează cu o singură putere, deci slab, mediu și puternic se simt la fel.
+Acest telefon nu are motor de vibrații, deci modelele pot fi desenate, dar nu simțite.
+Modelul e plin. Poate dura 2 secunde.
+Sunt doar pentru DownBooster. Nu schimbă soneria sau alte aplicații.
+Înregistrează-ți vocea, alege un efect, apoi redă, salvează sau distribuie. Funcționează cu înregistrările făcute aici, nu în apeluri sau în alte aplicații: Android nu permite unei aplicații să le schimbe microfonul.
+Înregistrarea a eșuat. Poate altă aplicație sau un apel folosește microfonul.
+Înregistrările rămân în această aplicație, până la 3 minute fiecare, până le ștergi sau elimini aplicația. Microfonul e pornit doar cât înregistrezi.
+Copia mică arată cum va fi. Comutatorul rămâne mereu sus.
+De obicei o aplicație intră în pauză când pornește alta. Aplicațiile alese aici nu le mai întrerup pe celelalte, deci ambele continuă.
+Se aleg toate cele %1$d aplicații. Unele pot refuza să redea. Poți anula.
+O aplicație obișnuită nu are voie să schimbe asta. E nevoie de un computer conectat o dată prin USB sau, dacă preferi, de aplicația gratuită Shizuku. Aplică arată comanda.
+Shizuku rulează, deci Aplică funcționează direct.
+Unele aplicații refuză să redea așa sau își pierd butoanele media. Dacă se întâmplă, elimină aplicația și aplică din nou. Oprește opțiunea înainte de a elimina DownBooster, deoarece setarea rămâne în Android.
+Nu a funcționat pentru toate aplicațiile. Verifică lista și încearcă din nou.
+Conectează telefonul la un computer cu depanarea USB și rulează asta acolo. Apoi revino și atinge Gata, ca să poată fi anulat mai târziu.
+Opțional. Doar dacă folosești aplicația Shizuku: DownBooster îi poate cere modificările pe care le alegi.
+%1$s poate să nu funcționeze: Android încă păstrează efecte dinainte ca aplicația să fie oprită. Repornește telefonul sau amplifică aplicații individuale.
+Adaugă-le, elimină-le sau mută-le. Fără Închide, atinge oriunde în afara panoului pentru a-l închide.
+Mai multe aplicații simultan, volum pe aplicație, modificator de voce
+Buton flotant, panou de sunet, butoane de volum
+Raportează o problemă, sfaturi, întrebări, licență
+Număr de benzi, presetări salvate, import, copiere
+Cât timp o aplicație pe care o controlezi e deschisă și redă, butoanele îi schimbă volumul propriu și nu ating volumul media. La 100% ridică volumul media. Amplificarea și „Alege aplicațiile de amplificat” trebuie să fie pornite; merge cel mai bine cu acces la utilizare.
+Prima se deschide la pornirea aplicației. Amplificare și Setări rămân mereu.
+Cadran sau bară, bara playerului, spectru și ordine
+Sub-basul este oprit: telefonul nu are efectul necesar.
+Dacă o culoare ar fi greu de citit pe fundal, se folosește cea mai apropiată nuanță lizibilă.
+Copia mică arată cum va fi. Presetările și comutatorul rămân mereu sus.
+Orice culoare pentru panou și butonul flotant
+Dacă schimbi una dintre ele, devine parte din Tema mea. Culorile lăsate pe Automată se adaptează la celelalte.
+Scrie șase caractere de la 0 la 9 și de la A la F, de exemplu FF3B3B.
+Nu se poate folosi: ceva ar deveni invizibil.
+Ceva poate fi greu de citit cu această culoare.
+Butonul flotant este oprit. Îl poți porni din nou în Setări.
+Butonul flotant este ascuns. Revine când deschizi DownBooster.
+Și alt egalizator este pornit pentru %1$s. Se adaugă la ce alegi aici, deci setările pot suna greșit sau pot părea fără efect. Oprește-l din setările %1$s, de obicei la Egalizator, apoi redă din nou.
+Se vor șterge toate setările, presetările salvate, modelele de vibrație și înregistrările vocale, apoi aplicația va porni ca și cum ar fi fost abia instalată. Acțiunea nu poate fi anulată. Exportă sau distribuie mai întâi ce vrei să păstrezi. Permisiunile Android rămân neschimbate.
+De ce nu e mai tare?
+Unele telefoane ignoră efectul oferit de Android. În Setări, schimbă metoda de amplificare la Avansată, apoi măsoară diferența pe pagina Test.
+De ce e o diferență mică peste +12 dB?
+Majoritatea muzicii este deja aproape de maximum și nu mai rămâne loc. Mai multă amplificare ajută mai ales videoclipurile și înregistrările slabe.
+Este sigur?
+Sunetul puternic poate afecta auzul, iar amplificarea mare poate strica difuzoarele mici. Ridică încet și redu dacă pârâie.
+Ce fac butoanele rapide?
+Până la 100% setează volumul media fără amplificare. Peste 100% setează volumul media la maximum plus amplificare, până la limita ta.
+De ce s-a oprit egalizatorul?
+Poate altă aplicație audio a preluat controlul sau aplicația ta de muzică își folosește propriul egalizator. Închide cealaltă aplicație sau alege Avansată.
+Amplifică apelurile telefonice?
+Nu. Android nu permite aplicațiilor să modifice sunetul apelurilor.
+De ce începe amplificarea de la 0 dB?
+Pentru ca un nivel tare să nu te surprindă niciodată. Poți porni Ține minte amplificarea în Setări.

@@ -29,18 +29,15 @@
     <string name="presets">Пресеты</string>
     <string name="save">Сохранить</string>
     <string name="name">Название</string>
-    <string name="save_hint">Сохранение под существующим названием заменит старое.</string>
     <string name="copy">Копировать кривую</string>
     <string name="paste">Вставить кривую</string>
     <string name="copied">Кривая скопирована</string>
     <string name="paste_failed">В буфере обмена нет кривой GraphicEQ.</string>
-    <string name="paste_hint">Проведите по столбцам, чтобы нарисовать кривую, или вставьте кривую GraphicEQ, например коррекцию наушников из проекта AutoEq.</string>
     <string name="bass">Усиление басов</string>
     <string name="surround">Виртуализатор</string>
     <string name="max_boost">Максимальное усиление</string>
     <string name="timer">Таймер сна</string>
     <string name="minutes">%1$d мин</string>
-    <string name="outputs_hint">Динамик, проводные наушники и Bluetooth запоминают свои настройки звука отдельно.</string>
     <string name="setting">%1$s: %2$s</string>
     <string name="boost_off">Усиление выключено</string>
     <string name="boost_level">Усиление %1$+.1f dB</string>
@@ -76,63 +73,39 @@
         <item>Большая комната</item>
         <item>Зал</item>
     </string-array>
-    <string name="headphone_hint">Виртуализатор лучше всего слышен в наушниках. Динамики телефонов слишком малы для суббаса.</string>
     <string name="eq_missing">В этом телефоне нет эквалайзера, доступного для DownBooster.</string>
-    <string name="effect_failed">Не работает: %1$s. Телефон отклонил этот эффект.</string>
-    <string name="effect_taken">Не работает: %1$s. Управление перехватило другое аудиоприложение. Закройте его, затем выключите и включите DownBooster.</string>
     <string name="engine">Метод усиления</string>
     <string name="automatic">Автоматически</string>
     <string name="loudness_enhancer">Стандартный (LoudnessEnhancer)</string>
     <string name="dynamics_processing">Расширенный (DynamicsProcessing)</string>
-    <string name="engine_hint">Если усиление или эквалайзер ничего не меняют, выберите расширенный метод. Android может заглушать другой метод, пока музыкальное приложение использует свой эквалайзер. При смене метода усиление вернётся к 0 dB.</string>
     <string name="engine_now">Используется: %1$s.</string>
     <string name="audible_title">Вы слышите усиление?</string>
-    <string name="audible_message">Иногда Android игнорирует усиление, не сообщая об этом приложению. Если звук не стал громче, DownBooster может использовать другой метод.</string>
     <string name="audible_yes">Да</string>
     <string name="audible_no">Нет, сменить метод</string>
     <string name="check">Проверка</string>
-    <string name="check_hint">Измеряет реальную громкость динамика с усилением и без него. Музыка встанет на паузу, и около 15 секунд будет звучать ровный гул на текущей громкости. Не двигайте телефон, выберите тихую комнату и не закрывайте динамик и микрофон.</string>
     <string name="check_start">Начать проверку звука</string>
     <string name="check_stop">Стоп</string>
     <string name="check_now">Текущий уровень</string>
     <string name="check_original">Оригинал</string>
     <string name="check_boosted">С усилением</string>
     <string name="check_idle">Включите усиление, затем начните проверку.</string>
-    <string name="check_comparing">Идёт сравнение. Гул будет около 15 секунд переключаться между оригиналом и усилением.</string>
     <string name="check_result">Измерено: %1$s, задано: %2$s.</string>
     <string name="check_works">Усиление работает.</string>
-    <string name="check_partly">Громче, но меньше заданного. Возможно, динамик на пределе или в комнате шумно. Попробуйте снизить громкость мультимедиа.</string>
-    <string name="check_switch">Усиление не доходит до динамика. В настройках выберите расширенный метод усиления и проверьте снова.</string>
-    <string name="check_nothing">Явной разницы нет. Возможно, динамик на пределе. Снизьте громкость мультимедиа и проверьте снова.</string>
-    <string name="check_silent">Микрофон ничего не слышит. Проверьте, включён ли доступ к микрофону в быстрых настройках телефона.</string>
-    <string name="check_failed">Микрофон или динамик недоступен. Возможно, его использует другое приложение или звонок.</string>
     <string name="check_no_permission">Для проверки звука нужен микрофон.</string>
-    <string name="check_needs_boost">Сначала поднимите усиление хотя бы до +3 dB.</string>
-    <string name="check_needs_speaker">Это работает только с динамиком телефона.</string>
-    <string name="check_needs_volume">Сначала немного увеличьте громкость мультимедиа.</string>
-    <string name="check_noisy">В комнате громче, чем звучит телефон, поэтому измерить нельзя. Увеличьте громкость или найдите место потише и проверьте снова.</string>
-    <string name="check_privacy">Измеряется только громкость. Звук не записывается и не сохраняется, а у приложения нет доступа в интернет. Уровни относительные, это не калиброванный шумомер.</string>
     <string name="thanks">Хорошо, спасибо!</string>
     <string name="method_switched">Выбран другой метод</string>
-    <string name="method_switched_message">Усиление снова 0 dB. Поднимите его до %1$s и послушайте ещё раз.</string>
     <string name="set_boost">Установить %1$s</string>
     <string name="do_it_myself">Настрою вручную</string>
     <string name="sorry">К сожалению, этому телефону нужно исправление</string>
-    <string name="sorry_message">Ни один метод не сработал. Отчёт с моделью телефона поможет нам это исправить.</string>
     <string name="not_now">Не сейчас</string>
     <string name="report">Сообщить о проблеме</string>
-    <string name="report_public">При открытии GitHub отчёт копируется, но ничего не отправляется. Чтобы сообщить о проблеме, вставьте его там. Сообщения на GitHub публичны и требуют аккаунта GitHub. Сначала прочитайте отчёт:</string>
-    <string name="report_copy_only">Ничего не отправляется. Вы можете скопировать отчёт и поделиться им сами:</string>
     <string name="copy_report">Копировать</string>
     <string name="open_github">Открыть GitHub</string>
     <string name="report_copied">Отчёт скопирован</string>
     <string name="open_for_more">Откройте приложение, чтобы поднять выше +12 dB.</string>
     <string name="floating">Плавающая кнопка</string>
-    <string name="floating_hint">Маленькая кнопка поверх других приложений, пока усиление включено. Нажмите, чтобы открыть ползунки, перетащите, чтобы переместить, или удерживайте и ведите вверх или вниз, чтобы изменить усиление. Отпустите на ×, чтобы скрыть до следующего открытия DownBooster, или на значке питания, чтобы выключить.</string>
-    <string name="floating_permission">Разрешите DownBooster отображаться поверх других приложений и вернитесь сюда.</string>
     <string name="limit_note">Большая часть музыки уже близка к максимуму, поэтому усиление выше +12 dB помогает в основном тихому звуку.</string>
     <string name="loud_title">Поднять выше +12 dB?</string>
-    <string name="loud_warning">Такое усиление может искажать звук и повредить динамики и слух. Поднимайте медленно.</string>
     <string name="loud_accept">Разрешить</string>
     <string name="loud_decline">Оставить +12 dB</string>
     <string name="mute">Без звука</string>
@@ -147,24 +120,16 @@
     <string name="delete">Удалить</string>
     <string name="no_saved">У вас пока нет сохранённых пресетов.</string>
     <string name="name_taken">Пресет с таким названием уже есть.</string>
-    <string name="wrong_bands">Этот пресет сделан для другого эквалайзера.</string>
     <string name="file_failed">Не удалось использовать этот файл.</string>
     <string name="exported">Пресеты экспортированы</string>
     <string name="imported">Импортировано пресетов: %1$d</string>
     <string name="sub_bass">Суббас</string>
     <string name="help_for">Подробнее: %1$s</string>
-    <string name="bass_help">Усиливает низкие ноты, например барабаны и бас-гитару. Если звук трещит, убавьте.</string>
-    <string name="sub_bass_help">Поднимает только самые глубокие ноты. Динамики телефонов их не воспроизводят, поэтому нужны хорошие наушники или большая колонка.</string>
-    <string name="surround_help">Делает звук шире, будто музыка вокруг вас. Работает в наушниках и на динамиках, лучше всего слышен в наушниках.</string>
     <string name="clear_voices">Чёткие голоса</string>
-    <string name="clear_voices_about">Делает тихую речь громче и сдерживает внезапные громкие звуки. Для фильмов, подкастов и позднего вечера.</string>
-    <string name="no_surround">Виртуализатор выключен: в этом телефоне нет такого эффекта.</string>
-    <string name="no_bass">Басы выключены: в этом телефоне нет такого эффекта.</string>
     <string name="paused">Усиление на паузе</string>
     <string name="turn_on">Включить</string>
     <string name="stop">Стоп</string>
     <string name="memory">Запоминать усиление</string>
-    <string name="memory_hint">Выкл.: каждый запуск начинается с 0 dB. Вкл.: начинается с последнего усиления, но не выше +12 dB.</string>
     <string name="bass_intensity">Сила басов</string>
     <string name="vibration">Сила вибрации</string>
     <string name="theme">Тема</string>
@@ -175,58 +140,22 @@
     <string name="language">Язык</string>
     <string name="system_language">Как в телефоне</string>
     <string name="spectrum">Полосы спектра</string>
-    <string name="spectrum_hint">Полосы на странице «Усиление», которые следуют за музыкой. Измеряются до усиления.</string>
-    <string name="spectrum_explanation">Android требует разрешение на микрофон, прежде чем приложение сможет анализировать воспроизводимый звук. Полосы читают саму музыку, а не микрофон. Ничего не записывается и не сохраняется, а у приложения нет доступа в интернет.</string>
-    <string name="spectrum_no_permission">Для полос спектра нужно разрешение на микрофон.</string>
-    <string name="spectrum_failed">Этот телефон не позволяет показывать полосы спектра.</string>
     <string name="go_on">Продолжить</string>
     <string name="faq">Вопросы и ответы</string>
     <string name="permissions">Разрешения</string>
     <string name="source">Исходный код</string>
-    <string name="source_unpublished">Исходный код ещё не опубликован в интернете.</string>
     <string name="license">Лицензия: AGPL-3.0-or-later</string>
-    <string name="why_audio">Применяет усиление и эквалайзер и меняет громкость мультимедиа.</string>
-    <string name="why_service">Сохраняет усиление, пока вы пользуетесь другими приложениями.</string>
-    <string name="why_notifications">Необязательно. Показывает управление усилением в уведомлении.</string>
     <string name="why_overlay">Необязательно. Только для плавающей кнопки.</string>
-    <string name="why_microphone">Необязательно. Только для проверки звука, полос спектра и изменения голоса. Звук сохраняет только изменение голоса, и только когда вы нажимаете «Записать».</string>
     <string name="why_unknown">Добавлено Android, приложением не используется.</string>
-    <string name="no_internet">У DownBooster нет разрешения на доступ в интернет, поэтому он не может ничего никуда отправить.</string>
     <string-array name="vibration_levels">
         <item>Выкл.</item>
         <item>Слабая</item>
         <item>Средняя</item>
         <item>Сильная</item>
     </string-array>
-    <string-array name="faq">
-        <item>Почему не стало громче?</item>
-        <item>Некоторые телефоны игнорируют эффект, который предлагает Android. В настройках выберите расширенный метод усиления и измерьте разницу на странице «Проверка».</item>
-        <item>Почему выше +12 dB почти нет разницы?</item>
-        <item>Большая часть музыки уже близка к максимуму, запаса не остаётся. Дополнительное усиление помогает в основном тихим видео и записям.</item>
-        <item>Это безопасно?</item>
-        <item>Громкий звук может повредить слух, а сильное усиление — маленькие динамики. Поднимайте медленно и убавьте, если звук трещит.</item>
-        <item>Что делают быстрые кнопки?</item>
-        <item>До 100% они меняют громкость мультимедиа без усиления. Выше 100% ставят полную громкость и добавляют усиление до вашего максимума.</item>
-        <item>Почему эквалайзер перестал работать?</item>
-        <item>Возможно, управление перехватило другое аудиоприложение или музыкальное приложение использует свой эквалайзер. Закройте другое приложение или выберите расширенный метод.</item>
-        <item>Усиливает ли оно звонки?</item>
-        <item>Нет. Android не позволяет приложениям менять звук звонков.</item>
-        <item>Почему усиление начинается с 0 dB?</item>
-        <item>Чтобы громкий звук не застал вас врасплох. В настройках можно включить «Запоминать усиление».</item>
-    </string-array>
     <string name="tips">Советы для этого телефона</string>
     <string name="app_settings">Настройки приложения</string>
     <string name="background_start">Фоновый запуск</string>
-    <string name="floating_unavailable">Этот телефон не разрешает приложениям показывать плавающие кнопки.</string>
-    <string name="tip_samsung">Samsung: если усиление звучит неправильно или не работает, откройте Настройки &gt; Звуки и вибрация &gt; Качество звука и эффекты. Выключите Dolby Atmos, а если есть масштабирование UHQ, оставьте только повышение разрядности. Приложение Sound Assistant тоже может мешать.</string>
-    <string name="tip_xiaomi">Xiaomi, Redmi и POCO: если усиление или эквалайзер не работают, найдите в настройках Dolby Atmos или звуковые эффекты и выключите их. Если усиление само останавливается, разрешите автозапуск и снимите ограничения контроля активности для этого приложения.</string>
-    <string name="tip_oppo">OnePlus, OPPO и realme: если усиление или эквалайзер не работают, найдите в настройках Dolby Atmos или OReality и выключите. Если усиление само останавливается, разрешите фоновую активность в настройках батареи этого приложения.</string>
-    <string name="tip_huawei">Huawei и Honor: если усиление или эквалайзер не работают, найдите в настройках звуковые эффекты, например Histen, и выключите их. Если усиление само останавливается, включите ручное управление этим приложением в разделе «Запуск приложений» и разрешите работу в фоне.</string>
-    <string name="tip_sony">Sony: если усиление или эквалайзер не работают, выключите Dolby Atmos, DSEE и похожие эффекты в настройках звука.</string>
-    <string name="tip_dolby">Если усиление или эквалайзер не работают, найдите в настройках Dolby Atmos, звуковые эффекты или улучшение звука и выключите их.</string>
-    <string name="tip_other_apps">Совсем нет изменений? Выберите расширенный метод усиления и закройте другие эквалайзеры и усилители. Затем проверьте на странице «Проверка», доходит ли усиление до динамика.</string>
-    <string name="tip_battery">Само останавливается? Многие телефоны закрывают приложения ради экономии батареи. Откройте ниже настройки этого приложения и разрешите использовать батарею без ограничений.</string>
-    <string name="tip_bluetooth">Работает на динамике, но не через Bluetooth или USB-адаптер? Некоторые телефоны не могут применять эффекты к звуку высокого разрешения. Выберите более простой кодек Bluetooth, например SBC, или выключите вывод высокого разрешения.</string>
     <string name="panel">Панель звука</string>
     <string name="floating_button">Плавающая кнопка</string>
     <string name="slot_media">Мультимедиа</string>
@@ -242,18 +171,11 @@
     <string name="boost_app">Усиление %1$s</string>
     <string name="volume_of">Громкость: %1$s</string>
     <string name="remove_app">Убрать: %1$s</string>
-    <string name="needs_dnd">Android защищает эту громкость. Доступ к режиму «Не беспокоить» можно разрешить в настройках, раздел «Панель и кнопки громкости».</string>
     <string name="keys_label">Кнопки громкости DownBooster</string>
     <string name="keys_description">Позволяет кнопкам громкости открывать ползунки DownBooster и управлять музыкой. Обрабатывает только кнопки громкости. Не может читать экран и ничего никуда не отправляет.</string>
-    <string name="keys_explanation">Android разрешает использовать кнопки громкости только службе специальных возможностей. DownBooster использует её только для этих кнопок: она не может читать экран, а у приложения нет доступа в интернет.\n\nНа следующей странице выберите «Кнопки громкости DownBooster» и включите. Если Android сообщит, что настройка ограничена, откройте сведения о приложении DownBooster, нажмите меню вверху, выберите «Разрешить ограниченные настройки» и попробуйте снова.</string>
     <string name="apps_title">Громкость и усиление по приложениям</string>
     <string name="per_app">Выбирать приложения для усиления</string>
-    <string name="per_app_hint">Выкл.: усиливается всё, что вы слышите. Вкл.: каждое приложение можно усиливать или нет, со своей громкостью. Работает, пока усиление включено.</string>
-    <string name="reach_all">Каждым приложением со звуком можно управлять отдельно, кроме некоторых игр и системных звуков.</string>
-    <string name="reach_front">Плееры, которые сообщают о себе, управляются отдельно. Для других приложений ваш выбор действует на весь звук, пока приложение открыто.</string>
-    <string name="reach_players">Сейчас можно управлять только плеерами, которые сообщают о себе Android. Нажмите ниже, чтобы охватить другие приложения.</string>
     <string name="access">Охватить больше приложений</string>
-    <string name="access_hint">Доступ к истории использования позволяет DownBooster видеть, какое приложение открыто, чтобы применять ваш выбор, пока вы им пользуетесь. Ни для чего другого он не нужен.\n\nЧтобы управлять каждым приложением отдельно, даже в фоне, один раз подключите телефон к компьютеру с отладкой по USB и выполните:\n\n%1$s</string>
     <string name="usage_access">Доступ к истории использования</string>
     <string name="copy_command">Копировать команду</string>
     <string name="command_copied">Команда скопирована</string>
@@ -262,19 +184,13 @@
     <string name="add_app">Добавить приложение</string>
     <string name="app_playing">Сейчас играет</string>
     <string name="panel_title">Панель звука и кнопки громкости</string>
-    <string name="panel_hint">Панель открывается плавающей кнопкой, а если включить, то и кнопками громкости.</string>
     <string name="preview">Показать панель</string>
     <string name="volume_keys">Кнопки громкости</string>
     <string name="key_panel">Открывать эту панель кнопками громкости</string>
-    <string name="key_panel_hint">Во время звонков, на экране блокировки и в камере остаются кнопки громкости Android.</string>
     <string name="key_shortcuts">Быстрые действия кнопок громкости</string>
-    <string name="key_shortcuts_hint">Удерживайте «громче» для следующего трека, «тише» для предыдущего или нажмите обе для воспроизведения или паузы.</string>
     <string name="sliders">Ползунки</string>
-    <string name="sliders_hint">Добавляйте, убирайте и меняйте порядок элементов панели. Можно также удерживать значок или кнопку в самой панели и перетащить.</string>
     <string name="dual">Двойной ползунок</string>
-    <string name="dual_hint" formatted="false">Показывает собственную громкость приложения рядом с громкостью мультимедиа, если она ниже 100% и у приложения нет своего ползунка.</string>
     <string name="dnd_access">Разрешить доступ к режиму «Не беспокоить»</string>
-    <string name="dnd_hint">Нужно только чтобы убавить громкость звонка или уведомлений до беззвучной.</string>
     <string name="looks">Вид панели</string>
     <string name="look_color">Цвет</string>
     <string name="look_light">Свет</string>
@@ -284,19 +200,12 @@
     <string name="move_up">Поднять: %1$s</string>
     <string name="move_down">Опустить: %1$s</string>
     <string name="add_slot">Добавить: %1$s</string>
-    <string name="no_setting">В этом телефоне нет такой страницы настроек.</string>
     <string name="boost_step">Шаг кнопок усиления</string>
     <string name="volume_step">Шаг кнопок громкости</string>
-    <string name="step_hint">Насколько меняет одно нажатие + или −. Шаг громкости действует и для кнопок громкости, когда они открывают панель.</string>
     <string name="manner">Без мультимедиа в беззвучном режиме</string>
-    <string name="manner_hint">Отключает мультимедиа на динамике, пока телефон в беззвучном режиме или на вибрации. Работает, пока включено усиление или панель кнопок громкости.</string>
     <string name="type_gain">Усиление в dB</string>
     <string name="eq_bands">Число полос</string>
     <string name="eq_bands_phone">Как в телефоне (%1$d)</string>
-    <string name="eq_bands_hint">Больше полос — точнее настройка. Расширенный метод воспроизводит все; другие подгоняют их под полосы телефона. На некоторых телефонах самые низкие полосы частично перекрываются.</string>
-    <string name="why_dnd">Необязательно. Только чтобы убавить громкость звонка или уведомлений до беззвучной.</string>
-    <string name="why_usage">Необязательно. Только чтобы видеть, какое приложение открыто, когда вы выбираете приложения для усиления.</string>
-    <string name="why_dump">Необязательно, выдаётся только с компьютера. Находит звук каждого приложения, чтобы усиливать их отдельно.</string>
     <string-array name="panel_colors">
         <item>Цвет темы</item>
         <item>Красный</item>
@@ -329,9 +238,6 @@
         <item>Справа</item>
     </string-array>
     <string name="vibe_title">Узоры вибрации</string>
-    <string name="vibe_hint">Рисуйте на шкале времени: слева направо 2 секунды, чем выше, тем сильнее. Или составьте кнопками, по десятой доле секунды.</string>
-    <string name="vibe_no_strength">Рисуйте на шкале времени: слева направо 2 секунды. Этот телефон вибрирует только с одной силой, поэтому слабая, средняя и сильная ощущаются одинаково.</string>
-    <string name="vibe_missing">В этом телефоне нет вибромотора: узоры можно рисовать, но не почувствовать.</string>
     <string name="vibe_timeline">Шкала вибрации</string>
     <string name="vibe_none">Пауза</string>
     <string name="vibe_low">Слабо</string>
@@ -340,15 +246,12 @@
     <string name="vibe_try">Попробовать</string>
     <string name="vibe_clear">Очистить</string>
     <string name="vibe_edit">Изменить</string>
-    <string name="vibe_full">Узор заполнен. Он может длиться 2 секунды.</string>
     <string name="vibe_empty">Сначала что-нибудь нарисуйте.</string>
     <string name="vibe_nothing">У вас пока нет сохранённых узоров.</string>
     <string name="when_on">Когда усиление включается</string>
     <string name="when_off">Когда усиление выключается</string>
     <string name="when_limit">Когда усиление достигает предела</string>
-    <string name="vibe_scope">Это только для DownBooster. Рингтон и другие приложения не меняются.</string>
     <string name="voice_title">Изменение голоса</string>
-    <string name="voice_hint">Запишите голос, выберите эффект, затем прослушайте, сохраните или поделитесь. Работает с записями, сделанными здесь, но не в звонках и других приложениях: Android не позволяет приложению менять их микрофон.</string>
     <string name="voice_record">Записать</string>
     <string name="voice_stop">Остановить запись</string>
     <string name="voice_effect">Эффект</string>
@@ -362,14 +265,11 @@
     <string name="voice_play">Воспроизвести</string>
     <string name="voice_share">Поделиться</string>
     <string name="voice_saved">Запись сохранена</string>
-    <string name="voice_failed">Не удалось записать. Возможно, микрофон использует другое приложение или звонок.</string>
     <string name="voice_no_microphone">Для изменения голоса нужен микрофон.</string>
     <string name="voice_delete_all">Удалить все записи</string>
     <string name="voice_delete_sure">Это нельзя отменить.</string>
-    <string name="voice_privacy">Записи хранятся в этом приложении, до 3 минут каждая, пока вы не удалите их или приложение. Микрофон включён только во время записи.</string>
     <string name="why_vibrate">Воспроизводит созданные вами узоры вибрации.</string>
     <string name="customize">Настроить эту страницу</string>
-    <string name="customize_hint">Маленькая копия показывает, как всё будет выглядеть. Выключатель всегда остаётся вверху.</string>
     <string name="customize_reset">Вернуть исходный вид</string>
     <string name="section_knob">Регулятор усиления</string>
     <string name="section_quick">Быстрые кнопки громкости</string>
@@ -378,40 +278,26 @@
     <string name="section_presets">Пресеты эквалайзера</string>
     <string name="panel_buttons">Кнопки панели</string>
     <string name="together_title">Звук нескольких приложений сразу</string>
-    <string name="together_hint">Обычно одно приложение встаёт на паузу, когда начинает играть другое. Выбранные здесь приложения больше не прерывают остальные, и оба продолжают играть.</string>
     <string name="together_all">Выбрать все приложения</string>
-    <string name="together_all_sure">Будут выбраны все приложения: %1$d. Некоторые могут отказаться играть. Это можно отменить.</string>
     <string name="together_apply">Применить</string>
     <string name="together_off">Выключить и вернуть всё как было</string>
-    <string name="together_needs">Обычному приложению нельзя это менять. Нужно один раз подключить компьютер по USB или, если хотите, использовать бесплатное приложение Shizuku. Кнопка «Применить» покажет команду.</string>
-    <string name="together_shizuku">Shizuku запущен, поэтому «Применить» сработает сразу.</string>
-    <string name="together_warning">Некоторые приложения отказываются так играть или теряют кнопки мультимедиа. Тогда уберите приложение и примените снова. Выключите это перед удалением DownBooster, потому что настройка остаётся в Android.</string>
     <string name="together_active">играет вместе</string>
     <string name="together_waiting">ещё не применено</string>
     <string name="together_undo_waiting">будет восстановлено</string>
     <string name="together_done">Готово</string>
-    <string name="together_failed">Сработало не для всех приложений. Проверьте список и попробуйте снова.</string>
-    <string name="together_computer">Подключите телефон к компьютеру с отладкой по USB и выполните это там. Затем вернитесь и нажмите «Готово», чтобы позже это можно было отменить.</string>
     <string name="together_did_it">Готово</string>
     <string name="use_shizuku">Использовать Shizuku</string>
-    <string name="why_shizuku">Необязательно. Только если вы пользуетесь Shizuku: позволяет DownBooster просить его о выбранных вами изменениях.</string>
-    <string name="effect_blocked">Возможно, не работает: %1$s. Android всё ещё держит эффекты с прошлого запуска приложения. Перезагрузите телефон или усиливайте отдельные приложения.</string>
-    <string name="panel_buttons_hint">Добавляйте, убирайте или перемещайте. Без кнопки «Закрыть» нажмите в любом месте вне панели, чтобы закрыть её.</string>
     <string name="loud_ask">Спрашивать перед подъёмом выше +12 dB</string>
     <string name="group_boost">Усиление</string>
     <string name="group_boost_about">Максимум, басы, метод</string>
     <string name="group_volume">Громкость</string>
     <string name="group_volume_about">Беззвучный режим, размер шага</string>
     <string name="group_tools">Приложения и инструменты</string>
-    <string name="group_tools_about">Несколько приложений сразу, громкость по приложениям, изменение голоса</string>
     <string name="group_panel">Плавающее управление</string>
-    <string name="group_panel_about">Плавающая кнопка, панель звука, кнопки громкости</string>
     <string name="group_look">Внешний вид</string>
     <string name="group_look_about">Язык, тема, расположение, вибрация</string>
     <string name="group_help">Помощь и о приложении</string>
-    <string name="group_help_about">Сообщить о проблеме, советы, вопросы, лицензия</string>
     <string name="group_eq_more">Ещё настройки эквалайзера</string>
-    <string name="group_eq_more_about">Число полос, сохранённые пресеты, импорт, копирование</string>
     <string name="group_sliders_about">Выбор и порядок</string>
     <string name="group_looks_about">Цвет, свет, текстура, размер, сторона</string>
     <string name="group_keys_about">Открыть панель, переключать треки</string>
@@ -421,16 +307,12 @@
     <string name="access_ways">Как охватить больше приложений</string>
     <string name="customize_boost">Расположение вкладок и страницы «Усиление»</string>
     <string name="key_app">Кнопки громкости управляют открытым приложением</string>
-    <string name="key_app_hint" formatted="false">Пока приложение, которым вы управляете, открыто и играет, кнопки меняют его громкость и не трогают громкость мультимедиа. На 100% они повышают громкость мультимедиа. Нужно включить усиление и «Выбирать приложения для усиления»; лучше всего работает с доступом к истории использования.</string>
     <string name="tabs">Вкладки</string>
     <string name="tabs_about">Порядок: «Усиление», «Эквалайзер», «Проверка»</string>
-    <string name="tabs_hint">Первая открывается при запуске. «Усиление» и «Настройки» остаются всегда.</string>
     <string name="parts">Страница «Усиление»</string>
-    <string name="parts_about">Круг или полоса, плеер, спектр и порядок</string>
     <string name="group_timer">Таймер сна и запоминание усиления</string>
     <string name="group_timer_about">Таймер: %1$s · Запоминать: %2$s</string>
     <string name="yes_on">Вкл.</string>
-    <string name="no_sub_bass">Суббас выключен: в этом телефоне нет нужного эффекта.</string>
     <string name="volume">Громкость</string>
     <string name="theme_amoled">Чёрный AMOLED</string>
     <string name="theme_phone">Цвета обоев</string>
@@ -455,7 +337,6 @@
     <string name="back_phone_light">Цвета обоев, светлые</string>
     <string name="accent">Основной цвет</string>
     <string name="accent_shade">Оттенок</string>
-    <string name="accent_hint">Если цвет плохо читается на фоне, используется ближайший читаемый оттенок.</string>
     <string-array name="eq_dial_styles">
         <item>Круги</item>
         <item>Полосы</item>
@@ -466,7 +347,6 @@
     <string name="eq_part_fine">Точная настройка одной полосы</string>
     <string name="eq_size">Высота ползунков полос</string>
     <string name="customize_eq">Расположение на странице «Эквалайзер»</string>
-    <string name="customize_eq_hint">Маленькая копия показывает, как всё будет выглядеть. Пресеты и выключатель всегда остаются вверху.</string>
     <string name="customize_eq_parts">Части страницы</string>
     <string name="customize_eq_parts_about">Переместите, скройте или верните их</string>
     <string name="part_card">Карточки</string>
@@ -486,8 +366,6 @@
     <string name="part_widget_text">Текст виджета</string>
     <string name="part_widget_level">Уровень усиления в виджете</string>
     <string name="exact_colors">Цвета панели и кнопки (hex)</string>
-    <string name="exact_panel_about">Любой цвет для панели и плавающей кнопки</string>
-    <string name="exact_page">Если изменить один из них, он станет частью «Моей темы». Цвета с автоматическим выбором подстраиваются под остальные.</string>
     <string name="exact_pieces">Цвета кругов и полос (hex)</string>
     <string name="exact_windows">Цвета кнопки и виджета (hex)</string>
     <string name="exact_reset">Вернуть все цвета к автоматическим</string>
@@ -496,11 +374,7 @@
     <string name="color_hue">Тон</string>
     <string name="color_strength">Насыщенность</string>
     <string name="color_light">Яркость</string>
-    <string name="color_format">Введите шесть знаков от 0 до 9 и от A до F, например FF3B3B.</string>
-    <string name="color_unseen">Так нельзя: что-то станет невидимым.</string>
-    <string name="color_hard">С этим цветом что-то может плохо читаться.</string>
     <string name="color_fine">Легко читается.</string>
-    <string name="floating_removed">Плавающая кнопка выключена. Её можно снова включить в настройках.</string>
     <string-array name="boost_shapes">
         <item>Круглый регулятор</item>
         <item>Большая полоса</item>
@@ -514,13 +388,10 @@
     <string name="exact_windows_about">Панель звука, плавающая кнопка и виджет</string>
     <string name="floating_hide">Скрыть пока</string>
     <string name="floating_off">Выключить</string>
-    <string name="floating_hidden">Плавающая кнопка скрыта. Она вернётся, когда вы откроете DownBooster.</string>
-    <string name="other_eq">Для %1$s включён ещё один эквалайзер. Он складывается с вашими настройками здесь, поэтому они могут звучать неправильно или казаться бесполезными. Выключите его в настройках %1$s, обычно в разделе «Эквалайзер», и снова включите музыку.</string>
     <string name="open_app">Открыть %1$s</string>
     <string name="keep_both">Оставить оба</string>
     <string name="manage_vibes">Мои узоры</string>
     <string name="phone_language">Использовать язык телефона</string>
     <string name="reset_app">Сбросить приложение</string>
-    <string name="reset_message">Будут удалены все настройки, сохранённые пресеты, узоры вибрации и записи голоса, а затем приложение запустится как только что установленное. Отменить это нельзя. Сначала экспортируйте или отправьте то, что хотите сохранить. Разрешения Android не изменятся.</string>
     <string name="reset_now">Удалить и перезапустить</string>
 </resources>

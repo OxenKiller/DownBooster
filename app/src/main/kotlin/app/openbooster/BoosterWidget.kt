@@ -21,7 +21,7 @@ class BoosterWidget : AppWidgetProvider() {
             val views = RemoteViews(c.packageName, R.layout.widget).apply {
                 setTextViewText(
                     R.id.widget_level,
-                    if (Booster.on) c.getString(R.string.db, Booster.sound.boost) else c.getString(R.string.off)
+                    if (Booster.on) c.say(R.string.db, Booster.sound.boost) else c.say(R.string.off)
                 )
                 val text = Theme.exact(c, Part.WIDGET_TEXT) ?: c.getColor(R.color.text)
                 for (id in listOf(R.id.widget_down, R.id.widget_up)) setTextColor(id, text)

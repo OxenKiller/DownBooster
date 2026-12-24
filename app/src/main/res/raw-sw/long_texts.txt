@@ -1,0 +1,127 @@
+Kuhifadhi kwa jina lililopo kutalibadilisha.
+Buruta kwenye pau ili kuchora, au bandika mchoro wa GraphicEQ, kama marekebisho ya vipokea sauti kutoka mradi wa AutoEq.
+Spika, vipokea sauti vya waya na Bluetooth kila kimoja hukumbuka mipangilio yake ya sauti.
+Virtualizer husikika vizuri zaidi kwenye vipokea sauti. Spika za simu ni ndogo mno kucheza besi nzito.
+%1$s haifanyi kazi: simu hii imekataa.
+%1$s haifanyi kazi: programu nyingine ya sauti imechukua udhibiti. Funga programu hiyo, kisha zima na uwashe DownBooster.
+Kama kuongeza sauti au kisawazishi hakileti tofauti, chagua Ya juu. Android inaweza kunyamazisha njia nyingine wakati programu ya muziki inatumia kisawazishi chake. Kubadilisha hii kunarudisha kiwango hadi 0 dB.
+Wakati mwingine Android hupuuza ongezeko la sauti bila kuiambia programu hii. Kama sauti haijaongezeka, DownBooster inaweza kutumia njia nyingine.
+Hupima sauti halisi ya spika yako, ikiongezwa na bila kuongezwa. Husitisha muziki wako na kucheza mvumo kwa takriban sekunde 15 kwa sauti ya media ya sasa. Weka simu bila kuisogeza katika chumba tulivu, na usifunike spika au maikrofoni.
+Inalinganisha. Mvumo utabadilika kati ya asili na iliyoongezwa kwa takriban sekunde 15.
+Sauti imeongezeka, lakini chini ya kiwango kilichowekwa. Huenda spika imefika kikomo chake, au chumba kina kelele. Jaribu sauti ya chini ya media.
+Ongezeko halifiki kwenye spika. Katika Mipangilio, badilisha njia ya kuongeza sauti iwe Ya juu, kisha angalia tena.
+Hakuna tofauti ya wazi. Huenda spika imefika kikomo chake. Punguza sauti ya media na uangalie tena.
+Maikrofoni haisikii chochote. Hakikisha ufikiaji wa maikrofoni umewashwa katika mipangilio ya haraka ya simu yako.
+Maikrofoni au spika haipatikani. Huenda programu nyingine au simu inaitumia.
+Kwanza ongeza sauti hadi angalau +3 dB.
+Hii hufanya kazi kwa spika ya simu pekee.
+Kwanza ongeza kidogo sauti ya media.
+Chumba kina kelele kuliko simu, kwa hivyo haiwezi kupimwa. Ongeza sauti ya media au tafuta mahali patulivu, kisha angalia tena.
+Ukubwa wa sauti pekee ndio hupimwa. Hakuna sauti inayorekodiwa au kuhifadhiwa, na programu hii haina intaneti. Viwango ni vya kulinganisha tu, si kipimo rasmi cha sauti.
+Kiwango kimerudi 0 dB. Sasa kiongeze hadi %1$s na usikilize tena.
+Hakuna njia iliyofanya kazi. Ripoti yenye modeli ya simu yako inatusaidia kurekebisha.
+Kufungua GitHub hunakili ripoti hii, lakini hakutumi chochote. Ukitaka kuiripoti, ibandike huko. Ripoti za GitHub huonekana na wote na huhitaji akaunti ya GitHub. Isome kwanza:
+Hakuna kinachotumwa. Unaweza kunakili ripoti hii na kuishiriki mwenyewe:
+Kitufe kidogo juu ya programu nyingine wakati kiongeza sauti kimewashwa. Kiguse kupata vitelezi, kiburute kukisogeza, au kishikilie na utelezeshe juu au chini kubadilisha kiwango. Kiachie kwenye × kukificha hadi ufungue DownBooster tena, au kwenye alama ya umeme kukizima.
+Ruhusu DownBooster ionekane juu ya programu nyingine, kisha urudi hapa.
+Kuongeza kiasi hiki kunaweza kuharibu ubora wa sauti, spika zako na uwezo wako wa kusikia. Ongeza polepole.
+Mpangilio huo ulitengenezwa kwa kisawazishi tofauti.
+Huongeza sauti za chini, kama ngoma na gitaa la besi. Sauti ikikwaruza, punguza.
+Huinua sauti nzito zaidi pekee. Spika za simu haziwezi kuzicheza, kwa hivyo tumia vipokea sauti vizuri au spika kubwa.
+Hufanya sauti iwe pana, kana kwamba muziki umekuzunguka. Hufanya kazi kwenye vipokea sauti na spika, na husikika vizuri zaidi kwenye vipokea sauti.
+Huongeza maongezi ya sauti ya chini na kuzuia sauti kubwa za ghafla. Nzuri kwa filamu, podikasti na usiku.
+Virtualizer imezimwa: simu hii haina madoido hayo.
+Besi imezimwa: simu hii haina madoido hayo.
+Imezimwa: kila mwanzo ni 0 dB. Imewashwa: huanza na kiwango chako cha mwisho, lakini kamwe si zaidi ya +12 dB.
+Pau kwenye ukurasa wa Kuongeza sauti zinazofuata muziki, hupimwa kabla ya kuongezwa.
+Android huomba ruhusa ya maikrofoni kabla programu yoyote kuona sauti inayochezwa. Pau husoma muziki wenyewe, si maikrofoni. Hakuna kinachorekodiwa au kuhifadhiwa, na programu hii haina intaneti.
+Pau za masafa zinahitaji ruhusa ya maikrofoni.
+Simu hii hairuhusu pau za masafa.
+Msimbo wa programu bado haujachapishwa mtandaoni.
+Hutumia kiongeza sauti na kisawazishi, na hubadilisha sauti ya media.
+Huweka kiongeza sauti kikiwa kimewashwa unapotumia programu nyingine.
+Si lazima. Huonyesha vidhibiti vya sauti katika arifa.
+Si lazima. Kwa jaribio la sauti, pau za masafa na kibadilisha sauti pekee. Kibadilisha sauti pekee ndicho huhifadhi sauti, na ni pale tu unapobonyeza Rekodi.
+DownBooster haina ruhusa ya intaneti, kwa hivyo haiwezi kutuma chochote popote.
+Simu hii hairuhusu programu kuonyesha vitufe vinavyoelea.
+Samsung: kama sauti si nzuri au hakuna tofauti, fungua Mipangilio > Sauti na mtetemo > Ubora na madoido ya sauti. Zima Dolby Atmos, na kama kuna kiboreshaji cha UHQ, kiweke cha biti pekee. Programu ya Sound Assistant pia inaweza kuingilia.
+Xiaomi, Redmi na POCO: kama kuongeza sauti au kisawazishi hakileti tofauti, tafuta Dolby Atmos au madoido ya sauti katika Mipangilio na uyazime. Kama kinajizima, ruhusu kuanza kiotomatiki na uweke kiokoa betri cha programu hii bila vizuizi.
+OnePlus, OPPO na realme: kama kuongeza sauti au kisawazishi hakileti tofauti, tafuta Dolby Atmos au OReality katika Mipangilio na uzime. Kama kinajizima, ruhusu shughuli za chinichini katika mipangilio ya betri ya programu hii.
+Huawei na Honor: kama kuongeza sauti au kisawazishi hakileti tofauti, tafuta madoido ya sauti kama Histen katika Mipangilio na uyazime. Kama kinajizima, weka programu hii isimamiwe mwenyewe chini ya Kuanzisha programu na uiruhusu ifanye kazi chinichini.
+Sony: kama kuongeza sauti au kisawazishi hakileti tofauti, zima Dolby Atmos, DSEE na madoido yanayofanana katika mipangilio ya sauti.
+Kama kuongeza sauti au kisawazishi hakileti tofauti, tafuta Dolby Atmos, madoido ya sauti au uboreshaji wa sauti katika Mipangilio na uyazime.
+Hakuna mabadiliko kabisa? Chagua njia Ya juu, na ufunge programu nyingine za kisawazishi au za kuongeza sauti. Kisha tumia ukurasa wa Jaribio kuona kama ongezeko linafika kwenye spika yako.
+Hujizima? Simu nyingi hufunga programu ili kuokoa betri. Fungua mipangilio ya programu hii hapa chini na uruhusu matumizi ya betri bila vizuizi.
+Hufanya kazi kwenye spika lakini si kwenye Bluetooth au adapta ya USB? Baadhi ya simu haziwezi kutumia madoido kwenye sauti ya ubora wa juu. Chagua kodeki rahisi ya Bluetooth, kama SBC, au zima towe la ubora wa juu.
+Android hulinda sauti hii. Unaweza kuruhusu ufikiaji wa Usinisumbue chini ya Mipangilio, Paneli na vitufe vya sauti.
+Android huruhusu huduma ya ufikivu pekee kutumia vitufe vya sauti. DownBooster huitumia kwa vitufe hivyo tu: haiwezi kusoma skrini yako, na haina intaneti.\n\nKatika ukurasa unaofuata, chagua Vitufe vya sauti vya DownBooster na uwashe. Android ikisema ni mpangilio uliozuiwa, fungua Maelezo ya programu ya DownBooster, gusa menyu iliyo juu na uchague kuruhusu mipangilio iliyozuiwa, kisha ujaribu tena.
+Imezimwa: kila unachosikia huongezwa. Imewashwa: kila programu inaweza kuongezwa au la, na iwe na sauti yake. Hufanya kazi wakati kiongeza sauti kimewashwa.
+Kila programu inayocheza sauti inaweza kudhibitiwa peke yake, isipokuwa michezo michache na sauti za mfumo.
+Vicheza muziki vinavyojitambulisha hudhibitiwa peke yake. Kwa programu nyingine, chaguo lako hutumika kwa sauti zote programu hiyo ikiwa wazi.
+Sasa ni vicheza muziki vinavyojitambulisha kwa Android pekee vinavyoweza kudhibitiwa. Gusa hapa chini kufikia programu nyingine.
+Ufikiaji wa matumizi huiwezesha DownBooster kuona programu iliyo wazi, ili chaguo lako litumike unapoitumia. Hautumiki kwa kitu kingine.\n\nIli kudhibiti kila programu peke yake, hata chinichini, unganisha simu na kompyuta yenye utatuzi wa USB mara moja na uendeshe:\n\n%1$s
+Paneli hufunguliwa kwa kitufe kinachoelea, na kwa vitufe vya sauti ukiwasha hilo.
+Wakati wa simu, skrini iliyofungwa na kamera, vitufe hufanya kazi kama kawaida ya Android.
+Shikilia kitufe cha kuongeza kwa wimbo unaofuata, cha kupunguza kwa uliotangulia, au bonyeza vyote viwili kucheza au kusitisha.
+Ongeza, ondoa na upange kinachoonyeshwa na paneli. Unaweza pia kushikilia aikoni au kitufe kwenye paneli yenyewe na kukiburuta.
+Huonyesha sauti ya programu kando ya sauti ya media ikiwa chini ya 100% na programu haina kitelezi chake.
+Inahitajika tu kupunguza sauti ya mlio au arifa hadi kimya.
+Simu hii haina ukurasa huo wa mipangilio.
+Kiasi kinachobadilika kwa kubonyeza + au − mara moja. Hatua ya sauti hutumika pia kwa vitufe vya sauti vinapofungua paneli.
+Hunyamazisha media kwenye spika simu ikiwa kimya au kwenye mtetemo. Hufanya kazi wakati kiongeza sauti au paneli ya vitufe vya sauti imewashwa.
+Bendi nyingi hutoa udhibiti bora zaidi. Njia Ya juu huzicheza zote; njia nyingine huzilinganisha na bendi za simu. Bendi za chini kabisa hupishana kidogo kwenye baadhi ya simu.
+Si lazima. Ni kwa kupunguza sauti ya mlio au arifa hadi kimya pekee.
+Si lazima. Ni kuona programu iliyo wazi tu unapochagua programu za kuongeza sauti.
+Si lazima, na ni kompyuta pekee inayoweza kuitoa. Hupata sauti ya kila programu, ili kuziongeza peke yake.
+Chora kwenye mstari wa muda: kushoto hadi kulia ni sekunde 2, juu zaidi ni nguvu zaidi. Au uunde kwa vitufe, sehemu ya kumi ya sekunde kwa wakati.
+Chora kwenye mstari wa muda: kushoto hadi kulia ni sekunde 2. Simu hii hutetema kwa nguvu moja tu, kwa hivyo chini, kati na juu huhisi sawa.
+Simu hii haina mota ya mtetemo, kwa hivyo mifumo inaweza kuchorwa lakini haiwezi kuhisiwa.
+Mfumo umejaa. Unaweza kudumu sekunde 2.
+Hii ni kwa DownBooster pekee. Haibadilishi mlio wako wa simu au programu nyingine.
+Rekodi sauti yako, chagua madoido, kisha uicheze, uihifadhi au uishiriki. Hufanya kazi kwa rekodi zilizofanywa hapa, si kwenye simu au programu nyingine: Android hairuhusu programu kubadilisha maikrofoni yao.
+Kurekodi kumeshindikana. Huenda programu nyingine au simu inatumia maikrofoni.
+Rekodi hubaki katika programu hii, hadi dakika 3 kila moja, mpaka uzifute au uondoe programu. Maikrofoni huwashwa tu unaporekodi.
+Nakala ndogo huonyesha utakavyoonekana. Swichi ya kuwasha na kuzima hubaki juu daima.
+Kwa kawaida programu moja husitishwa nyingine inapoanza. Programu zilizochaguliwa hapa hazikatizi nyingine tena, kwa hivyo zote huendelea kucheza.
+Hii huchagua programu zote %1$d. Baadhi zinaweza kukataa kucheza. Unaweza kutendua.
+Programu ya kawaida hairuhusiwi kubadilisha hii. Inahitaji kompyuta iliyounganishwa mara moja kwa USB, au programu ya bure ya Shizuku ukipenda. Tekeleza huonyesha amri.
+Shizuku inafanya kazi, kwa hivyo Tekeleza hufanya kazi moja kwa moja.
+Baadhi ya programu hukataa kucheza hivi, au hupoteza vitufe vyake vya media. Hilo likitokea, ondoa programu na utekeleze tena. Zima hii kabla ya kuondoa DownBooster, kwa sababu mpangilio hubaki katika Android.
+Haikufaulu kwa kila programu. Angalia orodha na ujaribu tena.
+Unganisha simu na kompyuta yenye utatuzi wa USB na uendeshe hii huko. Kisha urudi na uguse Imekamilika, ili iweze kutenduliwa baadaye.
+Si lazima. Ni kama unatumia programu ya Shizuku pekee: huiwezesha DownBooster kuiomba mabadiliko unayochagua.
+%1$s huenda haifanyi kazi: Android bado inashikilia madoido ya kabla programu hii haijasimamishwa. Washa upya simu, au ongeza sauti ya programu moja moja.
+Ziongeze, ziondoe au zisogeze. Bila Funga, gusa popote nje ya paneli kuifunga.
+Programu kadhaa pamoja, sauti kwa kila programu, kibadilisha sauti
+Kitufe kinachoelea, paneli ya sauti, vitufe vya sauti
+Ripoti tatizo, vidokezo, maswali, leseni
+Idadi ya bendi, mipangilio iliyohifadhiwa, kuingiza, kunakili
+Programu unayodhibiti ikiwa wazi na inacheza, vitufe hubadilisha sauti yake na kuacha sauti ya media. Ikifika 100% huongeza sauti ya media. Kiongeza sauti na "Chagua programu za kuongeza sauti" lazima viwe vimewashwa, na hufanya kazi vizuri zaidi na ufikiaji wa matumizi.
+Cha kwanza hufunguka unapoanzisha programu. Kuongeza sauti na Mipangilio hubaki daima.
+Kidhibiti cha mviringo au upau, kicheza muziki, masafa, na mpangilio
+Besi nzito imezimwa: simu hii haina madoido yanayohitajika.
+Kama rangi ni ngumu kusomeka kwenye mandharinyuma, rangi ya karibu inayosomeka hutumika.
+Nakala ndogo huonyesha utakavyoonekana. Mipangilio tayari na swichi hubaki juu daima.
+Rangi yoyote kwa paneli na kitufe kinachoelea
+Kubadilisha mojawapo huifanya sehemu ya Mandhari yangu. Rangi zilizoachwa Otomatiki hujirekebisha kulingana na nyingine.
+Andika herufi sita kutoka 0 hadi 9 na A hadi F, kama FF3B3B.
+Hii haiwezi kutumika: kitu fulani hakitaonekana.
+Huenda kitu fulani kikawa kigumu kusomeka kwa rangi hii.
+Kitufe kinachoelea kimezimwa. Unaweza kukiwasha tena katika Mipangilio.
+Kitufe kinachoelea kimefichwa. Kitarudi ukifungua DownBooster.
+Kisawazishi kingine pia kimewashwa kwa %1$s. Kinaongezwa kwenye unachochagua hapa, kwa hivyo mipangilio yako inaweza kusikika vibaya au kuonekana haifanyi kazi. Kizime katika mipangilio ya %1$s, kwa kawaida chini ya Kisawazishi, kisha ucheze tena.
+Hii hufuta mipangilio yote, mipangilio tayari uliyohifadhi, mifumo ya mtetemo na rekodi za sauti, kisha huanzisha programu kana kwamba imesakinishwa upya. Huwezi kutendua. Kwanza hamisha au shiriki unachotaka kuhifadhi. Ruhusa za Android hubaki zilivyo.
+Kwa nini sauti haijaongezeka?
+Baadhi ya simu hupuuza madoido ya Android. Katika Mipangilio, badilisha njia ya kuongeza sauti iwe Ya juu, kisha tumia ukurasa wa Jaribio kupima tofauti.
+Kwa nini tofauti ni ndogo zaidi ya +12 dB?
+Muziki mwingi tayari uko karibu na kiwango cha juu, kwa hivyo hakuna nafasi iliyobaki. Ongezeko zaidi husaidia hasa video na rekodi zenye sauti ya chini.
+Je, ni salama?
+Sauti kubwa inaweza kuharibu uwezo wako wa kusikia, na ongezeko kubwa linaweza kuharibu spika ndogo. Ongeza polepole na upunguze ikikwaruza.
+Vitufe vya haraka hufanya nini?
+Hadi 100% huweka sauti ya media bila kuiongeza. Zaidi ya 100% huweka sauti kamili ya media pamoja na ongezeko, hadi kiwango chako cha juu.
+Kwa nini kisawazishi kilisimama?
+Huenda programu nyingine ya sauti imechukua udhibiti, au programu yako ya muziki inatumia kisawazishi chake. Funga programu hiyo, au chagua Ya juu.
+Je, huongeza sauti ya simu zinazopigwa?
+Hapana. Android hairuhusu programu kubadilisha sauti ya simu.
+Kwa nini huanza na 0 dB?
+Ili sauti kubwa isikushtue. Unaweza kuwasha Kumbuka kiwango changu katika Mipangilio.

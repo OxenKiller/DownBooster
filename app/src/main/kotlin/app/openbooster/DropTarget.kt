@@ -35,7 +35,7 @@ class DropTarget(context: Context, val kind: Kind, private val size: Int, privat
         }
     }
 
-    private val name = context.getString(kind.label)
+    private val name = context.say(kind.label)
     private val density = resources.displayMetrics.density
     private val back = context.themeColor(R.attr.obBackground)
     private val text = context.themeColor(R.attr.obText)

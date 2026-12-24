@@ -1,0 +1,127 @@
+Speichern unter einem vorhandenen Namen ersetzt den alten Eintrag.
+Ziehe über die Balken, um eine Kurve zu zeichnen, oder füge eine GraphicEQ-Kurve ein, etwa die Kopfhörerkorrekturen aus dem AutoEq-Projekt.
+Lautsprecher, kabelgebundene Kopfhörer und Bluetooth merken sich jeweils eigene Klangeinstellungen.
+Der Virtualizer ist mit Kopfhörern am deutlichsten. Handylautsprecher sind zu klein für Subbass.
+%1$s funktioniert nicht: Dieses Handy hat es abgelehnt.
+%1$s funktioniert nicht: Eine andere Audio-App hat die Kontrolle übernommen. Schließe sie und schalte DownBooster aus und wieder ein.
+Wenn Verstärkung oder Equalizer nichts bewirken, wähle Erweitert. Android kann die andere Methode stummschalten, solange eine Musik-App ihren eigenen Equalizer nutzt. Beim Wechsel geht die Verstärkung auf 0 dB zurück.
+Android ignoriert die Verstärkung manchmal, ohne es dieser App zu sagen. Klingt es nicht lauter, kann DownBooster eine andere Methode nutzen.
+Misst, wie laut dein Lautsprecher wirklich ist, mit und ohne Verstärkung. Der Test pausiert deine Musik und spielt etwa 15 Sekunden lang einen gleichmäßigen Brummton in der aktuellen Medienlautstärke. Lass das Handy in einem ruhigen Raum still liegen und verdecke weder Lautsprecher noch Mikrofon.
+Vergleich läuft. Der Brummton wechselt etwa 15 Sekunden lang zwischen original und verstärkt.
+Lauter, aber weniger als eingestellt. Der Lautsprecher ist vielleicht am Limit oder der Raum ist laut. Versuche es mit geringerer Medienlautstärke.
+Die Verstärkung erreicht den Lautsprecher nicht. Stelle in den Einstellungen die Verstärkungsmethode auf Erweitert und prüfe erneut.
+Kein klarer Unterschied. Der Lautsprecher ist vielleicht am Limit. Verringere die Medienlautstärke und prüfe erneut.
+Das Mikrofon hört nichts. Prüfe, ob der Mikrofonzugriff in den Schnelleinstellungen des Handys an ist.
+Mikrofon oder Lautsprecher ist nicht verfügbar. Vielleicht nutzt es gerade eine andere App oder ein Anruf.
+Stelle die Verstärkung zuerst auf mindestens +3 dB.
+Das geht nur mit dem Lautsprecher des Handys.
+Erhöhe zuerst die Medienlautstärke ein wenig.
+Der Raum ist lauter als das Handy, daher ist keine Messung möglich. Erhöhe die Medienlautstärke oder such dir einen ruhigeren Ort und prüfe erneut.
+Es wird nur die Lautstärke gemessen. Kein Ton wird aufgenommen oder gespeichert, und diese App hat keinen Internetzugriff. Die Pegel sind relativ, kein geeichter Schallpegelmesser.
+Die Verstärkung steht wieder auf 0 dB. Stelle sie auf %1$s und hör noch einmal hin.
+Keine der Methoden hat funktioniert. Ein Bericht mit deinem Handymodell hilft uns bei der Behebung.
+Beim Öffnen von GitHub wird dieser Bericht kopiert, aber nichts gesendet. Zum Melden füge ihn dort ein. Meldungen auf GitHub sind öffentlich und brauchen ein GitHub-Konto. Lies ihn zuerst:
+Es wird nichts gesendet. Du kannst diesen Bericht kopieren und selbst teilen:
+Eine kleine Taste über anderen Apps, solange die Verstärkung an ist. Tippe für Regler darauf, ziehe sie zum Verschieben oder halte sie und wische hoch oder runter, um die Verstärkung zu ändern. Lege sie auf dem × ab, um sie bis zum nächsten Öffnen von DownBooster auszublenden, oder auf dem Ein/Aus-Symbol, um sie auszuschalten.
+Erlaube DownBooster, über anderen Apps zu erscheinen, und komm dann zurück.
+So viel Verstärkung kann den Klang verzerren und Lautsprecher und Gehör schädigen. Erhöhe langsam.
+Diese Voreinstellung wurde für einen anderen Equalizer erstellt.
+Macht tiefe Töne kräftiger, etwa Schlagzeug und Bassgitarre. Wenn es knistert, stell es niedriger.
+Hebt nur die allertiefsten Töne an. Handylautsprecher können sie nicht spielen, nimm also gute Kopfhörer oder einen großen Lautsprecher.
+Macht den Klang breiter, als wäre die Musik um dich herum. Geht mit Kopfhörern und Lautsprechern und ist mit Kopfhörern am deutlichsten.
+Macht leise Sprache lauter und bremst plötzliche laute Geräusche. Gut für Filme, Podcasts und späte Abende.
+Der Virtualizer ist aus: Dieses Handy hat den Effekt nicht.
+Der Bass ist aus: Dieses Handy hat den Effekt nicht.
+Aus: Es beginnt immer bei 0 dB. An: Es beginnt mit deiner letzten Verstärkung, aber nie über +12 dB.
+Balken auf der Seite Verstärkung, die der Musik folgen, gemessen vor der Verstärkung.
+Android verlangt die Mikrofonberechtigung, bevor eine App den abgespielten Ton auswerten darf. Die Balken lesen die Musik selbst, nicht das Mikrofon. Nichts wird aufgenommen oder gespeichert, und diese App hat keinen Internetzugriff.
+Die Spektrumbalken brauchen die Mikrofonberechtigung.
+Dieses Handy erlaubt keine Spektrumbalken.
+Der Quellcode ist noch nicht online veröffentlicht.
+Wendet Verstärkung und Equalizer an und ändert die Medienlautstärke.
+Hält die Verstärkung an, während du andere Apps nutzt.
+Optional. Zeigt die Verstärkungsregler in einer Benachrichtigung.
+Optional. Nur für Klangtest, Spektrumbalken und Stimmverzerrer. Nur der Stimmverzerrer speichert Ton, und nur wenn du auf Aufnehmen tippst.
+DownBooster hat keine Internetberechtigung und kann daher nichts irgendwohin senden.
+Dieses Handy erlaubt Apps keine schwebenden Tasten.
+Samsung: Wenn die Verstärkung falsch klingt oder nichts bewirkt, öffne Einstellungen > Töne und Vibration > Tonqualität und Effekte. Schalte Dolby Atmos aus und stelle einen UHQ-Upscaler, falls vorhanden, nur auf Bit-Hochskalierung. Auch die App Sound Assistant kann stören.
+Xiaomi, Redmi und POCO: Wenn Verstärkung oder Equalizer nichts bewirken, suche in den Einstellungen nach Dolby Atmos oder Soundeffekten und schalte sie aus. Wenn die Verstärkung von selbst stoppt, erlaube Autostart und stelle den Energiesparmodus für diese App auf keine Beschränkungen.
+OnePlus, OPPO und realme: Wenn Verstärkung oder Equalizer nichts bewirken, suche in den Einstellungen nach Dolby Atmos oder OReality und schalte es aus. Wenn die Verstärkung von selbst stoppt, erlaube dieser App in ihren Akkueinstellungen Hintergrundaktivität.
+Huawei und Honor: Wenn Verstärkung oder Equalizer nichts bewirken, suche in den Einstellungen nach Soundeffekten wie Histen und schalte sie aus. Wenn die Verstärkung von selbst stoppt, stelle diese App unter App-Start auf manuelle Verwaltung und erlaube die Ausführung im Hintergrund.
+Sony: Wenn Verstärkung oder Equalizer nichts bewirken, schalte Dolby Atmos, DSEE und ähnliche Effekte in den Toneinstellungen aus.
+Wenn Verstärkung oder Equalizer nichts bewirken, suche in den Einstellungen nach Dolby Atmos, Soundeffekten oder Klangverbesserung und schalte sie aus.
+Gar keine Änderung? Wähle Erweitert als Verstärkungsmethode und schließe andere Equalizer- oder Verstärker-Apps. Prüfe dann auf der Seite Test, ob die Verstärkung den Lautsprecher erreicht.
+Stoppt es von selbst? Viele Handys schließen Apps, um Akku zu sparen. Öffne unten die Einstellungen dieser App und erlaube uneingeschränkte Akkunutzung.
+Geht es am Lautsprecher, aber nicht mit Bluetooth oder USB-Adapter? Manche Handys können Effekte nicht auf hochauflösenden Ton anwenden. Wähle einen einfacheren Bluetooth-Codec wie SBC oder schalte die hochauflösende Ausgabe aus.
+Android schützt diese Lautstärke. Du kannst den Zugriff auf Bitte nicht stören unter Einstellungen, Klangleiste und Lautstärketasten erlauben.
+Android lässt nur einen Bedienungshilfen-Dienst die Lautstärketasten nutzen. DownBooster nutzt ihn für diese Tasten und sonst nichts: Er kann deinen Bildschirm nicht lesen, und die App hat keinen Internetzugriff.\n\nWähle auf der nächsten Seite DownBooster-Lautstärketasten und schalte sie ein. Wenn Android sagt, dass die Einstellung eingeschränkt ist, öffne die App-Info von DownBooster, tippe oben auf das Menü, wähle Eingeschränkte Einstellungen zulassen und versuche es noch einmal.
+Aus: Alles, was du hörst, wird verstärkt. An: Jede App kann verstärkt werden oder nicht, mit eigener Lautstärke. Das gilt, solange die Verstärkung an ist.
+Jede App, die Ton abspielt, lässt sich einzeln steuern, außer einigen Spielen und Systemtönen.
+Musikplayer, die sich anmelden, werden einzeln gesteuert. Bei anderen Apps gilt deine Wahl für den gesamten Ton, solange die App offen ist.
+Zurzeit lassen sich nur Musikplayer steuern, die sich bei Android anmelden. Tippe unten, um weitere Apps zu erreichen.
+Mit dem Nutzungsdatenzugriff sieht DownBooster, welche App offen ist, damit deine Wahl für sie gilt, während du sie nutzt. Er dient zu nichts anderem.\n\nUm jede App einzeln zu steuern, auch im Hintergrund, verbinde das Handy einmal per USB-Debugging mit einem Computer und führe Folgendes aus:\n\n%1$s
+Die Klangleiste öffnet sich über die schwebende Taste und, wenn du es einschaltest, über die Lautstärketasten.
+Bei Anrufen, Sperrbildschirm und Kamera bleiben die Lautstärketasten von Android.
+Halte Lauter für den nächsten Titel, Leiser für den vorherigen oder drücke beide für Wiedergabe oder Pause.
+Füge hinzu, entferne und ordne, was die Klangleiste zeigt. Du kannst auch ein Symbol oder eine Taste direkt in der Leiste halten und ziehen.
+Zeigt die eigene Lautstärke einer App neben der Medienlautstärke, wenn sie unter 100 % liegt und die App keinen eigenen Regler hat.
+Nur nötig, um Klingelton oder Benachrichtigungen bis auf lautlos zu schieben.
+Dieses Handy hat diese Einstellungsseite nicht.
+So viel ändert ein Druck auf + oder −. Der Lautstärkeschritt gilt auch für die Lautstärketasten, wenn sie die Klangleiste öffnen.
+Schaltet Medien am Lautsprecher stumm, solange das Handy auf lautlos oder Vibration steht. Funktioniert, während die Verstärkung oder die Klangleiste per Lautstärketasten an ist.
+Mehr Bänder erlauben feinere Einstellungen. Die Methode Erweitert spielt alle; andere Methoden passen sie an die Bänder des Handys an. Die tiefsten Bänder überlappen sich auf manchen Handys teilweise.
+Optional. Nur um Klingelton oder Benachrichtigungen bis auf lautlos zu schieben.
+Optional. Nur um zu sehen, welche App offen ist, wenn du Apps zum Verstärken wählst.
+Optional und nur per Computer erteilbar. Findet den Ton jeder App, um Apps einzeln zu verstärken.
+Zeichne auf der Zeitleiste: von links nach rechts sind es 2 Sekunden, höher ist stärker. Oder baue es mit den Tasten, jeweils eine Zehntelsekunde.
+Zeichne auf der Zeitleiste: von links nach rechts sind es 2 Sekunden. Dieses Handy vibriert nur in einer Stärke, daher fühlen sich schwach, mittel und stark gleich an.
+Dieses Handy hat keinen Vibrationsmotor. Muster lassen sich zeichnen, aber nicht spüren.
+Das Muster ist voll. Es kann 2 Sekunden dauern.
+Diese gelten nur für DownBooster. Klingelton und andere Apps bleiben unverändert.
+Nimm deine Stimme auf, wähle einen Effekt und spiele, speichere oder teile sie. Das geht mit Aufnahmen von hier, nicht bei Anrufen oder in anderen Apps: Android lässt keine App deren Mikrofon ändern.
+Aufnahme fehlgeschlagen. Vielleicht nutzt eine andere App oder ein Anruf das Mikrofon.
+Aufnahmen bleiben in dieser App, je bis zu 3 Minuten, bis du sie löschst oder die App entfernst. Das Mikrofon ist nur während der Aufnahme an.
+Die kleine Kopie zeigt, wie es aussehen wird. Der Ein/Aus-Schalter bleibt immer oben.
+Normalerweise pausiert eine App, wenn eine andere startet. Hier gewählte Apps unterbrechen die anderen nicht mehr, sodass beide weiterspielen.
+Das wählt alle %1$d Apps. Manche spielen dann vielleicht nicht. Du kannst es rückgängig machen.
+Eine normale App darf das nicht ändern. Dazu braucht es einmal einen Computer per USB oder, wenn du magst, die kostenlose App Shizuku. Anwenden zeigt den Befehl.
+Shizuku läuft, Anwenden funktioniert also direkt.
+Manche Apps spielen so nicht oder verlieren ihre Medientasten. Entferne dann die App und wende es erneut an. Schalte das hier aus, bevor du DownBooster entfernst, denn die Einstellung bleibt in Android.
+Das hat nicht bei jeder App geklappt. Prüfe die Liste und versuche es noch einmal.
+Verbinde das Handy per USB-Debugging mit einem Computer und führe dies dort aus. Komm dann zurück und tippe auf Fertig, damit es sich später rückgängig machen lässt.
+Optional. Nur wenn du die App Shizuku nutzt: DownBooster kann sie dann um die von dir gewählten Änderungen bitten.
+%1$s funktioniert vielleicht nicht: Android hält noch Effekte von vor dem Beenden dieser App fest. Starte das Handy neu oder verstärke einzelne Apps.
+Hinzufügen, entfernen oder verschieben. Ohne Schließen tippst du zum Schließen einfach neben die Leiste.
+Mehrere Apps gleichzeitig, Lautstärke pro App, Stimmverzerrer
+Schwebende Taste, Klangleiste, Lautstärketasten
+Problem melden, Tipps, Fragen, Lizenz
+Anzahl der Bänder, Voreinstellungen, Import, Kopieren
+Solange eine von dir gesteuerte App offen ist und spielt, ändern die Tasten deren eigene Lautstärke und lassen die Medienlautstärke in Ruhe. Bei 100 % erhöhen sie die Medienlautstärke. Dafür müssen die Verstärkung und „Apps zum Verstärken wählen“ an sein; am besten geht es mit Nutzungsdatenzugriff.
+Der erste öffnet sich beim Start der App. Verstärkung und Einstellungen bleiben immer.
+Drehregler oder Balken, Playerleiste, Spektrum und Reihenfolge
+Subbass ist aus: Diesem Handy fehlt der nötige Effekt.
+Wenn eine Farbe auf dem Hintergrund schwer lesbar wäre, wird der nächste lesbare Ton verwendet.
+Die kleine Kopie zeigt, wie es aussehen wird. Voreinstellungen und Schalter bleiben immer oben.
+Beliebige Farbe für Klangleiste und schwebende Taste
+Wenn du eine davon änderst, gehört sie zu Mein Design. Farben auf Automatisch passen sich den anderen an.
+Gib sechs Zeichen von 0 bis 9 und A bis F ein, etwa FF3B3B.
+Das geht nicht: Etwas würde unsichtbar.
+Mit dieser Farbe könnte etwas schwer lesbar sein.
+Schwebende Taste ausgeschaltet. Du kannst sie in den Einstellungen wieder einschalten.
+Schwebende Taste ausgeblendet. Sie kommt zurück, wenn du DownBooster öffnest.
+Für %1$s ist noch ein anderer Equalizer an. Er kommt zu deiner Auswahl hier hinzu, daher können deine Einstellungen falsch klingen oder scheinbar nichts bewirken. Schalte ihn in den Einstellungen von %1$s aus, meist unter Equalizer, und starte die Wiedergabe neu.
+Alle Einstellungen, gespeicherten Voreinstellungen, Vibrationsmuster und Sprachaufnahmen werden gelöscht. Danach startet die App wie neu installiert. Das lässt sich nicht rückgängig machen. Exportiere oder teile vorher, was du behalten möchtest. Android-Berechtigungen bleiben unverändert.
+Warum ist es nicht lauter?
+Manche Handys ignorieren den Effekt, den Android anbietet. Stelle in den Einstellungen die Verstärkungsmethode auf Erweitert und miss den Unterschied auf der Seite Test.
+Warum ändert sich über +12 dB so wenig?
+Die meiste Musik ist schon nah am Maximum, es bleibt kein Spielraum. Mehr Verstärkung hilft vor allem bei leisen Videos und Aufnahmen.
+Ist das sicher?
+Lauter Ton kann dein Gehör schädigen, und starke Verstärkung kann kleine Lautsprecher beschädigen. Erhöhe langsam und stell es niedriger, wenn es knistert.
+Was machen die Schnelltasten?
+Bis 100 % stellen sie die Medienlautstärke ohne Verstärkung ein. Über 100 % kommt zur vollen Medienlautstärke Verstärkung dazu, bis zu deinem Maximum.
+Warum geht der Equalizer nicht mehr?
+Vielleicht hat eine andere Audio-App übernommen oder deine Musik-App nutzt ihren eigenen Equalizer. Schließe die andere App oder wähle Erweitert.
+Verstärkt es Telefonate?
+Nein. Android lässt Apps den Klang von Anrufen nicht ändern.
+Warum beginnt die Verstärkung bei 0 dB?
+Damit dich eine laute Einstellung nie überrascht. Du kannst in den Einstellungen Verstärkung merken einschalten.

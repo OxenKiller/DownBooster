@@ -66,7 +66,7 @@ object Report {
      * link: opening it would already send the text to GitHub.
      */
     fun issue(c: Context): Uri? {
-        val project = c.getString(R.string.github_project).ifEmpty { return null }
+        val project = c.say(R.string.github_project).ifEmpty { return null }
         return Uri.parse("https://github.com/$project/issues/new")
     }
 

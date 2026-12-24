@@ -23,6 +23,7 @@ import android.view.Gravity
 import android.view.KeyEvent
 import android.view.View
 import android.view.ViewGroup
+import android.view.ViewStub
 import android.view.Window
 import android.text.InputType
 import android.widget.Button
@@ -62,10 +63,12 @@ class MainActivity : BoostPage() {
             comparing = !Booster.bypassed
             Booster.compare(comparing)
         }
-        click(R.id.other_eq_open) {
-            Booster.otherEqualizer?.let(packageManager::getLaunchIntentForPackage)?.let(::startActivity)
+        findViewById<ViewStub>(R.id.other_eq).setOnInflateListener { _, _ ->
+            click(R.id.other_eq_open) {
+                Booster.otherEqualizer?.let(packageManager::getLaunchIntentForPackage)?.let(::startActivity)
+            }
+            click(R.id.other_eq_keep) { Booster.keepOtherEqualizer() }
         }
-        click(R.id.other_eq_keep) { Booster.keepOtherEqualizer() }
         Tab.entries.forEach { click(it.button) { openTab(it.button) } }
         addBoost()
         openTab(savedInstanceState?.getInt("tab") ?: Options.tabs.first().button)
@@ -208,7 +211,7 @@ class MainActivity : BoostPage() {
         if (db <= Booster.WARN_ABOVE_DB || Booster.loudAllowed || warning?.isShowing == true) return
         warning = AlertDialog.Builder(this)
             .setTitle(R.string.loud_title)
-            .setMessage(R.string.loud_warning)
+            .setMessage(say(R.string.loud_warning))
             .setPositiveButton(R.string.loud_accept) { _, _ ->
                 Booster.allowLoud()
                 if (!dragging) set(Booster.sound.copy(boost = db)) // Otherwise drag again to choose.
@@ -228,7 +231,7 @@ class MainActivity : BoostPage() {
         if ((!first && !again) || !audio.isMusicActive || !Booster.on || warning?.isShowing == true) return
         warning = AlertDialog.Builder(this)
             .setTitle(R.string.audible_title)
-            .setMessage(R.string.audible_message)
+            .setMessage(say(R.string.audible_message))
             .setPositiveButton(R.string.audible_yes) { _, _ ->
                 Booster.confirmMethod()
                 toast(R.string.thanks)
@@ -242,11 +245,11 @@ class MainActivity : BoostPage() {
     private fun switchMethod() {
         Booster.changeSettings(engine = Engine.LOUDNESS)
         Booster.askAgain = true
-        val db = getString(R.string.db, secondTry())
+        val db = say(R.string.db, secondTry())
         warning = AlertDialog.Builder(this)
             .setTitle(R.string.method_switched)
-            .setMessage(getString(R.string.method_switched_message, db))
-            .setPositiveButton(getString(R.string.set_boost, db)) { _, _ ->
+            .setMessage(say(R.string.method_switched_message, db))
+            .setPositiveButton(say(R.string.set_boost, db)) { _, _ ->
                 set(Booster.sound.copy(boost = secondTry()))
                 handler.postDelayed(askLater, 3000) // Time to listen first.
             }
@@ -260,7 +263,7 @@ class MainActivity : BoostPage() {
         Booster.confirmMethod() // Asked enough; the report stays available in Settings.
         warning = AlertDialog.Builder(this)
             .setTitle(R.string.sorry)
-            .setMessage(R.string.sorry_message)
+            .setMessage(say(R.string.sorry_message))
             .setPositiveButton(R.string.report) { _, _ -> report() }
             .setNegativeButton(R.string.not_now, null)
             .show()
@@ -272,7 +275,7 @@ class MainActivity : BoostPage() {
         val issue = Report.issue(this)
         AlertDialog.Builder(this)
             .setTitle(R.string.report)
-            .setMessage(getString(if (issue != null) R.string.report_public else R.string.report_copy_only) + "\n\n" + text)
+            .setMessage(say(if (issue != null) R.string.report_public else R.string.report_copy_only) + "\n\n" + text)
             .setNeutralButton(R.string.copy_report) { _, _ -> copy(text) }
             .setNegativeButton(android.R.string.cancel, null)
             .apply {
@@ -308,21 +311,21 @@ class MainActivity : BoostPage() {
         click(R.id.eq_presets) { choosePreset() }
         click(R.id.eq_save) { savePreset() }
 
-        val more = group(R.id.eq_more, "eqMore", R.string.group_eq_more, R.drawable.ic_saved) { getString(R.string.group_eq_more_about) }
+        val more = group(R.id.eq_more, "eqMore", R.string.group_eq_more, R.drawable.ic_saved) { say(R.string.group_eq_more_about) }
         bandCount(more)
         note(more, R.string.eq_bands_hint)
         if (Booster.eqBands != null) {
-            button(more, { getString(R.string.manage) }) { Booster.eqBands?.let(::manageCurves) }
-            button(more, { getString(R.string.import_file) }) { pickFile(Intent.ACTION_OPEN_DOCUMENT, "*/*", IMPORT) }
-            button(more, { getString(R.string.export_file) }) {
+            button(more, { say(R.string.manage) }) { Booster.eqBands?.let(::manageCurves) }
+            button(more, { say(R.string.import_file) }) { pickFile(Intent.ACTION_OPEN_DOCUMENT, "*/*", IMPORT) }
+            button(more, { say(R.string.export_file) }) {
                 if (Booster.savedCurves.isEmpty()) toast(R.string.no_saved)
                 else pickFile(Intent.ACTION_CREATE_DOCUMENT, "application/json", EXPORT)
             }
-            button(more, { getString(R.string.copy) }) {
+            button(more, { say(R.string.copy) }) {
                 clipboard().setPrimaryClip(ClipData.newPlainText("GraphicEQ", Eq.format(shownEq(), eqView.bands)))
                 toast(R.string.copied)
             }
-            button(more, { getString(R.string.paste) }) {
+            button(more, { say(R.string.paste) }) {
                 val text = clipboard().primaryClip?.takeIf { it.itemCount > 0 }?.getItemAt(0)?.text // Never opens a copied file or link.
                 Eq.parse(text?.toString().orEmpty(), eqView.bands)?.let(::setEq) ?: toast(R.string.paste_failed)
             }
@@ -338,7 +341,7 @@ class MainActivity : BoostPage() {
     private fun addCheck() {
         val page = R.id.page_check
         note(page, R.string.check_hint)
-        button(page, { getString(if (meter.running) R.string.check_stop else R.string.check_start) }) { toggleMeter() }
+        button(page, { say(if (meter.running) R.string.check_stop else R.string.check_start) }) { toggleMeter() }
         val now = level(page, R.string.check_now)
         val original = level(page, R.string.check_original)
         val boosted = level(page, R.string.check_boosted)
@@ -374,15 +377,15 @@ class MainActivity : BoostPage() {
     private fun verdict(): String {
         val before = meter.original
         val after = meter.boosted
-        if (meter.failed) return getString(R.string.check_failed)
-        if (meter.comparing) return getString(R.string.check_comparing)
-        if (before == null || after == null) return getString(R.string.check_idle)
-        if ((meter.room ?: 0f) < Meter.SILENCE) return getString(R.string.check_silent)
-        if (meter.tooNoisy) return getString(R.string.check_noisy)
+        if (meter.failed) return say(R.string.check_failed)
+        if (meter.comparing) return say(R.string.check_comparing)
+        if (before == null || after == null) return say(R.string.check_idle)
+        if ((meter.room ?: 0f) < Meter.SILENCE) return say(R.string.check_silent)
+        if (meter.tooNoisy) return say(R.string.check_noisy)
         val gain = after - before
         val set = Booster.sound.boost
-        val result = getString(R.string.check_result, getString(R.string.db, gain), getString(R.string.db, set))
-        return result + "\n" + getString(
+        val result = say(R.string.check_result, say(R.string.db, gain), say(R.string.db, set))
+        return result + "\n" + say(
             when {
                 gain >= set / 2 -> R.string.check_works
                 gain >= 1.5f -> R.string.check_partly
@@ -393,7 +396,7 @@ class MainActivity : BoostPage() {
     }
 
     private fun addSettings() {
-        fun card(key: String, title: Int, icon: Int, about: Int) = group(R.id.page_settings, key, title, icon) { getString(about) }
+        fun card(key: String, title: Int, icon: Int, about: Int) = group(R.id.page_settings, key, title, icon) { say(about) }
 
         val boosting = card("boost", R.string.group_boost, R.drawable.ic_boost, R.string.group_boost_about)
         whenOpen(boosting) {
@@ -403,21 +406,21 @@ class MainActivity : BoostPage() {
             choice(
                 boosting, R.string.engine, Engine.entries.indices.toList(),
                 { Booster.engine.ordinal }, { Booster.changeSettings(engine = Engine.entries[it]) },
-            ) { getString(Engine.entries[it].label) }
+            ) { say(Engine.entries[it].label) }
             val engineNote = note(boosting, R.string.engine_hint)
             update(boosting) {
-                val hint = getString(R.string.engine_hint)
+                val hint = say(R.string.engine_hint)
                 engineNote.put(Booster.activeEngine?.let {
-                    hint + " " + getString(R.string.engine_now, getString(it.label))
+                    hint + " " + say(R.string.engine_now, say(it.label))
                 } ?: hint)
             }
             note(boosting, R.string.outputs_hint)
         }
 
         // Its heading shows both settings, so they can be found and read without opening it.
-        fun timer(minutes: Int) = if (minutes > 0) getString(R.string.minutes, minutes) else getString(R.string.off)
+        fun timer(minutes: Int) = if (minutes > 0) say(R.string.minutes, minutes) else say(R.string.off)
         val saving = group(R.id.page_settings, "timer", R.string.group_timer, R.drawable.ic_timer) {
-            getString(R.string.group_timer_about, timer(Booster.timerMinutes), getString(if (Booster.memory) R.string.yes_on else R.string.off))
+            say(R.string.group_timer_about, timer(Booster.timerMinutes), say(if (Booster.memory) R.string.yes_on else R.string.off))
         }
         whenOpen(saving) {
             choice(saving, R.string.timer, TIMERS, { Booster.timerMinutes }, Booster::setTimer, { Booster.on }, ::timer)
@@ -430,7 +433,7 @@ class MainActivity : BoostPage() {
             toggle(volume, R.string.manner, { Options.manner }) { Options.manner = it }
             note(volume, R.string.manner_hint)
             choice(volume, R.string.boost_step, BOOST_STEPS, { Options.boostStep }, { Options.boostStep = it }) {
-                getString(R.string.db, it / 10f)
+                say(R.string.db, it / 10f)
             }
             choice(volume, R.string.volume_step, VOLUME_STEPS, { Options.volumeStep }, { Options.volumeStep = it }) { it.toString() }
             note(volume, R.string.step_hint)
@@ -440,53 +443,53 @@ class MainActivity : BoostPage() {
         whenOpen(panel) {
             toggle(panel, R.string.floating, { Booster.floating && FloatingButton.allowed(this) }, ::setFloating)
             note(panel, R.string.floating_hint)
-            button(panel, { getString(R.string.panel_title) }) { open(PanelActivity::class.java) }
+            button(panel, { say(R.string.panel_title) }) { open(PanelActivity::class.java) }
         }
 
         val look = card("look", R.string.group_look, R.drawable.ic_look, R.string.group_look_about)
         whenOpen(look) {
             choice(look, R.string.language, List(Language.count) { it }, { Language.ALL.indexOf(Language.chosen(this)) }, {
                 if (Language.choose(this, Language.ALL[it])) recreate() else show()
-            }) { i -> Language.ALL.getOrNull(i)?.ifEmpty { null }?.let(Language::name) ?: getString(R.string.system_language) }
+            }) { i -> Language.ALL.getOrNull(i)?.ifEmpty { null }?.let(Language::name) ?: say(R.string.system_language) }
             val inPhoneLanguage by lazy { Language.phoneText(this, R.string.phone_language) }
             val phoneLanguage = button(look, { inPhoneLanguage }) {
                 if (Language.choose(this, Language.SYSTEM)) recreate() else show()
             }
             update(look) { phoneLanguage.visibility = if (Language.chosen(this) == Language.SYSTEM) View.GONE else View.VISIBLE }
-            button(look, { setting(R.string.theme, getString(Theme.chosen(this).label)) }) { open(ThemeActivity::class.java) }
-            button(look, { getString(R.string.customize_eq) }) { openCustomize(Tab.EQUALIZER) }
-            button(look, { getString(R.string.customize_boost) }) { openCustomize(Tab.BOOST) }
+            button(look, { setting(R.string.theme, say(Theme.chosen(this).label)) }) { open(ThemeActivity::class.java) }
+            button(look, { say(R.string.customize_eq) }) { openCustomize(Tab.EQUALIZER) }
+            button(look, { say(R.string.customize_boost) }) { openCustomize(Tab.BOOST) }
             val strengths = resources.getStringArray(R.array.vibration_levels)
             choice(look, R.string.vibration, strengths.indices.toList(), { Booster.vibration }, {
                 Booster.changeSettings(vibration = it)
                 Vibes.turned(this, 1f) // To try it.
             }) { strengths[it] }
-            button(look, { getString(R.string.vibe_title) }) { open(VibrationActivity::class.java) }
+            button(look, { say(R.string.vibe_title) }) { open(VibrationActivity::class.java) }
         }
 
         val tools = card("tools", R.string.group_tools, R.drawable.ic_apps, R.string.group_tools_about)
         whenOpen(tools) {
-            button(tools, { getString(R.string.together_title) }) { open(TogetherActivity::class.java) }
-            button(tools, { getString(R.string.apps_title) }) { open(AppsActivity::class.java) }
-            button(tools, { getString(R.string.voice_title) }) { open(VoiceActivity::class.java) }
+            button(tools, { say(R.string.together_title) }) { open(TogetherActivity::class.java) }
+            button(tools, { say(R.string.apps_title) }) { open(AppsActivity::class.java) }
+            button(tools, { say(R.string.voice_title) }) { open(VoiceActivity::class.java) }
         }
 
         val help = card("help", R.string.group_help, R.drawable.ic_help, R.string.group_help_about)
         whenOpen(help) {
-            button(help, { getString(R.string.report) }) { report() }
-            button(help, { getString(R.string.tips) }) { phoneTips() }
-            button(help, { getString(R.string.faq) }) { message(R.string.faq, pairs(resources.getStringArray(R.array.faq).toList())) }
-            button(help, { getString(R.string.permissions) }) { message(R.string.permissions, permissionList()) }
-            button(help, { getString(R.string.source) }) { openSource() }
-            button(help, { getString(R.string.license) }) {
+            button(help, { say(R.string.report) }) { report() }
+            button(help, { say(R.string.tips) }) { phoneTips() }
+            button(help, { say(R.string.faq) }) { message(R.string.faq, pairs(questions())) }
+            button(help, { say(R.string.permissions) }) { message(R.string.permissions, permissionList()) }
+            button(help, { say(R.string.source) }) { openSource() }
+            button(help, { say(R.string.license) }) {
                 message(R.string.license, resources.openRawResource(R.raw.license).bufferedReader().use { it.readText() })
             }
         }
 
-        button(R.id.page_settings, { getString(R.string.reset_app) }) {
+        button(R.id.page_settings, { say(R.string.reset_app) }) {
             AlertDialog.Builder(this)
                 .setTitle(R.string.reset_app)
-                .setMessage(R.string.reset_message)
+                .setMessage(say(R.string.reset_message))
                 .setPositiveButton(R.string.reset_now) { _, _ -> Reset.now(this) }
                 .setNegativeButton(android.R.string.cancel, null)
                 .show()
@@ -497,7 +500,7 @@ class MainActivity : BoostPage() {
     private fun phoneTips(
         vararg tips: Int? = arrayOf(makerTip(Build.MANUFACTURER, Build.BRAND), R.string.tip_other_apps, R.string.tip_battery, R.string.tip_bluetooth),
     ) {
-        val text = tips.filterNotNull().joinToString("\n\n") { getString(it) }
+        val text = tips.filterNotNull().joinToString("\n\n") { say(it) }
         val page = KeptAlive.makerPage(this)
         AlertDialog.Builder(this)
             .setTitle(R.string.tips)
@@ -509,8 +512,8 @@ class MainActivity : BoostPage() {
     }
 
     private fun openSource() {
-        val project = getString(R.string.github_project)
-        if (project.isEmpty()) return message(R.string.source, getString(R.string.source_unpublished))
+        val project = say(R.string.github_project)
+        if (project.isEmpty()) return message(R.string.source, say(R.string.source_unpublished))
         try {
             startActivity(Intent(Intent.ACTION_VIEW, Uri.parse("https://github.com/$project")))
         } catch (e: ActivityNotFoundException) {
@@ -534,8 +537,8 @@ class MainActivity : BoostPage() {
             "moe.shizuku.manager.permission.API_V23" to R.string.why_shizuku,
             Manifest.permission.DUMP to R.string.why_dump,
         )
-        val list = asked.flatMap { listOf(it.substringAfterLast('.'), getString(reasons[it] ?: R.string.why_unknown)) }
-        return pairs(list).append(getString(R.string.no_internet))
+        val list = asked.flatMap { listOf(it.substringAfterLast('.'), say(reasons[it] ?: R.string.why_unknown)) }
+        return pairs(list).append(say(R.string.no_internet))
     }
 
     /** Alternating headings and texts, with the headings in bold. */
@@ -670,7 +673,7 @@ class MainActivity : BoostPage() {
         )
         AlertDialog.Builder(this)
             .setTitle(name)
-            .setItems(actions.keys.map(::getString).toTypedArray()) { _, i -> actions.values.elementAt(i)() }
+            .setItems(actions.keys.map { say(it) }.toTypedArray()) { _, i -> actions.values.elementAt(i)() }
             .setNegativeButton(android.R.string.cancel, null)
             .show()
     }
@@ -721,7 +724,7 @@ class MainActivity : BoostPage() {
             all[free] = curve
         }
         Booster.savedCurves = all
-        Toast.makeText(this, getString(R.string.imported, curves.size), Toast.LENGTH_LONG).show()
+        Toast.makeText(this, say(R.string.imported, curves.size), Toast.LENGTH_LONG).show()
     }
 
     // Display
@@ -736,8 +739,8 @@ class MainActivity : BoostPage() {
         findViewById<View>(R.id.other_eq).visibility = if (other == null) View.GONE else View.VISIBLE
         if (other != null) {
             val name = Apps.name(this, other)
-            findViewById<TextView>(R.id.other_eq_text).text = getString(R.string.other_eq, name)
-            findViewById<Button>(R.id.other_eq_open).text = getString(R.string.open_app, name)
+            findViewById<TextView>(R.id.other_eq_text).text = say(R.string.other_eq, name)
+            findViewById<Button>(R.id.other_eq_open).text = say(R.string.open_app, name)
         }
         showSpectrum()
         super.show()

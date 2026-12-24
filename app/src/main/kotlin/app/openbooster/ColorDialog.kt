@@ -28,7 +28,7 @@ class ColorDialog(private val screen: Activity, private val part: Part, private 
     fun show() {
         bars.forEachIndexed { i, bar ->
             bar.form = LevelBar.Form.WIDE
-            bar.contentDescription = screen.getString(names[i])
+            bar.contentDescription = screen.say(names[i])
             bar.max = if (i == 0) HUES - 1 else STEPS
             bar.onSlide = {
                 mix[i] = if (i == 0) it * 360f / HUES else it.toFloat() / STEPS
@@ -59,7 +59,7 @@ class ColorDialog(private val screen: Activity, private val part: Part, private 
         val color = parse(field.text.toString())
         val contrast = color?.let(::contrast)
         dialog.getButton(AlertDialog.BUTTON_POSITIVE).isEnabled = contrast != null && contrast >= UNSEEN
-        warning.setText(when {
+        warning.text = screen.say(when {
             color == null -> R.string.color_format
             contrast!! < UNSEEN -> R.string.color_unseen
             contrast < HARD -> R.string.color_hard

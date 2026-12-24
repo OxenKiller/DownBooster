@@ -34,4 +34,8 @@
     <locale android:name="bg" />
     <locale android:name="sr" />
     <locale android:name="sr-Latn" />
+    <locale android:name="da" />
+    <locale android:name="nb" />
+    <locale android:name="uz" />
+    <locale android:name="ne" />
 </locale-config>

@@ -29,18 +29,15 @@
     <string name="presets">Preset</string>
     <string name="save">Simpan</string>
     <string name="name">Nama</string>
-    <string name="save_hint">Menyimpan dengan nama yang sudah ada akan menggantikannya.</string>
     <string name="copy">Salin kurva</string>
     <string name="paste">Tempel kurva</string>
     <string name="copied">Kurva disalin</string>
     <string name="paste_failed">Papan klip tidak berisi kurva GraphicEQ.</string>
-    <string name="paste_hint">Geser di atas bilah untuk menggambar kurva, atau tempel kurva GraphicEQ, misalnya koreksi headphone dari proyek AutoEq.</string>
     <string name="bass">Penguat bass</string>
     <string name="surround">Virtualizer</string>
     <string name="max_boost">Penguatan maksimum</string>
     <string name="timer">Timer tidur</string>
     <string name="minutes">%1$d mnt</string>
-    <string name="outputs_hint">Speaker, headphone kabel, dan Bluetooth masing-masing mengingat setelan suaranya sendiri.</string>
     <string name="setting">%1$s: %2$s</string>
     <string name="boost_off">Penguatan nonaktif</string>
     <string name="boost_level">Penguatan %1$+.1f dB</string>
@@ -76,63 +73,39 @@
         <item>Ruang besar</item>
         <item>Aula</item>
     </string-array>
-    <string name="headphone_hint">Virtualizer paling jelas di headphone. Speaker ponsel terlalu kecil untuk memutar sub-bass.</string>
     <string name="eq_missing">Ponsel ini tidak menyediakan ekualiser yang bisa dipakai DownBooster.</string>
-    <string name="effect_failed">%1$s tidak berfungsi: ponsel ini menolaknya.</string>
-    <string name="effect_taken">%1$s tidak berfungsi: aplikasi audio lain mengambil kendali. Tutup aplikasi itu, lalu matikan dan nyalakan DownBooster.</string>
     <string name="engine">Metode penguatan</string>
     <string name="automatic">Otomatis</string>
     <string name="loudness_enhancer">Standar (LoudnessEnhancer)</string>
     <string name="dynamics_processing">Lanjutan (DynamicsProcessing)</string>
-    <string name="engine_hint">Jika penguatan atau ekualiser tidak berpengaruh, pilih Lanjutan. Android bisa membungkam metode lain saat aplikasi musik memakai ekualisernya sendiri. Mengubah ini mengembalikan penguatan ke 0 dB.</string>
     <string name="engine_now">Dipakai: %1$s.</string>
     <string name="audible_title">Apakah penguatannya terdengar?</string>
-    <string name="audible_message">Terkadang Android mengabaikan penguatan tanpa memberi tahu aplikasi ini. Jika suara tidak lebih keras, DownBooster bisa memakai metode lain.</string>
     <string name="audible_yes">Ya</string>
     <string name="audible_no">Tidak, ganti metode</string>
     <string name="check">Tes</string>
-    <string name="check_hint">Mengukur seberapa keras speaker sebenarnya, dengan dan tanpa penguatan. Musik dijeda dan dengung stabil diputar sekitar 15 detik pada volume media saat ini. Diamkan ponsel di ruangan yang tenang, dan jangan tutupi speaker atau mikrofon.</string>
     <string name="check_start">Mulai tes suara</string>
     <string name="check_stop">Berhenti</string>
     <string name="check_now">Level langsung</string>
     <string name="check_original">Asli</string>
     <string name="check_boosted">Dikuatkan</string>
     <string name="check_idle">Aktifkan penguatan, lalu mulai tes.</string>
-    <string name="check_comparing">Membandingkan. Dengung akan bergantian antara asli dan dikuatkan selama sekitar 15 detik.</string>
     <string name="check_result">Terukur: %1$s, disetel: %2$s.</string>
     <string name="check_works">Penguatan berfungsi.</string>
-    <string name="check_partly">Lebih keras, tetapi kurang dari yang disetel. Speaker mungkin sudah di batasnya, atau ruangan bising. Coba volume media lebih rendah.</string>
-    <string name="check_switch">Penguatan tidak sampai ke speaker. Di Setelan, ubah metode penguatan ke Lanjutan, lalu periksa lagi.</string>
-    <string name="check_nothing">Tidak ada perbedaan yang jelas. Speaker mungkin sudah di batasnya. Turunkan volume media dan periksa lagi.</string>
-    <string name="check_silent">Mikrofon tidak mendengar apa pun. Periksa apakah akses mikrofon aktif di setelan cepat ponsel.</string>
-    <string name="check_failed">Mikrofon atau speaker tidak tersedia. Mungkin sedang dipakai aplikasi lain atau panggilan.</string>
     <string name="check_no_permission">Tes suara memerlukan mikrofon.</string>
-    <string name="check_needs_boost">Naikkan penguatan ke minimal +3 dB dulu.</string>
-    <string name="check_needs_speaker">Ini hanya berfungsi dengan speaker ponsel.</string>
-    <string name="check_needs_volume">Naikkan sedikit volume media dulu.</string>
-    <string name="check_noisy">Ruangan lebih keras daripada ponsel, jadi ini tidak bisa diukur. Naikkan volume media atau cari tempat yang lebih tenang, lalu periksa lagi.</string>
-    <string name="check_privacy">Hanya kekerasan suara yang diukur. Tidak ada suara yang direkam atau disimpan, dan aplikasi ini tidak punya akses internet. Level bersifat relatif, bukan alat ukur terkalibrasi.</string>
     <string name="thanks">Oke, terima kasih!</string>
     <string name="method_switched">Beralih ke metode lain</string>
-    <string name="method_switched_message">Penguatan kembali ke 0 dB. Sekarang naikkan ke %1$s dan dengarkan lagi.</string>
     <string name="set_boost">Setel %1$s</string>
     <string name="do_it_myself">Saya setel sendiri</string>
     <string name="sorry">Maaf, ponsel ini perlu perbaikan</string>
-    <string name="sorry_message">Kedua metode tidak berhasil. Laporan berisi model ponsel Anda membantu kami memperbaikinya.</string>
     <string name="not_now">Nanti saja</string>
     <string name="report">Laporkan masalah</string>
-    <string name="report_public">Membuka GitHub akan menyalin laporan ini, tetapi tidak mengirim apa pun. Jika ingin melaporkan, tempelkan di sana. Laporan GitHub bersifat publik dan memerlukan akun GitHub. Baca dulu:</string>
-    <string name="report_copy_only">Tidak ada yang dikirim. Anda bisa menyalin laporan ini dan membagikannya sendiri:</string>
     <string name="copy_report">Salin</string>
     <string name="open_github">Buka GitHub</string>
     <string name="report_copied">Laporan disalin</string>
     <string name="open_for_more">Buka aplikasi untuk melewati +12 dB.</string>
     <string name="floating">Tombol mengambang</string>
-    <string name="floating_hint">Tombol kecil di atas aplikasi lain saat penguatan aktif. Ketuk untuk penggeser, seret untuk memindahkan, atau tahan dan geser ke atas atau bawah untuk mengubah penguatan. Lepaskan di × untuk menyembunyikannya sampai DownBooster dibuka lagi, atau di simbol daya untuk mematikannya.</string>
-    <string name="floating_permission">Izinkan DownBooster tampil di atas aplikasi lain, lalu kembali ke sini.</string>
     <string name="limit_note">Kebanyakan musik sudah mendekati maksimum, jadi penguatan di atas +12 dB terutama membantu audio yang pelan.</string>
     <string name="loud_title">Melewati +12 dB?</string>
-    <string name="loud_warning">Penguatan sebesar ini bisa membuat suara pecah serta merusak speaker dan pendengaran. Naikkan perlahan.</string>
     <string name="loud_accept">Izinkan</string>
     <string name="loud_decline">Tetap di +12 dB</string>
     <string name="mute">Bisukan</string>
@@ -147,24 +120,16 @@
     <string name="delete">Hapus</string>
     <string name="no_saved">Anda belum punya preset tersimpan.</string>
     <string name="name_taken">Preset lain sudah memakai nama itu.</string>
-    <string name="wrong_bands">Preset itu dibuat untuk ekualiser lain.</string>
     <string name="file_failed">File itu tidak bisa dipakai.</string>
     <string name="exported">Preset diekspor</string>
     <string name="imported">Preset diimpor: %1$d</string>
     <string name="sub_bass">Sub-bass</string>
     <string name="help_for">Tentang %1$s</string>
-    <string name="bass_help">Memperkuat nada rendah, seperti drum dan gitar bass. Jika suara pecah, turunkan.</string>
-    <string name="sub_bass_help">Hanya menaikkan nada yang paling dalam. Speaker ponsel tidak bisa memutarnya, jadi pakai headphone bagus atau speaker besar.</string>
-    <string name="surround_help">Membuat suara lebih luas, seolah musik ada di sekitar Anda. Berfungsi di headphone dan speaker, dan paling jelas di headphone.</string>
     <string name="clear_voices">Suara jelas</string>
-    <string name="clear_voices_about">Membuat ucapan pelan lebih keras dan menahan suara keras yang tiba-tiba. Cocok untuk film, podcast, dan larut malam.</string>
-    <string name="no_surround">Virtualizer nonaktif: ponsel ini tidak punya efek itu.</string>
-    <string name="no_bass">Bass nonaktif: ponsel ini tidak punya efek itu.</string>
     <string name="paused">Penguatan dijeda</string>
     <string name="turn_on">Aktifkan</string>
     <string name="stop">Berhenti</string>
     <string name="memory">Ingat penguatan saya</string>
-    <string name="memory_hint">Nonaktif: selalu mulai dari 0 dB. Aktif: mulai dari penguatan terakhir, tetapi tidak pernah di atas +12 dB.</string>
     <string name="bass_intensity">Intensitas bass</string>
     <string name="vibration">Kekuatan getaran</string>
     <string name="theme">Tema</string>
@@ -175,58 +140,22 @@
     <string name="language">Bahasa</string>
     <string name="system_language">Sama dengan ponsel</string>
     <string name="spectrum">Bilah spektrum</string>
-    <string name="spectrum_hint">Bilah di halaman Penguat yang mengikuti musik, diukur sebelum penguatan.</string>
-    <string name="spectrum_explanation">Android meminta izin mikrofon sebelum aplikasi boleh melihat suara yang diputar. Bilah membaca musik itu sendiri, bukan mikrofon. Tidak ada yang direkam atau disimpan, dan aplikasi ini tidak punya akses internet.</string>
-    <string name="spectrum_no_permission">Bilah spektrum memerlukan izin mikrofon.</string>
-    <string name="spectrum_failed">Ponsel ini tidak mengizinkan bilah spektrum.</string>
     <string name="go_on">Lanjut</string>
     <string name="faq">Tanya jawab</string>
     <string name="permissions">Izin</string>
     <string name="source">Kode sumber</string>
-    <string name="source_unpublished">Kode sumber belum diterbitkan secara online.</string>
     <string name="license">Lisensi: AGPL-3.0-or-later</string>
-    <string name="why_audio">Menerapkan penguatan dan ekualiser, serta mengubah volume media.</string>
-    <string name="why_service">Menjaga penguatan tetap aktif saat Anda memakai aplikasi lain.</string>
-    <string name="why_notifications">Opsional. Menampilkan kontrol penguatan di notifikasi.</string>
     <string name="why_overlay">Opsional. Hanya untuk tombol mengambang.</string>
-    <string name="why_microphone">Opsional. Hanya untuk tes suara, bilah spektrum, dan pengubah suara. Hanya pengubah suara yang menyimpan suara, dan hanya saat Anda menekan Rekam.</string>
     <string name="why_unknown">Ditambahkan oleh Android, tidak dipakai aplikasi ini.</string>
-    <string name="no_internet">DownBooster tidak punya izin internet, jadi tidak bisa mengirim apa pun ke mana pun.</string>
     <string-array name="vibration_levels">
         <item>Nonaktif</item>
         <item>Ringan</item>
         <item>Sedang</item>
         <item>Kuat</item>
     </string-array>
-    <string-array name="faq">
-        <item>Mengapa tidak lebih keras?</item>
-        <item>Beberapa ponsel mengabaikan efek yang ditawarkan Android. Di Setelan, ubah metode penguatan ke Lanjutan, lalu ukur perbedaannya di halaman Tes.</item>
-        <item>Mengapa di atas +12 dB hampir tidak berbeda?</item>
-        <item>Kebanyakan musik sudah mendekati maksimum, jadi tidak ada ruang tersisa. Penguatan lebih besar terutama membantu video dan rekaman yang pelan.</item>
-        <item>Apakah aman?</item>
-        <item>Suara keras bisa merusak pendengaran, dan penguatan besar bisa merusak speaker kecil. Naikkan perlahan dan turunkan jika pecah.</item>
-        <item>Apa fungsi tombol cepat?</item>
-        <item>Sampai 100% tombol itu mengatur volume media tanpa penguatan. Di atas 100%, volume media penuh ditambah penguatan, sampai batas maksimum Anda.</item>
-        <item>Mengapa ekualiser berhenti?</item>
-        <item>Mungkin aplikasi audio lain mengambil alih, atau aplikasi musik Anda memakai ekualisernya sendiri. Tutup aplikasi lain itu, atau pilih Lanjutan.</item>
-        <item>Apakah panggilan telepon dikuatkan?</item>
-        <item>Tidak. Android tidak mengizinkan aplikasi mengubah suara panggilan.</item>
-        <item>Mengapa penguatan mulai dari 0 dB?</item>
-        <item>Agar setelan keras tidak pernah mengagetkan Anda. Anda bisa mengaktifkan Ingat penguatan saya di Setelan.</item>
-    </string-array>
     <string name="tips">Tips untuk ponsel ini</string>
     <string name="app_settings">Setelan aplikasi</string>
     <string name="background_start">Mulai di latar belakang</string>
-    <string name="floating_unavailable">Ponsel ini tidak mengizinkan aplikasi menampilkan tombol mengambang.</string>
-    <string name="tip_samsung">Samsung: jika penguatan terdengar aneh atau tidak berpengaruh, buka Pengaturan &gt; Suara dan getaran &gt; Kualitas suara dan efek. Matikan Dolby Atmos, dan jika ada UHQ upscaler, setel hanya ke peningkatan bit. Aplikasi Sound Assistant juga bisa mengganggu.</string>
-    <string name="tip_xiaomi">Xiaomi, Redmi, dan POCO: jika penguatan atau ekualiser tidak berpengaruh, cari Dolby Atmos atau efek suara di Setelan dan matikan. Jika penguatan berhenti sendiri, izinkan Mulai otomatis dan setel penghemat baterai aplikasi ini ke tanpa batasan.</string>
-    <string name="tip_oppo">OnePlus, OPPO, dan realme: jika penguatan atau ekualiser tidak berpengaruh, cari Dolby Atmos atau OReality di Setelan dan matikan. Jika penguatan berhenti sendiri, izinkan aktivitas latar belakang di setelan baterai aplikasi ini.</string>
-    <string name="tip_huawei">Huawei dan Honor: jika penguatan atau ekualiser tidak berpengaruh, cari efek suara, seperti Histen, di Setelan dan matikan. Jika penguatan berhenti sendiri, kelola aplikasi ini secara manual di Peluncuran aplikasi dan izinkan berjalan di latar belakang.</string>
-    <string name="tip_sony">Sony: jika penguatan atau ekualiser tidak berpengaruh, matikan Dolby Atmos, DSEE, dan efek serupa di setelan suara.</string>
-    <string name="tip_dolby">Jika penguatan atau ekualiser tidak berpengaruh, cari Dolby Atmos, efek suara, atau peningkatan audio di Setelan dan matikan.</string>
-    <string name="tip_other_apps">Tidak ada perubahan sama sekali? Pilih Lanjutan sebagai metode penguatan, dan tutup aplikasi ekualiser atau penguat lain. Lalu lihat di halaman Tes apakah penguatan sampai ke speaker.</string>
-    <string name="tip_battery">Berhenti sendiri? Banyak ponsel menutup aplikasi untuk menghemat baterai. Buka setelan aplikasi ini di bawah dan izinkan pemakaian baterai tanpa batasan.</string>
-    <string name="tip_bluetooth">Berfungsi di speaker tetapi tidak di Bluetooth atau adaptor USB? Beberapa ponsel tidak bisa menerapkan efek pada suara resolusi tinggi. Pilih codec Bluetooth yang lebih sederhana, seperti SBC, atau matikan keluaran resolusi tinggi.</string>
     <string name="panel">Panel suara</string>
     <string name="floating_button">Tombol mengambang</string>
     <string name="slot_media">Media</string>
@@ -242,18 +171,11 @@
     <string name="boost_app">Penguatan %1$s</string>
     <string name="volume_of">Volume %1$s</string>
     <string name="remove_app">Hapus %1$s</string>
-    <string name="needs_dnd">Android melindungi volume ini. Anda bisa mengizinkan akses Jangan Ganggu di Setelan, Panel dan tombol volume.</string>
     <string name="keys_label">Tombol volume DownBooster</string>
     <string name="keys_description">Membuat tombol volume membuka penggeser DownBooster dan mengontrol musik Anda. Hanya menangani tombol volume. Tidak bisa membaca layar dan tidak mengirim apa pun ke mana pun.</string>
-    <string name="keys_explanation">Android hanya mengizinkan layanan aksesibilitas memakai tombol volume. DownBooster memakainya untuk tombol itu saja: tidak bisa membaca layar Anda, dan aplikasi ini tidak punya akses internet.\n\nDi halaman berikutnya, pilih Tombol volume DownBooster dan aktifkan. Jika Android menyebutnya setelan terbatas, buka Info aplikasi DownBooster, ketuk menu di atas, pilih Izinkan setelan terbatas, lalu coba lagi.</string>
     <string name="apps_title">Volume dan penguatan per aplikasi</string>
     <string name="per_app">Pilih aplikasi yang dikuatkan</string>
-    <string name="per_app_hint">Nonaktif: semua yang Anda dengar dikuatkan. Aktif: tiap aplikasi bisa dikuatkan atau tidak, dengan volumenya sendiri. Ini berfungsi saat penguatan aktif.</string>
-    <string name="reach_all">Setiap aplikasi yang memutar suara bisa dikontrol terpisah, kecuali beberapa game dan suara sistem.</string>
-    <string name="reach_front">Pemutar musik yang mengumumkan diri dikontrol terpisah. Untuk aplikasi lain, pilihan Anda berlaku untuk semua suara selama aplikasi itu terbuka.</string>
-    <string name="reach_players">Sekarang hanya pemutar musik yang mengumumkan diri ke Android yang bisa dikontrol. Ketuk di bawah untuk menjangkau aplikasi lain.</string>
     <string name="access">Jangkau lebih banyak aplikasi</string>
-    <string name="access_hint">Akses penggunaan membuat DownBooster tahu aplikasi mana yang terbuka, sehingga pilihan Anda berlaku saat memakainya. Tidak dipakai untuk hal lain.\n\nUntuk mengontrol setiap aplikasi secara terpisah, bahkan di latar belakang, hubungkan ponsel sekali ke komputer dengan proses debug USB dan jalankan:\n\n%1$s</string>
     <string name="usage_access">Akses penggunaan</string>
     <string name="copy_command">Salin perintah</string>
     <string name="command_copied">Perintah disalin</string>
@@ -262,19 +184,13 @@
     <string name="add_app">Tambah aplikasi</string>
     <string name="app_playing">Sedang diputar</string>
     <string name="panel_title">Panel suara dan tombol volume</string>
-    <string name="panel_hint">Panel terbuka dari tombol mengambang, dan dari tombol volume jika Anda mengaktifkannya.</string>
     <string name="preview">Tampilkan panel</string>
     <string name="volume_keys">Tombol volume</string>
     <string name="key_panel">Buka panel ini dengan tombol volume</string>
-    <string name="key_panel_hint">Panggilan, layar kunci, dan kamera tetap memakai tombol volume Android.</string>
     <string name="key_shortcuts">Pintasan tombol volume</string>
-    <string name="key_shortcuts_hint">Tahan volume naik untuk lagu berikutnya, volume turun untuk sebelumnya, atau tekan keduanya untuk memutar atau menjeda.</string>
     <string name="sliders">Penggeser</string>
-    <string name="sliders_hint">Tambah, hapus, dan urutkan isi panel. Anda juga bisa menahan ikon atau tombol di panel itu sendiri lalu menyeretnya.</string>
     <string name="dual">Penggeser ganda</string>
-    <string name="dual_hint" formatted="false">Menampilkan volume aplikasi sendiri di samping volume media saat di bawah 100% dan aplikasi tidak punya penggeser sendiri.</string>
     <string name="dnd_access">Izinkan akses Jangan Ganggu</string>
-    <string name="dnd_hint">Hanya diperlukan untuk menggeser volume dering atau notifikasi sampai senyap.</string>
     <string name="looks">Gaya panel</string>
     <string name="look_color">Warna</string>
     <string name="look_light">Cahaya</string>
@@ -284,19 +200,12 @@
     <string name="move_up">Naikkan posisi %1$s</string>
     <string name="move_down">Turunkan posisi %1$s</string>
     <string name="add_slot">Tambah %1$s</string>
-    <string name="no_setting">Ponsel ini tidak punya halaman setelan itu.</string>
     <string name="boost_step">Langkah tombol penguatan</string>
     <string name="volume_step">Langkah tombol volume</string>
-    <string name="step_hint">Besar perubahan untuk satu tekanan + atau −. Langkah volume juga berlaku untuk tombol volume saat membuka panel.</string>
     <string name="manner">Bisukan media dalam mode senyap</string>
-    <string name="manner_hint">Membisukan media di speaker saat ponsel dalam mode senyap atau getar. Berfungsi saat penguatan atau panel tombol volume aktif.</string>
     <string name="type_gain">Penguatan dalam dB</string>
     <string name="eq_bands">Jumlah pita</string>
     <string name="eq_bands_phone">Milik ponsel ini (%1$d)</string>
-    <string name="eq_bands_hint">Lebih banyak pita memberi kontrol lebih halus. Metode Lanjutan memutar semuanya; metode lain menyesuaikannya dengan pita ponsel. Pita terendah sebagian tumpang tindih di beberapa ponsel.</string>
-    <string name="why_dnd">Opsional. Hanya untuk menggeser volume dering atau notifikasi sampai senyap.</string>
-    <string name="why_usage">Opsional. Hanya untuk melihat aplikasi mana yang terbuka saat Anda memilih aplikasi yang dikuatkan.</string>
-    <string name="why_dump">Opsional, dan hanya bisa diberikan lewat komputer. Menemukan suara tiap aplikasi, untuk menguatkannya secara terpisah.</string>
     <string-array name="panel_colors">
         <item>Warna tema</item>
         <item>Merah</item>
@@ -329,9 +238,6 @@
         <item>Kanan</item>
     </string-array>
     <string name="vibe_title">Pola getaran</string>
-    <string name="vibe_hint">Gambar di garis waktu: kiri ke kanan adalah 2 detik, makin tinggi makin kuat. Atau susun dengan tombol, sepersepuluh detik setiap kali.</string>
-    <string name="vibe_no_strength">Gambar di garis waktu: kiri ke kanan adalah 2 detik. Ponsel ini hanya bergetar dengan satu kekuatan, jadi lemah, sedang, dan kuat terasa sama.</string>
-    <string name="vibe_missing">Ponsel ini tidak punya motor getar, jadi pola bisa digambar tetapi tidak terasa.</string>
     <string name="vibe_timeline">Garis waktu getaran</string>
     <string name="vibe_none">Jeda</string>
     <string name="vibe_low">Lemah</string>
@@ -340,15 +246,12 @@
     <string name="vibe_try">Coba</string>
     <string name="vibe_clear">Kosongkan</string>
     <string name="vibe_edit">Edit</string>
-    <string name="vibe_full">Pola sudah penuh. Lamanya bisa 2 detik.</string>
     <string name="vibe_empty">Gambar sesuatu dulu.</string>
     <string name="vibe_nothing">Anda belum punya pola tersimpan.</string>
     <string name="when_on">Saat penguatan aktif</string>
     <string name="when_off">Saat penguatan mati</string>
     <string name="when_limit">Saat penguatan mencapai batasnya</string>
-    <string name="vibe_scope">Ini hanya untuk DownBooster. Nada dering dan aplikasi lain tidak berubah.</string>
     <string name="voice_title">Pengubah suara</string>
-    <string name="voice_hint">Rekam suara Anda, pilih efek, lalu putar, simpan, atau bagikan. Berfungsi untuk rekaman yang dibuat di sini, bukan di panggilan atau aplikasi lain: Android tidak mengizinkan aplikasi mengubah mikrofon mereka.</string>
     <string name="voice_record">Rekam</string>
     <string name="voice_stop">Hentikan rekaman</string>
     <string name="voice_effect">Efek</string>
@@ -362,14 +265,11 @@
     <string name="voice_play">Putar</string>
     <string name="voice_share">Bagikan</string>
     <string name="voice_saved">Rekaman disimpan</string>
-    <string name="voice_failed">Perekaman gagal. Mungkin aplikasi lain atau panggilan sedang memakai mikrofon.</string>
     <string name="voice_no_microphone">Pengubah suara memerlukan mikrofon.</string>
     <string name="voice_delete_all">Hapus semua rekaman</string>
     <string name="voice_delete_sure">Ini tidak bisa dibatalkan.</string>
-    <string name="voice_privacy">Rekaman tetap di aplikasi ini, masing-masing sampai 3 menit, sampai Anda menghapusnya atau mencopot aplikasi. Mikrofon hanya aktif saat Anda merekam.</string>
     <string name="why_vibrate">Memutar pola getaran yang Anda buat.</string>
     <string name="customize">Sesuaikan halaman ini</string>
-    <string name="customize_hint">Salinan kecil menunjukkan hasilnya. Sakelar utama selalu berada di atas.</string>
     <string name="customize_reset">Kembali ke tata letak asli</string>
     <string name="section_knob">Kontrol penguatan</string>
     <string name="section_quick">Tombol volume cepat</string>
@@ -378,40 +278,26 @@
     <string name="section_presets">Preset ekualiser</string>
     <string name="panel_buttons">Tombol panel</string>
     <string name="together_title">Putar beberapa aplikasi sekaligus</string>
-    <string name="together_hint">Biasanya satu aplikasi berhenti saat yang lain mulai. Aplikasi yang dipilih di sini tidak lagi menyela yang lain, jadi keduanya terus memutar.</string>
     <string name="together_all">Pilih semua aplikasi</string>
-    <string name="together_all_sure">Ini memilih semua %1$d aplikasi. Beberapa mungkin menolak memutar. Anda bisa membatalkannya.</string>
     <string name="together_apply">Terapkan</string>
     <string name="together_off">Matikan dan pulihkan semuanya</string>
-    <string name="together_needs">Aplikasi biasa tidak boleh mengubah ini. Perlu komputer yang dihubungkan sekali lewat USB, atau aplikasi gratis Shizuku jika Anda mau. Terapkan akan menampilkan perintahnya.</string>
-    <string name="together_shizuku">Shizuku sedang berjalan, jadi Terapkan langsung berfungsi.</string>
-    <string name="together_warning">Beberapa aplikasi menolak memutar dengan cara ini, atau kehilangan tombol medianya. Jika terjadi, hapus aplikasi itu dan terapkan lagi. Matikan ini sebelum mencopot DownBooster, karena setelannya tetap ada di Android.</string>
     <string name="together_active">ikut memutar</string>
     <string name="together_waiting">belum diterapkan</string>
     <string name="together_undo_waiting">akan dipulihkan</string>
     <string name="together_done">Selesai</string>
-    <string name="together_failed">Itu tidak berhasil untuk semua aplikasi. Periksa daftarnya dan coba lagi.</string>
-    <string name="together_computer">Hubungkan ponsel ke komputer dengan proses debug USB dan jalankan ini di sana. Lalu kembali dan ketuk Selesai, agar bisa dibatalkan nanti.</string>
     <string name="together_did_it">Selesai</string>
     <string name="use_shizuku">Pakai Shizuku</string>
-    <string name="why_shizuku">Opsional. Hanya jika Anda memakai aplikasi Shizuku: DownBooster bisa memintanya melakukan perubahan yang Anda pilih.</string>
-    <string name="effect_blocked">%1$s mungkin tidak berfungsi: Android masih menahan efek dari sebelum aplikasi ini dihentikan. Mulai ulang ponsel, atau kuatkan aplikasi satu per satu.</string>
-    <string name="panel_buttons_hint">Tambah, hapus, atau pindahkan. Tanpa Tutup, ketuk di mana saja di luar panel untuk menutupnya.</string>
     <string name="loud_ask">Tanya sebelum melewati +12 dB</string>
     <string name="group_boost">Penguat</string>
     <string name="group_boost_about">Maksimum, bass, metode</string>
     <string name="group_volume">Volume</string>
     <string name="group_volume_about">Mode senyap, besar tiap langkah</string>
     <string name="group_tools">Aplikasi dan alat</string>
-    <string name="group_tools_about">Beberapa aplikasi sekaligus, volume per aplikasi, pengubah suara</string>
     <string name="group_panel">Kontrol mengambang</string>
-    <string name="group_panel_about">Tombol mengambang, panel suara, tombol volume</string>
     <string name="group_look">Tampilan</string>
     <string name="group_look_about">Bahasa, tema, tata letak, getaran</string>
     <string name="group_help">Bantuan dan tentang</string>
-    <string name="group_help_about">Laporkan masalah, tips, pertanyaan, lisensi</string>
     <string name="group_eq_more">Opsi ekualiser lainnya</string>
-    <string name="group_eq_more_about">Jumlah pita, preset tersimpan, impor, salin</string>
     <string name="group_sliders_about">Pilih dan urutkan</string>
     <string name="group_looks_about">Warna, cahaya, tekstur, ukuran, sisi</string>
     <string name="group_keys_about">Buka panel, lompati lagu</string>
@@ -421,16 +307,12 @@
     <string name="access_ways">Cara menjangkau lebih banyak aplikasi</string>
     <string name="customize_boost">Atur tab dan halaman Penguat</string>
     <string name="key_app">Tombol volume mengontrol aplikasi yang terbuka</string>
-    <string name="key_app_hint" formatted="false">Saat aplikasi yang Anda kontrol terbuka dan memutar suara, tombol mengubah volumenya sendiri dan membiarkan volume media. Pada 100% tombol menaikkan volume media. Penguatan dan \"Pilih aplikasi yang dikuatkan\" harus aktif, dan paling baik dengan akses penggunaan.</string>
     <string name="tabs">Tab</string>
     <string name="tabs_about">Urutan Penguat, Ekualiser, dan Tes</string>
-    <string name="tabs_hint">Yang pertama terbuka saat aplikasi dimulai. Penguat dan Setelan selalu ada.</string>
     <string name="parts">Halaman Penguat</string>
-    <string name="parts_about">Putaran atau bilah, bilah pemutar, spektrum, dan urutannya</string>
     <string name="group_timer">Timer tidur dan ingat penguatan</string>
     <string name="group_timer_about">Timer: %1$s · Ingat: %2$s</string>
     <string name="yes_on">Aktif</string>
-    <string name="no_sub_bass">Sub-bass nonaktif: ponsel ini tidak punya efek yang diperlukan.</string>
     <string name="volume">Volume</string>
     <string name="theme_amoled">Hitam AMOLED</string>
     <string name="theme_phone">Warna wallpaper</string>
@@ -455,7 +337,6 @@
     <string name="back_phone_light">Warna wallpaper, terang</string>
     <string name="accent">Warna utama</string>
     <string name="accent_shade">Corak</string>
-    <string name="accent_hint">Jika warna sulit dibaca di latar, corak terdekat yang terbaca akan dipakai.</string>
     <string-array name="eq_dial_styles">
         <item>Putaran</item>
         <item>Bilah</item>
@@ -466,7 +347,6 @@
     <string name="eq_part_fine">Setel satu pita dengan teliti</string>
     <string name="eq_size">Tinggi penggeser pita</string>
     <string name="customize_eq">Atur halaman Ekualiser</string>
-    <string name="customize_eq_hint">Salinan kecil menunjukkan hasilnya. Preset dan sakelar selalu berada di atas.</string>
     <string name="customize_eq_parts">Bagian halaman</string>
     <string name="customize_eq_parts_about">Pindahkan, sembunyikan, atau kembalikan</string>
     <string name="part_card">Kartu</string>
@@ -486,8 +366,6 @@
     <string name="part_widget_text">Teks widget</string>
     <string name="part_widget_level">Level penguatan widget</string>
     <string name="exact_colors">Warna panel dan tombol (hex)</string>
-    <string name="exact_panel_about">Warna apa pun untuk panel dan tombol mengambang</string>
-    <string name="exact_page">Mengubah salah satunya menjadikannya bagian dari Tema saya. Warna yang dibiarkan Otomatis menyesuaikan dengan yang lain.</string>
     <string name="exact_pieces">Warna putaran dan bilah (hex)</string>
     <string name="exact_windows">Warna mengambang dan widget (hex)</string>
     <string name="exact_reset">Kembalikan semua warna ke otomatis</string>
@@ -496,11 +374,7 @@
     <string name="color_hue">Rona</string>
     <string name="color_strength">Kekuatan</string>
     <string name="color_light">Kecerahan</string>
-    <string name="color_format">Ketik enam karakter dari 0 sampai 9 dan A sampai F, misalnya FF3B3B.</string>
-    <string name="color_unseen">Ini tidak bisa dipakai: sesuatu akan jadi tidak terlihat.</string>
-    <string name="color_hard">Sesuatu mungkin sulit dibaca dengan warna ini.</string>
     <string name="color_fine">Mudah dibaca.</string>
-    <string name="floating_removed">Tombol mengambang dimatikan. Anda bisa mengaktifkannya lagi di Setelan.</string>
     <string-array name="boost_shapes">
         <item>Putaran bulat</item>
         <item>Bilah besar</item>
@@ -514,13 +388,10 @@
     <string name="exact_windows_about">Panel suara, tombol mengambang, dan widget</string>
     <string name="floating_hide">Sembunyikan dulu</string>
     <string name="floating_off">Matikan</string>
-    <string name="floating_hidden">Tombol mengambang disembunyikan. Tombol kembali saat Anda membuka DownBooster.</string>
-    <string name="other_eq">Ekualiser lain juga aktif untuk %1$s. Efeknya ditambahkan ke pilihan Anda di sini, jadi setelan Anda bisa terdengar salah atau seperti tidak berpengaruh. Matikan di setelan %1$s, biasanya di bagian Ekualiser, lalu putar lagi.</string>
     <string name="open_app">Buka %1$s</string>
     <string name="keep_both">Pertahankan keduanya</string>
     <string name="manage_vibes">Pola tersimpan saya</string>
     <string name="phone_language">Pakai bahasa ponsel</string>
     <string name="reset_app">Atur ulang aplikasi</string>
-    <string name="reset_message">Semua setelan, preset tersimpan, pola getaran, dan rekaman suara akan dihapus, lalu aplikasi dimulai seperti baru dipasang. Tindakan ini tidak dapat dibatalkan. Ekspor atau bagikan dulu yang ingin Anda simpan. Izin Android tidak berubah.</string>
     <string name="reset_now">Hapus dan mulai ulang</string>
 </resources>

@@ -29,18 +29,15 @@
     <string name="presets">預設組合</string>
     <string name="save">儲存</string>
     <string name="name">名稱</string>
-    <string name="save_hint">以現有名稱儲存會取代原本的組合。</string>
     <string name="copy">複製曲線</string>
     <string name="paste">貼上曲線</string>
     <string name="copied">已複製曲線</string>
     <string name="paste_failed">剪貼簿中沒有 GraphicEQ 曲線。</string>
-    <string name="paste_hint">在頻段列上滑動即可繪製曲線，也可以貼上 GraphicEQ 曲線，例如 AutoEq 專案提供的耳機校正。</string>
     <string name="bass">低音增強</string>
     <string name="surround">虛擬環繞</string>
     <string name="max_boost">最大增強</string>
     <string name="timer">睡眠計時器</string>
     <string name="minutes">%1$d 分鐘</string>
-    <string name="outputs_hint">喇叭、有線耳機和藍牙會各自記住自己的音效設定。</string>
     <string name="setting">%1$s: %2$s</string>
     <string name="boost_off">增強已關閉</string>
     <string name="boost_level">增強 %1$+.1f dB</string>
@@ -76,63 +73,39 @@
         <item>大房間</item>
         <item>大廳</item>
     </string-array>
-    <string name="headphone_hint">虛擬環繞在耳機上最明顯。手機喇叭太小，無法播放超低音。</string>
     <string name="eq_missing">這支手機沒有 DownBooster 可以使用的等化器。</string>
-    <string name="effect_failed">%1$s無法運作：這支手機拒絕了該效果。</string>
-    <string name="effect_taken">%1$s無法運作：其他音訊應用程式已取得控制權。請關閉該應用程式，然後關閉並重新開啟 DownBooster。</string>
     <string name="engine">增強方式</string>
     <string name="automatic">自動</string>
     <string name="loudness_enhancer">標準 (LoudnessEnhancer)</string>
     <string name="dynamics_processing">進階 (DynamicsProcessing)</string>
-    <string name="engine_hint">如果增強或等化器沒有效果，請選擇「進階」。音樂應用程式使用自己的等化器時，Android 可能會讓另一種方式失效。變更此項會將增強恢復為 0 dB。</string>
     <string name="engine_now">使用中：%1$s。</string>
     <string name="audible_title">聽得到增強效果嗎？</string>
-    <string name="audible_message">Android 有時會忽略增強，而且不會通知本應用程式。如果聲音沒有變大，DownBooster 可以改用另一種方式。</string>
     <string name="audible_yes">聽得到</string>
     <string name="audible_no">聽不到，換一種方式</string>
     <string name="check">測試</string>
-    <string name="check_hint">測量開啟和關閉增強時喇叭的實際響度。測試會暫停音樂，並以目前的媒體音量播放約 15 秒的平穩嗡鳴聲。請將手機靜置在安靜的房間裡，不要遮住喇叭或麥克風。</string>
     <string name="check_start">開始聲音測試</string>
     <string name="check_stop">停止</string>
     <string name="check_now">即時音量</string>
     <string name="check_original">原聲</string>
     <string name="check_boosted">增強後</string>
     <string name="check_idle">請先開啟增強，再開始測試。</string>
-    <string name="check_comparing">比較中。嗡鳴聲會在約 15 秒內交替播放原聲和增強後的聲音。</string>
     <string name="check_result">測得 %1$s，設定為 %2$s。</string>
     <string name="check_works">增強正在運作。</string>
-    <string name="check_partly">聲音變大了，但低於設定值。喇叭可能已達極限，或房間太吵。請試試較低的媒體音量。</string>
-    <string name="check_switch">增強沒有傳到喇叭。請在設定中將增強方式改為「進階」，然後重新檢查。</string>
-    <string name="check_nothing">沒有明顯差別。喇叭可能已達極限。請降低媒體音量後重新檢查。</string>
-    <string name="check_silent">麥克風沒有聽到聲音。請在手機的快速設定中確認麥克風存取權已開啟。</string>
-    <string name="check_failed">麥克風或喇叭無法使用。可能正由其他應用程式或通話使用中。</string>
     <string name="check_no_permission">聲音測試需要使用麥克風。</string>
-    <string name="check_needs_boost">請先將增強調到至少 +3 dB。</string>
-    <string name="check_needs_speaker">這項功能僅適用於手機喇叭。</string>
-    <string name="check_needs_volume">請先稍微調高媒體音量。</string>
-    <string name="check_noisy">房間比手機更吵，無法測量。請調高媒體音量或換個更安靜的地方，然後重新檢查。</string>
-    <string name="check_privacy">只會測量響度，不會錄製或儲存任何聲音，本應用程式也沒有網路存取權。音量為相對值，並非經過校正的分貝計。</string>
     <string name="thanks">好的，謝謝！</string>
     <string name="method_switched">已切換到另一種方式</string>
-    <string name="method_switched_message">增強已恢復為 0 dB。現在請調高到 %1$s，再聽一次。</string>
     <string name="set_boost">設為 %1$s</string>
     <string name="do_it_myself">我自己來</string>
     <string name="sorry">抱歉，這支手機需要修正</string>
-    <string name="sorry_message">兩種方式都沒有效果。附上手機型號的報告能協助我們修正問題。</string>
     <string name="not_now">稍後再說</string>
     <string name="report">回報問題</string>
-    <string name="report_public">開啟 GitHub 會複製這份報告，但不會傳送任何內容。如要回報，請在那裡貼上。GitHub 上的回報是公開的，而且需要 GitHub 帳號。請先閱讀：</string>
-    <string name="report_copy_only">不會傳送任何內容。你可以複製這份報告並自行分享：</string>
     <string name="copy_report">複製</string>
     <string name="open_github">開啟 GitHub</string>
     <string name="report_copied">已複製報告</string>
     <string name="open_for_more">開啟應用程式才能超過 +12 dB。</string>
     <string name="floating">懸浮按鈕</string>
-    <string name="floating_hint">增強開啟時顯示在其他應用程式上方的小按鈕。輕觸可開啟滑桿，拖曳可移動，按住並上下滑動可調整增強。拖到 × 上會將它隱藏，直到你再次開啟 DownBooster；拖到電源圖示上則會關閉它。</string>
-    <string name="floating_permission">請允許 DownBooster 顯示在其他應用程式上層，然後返回。</string>
     <string name="limit_note">大多數音樂已接近最大響度，因此超過 +12 dB 的增強主要對音量小的內容有幫助。</string>
     <string name="loud_title">要超過 +12 dB 嗎？</string>
-    <string name="loud_warning">這麼大的增強可能使聲音失真，並損壞喇叭和聽力。請慢慢調高。</string>
     <string name="loud_accept">允許</string>
     <string name="loud_decline">維持 +12 dB</string>
     <string name="mute">靜音</string>
@@ -147,24 +120,16 @@
     <string name="delete">刪除</string>
     <string name="no_saved">你還沒有儲存的組合。</string>
     <string name="name_taken">已有同名的組合。</string>
-    <string name="wrong_bands">這個組合是為另一種等化器製作的。</string>
     <string name="file_failed">無法使用該檔案。</string>
     <string name="exported">已匯出組合</string>
     <string name="imported">已匯入組合：%1$d</string>
     <string name="sub_bass">超低音</string>
     <string name="help_for">關於%1$s</string>
-    <string name="bass_help">增強鼓和貝斯等低音。如果聲音出現爆裂聲，請調低。</string>
-    <string name="sub_bass_help">只提升最低沉的聲音。手機喇叭無法播放這些聲音，請使用優質耳機或大型喇叭。</string>
-    <string name="surround_help">讓聲音更寬廣，彷彿音樂環繞四周。耳機和喇叭都適用，在耳機上最明顯。</string>
     <string name="clear_voices">清晰人聲</string>
-    <string name="clear_voices_about">讓小聲的說話更響，並壓低突然的巨響。適合看電影、聽 Podcast 和深夜使用。</string>
-    <string name="no_surround">虛擬環繞已關閉：這支手機沒有該效果。</string>
-    <string name="no_bass">低音已關閉：這支手機沒有該效果。</string>
     <string name="paused">增強已暫停</string>
     <string name="turn_on">開啟</string>
     <string name="stop">停止</string>
     <string name="memory">記住我的增強</string>
-    <string name="memory_hint">關閉：每次從 0 dB 開始。開啟：從上次的增強開始，但絕不超過 +12 dB。</string>
     <string name="bass_intensity">低音強度</string>
     <string name="vibration">震動強度</string>
     <string name="theme">主題</string>
@@ -175,58 +140,22 @@
     <string name="language">語言</string>
     <string name="system_language">跟隨手機</string>
     <string name="spectrum">頻譜列</string>
-    <string name="spectrum_hint">「增強」頁面上隨音樂跳動的頻譜列，在增強之前測量。</string>
-    <string name="spectrum_explanation">Android 要求應用程式先取得麥克風權限，才能讀取正在播放的聲音。頻譜列讀取的是音樂本身，而不是麥克風。不會錄製或儲存任何內容，本應用程式也沒有網路存取權。</string>
-    <string name="spectrum_no_permission">頻譜列需要麥克風權限。</string>
-    <string name="spectrum_failed">這支手機不允許使用頻譜列。</string>
     <string name="go_on">繼續</string>
     <string name="faq">常見問題</string>
     <string name="permissions">權限</string>
     <string name="source">原始碼</string>
-    <string name="source_unpublished">原始碼尚未在網路上發布。</string>
     <string name="license">授權條款：AGPL-3.0-or-later</string>
-    <string name="why_audio">套用增強和等化器，並變更媒體音量。</string>
-    <string name="why_service">在你使用其他應用程式時維持增強開啟。</string>
-    <string name="why_notifications">選用。在通知中顯示增強控制。</string>
     <string name="why_overlay">選用。僅用於懸浮按鈕。</string>
-    <string name="why_microphone">選用。僅用於聲音測試、頻譜列和變聲器。只有變聲器會儲存聲音，而且只在你按下「錄音」時儲存。</string>
     <string name="why_unknown">由 Android 加入，本應用程式不使用。</string>
-    <string name="no_internet">DownBooster 沒有網路權限，因此無法向任何地方傳送任何內容。</string>
     <string-array name="vibration_levels">
         <item>關閉</item>
         <item>輕</item>
         <item>中</item>
         <item>強</item>
     </string-array>
-    <string-array name="faq">
-        <item>為什麼聲音沒有變大？</item>
-        <item>有些手機會忽略 Android 提供的效果。請在設定中將增強方式改為「進階」，然後用「測試」頁面測量差別。</item>
-        <item>為什麼超過 +12 dB 差別很小？</item>
-        <item>大多數音樂已接近最大響度，沒有餘裕了。更多增強主要對音量小的影片和錄音有幫助。</item>
-        <item>安全嗎？</item>
-        <item>大音量可能損害聽力，強力增強可能損壞小喇叭。請慢慢調高，出現爆裂聲就調低。</item>
-        <item>快速按鈕有什麼作用？</item>
-        <item>100% 以下只設定媒體音量，不增強。超過 100% 會將媒體音量調到最大並加上增強，直到你設定的最大值。</item>
-        <item>等化器為什麼停了？</item>
-        <item>可能是其他音訊應用程式接管了，或你的音樂應用程式在使用自己的等化器。請關閉另一個應用程式，或選擇「進階」。</item>
-        <item>能增強電話通話嗎？</item>
-        <item>不能。Android 不允許應用程式變更通話聲音。</item>
-        <item>為什麼增強從 0 dB 開始？</item>
-        <item>這樣就不會突然被大音量嚇到。你可以在設定中開啟「記住我的增強」。</item>
-    </string-array>
     <string name="tips">這支手機的使用提示</string>
     <string name="app_settings">應用程式設定</string>
     <string name="background_start">背景啟動</string>
-    <string name="floating_unavailable">這支手機不允許應用程式顯示懸浮按鈕。</string>
-    <string name="tip_samsung">三星：如果增強聽起來不對或沒有效果，請開啟「設定」&gt;「音效與震動」&gt;「音質與音效」。關閉 Dolby Atmos；如果有 UHQ 升頻器，請設為僅提升位元。Sound Assistant 應用程式也可能造成干擾。</string>
-    <string name="tip_xiaomi">小米、Redmi 和 POCO：如果增強或等化器沒有效果，請在設定中搜尋 Dolby Atmos 或「音效」並關閉。如果增強自行停止，請允許自動啟動，並將本應用程式的省電模式設為無限制。</string>
-    <string name="tip_oppo">OnePlus、OPPO 和 realme：如果增強或等化器沒有效果，請在設定中搜尋 Dolby Atmos 或 OReality 並關閉。如果增強自行停止，請在本應用程式的電池設定中允許背景活動。</string>
-    <string name="tip_huawei">華為和榮耀：如果增強或等化器沒有效果，請在設定中搜尋 Histen 等音效並關閉。如果增強自行停止，請在「應用程式啟動」中將本應用程式設為手動管理，並允許在背景執行。</string>
-    <string name="tip_sony">Sony：如果增強或等化器沒有效果，請在聲音設定中關閉 Dolby Atmos、DSEE 和類似音效。</string>
-    <string name="tip_dolby">如果增強或等化器沒有效果，請在設定中搜尋 Dolby Atmos、「音效」或「音訊增強」並關閉。</string>
-    <string name="tip_other_apps">完全沒有變化？請將增強方式設為「進階」，並關閉其他等化器或音量增強應用程式。然後在「測試」頁面查看增強是否傳到了喇叭。</string>
-    <string name="tip_battery">會自行停止？許多手機會關閉應用程式以省電。請開啟下方的應用程式設定，允許不受限制地使用電池。</string>
-    <string name="tip_bluetooth">喇叭有效，但藍牙或 USB 轉接器無效？有些手機無法對高解析度聲音套用效果。請選擇較簡單的藍牙轉碼器，例如 SBC，或關閉高解析度輸出。</string>
     <string name="panel">聲音面板</string>
     <string name="floating_button">懸浮按鈕</string>
     <string name="slot_media">媒體</string>
@@ -242,18 +171,11 @@
     <string name="boost_app">增強 %1$s</string>
     <string name="volume_of">%1$s的音量</string>
     <string name="remove_app">移除%1$s</string>
-    <string name="needs_dnd">Android 會保護這個音量。你可以在「設定」的「面板和音量鍵」中允許零打擾存取權。</string>
     <string name="keys_label">DownBooster 音量鍵</string>
     <string name="keys_description">讓音量鍵開啟 DownBooster 的滑桿並控制音樂。只處理音量鍵，無法讀取你的螢幕，也不會向任何地方傳送內容。</string>
-    <string name="keys_explanation">Android 只允許無障礙服務使用音量鍵。DownBooster 僅將它用於這些按鍵：它無法讀取你的螢幕，應用程式也沒有網路存取權。\n\n在下一頁選擇「DownBooster 音量鍵」並開啟。如果 Android 表示這是受限制的設定，請開啟 DownBooster 的應用程式資訊，輕觸頂端的選單，選擇「允許受限制的設定」，然後再試一次。</string>
     <string name="apps_title">各應用程式的音量和增強</string>
     <string name="per_app">選擇要增強的應用程式</string>
-    <string name="per_app_hint">關閉：增強你聽到的所有聲音。開啟：每個應用程式可各自選擇是否增強，並有自己的音量。僅在增強開啟時有效。</string>
-    <string name="reach_all">除了部分遊戲和系統音效外，每個播放聲音的應用程式都可以個別控制。</string>
-    <string name="reach_front">會向系統表明自己的音樂播放器可以個別控制。至於其他應用程式，在該應用程式開啟期間，你的選擇適用於所有聲音。</string>
-    <string name="reach_players">目前只能控制向 Android 表明自己的音樂播放器。輕觸下方即可控制其他應用程式。</string>
     <string name="access">控制更多應用程式</string>
-    <string name="access_hint">使用情況存取權讓 DownBooster 知道哪個應用程式已開啟，以便在你使用它時套用你的選擇。此權限不作其他用途。\n\n如要個別控制每個應用程式（包括在背景時），請開啟 USB 偵錯，將手機連接電腦一次並執行：\n\n%1$s</string>
     <string name="usage_access">使用情況存取權</string>
     <string name="copy_command">複製指令</string>
     <string name="command_copied">已複製指令</string>
@@ -262,19 +184,13 @@
     <string name="add_app">新增應用程式</string>
     <string name="app_playing">正在播放</string>
     <string name="panel_title">聲音面板和音量鍵</string>
-    <string name="panel_hint">面板可透過懸浮按鈕開啟；開啟相應選項後，也可用音量鍵開啟。</string>
     <string name="preview">顯示面板</string>
     <string name="volume_keys">音量鍵</string>
     <string name="key_panel">用音量鍵開啟此面板</string>
-    <string name="key_panel_hint">通話、螢幕鎖定畫面和相機仍使用 Android 本身的音量鍵功能。</string>
     <string name="key_shortcuts">音量鍵捷徑</string>
-    <string name="key_shortcuts_hint">長按調高音量鍵播放下一首，長按調低音量鍵播放上一首，同時按下兩個鍵可播放或暫停。</string>
     <string name="sliders">滑桿</string>
-    <string name="sliders_hint">新增、移除和排列面板顯示的內容。你也可以在面板中按住圖示或按鈕並拖曳。</string>
     <string name="dual">雙滑桿</string>
-    <string name="dual_hint" formatted="false">當應用程式本身的音量低於 100% 且沒有個別滑桿時，在媒體音量旁顯示它。</string>
     <string name="dnd_access">允許零打擾存取權</string>
-    <string name="dnd_hint">僅在要將鈴聲或通知音量滑到靜音時需要。</string>
     <string name="looks">面板樣式</string>
     <string name="look_color">顏色</string>
     <string name="look_light">燈光</string>
@@ -284,19 +200,12 @@
     <string name="move_up">上移%1$s</string>
     <string name="move_down">下移%1$s</string>
     <string name="add_slot">新增%1$s</string>
-    <string name="no_setting">這支手機沒有該設定頁面。</string>
     <string name="boost_step">增強按鈕級距</string>
     <string name="volume_step">音量按鈕級距</string>
-    <string name="step_hint">每按一次 + 或 − 的變化量。音量鍵開啟面板時，音量級距同樣適用。</string>
     <string name="manner">靜音模式下將媒體靜音</string>
-    <string name="manner_hint">手機處於靜音或震動模式時，將喇叭上的媒體靜音。在增強或音量鍵面板開啟時有效。</string>
     <string name="type_gain">增益 (dB)</string>
     <string name="eq_bands">頻段數量</string>
     <string name="eq_bands_phone">手機內建 (%1$d)</string>
-    <string name="eq_bands_hint">頻段越多，調整越精細。「進階」方式會播放所有頻段；其他方式會將它們對應到手機內建的頻段。在部分手機上，最低的幾個頻段會部分重疊。</string>
-    <string name="why_dnd">選用。僅用於將鈴聲或通知音量滑到靜音。</string>
-    <string name="why_usage">選用。僅用於在你選擇要增強的應用程式時查看哪個應用程式已開啟。</string>
-    <string name="why_dump">選用，且只能透過電腦授予。用於找到每個應用程式的聲音，以便分別增強。</string>
     <string-array name="panel_colors">
         <item>主題顏色</item>
         <item>紅色</item>
@@ -329,9 +238,6 @@
         <item>右</item>
     </string-array>
     <string name="vibe_title">震動模式</string>
-    <string name="vibe_hint">在時間軸上繪製：從左到右為 2 秒，越高越強。也可以用按鈕建立，每次十分之一秒。</string>
-    <string name="vibe_no_strength">在時間軸上繪製：從左到右為 2 秒。這支手機只能以一種強度震動，因此弱、中、強感覺相同。</string>
-    <string name="vibe_missing">這支手機沒有震動馬達，因此可以繪製模式，但感覺不到。</string>
     <string name="vibe_timeline">震動時間軸</string>
     <string name="vibe_none">停頓</string>
     <string name="vibe_low">弱</string>
@@ -340,15 +246,12 @@
     <string name="vibe_try">試試看</string>
     <string name="vibe_clear">清除</string>
     <string name="vibe_edit">編輯</string>
-    <string name="vibe_full">模式已滿，最長為 2 秒。</string>
     <string name="vibe_empty">請先繪製內容。</string>
     <string name="vibe_nothing">你還沒有儲存的震動模式。</string>
     <string name="when_on">增強開啟時</string>
     <string name="when_off">增強關閉時</string>
     <string name="when_limit">增強達到上限時</string>
-    <string name="vibe_scope">這些僅用於 DownBooster，不會變更你的鈴聲或其他應用程式。</string>
     <string name="voice_title">變聲器</string>
-    <string name="voice_hint">錄下你的聲音，選擇效果，然後播放、儲存或分享。僅適用於在這裡錄製的內容，不適用於通話或其他應用程式：Android 不允許應用程式變更它們的麥克風。</string>
     <string name="voice_record">錄音</string>
     <string name="voice_stop">停止錄音</string>
     <string name="voice_effect">效果</string>
@@ -362,14 +265,11 @@
     <string name="voice_play">播放</string>
     <string name="voice_share">分享</string>
     <string name="voice_saved">已儲存錄音</string>
-    <string name="voice_failed">錄音失敗。麥克風可能正由其他應用程式或通話使用中。</string>
     <string name="voice_no_microphone">變聲器需要使用麥克風。</string>
     <string name="voice_delete_all">刪除所有錄音</string>
     <string name="voice_delete_sure">此操作無法復原。</string>
-    <string name="voice_privacy">錄音會保留在本應用程式中，每段最長 3 分鐘，直到你將其刪除或解除安裝應用程式。麥克風僅在錄音時開啟。</string>
     <string name="why_vibrate">播放你製作的震動模式。</string>
     <string name="customize">自訂此頁面</string>
-    <string name="customize_hint">小型預覽會顯示最終外觀。開關一律位於頂端。</string>
     <string name="customize_reset">恢復原始版面</string>
     <string name="section_knob">增強控制</string>
     <string name="section_quick">快速音量按鈕</string>
@@ -378,40 +278,26 @@
     <string name="section_presets">等化器組合</string>
     <string name="panel_buttons">面板按鈕</string>
     <string name="together_title">同時播放多個應用程式</string>
-    <string name="together_hint">通常一個應用程式開始播放時，另一個會暫停。在這裡選擇的應用程式不再打斷其他應用程式，兩者可以同時播放。</string>
     <string name="together_all">選擇所有應用程式</string>
-    <string name="together_all_sure">這會選擇全部 %1$d 個應用程式。有些可能無法播放。你可以復原。</string>
     <string name="together_apply">套用</string>
     <string name="together_off">關閉並全部還原</string>
-    <string name="together_needs">一般應用程式無權變更此設定。需要透過 USB 連接一次電腦，或使用免費的 Shizuku 應用程式。輕觸「套用」可顯示指令。</string>
-    <string name="together_shizuku">Shizuku 正在執行，因此「套用」可直接生效。</string>
-    <string name="together_warning">有些應用程式會拒絕以這種方式播放，或失去媒體按鈕。遇到這種情況，請移除該應用程式並重新套用。解除安裝 DownBooster 前請先關閉此功能，因為該設定會保留在 Android 中。</string>
     <string name="together_active">可同時播放</string>
     <string name="together_waiting">尚未套用</string>
     <string name="together_undo_waiting">將會還原</string>
     <string name="together_done">完成</string>
-    <string name="together_failed">並非對所有應用程式都有效。請檢查清單後再試一次。</string>
-    <string name="together_computer">開啟 USB 偵錯，將手機連接電腦並在電腦上執行此指令。然後返回並輕觸「完成」，以便日後復原。</string>
     <string name="together_did_it">完成</string>
     <string name="use_shizuku">使用 Shizuku</string>
-    <string name="why_shizuku">選用。僅在你使用 Shizuku 應用程式時需要：讓 DownBooster 請它執行你選擇的變更。</string>
-    <string name="effect_blocked">%1$s可能無法運作：Android 仍保留著本應用程式被停止前的效果。請重新啟動手機，或改為個別增強應用程式。</string>
-    <string name="panel_buttons_hint">新增、移除或移動按鈕。如果沒有「關閉」，輕觸面板外的任意位置即可關閉。</string>
     <string name="loud_ask">超過 +12 dB 前先詢問</string>
     <string name="group_boost">增強</string>
     <string name="group_boost_about">最大值、低音、方式</string>
     <string name="group_volume">音量</string>
     <string name="group_volume_about">靜音模式、每級大小</string>
     <string name="group_tools">應用程式和工具</string>
-    <string name="group_tools_about">同時播放多個應用程式、個別音量、變聲器</string>
     <string name="group_panel">懸浮控制</string>
-    <string name="group_panel_about">懸浮按鈕、聲音面板、音量鍵</string>
     <string name="group_look">外觀</string>
     <string name="group_look_about">語言、主題、頁面版面、震動</string>
     <string name="group_help">說明和關於</string>
-    <string name="group_help_about">回報問題、提示、常見問題、授權條款</string>
     <string name="group_eq_more">更多等化器選項</string>
-    <string name="group_eq_more_about">頻段數量、已儲存的組合、匯入、複製</string>
     <string name="group_sliders_about">選擇和排序</string>
     <string name="group_looks_about">顏色、燈光、紋理、大小、位置</string>
     <string name="group_keys_about">開啟面板、切換曲目</string>
@@ -421,16 +307,12 @@
     <string name="access_ways">控制更多應用程式的方法</string>
     <string name="customize_boost">排列分頁和「增強」頁面</string>
     <string name="key_app">音量鍵控制目前開啟的應用程式</string>
-    <string name="key_app_hint" formatted="false">當你控制的應用程式已開啟並正在播放時，音量鍵會變更它本身的音量，而不影響媒體音量。達到 100% 後會提高媒體音量。需要開啟增強和「選擇要增強的應用程式」，授予使用情況存取權效果最佳。</string>
     <string name="tabs">分頁</string>
     <string name="tabs_about">「增強」「等化器」「測試」的順序</string>
-    <string name="tabs_hint">啟動應用程式時會開啟第一個。「增強」和「設定」一律保留。</string>
     <string name="parts">「增強」頁面</string>
-    <string name="parts_about">旋鈕或滑桿、播放器列、頻譜和順序</string>
     <string name="group_timer">睡眠計時器和記住增強</string>
     <string name="group_timer_about">計時器：%1$s · 記住：%2$s</string>
     <string name="yes_on">開啟</string>
-    <string name="no_sub_bass">超低音已關閉：這支手機沒有所需的效果。</string>
     <string name="volume">音量</string>
     <string name="theme_amoled">AMOLED 純黑</string>
     <string name="theme_phone">桌布顏色</string>
@@ -455,7 +337,6 @@
     <string name="back_phone_light">桌布顏色，淺色</string>
     <string name="accent">主色</string>
     <string name="accent_shade">色調深淺</string>
-    <string name="accent_hint">如果某種顏色在背景上難以看清，會使用最接近的清晰色調。</string>
     <string-array name="eq_dial_styles">
         <item>旋鈕</item>
         <item>滑桿列</item>
@@ -466,7 +347,6 @@
     <string name="eq_part_fine">微調單一頻段</string>
     <string name="eq_size">頻段滑桿高度</string>
     <string name="customize_eq">排列「等化器」頁面</string>
-    <string name="customize_eq_hint">小型預覽會顯示最終外觀。組合和開關一律位於頂端。</string>
     <string name="customize_eq_parts">頁面組成部分</string>
     <string name="customize_eq_parts_about">移動、隱藏或恢復</string>
     <string name="part_card">卡片</string>
@@ -486,8 +366,6 @@
     <string name="part_widget_text">小工具文字</string>
     <string name="part_widget_level">小工具增強幅度</string>
     <string name="exact_colors">面板和按鈕顏色 (hex)</string>
-    <string name="exact_panel_about">為面板和懸浮按鈕選擇任意顏色</string>
-    <string name="exact_page">變更其中一種顏色後，它會成為「我的主題」的一部分。設為「自動」的顏色會配合其他顏色。</string>
     <string name="exact_pieces">旋鈕和滑桿顏色 (hex)</string>
     <string name="exact_windows">懸浮按鈕和小工具顏色 (hex)</string>
     <string name="exact_reset">將所有顏色恢復為自動</string>
@@ -496,11 +374,7 @@
     <string name="color_hue">色相</string>
     <string name="color_strength">飽和度</string>
     <string name="color_light">亮度</string>
-    <string name="color_format">輸入六個字元，範圍為 0 到 9 和 A 到 F，例如 FF3B3B。</string>
-    <string name="color_unseen">無法使用：某些內容會看不見。</string>
-    <string name="color_hard">使用此顏色時，某些內容可能難以看清。</string>
     <string name="color_fine">清晰易讀。</string>
-    <string name="floating_removed">懸浮按鈕已關閉。你可以在設定中重新開啟。</string>
     <string-array name="boost_shapes">
         <item>圓形旋鈕</item>
         <item>大滑桿</item>
@@ -514,13 +388,10 @@
     <string name="exact_windows_about">聲音面板、懸浮按鈕和小工具</string>
     <string name="floating_hide">暫時隱藏</string>
     <string name="floating_off">關閉</string>
-    <string name="floating_hidden">懸浮按鈕已隱藏。開啟 DownBooster 時會重新出現。</string>
-    <string name="other_eq">%1$s還開啟了另一個等化器。它會疊加在你在這裡的選擇上，因此你的設定可能聽起來不對或似乎沒有效果。請在%1$s的設定中將它關閉（通常在「等化器」下），然後重新播放。</string>
     <string name="open_app">開啟%1$s</string>
     <string name="keep_both">兩個都保留</string>
     <string name="manage_vibes">我儲存的震動模式</string>
     <string name="phone_language">使用手機的語言</string>
     <string name="reset_app">重設應用程式</string>
-    <string name="reset_message">這會刪除所有設定、已儲存的預設組合、震動模式和語音錄音,然後像剛安裝一樣重新啟動應用程式。此操作無法復原。請先匯出或分享您想保留的內容。Android 權限維持不變。</string>
     <string name="reset_now">刪除並重新啟動</string>
 </resources>

@@ -1,0 +1,127 @@
+Om du sparar med ett befintligt namn ersätts det gamla.
+Dra över staplarna för att rita en kurva, eller klistra in en GraphicEQ-kurva, till exempel hörlurskorrigeringar från AutoEq-projektet.
+Högtalaren, trådbundna hörlurar och Bluetooth kommer ihåg var sina ljudinställningar.
+Virtualizern hörs tydligast i hörlurar. Telefonhögtalare är för små för att spela subbas.
+%1$s fungerar inte: telefonen nekade.
+%1$s fungerar inte: en annan ljudapp har tagit kontrollen. Stäng den och stäng sedan av och slå på DownBooster.
+Om förstärkningen eller equalizern inte gör någon skillnad väljer du Avancerad. Android kan tysta den andra metoden när en musikapp använder sin egen equalizer. Om du ändrar detta går förstärkningen tillbaka till 0 dB.
+Ibland ignorerar Android förstärkningen utan att meddela appen. Om det inte låter högre kan DownBooster använda en annan metod.
+Mäter hur högt högtalaren verkligen låter, med och utan förstärkning. Musiken pausas och ett jämnt brummande spelas i cirka 15 sekunder på nuvarande medievolym. Håll telefonen stilla i ett tyst rum och täck inte högtalaren eller mikrofonen.
+Jämför. Brummandet växlar mellan original och förstärkt i cirka 15 sekunder.
+Högre, men mindre än inställt. Högtalaren kan vara vid sin gräns eller så är rummet bullrigt. Prova lägre medievolym.
+Förstärkningen når inte högtalaren. Ändra förstärkningsmetoden till Avancerad i Inställningar och kontrollera igen.
+Ingen tydlig skillnad. Högtalaren kan vara vid sin gräns. Sänk medievolymen och kontrollera igen.
+Mikrofonen hör ingenting. Kontrollera att mikrofonåtkomst är på i telefonens snabbinställningar.
+Mikrofonen eller högtalaren är inte tillgänglig. En annan app eller ett samtal kan använda den.
+Höj först förstärkningen till minst +3 dB.
+Det här fungerar bara med telefonens högtalare.
+Höj först medievolymen lite.
+Rummet är högre än telefonen, så det går inte att mäta. Höj medievolymen eller hitta en tystare plats och kontrollera igen.
+Bara ljudstyrkan mäts. Inget ljud spelas in eller sparas, och appen har ingen internetåtkomst. Nivåerna är relativa, inte en kalibrerad ljudmätare.
+Förstärkningen är tillbaka på 0 dB. Höj den nu till %1$s och lyssna igen.
+Ingen av metoderna fungerade. En rapport med telefonmodellen hjälper oss att rätta det.
+När du öppnar GitHub kopieras rapporten, men inget skickas. Vill du rapportera klistrar du in den där. Rapporter på GitHub är offentliga och kräver ett GitHub-konto. Läs den först:
+Inget skickas. Du kan kopiera rapporten och dela den själv:
+En liten knapp ovanpå andra appar när förstärkningen är på. Tryck för reglage, dra för att flytta, eller håll in och dra uppåt eller nedåt för att ändra förstärkningen. Släpp den på × för att dölja den tills du öppnar DownBooster igen, eller på strömsymbolen för att stänga av den.
+Tillåt att DownBooster visas över andra appar och kom sedan tillbaka.
+Så mycket förstärkning kan förvränga ljudet och skada högtalare och hörsel. Höj långsamt.
+Förinställningen gjordes för en annan equalizer.
+Gör låga toner starkare, till exempel trummor och elbas. Sänk om ljudet sprakar.
+Höjer bara de allra djupaste tonerna. Telefonhögtalare kan inte spela dem, så använd bra hörlurar eller en stor högtalare.
+Gör ljudet bredare, som om musiken fanns runt dig. Fungerar i hörlurar och högtalare, tydligast i hörlurar.
+Gör tyst tal starkare och håller tillbaka plötsliga höga ljud. Bra för film, poddar och sena kvällar.
+Virtualizern är av: telefonen har inte den effekten.
+Basen är av: telefonen har inte den effekten.
+Av: varje start är på 0 dB. På: börjar på din senaste förstärkning, men aldrig över +12 dB.
+Staplar på sidan Förstärkning som följer musiken, uppmätta före förstärkningen.
+Android kräver mikrofonbehörighet innan en app får se ljudet som spelas. Staplarna läser själva musiken, inte mikrofonen. Inget spelas in eller sparas, och appen har ingen internetåtkomst.
+Spektrumstaplarna behöver mikrofonbehörighet.
+Telefonen tillåter inte spektrumstaplar.
+Källkoden är inte publicerad på nätet än.
+Använder förstärkningen och equalizern och ändrar medievolymen.
+Håller förstärkningen på medan du använder andra appar.
+Valfri. Visar förstärkningskontrollerna i en avisering.
+Valfri. Bara för ljudtestet, spektrumstaplarna och röstförvrängaren. Bara röstförvrängaren sparar ljud, och bara när du trycker på Spela in.
+DownBooster har inte internetbehörighet och kan därför inte skicka något någonstans.
+Telefonen tillåter inte att appar visar flytande knappar.
+Samsung: om förstärkningen låter fel eller inte gör något öppnar du Inställningar > Ljud och vibration > Ljudkvalitet och effekter. Stäng av Dolby Atmos, och om det finns en UHQ-uppskalare ställer du den på enbart bituppskalning. Appen Sound Assistant kan också störa.
+Xiaomi, Redmi och POCO: om förstärkningen eller equalizern inte gör något söker du efter Dolby Atmos eller ljudeffekter i Inställningar och stänger av dem. Om förstärkningen stannar av sig själv tillåter du autostart och ställer in appens batterisparläge på inga begränsningar.
+OnePlus, OPPO och realme: om förstärkningen eller equalizern inte gör något söker du efter Dolby Atmos eller OReality i Inställningar och stänger av det. Om förstärkningen stannar av sig själv tillåter du bakgrundsaktivitet i appens batteriinställningar.
+Huawei och Honor: om förstärkningen eller equalizern inte gör något söker du efter ljudeffekter, till exempel Histen, i Inställningar och stänger av dem. Om förstärkningen stannar av sig själv ställer du in manuell hantering av appen under Appstart och låter den köras i bakgrunden.
+Sony: om förstärkningen eller equalizern inte gör något stänger du av Dolby Atmos, DSEE och liknande effekter i ljudinställningarna.
+Om förstärkningen eller equalizern inte gör något söker du efter Dolby Atmos, ljudeffekter eller ljudförbättring i Inställningar och stänger av dem.
+Ingen förändring alls? Välj Avancerad som förstärkningsmetod och stäng andra equalizer- eller förstärkarappar. Se sedan på sidan Test om förstärkningen når högtalaren.
+Stannar den av sig själv? Många telefoner stänger appar för att spara batteri. Öppna appens inställningar nedan och tillåt obegränsad batterianvändning.
+Fungerar det i högtalaren men inte via Bluetooth eller en USB-adapter? Vissa telefoner kan inte lägga effekter på högupplöst ljud. Välj en enklare Bluetooth-codec, till exempel SBC, eller stäng av högupplöst utmatning.
+Android skyddar den här volymen. Du kan tillåta åtkomst till Stör ej i Inställningar, Panel och volymknappar.
+Android låter bara en tillgänglighetstjänst använda volymknapparna. DownBooster använder den bara för knapparna: den kan inte läsa skärmen, och appen har ingen internetåtkomst.\n\nVälj DownBoosters volymknappar på nästa sida och slå på. Om Android säger att det är en begränsad inställning öppnar du appinformationen för DownBooster, trycker på menyn högst upp, väljer Tillåt begränsade inställningar och försöker igen.
+Av: allt du hör förstärks. På: varje app kan förstärkas eller inte, med egen volym. Det fungerar medan förstärkningen är på.
+Alla appar som spelar ljud kan styras var för sig, utom några spel och systemljud.
+Musikspelare som meddelar sig styrs var för sig. För andra appar gäller valet allt ljud så länge appen är öppen.
+Just nu går det bara att styra musikspelare som meddelar sig till Android. Tryck nedan för att nå andra appar.
+Med användningsåtkomst ser DownBooster vilken app som är öppen, så att ditt val gäller medan du använder den. Den används inte till något annat.\n\nFör att styra varje app för sig, även i bakgrunden, ansluter du telefonen till en dator med USB-felsökning en gång och kör:\n\n%1$s
+Panelen öppnas med den flytande knappen, och med volymknapparna om du slår på det.
+Samtal, låsskärmen och kameran behåller Androids egna volymknappar.
+Håll in volym upp för nästa låt, volym ned för föregående, eller tryck på båda för att spela eller pausa.
+Lägg till, ta bort och ordna det som panelen visar. Du kan också hålla in en ikon eller knapp i själva panelen och dra den.
+Visar en apps egen volym bredvid medievolymen när den är under 100 % och appen inte har ett eget reglage.
+Behövs bara för att dra ned volymen för ringsignal eller aviseringar till tyst.
+Telefonen har inte den inställningssidan.
+Hur mycket ett tryck på + eller − ändrar. Volymsteget gäller även volymknapparna när de öppnar panelen.
+Stänger av medieljudet i högtalaren när telefonen är i tyst läge eller vibrationsläge. Fungerar medan förstärkningen eller volymknappspanelen är på.
+Fler band ger finare kontroll. Metoden Avancerad spelar alla; andra metoder anpassar dem till telefonens band. De lägsta banden överlappar delvis på vissa telefoner.
+Valfri. Bara för att dra ned volymen för ringsignal eller aviseringar till tyst.
+Valfri. Bara för att se vilken app som är öppen när du väljer appar att förstärka.
+Valfri, och kan bara ges från en dator. Hittar varje apps ljud, för att förstärka appar var för sig.
+Rita på tidslinjen: vänster till höger är 2 sekunder, högre är starkare. Eller bygg med knapparna, en tiondels sekund i taget.
+Rita på tidslinjen: vänster till höger är 2 sekunder. Telefonen vibrerar bara med en styrka, så svag, medel och stark känns likadant.
+Telefonen har ingen vibrationsmotor, så mönster kan ritas men inte kännas.
+Mönstret är fullt. Det kan vara 2 sekunder.
+Gäller bara DownBooster. Ringsignalen och andra appar ändras inte.
+Spela in din röst, välj en effekt och spela, spara eller dela den. Fungerar med inspelningar gjorda här, inte i samtal eller andra appar: Android låter inte en app ändra deras mikrofon.
+Inspelningen misslyckades. En annan app eller ett samtal kan använda mikrofonen.
+Inspelningar stannar i appen, högst 3 minuter var, tills du tar bort dem eller appen. Mikrofonen är bara på medan du spelar in.
+Den lilla kopian visar hur det kommer att se ut. Av/på-knappen är alltid överst.
+Normalt pausas en app när en annan startar. Appar som väljs här avbryter inte längre de andra, så båda fortsätter spela.
+Det här väljer alla %1$d appar. Vissa kan vägra spela. Du kan ångra det.
+En vanlig app får inte ändra detta. Det krävs en dator ansluten med USB en gång, eller gratisappen Shizuku om du hellre vill det. Verkställ visar kommandot.
+Shizuku är igång, så Verkställ fungerar direkt.
+Vissa appar vägrar spela så här eller tappar sina medieknappar. Ta i så fall bort appen och verkställ igen. Stäng av detta innan du tar bort DownBooster, eftersom inställningen stannar i Android.
+Det fungerade inte för alla appar. Kontrollera listan och försök igen.
+Anslut telefonen till en dator med USB-felsökning och kör detta där. Kom sedan tillbaka och tryck på Klar, så att det går att ångra senare.
+Valfri. Bara om du använder appen Shizuku: låter DownBooster be den om ändringarna du väljer.
+%1$s kanske inte fungerar: Android håller fortfarande kvar effekter från innan appen stoppades. Starta om telefonen eller förstärk enskilda appar.
+Lägg till, ta bort eller flytta dem. Utan Stäng trycker du utanför panelen för att stänga den.
+Flera appar samtidigt, volym per app, röstförvrängare
+Flytande knapp, ljudpanel, volymknappar
+Rapportera problem, tips, frågor, licens
+Antal band, sparade förinställningar, import, kopiering
+När en app du styr är öppen och spelar ändrar knapparna dess egen volym och låter medievolymen vara. Vid 100 % höjer de medievolymen. Förstärkningen och ”Välj appar att förstärka” måste vara på, och det fungerar bäst med användningsåtkomst.
+Den första öppnas när du startar appen. Förstärkning och Inställningar finns alltid kvar.
+Ratt eller stapel, spelarfält, spektrum och ordning
+Subbasen är av: telefonen saknar effekten som behövs.
+Om en färg blir svår att läsa på bakgrunden används närmaste läsbara nyans.
+Den lilla kopian visar hur det kommer att se ut. Förinställningarna och av/på-knappen är alltid överst.
+Valfri färg för panelen och den flytande knappen
+Om du ändrar en av dessa blir den en del av Mitt tema. Färger som lämnas på Automatisk anpassar sig till de andra.
+Skriv sex tecken från 0 till 9 och A till F, till exempel FF3B3B.
+Det går inte: något skulle bli osynligt.
+Något kan bli svårt att läsa med den här färgen.
+Den flytande knappen är avstängd. Du kan slå på den igen i Inställningar.
+Den flytande knappen är dold. Den kommer tillbaka när du öppnar DownBooster.
+En annan equalizer är också på för %1$s. Den läggs ovanpå det du väljer här, så inställningarna kan låta fel eller verka utan effekt. Stäng av den i inställningarna för %1$s, oftast under Equalizer, och spela igen.
+Detta raderar alla inställningar, sparade förinställningar, vibrationsmönster och röstinspelningar och startar sedan appen som om den vore nyinstallerad. Det går inte att ångra. Exportera eller dela först det du vill behålla. Android-behörigheter ändras inte.
+Varför låter det inte högre?
+Vissa telefoner ignorerar effekten som Android erbjuder. Ändra förstärkningsmetoden till Avancerad i Inställningar och mät sedan skillnaden på sidan Test.
+Varför är skillnaden liten över +12 dB?
+Den mesta musiken ligger redan nära max, så det finns inget utrymme kvar. Mer förstärkning hjälper främst tysta videor och inspelningar.
+Är det säkert?
+Högt ljud kan skada hörseln, och stark förstärkning kan skada små högtalare. Höj långsamt och sänk om det sprakar.
+Vad gör snabbknapparna?
+Upp till 100 % ställer de in medievolymen utan förstärkning. Över 100 % ger de full medievolym plus förstärkning, upp till ditt max.
+Varför slutade equalizern fungera?
+En annan ljudapp kan ha tagit över, eller så använder musikappen sin egen equalizer. Stäng den andra appen eller välj Avancerad.
+Förstärks telefonsamtal?
+Nej. Android låter inte appar ändra ljudet i samtal.
+Varför börjar förstärkningen på 0 dB?
+Så att en hög inställning aldrig överraskar dig. Du kan slå på Kom ihåg min förstärkning i Inställningar.

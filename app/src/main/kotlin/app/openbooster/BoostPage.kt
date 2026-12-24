@@ -6,6 +6,7 @@ import android.content.pm.PackageManager
 import android.media.AudioManager
 import android.view.View
 import android.view.ViewGroup
+import android.view.ViewStub
 import android.widget.Button
 import android.widget.LinearLayout
 import android.widget.ScrollView
@@ -41,7 +42,7 @@ abstract class BoostPage : PageActivity() {
             ) { it.toString() }
         }
         Section.PRESETS -> {
-            button(R.id.section_presets, { getString(R.string.section_presets) }, action = choosePreset)
+            button(R.id.section_presets, { say(R.string.section_presets) }, action = choosePreset)
             Unit
         }
         Section.BASS -> bassKnobs(R.id.section_bass)
@@ -109,20 +110,20 @@ abstract class BoostPage : PageActivity() {
         val sound = Booster.sound
         power.put(Booster.on)
         power.put(
-            if (Booster.bypassed) getString(R.string.paused)
-            else getString(if (Booster.on) R.string.on_for else R.string.off_for, getString(Booster.output.label))
+            if (Booster.bypassed) say(R.string.paused)
+            else say(if (Booster.on) R.string.on_for else R.string.off_for, say(Booster.output.label))
         )
         findViewById<Button>(R.id.compare).apply {
             visibility = if (Booster.on) View.VISIBLE else View.INVISIBLE
-            put(getString(if (Booster.bypassed) R.string.hear_boosted else R.string.hear_original))
+            put(say(if (Booster.bypassed) R.string.hear_boosted else R.string.hear_original))
         }
 
         boost.form = LevelBar.Form.HUGE
         boost.accent = Theme.exact(this, Part.BOOST)
         boost.max = Booster.maxBoost * 2
         boost.value = Math.round(sound.boost * 2)
-        boost.text = getString(R.string.db, sound.boost)
-        boost.smallText = getString(R.string.percent, 100 + Math.round(sound.boost * 100 / Booster.maxBoost))
+        boost.text = say(R.string.db, sound.boost)
+        boost.smallText = say(R.string.percent, 100 + Math.round(sound.boost * 100 / Booster.maxBoost))
         boost.lit = Booster.on && !Booster.bypassed
         boostDial.accent = Theme.exact(this, Part.BOOST)
         boostDial.max = boost.max
@@ -133,7 +134,7 @@ abstract class BoostPage : PageActivity() {
         boost.visibility = if (Options.boostBar) View.VISIBLE else View.GONE
         boostDial.visibility = if (Options.boostBar) View.GONE else View.VISIBLE
         findViewById<View>(R.id.player).visibility = if (Options.playerBar && playerFits) View.VISIBLE else View.GONE
-        findViewById<TextView>(R.id.player_text).put(getString(if (audio.isMusicActive) R.string.playing else R.string.tap_to_play))
+        findViewById<TextView>(R.id.player_text).put(say(if (audio.isMusicActive) R.string.playing else R.string.tap_to_play))
         limitNote.visibility =
             if (Booster.on && sound.boost > Booster.WARN_ABOVE_DB) View.VISIBLE else View.GONE
         if (fill != null) { // Before the updates, because it can add some.
@@ -163,7 +164,7 @@ abstract class BoostPage : PageActivity() {
             },
         )
         updates += {
-            reasons.put(missing.mapNotNull { it() }.joinToString("\n\n") { getString(it) })
+            reasons.put(missing.mapNotNull { it() }.joinToString("\n\n") { say(it) })
             reasons.visibility = if (reasons.text.isEmpty()) View.GONE else View.VISIBLE
         }
     }
@@ -177,22 +178,22 @@ abstract class BoostPage : PageActivity() {
         val knob = view.findViewById<LevelBar>(R.id.knob)
         knob.form = LevelBar.Form.WIDE
         knob.accent = Theme.exact(this, Part.DIALS)
-        knob.name = getString(label)
-        knob.contentDescription = getString(label)
+        knob.name = say(label)
+        knob.contentDescription = say(label)
         knob.max = 20
         knob.onSlide = {
             set(with(it * 5))
         }
         view.findViewById<Button>(R.id.help).apply {
-            contentDescription = getString(R.string.help_for, getString(label))
-            setOnClickListener { message(label, getString(help)) }
+            contentDescription = say(R.string.help_for, say(label))
+            setOnClickListener { message(label, say(help)) }
         }
         updates += {
             knob.isEnabled = missing() == null && Booster.sound.eqOn
             knob.alpha = if (knob.isEnabled) 1f else 0.4f
             knob.lit = get() > 0
             knob.value = get() / 5
-            knob.text = getString(R.string.percent, get())
+            knob.text = say(R.string.percent, get())
         }
         return missing
     }
@@ -203,22 +204,22 @@ abstract class BoostPage : PageActivity() {
     ): () -> Int? {
         val view = layoutInflater.inflate(R.layout.dial, row, false).also(row::addView)
         val knob = view.findViewById<KnobView>(R.id.knob)
-        knob.contentDescription = getString(label)
+        knob.contentDescription = say(label)
         knob.max = 20
         knob.onTurn = {
             set(with(it * 5))
         }
         view.findViewById<Button>(R.id.help).apply {
-            text = getString(label)
-            contentDescription = getString(R.string.help_for, getString(label))
-            setOnClickListener { message(label, getString(help)) }
+            text = say(label)
+            contentDescription = say(R.string.help_for, say(label))
+            setOnClickListener { message(label, say(help)) }
         }
         updates += {
             knob.isEnabled = missing() == null && Booster.sound.eqOn
             knob.alpha = if (knob.isEnabled) 1f else 0.4f
             knob.lit = get() > 0
             knob.value = get() / 5
-            knob.text = getString(R.string.percent, get())
+            knob.text = say(R.string.percent, get())
         }
         return missing
     }
@@ -230,6 +231,7 @@ abstract class BoostPage : PageActivity() {
 
     /** Fills the Equalizer page as far as its preview needs it. */
     protected open fun addEqualizer() {
+        findViewById<ViewStub>(R.id.page_eq).inflate()
         val parts = EqPart.entries.associateWith { findViewById<ViewGroup>(it.view) }
         val curve = listOf(EqPart.BANDS, EqPart.FINE).map(parts::getValue)
         val some = Booster.eqBands != null
@@ -273,12 +275,12 @@ abstract class BoostPage : PageActivity() {
             }
             Booster.eqBands?.let { showEqualizer(it) }
             val eq = shownEq()
-            name.put(presets().firstOrNull { it.second == eq }?.first ?: getString(R.string.preset_custom))
+            name.put(presets().firstOrNull { it.second == eq }?.first ?: say(R.string.preset_custom))
         }
     }
 
     protected fun bandCount(parent: Int) = choice(parent, R.string.eq_bands, Eq.COUNTS + 0, { Options.bands }, Booster::chooseBands) {
-        if (it > 0) it.toString() else getString(R.string.eq_bands_phone, Effects.bands?.hz?.size ?: 0)
+        if (it > 0) it.toString() else say(R.string.eq_bands_phone, Effects.bands?.hz?.size ?: 0)
     }
 
     private fun enable(view: View, on: Boolean) {
@@ -312,16 +314,16 @@ abstract class BoostPage : PageActivity() {
         val eq = shownEq()
         if (eqView.gains != eq) eqView.gains = eq
         val hz = eqView.bands.hz[eqView.selected]
-        bandText.put(getString(
+        bandText.put(say(
             R.string.setting,
-            if (hz >= 1000) getString(R.string.khz, short(hz / 1000)) else getString(R.string.hz, short(hz)),
-            getString(R.string.db, eq[eqView.selected]),
+            if (hz >= 1000) say(R.string.khz, short(hz / 1000)) else say(R.string.hz, short(hz)),
+            say(R.string.db, eq[eqView.selected]),
         ))
     }
 
     protected fun short(value: Float) = if (value % 1 == 0f) value.toInt().toString() else value.toString()
 
-    fun db(value: Int) = getString(R.string.db, value.toFloat())
+    fun db(value: Int) = say(R.string.db, value.toFloat())
 
     companion object {
         val MAX_BOOSTS = listOf(5, 10, 12, 15, 20, 25, 30)

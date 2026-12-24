@@ -1,0 +1,127 @@
+Lưu bằng tên đã có sẽ thay thế mẫu cũ.
+Kéo ngang các thanh để vẽ đường cong, hoặc dán đường cong GraphicEQ, chẳng hạn bản hiệu chỉnh tai nghe của dự án AutoEq.
+Loa, tai nghe có dây và Bluetooth đều nhớ cài đặt âm thanh riêng.
+Bộ tạo âm vòm nghe rõ nhất bằng tai nghe. Loa điện thoại quá nhỏ để phát âm siêu trầm.
+%1$s không hoạt động: điện thoại này đã từ chối.
+%1$s không hoạt động: một ứng dụng âm thanh khác đã giành quyền điều khiển. Hãy đóng ứng dụng đó, rồi tắt và bật lại DownBooster.
+Nếu khuếch đại hoặc bộ chỉnh âm không có tác dụng, hãy chọn Nâng cao. Android có thể làm phương thức kia mất tác dụng khi ứng dụng nhạc dùng bộ chỉnh âm riêng. Thay đổi mục này sẽ đưa mức khuếch đại về 0 dB.
+Đôi khi Android bỏ qua khuếch đại mà không báo cho ứng dụng này. Nếu âm thanh không to hơn, DownBooster có thể dùng phương thức khác.
+Đo độ to thực tế của loa khi có và không có khuếch đại. Nhạc sẽ tạm dừng và một tiếng ù đều phát khoảng 15 giây ở âm lượng hiện tại. Để yên điện thoại trong phòng yên tĩnh, đừng che loa hoặc micrô.
+Đang so sánh. Tiếng ù sẽ chuyển qua lại giữa gốc và khuếch đại trong khoảng 15 giây.
+To hơn nhưng thấp hơn mức đã đặt. Có thể loa đã đến giới hạn hoặc phòng ồn. Hãy thử giảm âm lượng nội dung.
+Khuếch đại không tới được loa. Trong Cài đặt, đổi phương thức khuếch đại sang Nâng cao rồi kiểm tra lại.
+Không có khác biệt rõ ràng. Có thể loa đã đến giới hạn. Hãy giảm âm lượng nội dung và kiểm tra lại.
+Micrô không nghe thấy gì. Hãy xem quyền truy cập micrô đã bật trong cài đặt nhanh của điện thoại chưa.
+Micrô hoặc loa hiện không dùng được. Có thể ứng dụng khác hoặc cuộc gọi đang dùng.
+Trước tiên hãy tăng khuếch đại lên ít nhất +3 dB.
+Tính năng này chỉ hoạt động với loa điện thoại.
+Trước tiên hãy tăng âm lượng nội dung một chút.
+Phòng ồn hơn điện thoại nên không đo được. Hãy tăng âm lượng hoặc tìm nơi yên tĩnh hơn rồi kiểm tra lại.
+Chỉ đo độ to. Không có âm thanh nào được ghi hay lưu, và ứng dụng này không có quyền truy cập internet. Các mức chỉ là tương đối, không phải máy đo đã hiệu chuẩn.
+Khuếch đại đã về 0 dB. Bây giờ hãy tăng lên %1$s và nghe lại.
+Cả hai phương thức đều không hoạt động. Báo cáo kèm kiểu điện thoại của bạn sẽ giúp chúng tôi sửa lỗi.
+Mở GitHub sẽ sao chép báo cáo này nhưng không gửi gì cả. Nếu muốn báo cáo, hãy dán vào đó. Báo cáo trên GitHub là công khai và cần tài khoản GitHub. Hãy đọc trước:
+Không có gì được gửi đi. Bạn có thể sao chép báo cáo này và tự chia sẻ:
+Một nút nhỏ nằm trên các ứng dụng khác khi khuếch đại đang bật. Chạm để mở thanh trượt, kéo để di chuyển, hoặc giữ rồi trượt lên xuống để đổi mức khuếch đại. Thả vào × để ẩn cho đến khi mở lại DownBooster, hoặc vào biểu tượng nguồn để tắt.
+Hãy cho phép DownBooster hiển thị trên các ứng dụng khác rồi quay lại.
+Khuếch đại nhiều như vậy có thể làm méo tiếng, hỏng loa và hại thính giác. Hãy tăng từ từ.
+Mẫu đó được tạo cho bộ chỉnh âm khác.
+Làm các nốt trầm mạnh hơn, như trống và guitar bass. Nếu tiếng bị rè, hãy giảm xuống.
+Chỉ nâng những nốt trầm sâu nhất. Loa điện thoại không phát được, nên hãy dùng tai nghe tốt hoặc loa lớn.
+Làm âm thanh rộng hơn, như thể nhạc ở quanh bạn. Dùng được với tai nghe và loa, rõ nhất bằng tai nghe.
+Làm lời nói nhỏ to hơn và kìm lại âm thanh lớn đột ngột. Phù hợp để xem phim, nghe podcast và lúc đêm khuya.
+Bộ tạo âm vòm đang tắt: điện thoại này không có hiệu ứng đó.
+Âm trầm đang tắt: điện thoại này không có hiệu ứng đó.
+Tắt: luôn bắt đầu ở 0 dB. Bật: bắt đầu ở mức gần nhất, nhưng không bao giờ quá +12 dB.
+Các thanh trên trang Khuếch đại chạy theo nhạc, đo trước khi khuếch đại.
+Android yêu cầu quyền micrô trước khi ứng dụng được xem âm thanh đang phát. Các thanh đọc chính bản nhạc, không phải micrô. Không có gì được ghi hay lưu, và ứng dụng này không có quyền truy cập internet.
+Thanh phổ âm cần quyền micrô.
+Điện thoại này không cho phép thanh phổ âm.
+Mã nguồn chưa được đăng trên mạng.
+Áp dụng khuếch đại và bộ chỉnh âm, đồng thời đổi âm lượng nội dung.
+Giữ khuếch đại hoạt động khi bạn dùng ứng dụng khác.
+Không bắt buộc. Hiện điều khiển khuếch đại trong thông báo.
+Không bắt buộc. Chỉ dành cho kiểm tra âm thanh, thanh phổ âm và đổi giọng. Chỉ tính năng đổi giọng lưu âm thanh, và chỉ khi bạn nhấn Ghi âm.
+DownBooster không có quyền internet nên không thể gửi gì đi đâu.
+Điện thoại này không cho ứng dụng hiện nút nổi.
+Samsung: nếu khuếch đại nghe không đúng hoặc không có tác dụng, mở Cài đặt > Âm thanh và rung > Chất lượng âm thanh và hiệu ứng. Tắt Dolby Atmos, và nếu có bộ nâng cấp UHQ thì chỉ đặt nâng cấp bit. Ứng dụng Sound Assistant cũng có thể gây ảnh hưởng.
+Xiaomi, Redmi và POCO: nếu khuếch đại hoặc bộ chỉnh âm không có tác dụng, tìm Dolby Atmos hoặc hiệu ứng âm thanh trong Cài đặt và tắt đi. Nếu khuếch đại tự dừng, hãy cho phép Tự khởi chạy và đặt tiết kiệm pin của ứng dụng này thành không hạn chế.
+OnePlus, OPPO và realme: nếu khuếch đại hoặc bộ chỉnh âm không có tác dụng, tìm Dolby Atmos hoặc OReality trong Cài đặt và tắt đi. Nếu khuếch đại tự dừng, hãy cho phép hoạt động nền trong cài đặt pin của ứng dụng này.
+Huawei và Honor: nếu khuếch đại hoặc bộ chỉnh âm không có tác dụng, tìm hiệu ứng âm thanh, chẳng hạn Histen, trong Cài đặt và tắt đi. Nếu khuếch đại tự dừng, hãy đặt ứng dụng này thành quản lý thủ công trong mục Khởi chạy ứng dụng và cho phép chạy nền.
+Sony: nếu khuếch đại hoặc bộ chỉnh âm không có tác dụng, hãy tắt Dolby Atmos, DSEE và các hiệu ứng tương tự trong cài đặt âm thanh.
+Nếu khuếch đại hoặc bộ chỉnh âm không có tác dụng, tìm Dolby Atmos, hiệu ứng âm thanh hoặc cải thiện âm thanh trong Cài đặt và tắt đi.
+Không thay đổi gì? Chọn Nâng cao làm phương thức khuếch đại và đóng các ứng dụng chỉnh âm hoặc khuếch đại khác. Sau đó dùng trang Kiểm tra để xem khuếch đại có tới loa không.
+Tự dừng? Nhiều điện thoại đóng ứng dụng để tiết kiệm pin. Mở cài đặt của ứng dụng này bên dưới và cho phép dùng pin không hạn chế.
+Dùng được với loa nhưng không được với Bluetooth hoặc bộ chuyển USB? Một số điện thoại không áp dụng được hiệu ứng cho âm thanh độ phân giải cao. Hãy chọn codec Bluetooth đơn giản hơn, như SBC, hoặc tắt đầu ra độ phân giải cao.
+Android bảo vệ âm lượng này. Bạn có thể cho phép quyền Không làm phiền trong Cài đặt, mục Bảng và phím âm lượng.
+Android chỉ cho dịch vụ hỗ trợ tiếp cận dùng phím âm lượng. DownBooster chỉ dùng dịch vụ này cho các phím đó: nó không thể đọc màn hình của bạn, và ứng dụng không có quyền truy cập internet.\n\nỞ trang tiếp theo, chọn Phím âm lượng DownBooster và bật lên. Nếu Android báo đây là chế độ cài đặt bị hạn chế, mở Thông tin ứng dụng của DownBooster, chạm menu ở trên cùng, chọn Cho phép chế độ cài đặt bị hạn chế rồi thử lại.
+Tắt: khuếch đại mọi thứ bạn nghe. Bật: mỗi ứng dụng có thể được khuếch đại hoặc không, với âm lượng riêng. Hoạt động khi khuếch đại đang bật.
+Mọi ứng dụng phát âm thanh đều điều khiển riêng được, trừ vài trò chơi và âm thanh hệ thống.
+Trình phát nhạc tự thông báo được điều khiển riêng. Với ứng dụng khác, lựa chọn của bạn áp dụng cho mọi âm thanh khi ứng dụng đó đang mở.
+Hiện chỉ điều khiển được trình phát nhạc tự thông báo với Android. Chạm bên dưới để với tới ứng dụng khác.
+Quyền truy cập dữ liệu sử dụng cho DownBooster biết ứng dụng nào đang mở, để lựa chọn của bạn có hiệu lực khi dùng ứng dụng đó. Không dùng cho việc gì khác.\n\nĐể điều khiển riêng từng ứng dụng, kể cả khi chạy nền, hãy kết nối điện thoại với máy tính một lần bằng gỡ lỗi USB và chạy:\n\n%1$s
+Bảng mở từ nút nổi, và từ phím âm lượng nếu bạn bật tùy chọn đó.
+Cuộc gọi, màn hình khóa và máy ảnh vẫn dùng phím âm lượng của Android.
+Giữ tăng âm lượng để sang bài tiếp theo, giảm âm lượng để về bài trước, hoặc nhấn cả hai để phát hoặc tạm dừng.
+Thêm, bỏ và sắp xếp những gì bảng hiển thị. Bạn cũng có thể giữ một biểu tượng hoặc nút ngay trong bảng rồi kéo.
+Hiện âm lượng riêng của ứng dụng cạnh âm lượng nội dung khi dưới 100% và ứng dụng không có thanh trượt riêng.
+Chỉ cần để kéo âm lượng chuông hoặc thông báo về im lặng.
+Điện thoại này không có trang cài đặt đó.
+Mức thay đổi mỗi lần nhấn + hoặc −. Bước âm lượng cũng áp dụng cho phím âm lượng khi chúng mở bảng.
+Tắt tiếng nội dung trên loa khi điện thoại ở chế độ im lặng hoặc rung. Hoạt động khi khuếch đại hoặc bảng phím âm lượng đang bật.
+Càng nhiều dải càng chỉnh tinh hơn. Phương thức Nâng cao phát tất cả; phương thức khác khớp chúng vào các dải của điện thoại. Trên một số điện thoại, các dải thấp nhất chồng lên nhau một phần.
+Không bắt buộc. Chỉ để kéo âm lượng chuông hoặc thông báo về im lặng.
+Không bắt buộc. Chỉ để biết ứng dụng nào đang mở khi bạn chọn ứng dụng để khuếch đại.
+Không bắt buộc, và chỉ máy tính mới cấp được. Tìm âm thanh của từng ứng dụng để khuếch đại riêng.
+Vẽ trên dòng thời gian: từ trái sang phải là 2 giây, càng cao càng mạnh. Hoặc tạo bằng các nút, mỗi lần một phần mười giây.
+Vẽ trên dòng thời gian: từ trái sang phải là 2 giây. Điện thoại này chỉ rung được một mức, nên yếu, vừa và mạnh đều như nhau.
+Điện thoại này không có mô-tơ rung nên có thể vẽ mẫu nhưng không cảm nhận được.
+Mẫu đã đầy. Mẫu dài tối đa 2 giây.
+Chỉ dành cho DownBooster. Nhạc chuông và ứng dụng khác không thay đổi.
+Ghi giọng của bạn, chọn hiệu ứng, rồi phát, lưu hoặc chia sẻ. Dùng được với bản ghi tạo ở đây, không dùng trong cuộc gọi hay ứng dụng khác: Android không cho ứng dụng thay đổi micrô của chúng.
+Ghi âm không thành công. Có thể ứng dụng khác hoặc cuộc gọi đang dùng micrô.
+Bản ghi nằm trong ứng dụng này, mỗi bản tối đa 3 phút, cho đến khi bạn xóa chúng hoặc gỡ ứng dụng. Micrô chỉ bật khi bạn ghi âm.
+Bản thu nhỏ cho thấy trang sẽ trông thế nào. Công tắc bật/tắt luôn ở trên cùng.
+Bình thường một ứng dụng tạm dừng khi ứng dụng khác bắt đầu. Ứng dụng được chọn ở đây không còn ngắt ứng dụng khác nên cả hai cùng phát.
+Thao tác này chọn cả %1$d ứng dụng. Một số có thể không chịu phát. Bạn có thể hoàn tác.
+Ứng dụng thường không được phép thay đổi mục này. Cần kết nối máy tính một lần qua USB, hoặc dùng ứng dụng miễn phí Shizuku nếu bạn thích. Áp dụng sẽ hiện lệnh.
+Shizuku đang chạy nên Áp dụng hoạt động trực tiếp.
+Một số ứng dụng không chịu phát kiểu này hoặc mất nút điều khiển nội dung. Nếu vậy, hãy bỏ ứng dụng đó và áp dụng lại. Hãy tắt mục này trước khi gỡ DownBooster, vì cài đặt vẫn nằm lại trong Android.
+Không thành công với mọi ứng dụng. Hãy xem danh sách và thử lại.
+Kết nối điện thoại với máy tính bằng gỡ lỗi USB và chạy lệnh này ở đó. Sau đó quay lại và chạm Xong để có thể hoàn tác về sau.
+Không bắt buộc. Chỉ khi bạn dùng ứng dụng Shizuku: cho DownBooster nhờ nó thực hiện những thay đổi bạn chọn.
+%1$s có thể không hoạt động: Android vẫn giữ hiệu ứng từ trước khi ứng dụng này bị dừng. Hãy khởi động lại điện thoại, hoặc khuếch đại từng ứng dụng.
+Thêm, bỏ hoặc di chuyển chúng. Nếu không có nút Đóng, chạm bên ngoài bảng để đóng.
+Nhiều ứng dụng cùng lúc, âm lượng từng ứng dụng, đổi giọng
+Nút nổi, bảng âm thanh, phím âm lượng
+Báo cáo sự cố, mẹo, câu hỏi, giấy phép
+Số dải, mẫu đã lưu, nhập, sao chép
+Khi ứng dụng bạn điều khiển đang mở và phát, các phím đổi âm lượng riêng của nó và giữ nguyên âm lượng nội dung. Ở 100% chúng tăng âm lượng nội dung. Cần bật khuếch đại và "Chọn ứng dụng để khuếch đại", tốt nhất khi có quyền truy cập dữ liệu sử dụng.
+Thẻ đầu tiên mở khi bạn khởi động ứng dụng. Khuếch đại và Cài đặt luôn được giữ lại.
+Núm hoặc thanh, thanh trình phát, phổ âm và thứ tự
+Âm siêu trầm đang tắt: điện thoại này không có hiệu ứng cần thiết.
+Nếu một màu khó đọc trên nền, sắc độ dễ đọc gần nhất sẽ được dùng.
+Bản thu nhỏ cho thấy trang sẽ trông thế nào. Mẫu và công tắc luôn ở trên cùng.
+Màu bất kỳ cho bảng và nút nổi
+Đổi một màu ở đây sẽ đưa nó vào Giao diện của tôi. Màu để Tự động sẽ hợp theo các màu khác.
+Nhập sáu ký tự từ 0 đến 9 và A đến F, ví dụ FF3B3B.
+Không dùng được: có thứ sẽ trở nên vô hình.
+Có thể có chỗ khó đọc với màu này.
+Đã tắt nút nổi. Bạn có thể bật lại trong Cài đặt.
+Đã ẩn nút nổi. Nút sẽ trở lại khi bạn mở DownBooster.
+Một bộ chỉnh âm khác cũng đang bật cho %1$s. Nó cộng thêm vào lựa chọn của bạn ở đây, nên cài đặt của bạn có thể nghe sai hoặc như không có tác dụng. Hãy tắt nó trong cài đặt của %1$s, thường ở mục Bộ chỉnh âm, rồi phát lại.
+Thao tác này xóa mọi cài đặt, mẫu đã lưu, mẫu rung và bản ghi âm giọng nói, rồi khởi động ứng dụng như mới cài đặt. Bạn không thể hoàn tác. Hãy xuất hoặc chia sẻ trước những gì bạn muốn giữ. Các quyền Android vẫn giữ nguyên.
+Vì sao không to hơn?
+Một số điện thoại bỏ qua hiệu ứng của Android. Trong Cài đặt, đổi phương thức khuếch đại sang Nâng cao, rồi dùng trang Kiểm tra để đo sự khác biệt.
+Vì sao trên +12 dB ít khác biệt?
+Hầu hết nhạc đã gần mức tối đa nên không còn khoảng trống. Khuếch đại thêm chủ yếu giúp video và bản ghi nhỏ tiếng.
+Có an toàn không?
+Âm thanh lớn có thể hại thính giác, và khuếch đại mạnh có thể làm hỏng loa nhỏ. Hãy tăng từ từ và giảm nếu bị rè.
+Các nút nhanh làm gì?
+Đến 100% chúng đặt âm lượng nội dung mà không khuếch đại. Trên 100% chúng đặt âm lượng tối đa cộng thêm khuếch đại, đến mức tối đa của bạn.
+Vì sao bộ chỉnh âm ngừng hoạt động?
+Có thể ứng dụng âm thanh khác đã giành quyền, hoặc ứng dụng nhạc dùng bộ chỉnh âm riêng. Hãy đóng ứng dụng kia hoặc chọn Nâng cao.
+Có khuếch đại cuộc gọi không?
+Không. Android không cho ứng dụng thay đổi âm thanh cuộc gọi.
+Vì sao khuếch đại bắt đầu ở 0 dB?
+Để mức to không bao giờ làm bạn giật mình. Bạn có thể bật Nhớ mức khuếch đại trong Cài đặt.

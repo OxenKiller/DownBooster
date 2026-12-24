@@ -29,18 +29,15 @@
     <string name="presets">Voreinstellungen</string>
     <string name="save">Speichern</string>
     <string name="name">Name</string>
-    <string name="save_hint">Speichern unter einem vorhandenen Namen ersetzt den alten Eintrag.</string>
     <string name="copy">Kurve kopieren</string>
     <string name="paste">Kurve einfügen</string>
     <string name="copied">Kurve kopiert</string>
     <string name="paste_failed">Die Zwischenablage enthält keine GraphicEQ-Kurve.</string>
-    <string name="paste_hint">Ziehe über die Balken, um eine Kurve zu zeichnen, oder füge eine GraphicEQ-Kurve ein, etwa die Kopfhörerkorrekturen aus dem AutoEq-Projekt.</string>
     <string name="bass">Bassverstärkung</string>
     <string name="surround">Virtualizer</string>
     <string name="max_boost">Maximale Verstärkung</string>
     <string name="timer">Sleeptimer</string>
     <string name="minutes">%1$d Min.</string>
-    <string name="outputs_hint">Lautsprecher, kabelgebundene Kopfhörer und Bluetooth merken sich jeweils eigene Klangeinstellungen.</string>
     <string name="setting">%1$s: %2$s</string>
     <string name="boost_off">Verstärkung aus</string>
     <string name="boost_level">Verstärkung %1$+.1f dB</string>
@@ -76,63 +73,39 @@
         <item>Großer Raum</item>
         <item>Saal</item>
     </string-array>
-    <string name="headphone_hint">Der Virtualizer ist mit Kopfhörern am deutlichsten. Handylautsprecher sind zu klein für Subbass.</string>
     <string name="eq_missing">Dieses Handy bietet keinen Equalizer, den DownBooster nutzen kann.</string>
-    <string name="effect_failed">%1$s funktioniert nicht: Dieses Handy hat es abgelehnt.</string>
-    <string name="effect_taken">%1$s funktioniert nicht: Eine andere Audio-App hat die Kontrolle übernommen. Schließe sie und schalte DownBooster aus und wieder ein.</string>
     <string name="engine">Verstärkungsmethode</string>
     <string name="automatic">Automatisch</string>
     <string name="loudness_enhancer">Standard (LoudnessEnhancer)</string>
     <string name="dynamics_processing">Erweitert (DynamicsProcessing)</string>
-    <string name="engine_hint">Wenn Verstärkung oder Equalizer nichts bewirken, wähle Erweitert. Android kann die andere Methode stummschalten, solange eine Musik-App ihren eigenen Equalizer nutzt. Beim Wechsel geht die Verstärkung auf 0 dB zurück.</string>
     <string name="engine_now">Aktiv: %1$s.</string>
     <string name="audible_title">Hörst du die Verstärkung?</string>
-    <string name="audible_message">Android ignoriert die Verstärkung manchmal, ohne es dieser App zu sagen. Klingt es nicht lauter, kann DownBooster eine andere Methode nutzen.</string>
     <string name="audible_yes">Ja</string>
     <string name="audible_no">Nein, Methode wechseln</string>
     <string name="check">Test</string>
-    <string name="check_hint">Misst, wie laut dein Lautsprecher wirklich ist, mit und ohne Verstärkung. Der Test pausiert deine Musik und spielt etwa 15 Sekunden lang einen gleichmäßigen Brummton in der aktuellen Medienlautstärke. Lass das Handy in einem ruhigen Raum still liegen und verdecke weder Lautsprecher noch Mikrofon.</string>
     <string name="check_start">Klangtest starten</string>
     <string name="check_stop">Stopp</string>
     <string name="check_now">Live-Pegel</string>
     <string name="check_original">Original</string>
     <string name="check_boosted">Verstärkt</string>
     <string name="check_idle">Schalte die Verstärkung ein und starte dann den Test.</string>
-    <string name="check_comparing">Vergleich läuft. Der Brummton wechselt etwa 15 Sekunden lang zwischen original und verstärkt.</string>
     <string name="check_result">Gemessen: %1$s, eingestellt: %2$s.</string>
     <string name="check_works">Die Verstärkung funktioniert.</string>
-    <string name="check_partly">Lauter, aber weniger als eingestellt. Der Lautsprecher ist vielleicht am Limit oder der Raum ist laut. Versuche es mit geringerer Medienlautstärke.</string>
-    <string name="check_switch">Die Verstärkung erreicht den Lautsprecher nicht. Stelle in den Einstellungen die Verstärkungsmethode auf Erweitert und prüfe erneut.</string>
-    <string name="check_nothing">Kein klarer Unterschied. Der Lautsprecher ist vielleicht am Limit. Verringere die Medienlautstärke und prüfe erneut.</string>
-    <string name="check_silent">Das Mikrofon hört nichts. Prüfe, ob der Mikrofonzugriff in den Schnelleinstellungen des Handys an ist.</string>
-    <string name="check_failed">Mikrofon oder Lautsprecher ist nicht verfügbar. Vielleicht nutzt es gerade eine andere App oder ein Anruf.</string>
     <string name="check_no_permission">Der Klangtest braucht das Mikrofon.</string>
-    <string name="check_needs_boost">Stelle die Verstärkung zuerst auf mindestens +3 dB.</string>
-    <string name="check_needs_speaker">Das geht nur mit dem Lautsprecher des Handys.</string>
-    <string name="check_needs_volume">Erhöhe zuerst die Medienlautstärke ein wenig.</string>
-    <string name="check_noisy">Der Raum ist lauter als das Handy, daher ist keine Messung möglich. Erhöhe die Medienlautstärke oder such dir einen ruhigeren Ort und prüfe erneut.</string>
-    <string name="check_privacy">Es wird nur die Lautstärke gemessen. Kein Ton wird aufgenommen oder gespeichert, und diese App hat keinen Internetzugriff. Die Pegel sind relativ, kein geeichter Schallpegelmesser.</string>
     <string name="thanks">Okay, danke!</string>
     <string name="method_switched">Zu einer anderen Methode gewechselt</string>
-    <string name="method_switched_message">Die Verstärkung steht wieder auf 0 dB. Stelle sie auf %1$s und hör noch einmal hin.</string>
     <string name="set_boost">%1$s einstellen</string>
     <string name="do_it_myself">Ich mache das selbst</string>
     <string name="sorry">Entschuldigung, dieses Handy braucht eine Korrektur</string>
-    <string name="sorry_message">Keine der Methoden hat funktioniert. Ein Bericht mit deinem Handymodell hilft uns bei der Behebung.</string>
     <string name="not_now">Nicht jetzt</string>
     <string name="report">Problem melden</string>
-    <string name="report_public">Beim Öffnen von GitHub wird dieser Bericht kopiert, aber nichts gesendet. Zum Melden füge ihn dort ein. Meldungen auf GitHub sind öffentlich und brauchen ein GitHub-Konto. Lies ihn zuerst:</string>
-    <string name="report_copy_only">Es wird nichts gesendet. Du kannst diesen Bericht kopieren und selbst teilen:</string>
     <string name="copy_report">Kopieren</string>
     <string name="open_github">GitHub öffnen</string>
     <string name="report_copied">Bericht kopiert</string>
     <string name="open_for_more">Öffne die App, um über +12 dB zu gehen.</string>
     <string name="floating">Schwebende Taste</string>
-    <string name="floating_hint">Eine kleine Taste über anderen Apps, solange die Verstärkung an ist. Tippe für Regler darauf, ziehe sie zum Verschieben oder halte sie und wische hoch oder runter, um die Verstärkung zu ändern. Lege sie auf dem × ab, um sie bis zum nächsten Öffnen von DownBooster auszublenden, oder auf dem Ein/Aus-Symbol, um sie auszuschalten.</string>
-    <string name="floating_permission">Erlaube DownBooster, über anderen Apps zu erscheinen, und komm dann zurück.</string>
     <string name="limit_note">Die meiste Musik ist schon nah am Maximum. Mehr als +12 dB hilft daher vor allem bei leisem Ton.</string>
     <string name="loud_title">Über +12 dB gehen?</string>
-    <string name="loud_warning">So viel Verstärkung kann den Klang verzerren und Lautsprecher und Gehör schädigen. Erhöhe langsam.</string>
     <string name="loud_accept">Erlauben</string>
     <string name="loud_decline">Bei +12 dB bleiben</string>
     <string name="mute">Stumm</string>
@@ -147,24 +120,16 @@
     <string name="delete">Löschen</string>
     <string name="no_saved">Du hast noch keine Voreinstellungen gespeichert.</string>
     <string name="name_taken">Eine andere Voreinstellung heißt schon so.</string>
-    <string name="wrong_bands">Diese Voreinstellung wurde für einen anderen Equalizer erstellt.</string>
     <string name="file_failed">Diese Datei konnte nicht verwendet werden.</string>
     <string name="exported">Voreinstellungen exportiert</string>
     <string name="imported">Importierte Voreinstellungen: %1$d</string>
     <string name="sub_bass">Subbass</string>
     <string name="help_for">Info zu %1$s</string>
-    <string name="bass_help">Macht tiefe Töne kräftiger, etwa Schlagzeug und Bassgitarre. Wenn es knistert, stell es niedriger.</string>
-    <string name="sub_bass_help">Hebt nur die allertiefsten Töne an. Handylautsprecher können sie nicht spielen, nimm also gute Kopfhörer oder einen großen Lautsprecher.</string>
-    <string name="surround_help">Macht den Klang breiter, als wäre die Musik um dich herum. Geht mit Kopfhörern und Lautsprechern und ist mit Kopfhörern am deutlichsten.</string>
     <string name="clear_voices">Klare Stimmen</string>
-    <string name="clear_voices_about">Macht leise Sprache lauter und bremst plötzliche laute Geräusche. Gut für Filme, Podcasts und späte Abende.</string>
-    <string name="no_surround">Der Virtualizer ist aus: Dieses Handy hat den Effekt nicht.</string>
-    <string name="no_bass">Der Bass ist aus: Dieses Handy hat den Effekt nicht.</string>
     <string name="paused">Verstärkung pausiert</string>
     <string name="turn_on">Einschalten</string>
     <string name="stop">Stopp</string>
     <string name="memory">Verstärkung merken</string>
-    <string name="memory_hint">Aus: Es beginnt immer bei 0 dB. An: Es beginnt mit deiner letzten Verstärkung, aber nie über +12 dB.</string>
     <string name="bass_intensity">Bassintensität</string>
     <string name="vibration">Vibrationsstärke</string>
     <string name="theme">Design</string>
@@ -175,58 +140,22 @@
     <string name="language">Sprache</string>
     <string name="system_language">Wie das Handy</string>
     <string name="spectrum">Spektrumbalken</string>
-    <string name="spectrum_hint">Balken auf der Seite Verstärkung, die der Musik folgen, gemessen vor der Verstärkung.</string>
-    <string name="spectrum_explanation">Android verlangt die Mikrofonberechtigung, bevor eine App den abgespielten Ton auswerten darf. Die Balken lesen die Musik selbst, nicht das Mikrofon. Nichts wird aufgenommen oder gespeichert, und diese App hat keinen Internetzugriff.</string>
-    <string name="spectrum_no_permission">Die Spektrumbalken brauchen die Mikrofonberechtigung.</string>
-    <string name="spectrum_failed">Dieses Handy erlaubt keine Spektrumbalken.</string>
     <string name="go_on">Weiter</string>
     <string name="faq">Fragen und Antworten</string>
     <string name="permissions">Berechtigungen</string>
     <string name="source">Quellcode</string>
-    <string name="source_unpublished">Der Quellcode ist noch nicht online veröffentlicht.</string>
     <string name="license">Lizenz: AGPL-3.0-or-later</string>
-    <string name="why_audio">Wendet Verstärkung und Equalizer an und ändert die Medienlautstärke.</string>
-    <string name="why_service">Hält die Verstärkung an, während du andere Apps nutzt.</string>
-    <string name="why_notifications">Optional. Zeigt die Verstärkungsregler in einer Benachrichtigung.</string>
     <string name="why_overlay">Optional. Nur für die schwebende Taste.</string>
-    <string name="why_microphone">Optional. Nur für Klangtest, Spektrumbalken und Stimmverzerrer. Nur der Stimmverzerrer speichert Ton, und nur wenn du auf Aufnehmen tippst.</string>
     <string name="why_unknown">Von Android hinzugefügt, von dieser App nicht genutzt.</string>
-    <string name="no_internet">DownBooster hat keine Internetberechtigung und kann daher nichts irgendwohin senden.</string>
     <string-array name="vibration_levels">
         <item>Aus</item>
         <item>Leicht</item>
         <item>Mittel</item>
         <item>Stark</item>
     </string-array>
-    <string-array name="faq">
-        <item>Warum ist es nicht lauter?</item>
-        <item>Manche Handys ignorieren den Effekt, den Android anbietet. Stelle in den Einstellungen die Verstärkungsmethode auf Erweitert und miss den Unterschied auf der Seite Test.</item>
-        <item>Warum ändert sich über +12 dB so wenig?</item>
-        <item>Die meiste Musik ist schon nah am Maximum, es bleibt kein Spielraum. Mehr Verstärkung hilft vor allem bei leisen Videos und Aufnahmen.</item>
-        <item>Ist das sicher?</item>
-        <item>Lauter Ton kann dein Gehör schädigen, und starke Verstärkung kann kleine Lautsprecher beschädigen. Erhöhe langsam und stell es niedriger, wenn es knistert.</item>
-        <item>Was machen die Schnelltasten?</item>
-        <item>Bis 100 % stellen sie die Medienlautstärke ohne Verstärkung ein. Über 100 % kommt zur vollen Medienlautstärke Verstärkung dazu, bis zu deinem Maximum.</item>
-        <item>Warum geht der Equalizer nicht mehr?</item>
-        <item>Vielleicht hat eine andere Audio-App übernommen oder deine Musik-App nutzt ihren eigenen Equalizer. Schließe die andere App oder wähle Erweitert.</item>
-        <item>Verstärkt es Telefonate?</item>
-        <item>Nein. Android lässt Apps den Klang von Anrufen nicht ändern.</item>
-        <item>Warum beginnt die Verstärkung bei 0 dB?</item>
-        <item>Damit dich eine laute Einstellung nie überrascht. Du kannst in den Einstellungen Verstärkung merken einschalten.</item>
-    </string-array>
     <string name="tips">Tipps für dieses Handy</string>
     <string name="app_settings">App-Einstellungen</string>
     <string name="background_start">Hintergrundstart</string>
-    <string name="floating_unavailable">Dieses Handy erlaubt Apps keine schwebenden Tasten.</string>
-    <string name="tip_samsung">Samsung: Wenn die Verstärkung falsch klingt oder nichts bewirkt, öffne Einstellungen &gt; Töne und Vibration &gt; Tonqualität und Effekte. Schalte Dolby Atmos aus und stelle einen UHQ-Upscaler, falls vorhanden, nur auf Bit-Hochskalierung. Auch die App Sound Assistant kann stören.</string>
-    <string name="tip_xiaomi">Xiaomi, Redmi und POCO: Wenn Verstärkung oder Equalizer nichts bewirken, suche in den Einstellungen nach Dolby Atmos oder Soundeffekten und schalte sie aus. Wenn die Verstärkung von selbst stoppt, erlaube Autostart und stelle den Energiesparmodus für diese App auf keine Beschränkungen.</string>
-    <string name="tip_oppo">OnePlus, OPPO und realme: Wenn Verstärkung oder Equalizer nichts bewirken, suche in den Einstellungen nach Dolby Atmos oder OReality und schalte es aus. Wenn die Verstärkung von selbst stoppt, erlaube dieser App in ihren Akkueinstellungen Hintergrundaktivität.</string>
-    <string name="tip_huawei">Huawei und Honor: Wenn Verstärkung oder Equalizer nichts bewirken, suche in den Einstellungen nach Soundeffekten wie Histen und schalte sie aus. Wenn die Verstärkung von selbst stoppt, stelle diese App unter App-Start auf manuelle Verwaltung und erlaube die Ausführung im Hintergrund.</string>
-    <string name="tip_sony">Sony: Wenn Verstärkung oder Equalizer nichts bewirken, schalte Dolby Atmos, DSEE und ähnliche Effekte in den Toneinstellungen aus.</string>
-    <string name="tip_dolby">Wenn Verstärkung oder Equalizer nichts bewirken, suche in den Einstellungen nach Dolby Atmos, Soundeffekten oder Klangverbesserung und schalte sie aus.</string>
-    <string name="tip_other_apps">Gar keine Änderung? Wähle Erweitert als Verstärkungsmethode und schließe andere Equalizer- oder Verstärker-Apps. Prüfe dann auf der Seite Test, ob die Verstärkung den Lautsprecher erreicht.</string>
-    <string name="tip_battery">Stoppt es von selbst? Viele Handys schließen Apps, um Akku zu sparen. Öffne unten die Einstellungen dieser App und erlaube uneingeschränkte Akkunutzung.</string>
-    <string name="tip_bluetooth">Geht es am Lautsprecher, aber nicht mit Bluetooth oder USB-Adapter? Manche Handys können Effekte nicht auf hochauflösenden Ton anwenden. Wähle einen einfacheren Bluetooth-Codec wie SBC oder schalte die hochauflösende Ausgabe aus.</string>
     <string name="panel">Klangleiste</string>
     <string name="floating_button">Schwebende Taste</string>
     <string name="slot_media">Medien</string>
@@ -242,18 +171,11 @@
     <string name="boost_app">Verstärkung %1$s</string>
     <string name="volume_of">Lautstärke von %1$s</string>
     <string name="remove_app">%1$s entfernen</string>
-    <string name="needs_dnd">Android schützt diese Lautstärke. Du kannst den Zugriff auf Bitte nicht stören unter Einstellungen, Klangleiste und Lautstärketasten erlauben.</string>
     <string name="keys_label">DownBooster-Lautstärketasten</string>
     <string name="keys_description">Lässt die Lautstärketasten die Regler von DownBooster öffnen und deine Musik steuern. Verarbeitet nur die Lautstärketasten. Kann deinen Bildschirm nicht lesen und sendet nirgendwohin etwas.</string>
-    <string name="keys_explanation">Android lässt nur einen Bedienungshilfen-Dienst die Lautstärketasten nutzen. DownBooster nutzt ihn für diese Tasten und sonst nichts: Er kann deinen Bildschirm nicht lesen, und die App hat keinen Internetzugriff.\n\nWähle auf der nächsten Seite DownBooster-Lautstärketasten und schalte sie ein. Wenn Android sagt, dass die Einstellung eingeschränkt ist, öffne die App-Info von DownBooster, tippe oben auf das Menü, wähle Eingeschränkte Einstellungen zulassen und versuche es noch einmal.</string>
     <string name="apps_title">Lautstärke und Verstärkung pro App</string>
     <string name="per_app">Apps zum Verstärken wählen</string>
-    <string name="per_app_hint">Aus: Alles, was du hörst, wird verstärkt. An: Jede App kann verstärkt werden oder nicht, mit eigener Lautstärke. Das gilt, solange die Verstärkung an ist.</string>
-    <string name="reach_all">Jede App, die Ton abspielt, lässt sich einzeln steuern, außer einigen Spielen und Systemtönen.</string>
-    <string name="reach_front">Musikplayer, die sich anmelden, werden einzeln gesteuert. Bei anderen Apps gilt deine Wahl für den gesamten Ton, solange die App offen ist.</string>
-    <string name="reach_players">Zurzeit lassen sich nur Musikplayer steuern, die sich bei Android anmelden. Tippe unten, um weitere Apps zu erreichen.</string>
     <string name="access">Mehr Apps erreichen</string>
-    <string name="access_hint">Mit dem Nutzungsdatenzugriff sieht DownBooster, welche App offen ist, damit deine Wahl für sie gilt, während du sie nutzt. Er dient zu nichts anderem.\n\nUm jede App einzeln zu steuern, auch im Hintergrund, verbinde das Handy einmal per USB-Debugging mit einem Computer und führe Folgendes aus:\n\n%1$s</string>
     <string name="usage_access">Nutzungsdatenzugriff</string>
     <string name="copy_command">Befehl kopieren</string>
     <string name="command_copied">Befehl kopiert</string>
@@ -262,19 +184,13 @@
     <string name="add_app">App hinzufügen</string>
     <string name="app_playing">Läuft gerade</string>
     <string name="panel_title">Klangleiste und Lautstärketasten</string>
-    <string name="panel_hint">Die Klangleiste öffnet sich über die schwebende Taste und, wenn du es einschaltest, über die Lautstärketasten.</string>
     <string name="preview">Klangleiste zeigen</string>
     <string name="volume_keys">Lautstärketasten</string>
     <string name="key_panel">Klangleiste mit den Lautstärketasten öffnen</string>
-    <string name="key_panel_hint">Bei Anrufen, Sperrbildschirm und Kamera bleiben die Lautstärketasten von Android.</string>
     <string name="key_shortcuts">Kurzbefehle der Lautstärketasten</string>
-    <string name="key_shortcuts_hint">Halte Lauter für den nächsten Titel, Leiser für den vorherigen oder drücke beide für Wiedergabe oder Pause.</string>
     <string name="sliders">Regler</string>
-    <string name="sliders_hint">Füge hinzu, entferne und ordne, was die Klangleiste zeigt. Du kannst auch ein Symbol oder eine Taste direkt in der Leiste halten und ziehen.</string>
     <string name="dual">Doppelregler</string>
-    <string name="dual_hint" formatted="false">Zeigt die eigene Lautstärke einer App neben der Medienlautstärke, wenn sie unter 100 % liegt und die App keinen eigenen Regler hat.</string>
     <string name="dnd_access">Zugriff auf Bitte nicht stören erlauben</string>
-    <string name="dnd_hint">Nur nötig, um Klingelton oder Benachrichtigungen bis auf lautlos zu schieben.</string>
     <string name="looks">Stil der Klangleiste</string>
     <string name="look_color">Farbe</string>
     <string name="look_light">Licht</string>
@@ -284,19 +200,12 @@
     <string name="move_up">%1$s nach oben</string>
     <string name="move_down">%1$s nach unten</string>
     <string name="add_slot">%1$s hinzufügen</string>
-    <string name="no_setting">Dieses Handy hat diese Einstellungsseite nicht.</string>
     <string name="boost_step">Schritt der Verstärkungstasten</string>
     <string name="volume_step">Schritt der Lautstärketasten</string>
-    <string name="step_hint">So viel ändert ein Druck auf + oder −. Der Lautstärkeschritt gilt auch für die Lautstärketasten, wenn sie die Klangleiste öffnen.</string>
     <string name="manner">Medien im Lautlosmodus stummschalten</string>
-    <string name="manner_hint">Schaltet Medien am Lautsprecher stumm, solange das Handy auf lautlos oder Vibration steht. Funktioniert, während die Verstärkung oder die Klangleiste per Lautstärketasten an ist.</string>
     <string name="type_gain">Pegel in dB</string>
     <string name="eq_bands">Anzahl der Bänder</string>
     <string name="eq_bands_phone">Die des Handys (%1$d)</string>
-    <string name="eq_bands_hint">Mehr Bänder erlauben feinere Einstellungen. Die Methode Erweitert spielt alle; andere Methoden passen sie an die Bänder des Handys an. Die tiefsten Bänder überlappen sich auf manchen Handys teilweise.</string>
-    <string name="why_dnd">Optional. Nur um Klingelton oder Benachrichtigungen bis auf lautlos zu schieben.</string>
-    <string name="why_usage">Optional. Nur um zu sehen, welche App offen ist, wenn du Apps zum Verstärken wählst.</string>
-    <string name="why_dump">Optional und nur per Computer erteilbar. Findet den Ton jeder App, um Apps einzeln zu verstärken.</string>
     <string-array name="panel_colors">
         <item>Designfarbe</item>
         <item>Rot</item>
@@ -329,9 +238,6 @@
         <item>Rechts</item>
     </string-array>
     <string name="vibe_title">Vibrationsmuster</string>
-    <string name="vibe_hint">Zeichne auf der Zeitleiste: von links nach rechts sind es 2 Sekunden, höher ist stärker. Oder baue es mit den Tasten, jeweils eine Zehntelsekunde.</string>
-    <string name="vibe_no_strength">Zeichne auf der Zeitleiste: von links nach rechts sind es 2 Sekunden. Dieses Handy vibriert nur in einer Stärke, daher fühlen sich schwach, mittel und stark gleich an.</string>
-    <string name="vibe_missing">Dieses Handy hat keinen Vibrationsmotor. Muster lassen sich zeichnen, aber nicht spüren.</string>
     <string name="vibe_timeline">Vibrations-Zeitleiste</string>
     <string name="vibe_none">Pause</string>
     <string name="vibe_low">Schwach</string>
@@ -340,15 +246,12 @@
     <string name="vibe_try">Ausprobieren</string>
     <string name="vibe_clear">Leeren</string>
     <string name="vibe_edit">Bearbeiten</string>
-    <string name="vibe_full">Das Muster ist voll. Es kann 2 Sekunden dauern.</string>
     <string name="vibe_empty">Zeichne zuerst etwas.</string>
     <string name="vibe_nothing">Du hast noch keine Muster gespeichert.</string>
     <string name="when_on">Wenn die Verstärkung angeht</string>
     <string name="when_off">Wenn die Verstärkung ausgeht</string>
     <string name="when_limit">Wenn die Verstärkung ihr Limit erreicht</string>
-    <string name="vibe_scope">Diese gelten nur für DownBooster. Klingelton und andere Apps bleiben unverändert.</string>
     <string name="voice_title">Stimmverzerrer</string>
-    <string name="voice_hint">Nimm deine Stimme auf, wähle einen Effekt und spiele, speichere oder teile sie. Das geht mit Aufnahmen von hier, nicht bei Anrufen oder in anderen Apps: Android lässt keine App deren Mikrofon ändern.</string>
     <string name="voice_record">Aufnehmen</string>
     <string name="voice_stop">Aufnahme beenden</string>
     <string name="voice_effect">Effekt</string>
@@ -362,14 +265,11 @@
     <string name="voice_play">Abspielen</string>
     <string name="voice_share">Teilen</string>
     <string name="voice_saved">Aufnahme gespeichert</string>
-    <string name="voice_failed">Aufnahme fehlgeschlagen. Vielleicht nutzt eine andere App oder ein Anruf das Mikrofon.</string>
     <string name="voice_no_microphone">Der Stimmverzerrer braucht das Mikrofon.</string>
     <string name="voice_delete_all">Alle Aufnahmen löschen</string>
     <string name="voice_delete_sure">Das lässt sich nicht rückgängig machen.</string>
-    <string name="voice_privacy">Aufnahmen bleiben in dieser App, je bis zu 3 Minuten, bis du sie löschst oder die App entfernst. Das Mikrofon ist nur während der Aufnahme an.</string>
     <string name="why_vibrate">Spielt die Vibrationsmuster, die du erstellst.</string>
     <string name="customize">Diese Seite anpassen</string>
-    <string name="customize_hint">Die kleine Kopie zeigt, wie es aussehen wird. Der Ein/Aus-Schalter bleibt immer oben.</string>
     <string name="customize_reset">Ursprüngliche Anordnung</string>
     <string name="section_knob">Verstärkungsregler</string>
     <string name="section_quick">Schnelltasten für Lautstärke</string>
@@ -378,40 +278,26 @@
     <string name="section_presets">Equalizer-Voreinstellungen</string>
     <string name="panel_buttons">Tasten der Klangleiste</string>
     <string name="together_title">Mehrere Apps gleichzeitig abspielen</string>
-    <string name="together_hint">Normalerweise pausiert eine App, wenn eine andere startet. Hier gewählte Apps unterbrechen die anderen nicht mehr, sodass beide weiterspielen.</string>
     <string name="together_all">Alle Apps wählen</string>
-    <string name="together_all_sure">Das wählt alle %1$d Apps. Manche spielen dann vielleicht nicht. Du kannst es rückgängig machen.</string>
     <string name="together_apply">Anwenden</string>
     <string name="together_off">Ausschalten und alles wiederherstellen</string>
-    <string name="together_needs">Eine normale App darf das nicht ändern. Dazu braucht es einmal einen Computer per USB oder, wenn du magst, die kostenlose App Shizuku. Anwenden zeigt den Befehl.</string>
-    <string name="together_shizuku">Shizuku läuft, Anwenden funktioniert also direkt.</string>
-    <string name="together_warning">Manche Apps spielen so nicht oder verlieren ihre Medientasten. Entferne dann die App und wende es erneut an. Schalte das hier aus, bevor du DownBooster entfernst, denn die Einstellung bleibt in Android.</string>
     <string name="together_active">spielt mit</string>
     <string name="together_waiting">noch nicht angewendet</string>
     <string name="together_undo_waiting">wird wiederhergestellt</string>
     <string name="together_done">Fertig</string>
-    <string name="together_failed">Das hat nicht bei jeder App geklappt. Prüfe die Liste und versuche es noch einmal.</string>
-    <string name="together_computer">Verbinde das Handy per USB-Debugging mit einem Computer und führe dies dort aus. Komm dann zurück und tippe auf Fertig, damit es sich später rückgängig machen lässt.</string>
     <string name="together_did_it">Fertig</string>
     <string name="use_shizuku">Shizuku verwenden</string>
-    <string name="why_shizuku">Optional. Nur wenn du die App Shizuku nutzt: DownBooster kann sie dann um die von dir gewählten Änderungen bitten.</string>
-    <string name="effect_blocked">%1$s funktioniert vielleicht nicht: Android hält noch Effekte von vor dem Beenden dieser App fest. Starte das Handy neu oder verstärke einzelne Apps.</string>
-    <string name="panel_buttons_hint">Hinzufügen, entfernen oder verschieben. Ohne Schließen tippst du zum Schließen einfach neben die Leiste.</string>
     <string name="loud_ask">Vor mehr als +12 dB fragen</string>
     <string name="group_boost">Verstärkung</string>
     <string name="group_boost_about">Maximum, Bass, Methode</string>
     <string name="group_volume">Lautstärke</string>
     <string name="group_volume_about">Lautlosmodus, Größe der Schritte</string>
     <string name="group_tools">Apps und Werkzeuge</string>
-    <string name="group_tools_about">Mehrere Apps gleichzeitig, Lautstärke pro App, Stimmverzerrer</string>
     <string name="group_panel">Schwebende Bedienung</string>
-    <string name="group_panel_about">Schwebende Taste, Klangleiste, Lautstärketasten</string>
     <string name="group_look">Aussehen</string>
     <string name="group_look_about">Sprache, Design, Seitenaufbau, Vibration</string>
     <string name="group_help">Hilfe und Info</string>
-    <string name="group_help_about">Problem melden, Tipps, Fragen, Lizenz</string>
     <string name="group_eq_more">Mehr Equalizer-Optionen</string>
-    <string name="group_eq_more_about">Anzahl der Bänder, Voreinstellungen, Import, Kopieren</string>
     <string name="group_sliders_about">Auswählen und ordnen</string>
     <string name="group_looks_about">Farbe, Licht, Struktur, Größe, Seite</string>
     <string name="group_keys_about">Klangleiste öffnen, Titel überspringen</string>
@@ -421,16 +307,12 @@
     <string name="access_ways">Wege zu mehr Apps</string>
     <string name="customize_boost">Tabs und die Seite Verstärkung anordnen</string>
     <string name="key_app">Lautstärketasten steuern die offene App</string>
-    <string name="key_app_hint" formatted="false">Solange eine von dir gesteuerte App offen ist und spielt, ändern die Tasten deren eigene Lautstärke und lassen die Medienlautstärke in Ruhe. Bei 100 % erhöhen sie die Medienlautstärke. Dafür müssen die Verstärkung und „Apps zum Verstärken wählen“ an sein; am besten geht es mit Nutzungsdatenzugriff.</string>
     <string name="tabs">Tabs</string>
     <string name="tabs_about">Reihenfolge von Verstärkung, Equalizer und Test</string>
-    <string name="tabs_hint">Der erste öffnet sich beim Start der App. Verstärkung und Einstellungen bleiben immer.</string>
     <string name="parts">Seite Verstärkung</string>
-    <string name="parts_about">Drehregler oder Balken, Playerleiste, Spektrum und Reihenfolge</string>
     <string name="group_timer">Sleeptimer und Verstärkung merken</string>
     <string name="group_timer_about">Timer: %1$s · Merken: %2$s</string>
     <string name="yes_on">An</string>
-    <string name="no_sub_bass">Subbass ist aus: Diesem Handy fehlt der nötige Effekt.</string>
     <string name="volume">Lautstärke</string>
     <string name="theme_amoled">AMOLED-Schwarz</string>
     <string name="theme_phone">Hintergrundbildfarben</string>
@@ -455,7 +337,6 @@
     <string name="back_phone_light">Hintergrundbildfarben, hell</string>
     <string name="accent">Hauptfarbe</string>
     <string name="accent_shade">Farbton</string>
-    <string name="accent_hint">Wenn eine Farbe auf dem Hintergrund schwer lesbar wäre, wird der nächste lesbare Ton verwendet.</string>
     <string-array name="eq_dial_styles">
         <item>Drehregler</item>
         <item>Balken</item>
@@ -466,7 +347,6 @@
     <string name="eq_part_fine">Ein Band fein einstellen</string>
     <string name="eq_size">Höhe der Bandregler</string>
     <string name="customize_eq">Seite Equalizer anordnen</string>
-    <string name="customize_eq_hint">Die kleine Kopie zeigt, wie es aussehen wird. Voreinstellungen und Schalter bleiben immer oben.</string>
     <string name="customize_eq_parts">Teile der Seite</string>
     <string name="customize_eq_parts_about">Verschieben, ausblenden oder zurückholen</string>
     <string name="part_card">Karten</string>
@@ -486,8 +366,6 @@
     <string name="part_widget_text">Widget-Text</string>
     <string name="part_widget_level">Verstärkung im Widget</string>
     <string name="exact_colors">Farben von Klangleiste und Taste (Hex)</string>
-    <string name="exact_panel_about">Beliebige Farbe für Klangleiste und schwebende Taste</string>
-    <string name="exact_page">Wenn du eine davon änderst, gehört sie zu Mein Design. Farben auf Automatisch passen sich den anderen an.</string>
     <string name="exact_pieces">Farben von Drehreglern und Balken (Hex)</string>
     <string name="exact_windows">Schwebende und Widget-Farben (Hex)</string>
     <string name="exact_reset">Alle Farben wieder automatisch</string>
@@ -496,11 +374,7 @@
     <string name="color_hue">Farbton</string>
     <string name="color_strength">Sättigung</string>
     <string name="color_light">Helligkeit</string>
-    <string name="color_format">Gib sechs Zeichen von 0 bis 9 und A bis F ein, etwa FF3B3B.</string>
-    <string name="color_unseen">Das geht nicht: Etwas würde unsichtbar.</string>
-    <string name="color_hard">Mit dieser Farbe könnte etwas schwer lesbar sein.</string>
     <string name="color_fine">Gut lesbar.</string>
-    <string name="floating_removed">Schwebende Taste ausgeschaltet. Du kannst sie in den Einstellungen wieder einschalten.</string>
     <string-array name="boost_shapes">
         <item>Runder Drehregler</item>
         <item>Großer Balken</item>
@@ -514,13 +388,10 @@
     <string name="exact_windows_about">Klangleiste, schwebende Taste und Widget</string>
     <string name="floating_hide">Vorerst ausblenden</string>
     <string name="floating_off">Ausschalten</string>
-    <string name="floating_hidden">Schwebende Taste ausgeblendet. Sie kommt zurück, wenn du DownBooster öffnest.</string>
-    <string name="other_eq">Für %1$s ist noch ein anderer Equalizer an. Er kommt zu deiner Auswahl hier hinzu, daher können deine Einstellungen falsch klingen oder scheinbar nichts bewirken. Schalte ihn in den Einstellungen von %1$s aus, meist unter Equalizer, und starte die Wiedergabe neu.</string>
     <string name="open_app">%1$s öffnen</string>
     <string name="keep_both">Beide behalten</string>
     <string name="manage_vibes">Meine Muster</string>
     <string name="phone_language">Sprache des Handys verwenden</string>
     <string name="reset_app">App zurücksetzen</string>
-    <string name="reset_message">Alle Einstellungen, gespeicherten Voreinstellungen, Vibrationsmuster und Sprachaufnahmen werden gelöscht. Danach startet die App wie neu installiert. Das lässt sich nicht rückgängig machen. Exportiere oder teile vorher, was du behalten möchtest. Android-Berechtigungen bleiben unverändert.</string>
     <string name="reset_now">Löschen und neu starten</string>
 </resources>

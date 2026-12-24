@@ -29,18 +29,15 @@
     <string name="presets">Predefinições</string>
     <string name="save">Salvar</string>
     <string name="name">Nome</string>
-    <string name="save_hint">Salvar com um nome existente substitui o anterior.</string>
     <string name="copy">Copiar curva</string>
     <string name="paste">Colar curva</string>
     <string name="copied">Curva copiada</string>
     <string name="paste_failed">Não há uma curva GraphicEQ na área de transferência.</string>
-    <string name="paste_hint">Arraste pelas barras para desenhar uma curva ou cole uma curva GraphicEQ, como as correções para fones do projeto AutoEq.</string>
     <string name="bass">Reforço de graves</string>
     <string name="surround">Virtualizador</string>
     <string name="max_boost">Reforço máximo</string>
     <string name="timer">Timer de desligamento</string>
     <string name="minutes">%1$d min</string>
-    <string name="outputs_hint">O alto-falante, os fones com fio e o Bluetooth lembram cada um os próprios ajustes de som.</string>
     <string name="setting">%1$s: %2$s</string>
     <string name="boost_off">Reforço desligado</string>
     <string name="boost_level">Reforço %1$+.1f dB</string>
@@ -76,63 +73,39 @@
         <item>Sala grande</item>
         <item>Auditório</item>
     </string-array>
-    <string name="headphone_hint">O virtualizador é mais perceptível em fones. Os alto-falantes de celular são pequenos demais para tocar subgraves.</string>
     <string name="eq_missing">Este celular não oferece um equalizador que o DownBooster possa usar.</string>
-    <string name="effect_failed">%1$s não está funcionando: este celular recusou.</string>
-    <string name="effect_taken">%1$s não está funcionando: outro app de áudio assumiu o controle. Feche esse app e depois desligue e ligue o DownBooster.</string>
     <string name="engine">Método de reforço</string>
     <string name="automatic">Automático</string>
     <string name="loudness_enhancer">Padrão (LoudnessEnhancer)</string>
     <string name="dynamics_processing">Avançado (DynamicsProcessing)</string>
-    <string name="engine_hint">Se o reforço ou o equalizador não fizer diferença, escolha Avançado. O Android pode silenciar o outro método enquanto um app de música usa o próprio equalizador. Mudar isto volta o reforço para 0 dB.</string>
     <string name="engine_now">Em uso: %1$s.</string>
     <string name="audible_title">Você consegue ouvir o reforço?</string>
-    <string name="audible_message">Às vezes o Android ignora o reforço sem avisar este app. Se o som não ficar mais alto, o DownBooster pode usar outro método.</string>
     <string name="audible_yes">Sim</string>
     <string name="audible_no">Não, trocar de método</string>
     <string name="check">Teste</string>
-    <string name="check_hint">Mede o volume real do alto-falante, com e sem o reforço. Pausa sua música e toca um zumbido constante por cerca de 15 segundos no volume de mídia atual. Deixe o celular parado em um lugar silencioso e não cubra o alto-falante nem o microfone.</string>
     <string name="check_start">Iniciar o teste de som</string>
     <string name="check_stop">Parar</string>
     <string name="check_now">Nível ao vivo</string>
     <string name="check_original">Original</string>
     <string name="check_boosted">Com reforço</string>
     <string name="check_idle">Ligue o reforço e depois inicie o teste.</string>
-    <string name="check_comparing">Comparando. O zumbido vai alternar entre original e com reforço por cerca de 15 segundos.</string>
     <string name="check_result">Medido: %1$s, reforço ajustado: %2$s.</string>
     <string name="check_works">O reforço está funcionando.</string>
-    <string name="check_partly">Mais alto, mas menos do que o ajustado. O alto-falante pode estar no limite ou o ambiente é barulhento. Tente um volume de mídia menor.</string>
-    <string name="check_switch">O reforço não chega ao alto-falante. Em Configurações, mude o método de reforço para Avançado e verifique de novo.</string>
-    <string name="check_nothing">Sem diferença clara. O alto-falante pode estar no limite. Diminua o volume de mídia e verifique de novo.</string>
-    <string name="check_silent">O microfone não ouve nada. Verifique se o acesso ao microfone está ligado nas configurações rápidas do celular.</string>
-    <string name="check_failed">O microfone ou o alto-falante não está disponível. Outro app ou uma ligação pode estar usando.</string>
     <string name="check_no_permission">O teste de som precisa do microfone.</string>
-    <string name="check_needs_boost">Primeiro aumente o reforço para pelo menos +3 dB.</string>
-    <string name="check_needs_speaker">Isto só funciona com o alto-falante do celular.</string>
-    <string name="check_needs_volume">Primeiro aumente um pouco o volume de mídia.</string>
-    <string name="check_noisy">O ambiente está mais alto que o celular, então não dá para medir. Aumente o volume de mídia ou vá para um lugar mais silencioso e verifique de novo.</string>
-    <string name="check_privacy">Só o volume é medido. Nenhum som é gravado ou salvo, e este app não tem acesso à internet. Os níveis são relativos, não de um medidor calibrado.</string>
     <string name="thanks">Certo, obrigado!</string>
     <string name="method_switched">Mudou para outro método</string>
-    <string name="method_switched_message">O reforço voltou para 0 dB. Agora aumente para %1$s e ouça de novo.</string>
     <string name="set_boost">Ajustar %1$s</string>
     <string name="do_it_myself">Eu mesmo ajusto</string>
     <string name="sorry">Desculpe, este celular precisa de uma correção</string>
-    <string name="sorry_message">Nenhum dos métodos funcionou. Um relatório com o modelo do seu celular nos ajuda a corrigir.</string>
     <string name="not_now">Agora não</string>
     <string name="report">Relatar um problema</string>
-    <string name="report_public">Abrir o GitHub copia este relatório, mas não envia nada. Se quiser relatar, cole lá. Os relatos no GitHub são públicos e exigem uma conta. Leia antes:</string>
-    <string name="report_copy_only">Nada é enviado. Você pode copiar este relatório e compartilhar por conta própria:</string>
     <string name="copy_report">Copiar</string>
     <string name="open_github">Abrir o GitHub</string>
     <string name="report_copied">Relatório copiado</string>
     <string name="open_for_more">Abra o app para passar de +12 dB.</string>
     <string name="floating">Botão flutuante</string>
-    <string name="floating_hint">Um pequeno botão sobre os outros apps enquanto o reforço está ligado. Toque para ver os controles, arraste para mover ou segure e deslize para cima ou para baixo para mudar o reforço. Solte sobre o × para ocultá-lo até abrir o DownBooster de novo, ou sobre o símbolo de energia para desligá-lo.</string>
-    <string name="floating_permission">Permita que o DownBooster apareça sobre outros apps e depois volte aqui.</string>
     <string name="limit_note">A maioria das músicas já está perto do máximo, então passar de +12 dB ajuda principalmente áudios baixos.</string>
     <string name="loud_title">Passar de +12 dB?</string>
-    <string name="loud_warning">Um reforço tão grande pode distorcer o som e danificar os alto-falantes e a sua audição. Aumente devagar.</string>
     <string name="loud_accept">Permitir</string>
     <string name="loud_decline">Ficar em +12 dB</string>
     <string name="mute">Silenciar</string>
@@ -147,24 +120,16 @@
     <string name="delete">Excluir</string>
     <string name="no_saved">Você ainda não tem predefinições salvas.</string>
     <string name="name_taken">Outra predefinição já tem esse nome.</string>
-    <string name="wrong_bands">Essa predefinição foi feita para outro equalizador.</string>
     <string name="file_failed">Não foi possível usar esse arquivo.</string>
     <string name="exported">Predefinições exportadas</string>
     <string name="imported">Predefinições importadas: %1$d</string>
     <string name="sub_bass">Subgraves</string>
     <string name="help_for">Sobre %1$s</string>
-    <string name="bass_help">Deixa as notas graves mais fortes, como bateria e baixo. Se o som estalar, diminua.</string>
-    <string name="sub_bass_help">Aumenta só as notas mais graves de todas. Alto-falantes de celular não conseguem tocá-las, então use bons fones ou uma caixa grande.</string>
-    <string name="surround_help">Deixa o som mais amplo, como se a música estivesse à sua volta. Funciona em fones e alto-falantes e é mais perceptível em fones.</string>
     <string name="clear_voices">Vozes claras</string>
-    <string name="clear_voices_about">Deixa a fala baixa mais alta e segura sons altos repentinos. Bom para filmes, podcasts e tarde da noite.</string>
-    <string name="no_surround">O virtualizador está desligado: este celular não tem esse efeito.</string>
-    <string name="no_bass">Os graves estão desligados: este celular não tem esse efeito.</string>
     <string name="paused">Reforço pausado</string>
     <string name="turn_on">Ligar</string>
     <string name="stop">Parar</string>
     <string name="memory">Lembrar meu reforço</string>
-    <string name="memory_hint">Desligado: sempre começa em 0 dB. Ligado: começa no seu último reforço, mas nunca acima de +12 dB.</string>
     <string name="bass_intensity">Intensidade dos graves</string>
     <string name="vibration">Força da vibração</string>
     <string name="theme">Tema</string>
@@ -175,58 +140,22 @@
     <string name="language">Idioma</string>
     <string name="system_language">Igual ao do celular</string>
     <string name="spectrum">Barras de espectro</string>
-    <string name="spectrum_hint">Barras na página Reforço que acompanham a música, medidas antes do reforço.</string>
-    <string name="spectrum_explanation">O Android pede a permissão do microfone antes que qualquer app possa analisar o som que está tocando. As barras leem a própria música, não o microfone. Nada é gravado ou salvo, e este app não tem acesso à internet.</string>
-    <string name="spectrum_no_permission">As barras de espectro precisam da permissão do microfone.</string>
-    <string name="spectrum_failed">Este celular não permite barras de espectro.</string>
     <string name="go_on">Continuar</string>
     <string name="faq">Perguntas e respostas</string>
     <string name="permissions">Permissões</string>
     <string name="source">Código-fonte</string>
-    <string name="source_unpublished">O código-fonte ainda não foi publicado na internet.</string>
     <string name="license">Licença: AGPL-3.0-or-later</string>
-    <string name="why_audio">Aplica o reforço e o equalizador e muda o volume de mídia.</string>
-    <string name="why_service">Mantém o reforço ligado enquanto você usa outros apps.</string>
-    <string name="why_notifications">Opcional. Mostra os controles de reforço em uma notificação.</string>
     <string name="why_overlay">Opcional. Só para o botão flutuante.</string>
-    <string name="why_microphone">Opcional. Só para o teste de som, as barras de espectro e o modificador de voz. Só o modificador de voz salva som, e apenas quando você toca em Gravar.</string>
     <string name="why_unknown">Adicionada pelo Android, não usada por este app.</string>
-    <string name="no_internet">O DownBooster não tem a permissão de internet, então não pode enviar nada a lugar nenhum.</string>
     <string-array name="vibration_levels">
         <item>Desligada</item>
         <item>Leve</item>
         <item>Média</item>
         <item>Forte</item>
     </string-array>
-    <string-array name="faq">
-        <item>Por que não fica mais alto?</item>
-        <item>Alguns celulares ignoram o efeito que o Android oferece. Em Configurações, mude o método de reforço para Avançado e use a página Teste para medir a diferença.</item>
-        <item>Por que há pouca diferença acima de +12 dB?</item>
-        <item>A maioria das músicas já está perto do máximo, então não sobra espaço. Mais reforço ajuda principalmente vídeos e gravações baixos.</item>
-        <item>É seguro?</item>
-        <item>Som alto pode danificar a sua audição, e um reforço forte pode danificar alto-falantes pequenos. Aumente devagar e diminua se estalar.</item>
-        <item>O que fazem os botões rápidos?</item>
-        <item>Até 100% eles ajustam o volume de mídia sem reforço. Acima de 100%, usam o volume de mídia no máximo mais o reforço, até o seu limite.</item>
-        <item>Por que o equalizador parou?</item>
-        <item>Outro app de áudio pode ter assumido o controle ou seu app de música usa o próprio equalizador. Feche o outro app ou escolha Avançado.</item>
-        <item>Ele reforça as ligações?</item>
-        <item>Não. O Android não deixa os apps mudarem o som das ligações.</item>
-        <item>Por que o reforço começa em 0 dB?</item>
-        <item>Para que um ajuste alto nunca surpreenda você. Você pode ligar Lembrar meu reforço em Configurações.</item>
-    </string-array>
     <string name="tips">Dicas para este celular</string>
     <string name="app_settings">Configurações do app</string>
     <string name="background_start">Início em segundo plano</string>
-    <string name="floating_unavailable">Este celular não deixa os apps mostrarem botões flutuantes.</string>
-    <string name="tip_samsung">Samsung: se o reforço soar errado ou não fizer nada, abra Configurações &gt; Sons e vibração &gt; Qualidade de som e efeitos. Desligue o Dolby Atmos e, se houver um amplificador UHQ, deixe apenas a ampliação de bits. O app Sound Assistant também pode interferir.</string>
-    <string name="tip_xiaomi">Xiaomi, Redmi e POCO: se o reforço ou o equalizador não fizer nada, procure Dolby Atmos ou efeitos sonoros em Configurações e desligue. Se o reforço parar sozinho, permita o Início automático e deixe a economia de bateria deste app sem restrições.</string>
-    <string name="tip_oppo">OnePlus, OPPO e realme: se o reforço ou o equalizador não fizer nada, procure Dolby Atmos ou OReality em Configurações e desligue. Se o reforço parar sozinho, permita a atividade em segundo plano nas configurações de bateria deste app.</string>
-    <string name="tip_huawei">Huawei e Honor: se o reforço ou o equalizador não fizer nada, procure efeitos sonoros, como o Histen, em Configurações e desligue. Se o reforço parar sozinho, defina o gerenciamento manual deste app em Inicialização de apps e permita que rode em segundo plano.</string>
-    <string name="tip_sony">Sony: se o reforço ou o equalizador não fizer nada, desligue o Dolby Atmos, o DSEE e efeitos parecidos nas configurações de som.</string>
-    <string name="tip_dolby">Se o reforço ou o equalizador não fizer nada, procure Dolby Atmos, efeitos sonoros ou melhoria de áudio em Configurações e desligue.</string>
-    <string name="tip_other_apps">Nenhuma mudança? Escolha Avançado como método de reforço e feche outros apps de equalizador ou de volume. Depois use a página Teste para ver se o reforço chega ao alto-falante.</string>
-    <string name="tip_battery">Para sozinho? Muitos celulares fecham apps para poupar bateria. Abra abaixo as configurações deste app e permita o uso de bateria sem restrições.</string>
-    <string name="tip_bluetooth">Funciona no alto-falante, mas não no Bluetooth ou em um adaptador USB? Alguns celulares não conseguem aplicar efeitos a som de alta resolução. Escolha um codec Bluetooth mais simples, como SBC, ou desligue a saída de alta resolução.</string>
     <string name="panel">Painel de som</string>
     <string name="floating_button">Botão flutuante</string>
     <string name="slot_media">Mídia</string>
@@ -242,18 +171,11 @@
     <string name="boost_app">Reforço %1$s</string>
     <string name="volume_of">Volume de %1$s</string>
     <string name="remove_app">Remover %1$s</string>
-    <string name="needs_dnd">O Android protege este volume. Você pode permitir o acesso ao Não perturbe em Configurações, Painel e teclas de volume.</string>
     <string name="keys_label">Teclas de volume do DownBooster</string>
     <string name="keys_description">Permite que as teclas de volume abram os controles do DownBooster e comandem sua música. Só lida com as teclas de volume. Não pode ler sua tela e não envia nada a lugar nenhum.</string>
-    <string name="keys_explanation">O Android só deixa um serviço de acessibilidade usar as teclas de volume. O DownBooster o usa para essas teclas e nada mais: não pode ler sua tela, e o app não tem acesso à internet.\n\nNa próxima página, escolha Teclas de volume do DownBooster e ligue. Se o Android disser que é uma configuração restrita, abra as Informações do app DownBooster, toque no menu no topo e escolha Permitir configurações restritas; depois tente de novo.</string>
     <string name="apps_title">Volume e reforço por app</string>
     <string name="per_app">Escolher apps para reforçar</string>
-    <string name="per_app_hint">Desligado: tudo o que você ouve é reforçado. Ligado: cada app pode ser reforçado ou não, com volume próprio. Funciona enquanto o reforço está ligado.</string>
-    <string name="reach_all">Cada app que toca som pode ser controlado separadamente, exceto alguns jogos e sons do sistema.</string>
-    <string name="reach_front">Players de música que se anunciam são controlados separadamente. Para outros apps, sua escolha vale para todo o som enquanto o app está aberto.</string>
-    <string name="reach_players">Agora só é possível controlar players de música que se anunciam ao Android. Toque abaixo para alcançar outros apps.</string>
     <string name="access">Alcançar mais apps</string>
-    <string name="access_hint">O acesso ao uso deixa o DownBooster ver qual app está aberto, para aplicar sua escolha enquanto você o usa. Não serve para mais nada.\n\nPara controlar cada app separadamente, mesmo em segundo plano, conecte o celular uma vez a um computador com depuração USB e execute:\n\n%1$s</string>
     <string name="usage_access">Acesso ao uso</string>
     <string name="copy_command">Copiar comando</string>
     <string name="command_copied">Comando copiado</string>
@@ -262,19 +184,13 @@
     <string name="add_app">Adicionar um app</string>
     <string name="app_playing">Tocando agora</string>
     <string name="panel_title">Painel de som e teclas de volume</string>
-    <string name="panel_hint">O painel abre pelo botão flutuante e também pelas teclas de volume, se você ligar essa opção.</string>
     <string name="preview">Mostrar o painel</string>
     <string name="volume_keys">Teclas de volume</string>
     <string name="key_panel">Abrir este painel com as teclas de volume</string>
-    <string name="key_panel_hint">Ligações, tela de bloqueio e câmera mantêm as teclas de volume do Android.</string>
     <string name="key_shortcuts">Atalhos das teclas de volume</string>
-    <string name="key_shortcuts_hint">Segure aumentar volume para a próxima faixa, diminuir volume para a anterior, ou pressione as duas para reproduzir ou pausar.</string>
     <string name="sliders">Controles</string>
-    <string name="sliders_hint">Adicione, remova e reordene o que o painel mostra. Você também pode segurar um ícone ou botão no próprio painel e arrastar.</string>
     <string name="dual">Controle duplo</string>
-    <string name="dual_hint" formatted="false">Mostra o volume próprio de um app ao lado do volume de mídia quando está abaixo de 100% e o app não tem um controle próprio.</string>
     <string name="dnd_access">Permitir acesso ao Não perturbe</string>
-    <string name="dnd_hint">Só é necessário para levar o volume do toque ou das notificações até o silencioso.</string>
     <string name="looks">Estilo do painel</string>
     <string name="look_color">Cor</string>
     <string name="look_light">Luz</string>
@@ -284,19 +200,12 @@
     <string name="move_up">Mover %1$s para cima</string>
     <string name="move_down">Mover %1$s para baixo</string>
     <string name="add_slot">Adicionar %1$s</string>
-    <string name="no_setting">Este celular não tem essa página de configurações.</string>
     <string name="boost_step">Passo dos botões de reforço</string>
     <string name="volume_step">Passo dos botões de volume</string>
-    <string name="step_hint">Quanto muda ao tocar uma vez em + ou −. O passo do volume também vale para as teclas de volume quando abrem o painel.</string>
     <string name="manner">Silenciar mídia no modo silencioso</string>
-    <string name="manner_hint">Silencia a mídia no alto-falante enquanto o celular está no silencioso ou em vibrar. Funciona enquanto o reforço ou o painel das teclas de volume está ligado.</string>
     <string name="type_gain">Ganho em dB</string>
     <string name="eq_bands">Número de bandas</string>
     <string name="eq_bands_phone">As do próprio celular (%1$d)</string>
-    <string name="eq_bands_hint">Mais bandas dão um controle mais fino. O método Avançado toca todas; outros métodos as adaptam às bandas do próprio celular. As bandas mais graves se sobrepõem em parte em alguns celulares.</string>
-    <string name="why_dnd">Opcional. Só para levar o volume do toque ou das notificações até o silencioso.</string>
-    <string name="why_usage">Opcional. Só para ver qual app está aberto quando você escolhe apps para reforçar.</string>
-    <string name="why_dump">Opcional, e só um computador pode conceder. Encontra o som de cada app, para reforçar apps separadamente.</string>
     <string-array name="panel_colors">
         <item>Cor do tema</item>
         <item>Vermelho</item>
@@ -329,9 +238,6 @@
         <item>Direita</item>
     </string-array>
     <string name="vibe_title">Padrões de vibração</string>
-    <string name="vibe_hint">Desenhe na linha do tempo: da esquerda para a direita são 2 segundos, mais alto é mais forte. Ou monte com os botões, um décimo de segundo por vez.</string>
-    <string name="vibe_no_strength">Desenhe na linha do tempo: da esquerda para a direita são 2 segundos. Este celular só vibra com uma força, então fraca, média e forte parecem iguais.</string>
-    <string name="vibe_missing">Este celular não tem motor de vibração, então os padrões podem ser desenhados, mas não sentidos.</string>
     <string name="vibe_timeline">Linha do tempo da vibração</string>
     <string name="vibe_none">Pausa</string>
     <string name="vibe_low">Fraca</string>
@@ -340,15 +246,12 @@
     <string name="vibe_try">Experimentar</string>
     <string name="vibe_clear">Limpar</string>
     <string name="vibe_edit">Editar</string>
-    <string name="vibe_full">O padrão está cheio. Pode durar 2 segundos.</string>
     <string name="vibe_empty">Desenhe algo primeiro.</string>
     <string name="vibe_nothing">Você ainda não tem padrões salvos.</string>
     <string name="when_on">Quando o reforço liga</string>
     <string name="when_off">Quando o reforço desliga</string>
     <string name="when_limit">Quando o reforço chega ao limite</string>
-    <string name="vibe_scope">Valem só para o DownBooster. Não mudam seu toque nem outros apps.</string>
     <string name="voice_title">Modificador de voz</string>
-    <string name="voice_hint">Grave sua voz, escolha um efeito e depois ouça, salve ou compartilhe. Funciona com gravações feitas aqui, não em ligações nem em outros apps: o Android não deixa um app mudar o microfone deles.</string>
     <string name="voice_record">Gravar</string>
     <string name="voice_stop">Parar gravação</string>
     <string name="voice_effect">Efeito</string>
@@ -362,14 +265,11 @@
     <string name="voice_play">Reproduzir</string>
     <string name="voice_share">Compartilhar</string>
     <string name="voice_saved">Gravação salva</string>
-    <string name="voice_failed">A gravação falhou. Outro app ou uma ligação pode estar usando o microfone.</string>
     <string name="voice_no_microphone">O modificador de voz precisa do microfone.</string>
     <string name="voice_delete_all">Excluir todas as gravações</string>
     <string name="voice_delete_sure">Isto não pode ser desfeito.</string>
-    <string name="voice_privacy">As gravações ficam neste app, com até 3 minutos cada, até você excluí-las ou remover o app. O microfone só fica ligado enquanto você grava.</string>
     <string name="why_vibrate">Reproduz os padrões de vibração que você cria.</string>
     <string name="customize">Personalizar esta página</string>
-    <string name="customize_hint">A cópia pequena mostra como vai ficar. O botão de ligar sempre fica no topo.</string>
     <string name="customize_reset">Voltar ao layout original</string>
     <string name="section_knob">Controle do reforço</string>
     <string name="section_quick">Botões rápidos de volume</string>
@@ -378,40 +278,26 @@
     <string name="section_presets">Predefinições do equalizador</string>
     <string name="panel_buttons">Botões do painel</string>
     <string name="together_title">Tocar vários apps ao mesmo tempo</string>
-    <string name="together_hint">Normalmente um app pausa quando outro começa. Os apps escolhidos aqui não interrompem mais os outros, então ambos continuam tocando.</string>
     <string name="together_all">Escolher todos os apps</string>
-    <string name="together_all_sure">Isto escolhe todos os %1$d apps. Alguns podem se recusar a tocar. Você pode desfazer.</string>
     <string name="together_apply">Aplicar</string>
     <string name="together_off">Desligar e restaurar tudo</string>
-    <string name="together_needs">Um app comum não tem permissão para mudar isto. É preciso conectar um computador por USB uma vez ou, se preferir, usar o app gratuito Shizuku. Aplicar mostra o comando.</string>
-    <string name="together_shizuku">O Shizuku está ativo, então Aplicar funciona direto.</string>
-    <string name="together_warning">Alguns apps se recusam a tocar assim ou perdem os botões de mídia. Se isso acontecer, remova o app e aplique de novo. Desligue isto antes de remover o DownBooster, porque o ajuste fica no Android.</string>
     <string name="together_active">toca junto</string>
     <string name="together_waiting">ainda não aplicado</string>
     <string name="together_undo_waiting">será restaurado</string>
     <string name="together_done">Pronto</string>
-    <string name="together_failed">Não funcionou para todos os apps. Verifique a lista e tente de novo.</string>
-    <string name="together_computer">Conecte o celular a um computador com depuração USB e execute isto lá. Depois volte e toque em Pronto, para poder desfazer mais tarde.</string>
     <string name="together_did_it">Pronto</string>
     <string name="use_shizuku">Usar o Shizuku</string>
-    <string name="why_shizuku">Opcional. Só se você usa o app Shizuku: deixa o DownBooster pedir a ele as mudanças que você escolher.</string>
-    <string name="effect_blocked">%1$s pode não estar funcionando: o Android ainda guarda efeitos de antes de este app ser encerrado. Reinicie o celular ou reforce apps individuais.</string>
-    <string name="panel_buttons_hint">Adicione, remova ou mova. Sem Fechar, toque em qualquer lugar fora do painel para fechá-lo.</string>
     <string name="loud_ask">Perguntar antes de passar de +12 dB</string>
     <string name="group_boost">Reforço</string>
     <string name="group_boost_about">Máximo, graves, método</string>
     <string name="group_volume">Volume</string>
     <string name="group_volume_about">Modo silencioso, tamanho de cada passo</string>
     <string name="group_tools">Apps e ferramentas</string>
-    <string name="group_tools_about">Vários apps ao mesmo tempo, volume por app, modificador de voz</string>
     <string name="group_panel">Controles flutuantes</string>
-    <string name="group_panel_about">Botão flutuante, painel de som, teclas de volume</string>
     <string name="group_look">Aparência</string>
     <string name="group_look_about">Idioma, tema, layout da página, vibração</string>
     <string name="group_help">Ajuda e sobre</string>
-    <string name="group_help_about">Relatar um problema, dicas, perguntas, licença</string>
     <string name="group_eq_more">Mais opções do equalizador</string>
-    <string name="group_eq_more_about">Número de bandas, predefinições salvas, importar, copiar</string>
     <string name="group_sliders_about">Escolher e reordenar</string>
     <string name="group_looks_about">Cor, luz, textura, tamanho, lado</string>
     <string name="group_keys_about">Abrir o painel, pular faixas</string>
@@ -421,16 +307,12 @@
     <string name="access_ways">Formas de alcançar mais apps</string>
     <string name="customize_boost">Organizar as abas e a página Reforço</string>
     <string name="key_app">Teclas de volume controlam o app aberto</string>
-    <string name="key_app_hint" formatted="false">Enquanto um app que você controla está aberto e tocando, as teclas mudam o volume dele e não mexem no volume de mídia. Em 100%, aumentam o volume de mídia. Exige o reforço e \"Escolher apps para reforçar\" ligados e funciona melhor com o acesso ao uso.</string>
     <string name="tabs">Abas</string>
     <string name="tabs_about">Ordem de Reforço, Equalizador e Teste</string>
-    <string name="tabs_hint">A primeira abre quando você inicia o app. Reforço e Configurações sempre ficam.</string>
     <string name="parts">Página Reforço</string>
-    <string name="parts_about">Dial ou barra, barra do player, espectro e a ordem</string>
     <string name="group_timer">Timer de desligamento e lembrar o reforço</string>
     <string name="group_timer_about">Timer: %1$s · Lembrar: %2$s</string>
     <string name="yes_on">Ligado</string>
-    <string name="no_sub_bass">Os subgraves estão desligados: este celular não tem o efeito necessário.</string>
     <string name="volume">Volume</string>
     <string name="theme_amoled">Preto AMOLED</string>
     <string name="theme_phone">Cores do papel de parede</string>
@@ -455,7 +337,6 @@
     <string name="back_phone_light">Cores do papel de parede, claro</string>
     <string name="accent">Cor principal</string>
     <string name="accent_shade">Tom</string>
-    <string name="accent_hint">Se uma cor for difícil de ler no fundo, é usado o tom legível mais próximo.</string>
     <string-array name="eq_dial_styles">
         <item>Dials</item>
         <item>Barras</item>
@@ -466,7 +347,6 @@
     <string name="eq_part_fine">Ajuste fino de uma banda</string>
     <string name="eq_size">Altura dos controles das bandas</string>
     <string name="customize_eq">Organizar a página Equalizador</string>
-    <string name="customize_eq_hint">A cópia pequena mostra como vai ficar. As predefinições e o botão de ligar sempre ficam no topo.</string>
     <string name="customize_eq_parts">Partes da página</string>
     <string name="customize_eq_parts_about">Mova, oculte ou traga de volta</string>
     <string name="part_card">Cartões</string>
@@ -486,8 +366,6 @@
     <string name="part_widget_text">Texto do widget</string>
     <string name="part_widget_level">Nível de reforço no widget</string>
     <string name="exact_colors">Cores do painel e do botão (hex)</string>
-    <string name="exact_panel_about">Qualquer cor para o painel e o botão flutuante</string>
-    <string name="exact_page">Mudar uma delas a torna parte de Meu tema. As cores deixadas em Automático se adaptam às outras.</string>
     <string name="exact_pieces">Cores de dials e barras (hex)</string>
     <string name="exact_windows">Cores flutuantes e do widget (hex)</string>
     <string name="exact_reset">Todas as cores de volta ao automático</string>
@@ -496,11 +374,7 @@
     <string name="color_hue">Matiz</string>
     <string name="color_strength">Intensidade</string>
     <string name="color_light">Brilho</string>
-    <string name="color_format">Digite seis caracteres de 0 a 9 e de A a F, como FF3B3B.</string>
-    <string name="color_unseen">Não dá para usar: algo ficaria invisível.</string>
-    <string name="color_hard">Algo pode ficar difícil de ler com esta cor.</string>
     <string name="color_fine">Fácil de ler.</string>
-    <string name="floating_removed">Botão flutuante desligado. Você pode ligá-lo de novo em Configurações.</string>
     <string-array name="boost_shapes">
         <item>Dial redondo</item>
         <item>Barra grande</item>
@@ -514,13 +388,10 @@
     <string name="exact_windows_about">Painel de som, botão flutuante e widget</string>
     <string name="floating_hide">Ocultar por enquanto</string>
     <string name="floating_off">Desligar</string>
-    <string name="floating_hidden">Botão flutuante oculto. Ele volta quando você abrir o DownBooster.</string>
-    <string name="other_eq">Outro equalizador também está ligado para %1$s. Ele se soma ao que você escolhe aqui, então seus ajustes podem soar errados ou parecer não fazer nada. Desligue-o nas configurações de %1$s, geralmente em Equalizador, e toque de novo.</string>
     <string name="open_app">Abrir %1$s</string>
     <string name="keep_both">Manter os dois</string>
     <string name="manage_vibes">Meus padrões salvos</string>
     <string name="phone_language">Usar o idioma do celular</string>
     <string name="reset_app">Redefinir o app</string>
-    <string name="reset_message">Isso apaga todas as configurações, predefinições salvas, padrões de vibração e gravações de voz e inicia o app como se fosse recém-instalado. Não é possível desfazer. Exporte ou compartilhe antes o que quiser manter. As permissões do Android não mudam.</string>
     <string name="reset_now">Apagar e reiniciar</string>
 </resources>

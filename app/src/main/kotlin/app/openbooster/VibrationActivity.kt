@@ -20,7 +20,7 @@ class VibrationActivity : PageActivity() {
         val group = findViewById<ViewGroup>(page)
         val density = resources.displayMetrics.density
         canvas = PatternView(this).apply {
-            contentDescription = getString(R.string.vibe_timeline)
+            contentDescription = say(R.string.vibe_timeline)
             layoutParams = LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, (180 * density).toInt()).apply { topMargin = (16 * density).toInt() }
             onDrawn = ::moveEnd
         }
@@ -30,10 +30,10 @@ class VibrationActivity : PageActivity() {
 
         buttons(group, R.string.vibe_none to { add('0') }, R.string.vibe_low to { add('1') }, R.string.vibe_mid to { add('2') }, R.string.vibe_high to { add('3') })
         buttons(group, R.string.vibe_try to { Vibes.play(this, canvas.pattern) }, R.string.vibe_clear to ::clear, R.string.save to ::save)
-        button(page, { getString(R.string.manage_vibes) }) { choose() }
+        button(page, { say(R.string.manage_vibes) }) { choose() }
 
         for (event in Vibes.Event.entries) button(page, {
-            getString(R.string.setting, getString(event.label), Vibes.chosen(event) ?: getString(R.string.off))
+            say(R.string.setting, say(event.label), Vibes.chosen(event) ?: say(R.string.off))
         }) { assign(event) }
         note(page, R.string.vibe_scope)
     }
@@ -97,14 +97,14 @@ class VibrationActivity : PageActivity() {
             },
             R.string.delete to { Vibes.saved -= name },
         )
-        AlertDialog.Builder(this).setTitle(name).setItems(actions.map { getString(it.first) }.toTypedArray()) { _, i -> actions[i].second() }
+        AlertDialog.Builder(this).setTitle(name).setItems(actions.map { say(it.first) }.toTypedArray()) { _, i -> actions[i].second() }
             .setNegativeButton(android.R.string.cancel, null).show()
     }
 
     private fun assign(event: Vibes.Event) {
         val names = Vibes.saved.keys.sorted()
         if (names.isEmpty()) return toast(R.string.vibe_nothing)
-        list(event.label, listOf(getString(R.string.off)) + names) { Vibes.choose(event, names.getOrNull(it - 1)) }
+        list(event.label, listOf(say(R.string.off)) + names) { Vibes.choose(event, names.getOrNull(it - 1)) }
     }
 
     private fun list(title: Int, names: List<String>, action: (Int) -> Unit) {

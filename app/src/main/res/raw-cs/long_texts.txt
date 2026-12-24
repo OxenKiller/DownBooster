@@ -1,0 +1,127 @@
+Uložení pod existujícím názvem nahradí původní.
+Tažením přes sloupce nakreslete křivku, nebo vložte křivku GraphicEQ, třeba korekci sluchátek z projektu AutoEq.
+Reproduktor, kabelová sluchátka a Bluetooth si pamatují vlastní nastavení zvuku.
+Virtualizér je nejzřetelnější ve sluchátkách. Reproduktory telefonů jsou na nejhlubší basy příliš malé.
+Nefunguje: %1$s. Telefon tento efekt odmítl.
+Nefunguje: %1$s. Řízení převzala jiná zvuková aplikace. Zavřete ji a pak DownBooster vypněte a zapněte.
+Pokud zesílení nebo ekvalizér nic nemění, zvolte pokročilou metodu. Android může druhou metodu umlčet, když hudební aplikace používá vlastní ekvalizér. Změna vrátí zesílení na 0 dB.
+Android někdy zesílení ignoruje, aniž by to aplikaci oznámil. Pokud zvuk není hlasitější, může DownBooster použít jinou metodu.
+Měří, jak hlasitý reproduktor skutečně je, se zesílením i bez něj. Pozastaví hudbu a asi 15 sekund přehrává stálý tón v aktuální hlasitosti médií. Nechte telefon v klidu v tiché místnosti a nezakrývejte reproduktor ani mikrofon.
+Porovnávání. Tón se bude asi 15 sekund střídat mezi originálem a zesíleným zvukem.
+Hlasitější, ale méně, než je nastaveno. Reproduktor je možná na hranici nebo je v místnosti hluk. Zkuste nižší hlasitost médií.
+Zesílení se k reproduktoru nedostane. V Nastavení změňte metodu zesílení na pokročilou a zkontrolujte znovu.
+Žádný jasný rozdíl. Reproduktor je možná na hranici. Snižte hlasitost médií a zkontrolujte znovu.
+Mikrofon nic neslyší. Zkontrolujte, že je v rychlém nastavení telefonu zapnutý přístup k mikrofonu.
+Mikrofon nebo reproduktor není dostupný. Možná ho používá jiná aplikace nebo hovor.
+Nejdřív zvyšte zesílení alespoň na +3 dB.
+Funguje jen s reproduktorem telefonu.
+Nejdřív trochu zvyšte hlasitost médií.
+V místnosti je hlučněji než z telefonu, takže to nelze změřit. Zvyšte hlasitost médií nebo najděte tišší místo a zkontrolujte znovu.
+Měří se jen hlasitost. Žádný zvuk se nenahrává ani neukládá a aplikace nemá přístup k internetu. Úrovně jsou relativní, nejde o kalibrovaný hlukoměr.
+Zesílení je zpět na 0 dB. Teď ho zvyšte na %1$s a poslechněte znovu.
+Žádná metoda nefungovala. Hlášení s modelem telefonu nám pomůže to opravit.
+Otevření GitHubu toto hlášení zkopíruje, ale nic neodešle. Chcete-li problém nahlásit, vložte ho tam. Hlášení na GitHubu jsou veřejná a vyžadují účet GitHub. Nejdřív si ho přečtěte:
+Nic se neodesílá. Hlášení můžete zkopírovat a sdílet po svém:
+Malé tlačítko nad ostatními aplikacemi, dokud je zesílení zapnuté. Klepnutím otevřete posuvníky, tažením ho přesunete, podržením a přejetím nahoru nebo dolů změníte zesílení. Puštěním na × ho skryjete, dokud znovu neotevřete DownBooster, puštěním na symbolu napájení ho vypnete.
+Povolte DownBooster zobrazování přes ostatní aplikace a pak se vraťte.
+Takové zesílení může zkreslit zvuk a poškodit reproduktory i sluch. Zvyšujte pomalu.
+Tato předvolba byla vytvořena pro jiný ekvalizér.
+Zesiluje hluboké tóny, třeba bicí a baskytaru. Pokud zvuk praská, uberte.
+Zvedá jen ty nejhlubší tóny. Reproduktory telefonů je nepřehrají, použijte tedy dobrá sluchátka nebo velký reproduktor.
+Rozšiřuje zvuk, jako by hudba byla kolem vás. Funguje ve sluchátkách i na reproduktorech, nejzřetelněji ve sluchátkách.
+Zesílí tichou řeč a ztlumí náhlé hlasité zvuky. Hodí se na filmy, podcasty a pozdní večery.
+Virtualizér je vypnutý: telefon tento efekt nemá.
+Basy jsou vypnuté: telefon tento efekt nemá.
+Vypnuto: vždy začíná na 0 dB. Zapnuto: začíná na posledním zesílení, ale nikdy nad +12 dB.
+Sloupce na stránce Zesílení, které sledují hudbu, měřené před zesílením.
+Android vyžaduje oprávnění k mikrofonu, než může aplikace analyzovat přehrávaný zvuk. Sloupce čtou samotnou hudbu, ne mikrofon. Nic se nenahrává ani neukládá a aplikace nemá přístup k internetu.
+Sloupce spektra potřebují oprávnění k mikrofonu.
+Tento telefon sloupce spektra nedovoluje.
+Zdrojový kód zatím není zveřejněný na internetu.
+Používá zesílení a ekvalizér a mění hlasitost médií.
+Udržuje zesílení zapnuté, když používáte jiné aplikace.
+Volitelné. Zobrazuje ovládání zesílení v oznámení.
+Volitelné. Jen pro test zvuku, sloupce spektra a měnič hlasu. Zvuk ukládá jen měnič hlasu, a to jen když stisknete Nahrát.
+DownBooster nemá oprávnění k internetu, takže nemůže nikam nic odeslat.
+Tento telefon nedovoluje aplikacím zobrazovat plovoucí tlačítka.
+Samsung: pokud zesílení zní špatně nebo nic nedělá, otevřete Nastavení > Zvuky a vibrace > Kvalita zvuku a efekty. Vypněte Dolby Atmos, a pokud je tam převod UHQ, nastavte jen zvýšení bitů. Vadit může i aplikace Sound Assistant.
+Xiaomi, Redmi a POCO: pokud zesílení nebo ekvalizér nic nedělá, vyhledejte v Nastavení Dolby Atmos nebo zvukové efekty a vypněte je. Pokud se zesílení samo zastavuje, povolte automatické spouštění a nastavte spořič baterie této aplikace na bez omezení.
+OnePlus, OPPO a realme: pokud zesílení nebo ekvalizér nic nedělá, vyhledejte v Nastavení Dolby Atmos nebo OReality a vypněte. Pokud se zesílení samo zastavuje, povolte aktivitu na pozadí v nastavení baterie této aplikace.
+Huawei a Honor: pokud zesílení nebo ekvalizér nic nedělá, vyhledejte v Nastavení zvukové efekty, třeba Histen, a vypněte je. Pokud se zesílení samo zastavuje, nastavte ruční správu aplikace ve Spouštění aplikací a povolte běh na pozadí.
+Sony: pokud zesílení nebo ekvalizér nic nedělá, vypněte v nastavení zvuku Dolby Atmos, DSEE a podobné efekty.
+Pokud zesílení nebo ekvalizér nic nedělá, vyhledejte v Nastavení Dolby Atmos, zvukové efekty nebo vylepšení zvuku a vypněte je.
+Vůbec žádná změna? Zvolte pokročilou metodu zesílení a zavřete jiné ekvalizéry a zesilovače. Pak na stránce Test ověřte, zda se zesílení dostane k reproduktoru.
+Zastavuje se samo? Mnoho telefonů zavírá aplikace kvůli úspoře baterie. Otevřete níže nastavení této aplikace a povolte neomezené využití baterie.
+Funguje na reproduktoru, ale ne přes Bluetooth nebo USB adaptér? Některé telefony neumějí použít efekty na zvuk ve vysokém rozlišení. Zvolte jednodušší kodek Bluetooth, třeba SBC, nebo vypněte výstup ve vysokém rozlišení.
+Android tuto hlasitost chrání. Přístup k režimu Nerušit můžete povolit v Nastavení, Panel a tlačítka hlasitosti.
+Android dovoluje používat tlačítka hlasitosti jen službě pro usnadnění přístupu. DownBooster ji používá jen pro tato tlačítka: nemůže číst obrazovku a aplikace nemá přístup k internetu.\n\nNa další stránce zvolte Tlačítka hlasitosti DownBooster a zapněte je. Pokud Android řekne, že jde o omezené nastavení, otevřete informace o aplikaci DownBooster, klepněte nahoře na nabídku, zvolte Povolit omezená nastavení a zkuste to znovu.
+Vypnuto: zesiluje se vše, co slyšíte. Zapnuto: každou aplikaci lze zesílit nebo ne, s vlastní hlasitostí. Funguje, dokud je zesílení zapnuté.
+Každou aplikaci, která přehrává zvuk, lze ovládat zvlášť, kromě několika her a systémových zvuků.
+Hudební přehrávače, které se ohlásí, se ovládají zvlášť. U ostatních aplikací platí vaše volba pro veškerý zvuk, dokud je aplikace otevřená.
+Teď lze ovládat jen hudební přehrávače, které se ohlásí Androidu. Klepnutím níže dosáhnete na další aplikace.
+Přístup k údajům o využití ukazuje DownBooster, která aplikace je otevřená, aby vaše volba platila při jejím používání. K ničemu jinému neslouží.\n\nChcete-li ovládat každou aplikaci zvlášť, i na pozadí, připojte telefon jednou k počítači s laděním USB a spusťte:\n\n%1$s
+Panel se otevírá plovoucím tlačítkem, a pokud to zapnete, i tlačítky hlasitosti.
+Hovory, zamykací obrazovka a fotoaparát si nechávají tlačítka hlasitosti Androidu.
+Podržte zvýšení hlasitosti pro další skladbu, snížení pro předchozí, nebo stiskněte obě pro přehrání či pozastavení.
+Přidávejte, odebírejte a řaďte, co panel zobrazuje. Ikonu nebo tlačítko můžete také podržet přímo v panelu a přetáhnout.
+Zobrazuje vlastní hlasitost aplikace vedle hlasitosti médií, když je pod 100 % a aplikace nemá vlastní posuvník.
+Potřebné jen ke stažení hlasitosti vyzvánění nebo oznámení do ticha.
+Tento telefon takovou stránku nastavení nemá.
+O kolik změní jedno stisknutí + nebo −. Krok hlasitosti platí i pro tlačítka hlasitosti, když otevírají panel.
+Ztlumí média na reproduktoru, když je telefon v tichém režimu nebo na vibracích. Funguje, dokud je zapnuté zesílení nebo panel tlačítek hlasitosti.
+Více pásem znamená jemnější ovládání. Pokročilá metoda přehrává všechna; ostatní je přizpůsobí pásmům telefonu. Na některých telefonech se nejnižší pásma částečně překrývají.
+Volitelné. Jen ke stažení hlasitosti vyzvánění nebo oznámení do ticha.
+Volitelné. Jen aby bylo vidět, která aplikace je otevřená, když vybíráte aplikace k zesílení.
+Volitelné a udělit ho může jen počítač. Najde zvuk každé aplikace, aby šly zesilovat zvlášť.
+Kreslete na časovou osu: zleva doprava jsou 2 sekundy, výš znamená silněji. Nebo vzor sestavte tlačítky po desetině sekundy.
+Kreslete na časovou osu: zleva doprava jsou 2 sekundy. Tento telefon vibruje jen jednou silou, takže slabě, středně a silně je stejné.
+Tento telefon nemá vibrační motor, takže vzory lze kreslit, ale ne cítit.
+Vzor je plný. Může trvat 2 sekundy.
+Platí jen pro DownBooster. Vyzvánění ani jiné aplikace nemění.
+Nahrajte svůj hlas, vyberte efekt a pak ho přehrajte, uložte nebo sdílejte. Funguje s nahrávkami pořízenými zde, ne v hovorech ani jiných aplikacích: Android nedovolí aplikaci měnit jejich mikrofon.
+Nahrávání selhalo. Mikrofon možná používá jiná aplikace nebo hovor.
+Nahrávky zůstávají v této aplikaci, každá až 3 minuty, dokud je nesmažete nebo aplikaci neodeberete. Mikrofon je zapnutý jen při nahrávání.
+Malá kopie ukazuje, jak to bude vypadat. Vypínač zůstává vždy nahoře.
+Obvykle se jedna aplikace pozastaví, když začne hrát druhá. Zde vybrané aplikace už ostatní nepřerušují, takže obě hrají dál.
+Vybere všechny aplikace: %1$d. Některé mohou odmítnout hrát. Můžete to vrátit.
+Běžná aplikace to nesmí měnit. Je potřeba jednou připojit počítač přes USB, nebo použít bezplatnou aplikaci Shizuku. Tlačítko Použít změny zobrazí příkaz.
+Shizuku běží, takže Použít změny funguje přímo.
+Některé aplikace takto odmítají hrát nebo ztratí tlačítka médií. V takovém případě aplikaci odeberte a použijte změny znovu. Před odebráním DownBooster tuto funkci vypněte, protože nastavení v Androidu zůstává.
+Nefungovalo to pro každou aplikaci. Zkontrolujte seznam a zkuste to znovu.
+Připojte telefon k počítači s laděním USB a spusťte to tam. Pak se vraťte a klepněte na Hotovo, aby to šlo později vrátit.
+Volitelné. Jen pokud používáte aplikaci Shizuku: DownBooster ji může požádat o změny, které zvolíte.
+Možná nefunguje: %1$s. Android stále drží efekty z doby před zastavením této aplikace. Restartujte telefon nebo zesilujte jednotlivé aplikace.
+Přidejte je, odeberte nebo přesuňte. Bez tlačítka Zavřít panel zavřete klepnutím kamkoli mimo něj.
+Více aplikací najednou, hlasitost podle aplikace, měnič hlasu
+Plovoucí tlačítko, panel zvuku, tlačítka hlasitosti
+Nahlásit problém, tipy, otázky, licence
+Počet pásem, uložené předvolby, import, kopírování
+Dokud je aplikace, kterou ovládáte, otevřená a hraje, tlačítka mění její vlastní hlasitost a hlasitost médií nechávají být. Na 100 % zvyšují hlasitost médií. Zesílení i „Vybírat aplikace k zesílení“ musí být zapnuté; nejlépe to funguje s přístupem k údajům o využití.
+První se otevře po spuštění aplikace. Zesílení a Nastavení zůstávají vždy.
+Otočný ovladač nebo lišta, lišta přehrávače, spektrum a pořadí
+Hluboké basy jsou vypnuté: telefon nemá potřebný efekt.
+Pokud by barva byla na pozadí špatně čitelná, použije se nejbližší čitelný odstín.
+Malá kopie ukazuje, jak to bude vypadat. Předvolby a vypínač zůstávají vždy nahoře.
+Libovolná barva panelu a plovoucího tlačítka
+Změnou se barva stane součástí Mého motivu. Barvy ponechané na automatické volbě se přizpůsobí ostatním.
+Zadejte šest znaků 0 až 9 a A až F, například FF3B3B.
+Nelze použít: něco by přestalo být vidět.
+S touto barvou může být něco hůř čitelné.
+Plovoucí tlačítko vypnuto. Znovu ho zapnete v Nastavení.
+Plovoucí tlačítko je skryté. Vrátí se, až otevřete DownBooster.
+Pro aplikaci %1$s je zapnutý ještě jiný ekvalizér. Přičítá se k tomu, co zvolíte zde, takže nastavení může znít špatně nebo zdánlivě nic nedělat. Vypněte ho v nastavení aplikace %1$s, obvykle pod položkou Ekvalizér, a přehrajte znovu.
+Smaže všechna nastavení, uložené předvolby, vzory vibrací a hlasové nahrávky a pak aplikaci spustí jako nově nainstalovanou. Tuto akci nelze vrátit zpět. Nejdřív exportujte nebo sdílejte, co si chcete ponechat. Oprávnění Androidu se nezmění.
+Proč to není hlasitější?
+Některé telefony ignorují efekt, který Android nabízí. V Nastavení změňte metodu zesílení na pokročilou a pak na stránce Test změřte rozdíl.
+Proč je nad +12 dB malý rozdíl?
+Většina hudby je už blízko maxima a nezbývá místo. Větší zesílení pomáhá hlavně tichým videím a nahrávkám.
+Je to bezpečné?
+Hlasitý zvuk může poškodit sluch a silné zesílení malé reproduktory. Zvyšujte pomalu a uberte, pokud praská.
+Co dělají rychlá tlačítka?
+Do 100 % nastavují hlasitost médií bez zesílení. Nad 100 % nastaví plnou hlasitost médií a přidají zesílení až do vašeho maxima.
+Proč ekvalizér přestal fungovat?
+Možná řízení převzala jiná zvuková aplikace nebo vaše hudební aplikace používá vlastní ekvalizér. Zavřete tu druhou nebo zvolte pokročilou metodu.
+Zesiluje telefonní hovory?
+Ne. Android aplikacím nedovoluje měnit zvuk hovorů.
+Proč zesílení začíná na 0 dB?
+Aby vás hlasité nastavení nikdy nepřekvapilo. V Nastavení můžete zapnout Pamatovat si zesílení.

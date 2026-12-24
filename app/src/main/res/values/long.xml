@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Texts too long to keep uncompressed in every language, as Android's own table does. Their translations
+     are in raw-TAG/long_texts.txt, one per line in this order. In code, always read them with say(). -->
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="save_hint">Saving under an existing name replaces it.</string>
+    <string name="paste_hint">Drag across the bars to draw a curve, or paste a GraphicEQ curve, such as the headphone corrections from the AutoEq project.</string>
+    <string name="outputs_hint">The speaker, wired headphones and Bluetooth each remember their own sound settings.</string>
+    <string name="headphone_hint">The virtualizer is clearest on headphones. Phone speakers are too small to play sub-bass.</string>
+    <string name="effect_failed">%1$s isn\'t working: this phone refused it.</string>
+    <string name="effect_taken">%1$s isn\'t working: another audio app has taken control. Close that app, then turn DownBooster off and on.</string>
+    <string name="engine_hint">If the boost or equalizer makes no difference, choose Advanced. Android can silence the other method while a music app uses its own equalizer. Changing this sets the boost back to 0 dB.</string>
+    <string name="audible_message">Android sometimes ignores the boost without telling this app. If it sounds no louder, DownBooster can use another method.</string>
+    <string name="check_hint">Measures how loud your speaker really is, with and without the booster. It pauses your music and plays a steady hum for about 15 seconds at your current media volume. Keep the phone still in a quiet room, and don\'t cover the speaker or microphone.</string>
+    <string name="check_comparing">Comparing. The hum will switch between original and boosted for about 15 seconds.</string>
+    <string name="check_partly">Louder, but less than set. The speaker may be at its limit, or the room is noisy. Try a lower media volume.</string>
+    <string name="check_switch">The boost isn\'t reaching the speaker. In Settings, change the boost method to Advanced, then check again.</string>
+    <string name="check_nothing">No clear difference. The speaker may be at its limit. Lower the media volume and check again.</string>
+    <string name="check_silent">The microphone hears nothing. Check that microphone access is on in your phone\'s quick settings.</string>
+    <string name="check_failed">The microphone or speaker isn\'t available. Another app or a call may be using it.</string>
+    <string name="check_needs_boost">Turn the boost up to at least +3 dB first.</string>
+    <string name="check_needs_speaker">This works only with the phone\'s speaker.</string>
+    <string name="check_needs_volume">Turn the media volume up a little first.</string>
+    <string name="check_noisy">The room is louder than the phone, so this can\'t be measured. Turn the media volume up or find a quieter place, then check again.</string>
+    <string name="check_privacy">Only loudness is measured. No sound is recorded or saved, and this app has no internet access. Levels are relative, not a calibrated sound meter.</string>
+    <string name="method_switched_message">The boost is back at 0 dB. Now raise it to %1$s and listen again.</string>
+    <string name="sorry_message">Neither method worked. A report with your phone model helps us fix it.</string>
+    <string name="report_public">Opening GitHub copies this report, but sends nothing. If you want to report it, paste it there. GitHub reports are public and need a GitHub account. Read it first:</string>
+    <string name="report_copy_only">Nothing is sent. You can copy this report and share it yourself:</string>
+    <string name="floating_hint">A small button above other apps while the booster is on. Tap it for sliders, drag it to move it, or hold it and slide up or down to change the boost. Drop it on the × to hide it until you open DownBooster again, or on the power sign to turn it off.</string>
+    <string name="floating_permission">Allow DownBooster to display over other apps, then come back.</string>
+    <string name="loud_warning">Boosting this much can distort the sound, and can damage your speakers and your hearing. Raise it slowly.</string>
+    <string name="wrong_bands">That preset was made for a different equalizer.</string>
+    <string name="bass_help">Makes low notes stronger, such as drums and bass guitar. If the sound crackles, turn it down.</string>
+    <string name="sub_bass_help">Lifts only the very deepest notes. Phone speakers can\'t play these, so use good headphones or a large speaker.</string>
+    <string name="surround_help">Makes the sound wider, as if the music were around you. Works on headphones and speakers, and is clearest on headphones.</string>
+    <string name="clear_voices_about">Makes quiet speech louder and holds back sudden loud sounds. Good for films, podcasts and late evenings.</string>
+    <string name="no_surround">Virtualizer is off: this phone doesn\'t have that effect.</string>
+    <string name="no_bass">Bass is off: this phone doesn\'t have that effect.</string>
+    <string name="memory_hint">Off: every start is at 0 dB. On: starts at your last boost, but never above +12 dB.</string>
+    <string name="spectrum_hint">Bars on the Boost page that follow the music, measured before the boost.</string>
+    <string name="spectrum_explanation">Android asks for the microphone permission before any app may look at the sound being played. The bars read the music itself, not the microphone. Nothing is recorded or saved, and this app has no internet access.</string>
+    <string name="spectrum_no_permission">The spectrum bars need the microphone permission.</string>
+    <string name="spectrum_failed">This phone doesn\'t allow spectrum bars.</string>
+    <string name="source_unpublished">The source code isn\'t published online yet.</string>
+    <string name="why_audio">Applies the boost and equalizer, and changes the media volume.</string>
+    <string name="why_service">Keeps the boost on while you use other apps.</string>
+    <string name="why_notifications">Optional. Shows the boost controls in a notification.</string>
+    <string name="why_microphone">Optional. Only for the sound test, the spectrum bars and the voice changer. Only the voice changer saves sound, and only when you press Record.</string>
+    <string name="no_internet">DownBooster doesn\'t have the internet permission, so it can\'t send anything anywhere.</string>
+    <string name="floating_unavailable">This phone doesn\'t allow apps to show floating buttons.</string>
+    <string name="tip_samsung">Samsung: if the boost sounds wrong or does nothing, open Settings &gt; Sounds and vibration &gt; Sound quality and effects. Turn off Dolby Atmos, and if there is a UHQ upscaler, set it to bit upscaling only. The Sound Assistant app can also interfere.</string>
+    <string name="tip_xiaomi">Xiaomi, Redmi and POCO: if the boost or equalizer does nothing, search Settings for Dolby Atmos or sound effects and turn them off. If the booster stops by itself, allow Autostart and set the battery saver for this app to no restrictions.</string>
+    <string name="tip_oppo">OnePlus, OPPO and realme: if the boost or equalizer does nothing, search Settings for Dolby Atmos or OReality and turn it off. If the booster stops by itself, allow background activity for this app in its battery settings.</string>
+    <string name="tip_huawei">Huawei and Honor: if the boost or equalizer does nothing, search Settings for sound effects, such as Histen, and turn them off. If the booster stops by itself, set this app to be managed manually under App launch and allow it to run in the background.</string>
+    <string name="tip_sony">Sony: if the boost or equalizer does nothing, turn off Dolby Atmos, DSEE and similar audio effects in the sound settings.</string>
+    <string name="tip_dolby">If the boost or equalizer does nothing, search Settings for Dolby Atmos, sound effects or audio enhancement and turn them off.</string>
+    <string name="tip_other_apps">No change at all? Choose Advanced as the boost method, and close other equalizer or booster apps. Then use the Test page to see whether the boost reaches your speaker.</string>
+    <string name="tip_battery">Stops by itself? Many phones close apps to save battery. Open this app\'s settings below and allow unrestricted battery use.</string>
+    <string name="tip_bluetooth">Works on the speaker but not on Bluetooth or a USB adapter? Some phones can\'t apply effects to high-resolution sound. Choose a simpler Bluetooth codec, such as SBC, or turn off high-resolution output.</string>
+    <string name="needs_dnd">Android protects this volume. You can allow Do Not Disturb access under Settings, Panel and volume keys.</string>
+    <string name="keys_explanation">Android lets only an accessibility service use the volume keys. DownBooster uses it for those keys and nothing else: it can\'t read your screen, and the app has no internet access.\n\nOn the next page, choose DownBooster volume keys and turn it on. If Android says it is a restricted setting, open App info for DownBooster, tap the menu at the top and choose Allow restricted settings, then try again.</string>
+    <string name="per_app_hint">Off: everything you hear is boosted. On: each app can be boosted or not, with a volume of its own. This works while the booster is on.</string>
+    <string name="reach_all">Every app that plays sound can be controlled separately, except a few games and system sounds.</string>
+    <string name="reach_front">Music players that announce themselves are controlled separately. For other apps, your choice applies to all sound while that app is open.</string>
+    <string name="reach_players">Now only music players that announce themselves to Android can be controlled. Tap below to reach other apps.</string>
+    <string name="access_hint">Usage access lets DownBooster see which app is open, so your choice for it applies while you use it. It is used for nothing else.\n\nTo control every app separately, even in the background, connect the phone to a computer with USB debugging once and run:\n\n%1$s</string>
+    <string name="panel_hint">The panel opens from the floating button, and from the volume keys if you turn that on.</string>
+    <string name="key_panel_hint">Calls, the lock screen and the camera keep Android\'s own volume keys.</string>
+    <string name="key_shortcuts_hint">Hold volume up for the next track, hold volume down for the previous one, or press both to play or pause.</string>
+    <string name="sliders_hint">Add, remove and reorder what the panel shows. You can also hold an icon or button in the panel itself and drag it.</string>
+    <string name="dual_hint" formatted="false">Shows an app\'s own volume beside the media volume when it is below 100% and the app has no slider of its own.</string>
+    <string name="dnd_hint">Only needed to slide the ring or notification volume to silent.</string>
+    <string name="no_setting">This phone doesn\'t have that settings page.</string>
+    <string name="step_hint">How much one press of a + or − button changes. The volume step also applies to the volume keys when they open the panel.</string>
+    <string name="manner_hint">Mutes media on the speaker while the phone is on silent or vibrate. Works while the booster or the volume key panel is on.</string>
+    <string name="eq_bands_hint">More bands give finer control. The Advanced method plays them all; other methods fit them to the phone\'s own bands. The lowest bands partly overlap on some phones.</string>
+    <string name="why_dnd">Optional. Only for sliding the ring or notification volume to silent.</string>
+    <string name="why_usage">Optional. Only to see which app is open when you choose apps to boost.</string>
+    <string name="why_dump">Optional, and only a computer can grant it. Finds the sound of each app, to boost apps separately.</string>
+    <string name="vibe_hint">Draw on the timeline: left to right is 2 seconds, higher is stronger. Or build it with the buttons, a tenth of a second at a time.</string>
+    <string name="vibe_no_strength">Draw on the timeline: left to right is 2 seconds. This phone can only vibrate at one strength, so low, mid and high feel the same.</string>
+    <string name="vibe_missing">This phone has no vibration motor, so patterns can be drawn but not felt.</string>
+    <string name="vibe_full">The pattern is full. It can last 2 seconds.</string>
+    <string name="vibe_scope">These are only for DownBooster. They don\'t change your ringtone or other apps.</string>
+    <string name="voice_hint">Record your voice, choose an effect, then play, save or share it. It works on recordings made here, not on calls or in other apps: Android doesn\'t let an app change their microphone.</string>
+    <string name="voice_failed">Recording failed. Another app or a call may be using the microphone.</string>
+    <string name="voice_privacy">Recordings stay in this app, up to 3 minutes each, until you delete them or remove the app. The microphone is on only while you record.</string>
+    <string name="customize_hint">The small copy shows how it will look. The on/off switch always stays at the top.</string>
+    <string name="together_hint">Normally one app pauses when another starts. Apps chosen here no longer interrupt the others, so both keep playing.</string>
+    <string name="together_all_sure">This chooses all %1$d apps. Some may refuse to play. You can undo it.</string>
+    <string name="together_needs">A normal app isn\'t allowed to change this. It takes a computer connected once by USB, or the free Shizuku app if you prefer. Apply shows the command.</string>
+    <string name="together_shizuku">Shizuku is running, so Apply works directly.</string>
+    <string name="together_warning">Some apps refuse to play this way, or lose their media buttons. If that happens, remove the app and apply again. Turn this off before removing DownBooster, because the setting stays in Android.</string>
+    <string name="together_failed">That didn\'t work for every app. Check the list and try again.</string>
+    <string name="together_computer">Connect the phone to a computer with USB debugging and run this there. Then come back and tap Done, so it can be undone later.</string>
+    <string name="why_shizuku">Optional. Only if you use the Shizuku app: lets DownBooster ask it for the changes you choose.</string>
+    <string name="effect_blocked">%1$s may not be working: Android is still holding effects from before this app was stopped. Restart the phone, or boost single apps instead.</string>
+    <string name="panel_buttons_hint">Add, remove or move them. Without Close, tap anywhere outside the panel to close it.</string>
+    <string name="group_tools_about">Several apps at once, volume per app, voice changer</string>
+    <string name="group_panel_about">Floating button, sound panel, volume keys</string>
+    <string name="group_help_about">Report an issue, tips, questions, license</string>
+    <string name="group_eq_more_about">Number of bands, saved presets, import, copy</string>
+    <string name="key_app_hint" formatted="false">While an app you control is open and playing, the keys change its own volume and leave the media volume alone. At 100% they raise the media volume. Needs the booster and \"Apps to boost\" to be on, and works best with usage access.</string>
+    <string name="tabs_hint">The first one opens when you start the app. Boost and Settings always stay.</string>
+    <string name="parts_about">Dial or bar, player bar, spectrum, and the order</string>
+    <string name="no_sub_bass">Sub-bass is off: this phone doesn\'t have the effect it needs.</string>
+    <string name="accent_hint">If a color would be hard to read on the background, the nearest readable shade is used.</string>
+    <string name="customize_eq_hint">The small copy shows how it will look. The presets and the switch always stay at the top.</string>
+    <string name="exact_panel_about">Any color for the panel and the floating button</string>
+    <string name="exact_page">Changing one of these makes it part of My theme. Colors left on Automatic adapt to the others.</string>
+    <string name="color_format">Type six digits from 0 to 9 and A to F, such as FF3B3B.</string>
+    <string name="color_unseen">This can\u2019t be used: something would become invisible.</string>
+    <string name="color_hard">Something may be hard to read with this color.</string>
+    <string name="floating_removed">Floating button turned off. You can turn it on again in Settings.</string>
+    <string name="floating_hidden">Floating button hidden. It comes back when you open DownBooster.</string>
+    <string name="other_eq">Another equalizer is also on for %1$s. It adds to what you choose here, so your settings can sound wrong or seem to do nothing. Turn it off in the settings of %1$s, usually under Equalizer, then play again.</string>
+    <string name="reset_message">This deletes all settings, saved presets, vibration patterns and voice recordings, then starts the app as if it were newly installed. You can\'t undo this. Export or share first what you want to keep. Android permissions stay as they are.</string>
+    <string-array name="faq">
+        <item>Why is it no louder?</item>
+        <item>Some phones ignore the effect Android offers. In Settings, change the boost method to Advanced, then use the Test page to measure the difference.</item>
+        <item>Why is there little difference above +12 dB?</item>
+        <item>Most music is already near the maximum, so there is no room left. More boost mainly helps quiet videos and recordings.</item>
+        <item>Is it safe?</item>
+        <item>Loud sound can damage your hearing, and strong boost can damage small speakers. Raise it slowly and turn it down if it crackles.</item>
+        <item>What do the quick buttons do?</item>
+        <item>Up to 100% they set the media volume without boost. Above 100% they set full media volume plus boost, up to your maximum.</item>
+        <item>Why did the equalizer stop?</item>
+        <item>Another audio app may have taken over, or your music app uses its own equalizer. Close the other app, or choose Advanced.</item>
+        <item>Does it boost phone calls?</item>
+        <item>No. Android doesn\'t let apps change call sound.</item>
+        <item>Why does the boost start at 0 dB?</item>
+        <item>So a loud setting never surprises you. You can turn on Remember my boost in Settings.</item>
+    </string-array>
+</resources>
