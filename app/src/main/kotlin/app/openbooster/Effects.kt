@@ -46,6 +46,7 @@ class Effects(private val session: Int = 0, private val onProblem: () -> Unit) {
     /** Everything that [fineGains] were made from, to skip the work when only the boost changes. */
     private var shapedFrom: List<Any>? = null
     private var limiting: Boolean? = null
+    private var hasRanges = false
     /** Whether the phone's own virtualizer does anything, as far as it tells. */
     private var virtualizes = true
     /** How much we widen the sound ourselves, in percent. */
@@ -222,7 +223,10 @@ class Effects(private val session: Int = 0, private val onProblem: () -> Unit) {
         // It reacts to average loudness, so it needs this much room to keep short peaks from
         // crackling. Untouched sound skips it.
         val limits = sound.copy(boost = maxOf(0f, sound.boost)) != Sound(eqOn = sound.eqOn)
-        if (limits != limiting) fx.setLimiterAllChannelsTo(DynamicsProcessing.Limiter(true, limits, 0, 1f, 60f, 50f, -6f, 0f))
+        if (limits != limiting) {
+            if (hasRanges) RANGES.forEachIndexed { i, range -> fx.setMbcBandAllChannelsTo(i, range.held(limits)) }
+            fx.setLimiterAllChannelsTo(DynamicsProcessing.Limiter(true, limits, 0, 1f, 60f, 50f, -7.5f, 0f))
+        }
         limiting = limits
         fx.setInputGainAllChannelsTo(sound.boost)
         check(abs(fx.getInputGainByChannelIndex(0) - sound.boost) < 0.1f) { "Gain ignored" }
@@ -249,11 +253,12 @@ class Effects(private val session: Int = 0, private val onProblem: () -> Unit) {
      */
     private fun newDynamics(): DynamicsProcessing {
         var failure: RuntimeException? = null
-        for (frameMs in FRAMES_MS) {
+        for ((frameMs, ranges) in FRAMES_MS.map { it to true } + FRAMES_MS.map { it to false }) {
             val config = DynamicsProcessing.Config.Builder(
                 DynamicsProcessing.VARIANT_FAVOR_FREQUENCY_RESOLUTION, 2, // the only one Android itself provides
                 true, FINE_BANDS, // equalizer
-                false, 0, false, 0, // compressor and second equalizer unused
+                ranges, if (ranges) RANGES.size else 0, // holds back each range by itself
+                false, 0, // second equalizer unused
                 true, // limiter
             ).setPreferredFrameDuration(frameMs).build()
             try {
@@ -263,8 +268,9 @@ class Effects(private val session: Int = 0, private val onProblem: () -> Unit) {
                     "bands ${real.preEqBandCount}/${real.mbcBandCount}/${real.postEqBandCount}, " +
                     "in use ${real.isPreEqInUse}/${real.isMbcInUse}/${real.isPostEqInUse}, limiter ${real.isLimiterInUse}")
                 if (real.isPreEqInUse && real.preEqBandCount == FINE_BANDS && real.isLimiterInUse &&
-                    !real.isMbcInUse && !real.isPostEqInUse
+                    real.isMbcInUse == ranges && (!ranges || real.mbcBandCount == RANGES.size) && !real.isPostEqInUse
                 ) {
+                    hasRanges = ranges
                     fineBands = fineBands(real.preferredFrameDuration)
                     subScale = subScale()
                     return fx
@@ -280,12 +286,20 @@ class Effects(private val session: Int = 0, private val onProblem: () -> Unit) {
 
     /**
      * Spreads the sound without a virtualizer: neighbouring ranges lean to opposite sides. Low
-     * notes stay in the middle, where they belong.
+     * notes stay in the middle, where they belong. Voices lean less, or they would seem far away.
      */
     private fun widening(band: Int) =
         fineBands[band].run { WIDE_EDGES_HZ.count { it < sqrt(low * high) } }.let { range ->
-            if (range == 0) 0f else MAX_WIDE_DB * wide / 100f * if (range % 2 == 0) 1 else -1
+            if (range == 0) 0f else WIDE_DB[range - 1] * wide / 100f * if (range % 2 == 0) 1 else -1
         }
+
+    /**
+     * A range of the sound that is held back when it gets too loud, up to [end] Hz. The limiter works on
+     * everything at once, so without this a strong bass would press down the voices and make them muffled.
+     */
+    private class Range(val end: Float, val attack: Float, val release: Float, val threshold: Float) {
+        fun held(on: Boolean) = DynamicsProcessing.MbcBand(on, end, attack, release, HOLD_RATIO, threshold, 6f, -90f, 1f, 0f, 0f)
+    }
 
     private class FineBand(val low: Float, val high: Float, val cutoff: Float) {
         /** Places within it where curves are read. */
@@ -384,9 +398,10 @@ class Effects(private val session: Int = 0, private val onProblem: () -> Unit) {
         private const val TEST_DB = 12f
         /** Steps that a deep note can reach. */
         private const val NEAR = 6
-        private const val MAX_WIDE_DB = 6f
         /** Uneven, so that notes an octave apart don't all lean the same way. */
         private val WIDE_EDGES_HZ = listOf(300f, 560f, 900f, 1500f, 2400f, 3700f, 5600f, 8500f, 12500f)
+        /** How far each range from there on leans at 100%. */
+        private val WIDE_DB = listOf(5f, 3f, 2.5f, 2.5f, 3f, 6f, 7.5f, 7.5f, 7.5f)
 
         private val types by lazy {
             try {
@@ -411,6 +426,9 @@ class Effects(private val session: Int = 0, private val onProblem: () -> Unit) {
         /** Longer frames separate low notes better but delay the sound more. */
         private val FRAMES_MS = listOf(20f, 10f, 5f)
         private const val FINE_BANDS = 31
+        /** Together they stay just below the limiter. Deep notes need slower changes, or they crackle. */
+        private val RANGES = listOf(Range(160f, 8f, 120f, -9f), Range(800f, 6f, 100f, -13f), Range(3200f, 4f, 80f, -13f), Range(20000f, 2f, 60f, -13f))
+        private const val HOLD_RATIO = 6f
         private const val LEFTOVER_TRIES = 3
         /** Places within a fine band where the curve is read. */
         private const val POINTS = 5

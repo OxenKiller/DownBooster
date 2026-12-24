@@ -157,12 +157,10 @@ class MainActivity : BoostPage() {
 
     private fun addBoost() {
         boost.onSlide = {
-            tick(boost)
             setBoost(it / 2f, dragging = true)
         }
         boost.onRelease = ::askIfAudible
         boostDial.onTurn = {
-            tick(boostDial)
             setBoost(it / 2f, dragging = true)
         }
         boostDial.onRelease = ::askIfAudible
@@ -185,6 +183,7 @@ class MainActivity : BoostPage() {
 
     /** 0 to 100% is the media volume without boost; 200% is full volume with the highest boost. */
     private fun setLoudness(percent: Int) {
+        Vibes.turned(this, percent / 200f)
         val full = audio.getStreamMaxVolume(AudioManager.STREAM_MUSIC)
         setVolume(Math.round(full * minOf(percent, 100) / 100f))
         if (percent > 100) {
@@ -459,7 +458,7 @@ class MainActivity : BoostPage() {
             val strengths = resources.getStringArray(R.array.vibration_levels)
             choice(look, R.string.vibration, strengths.indices.toList(), { Booster.vibration }, {
                 Booster.changeSettings(vibration = it)
-                tick(boost)
+                Vibes.turned(this, 1f) // To try it.
             }) { strengths[it] }
             button(look, { getString(R.string.vibe_title) }) { open(VibrationActivity::class.java) }
         }

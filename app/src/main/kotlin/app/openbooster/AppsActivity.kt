@@ -91,7 +91,6 @@ class AppsActivity : PageActivity() {
         switch.setOnClickListener { Booster.choose(app, Booster.choiceFor(app).copy(boost = switch.isChecked)) }
         switch.countEveryTap()
         bar.onSlide = {
-            tick(bar)
             Booster.choose(app, Booster.choiceFor(app).copy(volume = it))
         }
         remove.setOnClickListener { Booster.changeApps(apps = Booster.apps - app) }

@@ -170,6 +170,7 @@ class KnobView(context: Context, attrs: AttributeSet?) : View(context, attrs) {
         if (target == value) return
         value = target
         onTurn(target)
+        Vibes.turned(context, target / max.toFloat())
     }
 
     private val bigStep get() = maxOf(1, max / 20)

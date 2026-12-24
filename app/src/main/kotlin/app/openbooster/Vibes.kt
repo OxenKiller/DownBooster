@@ -2,12 +2,16 @@
 package app.openbooster
 
 import android.content.Context
+import android.media.AudioAttributes
+import android.os.Build
+import android.os.SystemClock
+import android.os.VibrationAttributes
 import android.os.VibrationEffect
 import android.os.Vibrator
 import org.json.JSONException
 import org.json.JSONObject
 
-/** Vibrations drawn by the user, for this app's own events. */
+/** Vibrations: a pulse for every step of a control, and patterns drawn by the user for this app's own events. */
 object Vibes {
     /** Length of one step of a pattern. */
     const val STEP_MS = 50
@@ -40,6 +44,29 @@ object Vibes {
 
     fun happened(c: Context, event: Event) {
         chosen(event)?.let { play(c, saved.getValue(it)) }
+    }
+
+    /** For Light, Medium and Strong: how long one step of a control is felt, and how hard at its highest level. */
+    private val TURN_MS = longArrayOf(20, 30, 45)
+    private val TURN_STRENGTH = intArrayOf(150, 205, 255)
+    /** Shorter pauses would melt into one long buzz. */
+    private const val TURN_EVERY_MS = 60L
+    private var turnedAt = 0L
+
+    /** A control moved one step, to [level] from 0 to 1. The higher, the harder it is felt. */
+    fun turned(c: Context, level: Float) {
+        val chosen = Booster.vibration - 1
+        val now = SystemClock.uptimeMillis()
+        if (chosen !in TURN_MS.indices || now - turnedAt < TURN_EVERY_MS) return
+        val vibrator = vibrator(c) ?: return
+        turnedAt = now
+        val part = 0.45f + 0.55f * level.coerceIn(0f, 1f)
+        // Without strengths, only a longer time feels like more.
+        val effect = if (vibrator.hasAmplitudeControl()) VibrationEffect.createOneShot(TURN_MS[chosen], (TURN_STRENGTH[chosen] * part).toInt())
+        else VibrationEffect.createOneShot((TURN_MS[chosen] * 1.3f * part).toLong(), VibrationEffect.DEFAULT_AMPLITUDE)
+        // As a touch, so that the phone's own setting for touch vibration counts too.
+        if (Build.VERSION.SDK_INT >= 33) vibrator.vibrate(effect, VibrationAttributes.createForUsage(VibrationAttributes.USAGE_TOUCH))
+        else @Suppress("DEPRECATION") vibrator.vibrate(effect, AudioAttributes.Builder().setUsage(AudioAttributes.USAGE_ASSISTANCE_SONIFICATION).build())
     }
 
     fun available(c: Context) = vibrator(c)?.hasVibrator() == true

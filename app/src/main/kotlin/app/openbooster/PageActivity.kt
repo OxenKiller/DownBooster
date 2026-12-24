@@ -23,7 +23,6 @@ import android.text.SpannableString
 import android.text.style.ForegroundColorSpan
 import android.util.Log
 import android.view.Gravity
-import android.view.HapticFeedbackConstants
 import android.view.KeyEvent
 import android.view.View
 import android.view.ViewGroup
@@ -157,12 +156,15 @@ abstract class PageActivity : Activity() {
         bar.contentDescription = name
         bar.max = (range.last - range.first) / step
         bar.onSlide = {
-            tick(bar)
             set(range.first + it * step)
         }
         fun nudge(id: Int, by: Int, description: Int) = row.findViewById<View>(id).run {
             contentDescription = getString(description, name)
-            setOnClickListener { set((get() + by * press()).coerceIn(range)) }
+            setOnClickListener {
+                val new = (get() + by * press()).coerceIn(range)
+                if (new != get()) Vibes.turned(context, (new - range.first) / (range.last - range.first).toFloat())
+                set(new)
+            }
             countEveryTap()
         }
         nudge(R.id.less, -1, R.string.less)
@@ -312,16 +314,6 @@ abstract class PageActivity : Activity() {
             v.setPadding(bars.left, bars.top, bars.right, bars.bottom)
             insets
         }
-    }
-
-    protected fun tick(view: View) {
-        val strength = when (Booster.vibration) {
-            0 -> return
-            1 -> HapticFeedbackConstants.CLOCK_TICK
-            2 -> HapticFeedbackConstants.VIRTUAL_KEY
-            else -> HapticFeedbackConstants.LONG_PRESS
-        }
-        view.performHapticFeedback(strength)
     }
 
     protected fun message(title: Int, text: CharSequence) {

@@ -325,7 +325,7 @@ class FloatingButton(private val base: Context) {
                     handler.postDelayed(hold, HOLD_MS)
                 }
                 MotionEvent.ACTION_MOVE -> when {
-                    sliding -> if (reached(event) == null) slide(v, -dy)
+                    sliding -> if (reached(event) == null) slide(-dy)
                     dragging -> {
                         reached(event)
                         moveTo(fromX + dx.toInt(), fromY + dy.toInt())
@@ -364,13 +364,11 @@ class FloatingButton(private val base: Context) {
         }
 
         /** Half a dB for every few millimetres, up for louder. */
-        private fun slide(v: View, up: Float) {
+        private fun slide(up: Float) {
             val db = ((fromBoost + up / dp(DP_PER_DB)) * 2).roundToInt() / 2f
-            val before = Booster.sound.boost
-            if (db.coerceAtLeast(0f) == before) return
+            if (db.coerceAtLeast(0f) == Booster.sound.boost) return
             Booster.setBoost(base, db)
             view?.let(::showLevel) // At once, while the service waits for a pause in the changes.
-            if (Booster.sound.boost != before && Booster.vibration > 0) v.performHapticFeedback(HapticFeedbackConstants.CLOCK_TICK)
         }
 
         private fun moveTo(x: Int, y: Int) {

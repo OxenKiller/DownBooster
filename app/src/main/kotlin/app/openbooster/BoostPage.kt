@@ -181,7 +181,6 @@ abstract class BoostPage : PageActivity() {
         knob.contentDescription = getString(label)
         knob.max = 20
         knob.onSlide = {
-            tick(knob)
             set(with(it * 5))
         }
         view.findViewById<Button>(R.id.help).apply {
@@ -207,7 +206,6 @@ abstract class BoostPage : PageActivity() {
         knob.contentDescription = getString(label)
         knob.max = 20
         knob.onTurn = {
-            tick(knob)
             set(with(it * 5))
         }
         view.findViewById<Button>(R.id.help).apply {

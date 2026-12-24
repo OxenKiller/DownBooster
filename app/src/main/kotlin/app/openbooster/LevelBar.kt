@@ -248,11 +248,16 @@ class LevelBar(context: Context, attrs: AttributeSet?, accent: Int?) : View(cont
     private fun pageScrolls() = generateSequence(parent) { it.parent }.filterIsInstance<View>()
         .any { it.canScrollVertically(1) || it.canScrollVertically(-1) }
 
+    /** Where the last vibration was: a finger that goes on beyond a limit must not cause more. */
+    private var felt = -1
+
     private fun slideTo(new: Int) {
         val target = new.coerceIn(min, max)
         if (target == value) return
         if (palette != null) value = target // Nobody else keeps it up to date while sliding.
         onSlide(target)
+        if (target != felt) Vibes.turned(context, (target - min) / (max - min).toFloat())
+        felt = target
     }
 
     override fun onKeyDown(code: Int, event: KeyEvent): Boolean {

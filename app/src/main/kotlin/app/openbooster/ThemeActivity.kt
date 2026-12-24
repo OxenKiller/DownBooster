@@ -65,7 +65,6 @@ class ThemeActivity : BoostPage() {
         value = start
         text = "${start + 1}"
         onSlide = {
-            tick(this)
             text = "${it + 1}"
             choose(it)
         }

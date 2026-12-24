@@ -51,7 +51,7 @@ object Booster {
     var engine = Engine.AUTO
         private set
     /** Vibration when turning controls, from 0 (off) to 3 (strong). */
-    var vibration = 1
+    var vibration = 2
         private set
     /** Start with the last boost instead of 0 dB. */
     var memory = false
@@ -162,6 +162,7 @@ object Booster {
     fun change(new: Sound) {
         val before = sound
         sound = limited(new)
+        if (sound.boost != before.boost) Vibes.turned(context, sound.boost / maxBoost) // However it was changed.
         if (on && new.boost > sound.boost && before.boost < sound.boost) Vibes.happened(context, Vibes.Event.LIMIT)
         boosts[output] = sound.boost
         if (sound != before) unsaved = true
