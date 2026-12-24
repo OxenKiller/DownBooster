@@ -351,11 +351,7 @@ object Booster {
         override fun onAudioDevicesRemoved(removed: Array<out AudioDeviceInfo>) = devicesChanged()
     }
 
-    private val wakeEffects = Runnable {
-        val playing = audio.isMusicActive
-        val changed = (appEffects.values + effects).map { it.wake(playing) }.any { it }
-        if (changed) apply(stayPaused = true)
-    }
+    private val wakeEffects = Runnable { (appEffects.values + effects).forEach { it.wake() } }
 
     /** Android switches the virtualizer off again while it sets up the output for a new sound. */
     private fun wakeSoon() {

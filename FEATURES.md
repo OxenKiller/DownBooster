@@ -29,7 +29,7 @@ Status: **DONE** works, with a test or real-phone check as proof. **PARTLY** som
 | E1 | On/off switch | DONE | Phone |
 | E2 | Uses the phone's real bands and range | DONE | Phone; per-note measurement on emulator |
 | E3 | Bass boost knob | DONE | Emulator 9 and 17: dial or bar on the Equalizer page; steady to about 0.1 dB |
-| E4 | Virtualizer knob | PARTLY | Emulator 9 and 17, measured: sound from one side spreads to the other; on Bluetooth headphones no difference was heard, while another equalizer had it on already |
+| E4 | Virtualizer knob | PARTLY | Own widening without echo; measured on emulator 17: wider, with voices as loud and nearly as clean as before. Android's own virtualizer is only for phones that refuse it. Not yet heard on headphones |
 | E5 | Sub-bass control | DONE | Emulator 9 and 17, measured: about +13 dB at 31 Hz, also with the Automatic method |
 | E6 | Adjustable bass intensity | DONE | Emulator, measured at 31 Hz: 6, 12, 18 and 24 dB give +5.9, +11.8, +17.7 and +23.6 |
 | E7 | Short help notes | DONE | Emulator |
