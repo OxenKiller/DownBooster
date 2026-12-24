@@ -43,6 +43,9 @@ class Effects(private val session: Int = 0, private val onProblem: () -> Unit) {
     private val active = mutableMapOf<Kind, AudioEffect>()
 
     private var fineGains: List<List<Float>>? = null
+    /** Everything that [fineGains] were made from, to skip the work when only the boost changes. */
+    private var shapedFrom: List<Any>? = null
+    private var limiting: Boolean? = null
     /** Whether the phone's own virtualizer does anything, as far as it tells. */
     private var virtualizes = true
     /** How much we widen the sound ourselves, in percent. */
@@ -72,7 +75,8 @@ class Effects(private val session: Int = 0, private val onProblem: () -> Unit) {
         val sound = if (wanted.eqOn) wanted else Sound(boost = wanted.boost)
         this.bassDb = bassDb
         this.hz = hz
-        use(Kind.BOOST, true) { boost(sound, engine) }
+        // Effects work in the order they were made, so a new boost must come before the virtualizer.
+        if (active[Kind.BOOST] == null) use(Kind.BOOST, true) { boost(sound, engine) }
         use(Kind.SURROUND, sound.surround > 0 && AudioEffect.EFFECT_TYPE_VIRTUALIZER in types) { surround(sound.surround) }
         wide = when {
             active[Kind.SURROUND] == null || !virtualizes -> sound.surround
@@ -211,16 +215,20 @@ class Effects(private val session: Int = 0, private val onProblem: () -> Unit) {
         // There is never more than one, so its state isn't kept per kind.
         val fx = active[kind] as DynamicsProcessing? ?: newDynamics().also {
             fineGains = null
+            shapedFrom = null
+            limiting = null
             keep(kind, it)
         }
-        fx.setLimiterAllChannelsTo(
-            // It reacts to average loudness, so it needs this much room to keep short peaks from
-            // crackling. Untouched sound skips it.
-            DynamicsProcessing.Limiter(true, sound.copy(boost = maxOf(0f, sound.boost)) != Sound(eqOn = sound.eqOn), 0, 1f, 60f, 50f, -6f, 0f)
-        )
+        // It reacts to average loudness, so it needs this much room to keep short peaks from
+        // crackling. Untouched sound skips it.
+        val limits = sound.copy(boost = maxOf(0f, sound.boost)) != Sound(eqOn = sound.eqOn)
+        if (limits != limiting) fx.setLimiterAllChannelsTo(DynamicsProcessing.Limiter(true, limits, 0, 1f, 60f, 50f, -6f, 0f))
+        limiting = limits
         fx.setInputGainAllChannelsTo(sound.boost)
         check(abs(fx.getInputGainByChannelIndex(0) - sound.boost) < 0.1f) { "Gain ignored" }
 
+        val from = listOf(sound.copy(boost = 0f), wide, bassDb, hz)
+        if (from == shapedFrom) return
         // Each band is a separate call to the audio server, so send only what changed.
         val both = fineGains(sound)
         val gains = listOf(both.mapIndexed { i, db -> db + widening(i) }, both.mapIndexed { i, db -> db - widening(i) })
@@ -232,6 +240,7 @@ class Effects(private val session: Int = 0, private val onProblem: () -> Unit) {
             }
         }
         fineGains = gains
+        shapedFrom = from
     }
 
     /**

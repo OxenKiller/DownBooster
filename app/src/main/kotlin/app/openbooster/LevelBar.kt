@@ -33,7 +33,7 @@ class LevelBar(context: Context, attrs: AttributeSet?, accent: Int?) : View(cont
 
     /** Instead of the theme's accent. */
     var accent = accent
-        set(new) { field = new; invalidate() }
+        set(new) { if (field != new) { field = new; invalidate() } }
 
     enum class Form {
         /** Fills from the bottom, with [text] at its foot. */
@@ -45,12 +45,13 @@ class LevelBar(context: Context, attrs: AttributeSet?, accent: Int?) : View(cont
     }
 
     var form = Form.TALL
-        set(value) { field = value; invalidate() }
+        set(value) { if (field != value) { field = value; invalidate() } }
     var min = 0
+        set(value) { if (field != value) { field = value; invalidate() } }
     var max = 100
-        set(value) { field = value; invalidate() }
+        set(value) { if (field != value) { field = value; invalidate() } }
     var value = 0
-        set(new) { field = new; invalidate() }
+        set(new) { if (field != new) { field = new; invalidate() } }
     /** Shown on the bar and read aloud. */
     var text = ""
         set(new) {
@@ -60,14 +61,14 @@ class LevelBar(context: Context, attrs: AttributeSet?, accent: Int?) : View(cont
             invalidate()
         }
     var smallText = ""
-        set(new) { field = new; invalidate() }
+        set(new) { if (field != new) { field = new; invalidate() } }
     var name = ""
-        set(new) { field = new; invalidate() }
+        set(new) { if (field != new) { field = new; invalidate() } }
     var lit = true
-        set(new) { field = new; invalidate() }
+        set(new) { if (field != new) { field = new; invalidate() } }
     /** One color per value, to choose a color with. */
     var palette: IntArray? = null
-        set(new) { field = new; invalidate() }
+        set(new) { if (field != new) { field = new; invalidate() } }
     /** Only shows a level. */
     var readOnly = false
         set(new) { field = new; isFocusable = !new }
@@ -156,7 +157,7 @@ class LevelBar(context: Context, attrs: AttributeSet?, accent: Int?) : View(cont
 
     private fun drawTexts(canvas: Canvas, w: Float, h: Float, color: Int) {
         letters.color = color
-        letters.typeface = Typeface.create("sans-serif-medium", Typeface.NORMAL)
+        letters.typeface = MEDIUM
         fun fit(text: String, size: Float, room: Float) {
             letters.textSize = size
             letters.textSize *= minOf(1f, room / letters.measureText(text).coerceAtLeast(1f))
@@ -186,7 +187,7 @@ class LevelBar(context: Context, attrs: AttributeSet?, accent: Int?) : View(cont
                 val foot = h - edge
                 canvas.drawText(smallText, edge, foot, letters)
                 val above = foot - letters.textSize * 1.35f
-                letters.typeface = Typeface.create("sans-serif", Typeface.BOLD)
+                letters.typeface = BOLD
                 fit(text, h * 0.24f, w - edge * 2)
                 canvas.drawText(text, edge, above, letters)
             }
@@ -298,5 +299,7 @@ class LevelBar(context: Context, attrs: AttributeSet?, accent: Int?) : View(cont
     private companion object {
         /** In dp per millisecond. */
         const val SWIPE_SPEED = 0.5f
+        val MEDIUM: Typeface = Typeface.create("sans-serif-medium", Typeface.NORMAL)
+        val BOLD: Typeface = Typeface.create("sans-serif", Typeface.BOLD)
     }
 }

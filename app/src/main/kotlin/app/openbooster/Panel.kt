@@ -4,7 +4,6 @@ package app.openbooster
 import android.annotation.SuppressLint
 import android.content.Context
 import android.content.Intent
-import android.database.ContentObserver
 import android.graphics.PixelFormat
 import android.graphics.drawable.Drawable
 import android.media.AudioManager
@@ -37,9 +36,7 @@ class Panel(private val base: Context, private val type: Int, private val onHide
     private val handler = Handler(Looper.getMainLooper())
     private val hideLater = Runnable { hide() }
     private val listener: () -> Unit = { refresh() }
-    private val volumes = object : ContentObserver(handler) {
-        override fun onChange(selfChange: Boolean) = refresh()
-    }
+    private val volumes = VolumeObserver(handler, ::refresh)
     private var context: Context = base
     private var view: View? = null
     private var built = emptyList<Any>()
@@ -103,6 +100,7 @@ class Panel(private val base: Context, private val type: Int, private val onHide
         handler.removeCallbacks(hideLater)
         Booster.listeners -= listener
         base.contentResolver.unregisterContentObserver(volumes)
+        volumes.cancel()
         bars.clear()
         updates.clear()
         windows.removeView(old)

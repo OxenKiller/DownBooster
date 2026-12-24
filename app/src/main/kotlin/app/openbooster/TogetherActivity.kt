@@ -13,7 +13,7 @@ import kotlin.concurrent.thread
 /** Chooses apps that may play at the same time as others. */
 class TogetherActivity : PageActivity() {
     private lateinit var list: LinearLayout
-    private var listed: List<String>? = null
+    private var listed: List<Pair<String, Int>>? = null
     private var busy = false
 
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -32,34 +32,35 @@ class TogetherActivity : PageActivity() {
     }
 
     override fun show() {
-        val now = (Together.apps + Together.originals.keys).sortedBy { Apps.name(this, it).lowercase() }
+        val chosen = Together.apps
+        val now = (chosen + Together.originals.keys).sortedBy { Apps.name(this, it).lowercase() }
         // Also when only a setting changed outside the app.
-        val texts = now.map { it + state(it) }
-        if (texts != listed) {
-            listed = texts
+        val states = now.map { it to state(it, it in chosen) }
+        if (states != listed) {
+            listed = states
             list.removeAllViews()
-            now.forEach(::addRow)
+            for ((app, state) in states) addRow(app, state, app in chosen)
         }
         super.show()
     }
 
-    private fun state(app: String) = when {
-        app !in Together.apps -> R.string.together_undo_waiting
+    private fun state(app: String, chosen: Boolean) = when {
+        !chosen -> R.string.together_undo_waiting
         Together.mode(this, app) == "ignore" -> R.string.together_active
         else -> R.string.together_waiting
     }
 
-    private fun addRow(app: String) {
+    private fun addRow(app: String, state: Int, chosen: Boolean) {
         val row = layoutInflater.inflate(R.layout.slot_row, list, false)
         list.addView(row)
         val name = Apps.name(this, app)
-        row.findViewById<TextView>(R.id.slot_name).text = getString(R.string.setting, name, getString(state(app)))
+        row.findViewById<TextView>(R.id.slot_name).text = getString(R.string.setting, name, getString(state))
         row.findViewById<Button>(R.id.slot_up).visibility = android.view.View.GONE
         row.findViewById<Button>(R.id.slot_down).visibility = android.view.View.GONE
         row.findViewById<Button>(R.id.slot_toggle).apply {
-            text = if (app in Together.apps) "×" else "+"
-            contentDescription = getString(if (app in Together.apps) R.string.remove_app else R.string.add_slot, name)
-            setOnClickListener { Together.apps = if (app in Together.apps) Together.apps - app else Together.apps + app }
+            text = if (chosen) "×" else "+"
+            contentDescription = getString(if (chosen) R.string.remove_app else R.string.add_slot, name)
+            setOnClickListener { Together.apps = if (chosen) Together.apps - app else Together.apps + app }
         }
     }
 
@@ -99,17 +100,12 @@ class TogetherActivity : PageActivity() {
             changes.mapValues { (app, mode) -> helper.focus(app).takeIf { helper.setFocus(app, mode) } }
         }) { before ->
             busy = false
-            before.orEmpty().forEach { (app, old) -> if (old != null) record(app, old) }
+            Together.record(buildMap { before.orEmpty().forEach { (app, old) -> if (old != null) put(app, old) } })
             if (!on) Together.apps = emptySet()
             val worked = before != null && before.values.none { it == null }
             toast(if (worked) R.string.together_done else R.string.together_failed)
             show()
         }
-    }
-
-    /** Remembers the old setting of a changed app, or forgets one that was put back. */
-    private fun record(app: String, old: String) {
-        if (app in Together.originals) Together.forget(app) else Together.remember(app, old)
     }
 
     private fun withComputer(changes: Map<String, String>, on: Boolean) {
@@ -125,7 +121,7 @@ class TogetherActivity : PageActivity() {
             .setNeutralButton(R.string.together_did_it) { _, _ ->
                 // Trust Android rather than the button where it can tell us.
                 val done = changes.filter { (app, mode) -> Together.mode(this, app)?.let { it == mode } ?: true }
-                done.keys.forEach { record(it, before.getValue(it)) }
+                Together.record(before.filterKeys(done::containsKey))
                 if (!on && done.size == changes.size) Together.apps = emptySet()
                 toast(if (done.size == changes.size) R.string.together_done else R.string.together_failed)
             }

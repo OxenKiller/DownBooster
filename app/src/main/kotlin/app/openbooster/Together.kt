@@ -59,12 +59,13 @@ object Together {
         return wanted.minus(originals.keys).associateWith { "ignore" } + originals.filterKeys { it !in wanted }
     }
 
-    fun remember(app: String, before: String) {
-        originals = originals + (app to before)
-    }
-
-    fun forget(app: String) {
-        originals = originals - app
+    /**
+     * Remembers the old settings of changed apps, or forgets those that were put back. All at once,
+     * because every screen updates after each time this is saved.
+     */
+    fun record(before: Map<String, String>) {
+        val known = originals
+        originals = known - before.keys + (before - known.keys)
     }
 
     fun commands(changes: Map<String, String>) =

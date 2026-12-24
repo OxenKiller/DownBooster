@@ -96,11 +96,13 @@ abstract class BoostPage : PageActivity() {
     override fun show() {
         val sound = Booster.sound
         power.isChecked = Booster.on
-        power.text = if (Booster.bypassed) getString(R.string.paused)
-        else getString(if (Booster.on) R.string.on_for else R.string.off_for, getString(Booster.output.label))
+        power.put(
+            if (Booster.bypassed) getString(R.string.paused)
+            else getString(if (Booster.on) R.string.on_for else R.string.off_for, getString(Booster.output.label))
+        )
         findViewById<Button>(R.id.compare).apply {
             visibility = if (Booster.on) View.VISIBLE else View.INVISIBLE
-            setText(if (Booster.bypassed) R.string.hear_boosted else R.string.hear_original)
+            put(getString(if (Booster.bypassed) R.string.hear_boosted else R.string.hear_original))
         }
 
         boost.form = LevelBar.Form.HUGE
@@ -119,7 +121,7 @@ abstract class BoostPage : PageActivity() {
         boost.visibility = if (Options.boostBar) View.VISIBLE else View.GONE
         boostDial.visibility = if (Options.boostBar) View.GONE else View.VISIBLE
         findViewById<View>(R.id.player).visibility = if (Options.playerBar && playerFits) View.VISIBLE else View.GONE
-        findViewById<TextView>(R.id.player_text).setText(if (audio.isMusicActive) R.string.playing else R.string.tap_to_play)
+        findViewById<TextView>(R.id.player_text).put(getString(if (audio.isMusicActive) R.string.playing else R.string.tap_to_play))
         limitNote.visibility =
             if (Booster.on && sound.boost > Booster.WARN_ABOVE_DB) View.VISIBLE else View.GONE
         super.show()
@@ -145,7 +147,7 @@ abstract class BoostPage : PageActivity() {
             },
         )
         updates += {
-            reasons.text = missing.mapNotNull { it() }.joinToString("\n\n") { getString(it) }
+            reasons.put(missing.mapNotNull { it() }.joinToString("\n\n") { getString(it) })
             reasons.visibility = if (reasons.text.isEmpty()) View.GONE else View.VISIBLE
         }
     }
@@ -250,7 +252,8 @@ abstract class BoostPage : PageActivity() {
                 part.alpha = if (on) 1f else 0.4f
             }
             Booster.eqBands?.let { showEqualizer(it) }
-            name.text = presets().firstOrNull { it.second == shownEq() }?.first ?: getString(R.string.preset_custom)
+            val eq = shownEq()
+            name.put(presets().firstOrNull { it.second == eq }?.first ?: getString(R.string.preset_custom))
         }
     }
 
@@ -269,11 +272,19 @@ abstract class BoostPage : PageActivity() {
         return Booster.sound.eq.takeIf { it.size == count } ?: List(count) { 0f }
     }
 
+    private var presets = emptyList<Pair<String, List<Float>>>()
+    private var presetsFrom: Pair<EqBands, Map<String, List<Float>>>? = null
+
     /** Names and curves: the user's own first, then ours. */
     protected fun presets(): List<Pair<String, List<Float>>> {
         val bands = Booster.eqBands ?: return emptyList()
-        val saved = Booster.savedCurves.mapValues { Eq.adapt(it.value, bands) }.filterValues { it.isNotEmpty() }.toList()
-        return saved + resources.getStringArray(R.array.eq_presets).mapIndexed { i, name -> name to Eq.preset(i, bands) }
+        val from = bands to Booster.savedCurves
+        if (from != presetsFrom) {
+            presetsFrom = from
+            presets = from.second.mapValues { Eq.adapt(it.value, bands) }.filterValues { it.isNotEmpty() }.toList() +
+                resources.getStringArray(R.array.eq_presets).mapIndexed { i, name -> name to Eq.preset(i, bands) }
+        }
+        return presets
     }
 
     private fun showEqualizer(bands: EqBands) {
@@ -281,11 +292,11 @@ abstract class BoostPage : PageActivity() {
         val eq = shownEq()
         if (eqView.gains != eq) eqView.gains = eq
         val hz = eqView.bands.hz[eqView.selected]
-        bandText.text = getString(
+        bandText.put(getString(
             R.string.setting,
             if (hz >= 1000) getString(R.string.khz, short(hz / 1000)) else getString(R.string.hz, short(hz)),
             getString(R.string.db, eq[eqView.selected]),
-        )
+        ))
     }
 
     protected fun short(value: Float) = if (value % 1 == 0f) value.toInt().toString() else value.toString()

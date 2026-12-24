@@ -389,11 +389,11 @@ class MainActivity : BoostPage() {
             { Booster.engine.ordinal }, { Booster.changeSettings(engine = Engine.entries[it]) },
         ) { getString(Engine.entries[it].label) }
         val engineNote = note(boosting, R.string.engine_hint)
-        updates += {
+        update(boosting) {
             val hint = getString(R.string.engine_hint)
-            engineNote.text = Booster.activeEngine?.let {
+            engineNote.put(Booster.activeEngine?.let {
                 hint + " " + getString(R.string.engine_now, getString(it.label))
-            } ?: hint
+            } ?: hint)
         }
         note(boosting, R.string.outputs_hint)
 
@@ -428,7 +428,7 @@ class MainActivity : BoostPage() {
         val phoneLanguage = button(look, { inPhoneLanguage }) {
             if (Language.choose(this, Language.SYSTEM)) recreate() else show()
         }
-        updates += { phoneLanguage.visibility = if (Language.chosen(this) == Language.SYSTEM) View.GONE else View.VISIBLE }
+        update(look) { phoneLanguage.visibility = if (Language.chosen(this) == Language.SYSTEM) View.GONE else View.VISIBLE }
         button(look, { setting(R.string.theme, getString(Theme.chosen(this).label)) }) { open(ThemeActivity::class.java) }
         button(look, { getString(R.string.customize_eq) }) { openCustomize(Tab.EQUALIZER) }
         button(look, { getString(R.string.customize_boost) }) { openCustomize(Tab.BOOST) }
@@ -690,7 +690,7 @@ class MainActivity : BoostPage() {
     override fun show() {
         if (Options.tabs.none { it.button == tab }) openTab(Options.tabs.first().button) // Hidden just now.
         findViewById<TextView>(R.id.problems).apply {
-            text = BoosterService.problemText(this@MainActivity)
+            put(BoosterService.problemText(this@MainActivity))
             visibility = if (Booster.problems.isEmpty()) View.GONE else View.VISIBLE
         }
         val other = Booster.otherEqualizer
@@ -703,8 +703,6 @@ class MainActivity : BoostPage() {
         showSpectrum()
         super.show()
     }
-
-    /** Drops the decimals from whole numbers. */
 
     companion object {
         private const val ASK_MICROPHONE = 1

@@ -86,10 +86,9 @@ class AppSessions(private val context: Context, private val onChange: () -> Unit
     }
 
     fun start() {
-        if (!started) {
-            started = true
-            audio.registerAudioPlaybackCallback(players, handler)
-        }
+        if (started) return // From here on, the callback tells when to look again.
+        started = true
+        audio.registerAudioPlaybackCallback(players, handler)
         refreshSoon()
     }
 
@@ -108,7 +107,8 @@ class AppSessions(private val context: Context, private val onChange: () -> Unit
         refresh()
     }
 
-    private fun refreshSoon() {
+    fun refreshSoon() {
+        if (!started) return
         handler.removeCallbacks(refreshNow)
         handler.postDelayed(refreshNow, 60) // Starting a player causes several events at once.
     }

@@ -31,9 +31,9 @@ import kotlin.math.sin
 class KnobView(context: Context, attrs: AttributeSet?) : View(context, attrs) {
     /** Number of steps from the lowest to the highest value. */
     var max = 100
-        set(value) { field = value; invalidate() }
+        set(value) { if (field != value) { field = value; invalidate() } }
     var value = 0
-        set(new) { field = new; invalidate() }
+        set(new) { if (field != new) { field = new; invalidate() } }
     /** Shown in the middle and read aloud. */
     var text = ""
         set(new) {
@@ -44,12 +44,12 @@ class KnobView(context: Context, attrs: AttributeSet?) : View(context, attrs) {
         }
     /** Small, below [text]. */
     var smallText = ""
-        set(new) { field = new; invalidate() }
+        set(new) { if (field != new) { field = new; invalidate() } }
     /** Instead of the color of the bass dials. */
     var accent: Int? = Theme.exact(context, Part.DIALS)
-        set(new) { field = new; invalidate() }
+        set(new) { if (field != new) { field = new; invalidate() } }
     var lit = true
-        set(new) { field = new; invalidate() }
+        set(new) { if (field != new) { field = new; invalidate() } }
     var onTurn: (Int) -> Unit = {}
     var onRelease: () -> Unit = {}
 

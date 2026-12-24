@@ -13,8 +13,10 @@ class BoosterWidget : AppWidgetProvider() {
 
     companion object {
         fun refresh(base: Context) {
+            val manager = AppWidgetManager.getInstance(base) ?: return
+            val name = ComponentName(base, BoosterWidget::class.java)
+            if (manager.getAppWidgetIds(name).isEmpty()) return // Most people don't have one.
             val c = Language.wrap(base)
-            val manager = AppWidgetManager.getInstance(c) ?: return
             Booster.init(c)
             val views = RemoteViews(c.packageName, R.layout.widget).apply {
                 setTextViewText(
@@ -29,7 +31,7 @@ class BoosterWidget : AppWidgetProvider() {
                 setOnClickPendingIntent(R.id.widget_up, BoosterService.pending(c, BoosterService.UP))
                 setOnClickPendingIntent(R.id.widget_level, BoosterService.pending(c, BoosterService.TOGGLE))
             }
-            manager.updateAppWidget(ComponentName(c, BoosterWidget::class.java), views)
+            manager.updateAppWidget(name, views)
         }
     }
 }

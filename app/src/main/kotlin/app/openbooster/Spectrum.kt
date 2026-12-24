@@ -17,7 +17,7 @@ import kotlin.math.sqrt
 
 /** Optional bars that follow the music. Android measures them before the boost is added. */
 class SpectrumView(context: Context, attrs: AttributeSet?) : View(context, attrs) {
-    private val paint = Paint(Paint.ANTI_ALIAS_FLAG)
+    private val paint = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = Theme.exact(context, Part.SPECTRUM) ?: context.themeColor(R.attr.obAccent) }
     private val bars = FloatArray(BARS)
     /** What is on screen: glides to [bars] on every frame, as those change only 20 times a second. */
     private val drawn = FloatArray(BARS)
@@ -29,7 +29,7 @@ class SpectrumView(context: Context, attrs: AttributeSet?) : View(context, attrs
         override fun run() {
             val source = visualizer ?: return
             if (source.getFft(fft) == Visualizer.SUCCESS) measure(source.samplingRate / 1000)
-            invalidate()
+            if (!bars.contentEquals(drawn)) invalidate() // Nothing to draw in silence.
             postDelayed(this, 50)
         }
     }
@@ -72,8 +72,8 @@ class SpectrumView(context: Context, attrs: AttributeSet?) : View(context, attrs
     private fun measure(rate: Int) {
         val hzPerBin = rate.toFloat() / fft.size
         for (i in 0 until BARS) {
-            val from = (edge(i) / hzPerBin).toInt().coerceIn(1, fft.size / 2 - 1)
-            val to = (edge(i + 1) / hzPerBin).toInt().coerceIn(from + 1, fft.size / 2)
+            val from = (EDGES_HZ[i] / hzPerBin).toInt().coerceIn(1, fft.size / 2 - 1)
+            val to = (EDGES_HZ[i + 1] / hzPerBin).toInt().coerceIn(from + 1, fft.size / 2)
             var peak = 0f
             for (bin in from until to) peak = maxOf(peak, hypot(fft[2 * bin].toFloat(), fft[2 * bin + 1].toFloat()))
             val height = sqrt(peak / 128).coerceIn(0f, 1f) // Loud notes stand out, quiet ones still show.
@@ -81,10 +81,7 @@ class SpectrumView(context: Context, attrs: AttributeSet?) : View(context, attrs
         }
     }
 
-    private fun edge(i: Int) = 40f * 400f.pow(i / BARS.toFloat()) // 40 Hz to 16 kHz
-
     override fun onDraw(canvas: Canvas) {
-        paint.color = Theme.exact(context, Part.SPECTRUM) ?: context.themeColor(R.attr.obAccent)
         val slot = width / BARS.toFloat()
         if (glide()) postInvalidateOnAnimation()
         drawn.forEachIndexed { i, h ->
@@ -110,5 +107,7 @@ class SpectrumView(context: Context, attrs: AttributeSet?) : View(context, attrs
 
     private companion object {
         const val BARS = 24
+        /** Between the bars, from 40 Hz to 16 kHz. */
+        val EDGES_HZ = FloatArray(BARS + 1) { 40f * 400f.pow(it / BARS.toFloat()) }
     }
 }

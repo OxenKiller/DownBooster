@@ -12,7 +12,6 @@ import android.graphics.drawable.ColorDrawable
 import android.graphics.drawable.GradientDrawable
 import android.net.Uri
 import android.content.pm.PackageManager
-import android.database.ContentObserver
 import android.media.AudioManager
 import android.os.Build
 import android.os.Bundle
@@ -54,9 +53,7 @@ abstract class PageActivity : Activity() {
     /** Bring one control up to date each. */
     protected val updates = mutableListOf<() -> Unit>()
     private val listener = ::show
-    private val volumeObserver = object : ContentObserver(handler) {
-        override fun onChange(selfChange: Boolean) = show()
-    }
+    private val volumeObserver = VolumeObserver(handler, ::show)
 
     override fun attachBaseContext(base: Context) = super.attachBaseContext(Theme.base(Language.wrap(base)))
 
@@ -98,12 +95,24 @@ abstract class PageActivity : Activity() {
         open--
         Booster.listeners -= listener
         contentResolver.unregisterContentObserver(volumeObserver)
+        volumeObserver.cancel()
         Booster.refresh()
         super.onStop()
     }
 
     /** Called whenever anything may have changed. */
     protected open fun show() = updates.forEach { it() }
+
+    /** Adds to [updates] something inside [parent]. A closed card waits until it is opened, which updates everything again. */
+    protected fun update(parent: Int, action: () -> Unit) {
+        val holder = findViewById<View>(parent)
+        updates += { if (holder.tag != GROUP || holder.visibility == View.VISIBLE) action() }
+    }
+
+    /** Setting even the same text makes Android measure the page again. */
+    protected fun TextView.put(new: CharSequence) {
+        if (text.toString() != new.toString()) text = new
+    }
 
     protected fun slider(
         parent: Int, label: Int, range: IntRange, step: Int,
@@ -125,9 +134,10 @@ abstract class PageActivity : Activity() {
         }
         nudge(R.id.less, -1, R.string.less)
         nudge(R.id.more, +1, R.string.more)
-        updates += {
-            bar.value = (get() - range.first) / step
-            bar.text = format(get())
+        update(parent) {
+            val now = get()
+            bar.value = (now - range.first) / step
+            bar.text = format(now)
         }
     }
 
@@ -150,7 +160,7 @@ abstract class PageActivity : Activity() {
         switch.isSaveEnabled = false
         switch.setText(label)
         switch.setOnClickListener { set(switch.isChecked) }
-        updates += { switch.isChecked = get() }
+        update(parent) { switch.isChecked = get() }
     }
 
     /** "Name: value", with the value in color. */
@@ -185,10 +195,10 @@ abstract class PageActivity : Activity() {
         val flat = findViewById<View>(parent).tag == GROUP
         val button = add(parent, if (flat) R.layout.setting_flat else R.layout.setting) as Button
         button.setOnClickListener { action() }
-        updates += {
-            button.text = text()
+        update(parent) {
+            button.put(text())
             button.isEnabled = enabled()
-            button.alpha = if (enabled()) 1f else 0.4f
+            button.alpha = if (button.isEnabled) 1f else 0.4f
         }
         return button
     }
@@ -215,7 +225,7 @@ abstract class PageActivity : Activity() {
             val open = key in Options.openGroups
             body.visibility = if (open) View.VISIBLE else View.GONE
             card.findViewById<View>(R.id.group_arrow).rotation = if (open) 180f else 0f
-            about.text = summary()
+            about.put(summary())
             val state = getString(if (open) R.string.expanded else R.string.collapsed)
             if (Build.VERSION.SDK_INT >= 30) head.stateDescription = state
             else head.contentDescription = "${getString(title)}, ${about.text}, $state"

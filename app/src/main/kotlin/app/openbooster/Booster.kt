@@ -122,7 +122,7 @@ object Booster {
     fun lookForOthers() {
         if (on) others.lookSoon()
     }
-    private val front by lazy { FrontApp(context) { if (on && perApp) apply(stayPaused = true) else changed() } }
+    private val front by lazy { FrontApp(context) { if (on && perApp && !AppSessions.seesAll(context)) apply(stayPaused = true) else changed() } }
     private val appEffects = mutableMapOf<Int, Effects>()
     /** Boost used on each output since the booster was turned on. */
     private val boosts = mutableMapOf<Output, Float>()
@@ -161,15 +161,25 @@ object Booster {
         sound = limited(new)
         if (on && new.boost > sound.boost && before < sound.boost) Vibes.happened(context, Vibes.Event.LIMIT)
         if (!on) Vibes.happened(context, Vibes.Event.ON)
-        sound.save(prefs, output)
         boosts[output] = sound.boost
-        if (memory) prefs.edit().putFloat("boost.$output", sound.boost).apply()
+        unsaved = true
         if (on) applySoon() else {
             on = true
             apply()
             lookForOthers()
         }
         changed()
+    }
+
+    /** [sound] is newer than what is saved. Dragging changes it far more often than is worth writing. */
+    private var unsaved = false
+
+    /** Must run before [output] changes or the boost is reset. */
+    private fun saveSound() {
+        if (!unsaved) return
+        unsaved = false
+        sound.save(prefs, output)
+        if (memory) prefs.edit().putFloat("boost.$output", sound.boost).apply()
     }
 
     /** Turns the booster on from outside the app's own screens. */
@@ -191,6 +201,7 @@ object Booster {
     /** Releases every effect. The next start is at 0 dB again, unless booster memory is on. */
     fun turnOff() {
         if (on) Vibes.happened(context, Vibes.Event.OFF)
+        saveSound()
         on = false
         boosts.clear()
         sound = sound.copy(boost = remembered())
@@ -258,18 +269,25 @@ object Booster {
 
     // Saved equalizer curves
 
+    /** Read once, because every screen asks for them on every change. */
+    private var curves: Map<String, List<Float>>? = null
+
+    /** By name, in alphabetical order. */
     var savedCurves: Map<String, List<Float>>
-        get() = try {
-            val json = JSONObject(prefs.getString("curves", null) ?: "{}")
-            json.keys().asSequence().sorted().associateWith { Eq.fromJson(json[it] as JSONArray) }
-        } catch (e: JSONException) {
-            emptyMap()
-        }
-        set(curves) {
+        get() = curves ?: loadCurves().also { curves = it }
+        set(new) {
+            curves = new.toSortedMap()
             val json = JSONObject()
-            curves.forEach { (name, eq) -> json.put(name, Eq.toJson(eq)) }
+            new.forEach { (name, eq) -> json.put(name, Eq.toJson(eq)) }
             prefs.edit().putString("curves", json.toString()).apply()
         }
+
+    private fun loadCurves(): Map<String, List<Float>> = try {
+        val json = JSONObject(prefs.getString("curves", null) ?: "{}")
+        json.keys().asSequence().sorted().associateWith { Eq.fromJson(json[it] as JSONArray) }
+    } catch (e: JSONException) {
+        emptyMap()
+    }
 
     // Sleep timer
 
@@ -324,7 +342,10 @@ object Booster {
         if (on && !bypassed && sound.surround > 0) for (ms in WAKE_AFTER_MS) handler.postDelayed(wakeEffects, ms)
     }
 
-    private val changedLater = Runnable { changed() }
+    private val changedLater = Runnable {
+        if (on && perApp && !AppSessions.seesAll(context)) sessions.refreshSoon() // It asks Android what is playing, too.
+        changed()
+    }
 
     private val playbackCallback = object : AudioManager.AudioPlaybackCallback() {
         override fun onPlaybackConfigChanged(configs: MutableList<AudioPlaybackConfiguration>?) {
@@ -357,6 +378,7 @@ object Booster {
     private fun switchOutput() {
         val now = currentOutput()
         if (now == output) return
+        saveSound()
         output = now
         loadSound()
     }
@@ -433,6 +455,7 @@ object Booster {
         val paused = stayPaused && bypassed
         handler.removeCallbacks(applyNow)
         applyPending = false
+        saveSound()
         bypassed = false
         val before = problems.toMap()
         if (perApp) {
@@ -486,7 +509,9 @@ object Booster {
 
     /** Looks for playing apps again, for example after a permission was granted. */
     fun findApps() {
-        if (on && perApp) applySoon()
+        if (!on || !perApp) return
+        sessions.refreshSoon()
+        applySoon()
     }
 
     private fun loadApps(): Map<String, AppChoice> = try {

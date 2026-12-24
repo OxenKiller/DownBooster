@@ -72,7 +72,10 @@ class FloatingButton(private val base: Context) {
             look = wanted
             context = Theme.wrap(base, Part.Place.FLOAT)
         }
-        val shown = view ?: create() ?: return
+        showLevel(view ?: create() ?: return)
+    }
+
+    private fun showLevel(shown: TextView) {
         val boost = Booster.sound.boost
         shown.text = if (Booster.bypassed) context.getString(R.string.off)
         else if (boost % 1 == 0f) "+${boost.toInt()}" else "+%.1f".format(context.resources.configuration.locales[0], boost)
@@ -366,6 +369,7 @@ class FloatingButton(private val base: Context) {
             val before = Booster.sound.boost
             if (db.coerceAtLeast(0f) == before) return
             Booster.setBoost(base, db)
+            view?.let(::showLevel) // At once, while the service waits for a pause in the changes.
             if (Booster.sound.boost != before && Booster.vibration > 0) v.performHapticFeedback(HapticFeedbackConstants.CLOCK_TICK)
         }
 

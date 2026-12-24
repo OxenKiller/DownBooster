@@ -33,6 +33,8 @@ class FrontApp(private val context: Context, private val onChange: () -> Unit) {
 
     private val look = object : Runnable {
         override fun run() {
+            // Every app can be boosted by itself then. The volume keys look when they need to know.
+            if (AppSessions.seesAll(context)) return
             // Nothing can change with the screen off, and nothing matters in silence.
             val screenOn = power.isInteractive
             if (screenOn && audio.isMusicActive) read()
@@ -63,7 +65,7 @@ class FrontApp(private val context: Context, private val onChange: () -> Unit) {
 
     private fun read() {
         val now = System.currentTimeMillis()
-        val events = usage.queryEvents(since, now) ?: return
+        val events = usage.queryEvents(maxOf(since, now - LOOK_BACK_MS), now) ?: return
         since = now - OVERLAP_MS // Events can arrive a little late.
         var new = app
         val event = UsageEvents.Event()

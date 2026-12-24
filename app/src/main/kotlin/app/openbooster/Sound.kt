@@ -96,22 +96,21 @@ object Eq {
     /** Numbers of bands to choose from besides the phone's own. */
     val COUNTS = listOf(5, 10, 15, 31)
 
-    private val LAYOUTS = mapOf(
+    private val LAYOUTS: Map<Int, EqBands> = mapOf(
         5 to listOf(60, 230, 910, 3600, 14000),
         10 to listOf(31, 62, 125, 250, 500, 1000, 2000, 4000, 8000, 16000),
         15 to listOf(25, 40, 63, 100, 160, 250, 400, 630, 1000, 1600, 2500, 4000, 6300, 10000, 16000),
         31 to listOf(20, 25, 31, 40, 50, 63, 80, 100, 125, 160, 200, 250, 315, 400, 500, 630, 800, 1000, 1250, 1600,
             2000, 2500, 3150, 4000, 5000, 6300, 8000, 10000, 12500, 16000, 20000),
-    )
+    ).mapValues { (_, hz) -> EqBands(hz.map { it.toFloat() }, -RANGE_DB, RANGE_DB) }
 
     /** The bands for the chosen [count], or the phone's own (null when it has none) for 0. */
-    fun bands(count: Int): EqBands? =
-        LAYOUTS[count]?.let { hz -> EqBands(hz.map { it.toFloat() }, -RANGE_DB, RANGE_DB) } ?: Effects.bands
+    fun bands(count: Int): EqBands? = LAYOUTS[count] ?: Effects.bands
 
     /** Changes a curve made with another number of bands to fit [bands]. */
     fun adapt(eq: List<Float>, bands: EqBands): List<Float> {
         if (eq.isEmpty() || eq.size == bands.hz.size) return eq
-        val hz = Effects.bands?.hz?.takeIf { it.size == eq.size } ?: LAYOUTS[eq.size]?.map { it.toFloat() } ?: return emptyList()
+        val hz = Effects.bands?.hz?.takeIf { it.size == eq.size } ?: LAYOUTS[eq.size]?.hz ?: return emptyList()
         return fit(hz.zip(eq), bands)
     }
 
