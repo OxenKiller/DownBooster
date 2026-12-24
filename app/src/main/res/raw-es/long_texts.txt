@@ -96,7 +96,7 @@ Varias apps a la vez, volumen por app, cambiador de voz
 Botón flotante, panel de sonido, teclas de volumen
 Informar de un problema, consejos, preguntas, licencia
 Número de bandas, preajustes guardados, importar, copiar
-Mientras una app que controlas está abierta y suena, las teclas cambian su propio volumen y no el multimedia. Al 100% suben el volumen multimedia. Requiere el refuerzo y "Apps que reforzar" activados, y funciona mejor con acceso de uso.
+Mientras una app que controlas está abierta y suena, las teclas cambian su propio volumen y no el multimedia. Al 100% suben el volumen multimedia. Requiere el refuerzo y "Elegir qué apps reforzar" activados, y funciona mejor con acceso de uso.
 La primera se abre al iniciar la app. Refuerzo y Ajustes siempre se quedan.
 Dial o barra, barra del reproductor, espectro y el orden
 Los subgraves están desactivados: este teléfono no tiene el efecto necesario.

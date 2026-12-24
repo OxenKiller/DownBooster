@@ -1,0 +1,2 @@
+- All 38 translations checked again: names, numbers, warnings and button names.
+- Corrected wording in Chinese, Greek, Hindi, Hungarian, Italian, Nepali, Spanish and Swahili.

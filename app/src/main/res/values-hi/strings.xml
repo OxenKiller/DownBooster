@@ -134,9 +134,9 @@
     <string name="vibration">कंपन की ताकत</string>
     <string name="theme">थीम</string>
     <string name="theme_black_red">काला और लाल</string>
-    <string name="theme_light">हल्का</string>
-    <string name="theme_dark">गहरा</string>
-    <string name="theme_system">फ़ोन की तरह हल्का या गहरा</string>
+    <string name="theme_light">लाइट</string>
+    <string name="theme_dark">डार्क</string>
+    <string name="theme_system">फ़ोन की तरह लाइट या डार्क</string>
     <string name="language">भाषा</string>
     <string name="system_language">फ़ोन जैसी</string>
     <string name="spectrum">स्पेक्ट्रम बार</string>
@@ -331,7 +331,7 @@
     <string name="back_forest">जंगल का हरा</string>
     <string name="back_plum">बेर</string>
     <string name="back_coffee">कॉफ़ी</string>
-    <string name="back_light">हल्का</string>
+    <string name="back_light">लाइट</string>
     <string name="back_cream">क्रीम</string>
     <string name="back_phone_dark">वॉलपेपर के रंग, गहरे</string>
     <string name="back_phone_light">वॉलपेपर के रंग, हल्के</string>

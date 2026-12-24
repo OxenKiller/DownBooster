@@ -7,8 +7,8 @@
     <string name="speaker">स्पिकर</string>
     <string name="wired">तारवाला हेडफोन</string>
     <string name="bluetooth">ब्लुटुथ</string>
-    <string name="on_for">%1$s मा खुला</string>
-    <string name="off_for">%1$s मा बन्द</string>
+    <string name="on_for">%1$sमा खुला</string>
+    <string name="off_for">%1$sमा बन्द</string>
     <string name="off">बन्द</string>
     <string name="hear_original">मूल सुन्नुहोस्</string>
     <string name="hear_boosted">बूस्ट सुन्नुहोस्</string>
@@ -94,7 +94,7 @@
     <string name="check_no_permission">आवाज परीक्षणलाई माइक्रोफोन चाहिन्छ।</string>
     <string name="thanks">हुन्छ, धन्यवाद!</string>
     <string name="method_switched">अर्को विधिमा बदलियो</string>
-    <string name="set_boost">%1$s मा राख्नुहोस्</string>
+    <string name="set_boost">%1$sमा राख्नुहोस्</string>
     <string name="do_it_myself">म आफैँ गर्छु</string>
     <string name="sorry">माफ गर्नुहोस्, यो फोनका लागि सुधार चाहिन्छ</string>
     <string name="not_now">अहिले होइन</string>
@@ -169,7 +169,7 @@
     <string name="close">बन्द गर्नुहोस्</string>
     <string name="pause_boost">बूस्ट रोक्नुहोस् वा जारी राख्नुहोस्</string>
     <string name="boost_app">%1$s बूस्ट गर्नुहोस्</string>
-    <string name="volume_of">%1$s को भोल्युम</string>
+    <string name="volume_of">%1$sको भोल्युम</string>
     <string name="remove_app">%1$s हटाउनुहोस्</string>
     <string name="keys_label">DownBooster भोल्युम बटन</string>
     <string name="keys_description">भोल्युम बटनले DownBooster का स्लाइडर खोल्न र सङ्गीत नियन्त्रण गर्न दिन्छ। यसले भोल्युम बटन मात्र हेर्छ। यसले तपाईंको स्क्रिन पढ्न सक्दैन र कतै केही पठाउँदैन।</string>

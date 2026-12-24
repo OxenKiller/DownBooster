@@ -100,7 +100,7 @@
     <string name="group_panel_about">Floating button, sound panel, volume keys</string>
     <string name="group_help_about">Report an issue, tips, questions, license</string>
     <string name="group_eq_more_about">Number of bands, saved presets, import, copy</string>
-    <string name="key_app_hint" formatted="false">While an app you control is open and playing, the keys change its own volume and leave the media volume alone. At 100% they raise the media volume. Needs the booster and \"Apps to boost\" to be on, and works best with usage access.</string>
+    <string name="key_app_hint" formatted="false">While an app you control is open and playing, the keys change its own volume and leave the media volume alone. At 100% they raise the media volume. Needs the booster and \"Choose apps to boost\" to be on, and works best with usage access.</string>
     <string name="tabs_hint">The first one opens when you start the app. Boost and Settings always stay.</string>
     <string name="parts_about">Dial or bar, player bar, spectrum, and the order</string>
     <string name="no_sub_bass">Sub-bass is off: this phone doesn\'t have the effect it needs.</string>

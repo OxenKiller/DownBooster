@@ -84,8 +84,8 @@ A felvételek ebben az alkalmazásban maradnak, egyenként legfeljebb 3 percesek
 A kis másolat mutatja, hogyan fog kinézni. A be- és kikapcsoló mindig felül marad.
 Általában az egyik alkalmazás szünetel, ha elindul egy másik. Az itt kiválasztottak nem szakítják meg a többit, így mindkettő szól tovább.
 Ez mind a(z) %1$d alkalmazást kiválasztja. Egyesek nem fognak lejátszani. Visszavonhatod.
-Egy átlagos alkalmazás ezt nem módosíthatja. Egyszer USB-n csatlakoztatott számítógép kell hozzá, vagy ha jobban tetszik, az ingyenes Shizuku alkalmazás. Az Alkalmazás gomb megmutatja a parancsot.
-A Shizuku fut, így az Alkalmazás gomb közvetlenül működik.
+Egy átlagos alkalmazás ezt nem módosíthatja. Egyszer USB-n csatlakoztatott számítógép kell hozzá, vagy ha jobban tetszik, az ingyenes Shizuku alkalmazás. Az Alkalmaz gomb megmutatja a parancsot.
+A Shizuku fut, így az Alkalmaz gomb közvetlenül működik.
 Egyes alkalmazások így nem játszanak le, vagy elvesztik a médiagombjaikat. Ilyenkor vedd ki az alkalmazást, és alkalmazd újra. Kapcsold ki ezt a DownBooster eltávolítása előtt, mert a beállítás az Androidban marad.
 Nem minden alkalmazásnál sikerült. Nézd meg a listát, és próbáld újra.
 Csatlakoztasd a telefont számítógéphez USB-hibakereséssel, és ott futtasd ezt. Utána gyere vissza, és koppints a Kész gombra, hogy később visszavonható legyen.

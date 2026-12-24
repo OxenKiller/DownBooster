@@ -110,7 +110,7 @@ Con questo colore qualcosa potrebbe essere difficile da leggere.
 Pulsante mobile disattivato. Puoi riattivarlo in Impostazioni.
 Pulsante mobile nascosto. Torna quando apri DownBooster.
 Anche un altro equalizzatore è attivo per %1$s. Si somma a ciò che scegli qui, quindi le tue impostazioni possono suonare male o sembrare senza effetto. Disattivalo nelle impostazioni di %1$s, di solito in Equalizzatore, poi riavvia la riproduzione.
-Verranno eliminati tutte le impostazioni, i preset salvati, gli schemi di vibrazione e le registrazioni vocali, poi l'app si avvierà come appena installata. L'operazione non può essere annullata. Prima esporta o condividi ciò che vuoi conservare. Le autorizzazioni di Android non cambiano.
+Verranno eliminati impostazioni, preset salvati, schemi di vibrazione e registrazioni vocali, poi l'app si avvierà come appena installata. L'operazione non può essere annullata. Prima esporta o condividi ciò che vuoi conservare. Le autorizzazioni di Android non cambiano.
 Perché non è più forte?
 Alcuni telefoni ignorano l'effetto offerto da Android. In Impostazioni scegli il metodo Avanzato, poi misura la differenza nella pagina Test.
 Perché c'è poca differenza sopra +12 dB?

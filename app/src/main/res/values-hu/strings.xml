@@ -279,7 +279,7 @@
     <string name="panel_buttons">Panel gombjai</string>
     <string name="together_title">Több alkalmazás egyszerre</string>
     <string name="together_all">Összes alkalmazás kiválasztása</string>
-    <string name="together_apply">Alkalmazás</string>
+    <string name="together_apply">Alkalmaz</string>
     <string name="together_off">Kikapcsolás és minden visszaállítása</string>
     <string name="together_active">együtt szól</string>
     <string name="together_waiting">még nincs alkalmazva</string>
