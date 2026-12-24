@@ -65,7 +65,7 @@ Status: **DONE** works, with a test or real-phone check as proof. **PARTLY** som
 | S1 | Vibration strength, off to strong | PARTLY | Emulator: off sends nothing; light, medium and strong send three different vibrations. How they feel was not compared on phone |
 | S2 | Booster memory, off by default | DONE | Phone: off starts at 0 dB, on starts at the last boost |
 | S3 | Themes: light, dark, system, black with red | DONE | Emulator 9 and 17: 11 ready-made themes in a drop-down, and any hex color for each part; colors that would hide something are refused |
-| S4 | 28 languages, and a button back to the phone's language | DONE | Emulator, Android 9 and 17: main pages opened in every language, right to left included; button tested both ways. Wording not checked by native speakers |
+| S4 | 34 languages, and a button back to the phone's language | DONE | Emulator, Android 9 and 17: main pages opened in every language, right to left included; button tested both ways. Wording not checked by native speakers |
 | S4b | Warning when another equalizer changes the same sound | DONE | Emulator, Android 9 and 17: shown for Android's own equalizer, can be kept, gone when it is switched off |
 | S5 | Spectrum bars, off by default, explained first | DONE | Emulator 9 and 17: switched on, removed and moved in Customize this page; smooth at the full frame rate |
 | S6 | FAQ, license, permission list, phone tips | DONE | Phone |

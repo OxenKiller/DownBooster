@@ -2,3 +2,4 @@
 - Clearer at high boost, above all on phones that process sound in short steps, such as Pixels.
 - Samsung, Xiaomi, Huawei, OPPO, vivo and others: tells you when the phone closed the app, and opens the right setting.
 - Words no longer break in the middle on small phones or with large text.
+- New languages: Malay, Swahili, Hungarian, Bulgarian and Serbian in both alphabets.

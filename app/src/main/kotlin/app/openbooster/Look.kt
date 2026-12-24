@@ -20,6 +20,7 @@ object Language {
     private val TAGS = listOf(
         "en", "es", "pt-BR", "fr", "de", "it", "ru", "uk", "pl", "nl", "tr", "id", "vi", "ar", "fa", "he", "hi",
         "zh-Hans", "zh-Hant", "ja", "ko", "ro", "cs", "sv", "el", "th", "bn", "ur",
+        "ms", "sw", "hu", "bg", "sr", "sr-Latn",
     )
 
     /** How many entries [ALL] has, known without the slow part. */

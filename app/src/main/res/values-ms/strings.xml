@@ -1,0 +1,526 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="boost">Penguat</string>
+    <string name="equalizer">Ekualiser</string>
+    <string name="settings">Tetapan</string>
+    <string name="back">Kembali</string>
+    <string name="speaker">pembesar suara</string>
+    <string name="wired">fon kepala berwayar</string>
+    <string name="bluetooth">Bluetooth</string>
+    <string name="on_for">Hidup untuk %1$s</string>
+    <string name="off_for">Mati untuk %1$s</string>
+    <string name="off">Mati</string>
+    <string name="hear_original">Dengar asal</string>
+    <string name="hear_boosted">Dengar dikuatkan</string>
+    <string name="db">%1$+.1f dB</string>
+    <string name="percent">%1$d%%</string>
+    <string name="hz">%1$s Hz</string>
+    <string name="khz">%1$s kHz</string>
+    <string name="media_volume">Kelantangan media</string>
+    <string name="previous">Lagu sebelumnya</string>
+    <string name="play">Main atau jeda</string>
+    <string name="next">Lagu seterusnya</string>
+    <string name="less">Kurangkan %1$s</string>
+    <string name="more">Tambah %1$s</string>
+    <string name="band_previous">Jalur lebih rendah</string>
+    <string name="band_next">Jalur lebih tinggi</string>
+    <string name="band_down">Turunkan jalur</string>
+    <string name="band_up">Naikkan jalur</string>
+    <string name="presets">Pratetap</string>
+    <string name="save">Simpan</string>
+    <string name="name">Nama</string>
+    <string name="save_hint">Menyimpan dengan nama sedia ada akan menggantikannya.</string>
+    <string name="copy">Salin lengkung</string>
+    <string name="paste">Tampal lengkung</string>
+    <string name="copied">Lengkung disalin</string>
+    <string name="paste_failed">Papan keratan tiada lengkung GraphicEQ.</string>
+    <string name="paste_hint">Seret merentasi bar untuk melukis lengkung, atau tampal lengkung GraphicEQ, seperti pembetulan fon kepala daripada projek AutoEq.</string>
+    <string name="bass">Penguat bes</string>
+    <string name="surround">Virtualizer</string>
+    <string name="max_boost">Penguatan maksimum</string>
+    <string name="timer">Pemasa tidur</string>
+    <string name="minutes">%1$d min</string>
+    <string name="outputs_hint">Pembesar suara, fon kepala berwayar dan Bluetooth masing-masing mengingati tetapan bunyi sendiri.</string>
+    <string name="setting">%1$s: %2$s</string>
+    <string name="boost_off">Penguat mati</string>
+    <string name="boost_level">Penguat %1$+.1f dB</string>
+    <string name="output_timer">%1$s, mati dalam %2$d min</string>
+    <string name="quieter">Lebih perlahan</string>
+    <string name="louder">Lebih kuat</string>
+    <string name="turn_off">Matikan</string>
+    <string name="channel">Kawalan penguat</string>
+    <string name="widget_description">Ubah penguatan dari skrin utama anda</string>
+    <string-array name="eq_presets">
+        <item>Rata</item>
+        <item>Bes</item>
+        <item>Dalam</item>
+        <item>Trebel</item>
+        <item>Vokal</item>
+        <item>Rock</item>
+        <item>Pop</item>
+        <item>Hip Hop</item>
+        <item>R&amp;B</item>
+        <item>Jazz</item>
+        <item>Blues</item>
+        <item>Klasik</item>
+        <item>Piano</item>
+        <item>Akustik</item>
+        <item>Folk</item>
+        <item>Country</item>
+        <item>Latin</item>
+        <item>Tarian</item>
+        <item>Elektronik</item>
+        <item>Heavy Metal</item>
+        <item>Lounge</item>
+        <item>Bilik kecil</item>
+        <item>Bilik besar</item>
+        <item>Dewan</item>
+    </string-array>
+    <string name="headphone_hint">Virtualizer paling jelas pada fon kepala. Pembesar suara telefon terlalu kecil untuk memainkan sub-bes.</string>
+    <string name="eq_missing">Telefon ini tiada ekualiser yang boleh digunakan oleh DownBooster.</string>
+    <string name="effect_failed">%1$s tidak berfungsi: telefon ini menolaknya.</string>
+    <string name="effect_taken">%1$s tidak berfungsi: apl audio lain telah mengambil alih kawalan. Tutup apl itu, kemudian matikan dan hidupkan semula DownBooster.</string>
+    <string name="engine">Kaedah penguatan</string>
+    <string name="automatic">Automatik</string>
+    <string name="loudness_enhancer">Standard (LoudnessEnhancer)</string>
+    <string name="dynamics_processing">Lanjutan (DynamicsProcessing)</string>
+    <string name="engine_hint">Jika penguat atau ekualiser tiada kesan, pilih Lanjutan. Android boleh menyenyapkan kaedah yang satu lagi semasa apl muzik menggunakan ekualisernya sendiri. Mengubah ini menetapkan penguatan kembali ke 0 dB.</string>
+    <string name="engine_now">Sedang digunakan: %1$s.</string>
+    <string name="audible_title">Bolehkah anda mendengar penguatannya?</string>
+    <string name="audible_message">Android kadangkala mengabaikan penguatan tanpa memberitahu apl ini. Jika bunyinya tidak lebih kuat, DownBooster boleh menggunakan kaedah lain.</string>
+    <string name="audible_yes">Ya</string>
+    <string name="audible_no">Tidak, tukar kaedah</string>
+    <string name="check">Ujian</string>
+    <string name="check_hint">Mengukur kekuatan sebenar pembesar suara anda, dengan dan tanpa penguat. Ia menjeda muzik anda dan memainkan dengung tetap selama kira-kira 15 saat pada kelantangan media semasa. Pastikan telefon tidak bergerak di dalam bilik yang senyap, dan jangan tutup pembesar suara atau mikrofon.</string>
+    <string name="check_start">Mulakan ujian bunyi</string>
+    <string name="check_stop">Henti</string>
+    <string name="check_now">Aras langsung</string>
+    <string name="check_original">Asal</string>
+    <string name="check_boosted">Dikuatkan</string>
+    <string name="check_idle">Hidupkan penguat, kemudian mulakan ujian.</string>
+    <string name="check_comparing">Sedang membandingkan. Dengung akan bertukar antara asal dan dikuatkan selama kira-kira 15 saat.</string>
+    <string name="check_result">Diukur %1$s, penguatan ditetapkan pada %2$s.</string>
+    <string name="check_works">Penguat berfungsi.</string>
+    <string name="check_partly">Lebih kuat, tetapi kurang daripada yang ditetapkan. Pembesar suara mungkin sudah di hadnya, atau bilik bising. Cuba kelantangan media yang lebih rendah.</string>
+    <string name="check_switch">Penguatan tidak sampai ke pembesar suara. Dalam Tetapan, tukar kaedah penguatan kepada Lanjutan, kemudian semak semula.</string>
+    <string name="check_nothing">Tiada perbezaan jelas. Pembesar suara mungkin sudah di hadnya. Rendahkan kelantangan media dan semak semula.</string>
+    <string name="check_silent">Mikrofon tidak mendengar apa-apa. Pastikan akses mikrofon dihidupkan dalam tetapan pantas telefon anda.</string>
+    <string name="check_failed">Mikrofon atau pembesar suara tidak tersedia. Apl lain atau panggilan mungkin sedang menggunakannya.</string>
+    <string name="check_no_permission">Ujian bunyi memerlukan mikrofon.</string>
+    <string name="check_needs_boost">Naikkan penguatan sekurang-kurangnya kepada +3 dB dahulu.</string>
+    <string name="check_needs_speaker">Ini hanya berfungsi dengan pembesar suara telefon.</string>
+    <string name="check_needs_volume">Naikkan sedikit kelantangan media dahulu.</string>
+    <string name="check_noisy">Bilik lebih kuat daripada telefon, jadi ini tidak dapat diukur. Naikkan kelantangan media atau cari tempat yang lebih senyap, kemudian semak semula.</string>
+    <string name="check_privacy">Hanya kekuatan bunyi diukur. Tiada bunyi dirakam atau disimpan, dan apl ini tiada akses internet. Aras adalah relatif, bukan meter bunyi yang ditentukur.</string>
+    <string name="thanks">Baik, terima kasih!</string>
+    <string name="method_switched">Bertukar kepada kaedah lain</string>
+    <string name="method_switched_message">Penguatan kembali pada 0 dB. Sekarang naikkan kepada %1$s dan dengar semula.</string>
+    <string name="set_boost">Tetapkan %1$s</string>
+    <string name="do_it_myself">Saya buat sendiri</string>
+    <string name="sorry">Maaf, telefon ini perlukan pembaikan</string>
+    <string name="sorry_message">Kedua-dua kaedah tidak berfungsi. Laporan dengan model telefon anda membantu kami membaikinya.</string>
+    <string name="not_now">Bukan sekarang</string>
+    <string name="report">Laporkan masalah</string>
+    <string name="report_public">Membuka GitHub akan menyalin laporan ini, tetapi tidak menghantar apa-apa. Jika anda mahu melaporkannya, tampalkannya di sana. Laporan GitHub adalah awam dan memerlukan akaun GitHub. Baca dahulu:</string>
+    <string name="report_copy_only">Tiada apa-apa dihantar. Anda boleh menyalin laporan ini dan berkongsi sendiri:</string>
+    <string name="copy_report">Salin</string>
+    <string name="open_github">Buka GitHub</string>
+    <string name="report_copied">Laporan disalin</string>
+    <string name="open_for_more">Buka apl untuk melebihi +12 dB.</string>
+    <string name="floating">Butang terapung</string>
+    <string name="floating_hint">Butang kecil di atas apl lain semasa penguat hidup. Ketik untuk peluncur, seret untuk mengalihkannya, atau tahan dan luncurkan ke atas atau bawah untuk mengubah penguatan. Lepaskan pada × untuk menyembunyikannya sehingga anda membuka DownBooster semula, atau pada tanda kuasa untuk mematikannya.</string>
+    <string name="floating_permission">Benarkan DownBooster dipaparkan di atas apl lain, kemudian kembali ke sini.</string>
+    <string name="limit_note">Kebanyakan muzik sudah hampir maksimum, jadi penguatan melebihi +12 dB terutamanya membantu audio yang perlahan.</string>
+    <string name="loud_title">Lebih daripada +12 dB?</string>
+    <string name="loud_warning">Penguatan sebanyak ini boleh memesongkan bunyi, dan boleh merosakkan pembesar suara dan pendengaran anda. Naikkan perlahan-lahan.</string>
+    <string name="loud_accept">Benarkan</string>
+    <string name="loud_decline">Kekal pada +12 dB</string>
+    <string name="mute">Senyap</string>
+    <string name="max">Maks</string>
+    <string name="eq_switch">Ekualiser dan bes</string>
+    <string name="manage">Pratetap saya</string>
+    <string name="import_file">Import pratetap</string>
+    <string name="export_file">Eksport pratetap</string>
+    <string name="use_preset">Guna</string>
+    <string name="replace_preset">Ganti dengan lengkung semasa</string>
+    <string name="rename">Namakan semula</string>
+    <string name="delete">Padam</string>
+    <string name="no_saved">Anda belum menyimpan sebarang pratetap.</string>
+    <string name="name_taken">Pratetap lain sudah menggunakan nama itu.</string>
+    <string name="wrong_bands">Pratetap itu dibuat untuk ekualiser yang berbeza.</string>
+    <string name="file_failed">Fail itu tidak dapat digunakan.</string>
+    <string name="exported">Pratetap dieksport</string>
+    <string name="imported">Pratetap diimport: %1$d</string>
+    <string name="sub_bass">Sub-bes</string>
+    <string name="help_for">Tentang %1$s</string>
+    <string name="bass_help">Menguatkan nada rendah, seperti dram dan gitar bes. Jika bunyi berkeretak, rendahkannya.</string>
+    <string name="sub_bass_help">Menaikkan nada yang paling dalam sahaja. Pembesar suara telefon tidak dapat memainkannya, jadi gunakan fon kepala yang baik atau pembesar suara besar.</string>
+    <string name="surround_help">Menjadikan bunyi lebih luas, seolah-olah muzik berada di sekeliling anda. Berfungsi pada fon kepala dan pembesar suara, dan paling jelas pada fon kepala.</string>
+    <string name="clear_voices">Suara jelas</string>
+    <string name="clear_voices_about">Menguatkan pertuturan perlahan dan menahan bunyi kuat yang tiba-tiba. Sesuai untuk filem, podcast dan lewat malam.</string>
+    <string name="no_surround">Virtualizer mati: telefon ini tiada kesan itu.</string>
+    <string name="no_bass">Bes mati: telefon ini tiada kesan itu.</string>
+    <string name="paused">Penguat dijeda</string>
+    <string name="turn_on">Hidupkan</string>
+    <string name="stop">Henti</string>
+    <string name="memory">Ingat penguatan saya</string>
+    <string name="memory_hint">Mati: setiap permulaan pada 0 dB. Hidup: bermula pada penguatan terakhir anda, tetapi tidak melebihi +12 dB.</string>
+    <string name="bass_intensity">Keamatan bes</string>
+    <string name="vibration">Kekuatan getaran</string>
+    <string name="theme">Tema</string>
+    <string name="theme_black_red">Hitam dan merah</string>
+    <string name="theme_light">Cerah</string>
+    <string name="theme_dark">Gelap</string>
+    <string name="theme_system">Cerah atau gelap, seperti telefon</string>
+    <string name="language">Bahasa</string>
+    <string name="system_language">Sama seperti telefon</string>
+    <string name="spectrum">Bar spektrum</string>
+    <string name="spectrum_hint">Bar pada halaman Penguat yang mengikut muzik, diukur sebelum penguatan.</string>
+    <string name="spectrum_explanation">Android meminta kebenaran mikrofon sebelum mana-mana apl boleh melihat bunyi yang dimainkan. Bar membaca muzik itu sendiri, bukan mikrofon. Tiada apa-apa dirakam atau disimpan, dan apl ini tiada akses internet.</string>
+    <string name="spectrum_no_permission">Bar spektrum memerlukan kebenaran mikrofon.</string>
+    <string name="spectrum_failed">Telefon ini tidak membenarkan bar spektrum.</string>
+    <string name="go_on">Teruskan</string>
+    <string name="faq">Soal jawab</string>
+    <string name="permissions">Kebenaran</string>
+    <string name="source">Kod sumber</string>
+    <string name="source_unpublished">Kod sumber belum diterbitkan dalam talian.</string>
+    <string name="license">Lesen: AGPL-3.0-or-later</string>
+    <string name="why_audio">Menggunakan penguat dan ekualiser, serta mengubah kelantangan media.</string>
+    <string name="why_service">Mengekalkan penguat hidup semasa anda menggunakan apl lain.</string>
+    <string name="why_notifications">Pilihan. Memaparkan kawalan penguat dalam pemberitahuan.</string>
+    <string name="why_overlay">Pilihan. Hanya untuk butang terapung.</string>
+    <string name="why_microphone">Pilihan. Hanya untuk ujian bunyi, bar spektrum dan penukar suara. Hanya penukar suara menyimpan bunyi, dan hanya apabila anda menekan Rakam.</string>
+    <string name="why_unknown">Ditambah oleh Android, tidak digunakan oleh apl ini.</string>
+    <string name="no_internet">DownBooster tiada kebenaran internet, jadi ia tidak boleh menghantar apa-apa ke mana-mana.</string>
+    <string-array name="vibration_levels">
+        <item>Mati</item>
+        <item>Ringan</item>
+        <item>Sederhana</item>
+        <item>Kuat</item>
+    </string-array>
+    <string-array name="faq">
+        <item>Mengapa tidak lebih kuat?</item>
+        <item>Sesetengah telefon mengabaikan kesan yang disediakan Android. Dalam Tetapan, tukar kaedah penguatan kepada Lanjutan, kemudian gunakan halaman Ujian untuk mengukur perbezaannya.</item>
+        <item>Mengapa perbezaannya kecil melebihi +12 dB?</item>
+        <item>Kebanyakan muzik sudah hampir maksimum, jadi tiada ruang lagi. Penguatan lebih terutamanya membantu video dan rakaman yang perlahan.</item>
+        <item>Adakah ia selamat?</item>
+        <item>Bunyi kuat boleh merosakkan pendengaran anda, dan penguatan tinggi boleh merosakkan pembesar suara kecil. Naikkan perlahan-lahan dan rendahkan jika berkeretak.</item>
+        <item>Apakah fungsi butang pantas?</item>
+        <item>Sehingga 100%, ia menetapkan kelantangan media tanpa penguatan. Melebihi 100%, ia menetapkan kelantangan media penuh serta penguatan, sehingga maksimum anda.</item>
+        <item>Mengapa ekualiser berhenti?</item>
+        <item>Apl audio lain mungkin telah mengambil alih, atau apl muzik anda menggunakan ekualisernya sendiri. Tutup apl lain itu, atau pilih Lanjutan.</item>
+        <item>Adakah ia menguatkan panggilan telefon?</item>
+        <item>Tidak. Android tidak membenarkan apl mengubah bunyi panggilan.</item>
+        <item>Mengapa penguatan bermula pada 0 dB?</item>
+        <item>Supaya tetapan yang kuat tidak mengejutkan anda. Anda boleh menghidupkan Ingat penguatan saya dalam Tetapan.</item>
+    </string-array>
+    <string name="tips">Petua untuk telefon ini</string>
+    <string name="app_settings">Tetapan apl</string>
+    <string name="background_start">Mula di latar belakang</string>
+    <string name="floating_unavailable">Telefon ini tidak membenarkan apl memaparkan butang terapung.</string>
+    <string name="tip_samsung">Samsung: jika penguatan berbunyi pelik atau tiada kesan, buka Tetapan &gt; Bunyi dan getaran &gt; Kualiti dan kesan bunyi. Matikan Dolby Atmos, dan jika ada peningkat UHQ, tetapkannya kepada peningkatan bit sahaja. Apl Sound Assistant juga boleh mengganggu.</string>
+    <string name="tip_xiaomi">Xiaomi, Redmi dan POCO: jika penguat atau ekualiser tiada kesan, cari Dolby Atmos atau kesan bunyi dalam Tetapan dan matikannya. Jika penguat berhenti sendiri, benarkan Automula dan tetapkan penjimat bateri untuk apl ini kepada tiada sekatan.</string>
+    <string name="tip_oppo">OnePlus, OPPO dan realme: jika penguat atau ekualiser tiada kesan, cari Dolby Atmos atau OReality dalam Tetapan dan matikannya. Jika penguat berhenti sendiri, benarkan aktiviti latar belakang untuk apl ini dalam tetapan baterinya.</string>
+    <string name="tip_huawei">Huawei dan Honor: jika penguat atau ekualiser tiada kesan, cari kesan bunyi seperti Histen dalam Tetapan dan matikannya. Jika penguat berhenti sendiri, tetapkan apl ini untuk diurus secara manual di bawah Pelancaran apl dan benarkan ia berjalan di latar belakang.</string>
+    <string name="tip_sony">Sony: jika penguat atau ekualiser tiada kesan, matikan Dolby Atmos, DSEE dan kesan audio yang serupa dalam tetapan bunyi.</string>
+    <string name="tip_dolby">Jika penguat atau ekualiser tiada kesan, cari Dolby Atmos, kesan bunyi atau peningkatan audio dalam Tetapan dan matikannya.</string>
+    <string name="tip_other_apps">Tiada perubahan langsung? Pilih Lanjutan sebagai kaedah penguatan, dan tutup apl ekualiser atau penguat lain. Kemudian gunakan halaman Ujian untuk melihat sama ada penguatan sampai ke pembesar suara anda.</string>
+    <string name="tip_battery">Berhenti sendiri? Banyak telefon menutup apl untuk menjimatkan bateri. Buka tetapan apl ini di bawah dan benarkan penggunaan bateri tanpa sekatan.</string>
+    <string name="tip_bluetooth">Berfungsi pada pembesar suara tetapi tidak pada Bluetooth atau penyesuai USB? Sesetengah telefon tidak dapat menggunakan kesan pada bunyi resolusi tinggi. Pilih codec Bluetooth yang lebih ringkas, seperti SBC, atau matikan output resolusi tinggi.</string>
+    <string name="panel">Panel bunyi</string>
+    <string name="floating_button">Butang terapung</string>
+    <string name="slot_media">Media</string>
+    <string name="slot_apps">Apl yang bermain</string>
+    <string name="slot_ring">Deringan</string>
+    <string name="slot_notification">Pemberitahuan</string>
+    <string name="slot_alarm">Penggera</string>
+    <string name="slot_call">Panggilan</string>
+    <string name="apps_short">Apl</string>
+    <string name="open_short">Buka</string>
+    <string name="close">Tutup</string>
+    <string name="pause_boost">Jeda atau sambung penguatan</string>
+    <string name="boost_app">Kuatkan %1$s</string>
+    <string name="volume_of">Kelantangan %1$s</string>
+    <string name="remove_app">Alih keluar %1$s</string>
+    <string name="needs_dnd">Android melindungi kelantangan ini. Anda boleh membenarkan akses Jangan Ganggu di bawah Tetapan, Panel dan kekunci kelantangan.</string>
+    <string name="keys_label">Kekunci kelantangan DownBooster</string>
+    <string name="keys_description">Membolehkan kekunci kelantangan membuka peluncur DownBooster dan mengawal muzik anda. Ia hanya mengendalikan kekunci kelantangan. Ia tidak boleh membaca skrin anda dan tidak menghantar apa-apa ke mana-mana.</string>
+    <string name="keys_explanation">Android hanya membenarkan perkhidmatan kebolehcapaian menggunakan kekunci kelantangan. DownBooster menggunakannya untuk kekunci itu sahaja: ia tidak boleh membaca skrin anda, dan apl ini tiada akses internet.\n\nPada halaman seterusnya, pilih Kekunci kelantangan DownBooster dan hidupkannya. Jika Android mengatakan ia tetapan terhad, buka Maklumat apl untuk DownBooster, ketik menu di bahagian atas dan pilih Benarkan tetapan terhad, kemudian cuba lagi.</string>
+    <string name="apps_title">Kelantangan dan penguatan setiap apl</string>
+    <string name="per_app">Pilih apl untuk dikuatkan</string>
+    <string name="per_app_hint">Mati: semua yang anda dengar dikuatkan. Hidup: setiap apl boleh dikuatkan atau tidak, dengan kelantangannya sendiri. Ini berfungsi semasa penguat hidup.</string>
+    <string name="reach_all">Setiap apl yang memainkan bunyi boleh dikawal secara berasingan, kecuali beberapa permainan dan bunyi sistem.</string>
+    <string name="reach_front">Pemain muzik yang memperkenalkan diri dikawal secara berasingan. Untuk apl lain, pilihan anda digunakan pada semua bunyi semasa apl itu terbuka.</string>
+    <string name="reach_players">Kini hanya pemain muzik yang memperkenalkan diri kepada Android boleh dikawal. Ketik di bawah untuk mencapai apl lain.</string>
+    <string name="access">Capai lebih banyak apl</string>
+    <string name="access_hint">Akses penggunaan membolehkan DownBooster melihat apl yang terbuka, supaya pilihan anda digunakan semasa anda memakainya. Ia tidak digunakan untuk perkara lain.\n\nUntuk mengawal setiap apl secara berasingan, walaupun di latar belakang, sambungkan telefon ke komputer dengan penyahpepijatan USB sekali dan jalankan:\n\n%1$s</string>
+    <string name="usage_access">Akses penggunaan</string>
+    <string name="copy_command">Salin perintah</string>
+    <string name="command_copied">Perintah disalin</string>
+    <string name="boost_others">Kuatkan semua apl lain</string>
+    <string name="boost_others_hint">Untuk apl tanpa pilihan sendiri.</string>
+    <string name="add_app">Tambah apl</string>
+    <string name="app_playing">Sedang dimainkan</string>
+    <string name="panel_title">Panel bunyi dan kekunci kelantangan</string>
+    <string name="panel_hint">Panel dibuka dari butang terapung, dan dari kekunci kelantangan jika anda menghidupkannya.</string>
+    <string name="preview">Tunjukkan panel</string>
+    <string name="volume_keys">Kekunci kelantangan</string>
+    <string name="key_panel">Buka panel ini dengan kekunci kelantangan</string>
+    <string name="key_panel_hint">Panggilan, skrin kunci dan kamera mengekalkan kekunci kelantangan Android.</string>
+    <string name="key_shortcuts">Pintasan kekunci kelantangan</string>
+    <string name="key_shortcuts_hint">Tahan kelantangan naik untuk lagu seterusnya, tahan kelantangan turun untuk lagu sebelumnya, atau tekan kedua-duanya untuk main atau jeda.</string>
+    <string name="sliders">Peluncur</string>
+    <string name="sliders_hint">Tambah, alih keluar dan susun semula paparan panel. Anda juga boleh menahan ikon atau butang dalam panel dan menyeretnya.</string>
+    <string name="dual">Peluncur berkembar</string>
+    <string name="dual_hint" formatted="false">Memaparkan kelantangan apl di sebelah kelantangan media apabila ia di bawah 100% dan apl itu tiada peluncur sendiri.</string>
+    <string name="dnd_access">Benarkan akses Jangan Ganggu</string>
+    <string name="dnd_hint">Hanya diperlukan untuk meluncurkan kelantangan deringan atau pemberitahuan ke senyap.</string>
+    <string name="looks">Gaya panel</string>
+    <string name="look_color">Warna</string>
+    <string name="look_light">Cahaya</string>
+    <string name="look_texture">Tekstur</string>
+    <string name="look_size">Saiz</string>
+    <string name="look_side">Sisi</string>
+    <string name="move_up">Alihkan %1$s ke atas</string>
+    <string name="move_down">Alihkan %1$s ke bawah</string>
+    <string name="add_slot">Tambah %1$s</string>
+    <string name="no_setting">Telefon ini tiada halaman tetapan itu.</string>
+    <string name="boost_step">Langkah butang penguat</string>
+    <string name="volume_step">Langkah butang kelantangan</string>
+    <string name="step_hint">Perubahan bagi setiap tekanan butang + atau −. Langkah kelantangan juga digunakan pada kekunci kelantangan apabila ia membuka panel.</string>
+    <string name="manner">Senyapkan media dalam mod senyap</string>
+    <string name="manner_hint">Menyenyapkan media pada pembesar suara semasa telefon dalam mod senyap atau getar. Berfungsi semasa penguat atau panel kekunci kelantangan hidup.</string>
+    <string name="type_gain">Gandaan dalam dB</string>
+    <string name="eq_bands">Bilangan jalur</string>
+    <string name="eq_bands_phone">Milik telefon ini (%1$d)</string>
+    <string name="eq_bands_hint">Lebih banyak jalur memberi kawalan lebih halus. Kaedah Lanjutan memainkan kesemuanya; kaedah lain menyesuaikannya dengan jalur telefon. Jalur terendah bertindih sebahagiannya pada sesetengah telefon.</string>
+    <string name="why_dnd">Pilihan. Hanya untuk meluncurkan kelantangan deringan atau pemberitahuan ke senyap.</string>
+    <string name="why_usage">Pilihan. Hanya untuk melihat apl yang terbuka apabila anda memilih apl untuk dikuatkan.</string>
+    <string name="why_dump">Pilihan, dan hanya komputer boleh memberikannya. Mencari bunyi setiap apl, untuk menguatkan apl secara berasingan.</string>
+    <string-array name="panel_colors">
+        <item>Warna tema</item>
+        <item>Merah</item>
+        <item>Jingga</item>
+        <item>Kuning</item>
+        <item>Hijau</item>
+        <item>Biru</item>
+        <item>Ungu</item>
+        <item>Putih</item>
+    </string-array>
+    <string-array name="panel_lights">
+        <item>Mati</item>
+        <item>Cahaya</item>
+        <item>Cahaya bernafas</item>
+    </string-array>
+    <string-array name="panel_textures">
+        <item>Kosong</item>
+        <item>Garisan</item>
+        <item>Anyaman</item>
+        <item>Titik</item>
+    </string-array>
+    <string-array name="panel_sizes">
+        <item>Kecil</item>
+        <item>Sederhana</item>
+        <item>Besar</item>
+    </string-array>
+    <string-array name="panel_sides">
+        <item>Terdekat</item>
+        <item>Kiri</item>
+        <item>Kanan</item>
+    </string-array>
+    <string name="vibe_title">Corak getaran</string>
+    <string name="vibe_hint">Lukis pada garis masa: kiri ke kanan ialah 2 saat, lebih tinggi lebih kuat. Atau bina dengan butang, sepersepuluh saat setiap kali.</string>
+    <string name="vibe_no_strength">Lukis pada garis masa: kiri ke kanan ialah 2 saat. Telefon ini hanya boleh bergetar pada satu kekuatan, jadi rendah, tengah dan tinggi terasa sama.</string>
+    <string name="vibe_missing">Telefon ini tiada motor getaran, jadi corak boleh dilukis tetapi tidak dirasai.</string>
+    <string name="vibe_timeline">Garis masa getaran</string>
+    <string name="vibe_none">Jeda</string>
+    <string name="vibe_low">Rendah</string>
+    <string name="vibe_mid">Tengah</string>
+    <string name="vibe_high">Tinggi</string>
+    <string name="vibe_try">Cuba</string>
+    <string name="vibe_clear">Kosongkan</string>
+    <string name="vibe_edit">Edit</string>
+    <string name="vibe_full">Corak sudah penuh. Ia boleh bertahan 2 saat.</string>
+    <string name="vibe_empty">Lukis sesuatu dahulu.</string>
+    <string name="vibe_nothing">Anda belum menyimpan sebarang corak.</string>
+    <string name="when_on">Apabila penguat hidup</string>
+    <string name="when_off">Apabila penguat mati</string>
+    <string name="when_limit">Apabila penguatan mencapai hadnya</string>
+    <string name="vibe_scope">Ini hanya untuk DownBooster. Ia tidak mengubah nada dering anda atau apl lain.</string>
+    <string name="voice_title">Penukar suara</string>
+    <string name="voice_hint">Rakam suara anda, pilih kesan, kemudian main, simpan atau kongsi. Ia berfungsi pada rakaman yang dibuat di sini, bukan pada panggilan atau dalam apl lain: Android tidak membenarkan apl mengubah mikrofon apl lain.</string>
+    <string name="voice_record">Rakam</string>
+    <string name="voice_stop">Henti merakam</string>
+    <string name="voice_effect">Kesan</string>
+    <string name="voice_none">Tiada</string>
+    <string name="voice_robot">Robot</string>
+    <string name="voice_deep">Garau</string>
+    <string name="voice_high">Nyaring</string>
+    <string name="voice_echo">Gema</string>
+    <string name="voice_lofi">Lo-fi</string>
+    <string name="voice_name">%1$s (%2$d:%3$02d)</string>
+    <string name="voice_play">Main</string>
+    <string name="voice_share">Kongsi</string>
+    <string name="voice_saved">Rakaman disimpan</string>
+    <string name="voice_failed">Rakaman gagal. Apl lain atau panggilan mungkin sedang menggunakan mikrofon.</string>
+    <string name="voice_no_microphone">Penukar suara memerlukan mikrofon.</string>
+    <string name="voice_delete_all">Padam semua rakaman</string>
+    <string name="voice_delete_sure">Ini tidak boleh dibuat asal.</string>
+    <string name="voice_privacy">Rakaman kekal dalam apl ini, sehingga 3 minit setiap satu, sehingga anda memadamnya atau membuang apl. Mikrofon hanya hidup semasa anda merakam.</string>
+    <string name="why_vibrate">Memainkan corak getaran yang anda buat.</string>
+    <string name="customize">Sesuaikan halaman ini</string>
+    <string name="customize_hint">Salinan kecil menunjukkan rupanya nanti. Suis hidup/mati sentiasa kekal di atas.</string>
+    <string name="customize_reset">Kembali ke susun atur asal</string>
+    <string name="section_knob">Kawalan penguat</string>
+    <string name="section_quick">Butang kelantangan pantas</string>
+    <string name="section_player">Bar pemain di bawah</string>
+    <string name="section_bass">Bes dan virtualizer</string>
+    <string name="section_presets">Pratetap ekualiser</string>
+    <string name="panel_buttons">Butang panel</string>
+    <string name="together_title">Main beberapa apl serentak</string>
+    <string name="together_hint">Biasanya satu apl berhenti seketika apabila apl lain bermula. Apl yang dipilih di sini tidak lagi mengganggu yang lain, jadi kedua-duanya terus bermain.</string>
+    <string name="together_all">Pilih semua apl</string>
+    <string name="together_all_sure">Ini memilih kesemua %1$d apl. Sesetengahnya mungkin enggan bermain. Anda boleh membuat asalnya.</string>
+    <string name="together_apply">Gunakan</string>
+    <string name="together_off">Matikan dan pulihkan semuanya</string>
+    <string name="together_needs">Apl biasa tidak dibenarkan mengubah ini. Ia memerlukan komputer yang disambungkan sekali melalui USB, atau apl Shizuku percuma jika anda mahu. Gunakan akan memaparkan perintahnya.</string>
+    <string name="together_shizuku">Shizuku sedang berjalan, jadi Gunakan berfungsi terus.</string>
+    <string name="together_warning">Sesetengah apl enggan bermain begini, atau kehilangan butang medianya. Jika itu berlaku, alih keluar apl dan gunakan semula. Matikan ini sebelum membuang DownBooster, kerana tetapan kekal dalam Android.</string>
+    <string name="together_active">bermain bersama</string>
+    <string name="together_waiting">belum digunakan</string>
+    <string name="together_undo_waiting">akan dipulihkan</string>
+    <string name="together_done">Selesai</string>
+    <string name="together_failed">Itu tidak berjaya untuk setiap apl. Semak senarai dan cuba lagi.</string>
+    <string name="together_computer">Sambungkan telefon ke komputer dengan penyahpepijatan USB dan jalankan ini di sana. Kemudian kembali dan ketik Selesai, supaya ia boleh dibuat asal nanti.</string>
+    <string name="together_did_it">Selesai</string>
+    <string name="use_shizuku">Guna Shizuku</string>
+    <string name="why_shizuku">Pilihan. Hanya jika anda menggunakan apl Shizuku: membolehkan DownBooster memintanya membuat perubahan yang anda pilih.</string>
+    <string name="effect_blocked">%1$s mungkin tidak berfungsi: Android masih memegang kesan dari sebelum apl ini dihentikan. Mulakan semula telefon, atau kuatkan apl satu demi satu.</string>
+    <string name="panel_buttons_hint">Tambah, alih keluar atau alihkannya. Tanpa Tutup, ketik di mana-mana di luar panel untuk menutupnya.</string>
+    <string name="loud_ask">Tanya sebelum melebihi +12 dB</string>
+    <string name="group_boost">Penguat</string>
+    <string name="group_boost_about">Maksimum, bes, kaedah</string>
+    <string name="group_volume">Kelantangan</string>
+    <string name="group_volume_about">Mod senyap, saiz setiap langkah</string>
+    <string name="group_tools">Apl dan alat</string>
+    <string name="group_tools_about">Beberapa apl serentak, kelantangan setiap apl, penukar suara</string>
+    <string name="group_panel">Kawalan terapung</string>
+    <string name="group_panel_about">Butang terapung, panel bunyi, kekunci kelantangan</string>
+    <string name="group_look">Rupa dan rasa</string>
+    <string name="group_look_about">Bahasa, tema, susun atur halaman, getaran</string>
+    <string name="group_help">Bantuan dan perihal</string>
+    <string name="group_help_about">Laporkan isu, petua, soalan, lesen</string>
+    <string name="group_eq_more">Lagi pilihan ekualiser</string>
+    <string name="group_eq_more_about">Bilangan jalur, pratetap disimpan, import, salin</string>
+    <string name="group_sliders_about">Pilih dan susun semula</string>
+    <string name="group_looks_about">Warna, cahaya, tekstur, saiz, sisi</string>
+    <string name="group_keys_about">Buka panel, langkau lagu</string>
+    <string name="expanded">Dikembangkan</string>
+    <string name="collapsed">Diruntuhkan</string>
+    <string name="add_app_plus">+ Tambah apl</string>
+    <string name="access_ways">Cara mencapai lebih banyak apl</string>
+    <string name="customize_boost">Susun tab dan halaman Penguat</string>
+    <string name="key_app">Kekunci kelantangan mengawal apl yang terbuka</string>
+    <string name="key_app_hint" formatted="false">Semasa apl yang anda kawal terbuka dan bermain, kekunci mengubah kelantangannya sendiri dan tidak menyentuh kelantangan media. Pada 100%, ia menaikkan kelantangan media. Memerlukan penguat dan \"Pilih apl untuk dikuatkan\" dihidupkan, dan paling baik dengan akses penggunaan.</string>
+    <string name="tabs">Tab</string>
+    <string name="tabs_about">Susunan Penguat, Ekualiser dan Ujian</string>
+    <string name="tabs_hint">Yang pertama dibuka apabila anda memulakan apl. Penguat dan Tetapan sentiasa kekal.</string>
+    <string name="parts">Halaman Penguat</string>
+    <string name="parts_about">Dail atau bar, bar pemain, spektrum, dan susunannya</string>
+    <string name="group_timer">Pemasa tidur dan ingat penguatan</string>
+    <string name="group_timer_about">Pemasa: %1$s · Ingat: %2$s</string>
+    <string name="yes_on">Hidup</string>
+    <string name="no_sub_bass">Sub-bes mati: telefon ini tiada kesan yang diperlukannya.</string>
+    <string name="volume">Kelantangan</string>
+    <string name="theme_amoled">Hitam AMOLED</string>
+    <string name="theme_phone">Warna kertas dinding</string>
+    <string name="theme_midnight">Tengah malam</string>
+    <string name="theme_forest">Hutan</string>
+    <string name="theme_plum">Plum</string>
+    <string name="theme_sunset">Matahari terbenam</string>
+    <string name="theme_cream">Krim</string>
+    <string name="theme_own">Tema saya</string>
+    <string name="theme_own_about">Latar belakang dan warna utama</string>
+    <string name="background">Latar belakang</string>
+    <string name="back_amoled">Hitam AMOLED</string>
+    <string name="back_black">Hitam dengan kad kelabu</string>
+    <string name="back_dark">Kelabu gelap</string>
+    <string name="back_midnight">Biru tengah malam</string>
+    <string name="back_forest">Hijau hutan</string>
+    <string name="back_plum">Plum</string>
+    <string name="back_coffee">Kopi</string>
+    <string name="back_light">Cerah</string>
+    <string name="back_cream">Krim</string>
+    <string name="back_phone_dark">Warna kertas dinding, gelap</string>
+    <string name="back_phone_light">Warna kertas dinding, cerah</string>
+    <string name="accent">Warna utama</string>
+    <string name="accent_shade">Rona gelap terang</string>
+    <string name="accent_hint">Jika sesuatu warna sukar dibaca pada latar belakang, rona terdekat yang boleh dibaca digunakan.</string>
+    <string-array name="eq_dial_styles">
+        <item>Dail</item>
+        <item>Bar</item>
+    </string-array>
+    <string name="save_preset">Simpan sebagai pratetap</string>
+    <string name="preset_custom">Tersuai</string>
+    <string name="eq_part_bands">Peluncur jalur</string>
+    <string name="eq_part_fine">Laras halus satu jalur</string>
+    <string name="eq_size">Ketinggian peluncur jalur</string>
+    <string name="customize_eq">Susun halaman Ekualiser</string>
+    <string name="customize_eq_hint">Salinan kecil menunjukkan rupanya nanti. Pratetap dan suis sentiasa kekal di atas.</string>
+    <string name="customize_eq_parts">Bahagian halaman</string>
+    <string name="customize_eq_parts_about">Alihkan, sembunyikan atau kembalikannya</string>
+    <string name="part_card">Kad</string>
+    <string name="part_bar">Butang dan bar kosong</string>
+    <string name="part_line">Sempadan kad</string>
+    <string name="part_text">Teks</string>
+    <string name="part_dim">Teks kecil</string>
+    <string name="part_on_accent">Teks pada warna utama</string>
+    <string name="part_panel_back">Latar belakang panel</string>
+    <string name="part_panel_bar">Butang panel dan bar kosong</string>
+    <string name="part_panel_accent">Bar dan cahaya panel</string>
+    <string name="part_panel_text">Teks panel</string>
+    <string name="part_float_back">Latar belakang butang terapung</string>
+    <string name="part_float_edge">Tepi butang terapung</string>
+    <string name="part_float_text">Teks butang terapung</string>
+    <string name="part_widget_back">Latar belakang widget</string>
+    <string name="part_widget_text">Teks widget</string>
+    <string name="part_widget_level">Aras penguatan widget</string>
+    <string name="exact_colors">Warna panel dan butang (heks)</string>
+    <string name="exact_panel_about">Sebarang warna untuk panel dan butang terapung</string>
+    <string name="exact_page">Mengubah salah satu daripadanya menjadikannya sebahagian daripada Tema saya. Warna yang dibiarkan pada Automatik menyesuaikan diri dengan yang lain.</string>
+    <string name="exact_pieces">Warna dail dan bar (heks)</string>
+    <string name="exact_windows">Warna terapung dan widget (heks)</string>
+    <string name="exact_reset">Semua warna kembali ke automatik</string>
+    <string name="color_auto">Automatik</string>
+    <string name="color_hint">#RRGGBB</string>
+    <string name="color_hue">Rona</string>
+    <string name="color_strength">Kekuatan</string>
+    <string name="color_light">Kecerahan</string>
+    <string name="color_format">Taip enam digit daripada 0 hingga 9 dan A hingga F, seperti FF3B3B.</string>
+    <string name="color_unseen">Ini tidak boleh digunakan: sesuatu akan menjadi tidak kelihatan.</string>
+    <string name="color_hard">Sesuatu mungkin sukar dibaca dengan warna ini.</string>
+    <string name="color_fine">Mudah dibaca.</string>
+    <string name="floating_removed">Butang terapung dimatikan. Anda boleh menghidupkannya semula dalam Tetapan.</string>
+    <string-array name="boost_shapes">
+        <item>Dail bulat</item>
+        <item>Bar besar</item>
+    </string-array>
+    <string name="tap_to_play">Ketik untuk memainkan muzik</string>
+    <string name="playing">Sedang dimainkan</string>
+    <string name="theme_ready">Tema sedia guna</string>
+    <string name="exact_page_title">Warna halaman (heks)</string>
+    <string name="exact_page_about">Latar belakang, kad, butang dan teks</string>
+    <string name="exact_pieces_about">Penguat, bes, ekualiser dan spektrum</string>
+    <string name="exact_windows_about">Panel bunyi, butang terapung dan widget</string>
+    <string name="floating_hide">Sembunyikan buat masa ini</string>
+    <string name="floating_off">Matikan</string>
+    <string name="floating_hidden">Butang terapung disembunyikan. Ia kembali apabila anda membuka DownBooster.</string>
+    <string name="other_eq">Ekualiser lain juga hidup untuk %1$s. Ia bertambah pada pilihan anda di sini, jadi tetapan anda boleh berbunyi pelik atau seolah-olah tiada kesan. Matikannya dalam tetapan %1$s, biasanya di bawah Ekualiser, kemudian main semula.</string>
+    <string name="open_app">Buka %1$s</string>
+    <string name="keep_both">Kekalkan kedua-duanya</string>
+    <string name="manage_vibes">Corak saya yang disimpan</string>
+    <string name="phone_language">Guna bahasa telefon</string>
+    <string name="reset_app">Tetapkan semula apl</string>
+    <string name="reset_message">Ini memadam semua tetapan, pratetap yang disimpan, corak getaran dan rakaman suara, kemudian memulakan apl seolah-olah baru dipasang. Anda tidak boleh membuat asal. Eksport atau kongsi dahulu apa yang mahu disimpan. Kebenaran Android kekal seperti sedia ada.</string>
+    <string name="reset_now">Padam dan mulakan semula</string>
+</resources>

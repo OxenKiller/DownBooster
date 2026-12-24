@@ -1,0 +1,526 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="boost">Kuongeza sauti</string>
+    <string name="equalizer">Kisawazishi</string>
+    <string name="settings">Mipangilio</string>
+    <string name="back">Rudi</string>
+    <string name="speaker">spika</string>
+    <string name="wired">vipokea sauti vya waya</string>
+    <string name="bluetooth">Bluetooth</string>
+    <string name="on_for">Imewashwa: %1$s</string>
+    <string name="off_for">Imezimwa: %1$s</string>
+    <string name="off">Imezimwa</string>
+    <string name="hear_original">Sikia ya asili</string>
+    <string name="hear_boosted">Sikia iliyoongezwa</string>
+    <string name="db">%1$+.1f dB</string>
+    <string name="percent">%1$d%%</string>
+    <string name="hz">%1$s Hz</string>
+    <string name="khz">%1$s kHz</string>
+    <string name="media_volume">Sauti ya media</string>
+    <string name="previous">Wimbo uliotangulia</string>
+    <string name="play">Cheza au sitisha</string>
+    <string name="next">Wimbo unaofuata</string>
+    <string name="less">Punguza %1$s</string>
+    <string name="more">Ongeza %1$s</string>
+    <string name="band_previous">Bendi ya chini</string>
+    <string name="band_next">Bendi ya juu</string>
+    <string name="band_down">Punguza bendi</string>
+    <string name="band_up">Ongeza bendi</string>
+    <string name="presets">Mipangilio tayari</string>
+    <string name="save">Hifadhi</string>
+    <string name="name">Jina</string>
+    <string name="save_hint">Kuhifadhi kwa jina lililopo kutalibadilisha.</string>
+    <string name="copy">Nakili mchoro</string>
+    <string name="paste">Bandika mchoro</string>
+    <string name="copied">Mchoro umenakiliwa</string>
+    <string name="paste_failed">Ubao wa kunakili hauna mchoro wa GraphicEQ.</string>
+    <string name="paste_hint">Buruta kwenye pau ili kuchora, au bandika mchoro wa GraphicEQ, kama marekebisho ya vipokea sauti kutoka mradi wa AutoEq.</string>
+    <string name="bass">Kuongeza besi</string>
+    <string name="surround">Virtualizer</string>
+    <string name="max_boost">Kiwango cha juu</string>
+    <string name="timer">Kipima muda cha kulala</string>
+    <string name="minutes">dakika %1$d</string>
+    <string name="outputs_hint">Spika, vipokea sauti vya waya na Bluetooth kila kimoja hukumbuka mipangilio yake ya sauti.</string>
+    <string name="setting">%1$s: %2$s</string>
+    <string name="boost_off">Kiongeza sauti kimezimwa</string>
+    <string name="boost_level">Imeongezwa %1$+.1f dB</string>
+    <string name="output_timer">%1$s, itazimwa baada ya dakika %2$d</string>
+    <string name="quieter">Punguza sauti</string>
+    <string name="louder">Ongeza sauti</string>
+    <string name="turn_off">Zima</string>
+    <string name="channel">Vidhibiti vya kuongeza sauti</string>
+    <string name="widget_description">Badilisha kiwango kutoka skrini ya kwanza</string>
+    <string-array name="eq_presets">
+        <item>Bapa</item>
+        <item>Besi</item>
+        <item>Nzito</item>
+        <item>Sauti za juu</item>
+        <item>Sauti za waimbaji</item>
+        <item>Rock</item>
+        <item>Pop</item>
+        <item>Hip Hop</item>
+        <item>R&amp;B</item>
+        <item>Jazz</item>
+        <item>Blues</item>
+        <item>Klasiki</item>
+        <item>Piano</item>
+        <item>Akustika</item>
+        <item>Folk</item>
+        <item>Country</item>
+        <item>Latin</item>
+        <item>Dansi</item>
+        <item>Elektroniki</item>
+        <item>Heavy Metal</item>
+        <item>Lounge</item>
+        <item>Chumba kidogo</item>
+        <item>Chumba kikubwa</item>
+        <item>Ukumbi</item>
+    </string-array>
+    <string name="headphone_hint">Virtualizer husikika vizuri zaidi kwenye vipokea sauti. Spika za simu ni ndogo mno kucheza besi nzito.</string>
+    <string name="eq_missing">Simu hii haina kisawazishi ambacho DownBooster inaweza kutumia.</string>
+    <string name="effect_failed">%1$s haifanyi kazi: simu hii imekataa.</string>
+    <string name="effect_taken">%1$s haifanyi kazi: programu nyingine ya sauti imechukua udhibiti. Funga programu hiyo, kisha zima na uwashe DownBooster.</string>
+    <string name="engine">Njia ya kuongeza sauti</string>
+    <string name="automatic">Otomatiki</string>
+    <string name="loudness_enhancer">Kawaida (LoudnessEnhancer)</string>
+    <string name="dynamics_processing">Ya juu (DynamicsProcessing)</string>
+    <string name="engine_hint">Kama kuongeza sauti au kisawazishi hakileti tofauti, chagua Ya juu. Android inaweza kunyamazisha njia nyingine wakati programu ya muziki inatumia kisawazishi chake. Kubadilisha hii kunarudisha kiwango hadi 0 dB.</string>
+    <string name="engine_now">Inatumika: %1$s.</string>
+    <string name="audible_title">Je, unasikia ongezeko la sauti?</string>
+    <string name="audible_message">Wakati mwingine Android hupuuza ongezeko la sauti bila kuiambia programu hii. Kama sauti haijaongezeka, DownBooster inaweza kutumia njia nyingine.</string>
+    <string name="audible_yes">Ndiyo</string>
+    <string name="audible_no">Hapana, badilisha njia</string>
+    <string name="check">Jaribio</string>
+    <string name="check_hint">Hupima sauti halisi ya spika yako, ikiongezwa na bila kuongezwa. Husitisha muziki wako na kucheza mvumo kwa takriban sekunde 15 kwa sauti ya media ya sasa. Weka simu bila kuisogeza katika chumba tulivu, na usifunike spika au maikrofoni.</string>
+    <string name="check_start">Anza jaribio la sauti</string>
+    <string name="check_stop">Simamisha</string>
+    <string name="check_now">Kiwango cha sasa</string>
+    <string name="check_original">Asili</string>
+    <string name="check_boosted">Imeongezwa</string>
+    <string name="check_idle">Washa kiongeza sauti, kisha anza jaribio.</string>
+    <string name="check_comparing">Inalinganisha. Mvumo utabadilika kati ya asili na iliyoongezwa kwa takriban sekunde 15.</string>
+    <string name="check_result">Kipimo ni %1$s, ongezeko limewekwa %2$s.</string>
+    <string name="check_works">Kiongeza sauti kinafanya kazi.</string>
+    <string name="check_partly">Sauti imeongezeka, lakini chini ya kiwango kilichowekwa. Huenda spika imefika kikomo chake, au chumba kina kelele. Jaribu sauti ya chini ya media.</string>
+    <string name="check_switch">Ongezeko halifiki kwenye spika. Katika Mipangilio, badilisha njia ya kuongeza sauti iwe Ya juu, kisha angalia tena.</string>
+    <string name="check_nothing">Hakuna tofauti ya wazi. Huenda spika imefika kikomo chake. Punguza sauti ya media na uangalie tena.</string>
+    <string name="check_silent">Maikrofoni haisikii chochote. Hakikisha ufikiaji wa maikrofoni umewashwa katika mipangilio ya haraka ya simu yako.</string>
+    <string name="check_failed">Maikrofoni au spika haipatikani. Huenda programu nyingine au simu inaitumia.</string>
+    <string name="check_no_permission">Jaribio la sauti linahitaji maikrofoni.</string>
+    <string name="check_needs_boost">Kwanza ongeza sauti hadi angalau +3 dB.</string>
+    <string name="check_needs_speaker">Hii hufanya kazi kwa spika ya simu pekee.</string>
+    <string name="check_needs_volume">Kwanza ongeza kidogo sauti ya media.</string>
+    <string name="check_noisy">Chumba kina kelele kuliko simu, kwa hivyo haiwezi kupimwa. Ongeza sauti ya media au tafuta mahali patulivu, kisha angalia tena.</string>
+    <string name="check_privacy">Ukubwa wa sauti pekee ndio hupimwa. Hakuna sauti inayorekodiwa au kuhifadhiwa, na programu hii haina intaneti. Viwango ni vya kulinganisha tu, si kipimo rasmi cha sauti.</string>
+    <string name="thanks">Sawa, asante!</string>
+    <string name="method_switched">Imebadilishwa hadi njia nyingine</string>
+    <string name="method_switched_message">Kiwango kimerudi 0 dB. Sasa kiongeze hadi %1$s na usikilize tena.</string>
+    <string name="set_boost">Weka %1$s</string>
+    <string name="do_it_myself">Nitafanya mwenyewe</string>
+    <string name="sorry">Samahani, simu hii inahitaji marekebisho</string>
+    <string name="sorry_message">Hakuna njia iliyofanya kazi. Ripoti yenye modeli ya simu yako inatusaidia kurekebisha.</string>
+    <string name="not_now">Si sasa</string>
+    <string name="report">Ripoti tatizo</string>
+    <string name="report_public">Kufungua GitHub hunakili ripoti hii, lakini hakutumi chochote. Ukitaka kuiripoti, ibandike huko. Ripoti za GitHub huonekana na wote na huhitaji akaunti ya GitHub. Isome kwanza:</string>
+    <string name="report_copy_only">Hakuna kinachotumwa. Unaweza kunakili ripoti hii na kuishiriki mwenyewe:</string>
+    <string name="copy_report">Nakili</string>
+    <string name="open_github">Fungua GitHub</string>
+    <string name="report_copied">Ripoti imenakiliwa</string>
+    <string name="open_for_more">Fungua programu ili kupita +12 dB.</string>
+    <string name="floating">Kitufe kinachoelea</string>
+    <string name="floating_hint">Kitufe kidogo juu ya programu nyingine wakati kiongeza sauti kimewashwa. Kiguse kupata vitelezi, kiburute kukisogeza, au kishikilie na utelezeshe juu au chini kubadilisha kiwango. Kiachie kwenye × kukificha hadi ufungue DownBooster tena, au kwenye alama ya umeme kukizima.</string>
+    <string name="floating_permission">Ruhusu DownBooster ionekane juu ya programu nyingine, kisha urudi hapa.</string>
+    <string name="limit_note">Muziki mwingi tayari uko karibu na kiwango cha juu, kwa hivyo kupita +12 dB husaidia hasa sauti za chini.</string>
+    <string name="loud_title">Upite +12 dB?</string>
+    <string name="loud_warning">Kuongeza kiasi hiki kunaweza kuharibu ubora wa sauti, spika zako na uwezo wako wa kusikia. Ongeza polepole.</string>
+    <string name="loud_accept">Ruhusu</string>
+    <string name="loud_decline">Baki +12 dB</string>
+    <string name="mute">Kimya</string>
+    <string name="max">Juu</string>
+    <string name="eq_switch">Kisawazishi na besi</string>
+    <string name="manage">Mipangilio niliyohifadhi</string>
+    <string name="import_file">Ingiza mipangilio</string>
+    <string name="export_file">Hamisha mipangilio</string>
+    <string name="use_preset">Tumia</string>
+    <string name="replace_preset">Badilisha kwa mchoro wa sasa</string>
+    <string name="rename">Badilisha jina</string>
+    <string name="delete">Futa</string>
+    <string name="no_saved">Bado hujahifadhi mipangilio yoyote.</string>
+    <string name="name_taken">Mpangilio mwingine tayari una jina hilo.</string>
+    <string name="wrong_bands">Mpangilio huo ulitengenezwa kwa kisawazishi tofauti.</string>
+    <string name="file_failed">Faili hiyo haikuweza kutumika.</string>
+    <string name="exported">Mipangilio imehamishwa</string>
+    <string name="imported">Mipangilio iliyoingizwa: %1$d</string>
+    <string name="sub_bass">Besi nzito</string>
+    <string name="help_for">Kuhusu %1$s</string>
+    <string name="bass_help">Huongeza sauti za chini, kama ngoma na gitaa la besi. Sauti ikikwaruza, punguza.</string>
+    <string name="sub_bass_help">Huinua sauti nzito zaidi pekee. Spika za simu haziwezi kuzicheza, kwa hivyo tumia vipokea sauti vizuri au spika kubwa.</string>
+    <string name="surround_help">Hufanya sauti iwe pana, kana kwamba muziki umekuzunguka. Hufanya kazi kwenye vipokea sauti na spika, na husikika vizuri zaidi kwenye vipokea sauti.</string>
+    <string name="clear_voices">Maneno wazi</string>
+    <string name="clear_voices_about">Huongeza maongezi ya sauti ya chini na kuzuia sauti kubwa za ghafla. Nzuri kwa filamu, podikasti na usiku.</string>
+    <string name="no_surround">Virtualizer imezimwa: simu hii haina madoido hayo.</string>
+    <string name="no_bass">Besi imezimwa: simu hii haina madoido hayo.</string>
+    <string name="paused">Ongezeko limesitishwa</string>
+    <string name="turn_on">Washa</string>
+    <string name="stop">Simamisha</string>
+    <string name="memory">Kumbuka kiwango changu</string>
+    <string name="memory_hint">Imezimwa: kila mwanzo ni 0 dB. Imewashwa: huanza na kiwango chako cha mwisho, lakini kamwe si zaidi ya +12 dB.</string>
+    <string name="bass_intensity">Nguvu ya besi</string>
+    <string name="vibration">Nguvu ya mtetemo</string>
+    <string name="theme">Mandhari</string>
+    <string name="theme_black_red">Nyeusi na nyekundu</string>
+    <string name="theme_light">Nyeupe</string>
+    <string name="theme_dark">Nyeusi</string>
+    <string name="theme_system">Nyeupe au nyeusi, kama simu</string>
+    <string name="language">Lugha</string>
+    <string name="system_language">Kama simu</string>
+    <string name="spectrum">Pau za masafa</string>
+    <string name="spectrum_hint">Pau kwenye ukurasa wa Kuongeza sauti zinazofuata muziki, hupimwa kabla ya kuongezwa.</string>
+    <string name="spectrum_explanation">Android huomba ruhusa ya maikrofoni kabla programu yoyote kuona sauti inayochezwa. Pau husoma muziki wenyewe, si maikrofoni. Hakuna kinachorekodiwa au kuhifadhiwa, na programu hii haina intaneti.</string>
+    <string name="spectrum_no_permission">Pau za masafa zinahitaji ruhusa ya maikrofoni.</string>
+    <string name="spectrum_failed">Simu hii hairuhusu pau za masafa.</string>
+    <string name="go_on">Endelea</string>
+    <string name="faq">Maswali na majibu</string>
+    <string name="permissions">Ruhusa</string>
+    <string name="source">Msimbo wa programu</string>
+    <string name="source_unpublished">Msimbo wa programu bado haujachapishwa mtandaoni.</string>
+    <string name="license">Leseni: AGPL-3.0-or-later</string>
+    <string name="why_audio">Hutumia kiongeza sauti na kisawazishi, na hubadilisha sauti ya media.</string>
+    <string name="why_service">Huweka kiongeza sauti kikiwa kimewashwa unapotumia programu nyingine.</string>
+    <string name="why_notifications">Si lazima. Huonyesha vidhibiti vya sauti katika arifa.</string>
+    <string name="why_overlay">Si lazima. Kwa kitufe kinachoelea pekee.</string>
+    <string name="why_microphone">Si lazima. Kwa jaribio la sauti, pau za masafa na kibadilisha sauti pekee. Kibadilisha sauti pekee ndicho huhifadhi sauti, na ni pale tu unapobonyeza Rekodi.</string>
+    <string name="why_unknown">Imeongezwa na Android, haitumiwi na programu hii.</string>
+    <string name="no_internet">DownBooster haina ruhusa ya intaneti, kwa hivyo haiwezi kutuma chochote popote.</string>
+    <string-array name="vibration_levels">
+        <item>Imezimwa</item>
+        <item>Nyepesi</item>
+        <item>Wastani</item>
+        <item>Yenye nguvu</item>
+    </string-array>
+    <string-array name="faq">
+        <item>Kwa nini sauti haijaongezeka?</item>
+        <item>Baadhi ya simu hupuuza madoido ya Android. Katika Mipangilio, badilisha njia ya kuongeza sauti iwe Ya juu, kisha tumia ukurasa wa Jaribio kupima tofauti.</item>
+        <item>Kwa nini tofauti ni ndogo zaidi ya +12 dB?</item>
+        <item>Muziki mwingi tayari uko karibu na kiwango cha juu, kwa hivyo hakuna nafasi iliyobaki. Ongezeko zaidi husaidia hasa video na rekodi zenye sauti ya chini.</item>
+        <item>Je, ni salama?</item>
+        <item>Sauti kubwa inaweza kuharibu uwezo wako wa kusikia, na ongezeko kubwa linaweza kuharibu spika ndogo. Ongeza polepole na upunguze ikikwaruza.</item>
+        <item>Vitufe vya haraka hufanya nini?</item>
+        <item>Hadi 100% huweka sauti ya media bila kuiongeza. Zaidi ya 100% huweka sauti kamili ya media pamoja na ongezeko, hadi kiwango chako cha juu.</item>
+        <item>Kwa nini kisawazishi kilisimama?</item>
+        <item>Huenda programu nyingine ya sauti imechukua udhibiti, au programu yako ya muziki inatumia kisawazishi chake. Funga programu hiyo, au chagua Ya juu.</item>
+        <item>Je, huongeza sauti ya simu zinazopigwa?</item>
+        <item>Hapana. Android hairuhusu programu kubadilisha sauti ya simu.</item>
+        <item>Kwa nini huanza na 0 dB?</item>
+        <item>Ili sauti kubwa isikushtue. Unaweza kuwasha Kumbuka kiwango changu katika Mipangilio.</item>
+    </string-array>
+    <string name="tips">Vidokezo vya simu hii</string>
+    <string name="app_settings">Mipangilio ya programu</string>
+    <string name="background_start">Kuanza chinichini</string>
+    <string name="floating_unavailable">Simu hii hairuhusu programu kuonyesha vitufe vinavyoelea.</string>
+    <string name="tip_samsung">Samsung: kama sauti si nzuri au hakuna tofauti, fungua Mipangilio &gt; Sauti na mtetemo &gt; Ubora na madoido ya sauti. Zima Dolby Atmos, na kama kuna kiboreshaji cha UHQ, kiweke cha biti pekee. Programu ya Sound Assistant pia inaweza kuingilia.</string>
+    <string name="tip_xiaomi">Xiaomi, Redmi na POCO: kama kuongeza sauti au kisawazishi hakileti tofauti, tafuta Dolby Atmos au madoido ya sauti katika Mipangilio na uyazime. Kama kinajizima, ruhusu kuanza kiotomatiki na uweke kiokoa betri cha programu hii bila vizuizi.</string>
+    <string name="tip_oppo">OnePlus, OPPO na realme: kama kuongeza sauti au kisawazishi hakileti tofauti, tafuta Dolby Atmos au OReality katika Mipangilio na uzime. Kama kinajizima, ruhusu shughuli za chinichini katika mipangilio ya betri ya programu hii.</string>
+    <string name="tip_huawei">Huawei na Honor: kama kuongeza sauti au kisawazishi hakileti tofauti, tafuta madoido ya sauti kama Histen katika Mipangilio na uyazime. Kama kinajizima, weka programu hii isimamiwe mwenyewe chini ya Kuanzisha programu na uiruhusu ifanye kazi chinichini.</string>
+    <string name="tip_sony">Sony: kama kuongeza sauti au kisawazishi hakileti tofauti, zima Dolby Atmos, DSEE na madoido yanayofanana katika mipangilio ya sauti.</string>
+    <string name="tip_dolby">Kama kuongeza sauti au kisawazishi hakileti tofauti, tafuta Dolby Atmos, madoido ya sauti au uboreshaji wa sauti katika Mipangilio na uyazime.</string>
+    <string name="tip_other_apps">Hakuna mabadiliko kabisa? Chagua njia Ya juu, na ufunge programu nyingine za kisawazishi au za kuongeza sauti. Kisha tumia ukurasa wa Jaribio kuona kama ongezeko linafika kwenye spika yako.</string>
+    <string name="tip_battery">Hujizima? Simu nyingi hufunga programu ili kuokoa betri. Fungua mipangilio ya programu hii hapa chini na uruhusu matumizi ya betri bila vizuizi.</string>
+    <string name="tip_bluetooth">Hufanya kazi kwenye spika lakini si kwenye Bluetooth au adapta ya USB? Baadhi ya simu haziwezi kutumia madoido kwenye sauti ya ubora wa juu. Chagua kodeki rahisi ya Bluetooth, kama SBC, au zima towe la ubora wa juu.</string>
+    <string name="panel">Paneli ya sauti</string>
+    <string name="floating_button">Kitufe kinachoelea</string>
+    <string name="slot_media">Media</string>
+    <string name="slot_apps">Programu zinazocheza</string>
+    <string name="slot_ring">Mlio</string>
+    <string name="slot_notification">Arifa</string>
+    <string name="slot_alarm">Kengele</string>
+    <string name="slot_call">Simu</string>
+    <string name="apps_short">Programu</string>
+    <string name="open_short">Fungua</string>
+    <string name="close">Funga</string>
+    <string name="pause_boost">Sitisha au endeleza ongezeko</string>
+    <string name="boost_app">Ongeza sauti ya %1$s</string>
+    <string name="volume_of">Sauti ya %1$s</string>
+    <string name="remove_app">Ondoa %1$s</string>
+    <string name="needs_dnd">Android hulinda sauti hii. Unaweza kuruhusu ufikiaji wa Usinisumbue chini ya Mipangilio, Paneli na vitufe vya sauti.</string>
+    <string name="keys_label">Vitufe vya sauti vya DownBooster</string>
+    <string name="keys_description">Huruhusu vitufe vya sauti kufungua vitelezi vya DownBooster na kudhibiti muziki wako. Hushughulikia vitufe vya sauti pekee. Haiwezi kusoma skrini yako na haitumi chochote popote.</string>
+    <string name="keys_explanation">Android huruhusu huduma ya ufikivu pekee kutumia vitufe vya sauti. DownBooster huitumia kwa vitufe hivyo tu: haiwezi kusoma skrini yako, na haina intaneti.\n\nKatika ukurasa unaofuata, chagua Vitufe vya sauti vya DownBooster na uwashe. Android ikisema ni mpangilio uliozuiwa, fungua Maelezo ya programu ya DownBooster, gusa menyu iliyo juu na uchague kuruhusu mipangilio iliyozuiwa, kisha ujaribu tena.</string>
+    <string name="apps_title">Sauti na ongezeko kwa kila programu</string>
+    <string name="per_app">Chagua programu za kuongeza sauti</string>
+    <string name="per_app_hint">Imezimwa: kila unachosikia huongezwa. Imewashwa: kila programu inaweza kuongezwa au la, na iwe na sauti yake. Hufanya kazi wakati kiongeza sauti kimewashwa.</string>
+    <string name="reach_all">Kila programu inayocheza sauti inaweza kudhibitiwa peke yake, isipokuwa michezo michache na sauti za mfumo.</string>
+    <string name="reach_front">Vicheza muziki vinavyojitambulisha hudhibitiwa peke yake. Kwa programu nyingine, chaguo lako hutumika kwa sauti zote programu hiyo ikiwa wazi.</string>
+    <string name="reach_players">Sasa ni vicheza muziki vinavyojitambulisha kwa Android pekee vinavyoweza kudhibitiwa. Gusa hapa chini kufikia programu nyingine.</string>
+    <string name="access">Fikia programu zaidi</string>
+    <string name="access_hint">Ufikiaji wa matumizi huiwezesha DownBooster kuona programu iliyo wazi, ili chaguo lako litumike unapoitumia. Hautumiki kwa kitu kingine.\n\nIli kudhibiti kila programu peke yake, hata chinichini, unganisha simu na kompyuta yenye utatuzi wa USB mara moja na uendeshe:\n\n%1$s</string>
+    <string name="usage_access">Ufikiaji wa matumizi</string>
+    <string name="copy_command">Nakili amri</string>
+    <string name="command_copied">Amri imenakiliwa</string>
+    <string name="boost_others">Ongeza sauti ya programu nyingine zote</string>
+    <string name="boost_others_hint">Kwa programu zisizo na chaguo lake.</string>
+    <string name="add_app">Ongeza programu</string>
+    <string name="app_playing">Inacheza sasa</string>
+    <string name="panel_title">Paneli ya sauti na vitufe vya sauti</string>
+    <string name="panel_hint">Paneli hufunguliwa kwa kitufe kinachoelea, na kwa vitufe vya sauti ukiwasha hilo.</string>
+    <string name="preview">Onyesha paneli</string>
+    <string name="volume_keys">Vitufe vya sauti</string>
+    <string name="key_panel">Fungua paneli hii kwa vitufe vya sauti</string>
+    <string name="key_panel_hint">Wakati wa simu, skrini iliyofungwa na kamera, vitufe hufanya kazi kama kawaida ya Android.</string>
+    <string name="key_shortcuts">Njia za mkato za vitufe vya sauti</string>
+    <string name="key_shortcuts_hint">Shikilia kitufe cha kuongeza kwa wimbo unaofuata, cha kupunguza kwa uliotangulia, au bonyeza vyote viwili kucheza au kusitisha.</string>
+    <string name="sliders">Vitelezi</string>
+    <string name="sliders_hint">Ongeza, ondoa na upange kinachoonyeshwa na paneli. Unaweza pia kushikilia aikoni au kitufe kwenye paneli yenyewe na kukiburuta.</string>
+    <string name="dual">Kitelezi pacha</string>
+    <string name="dual_hint" formatted="false">Huonyesha sauti ya programu kando ya sauti ya media ikiwa chini ya 100% na programu haina kitelezi chake.</string>
+    <string name="dnd_access">Ruhusu ufikiaji wa Usinisumbue</string>
+    <string name="dnd_hint">Inahitajika tu kupunguza sauti ya mlio au arifa hadi kimya.</string>
+    <string name="looks">Mtindo wa paneli</string>
+    <string name="look_color">Rangi</string>
+    <string name="look_light">Mwanga</string>
+    <string name="look_texture">Umbile</string>
+    <string name="look_size">Ukubwa</string>
+    <string name="look_side">Upande</string>
+    <string name="move_up">Sogeza %1$s juu</string>
+    <string name="move_down">Sogeza %1$s chini</string>
+    <string name="add_slot">Ongeza %1$s</string>
+    <string name="no_setting">Simu hii haina ukurasa huo wa mipangilio.</string>
+    <string name="boost_step">Hatua ya kitufe cha kuongeza</string>
+    <string name="volume_step">Hatua ya kitufe cha sauti</string>
+    <string name="step_hint">Kiasi kinachobadilika kwa kubonyeza + au − mara moja. Hatua ya sauti hutumika pia kwa vitufe vya sauti vinapofungua paneli.</string>
+    <string name="manner">Nyamazisha media katika hali ya kimya</string>
+    <string name="manner_hint">Hunyamazisha media kwenye spika simu ikiwa kimya au kwenye mtetemo. Hufanya kazi wakati kiongeza sauti au paneli ya vitufe vya sauti imewashwa.</string>
+    <string name="type_gain">Ongezeko kwa dB</string>
+    <string name="eq_bands">Idadi ya bendi</string>
+    <string name="eq_bands_phone">Za simu hii (%1$d)</string>
+    <string name="eq_bands_hint">Bendi nyingi hutoa udhibiti bora zaidi. Njia Ya juu huzicheza zote; njia nyingine huzilinganisha na bendi za simu. Bendi za chini kabisa hupishana kidogo kwenye baadhi ya simu.</string>
+    <string name="why_dnd">Si lazima. Ni kwa kupunguza sauti ya mlio au arifa hadi kimya pekee.</string>
+    <string name="why_usage">Si lazima. Ni kuona programu iliyo wazi tu unapochagua programu za kuongeza sauti.</string>
+    <string name="why_dump">Si lazima, na ni kompyuta pekee inayoweza kuitoa. Hupata sauti ya kila programu, ili kuziongeza peke yake.</string>
+    <string-array name="panel_colors">
+        <item>Rangi ya mandhari</item>
+        <item>Nyekundu</item>
+        <item>Chungwa</item>
+        <item>Manjano</item>
+        <item>Kijani</item>
+        <item>Bluu</item>
+        <item>Zambarau</item>
+        <item>Nyeupe</item>
+    </string-array>
+    <string-array name="panel_lights">
+        <item>Hakuna</item>
+        <item>Mng’ao</item>
+        <item>Mng’ao unaopumua</item>
+    </string-array>
+    <string-array name="panel_textures">
+        <item>Wazi</item>
+        <item>Mistari</item>
+        <item>Ufumaji</item>
+        <item>Nukta</item>
+    </string-array>
+    <string-array name="panel_sizes">
+        <item>Ndogo</item>
+        <item>Wastani</item>
+        <item>Kubwa</item>
+    </string-array>
+    <string-array name="panel_sides">
+        <item>Ulio karibu</item>
+        <item>Kushoto</item>
+        <item>Kulia</item>
+    </string-array>
+    <string name="vibe_title">Mifumo ya mtetemo</string>
+    <string name="vibe_hint">Chora kwenye mstari wa muda: kushoto hadi kulia ni sekunde 2, juu zaidi ni nguvu zaidi. Au uunde kwa vitufe, sehemu ya kumi ya sekunde kwa wakati.</string>
+    <string name="vibe_no_strength">Chora kwenye mstari wa muda: kushoto hadi kulia ni sekunde 2. Simu hii hutetema kwa nguvu moja tu, kwa hivyo chini, kati na juu huhisi sawa.</string>
+    <string name="vibe_missing">Simu hii haina mota ya mtetemo, kwa hivyo mifumo inaweza kuchorwa lakini haiwezi kuhisiwa.</string>
+    <string name="vibe_timeline">Mstari wa muda wa mtetemo</string>
+    <string name="vibe_none">Pumziko</string>
+    <string name="vibe_low">Chini</string>
+    <string name="vibe_mid">Kati</string>
+    <string name="vibe_high">Juu</string>
+    <string name="vibe_try">Jaribu</string>
+    <string name="vibe_clear">Safisha</string>
+    <string name="vibe_edit">Hariri</string>
+    <string name="vibe_full">Mfumo umejaa. Unaweza kudumu sekunde 2.</string>
+    <string name="vibe_empty">Kwanza chora kitu.</string>
+    <string name="vibe_nothing">Bado hujahifadhi mifumo yoyote.</string>
+    <string name="when_on">Kiongeza sauti kinapowashwa</string>
+    <string name="when_off">Kiongeza sauti kinapozimwa</string>
+    <string name="when_limit">Kiwango kinapofika kikomo</string>
+    <string name="vibe_scope">Hii ni kwa DownBooster pekee. Haibadilishi mlio wako wa simu au programu nyingine.</string>
+    <string name="voice_title">Kibadilisha sauti</string>
+    <string name="voice_hint">Rekodi sauti yako, chagua madoido, kisha uicheze, uihifadhi au uishiriki. Hufanya kazi kwa rekodi zilizofanywa hapa, si kwenye simu au programu nyingine: Android hairuhusu programu kubadilisha maikrofoni yao.</string>
+    <string name="voice_record">Rekodi</string>
+    <string name="voice_stop">Acha kurekodi</string>
+    <string name="voice_effect">Madoido</string>
+    <string name="voice_none">Hakuna</string>
+    <string name="voice_robot">Roboti</string>
+    <string name="voice_deep">Nzito</string>
+    <string name="voice_high">Nyembamba</string>
+    <string name="voice_echo">Mwangwi</string>
+    <string name="voice_lofi">Lo-fi</string>
+    <string name="voice_name">%1$s (%2$d:%3$02d)</string>
+    <string name="voice_play">Cheza</string>
+    <string name="voice_share">Shiriki</string>
+    <string name="voice_saved">Rekodi imehifadhiwa</string>
+    <string name="voice_failed">Kurekodi kumeshindikana. Huenda programu nyingine au simu inatumia maikrofoni.</string>
+    <string name="voice_no_microphone">Kibadilisha sauti kinahitaji maikrofoni.</string>
+    <string name="voice_delete_all">Futa rekodi zote</string>
+    <string name="voice_delete_sure">Hii haiwezi kutenduliwa.</string>
+    <string name="voice_privacy">Rekodi hubaki katika programu hii, hadi dakika 3 kila moja, mpaka uzifute au uondoe programu. Maikrofoni huwashwa tu unaporekodi.</string>
+    <string name="why_vibrate">Hucheza mifumo ya mtetemo unayotengeneza.</string>
+    <string name="customize">Badilisha ukurasa huu</string>
+    <string name="customize_hint">Nakala ndogo huonyesha utakavyoonekana. Swichi ya kuwasha na kuzima hubaki juu daima.</string>
+    <string name="customize_reset">Rudi kwenye mpangilio wa asili</string>
+    <string name="section_knob">Kidhibiti cha ongezeko</string>
+    <string name="section_quick">Vitufe vya haraka vya sauti</string>
+    <string name="section_player">Upau wa kicheza muziki chini</string>
+    <string name="section_bass">Besi na virtualizer</string>
+    <string name="section_presets">Mipangilio tayari ya kisawazishi</string>
+    <string name="panel_buttons">Vitufe vya paneli</string>
+    <string name="together_title">Cheza programu kadhaa pamoja</string>
+    <string name="together_hint">Kwa kawaida programu moja husitishwa nyingine inapoanza. Programu zilizochaguliwa hapa hazikatizi nyingine tena, kwa hivyo zote huendelea kucheza.</string>
+    <string name="together_all">Chagua programu zote</string>
+    <string name="together_all_sure">Hii huchagua programu zote %1$d. Baadhi zinaweza kukataa kucheza. Unaweza kutendua.</string>
+    <string name="together_apply">Tekeleza</string>
+    <string name="together_off">Zima na urejeshe kila kitu</string>
+    <string name="together_needs">Programu ya kawaida hairuhusiwi kubadilisha hii. Inahitaji kompyuta iliyounganishwa mara moja kwa USB, au programu ya bure ya Shizuku ukipenda. Tekeleza huonyesha amri.</string>
+    <string name="together_shizuku">Shizuku inafanya kazi, kwa hivyo Tekeleza hufanya kazi moja kwa moja.</string>
+    <string name="together_warning">Baadhi ya programu hukataa kucheza hivi, au hupoteza vitufe vyake vya media. Hilo likitokea, ondoa programu na utekeleze tena. Zima hii kabla ya kuondoa DownBooster, kwa sababu mpangilio hubaki katika Android.</string>
+    <string name="together_active">hucheza pamoja</string>
+    <string name="together_waiting">bado haijatekelezwa</string>
+    <string name="together_undo_waiting">itarejeshwa</string>
+    <string name="together_done">Imekamilika</string>
+    <string name="together_failed">Haikufaulu kwa kila programu. Angalia orodha na ujaribu tena.</string>
+    <string name="together_computer">Unganisha simu na kompyuta yenye utatuzi wa USB na uendeshe hii huko. Kisha urudi na uguse Imekamilika, ili iweze kutenduliwa baadaye.</string>
+    <string name="together_did_it">Imekamilika</string>
+    <string name="use_shizuku">Tumia Shizuku</string>
+    <string name="why_shizuku">Si lazima. Ni kama unatumia programu ya Shizuku pekee: huiwezesha DownBooster kuiomba mabadiliko unayochagua.</string>
+    <string name="effect_blocked">%1$s huenda haifanyi kazi: Android bado inashikilia madoido ya kabla programu hii haijasimamishwa. Washa upya simu, au ongeza sauti ya programu moja moja.</string>
+    <string name="panel_buttons_hint">Ziongeze, ziondoe au zisogeze. Bila Funga, gusa popote nje ya paneli kuifunga.</string>
+    <string name="loud_ask">Uliza kabla ya kupita +12 dB</string>
+    <string name="group_boost">Kuongeza sauti</string>
+    <string name="group_boost_about">Kiwango cha juu, besi, njia</string>
+    <string name="group_volume">Sauti</string>
+    <string name="group_volume_about">Hali ya kimya, ukubwa wa kila hatua</string>
+    <string name="group_tools">Programu na zana</string>
+    <string name="group_tools_about">Programu kadhaa pamoja, sauti kwa kila programu, kibadilisha sauti</string>
+    <string name="group_panel">Vidhibiti vinavyoelea</string>
+    <string name="group_panel_about">Kitufe kinachoelea, paneli ya sauti, vitufe vya sauti</string>
+    <string name="group_look">Mwonekano</string>
+    <string name="group_look_about">Lugha, mandhari, mpangilio wa ukurasa, mtetemo</string>
+    <string name="group_help">Usaidizi na kuhusu</string>
+    <string name="group_help_about">Ripoti tatizo, vidokezo, maswali, leseni</string>
+    <string name="group_eq_more">Chaguo zaidi za kisawazishi</string>
+    <string name="group_eq_more_about">Idadi ya bendi, mipangilio iliyohifadhiwa, kuingiza, kunakili</string>
+    <string name="group_sliders_about">Chagua na upange</string>
+    <string name="group_looks_about">Rangi, mwanga, umbile, ukubwa, upande</string>
+    <string name="group_keys_about">Fungua paneli, ruka nyimbo</string>
+    <string name="expanded">Imepanuliwa</string>
+    <string name="collapsed">Imekunjwa</string>
+    <string name="add_app_plus">+ Ongeza programu</string>
+    <string name="access_ways">Njia za kufikia programu zaidi</string>
+    <string name="customize_boost">Panga vichupo na ukurasa wa Kuongeza sauti</string>
+    <string name="key_app">Vitufe vya sauti hudhibiti programu iliyo wazi</string>
+    <string name="key_app_hint" formatted="false">Programu unayodhibiti ikiwa wazi na inacheza, vitufe hubadilisha sauti yake na kuacha sauti ya media. Ikifika 100% huongeza sauti ya media. Kiongeza sauti na \"Chagua programu za kuongeza sauti\" lazima viwe vimewashwa, na hufanya kazi vizuri zaidi na ufikiaji wa matumizi.</string>
+    <string name="tabs">Vichupo</string>
+    <string name="tabs_about">Mpangilio wa Kuongeza sauti, Kisawazishi na Jaribio</string>
+    <string name="tabs_hint">Cha kwanza hufunguka unapoanzisha programu. Kuongeza sauti na Mipangilio hubaki daima.</string>
+    <string name="parts">Ukurasa wa Kuongeza sauti</string>
+    <string name="parts_about">Kidhibiti cha mviringo au upau, kicheza muziki, masafa, na mpangilio</string>
+    <string name="group_timer">Kipima muda cha kulala na kumbuka kiwango</string>
+    <string name="group_timer_about">Muda: %1$s · Kumbuka: %2$s</string>
+    <string name="yes_on">Imewashwa</string>
+    <string name="no_sub_bass">Besi nzito imezimwa: simu hii haina madoido yanayohitajika.</string>
+    <string name="volume">Sauti</string>
+    <string name="theme_amoled">Nyeusi ya AMOLED</string>
+    <string name="theme_phone">Rangi za mandhari ya simu</string>
+    <string name="theme_midnight">Usiku wa manane</string>
+    <string name="theme_forest">Msitu</string>
+    <string name="theme_plum">Plamu</string>
+    <string name="theme_sunset">Machweo</string>
+    <string name="theme_cream">Krimu</string>
+    <string name="theme_own">Mandhari yangu</string>
+    <string name="theme_own_about">Mandharinyuma na rangi kuu</string>
+    <string name="background">Mandharinyuma</string>
+    <string name="back_amoled">Nyeusi ya AMOLED</string>
+    <string name="back_black">Nyeusi yenye kadi za kijivu</string>
+    <string name="back_dark">Kijivu iliyokolea</string>
+    <string name="back_midnight">Bluu ya usiku</string>
+    <string name="back_forest">Kijani ya msitu</string>
+    <string name="back_plum">Plamu</string>
+    <string name="back_coffee">Kahawa</string>
+    <string name="back_light">Nyeupe</string>
+    <string name="back_cream">Krimu</string>
+    <string name="back_phone_dark">Rangi za mandhari ya simu, nyeusi</string>
+    <string name="back_phone_light">Rangi za mandhari ya simu, nyeupe</string>
+    <string name="accent">Rangi kuu</string>
+    <string name="accent_shade">Kivuli cha rangi</string>
+    <string name="accent_hint">Kama rangi ni ngumu kusomeka kwenye mandharinyuma, rangi ya karibu inayosomeka hutumika.</string>
+    <string-array name="eq_dial_styles">
+        <item>Vidhibiti vya mviringo</item>
+        <item>Pau</item>
+    </string-array>
+    <string name="save_preset">Hifadhi kama mpangilio</string>
+    <string name="preset_custom">Maalum</string>
+    <string name="eq_part_bands">Vitelezi vya bendi</string>
+    <string name="eq_part_fine">Rekebisha bendi moja</string>
+    <string name="eq_size">Urefu wa vitelezi vya bendi</string>
+    <string name="customize_eq">Panga ukurasa wa Kisawazishi</string>
+    <string name="customize_eq_hint">Nakala ndogo huonyesha utakavyoonekana. Mipangilio tayari na swichi hubaki juu daima.</string>
+    <string name="customize_eq_parts">Sehemu za ukurasa</string>
+    <string name="customize_eq_parts_about">Zisogeze, zifiche au uzirudishe</string>
+    <string name="part_card">Kadi</string>
+    <string name="part_bar">Vitufe na pau tupu</string>
+    <string name="part_line">Mipaka ya kadi</string>
+    <string name="part_text">Maandishi</string>
+    <string name="part_dim">Maandishi madogo</string>
+    <string name="part_on_accent">Maandishi juu ya rangi kuu</string>
+    <string name="part_panel_back">Mandharinyuma ya paneli</string>
+    <string name="part_panel_bar">Vitufe na pau tupu za paneli</string>
+    <string name="part_panel_accent">Pau na mwanga wa paneli</string>
+    <string name="part_panel_text">Maandishi ya paneli</string>
+    <string name="part_float_back">Mandharinyuma ya kitufe kinachoelea</string>
+    <string name="part_float_edge">Ukingo wa kitufe kinachoelea</string>
+    <string name="part_float_text">Maandishi ya kitufe kinachoelea</string>
+    <string name="part_widget_back">Mandharinyuma ya wijeti</string>
+    <string name="part_widget_text">Maandishi ya wijeti</string>
+    <string name="part_widget_level">Kiwango cha ongezeko kwenye wijeti</string>
+    <string name="exact_colors">Rangi za paneli na kitufe (hex)</string>
+    <string name="exact_panel_about">Rangi yoyote kwa paneli na kitufe kinachoelea</string>
+    <string name="exact_page">Kubadilisha mojawapo huifanya sehemu ya Mandhari yangu. Rangi zilizoachwa Otomatiki hujirekebisha kulingana na nyingine.</string>
+    <string name="exact_pieces">Rangi za vidhibiti na pau (hex)</string>
+    <string name="exact_windows">Rangi za kitufe na wijeti (hex)</string>
+    <string name="exact_reset">Rudisha rangi zote kuwa otomatiki</string>
+    <string name="color_auto">Otomatiki</string>
+    <string name="color_hint">#RRGGBB</string>
+    <string name="color_hue">Aina ya rangi</string>
+    <string name="color_strength">Ukolezi</string>
+    <string name="color_light">Mwangaza</string>
+    <string name="color_format">Andika herufi sita kutoka 0 hadi 9 na A hadi F, kama FF3B3B.</string>
+    <string name="color_unseen">Hii haiwezi kutumika: kitu fulani hakitaonekana.</string>
+    <string name="color_hard">Huenda kitu fulani kikawa kigumu kusomeka kwa rangi hii.</string>
+    <string name="color_fine">Inasomeka kwa urahisi.</string>
+    <string name="floating_removed">Kitufe kinachoelea kimezimwa. Unaweza kukiwasha tena katika Mipangilio.</string>
+    <string-array name="boost_shapes">
+        <item>Kidhibiti cha mviringo</item>
+        <item>Upau mkubwa</item>
+    </string-array>
+    <string name="tap_to_play">Gusa kucheza muziki</string>
+    <string name="playing">Inacheza sasa</string>
+    <string name="theme_ready">Mandhari tayari</string>
+    <string name="exact_page_title">Rangi za ukurasa (hex)</string>
+    <string name="exact_page_about">Mandharinyuma, kadi, vitufe na maandishi</string>
+    <string name="exact_pieces_about">Ongezeko, besi, kisawazishi na masafa</string>
+    <string name="exact_windows_about">Paneli ya sauti, kitufe kinachoelea na wijeti</string>
+    <string name="floating_hide">Ficha kwa sasa</string>
+    <string name="floating_off">Zima</string>
+    <string name="floating_hidden">Kitufe kinachoelea kimefichwa. Kitarudi ukifungua DownBooster.</string>
+    <string name="other_eq">Kisawazishi kingine pia kimewashwa kwa %1$s. Kinaongezwa kwenye unachochagua hapa, kwa hivyo mipangilio yako inaweza kusikika vibaya au kuonekana haifanyi kazi. Kizime katika mipangilio ya %1$s, kwa kawaida chini ya Kisawazishi, kisha ucheze tena.</string>
+    <string name="open_app">Fungua %1$s</string>
+    <string name="keep_both">Acha vyote viwili</string>
+    <string name="manage_vibes">Mifumo niliyohifadhi</string>
+    <string name="phone_language">Tumia lugha ya simu</string>
+    <string name="reset_app">Weka upya programu</string>
+    <string name="reset_message">Hii hufuta mipangilio yote, mipangilio tayari uliyohifadhi, mifumo ya mtetemo na rekodi za sauti, kisha huanzisha programu kana kwamba imesakinishwa upya. Huwezi kutendua. Kwanza hamisha au shiriki unachotaka kuhifadhi. Ruhusa za Android hubaki zilivyo.</string>
+    <string name="reset_now">Futa na uanze upya</string>
+</resources>

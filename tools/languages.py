@@ -14,7 +14,7 @@ import xml.etree.ElementTree as ET
 from pathlib import Path
 
 RES = Path(__file__).parent.parent / "app/src/main/res"
-FOLDERS = {"zh-Hans": "b+zh+Hans", "zh-Hant": "b+zh+Hant", "pt-BR": "pt-rBR", "id": "in", "he": "iw"}
+FOLDERS = {"zh-Hans": "b+zh+Hans", "zh-Hant": "b+zh+Hant", "pt-BR": "pt-rBR", "id": "in", "he": "iw", "sr-Latn": "b+sr+Latn"}
 PLACE = re.compile(r"%(?:\d+\$)?[-+0-9.]*[a-zA-Z]|%%")
 RIGHT_TO_LEFT = {"ar", "fa", "he", "ur"}
 LEVEL = re.compile(r"[-+\u2212]?(?:\d+|%1\$[+]?[.]1f) dB")  # Would be scrambled between their words.

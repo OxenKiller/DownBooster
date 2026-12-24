@@ -2,7 +2,7 @@
 
 <p align="center">
   <b><a href="https://github.com/OxenKiller/DownBooster/releases/latest">Download the latest version</a></b><br>
-  Android 9 or later · <a href="#languages">28 languages</a>
+  Android 9 or later · <a href="#languages">34 languages</a>
 </p>
 
 Control the sound of your phone without feeling like someone is listening. No ads, no trackers, no
@@ -56,9 +56,12 @@ accounts, no paywalls, and no internet permission.
 
 ### Languages
 
-العربية · বাংলা · Čeština · Deutsch · Ελληνικά · English · Español · فارسی · Français · עברית · हिन्दी ·
-Indonesia · Italiano · 日本語 · 한국어 · Nederlands · Polski · Português (Brasil) · Română · Русский ·
-Svenska · ไทย · Türkçe · Українська · اردو · Tiếng Việt · 简体中文 · 繁體中文
+العربية · বাংলা · Български · Čeština · Deutsch · Ελληνικά · English · Español · فارسی · Français · עברית ·
+हिन्दी · Indonesia · Italiano · 日本語 · 한국어 · Magyar · Melayu · Nederlands · Polski · Português (Brasil) ·
+Română · Русский · Српски · Srpski (latinica) · Svenska · Kiswahili · ไทย · Türkçe · Українська · اردو ·
+Tiếng Việt · 简体中文 · 繁體中文
+
+That covers an official language in 220 of the world's 257 countries and territories (counted with Unicode CLDR data).
 
 The app follows your phone, or choose one in **Settings > Look and feel**. Every language is built in, so
 nothing is looked up or sent. The translations were made with AI and native speakers have not checked
