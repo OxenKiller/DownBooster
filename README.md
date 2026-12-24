@@ -31,7 +31,7 @@ accounts, no paywalls, and no internet permission.
 
 **Equalizer**
 - 5, 10, 15 or 31 bands, or your phone's own
-- 24 presets. Save, rename, import and export yours, or paste a GraphicEQ curve such as those from AutoEq
+- 25 presets. Save, rename, import and export yours, or paste a GraphicEQ curve such as those from AutoEq
 - **Clear voices**: lifts quiet speech and holds back sudden loud sounds, for films, podcasts and late evenings
 - Bass boost, sub-bass, and a virtualizer without echo. Strong bass doesn't muffle the voices
 - Separate settings for the speaker, wired headphones and Bluetooth
@@ -48,7 +48,7 @@ accounts, no paywalls, and no internet permission.
 - Move, add or remove tabs, parts of the Boost and Equalizer pages, sliders and buttons, with a live preview
 
 **Extras**
-- Sleep timer, remembered boost, volume step size, and media that goes quiet with the phone
+- Sleep timer that fades the boost out gently, remembered boost, volume step size, and media that goes quiet with the phone
 - Vibration pattern maker, and a voice changer for recordings made in the app
 - Let chosen apps play at the same time
 - Optional bars that follow the music

@@ -72,6 +72,7 @@
         <item>چھوٹا کمرہ</item>
         <item>بڑا کمرہ</item>
         <item>ہال</item>
+        <item>رات</item>
     </string-array>
     <string name="eq_missing">اس فون میں ایسا ایکولائزر نہیں جسے DownBooster استعمال کر سکے۔</string>
     <string name="engine">بوسٹ کا طریقہ</string>

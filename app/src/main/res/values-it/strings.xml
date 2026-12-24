@@ -72,6 +72,7 @@
         <item>Stanza piccola</item>
         <item>Stanza grande</item>
         <item>Sala</item>
+        <item>Notte</item>
     </string-array>
     <string name="eq_missing">Questo telefono non offre un equalizzatore che DownBooster possa usare.</string>
     <string name="engine">Metodo di amplificazione</string>

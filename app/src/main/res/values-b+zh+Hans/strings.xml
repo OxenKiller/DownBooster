@@ -72,6 +72,7 @@
         <item>小房间</item>
         <item>大房间</item>
         <item>大厅</item>
+        <item>夜间</item>
     </string-array>
     <string name="eq_missing">这部手机没有 DownBooster 可以使用的均衡器。</string>
     <string name="engine">增强方式</string>

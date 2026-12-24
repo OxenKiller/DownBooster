@@ -72,6 +72,7 @@
         <item>Μικρό δωμάτιο</item>
         <item>Μεγάλο δωμάτιο</item>
         <item>Αίθουσα</item>
+        <item>Νύχτα</item>
     </string-array>
     <string name="eq_missing">Αυτό το τηλέφωνο δεν διαθέτει ισοσταθμιστή που να μπορεί να χρησιμοποιήσει το DownBooster.</string>
     <string name="engine">Μέθοδος ενίσχυσης</string>

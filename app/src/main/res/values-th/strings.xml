@@ -72,6 +72,7 @@
         <item>ห้องเล็ก</item>
         <item>ห้องใหญ่</item>
         <item>ฮอลล์</item>
+        <item>กลางคืน</item>
     </string-array>
     <string name="eq_missing">โทรศัพท์นี้ไม่มีอีควอไลเซอร์ที่ DownBooster ใช้ได้</string>
     <string name="engine">วิธีเร่งเสียง</string>

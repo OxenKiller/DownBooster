@@ -72,6 +72,7 @@
         <item>Kleiner Raum</item>
         <item>Großer Raum</item>
         <item>Saal</item>
+        <item>Nacht</item>
     </string-array>
     <string name="eq_missing">Dieses Handy bietet keinen Equalizer, den DownBooster nutzen kann.</string>
     <string name="engine">Verstärkungsmethode</string>

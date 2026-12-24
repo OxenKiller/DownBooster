@@ -73,6 +73,7 @@
         <item>Small Room</item>
         <item>Large Room</item>
         <item>Hall</item>
+        <item>Night</item>
     </string-array>
     <string name="eq_missing">This phone doesn\'t offer an equalizer that DownBooster can use.</string>
     <string name="engine">Boost method</string>

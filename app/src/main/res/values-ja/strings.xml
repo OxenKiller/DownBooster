@@ -72,6 +72,7 @@
         <item>小さな部屋</item>
         <item>大きな部屋</item>
         <item>ホール</item>
+        <item>夜</item>
     </string-array>
     <string name="eq_missing">このスマートフォンには DownBooster が使えるイコライザーがありません。</string>
     <string name="engine">ブースト方式</string>

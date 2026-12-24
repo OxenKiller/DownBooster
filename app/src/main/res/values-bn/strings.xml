@@ -72,6 +72,7 @@
         <item>ছোট ঘর</item>
         <item>বড় ঘর</item>
         <item>হল</item>
+        <item>রাত</item>
     </string-array>
     <string name="eq_missing">এই ফোনে DownBooster ব্যবহার করতে পারে এমন ইকুয়ালাইজার নেই।</string>
     <string name="engine">বুস্ট পদ্ধতি</string>

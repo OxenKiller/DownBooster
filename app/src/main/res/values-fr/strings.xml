@@ -72,6 +72,7 @@
         <item>Petite pièce</item>
         <item>Grande pièce</item>
         <item>Salle de concert</item>
+        <item>Nuit</item>
     </string-array>
     <string name="eq_missing">Ce téléphone n\'offre pas d\'égaliseur utilisable par DownBooster.</string>
     <string name="engine">Méthode d\'amplification</string>

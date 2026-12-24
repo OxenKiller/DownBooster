@@ -72,6 +72,7 @@
         <item>Ruang kecil</item>
         <item>Ruang besar</item>
         <item>Aula</item>
+        <item>Malam</item>
     </string-array>
     <string name="eq_missing">Ponsel ini tidak menyediakan ekualiser yang bisa dipakai DownBooster.</string>
     <string name="engine">Metode penguatan</string>

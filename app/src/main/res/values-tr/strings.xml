@@ -72,6 +72,7 @@
         <item>Küçük oda</item>
         <item>Büyük oda</item>
         <item>Salon</item>
+        <item>Gece</item>
     </string-array>
     <string name="eq_missing">Bu telefonda DownBooster\'ın kullanabileceği bir ekolayzer yok.</string>
     <string name="engine">Güçlendirme yöntemi</string>

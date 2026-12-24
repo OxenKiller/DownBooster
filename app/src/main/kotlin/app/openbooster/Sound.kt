@@ -93,6 +93,7 @@ object Eq {
         listOf(-3, -1, 2, 3, 1, -1, -3, -5), // Small Room
         listOf(2, 2, -1, -2, -1, 0, -1, -3), // Large Room
         listOf(4, 2, -2, -3, -2, -1, -3, -6), // Hall
+        listOf(-4, -2, 0, 1, 1, -1, -3, -5), // Night: no rumble through the wall, nothing sharp
     )
 
     /** Numbers of bands to choose from besides the phone's own. */

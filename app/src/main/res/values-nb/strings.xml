@@ -72,6 +72,7 @@
         <item>Lite rom</item>
         <item>Stort rom</item>
         <item>Sal</item>
+        <item>Natt</item>
     </string-array>
     <string name="eq_missing">Denne telefonen har ingen equalizer som DownBooster kan bruke.</string>
     <string name="engine">Forsterkningsmetode</string>

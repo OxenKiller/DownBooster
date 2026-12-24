@@ -72,6 +72,7 @@
         <item>छोटा कमरा</item>
         <item>बड़ा कमरा</item>
         <item>हॉल</item>
+        <item>रात</item>
     </string-array>
     <string name="eq_missing">इस फ़ोन में ऐसा इक्वलाइज़र नहीं है जिसे DownBooster इस्तेमाल कर सके।</string>
     <string name="engine">बूस्ट का तरीका</string>

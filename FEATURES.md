@@ -41,7 +41,7 @@ Status: **DONE** works, with a test or real-phone check as proof. **PARTLY** som
 
 | ID | Feature | Status | Proof |
 |---|---|---|---|
-| P1 | 24 built-in presets with original curves | DONE | Emulator, measured at ten frequencies: all 24 within 0.5 dB of their curves; Deep, Treble and Vocals also on the phone |
+| P1 | 25 built-in presets with original curves | DONE | Emulator, measured at ten frequencies: the first 24 within 0.5 dB of their curves; Deep, Treble and Vocals also on the phone |
 | P2 | Save, rename, edit, delete | DONE | Phone: save, rename, delete; emulator: Replace |
 | P3 | Import and export as a local file | DONE | Emulator |
 

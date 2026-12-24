@@ -72,6 +72,7 @@
         <item>اتاق کوچک</item>
         <item>اتاق بزرگ</item>
         <item>تالار</item>
+        <item>شب</item>
     </string-array>
     <string name="eq_missing">این گوشی اکولایزری ندارد که DownBooster بتواند از آن استفاده کند.</string>
     <string name="engine">روش تقویت</string>

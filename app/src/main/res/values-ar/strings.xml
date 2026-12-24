@@ -72,6 +72,7 @@
         <item>غرفة صغيرة</item>
         <item>غرفة كبيرة</item>
         <item>قاعة</item>
+        <item>ليل</item>
     </string-array>
     <string name="eq_missing">لا يوفر هذا الهاتف معادلًا يمكن لـ DownBooster استخدامه.</string>
     <string name="engine">طريقة التعزيز</string>

@@ -107,6 +107,7 @@
         <item>Sala pequeña</item>
         <item>Sala grande</item>
         <item>Auditorio</item>
+        <item>Noche</item>
     </string-array>
     <string name="mute">Silencio</string>
     <string name="max">Máx.</string>

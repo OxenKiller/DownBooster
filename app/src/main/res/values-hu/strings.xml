@@ -72,6 +72,7 @@
         <item>Kis szoba</item>
         <item>Nagy szoba</item>
         <item>Terem</item>
+        <item>Éjszaka</item>
     </string-array>
     <string name="eq_missing">Ezen a telefonon nincs olyan hangszínszabályzó, amelyet a DownBooster használni tud.</string>
     <string name="engine">Erősítés módja</string>

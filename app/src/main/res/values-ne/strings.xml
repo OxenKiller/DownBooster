@@ -72,6 +72,7 @@
         <item>सानो कोठा</item>
         <item>ठूलो कोठा</item>
         <item>हल</item>
+        <item>रात</item>
     </string-array>
     <string name="eq_missing">यो फोनमा DownBooster ले प्रयोग गर्न सक्ने इक्वलाइजर छैन।</string>
     <string name="engine">बूस्ट विधि</string>

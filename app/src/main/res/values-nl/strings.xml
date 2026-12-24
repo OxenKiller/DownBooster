@@ -72,6 +72,7 @@
         <item>Kleine kamer</item>
         <item>Grote kamer</item>
         <item>Zaal</item>
+        <item>Nacht</item>
     </string-array>
     <string name="eq_missing">Deze telefoon heeft geen equalizer die DownBooster kan gebruiken.</string>
     <string name="engine">Versterkingsmethode</string>

@@ -72,6 +72,7 @@
         <item>Мала кімната</item>
         <item>Велика кімната</item>
         <item>Зала</item>
+        <item>Ніч</item>
     </string-array>
     <string name="eq_missing">У цьому телефоні немає еквалайзера, доступного для DownBooster.</string>
     <string name="engine">Метод підсилення</string>

@@ -1,0 +1,2 @@
+- The sleep timer now fades the boost out gently over its last two minutes, instead of cutting it off.
+- New equalizer preset, Night: less rumble and nothing sharp, for falling asleep or not waking anyone.

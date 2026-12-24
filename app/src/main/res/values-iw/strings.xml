@@ -72,6 +72,7 @@
         <item>חדר קטן</item>
         <item>חדר גדול</item>
         <item>אולם</item>
+        <item>לילה</item>
     </string-array>
     <string name="eq_missing">אין בטלפון הזה אקולייזר ש־DownBooster יכול להשתמש בו.</string>
     <string name="engine">שיטת הגברה</string>

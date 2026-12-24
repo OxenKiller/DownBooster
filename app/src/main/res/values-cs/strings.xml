@@ -72,6 +72,7 @@
         <item>Malá místnost</item>
         <item>Velká místnost</item>
         <item>Sál</item>
+        <item>Noc</item>
     </string-array>
     <string name="eq_missing">Tento telefon nemá ekvalizér, který by DownBooster mohl použít.</string>
     <string name="engine">Metoda zesílení</string>

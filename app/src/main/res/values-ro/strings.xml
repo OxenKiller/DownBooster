@@ -72,6 +72,7 @@
         <item>Cameră mică</item>
         <item>Cameră mare</item>
         <item>Sală</item>
+        <item>Noapte</item>
     </string-array>
     <string name="eq_missing">Acest telefon nu oferă un egalizator pe care DownBooster să îl poată folosi.</string>
     <string name="engine">Metodă de amplificare</string>

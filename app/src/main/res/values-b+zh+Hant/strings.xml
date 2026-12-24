@@ -72,6 +72,7 @@
         <item>小房間</item>
         <item>大房間</item>
         <item>大廳</item>
+        <item>夜間</item>
     </string-array>
     <string name="eq_missing">這支手機沒有 DownBooster 可以使用的等化器。</string>
     <string name="engine">增強方式</string>

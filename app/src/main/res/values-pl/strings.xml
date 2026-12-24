@@ -72,6 +72,7 @@
         <item>Mały pokój</item>
         <item>Duży pokój</item>
         <item>Sala</item>
+        <item>Noc</item>
     </string-array>
     <string name="eq_missing">Ten telefon nie ma korektora, którego może użyć DownBooster.</string>
     <string name="engine">Metoda wzmocnienia</string>

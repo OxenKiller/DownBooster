@@ -72,6 +72,7 @@
         <item>Mala soba</item>
         <item>Velika soba</item>
         <item>Dvorana</item>
+        <item>Noć</item>
     </string-array>
     <string name="eq_missing">Ovaj telefon nema ekvilajzer koji DownBooster može da koristi.</string>
     <string name="engine">Način pojačanja</string>

@@ -72,6 +72,7 @@
         <item>Phòng nhỏ</item>
         <item>Phòng lớn</item>
         <item>Hội trường</item>
+        <item>Đêm</item>
     </string-array>
     <string name="eq_missing">Điện thoại này không có bộ chỉnh âm mà DownBooster dùng được.</string>
     <string name="engine">Phương thức khuếch đại</string>

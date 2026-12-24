@@ -72,6 +72,7 @@
         <item>Lille rum</item>
         <item>Stort rum</item>
         <item>Sal</item>
+        <item>Nat</item>
     </string-array>
     <string name="eq_missing">Denne telefon har ingen equalizer, som DownBooster kan bruge.</string>
     <string name="engine">Forstærkningsmetode</string>

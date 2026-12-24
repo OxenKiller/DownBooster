@@ -29,6 +29,9 @@ object Booster {
     private const val SWITCH_PAUSE_MS = 150L
     /** Between two changes to the effects while dragging. */
     private const val APPLY_EVERY_MS = 40L
+    /** How long the boost takes to fade before the sleep timer ends. */
+    private const val FADE_MS = 120_000L
+    private const val FADE_STEP_MS = 1000L
     private const val APP_EFFECTS = "appEffectsSinceBoot"
     /** Not "methodConfirmed": that was about the other method, which automatic mode used until 4.4.3. */
     private const val CONFIRMED = "dynamicsConfirmed"
@@ -317,6 +320,14 @@ object Booster {
 
     private var timerEnd = 0L
 
+    /** [sound] as it is heard now: the boost fades away before the timer ends, so that nobody is woken by a sudden change. */
+    private val heard: Sound
+        get() {
+            if (timerEnd == 0L) return sound
+            val left = (timerEnd - SystemClock.elapsedRealtime()).toFloat() / FADE_MS
+            return sound.copy(boost = sound.boost * left.coerceIn(0f, 1f))
+        }
+
     /** Whole minutes until the booster turns itself off, or 0 without a timer. */
     val timerMinutes: Int
         get() = if (timerEnd == 0L) 0
@@ -327,7 +338,9 @@ object Booster {
         private var shown = 0
         override fun run() {
             if (SystemClock.elapsedRealtime() >= timerEnd) return turnOff()
-            handler.postDelayed(this, 10_000)
+            val untilFade = timerEnd - FADE_MS - SystemClock.elapsedRealtime()
+            handler.postDelayed(this, if (untilFade > 0) minOf(untilFade, 10_000) else FADE_STEP_MS)
+            if (untilFade <= 0 && !bypassed && sound.boost > 0) applySoon()
             if (timerMinutes == shown) return
             shown = timerMinutes
             changed()
@@ -336,7 +349,9 @@ object Booster {
 
     fun setTimer(minutes: Int) {
         handler.removeCallbacks(timerTick)
+        val faded = heard != sound
         timerEnd = 0
+        if (on && faded && !bypassed) applySoon() // Back to the full boost.
         if (on && minutes > 0) {
             timerEnd = SystemClock.elapsedRealtime() + minutes * 60_000L
             timerTick.run()
@@ -485,7 +500,7 @@ object Booster {
             applyToApps()
         } else {
             releaseApps()
-            effects.apply(sound, globalEngine, bassDb, hz)
+            effects.apply(heard, globalEngine, bassDb, hz)
         }
         if (paused) {
             bypassed = true
@@ -579,10 +594,10 @@ object Booster {
 
     /** Null when the app's sound should stay as it is. */
     private fun soundFor(app: String): Sound? {
-        if (app == context.packageName) return sound // Our test sound, to check the boost.
+        if (app == context.packageName) return heard // Our test sound, to check the boost.
         val choice = choiceFor(app)
         return when {
-            choice.boost -> sound.copy(boost = sound.boost + choice.volumeDb)
+            choice.boost -> heard.run { copy(boost = boost + choice.volumeDb) }
             choice.volume < 100 -> Sound(boost = choice.volumeDb)
             else -> null
         }

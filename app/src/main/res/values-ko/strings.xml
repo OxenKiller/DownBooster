@@ -72,6 +72,7 @@
         <item>작은 방</item>
         <item>큰 방</item>
         <item>홀</item>
+        <item>밤</item>
     </string-array>
     <string name="eq_missing">이 휴대전화에는 DownBooster가 사용할 수 있는 이퀄라이저가 없습니다.</string>
     <string name="engine">증폭 방식</string>
