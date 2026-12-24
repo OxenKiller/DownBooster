@@ -233,13 +233,13 @@ class MainActivity : BoostPage() {
                 toast(R.string.thanks)
             }
             .setNegativeButton(R.string.audible_no) { _, _ ->
-                if (!again && Booster.activeEngine == Engine.LOUDNESS) switchMethod() else offerReport()
+                if (!again && Booster.activeEngine == Engine.DYNAMICS) switchMethod() else offerReport()
             }
             .show()
     }
 
     private fun switchMethod() {
-        Booster.changeSettings(engine = Engine.DYNAMICS)
+        Booster.changeSettings(engine = Engine.LOUDNESS)
         Booster.askAgain = true
         val db = getString(R.string.db, secondTry())
         warning = AlertDialog.Builder(this)

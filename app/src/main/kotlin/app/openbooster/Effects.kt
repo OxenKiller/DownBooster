@@ -53,7 +53,11 @@ class Effects(private val session: Int = 0, private val onProblem: () -> Unit) {
     private var wide = 0
     /** DynamicsProcessing doesn't work beside LoudnessEnhancer here. */
     private var toneRefused = false
+    /** The phone can't boost with DynamicsProcessing, so automatic mode uses LoudnessEnhancer. */
+    private var dynamicsRefused = false
     private var fineBands = emptyList<FineBand>()
+    /** The frame length that [fineBands] are for. */
+    private var frameMs = 0f
     private var bassDb = 12
     private var hz = emptyList<Float>()
 
@@ -171,20 +175,20 @@ class Effects(private val session: Int = 0, private val onProblem: () -> Unit) {
 
     private fun boost(sound: Sound, engine: Engine) {
         val current = active[Kind.BOOST]
-        val wrong = (engine == Engine.LOUDNESS && current is DynamicsProcessing) ||
-            (engine == Engine.DYNAMICS && current is LoudnessEnhancer)
-        if (wrong) drop(Kind.BOOST)
+        val loudness = engine == Engine.LOUDNESS || (engine == Engine.AUTO && dynamicsRefused)
+        if (if (loudness) current is DynamicsProcessing else current is LoudnessEnhancer) drop(Kind.BOOST)
+        if (loudness) return boostWithLoudness(sound.boost)
 
-        if (engine != Engine.DYNAMICS && active[Kind.BOOST] !is DynamicsProcessing) {
-            try {
-                return boostWithLoudness(sound.boost)
-            } catch (e: RuntimeException) {
-                if (engine == Engine.LOUDNESS || active[Kind.BOOST].lostControl()) throw e
-                Log.w(TAG, "LoudnessEnhancer failed, trying DynamicsProcessing", e)
-                drop(Kind.BOOST)
-            }
+        // Automatic prefers it: louder and clearer, and Android doesn't silence it beside a player's own effects.
+        try {
+            useDynamics(sound, Kind.BOOST)
+        } catch (e: RuntimeException) {
+            if (engine == Engine.DYNAMICS || active[Kind.BOOST].lostControl()) throw e
+            Log.w(TAG, "DynamicsProcessing failed, trying LoudnessEnhancer", e)
+            dynamicsRefused = true
+            drop(Kind.BOOST)
+            boostWithLoudness(sound.boost)
         }
-        useDynamics(sound, Kind.BOOST)
     }
 
     private fun boostWithLoudness(db: Float) {
@@ -198,29 +202,23 @@ class Effects(private val session: Int = 0, private val onProblem: () -> Unit) {
 
     /** Boost, equalizer, bass and limiter in one effect. */
     private fun useDynamics(sound: Sound, kind: Kind) {
-        // There is never more than one, so its state isn't kept per kind.
-        val fx = active[kind] as DynamicsProcessing? ?: newDynamics().also {
-            fineGains = null
-            shapedFrom = null
-            limiting = null
-            keep(kind, it)
-        }
         // It reacts to average loudness, so it needs this much room to keep short peaks from
         // crackling. Untouched sound skips it.
         val limits = sound.copy(boost = maxOf(0f, sound.boost)) != Sound(eqOn = sound.eqOn)
+        // There is never more than one, so its state isn't kept per kind.
+        val fx = active[kind] as DynamicsProcessing? ?: newDynamics(sound, limits).also { keep(kind, it) }
         if (limits != limiting) {
             if (hasRanges) RANGES.forEachIndexed { i, range -> fx.setMbcBandAllChannelsTo(i, range.held(limits)) }
-            fx.setLimiterAllChannelsTo(DynamicsProcessing.Limiter(true, limits, 0, 1f, 120f, 50f, -7f, 0f))
+            fx.setLimiterAllChannelsTo(limiter(limits))
         }
         limiting = limits
         fx.setInputGainAllChannelsTo(sound.boost)
         check(abs(fx.getInputGainByChannelIndex(0) - sound.boost) < 0.1f) { "Gain ignored" }
 
-        val from = listOf(sound.copy(boost = 0f), wide, bassDb, hz)
+        val from = shapedFrom(sound)
         if (from == shapedFrom) return
         // Each band is a separate call to the audio server, so send only what changed.
-        val both = fineGains(sound)
-        val gains = listOf(1, -1).map { side -> both.mapIndexed { i, db -> db + leaning(side * widening(i)) } }
+        val gains = sides(sound)
         gains.forEachIndexed { channel, its ->
             its.forEachIndexed { i, gain ->
                 if (fineGains?.get(channel)?.get(i) == gain) return@forEachIndexed
@@ -232,20 +230,47 @@ class Effects(private val session: Int = 0, private val onProblem: () -> Unit) {
         shapedFrom = from
     }
 
+    private fun shapedFrom(sound: Sound) = listOf(sound.copy(boost = 0f), wide, bassDb, hz)
+
+    private fun limiter(on: Boolean) = DynamicsProcessing.Limiter(true, on, 0, 1f, 120f, 50f, -7f, 0f)
+
+    /** The gains of the fine bands on the left and on the right. */
+    private fun sides(sound: Sound): List<List<Float>> {
+        val both = fineGains(sound)
+        return listOf(1, -1).map { side -> both.mapIndexed { i, db -> db + leaning(side * widening(i)) } }
+    }
+
+    private fun useFrames(ms: Float) {
+        if (ms == frameMs) return
+        fineBands = fineBands(ms)
+        subScale = subScale()
+        frameMs = ms
+    }
+
     /**
      * Phones may change the setup without refusing it: a Pixel 10a turns 20 ms into 10 ms. So read
      * back what we really got, and ask for less if the equalizer or limiter didn't survive.
+     *
+     * It starts with everything set for [sound], as setting it again afterwards would take twice as long.
      */
-    private fun newDynamics(): DynamicsProcessing {
+    private fun newDynamics(sound: Sound, limits: Boolean): DynamicsProcessing {
         var failure: RuntimeException? = null
-        for ((frameMs, ranges) in FRAMES_MS.map { it to true } + FRAMES_MS.map { it to false }) {
+        val setups = FRAMES_MS.map { it to true } + FRAMES_MS.map { it to false }
+        // What this phone gave us last time comes first.
+        for ((frameMs, ranges) in (listOfNotNull(givenSetup) + setups).distinct()) {
+            useFrames(frameMs)
+            val gains = sides(sound)
             val config = DynamicsProcessing.Config.Builder(
                 DynamicsProcessing.VARIANT_FAVOR_FREQUENCY_RESOLUTION, 2, // the only one Android itself provides
                 true, FINE_BANDS, // equalizer
                 ranges, if (ranges) RANGES.size else 0, // holds back each range by itself
                 false, 0, // second equalizer unused
                 true, // limiter
-            ).setPreferredFrameDuration(frameMs).build()
+            ).setPreferredFrameDuration(frameMs).setInputGainAllChannelsTo(sound.boost).setLimiterAllChannelsTo(limiter(limits)).build()
+            if (ranges) RANGES.forEachIndexed { i, range -> config.setMbcBandAllChannelsTo(i, range.held(limits)) }
+            gains.forEachIndexed { channel, its ->
+                its.forEachIndexed { i, gain -> config.setPreEqBandByChannelIndex(channel, i, DynamicsProcessing.EqBand(true, fineBands[i].cutoff, gain)) }
+            }
             try {
                 val fx = DynamicsProcessing(0, session, config)
                 val real = fx.config
@@ -256,8 +281,17 @@ class Effects(private val session: Int = 0, private val onProblem: () -> Unit) {
                     real.isMbcInUse == ranges && (!ranges || real.mbcBandCount == RANGES.size) && !real.isPostEqInUse
                 ) {
                     hasRanges = ranges
-                    fineBands = fineBands(real.preferredFrameDuration)
-                    subScale = subScale()
+                    givenSetup = real.preferredFrameDuration to ranges
+                    limiting = limits
+                    val survived = real.preferredFrameDuration == frameMs && gains.withIndex().all { (channel, its) ->
+                        its.withIndex().all { (i, gain) ->
+                            val band = real.getPreEqBandByChannelIndex(channel, i)
+                            abs(band.gain - gain) < 0.1f && abs(band.cutoffFrequency - fineBands[i].cutoff) < 1f
+                        }
+                    }
+                    fineGains = gains.takeIf { survived }
+                    shapedFrom = shapedFrom(sound).takeIf { survived }
+                    useFrames(real.preferredFrameDuration)
                     return fx
                 }
                 fx.release()
@@ -423,6 +457,8 @@ class Effects(private val session: Int = 0, private val onProblem: () -> Unit) {
         /** Longer frames separate low notes better but delay the sound more. */
         private val FRAMES_MS = listOf(20f, 10f, 5f)
         private const val FINE_BANDS = 31
+        /** The frame length this phone really uses, and whether it has the separate ranges. */
+        @Volatile private var givenSetup: Pair<Float, Boolean>? = null
         /** Together they stay just below the limiter. Slow changes keep the sound clean. */
         private val RANGES = listOf(
             Range(160f, 8f, 300f, -10f), Range(800f, 6f, 250f, -14f), Range(3200f, 4f, 200f, -14f), Range(20000f, 2f, 150f, -12.5f),

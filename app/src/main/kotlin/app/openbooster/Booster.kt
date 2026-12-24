@@ -30,6 +30,8 @@ object Booster {
     /** Between two changes to the effects while dragging. */
     private const val APPLY_EVERY_MS = 40L
     private const val APP_EFFECTS = "appEffectsSinceBoot"
+    /** Not "methodConfirmed": that was about the other method, which automatic mode used until 4.4.3. */
+    private const val CONFIRMED = "dynamicsConfirmed"
     const val BLOCKED = "blockedSinceBoot"
 
     var on = false
@@ -144,7 +146,7 @@ object Booster {
         bassDb = prefs.getInt("bassDb", bassDb)
         spectrum = prefs.getBoolean("spectrum", spectrum)
         floating = prefs.getBoolean("floating", false)
-        methodConfirmed = prefs.getBoolean("methodConfirmed", false)
+        methodConfirmed = prefs.getBoolean(CONFIRMED, false)
         perApp = prefs.getBoolean("perApp", perApp)
         boostOthers = prefs.getBoolean("boostOthers", boostOthers)
         apps = loadApps()
@@ -285,7 +287,7 @@ object Booster {
     fun confirmMethod() {
         methodConfirmed = true
         askAgain = false
-        prefs.edit().putBoolean("methodConfirmed", true).apply()
+        prefs.edit().putBoolean(CONFIRMED, true).apply()
     }
 
     // Saved equalizer curves

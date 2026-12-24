@@ -6,7 +6,6 @@ DownBooster itself is AGPL-3.0-or-later. The finished app also contains:
 | --- | --- | --- |
 | [Shizuku API](https://github.com/RikkaApps/Shizuku-API) 13.1.5 | Optional help from Shizuku | MIT |
 | [Kotlin standard library](https://github.com/JetBrains/kotlin) and JetBrains annotations | The programming language | [Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0) |
-| [AndroidX Annotation](https://developer.android.com/jetpack/androidx/releases/annotation) | Needed by Shizuku API | [Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0) |
 
 The Gradle wrapper in this repository (`gradlew`, `gradle/wrapper`) is Apache-2.0 as well.
 

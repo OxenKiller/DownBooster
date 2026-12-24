@@ -53,6 +53,9 @@ android {
 }
 
 // Only the Android framework, plus the MIT-licensed Shizuku client for users who have Shizuku.
+// Only labels for programmers, which Shizuku's library asks for. The app works without, so it has no Google library at all.
+configurations.matching { it.name.endsWith("RuntimeClasspath") }.configureEach { exclude("androidx.annotation") }
+
 dependencies {
     implementation("dev.rikka.shizuku:api:13.1.5")
     implementation("dev.rikka.shizuku:provider:13.1.5")
