@@ -216,6 +216,7 @@
     </string-array>
     <string name="tips">Consejos para este teléfono</string>
     <string name="app_settings">Ajustes de la app</string>
+    <string name="background_start">Inicio en segundo plano</string>
     <string name="floating_unavailable">Este teléfono no permite botones flotantes.</string>
     <string name="tip_samsung">Samsung: si el refuerzo suena mal o no hace nada, abre Ajustes &gt; Sonidos y vibración &gt; Calidad de sonido y efectos. Desactiva Dolby Atmos y, si hay un escalador UHQ, ponlo solo en escalado de bits. La app Sound Assistant también puede interferir.</string>
     <string name="tip_xiaomi">Xiaomi, Redmi y POCO: si el refuerzo o el ecualizador no hacen nada, busca Dolby Atmos o efectos de sonido en Ajustes y desactívalos. Si el refuerzo se detiene solo, permite el inicio automático y quita las restricciones de batería de esta app.</string>

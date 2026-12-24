@@ -216,6 +216,7 @@
     </string-array>
     <string name="tips">এই ফোনের জন্য পরামর্শ</string>
     <string name="app_settings">অ্যাপ সেটিংস</string>
+    <string name="background_start">ব্যাকগ্রাউন্ডে চালু</string>
     <string name="floating_unavailable">এই ফোন অ্যাপকে ভাসমান বোতাম দেখাতে দেয় না।</string>
     <string name="tip_samsung">Samsung: বুস্টের শব্দ ঠিক না হলে বা কিছু না করলে সেটিংস &gt; শব্দ ও কম্পন &gt; শব্দের মান ও ইফেক্ট খুলুন। Dolby Atmos বন্ধ করুন, আর UHQ আপস্কেলার থাকলে শুধু বিট আপস্কেলিং রাখুন। Sound Assistant অ্যাপও বাধা দিতে পারে।</string>
     <string name="tip_xiaomi">Xiaomi, Redmi ও POCO: বুস্ট বা ইকুয়ালাইজার কিছু না করলে সেটিংসে Dolby Atmos বা সাউন্ড ইফেক্ট খুঁজে বন্ধ করুন। বুস্ট নিজে থেকে থামলে অটোস্টার্ট অনুমতি দিন এবং এই অ্যাপের ব্যাটারি সেভার বিধিনিষেধহীন রাখুন।</string>

@@ -216,6 +216,7 @@
     </string-array>
     <string name="tips">Bu telefon için ipuçları</string>
     <string name="app_settings">Uygulama ayarları</string>
+    <string name="background_start">Arka planda başlatma</string>
     <string name="floating_unavailable">Bu telefon uygulamaların kayan düğme göstermesine izin vermiyor.</string>
     <string name="tip_samsung">Samsung: güçlendirme bozuk geliyorsa veya hiçbir şey yapmıyorsa Ayarlar &gt; Sesler ve titreşim &gt; Ses kalitesi ve efektler bölümünü açın. Dolby Atmos\'u kapatın; UHQ yükseltici varsa yalnızca bit yükseltmeye ayarlayın. Sound Assistant uygulaması da karışabilir.</string>
     <string name="tip_xiaomi">Xiaomi, Redmi ve POCO: güçlendirme veya ekolayzer hiçbir şey yapmıyorsa Ayarlar\'da Dolby Atmos veya ses efektlerini arayıp kapatın. Güçlendirme kendiliğinden duruyorsa Otomatik başlatma\'ya izin verin ve bu uygulamanın pil tasarrufunu kısıtlama yok olarak ayarlayın.</string>

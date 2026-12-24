@@ -216,6 +216,7 @@
     </string-array>
     <string name="tips">เคล็ดลับสำหรับโทรศัพท์นี้</string>
     <string name="app_settings">การตั้งค่าแอป</string>
+    <string name="background_start">เริ่มในพื้นหลัง</string>
     <string name="floating_unavailable">โทรศัพท์นี้ไม่ให้แอปแสดงปุ่มลอย</string>
     <string name="tip_samsung">Samsung: หากเสียงที่เร่งผิดเพี้ยนหรือไม่มีผล ให้เปิด การตั้งค่า &gt; เสียงและการสั่น &gt; คุณภาพเสียงและเอฟเฟกต์ ปิด Dolby Atmos และหากมีตัวเพิ่มคุณภาพ UHQ ให้ตั้งเป็นเพิ่มบิตเท่านั้น แอป Sound Assistant ก็อาจรบกวนได้</string>
     <string name="tip_xiaomi">Xiaomi, Redmi และ POCO: หากการเร่งเสียงหรืออีควอไลเซอร์ไม่มีผล ให้ค้นหา Dolby Atmos หรือเอฟเฟกต์เสียงในการตั้งค่าแล้วปิด หากหยุดเอง ให้อนุญาตเริ่มอัตโนมัติ และตั้งการประหยัดแบตเตอรี่ของแอปนี้เป็นไม่จำกัด</string>

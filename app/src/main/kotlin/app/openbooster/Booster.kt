@@ -151,6 +151,7 @@ object Booster {
         boostOthers = prefs.getBoolean("boostOthers", boostOthers)
         apps = loadApps()
         checkLeftovers()
+        KeptAlive.look(context)
         sessions.listen()
         output = currentOutput()
         loadSound()

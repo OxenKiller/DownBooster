@@ -216,6 +216,7 @@
     </string-array>
     <string name="tips">Sfaturi pentru acest telefon</string>
     <string name="app_settings">Setările aplicației</string>
+    <string name="background_start">Pornire în fundal</string>
     <string name="floating_unavailable">Acest telefon nu permite aplicațiilor să afișeze butoane flotante.</string>
     <string name="tip_samsung">Samsung: dacă amplificarea sună greșit sau nu face nimic, deschide Setări &gt; Sunete și vibrații &gt; Calitate sunet și efecte. Oprește Dolby Atmos, iar dacă există un upscaler UHQ, setează-l doar pe creșterea biților. Și aplicația Sound Assistant poate interfera.</string>
     <string name="tip_xiaomi">Xiaomi, Redmi și POCO: dacă amplificarea sau egalizatorul nu face nimic, caută Dolby Atmos sau efecte sonore în Setări și oprește-le. Dacă amplificarea se oprește singură, permite pornirea automată și setează economisirea bateriei pentru această aplicație la fără restricții.</string>

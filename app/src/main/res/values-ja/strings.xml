@@ -216,6 +216,7 @@
     </string-array>
     <string name="tips">この機種のヒント</string>
     <string name="app_settings">アプリの設定</string>
+    <string name="background_start">バックグラウンド起動</string>
     <string name="floating_unavailable">この機種ではアプリのフローティングボタンを表示できません。</string>
     <string name="tip_samsung">Samsung：ブーストの音がおかしい、または効果がない場合は、設定 &gt; サウンドとバイブ &gt; 音質とエフェクトを開きます。Dolby Atmos をオフにし、UHQ アップスケーラーがあればビットのみに設定してください。Sound Assistant アプリが影響することもあります。</string>
     <string name="tip_xiaomi">Xiaomi、Redmi、POCO：ブーストやイコライザーに効果がない場合は、設定で Dolby Atmos またはサウンドエフェクトを検索してオフにします。勝手に止まる場合は、自動起動を許可し、このアプリのバッテリーセーバーを制限なしにしてください。</string>

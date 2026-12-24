@@ -216,6 +216,7 @@
     </string-array>
     <string name="tips">這支手機的使用提示</string>
     <string name="app_settings">應用程式設定</string>
+    <string name="background_start">背景啟動</string>
     <string name="floating_unavailable">這支手機不允許應用程式顯示懸浮按鈕。</string>
     <string name="tip_samsung">三星：如果增強聽起來不對或沒有效果，請開啟「設定」&gt;「音效與震動」&gt;「音質與音效」。關閉 Dolby Atmos；如果有 UHQ 升頻器，請設為僅提升位元。Sound Assistant 應用程式也可能造成干擾。</string>
     <string name="tip_xiaomi">小米、Redmi 和 POCO：如果增強或等化器沒有效果，請在設定中搜尋 Dolby Atmos 或「音效」並關閉。如果增強自行停止，請允許自動啟動，並將本應用程式的省電模式設為無限制。</string>

@@ -216,6 +216,7 @@
     </string-array>
     <string name="tips">טיפים לטלפון הזה</string>
     <string name="app_settings">הגדרות האפליקציה</string>
+    <string name="background_start">הפעלה ברקע</string>
     <string name="floating_unavailable">הטלפון הזה לא מאפשר לאפליקציות להציג כפתורים צפים.</string>
     <string name="tip_samsung">Samsung: אם ההגברה נשמעת לא טוב או לא עושה דבר, פותחים הגדרות &gt; צלילים ורטט &gt; איכות צליל ואפקטים. מכבים את Dolby Atmos, ואם יש משדרג UHQ מגדירים אותו לשדרוג סיביות בלבד. גם אפליקציית Sound Assistant עלולה להפריע.</string>
     <string name="tip_xiaomi">Xiaomi, Redmi ו־POCO: אם ההגברה או האקולייזר לא עושים דבר, מחפשים בהגדרות Dolby Atmos או אפקטי צליל ומכבים. אם ההגברה נעצרת מעצמה, מאפשרים הפעלה אוטומטית ומגדירים את חיסכון הסוללה של האפליקציה ל״ללא הגבלות״.</string>

@@ -216,6 +216,7 @@
     </string-array>
     <string name="tips">Dicas para este celular</string>
     <string name="app_settings">Configurações do app</string>
+    <string name="background_start">Início em segundo plano</string>
     <string name="floating_unavailable">Este celular não deixa os apps mostrarem botões flutuantes.</string>
     <string name="tip_samsung">Samsung: se o reforço soar errado ou não fizer nada, abra Configurações &gt; Sons e vibração &gt; Qualidade de som e efeitos. Desligue o Dolby Atmos e, se houver um amplificador UHQ, deixe apenas a ampliação de bits. O app Sound Assistant também pode interferir.</string>
     <string name="tip_xiaomi">Xiaomi, Redmi e POCO: se o reforço ou o equalizador não fizer nada, procure Dolby Atmos ou efeitos sonoros em Configurações e desligue. Se o reforço parar sozinho, permita o Início automático e deixe a economia de bateria deste app sem restrições.</string>

@@ -216,6 +216,7 @@
     </string-array>
     <string name="tips">Tips voor deze telefoon</string>
     <string name="app_settings">App-instellingen</string>
+    <string name="background_start">Starten op achtergrond</string>
     <string name="floating_unavailable">Deze telefoon staat geen zwevende knoppen van apps toe.</string>
     <string name="tip_samsung">Samsung: klinkt de versterking verkeerd of doet hij niets, open dan Instellingen &gt; Geluid en trillen &gt; Geluidskwaliteit en effecten. Zet Dolby Atmos uit en zet een UHQ-upscaler, als die er is, alleen op bit-upscaling. De app Sound Assistant kan ook storen.</string>
     <string name="tip_xiaomi">Xiaomi, Redmi en POCO: doet de versterking of equalizer niets, zoek dan in Instellingen naar Dolby Atmos of geluidseffecten en zet ze uit. Stopt de versterking vanzelf, sta dan Automatisch starten toe en zet batterijbesparing voor deze app op geen beperkingen.</string>

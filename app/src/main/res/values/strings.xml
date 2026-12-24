@@ -220,6 +220,7 @@
     </string-array>
     <string name="tips">Tips for this phone</string>
     <string name="app_settings">App settings</string>
+    <string name="background_start">Background start</string>
     <string name="floating_unavailable">This phone doesn\'t allow apps to show floating buttons.</string>
     <string name="tip_samsung">Samsung: if the boost sounds wrong or does nothing, open Settings &gt; Sounds and vibration &gt; Sound quality and effects. Turn off Dolby Atmos, and if there is a UHQ upscaler, set it to bit upscaling only. The Sound Assistant app can also interfere.</string>
     <string name="tip_xiaomi">Xiaomi, Redmi and POCO: if the boost or equalizer does nothing, search Settings for Dolby Atmos or sound effects and turn them off. If the booster stops by itself, allow Autostart and set the battery saver for this app to no restrictions.</string>

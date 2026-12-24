@@ -216,6 +216,7 @@
     </string-array>
     <string name="tips">इस फ़ोन के लिए सुझाव</string>
     <string name="app_settings">ऐप की सेटिंग</string>
+    <string name="background_start">बैकग्राउंड में शुरू</string>
     <string name="floating_unavailable">यह फ़ोन ऐप को तैरते बटन दिखाने नहीं देता।</string>
     <string name="tip_samsung">Samsung: अगर बूस्ट गलत लगे या कुछ न करे, तो सेटिंग &gt; ध्वनि और कंपन &gt; ध्वनि गुणवत्ता और प्रभाव खोलें। Dolby Atmos बंद करें, और UHQ अपस्केलर हो तो उसे सिर्फ़ बिट अपस्केलिंग पर रखें। Sound Assistant ऐप भी दखल दे सकता है।</string>
     <string name="tip_xiaomi">Xiaomi, Redmi और POCO: अगर बूस्ट या इक्वलाइज़र कुछ न करे, तो सेटिंग में Dolby Atmos या साउंड इफ़ेक्ट खोजकर बंद करें। अगर बूस्ट अपने आप रुके, तो ऑटोस्टार्ट की अनुमति दें और इस ऐप के बैटरी सेवर को बिना पाबंदी पर रखें।</string>

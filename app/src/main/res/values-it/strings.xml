@@ -216,6 +216,7 @@
     </string-array>
     <string name="tips">Consigli per questo telefono</string>
     <string name="app_settings">Impostazioni dell\'app</string>
+    <string name="background_start">Avvio in background</string>
     <string name="floating_unavailable">Questo telefono non consente alle app di mostrare pulsanti mobili.</string>
     <string name="tip_samsung">Samsung: se l\'amplificazione suona male o non fa nulla, apri Impostazioni &gt; Suoni e vibrazione &gt; Qualità audio ed effetti. Disattiva Dolby Atmos e, se c\'è un upscaler UHQ, impostalo solo sull\'upscaling dei bit. Anche l\'app Sound Assistant può interferire.</string>
     <string name="tip_xiaomi">Xiaomi, Redmi e POCO: se l\'amplificazione o l\'equalizzatore non fa nulla, cerca Dolby Atmos o effetti sonori in Impostazioni e disattivali. Se l\'amplificazione si ferma da sola, consenti l\'avvio automatico e imposta il risparmio batteria di questa app su nessuna restrizione.</string>

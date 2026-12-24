@@ -97,6 +97,7 @@ class MainActivity : BoostPage() {
             waitingForOverlay = false
             if (FloatingButton.allowed(this)) Booster.changeSettings(floating = true)
         }
+        if (KeptAlive.shouldTell()) phoneTips(R.string.tip_battery, makerTip(Build.MANUFACTURER, Build.BRAND))
     }
 
     override fun onResume() {
@@ -493,16 +494,17 @@ class MainActivity : BoostPage() {
     }
 
     /** Phone makers add sound processing and battery limits that apps can neither see nor change. */
-    private fun phoneTips() {
-        val text = listOfNotNull(makerTip(Build.MANUFACTURER, Build.BRAND), R.string.tip_other_apps, R.string.tip_battery, R.string.tip_bluetooth)
-            .joinToString("\n\n") { getString(it) }
+    private fun phoneTips(
+        vararg tips: Int? = arrayOf(makerTip(Build.MANUFACTURER, Build.BRAND), R.string.tip_other_apps, R.string.tip_battery, R.string.tip_bluetooth),
+    ) {
+        val text = tips.filterNotNull().joinToString("\n\n") { getString(it) }
+        val page = KeptAlive.makerPage(this)
         AlertDialog.Builder(this)
             .setTitle(R.string.tips)
             .setMessage(text)
             .setPositiveButton(android.R.string.ok, null)
-            .setNeutralButton(R.string.app_settings) { _, _ ->
-                startActivity(Intent(Settings.ACTION_APPLICATION_DETAILS_SETTINGS, Uri.parse("package:$packageName")))
-            }
+            .setNeutralButton(R.string.app_settings) { _, _ -> KeptAlive.open(this, null) }
+            .apply { if (page != null) setNegativeButton(R.string.background_start) { _, _ -> KeptAlive.open(this@MainActivity, page) } }
             .show()
     }
 
@@ -762,7 +764,7 @@ private fun makerTip(vararg names: String): Int? {
         made("oneplus", "oppo", "realme") -> R.string.tip_oppo
         made("huawei", "honor") -> R.string.tip_huawei
         made("sony") -> R.string.tip_sony
-        made("motorola", "lenovo", "vivo", "iqoo", "asus", "nothing", "tecno", "infinix", "itel") -> R.string.tip_dolby
-        else -> null
+        made("google", "android") -> null // Android as Google makes it.
+        else -> R.string.tip_dolby // Motorola, vivo, Tecno, ZTE and most others add something like it.
     }
 }

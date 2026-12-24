@@ -216,6 +216,7 @@
     </string-array>
     <string name="tips">这部手机的使用提示</string>
     <string name="app_settings">应用设置</string>
+    <string name="background_start">后台启动</string>
     <string name="floating_unavailable">这部手机不允许应用显示悬浮按钮。</string>
     <string name="tip_samsung">三星：如果增强听起来不对或没有效果，请打开“设置”&gt;“声音和振动”&gt;“音质和音效”。关闭杜比全景声；如果有 UHQ 升频器，请设为仅提升位深。Sound Assistant 应用也可能造成干扰。</string>
     <string name="tip_xiaomi">小米、Redmi 和 POCO：如果增强或均衡器没有效果，请在设置中搜索“杜比全景声”或“音效”并关闭。如果增强自行停止，请允许自启动，并将本应用的省电策略设为无限制。</string>

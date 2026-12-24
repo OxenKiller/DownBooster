@@ -216,6 +216,7 @@
     </string-array>
     <string name="tips">Wskazówki dla tego telefonu</string>
     <string name="app_settings">Ustawienia aplikacji</string>
+    <string name="background_start">Start w tle</string>
     <string name="floating_unavailable">Ten telefon nie pozwala aplikacjom na pływające przyciski.</string>
     <string name="tip_samsung">Samsung: jeśli wzmocnienie brzmi źle lub nic nie robi, otwórz Ustawienia &gt; Dźwięk i wibracja &gt; Jakość dźwięku i efekty. Wyłącz Dolby Atmos, a jeśli jest skalowanie UHQ, ustaw tylko skalowanie bitów. Aplikacja Sound Assistant też może przeszkadzać.</string>
     <string name="tip_xiaomi">Xiaomi, Redmi i POCO: jeśli wzmocnienie lub korektor nic nie robi, wyszukaj w ustawieniach Dolby Atmos lub efekty dźwiękowe i je wyłącz. Jeśli wzmocnienie samo się zatrzymuje, zezwól na autostart i ustaw oszczędzanie baterii tej aplikacji na brak ograniczeń.</string>

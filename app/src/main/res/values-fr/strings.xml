@@ -216,6 +216,7 @@
     </string-array>
     <string name="tips">Conseils pour ce téléphone</string>
     <string name="app_settings">Paramètres de l\'appli</string>
+    <string name="background_start">Démarrage en arrière-plan</string>
     <string name="floating_unavailable">Ce téléphone n\'autorise pas les boutons flottants.</string>
     <string name="tip_samsung">Samsung : si l\'amplification sonne mal ou ne fait rien, ouvrez Paramètres &gt; Sons et vibrations &gt; Qualité audio et effets. Désactivez Dolby Atmos et, s\'il y a une conversion UHQ, réglez-la sur les bits uniquement. L\'appli Sound Assistant peut aussi interférer.</string>
     <string name="tip_xiaomi">Xiaomi, Redmi et POCO : si l\'amplification ou l\'égaliseur ne fait rien, cherchez Dolby Atmos ou effets sonores dans Paramètres et désactivez-les. Si l\'amplification s\'arrête seule, autorisez le démarrage automatique et réglez l\'économie de batterie de cette appli sur aucune restriction.</string>

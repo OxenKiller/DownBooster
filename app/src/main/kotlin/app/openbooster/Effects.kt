@@ -236,7 +236,7 @@ class Effects(private val session: Int = 0, private val onProblem: () -> Unit) {
 
     private fun ranges(hold: Pair<Boolean, Boolean>) = (if (hold.second) VOICE_RANGES else RANGES).map { it.held(hold.first) }
 
-    private fun limiter(on: Boolean) = DynamicsProcessing.Limiter(true, on, 0, 1f, 120f, 50f, -7f, 0f)
+    private fun limiter(on: Boolean) = DynamicsProcessing.Limiter(true, on, 0, 10f, 120f, 20f, if (frameMs > 10) -7f else -6f, 0f)
 
     /** The gains of the fine bands on the left and on the right. */
     private fun sides(sound: Sound): List<List<Float>> {
@@ -286,13 +286,13 @@ class Effects(private val session: Int = 0, private val onProblem: () -> Unit) {
                 ) {
                     hasRanges = ranges
                     givenSetup = real.preferredFrameDuration to ranges
-                    holding = hold
                     val survived = real.preferredFrameDuration == frameMs && gains.withIndex().all { (channel, its) ->
                         its.withIndex().all { (i, gain) ->
                             val band = real.getPreEqBandByChannelIndex(channel, i)
                             abs(band.gain - gain) < 0.1f && abs(band.cutoffFrequency - fineBands[i].cutoff) < 1f
                         }
                     }
+                    holding = hold.takeIf { survived } // The limiter depends on the frame length.
                     fineGains = gains.takeIf { survived }
                     shapedFrom = shapedFrom(sound).takeIf { survived }
                     useFrames(real.preferredFrameDuration)
@@ -469,7 +469,7 @@ class Effects(private val session: Int = 0, private val onProblem: () -> Unit) {
         @Volatile private var givenSetup: Pair<Float, Boolean>? = null
         /** Together they stay just below the limiter. Slow changes keep the sound clean. */
         private val RANGES = listOf(
-            Range(160f, 8f, 300f, -10f), Range(800f, 6f, 250f, -14f), Range(3200f, 4f, 200f, -14f), Range(20000f, 2f, 150f, -12.5f),
+            Range(160f, 8f, 300f, -10.5f), Range(800f, 6f, 250f, -14f), Range(3200f, 4f, 200f, -14f), Range(20000f, 2f, 150f, -12.5f),
         )
         /** The same for clear voices: quiet speech is lifted, and what is loud already is held back early. */
         private val VOICE_RANGES = listOf(

@@ -216,6 +216,7 @@
     </string-array>
     <string name="tips">Tipps für dieses Handy</string>
     <string name="app_settings">App-Einstellungen</string>
+    <string name="background_start">Hintergrundstart</string>
     <string name="floating_unavailable">Dieses Handy erlaubt Apps keine schwebenden Tasten.</string>
     <string name="tip_samsung">Samsung: Wenn die Verstärkung falsch klingt oder nichts bewirkt, öffne Einstellungen &gt; Töne und Vibration &gt; Tonqualität und Effekte. Schalte Dolby Atmos aus und stelle einen UHQ-Upscaler, falls vorhanden, nur auf Bit-Hochskalierung. Auch die App Sound Assistant kann stören.</string>
     <string name="tip_xiaomi">Xiaomi, Redmi und POCO: Wenn Verstärkung oder Equalizer nichts bewirken, suche in den Einstellungen nach Dolby Atmos oder Soundeffekten und schalte sie aus. Wenn die Verstärkung von selbst stoppt, erlaube Autostart und stelle den Energiesparmodus für diese App auf keine Beschränkungen.</string>

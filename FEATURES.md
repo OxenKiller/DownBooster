@@ -85,7 +85,8 @@ Status: **DONE** works, with a test or real-phone check as proof. **PARTLY** som
 | R5 | Failures are always shown | DONE | Emulator, provoked: effects missing, effect taken by another app, blocked after being killed, no overlay permission; each is shown |
 | R6 | TalkBack | PARTLY | No unlabelled controls found; not used with TalkBack itself |
 | R7 | Large text | DONE | Emulator at 200% |
-| R8 | Works on other makers' phones | PARTLY | Pixel, and emulators with Android 9, 13 and 17 only |
+| R8 | Works on other makers' phones | PARTLY | Pixel, and emulators with Android 9, 11, 13, 15 and 17 only. Small screens, foldables and text up to 200% checked on an emulator |
+| R9 | Notices when the phone closed it | PARTLY | Emulators 9 to 17: told once after being killed while on, not after switching off or updating; opened a stand-in for the Xiaomi page. Pages of real makers not tried |
 
 ## 7. New A: normal permissions
 

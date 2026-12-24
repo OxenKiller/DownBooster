@@ -160,9 +160,12 @@ needed for anything else, except that playing apps at the same time needs one of
 - If Android stops the app while it boosts single apps, the playing app keeps that boost until you open
   DownBooster again. Older Android versions can also block the normal boost until the phone restarts;
   the app tells you.
+- **Stops by itself?** Samsung, Xiaomi, Huawei, Honor, OPPO, realme, vivo and others close apps to save battery.
+  DownBooster notices, tells you once, and opens the setting that allows it. Find it later in
+  **Settings > Help and about > Tips for this phone**.
 - Changing your voice live in calls or other apps is not possible without root.
 
-Tested on a Pixel 10a and on emulators with Android 9, 13 and 17, not yet on phones of other makers.
+Tested on a Pixel 10a and on emulators with Android 9, 11, 13, 15 and 17, not yet on real phones of other makers.
 [Reports from other phones](https://github.com/OxenKiller/DownBooster/issues) are very welcome.
 
 ## Build

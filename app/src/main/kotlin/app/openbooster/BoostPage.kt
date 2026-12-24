@@ -14,7 +14,7 @@ import android.widget.TextView
 
 /** The Boost page, shared by the main screen and the preview in [CustomizeActivity]. */
 abstract class BoostPage : PageActivity() {
-    protected val power by lazy { findViewById<Switch>(R.id.power) }
+    protected val power by lazy { findViewById<Switch>(R.id.power).apply { keepWordsWhole() } }
     protected val boost by lazy { findViewById<LevelBar>(R.id.boost) }
     protected val boostDial by lazy { findViewById<KnobView>(R.id.boost_dial) }
     private val limitNote by lazy { findViewById<View>(R.id.limit_note) }

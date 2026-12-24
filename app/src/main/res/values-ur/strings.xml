@@ -216,6 +216,7 @@
     </string-array>
     <string name="tips">اس فون کے لیے تجاویز</string>
     <string name="app_settings">ایپ کی ترتیبات</string>
+    <string name="background_start">پس منظر میں آغاز</string>
     <string name="floating_unavailable">یہ فون ایپس کو تیرتے بٹن دکھانے نہیں دیتا۔</string>
     <string name="tip_samsung">Samsung: اگر بوسٹ کی آواز غلط لگے یا کچھ نہ ہو تو ترتیبات &gt; آوازیں اور تھرتھراہٹ &gt; آواز کا معیار اور ایفیکٹس کھولیں۔ Dolby Atmos آف کریں، اور UHQ اپ اسکیلر ہو تو اسے صرف بٹ اپ اسکیلنگ پر رکھیں۔ Sound Assistant ایپ بھی مداخلت کر سکتی ہے۔</string>
     <string name="tip_xiaomi">Xiaomi، Redmi اور POCO: اگر بوسٹ یا ایکولائزر کچھ نہ کرے تو ترتیبات میں Dolby Atmos یا ساؤنڈ ایفیکٹس ڈھونڈ کر آف کریں۔ اگر بوسٹ خود رک جائے تو آٹو اسٹارٹ کی اجازت دیں اور اس ایپ کا بیٹری سیور بغیر پابندی پر رکھیں۔</string>

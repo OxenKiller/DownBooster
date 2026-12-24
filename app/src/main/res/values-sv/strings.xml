@@ -216,6 +216,7 @@
     </string-array>
     <string name="tips">Tips för den här telefonen</string>
     <string name="app_settings">Appinställningar</string>
+    <string name="background_start">Bakgrundsstart</string>
     <string name="floating_unavailable">Telefonen tillåter inte att appar visar flytande knappar.</string>
     <string name="tip_samsung">Samsung: om förstärkningen låter fel eller inte gör något öppnar du Inställningar &gt; Ljud och vibration &gt; Ljudkvalitet och effekter. Stäng av Dolby Atmos, och om det finns en UHQ-uppskalare ställer du den på enbart bituppskalning. Appen Sound Assistant kan också störa.</string>
     <string name="tip_xiaomi">Xiaomi, Redmi och POCO: om förstärkningen eller equalizern inte gör något söker du efter Dolby Atmos eller ljudeffekter i Inställningar och stänger av dem. Om förstärkningen stannar av sig själv tillåter du autostart och ställer in appens batterisparläge på inga begränsningar.</string>

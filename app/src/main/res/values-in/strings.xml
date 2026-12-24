@@ -216,6 +216,7 @@
     </string-array>
     <string name="tips">Tips untuk ponsel ini</string>
     <string name="app_settings">Setelan aplikasi</string>
+    <string name="background_start">Mulai di latar belakang</string>
     <string name="floating_unavailable">Ponsel ini tidak mengizinkan aplikasi menampilkan tombol mengambang.</string>
     <string name="tip_samsung">Samsung: jika penguatan terdengar aneh atau tidak berpengaruh, buka Pengaturan &gt; Suara dan getaran &gt; Kualitas suara dan efek. Matikan Dolby Atmos, dan jika ada UHQ upscaler, setel hanya ke peningkatan bit. Aplikasi Sound Assistant juga bisa mengganggu.</string>
     <string name="tip_xiaomi">Xiaomi, Redmi, dan POCO: jika penguatan atau ekualiser tidak berpengaruh, cari Dolby Atmos atau efek suara di Setelan dan matikan. Jika penguatan berhenti sendiri, izinkan Mulai otomatis dan setel penghemat baterai aplikasi ini ke tanpa batasan.</string>

@@ -216,6 +216,7 @@
     </string-array>
     <string name="tips">Mẹo cho điện thoại này</string>
     <string name="app_settings">Cài đặt ứng dụng</string>
+    <string name="background_start">Khởi động nền</string>
     <string name="floating_unavailable">Điện thoại này không cho ứng dụng hiện nút nổi.</string>
     <string name="tip_samsung">Samsung: nếu khuếch đại nghe không đúng hoặc không có tác dụng, mở Cài đặt &gt; Âm thanh và rung &gt; Chất lượng âm thanh và hiệu ứng. Tắt Dolby Atmos, và nếu có bộ nâng cấp UHQ thì chỉ đặt nâng cấp bit. Ứng dụng Sound Assistant cũng có thể gây ảnh hưởng.</string>
     <string name="tip_xiaomi">Xiaomi, Redmi và POCO: nếu khuếch đại hoặc bộ chỉnh âm không có tác dụng, tìm Dolby Atmos hoặc hiệu ứng âm thanh trong Cài đặt và tắt đi. Nếu khuếch đại tự dừng, hãy cho phép Tự khởi chạy và đặt tiết kiệm pin của ứng dụng này thành không hạn chế.</string>

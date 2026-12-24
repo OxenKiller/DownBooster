@@ -216,6 +216,7 @@
     </string-array>
     <string name="tips">이 휴대전화를 위한 팁</string>
     <string name="app_settings">앱 설정</string>
+    <string name="background_start">백그라운드 시작</string>
     <string name="floating_unavailable">이 휴대전화는 앱의 플로팅 버튼 표시를 허용하지 않습니다.</string>
     <string name="tip_samsung">삼성: 증폭 소리가 이상하거나 효과가 없으면 설정 &gt; 소리 및 진동 &gt; 음질 및 음향 효과를 여세요. Dolby Atmos를 끄고, UHQ 업스케일러가 있으면 비트 업스케일링만 사용하세요. Sound Assistant 앱도 영향을 줄 수 있습니다.</string>
     <string name="tip_xiaomi">Xiaomi, Redmi, POCO: 증폭이나 이퀄라이저가 효과가 없으면 설정에서 Dolby Atmos 또는 음향 효과를 검색해 끄세요. 증폭이 저절로 멈추면 자동 시작을 허용하고 이 앱의 배터리 절약을 제한 없음으로 설정하세요.</string>

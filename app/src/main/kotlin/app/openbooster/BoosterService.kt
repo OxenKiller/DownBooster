@@ -88,6 +88,7 @@ class BoosterService : Service() {
         floating.remove()
         Manner.stop()
         if (!stopping) Booster.turnOff(atOnce = true) // Stopped from outside: never leave effects behind.
+        KeptAlive.running(this, false)
         super.onDestroy()
     }
 
@@ -103,6 +104,7 @@ class BoosterService : Service() {
     private fun refresh() {
         val manager = getSystemService(NotificationManager::class.java)
         floating.refresh()
+        KeptAlive.running(this, Booster.on)
         val new = listOf(
             Booster.on, Booster.sound.boost, levelText(words), statusText(), Booster.bypassed, Theme.key(this),
             resources.configuration.uiMode, manager.areNotificationsEnabled(),

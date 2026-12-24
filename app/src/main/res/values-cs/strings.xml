@@ -216,6 +216,7 @@
     </string-array>
     <string name="tips">Tipy pro tento telefon</string>
     <string name="app_settings">Nastavení aplikace</string>
+    <string name="background_start">Spouštění na pozadí</string>
     <string name="floating_unavailable">Tento telefon nedovoluje aplikacím zobrazovat plovoucí tlačítka.</string>
     <string name="tip_samsung">Samsung: pokud zesílení zní špatně nebo nic nedělá, otevřete Nastavení &gt; Zvuky a vibrace &gt; Kvalita zvuku a efekty. Vypněte Dolby Atmos, a pokud je tam převod UHQ, nastavte jen zvýšení bitů. Vadit může i aplikace Sound Assistant.</string>
     <string name="tip_xiaomi">Xiaomi, Redmi a POCO: pokud zesílení nebo ekvalizér nic nedělá, vyhledejte v Nastavení Dolby Atmos nebo zvukové efekty a vypněte je. Pokud se zesílení samo zastavuje, povolte automatické spouštění a nastavte spořič baterie této aplikace na bez omezení.</string>

@@ -216,6 +216,7 @@
     </string-array>
     <string name="tips">نکته‌هایی برای این گوشی</string>
     <string name="app_settings">تنظیمات برنامه</string>
+    <string name="background_start">اجرا در پس‌زمینه</string>
     <string name="floating_unavailable">این گوشی به برنامه‌ها اجازهٔ نمایش دکمهٔ شناور نمی‌دهد.</string>
     <string name="tip_samsung">Samsung: اگر تقویت بد صدا می‌دهد یا کاری نمی‌کند، تنظیمات &gt; صداها و لرزش &gt; کیفیت و جلوه‌های صدا را باز کنید. Dolby Atmos را خاموش کنید و اگر ارتقادهندهٔ UHQ هست، آن را فقط روی ارتقای بیت بگذارید. برنامهٔ Sound Assistant هم ممکن است تداخل کند.</string>
     <string name="tip_xiaomi">Xiaomi، Redmi و POCO: اگر تقویت یا اکولایزر کاری نمی‌کند، در تنظیمات Dolby Atmos یا جلوه‌های صدا را پیدا و خاموش کنید. اگر تقویت خودبه‌خود متوقف می‌شود، «شروع خودکار» را مجاز کنید و صرفه‌جویی باتری این برنامه را روی «بدون محدودیت» بگذارید.</string>

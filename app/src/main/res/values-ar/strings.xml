@@ -216,6 +216,7 @@
     </string-array>
     <string name="tips">نصائح لهذا الهاتف</string>
     <string name="app_settings">إعدادات التطبيق</string>
+    <string name="background_start">التشغيل في الخلفية</string>
     <string name="floating_unavailable">لا يسمح هذا الهاتف للتطبيقات بعرض أزرار عائمة.</string>
     <string name="tip_samsung">Samsung: إذا بدا صوت التعزيز خاطئًا أو لم يفعل شيئًا، فافتح الإعدادات &gt; الأصوات والاهتزاز &gt; جودة الصوت والتأثيرات. أوقف Dolby Atmos، وإذا وُجد محسّن UHQ فاضبطه على رفع البت فقط. قد يتداخل تطبيق Sound Assistant أيضًا.</string>
     <string name="tip_xiaomi">Xiaomi وRedmi وPOCO: إذا لم يفعل التعزيز أو المعادل شيئًا، فابحث في الإعدادات عن Dolby Atmos أو تأثيرات الصوت وأوقفها. إذا توقف التعزيز من تلقاء نفسه، فاسمح بالتشغيل التلقائي واضبط توفير البطارية لهذا التطبيق على «بلا قيود».</string>
