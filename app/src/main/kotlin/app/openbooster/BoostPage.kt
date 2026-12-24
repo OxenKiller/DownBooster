@@ -107,7 +107,7 @@ abstract class BoostPage : PageActivity() {
 
     override fun show() {
         val sound = Booster.sound
-        power.isChecked = Booster.on
+        power.put(Booster.on)
         power.put(
             if (Booster.bypassed) getString(R.string.paused)
             else getString(if (Booster.on) R.string.on_for else R.string.off_for, getString(Booster.output.label))
@@ -262,7 +262,7 @@ abstract class BoostPage : PageActivity() {
             val height = minOf(EQ_HEIGHTS[Options.eqSize.coerceIn(EQ_HEIGHTS.indices)] * screen.density, screen.heightPixels * 0.5f).toInt()
             if (eqView.layoutParams.height != height) eqView.layoutParams = eqView.layoutParams.also { it.height = height }
             val on = Booster.sound.eqOn
-            switch.isChecked = on
+            switch.put(on)
             for (part in curve) {
                 enable(part, on)
                 part.alpha = if (on) 1f else 0.4f

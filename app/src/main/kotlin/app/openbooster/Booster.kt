@@ -26,6 +26,9 @@ object Booster {
     const val WARN_ABOVE_DB = 12f
     /** Setting up an output takes a different time on every phone. */
     private val WAKE_AFTER_MS = listOf(150L, 700L, 2500L)
+    private const val SWITCH_PAUSE_MS = 150L
+    /** Between two changes to the effects while dragging. */
+    private const val APPLY_EVERY_MS = 40L
     private const val APP_EFFECTS = "appEffectsSinceBoot"
     private const val BLOCKED = "blockedSinceBoot"
 
@@ -165,10 +168,29 @@ object Booster {
         unsaved = true
         if (on) applySoon() else {
             on = true
-            apply()
-            lookForOthers()
+            switched()
         }
         changed()
+    }
+
+    private var switchedAt = 0L
+    private val settle = Runnable {
+        if (on) {
+            apply(stayPaused = true)
+            lookForOthers()
+        } else releaseAll()
+    }
+
+    /**
+     * Makes the effects follow [on]: at once, or after a pause while it is being switched back and
+     * forth. Making and removing effects is slow, and only the last position can be heard.
+     */
+    private fun switched() {
+        val now = SystemClock.uptimeMillis()
+        val again = now - switchedAt < SWITCH_PAUSE_MS
+        switchedAt = now
+        handler.removeCallbacks(settle)
+        if (again) handler.postDelayed(settle, SWITCH_PAUSE_MS) else settle.run()
     }
 
     /** [sound] is newer than what is saved. Dragging changes it far more often than is worth writing. */
@@ -191,15 +213,16 @@ object Booster {
         change(sound.copy(boost = db))
         if (wasOn) return
         try {
-            BoosterService.send(c, BoosterService.KEEP_ALIVE)
+            BoosterService.keepAlive(c)
         } catch (e: IllegalStateException) { // Android refuses this in some background states.
             Log.w("OpenBooster", "Can't start in the background", e)
             turnOff()
         }
     }
 
-    /** Releases every effect. The next start is at 0 dB again, unless booster memory is on. */
-    fun turnOff() {
+    /** Releases every effect, always [atOnce] if asked to. The next start is at 0 dB again, unless booster memory is on. */
+    fun turnOff(atOnce: Boolean = false) {
+        val was = on
         if (on) Vibes.happened(context, Vibes.Event.OFF)
         saveSound()
         on = false
@@ -212,7 +235,10 @@ object Booster {
         applyPending = false
         others.stop()
         keptOthers.clear()
-        releaseAll()
+        if (atOnce) {
+            handler.removeCallbacks(settle)
+            releaseAll()
+        } else if (was) switched()
         changed()
     }
 
@@ -442,13 +468,14 @@ object Booster {
     private val hz get() = eqBands?.hz.orEmpty()
 
     private var applyPending = false
+    private var appliedAt = 0L
     private val applyNow = Runnable { apply() }
 
-    /** Combines the bursts of changes that dragging causes. */
+    /** The first change is heard at once. Combines the bursts of changes that dragging causes. */
     private fun applySoon() {
         if (applyPending) return
         applyPending = true
-        handler.postDelayed(applyNow, 40)
+        handler.postDelayed(applyNow, (appliedAt + APPLY_EVERY_MS - SystemClock.uptimeMillis()).coerceIn(0, APPLY_EVERY_MS))
     }
 
     private fun apply(stayPaused: Boolean = false) {
@@ -470,6 +497,7 @@ object Booster {
             bypassed = true
             bypassAll(true)
         }
+        appliedAt = SystemClock.uptimeMillis()
         if (problems != before) changed()
         wakeSoon()
     }

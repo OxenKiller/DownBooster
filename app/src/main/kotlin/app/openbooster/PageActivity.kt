@@ -126,6 +126,12 @@ abstract class PageActivity : Activity() {
         waiting[group] = add
     }
 
+    /** Without the slide of a quarter second, so that it is where it belongs on the very next frame. */
+    protected fun Switch.put(on: Boolean) {
+        isChecked = on
+        jumpDrawablesToCurrentState()
+    }
+
     /** Setting even the same text makes Android measure the page again. */
     protected fun TextView.put(new: CharSequence) {
         if (text.toString() != new.toString()) text = new
@@ -148,6 +154,7 @@ abstract class PageActivity : Activity() {
         fun nudge(id: Int, by: Int, description: Int) = row.findViewById<View>(id).run {
             contentDescription = getString(description, name)
             setOnClickListener { set((get() + by * press()).coerceIn(range)) }
+            countEveryTap()
         }
         nudge(R.id.less, -1, R.string.less)
         nudge(R.id.more, +1, R.string.more)
@@ -177,7 +184,8 @@ abstract class PageActivity : Activity() {
         switch.isSaveEnabled = false
         switch.setText(label)
         switch.setOnClickListener { set(switch.isChecked) }
-        update(parent) { switch.isChecked = get() }
+        switch.countEveryTap()
+        update(parent) { switch.put(get()) }
     }
 
     /** "Name: value", with the value in color. */
@@ -281,7 +289,10 @@ abstract class PageActivity : Activity() {
         return layoutInflater.inflate(layout, group, false).also(group::addView)
     }
 
-    protected fun click(id: Int, action: () -> Unit) = findViewById<View>(id).setOnClickListener { action() }
+    protected fun click(id: Int, action: () -> Unit) = findViewById<View>(id).run {
+        setOnClickListener { action() }
+        countEveryTap()
+    }
 
     protected fun toast(text: Int) = Toast.makeText(this, text, Toast.LENGTH_LONG).show()
 
@@ -453,7 +464,7 @@ abstract class PageActivity : Activity() {
         val wasOn = Booster.on
         Booster.change(sound)
         if (Booster.on && !wasOn) {
-            BoosterService.send(this, BoosterService.KEEP_ALIVE)
+            BoosterService.keepAlive(this)
             askForNotifications()
         }
     }

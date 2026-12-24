@@ -30,6 +30,7 @@ class AppsActivity : PageActivity() {
         val switch = others.findViewById<Switch>(R.id.others)
         switch.isSaveEnabled = false
         switch.setOnClickListener { Booster.changeApps(boostOthers = switch.isChecked) }
+        switch.countEveryTap()
         click(R.id.add_app) { addApp() }
         list = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
         findViewById<ViewGroup>(page).addView(list)
@@ -48,7 +49,7 @@ class AppsActivity : PageActivity() {
         val shizuku = button(reach, { getString(R.string.use_shizuku) }, { Helper.available && !AppSessions.seesAll(this) }) { useShizuku() }
         note(reach, R.string.boost_others_hint)
         updates += {
-            switch.isChecked = Booster.boostOthers
+            switch.put(Booster.boostOthers)
             shizuku.visibility = if (shizuku.isEnabled) View.VISIBLE else View.GONE
             explanation.visibility = if (Booster.perApp) View.GONE else View.VISIBLE
             for (part in listOf(others, list, reachCard)) part.visibility = if (Booster.perApp) View.VISIBLE else View.GONE
@@ -88,6 +89,7 @@ class AppsActivity : PageActivity() {
         bar.contentDescription = getString(R.string.volume_of, name)
         remove.contentDescription = getString(R.string.remove_app, name)
         switch.setOnClickListener { Booster.choose(app, Booster.choiceFor(app).copy(boost = switch.isChecked)) }
+        switch.countEveryTap()
         bar.onSlide = {
             tick(bar)
             Booster.choose(app, Booster.choiceFor(app).copy(volume = it))
@@ -95,7 +97,7 @@ class AppsActivity : PageActivity() {
         remove.setOnClickListener { Booster.changeApps(apps = Booster.apps - app) }
         rows[app] = {
             val choice = Booster.choiceFor(app)
-            switch.isChecked = choice.boost
+            switch.put(choice.boost)
             bar.value = choice.volume
             bar.text = getString(R.string.percent, choice.volume)
             state.setText(R.string.app_playing)

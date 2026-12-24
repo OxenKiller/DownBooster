@@ -27,7 +27,7 @@ class DropTarget(context: Context, val kind: Kind, private val size: Int, privat
         }
     private var grown = 1f
     private val grow = ValueAnimator().apply {
-        duration = 100
+        duration = 60
         interpolator = DecelerateInterpolator()
         addUpdateListener {
             grown = it.animatedValue as Float

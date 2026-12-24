@@ -42,7 +42,7 @@ class FloatingButton(private val base: Context) {
     private var look = emptyList<Any>()
     private var view: TextView? = null
     private var guide: LevelBar? = null
-    private val fade = Runnable { view?.animate()?.alpha(0.6f)?.setDuration(200)?.start() }
+    private val fade = Runnable { view?.animate()?.alpha(0.6f)?.setDuration(120)?.start() }
 
     /** Glides the button to the side of the screen. */
     private var glide: ValueAnimator? = null
@@ -390,7 +390,7 @@ class FloatingButton(private val base: Context) {
             prefs.edit().putInt("x", to).putInt("y", place.y).apply()
             if (!glides || from == to) return moveTo(to, place.y)
             glide = ValueAnimator.ofInt(from, to).apply {
-                duration = 160
+                duration = 90
                 interpolator = DecelerateInterpolator(1.5f)
                 addUpdateListener { moveTo(it.animatedValue as Int, place.y) }
                 start()

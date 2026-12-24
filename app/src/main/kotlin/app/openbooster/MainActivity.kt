@@ -57,6 +57,7 @@ class MainActivity : BoostPage() {
         avoidSystemBars()
 
         power.setOnClickListener { if (power.isChecked) set(Booster.sound) else Booster.turnOff() }
+        power.countEveryTap()
         click(R.id.compare) {
             comparing = !Booster.bypassed
             Booster.compare(comparing)
@@ -296,6 +297,7 @@ class MainActivity : BoostPage() {
         super.addEqualizer()
         val switch = findViewById<Switch>(R.id.eq_on)
         switch.setOnClickListener { set(Booster.sound.copy(eqOn = switch.isChecked)) }
+        switch.countEveryTap()
         findViewById<View>(R.id.eq_customize).setOnClickListener { openCustomize(Tab.EQUALIZER) }
         eqView.onDraw = ::setEq
         click(R.id.band_previous) { selectBand(-1) }

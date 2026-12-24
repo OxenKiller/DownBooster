@@ -217,9 +217,13 @@ class Panel(private val base: Context, private val type: Int, private val onHide
             handle.parent.requestDisallowInterceptTouchEvent(true)
             true
         }
-        handle.setOnTouchListener { _, event ->
+        val taps = EveryTap() // This listener takes the place of countEveryTap's.
+        handle.setOnTouchListener { v, event ->
             if (event.actionMasked == MotionEvent.ACTION_DOWN) from = event.rawX
-            if (!dragging) return@setOnTouchListener false
+            if (!dragging) {
+                taps.see(v, event)
+                return@setOnTouchListener false
+            }
             when (event.actionMasked) {
                 MotionEvent.ACTION_MOVE -> view.translationX = event.rawX - from
                 MotionEvent.ACTION_UP, MotionEvent.ACTION_CANCEL -> {
@@ -333,6 +337,7 @@ class Panel(private val base: Context, private val type: Int, private val onHide
             } else {
                 contentDescription = iconHint
                 setOnClickListener { onIcon() }
+                countEveryTap()
             }
         }
         val label = TextView(context).apply {

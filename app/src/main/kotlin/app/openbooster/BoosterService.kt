@@ -32,7 +32,8 @@ class BoosterService : Service() {
     // Dragging a slider causes bursts of changes, and Android drops rapid notification updates.
     private val listener: () -> Unit = {
         handler.removeCallbacks(refreshLater)
-        if (Booster.on) handler.postDelayed(refreshLater, 200) else refresh()
+        // Off waits less, but long enough that switching back and forth doesn't restart the service each time.
+        handler.postDelayed(refreshLater, if (Booster.on) 200 else 150)
     }
 
     override fun onBind(intent: Intent?) = null
@@ -70,15 +71,17 @@ class BoosterService : Service() {
             startForeground(ID, n)
         }
         refresh()
+        alive = Booster.on
         return if (Booster.on) START_STICKY else START_NOT_STICKY
     }
 
     override fun onDestroy() {
+        alive = false
         handler.removeCallbacks(refreshLater)
         Booster.listeners -= listener
         floating.remove()
         Manner.stop()
-        if (!stopping) Booster.turnOff() // Stopped from outside: never leave effects behind.
+        if (!stopping) Booster.turnOff(atOnce = true) // Stopped from outside: never leave effects behind.
         super.onDestroy()
     }
 
@@ -104,6 +107,7 @@ class BoosterService : Service() {
             manager.notify(ID, notification())
         } else {
             stopping = true
+            alive = false
             stopForeground(STOP_FOREGROUND_REMOVE)
             // With an id, this is ignored if another start is already on its way.
             stopSelf(lastStartId)
@@ -167,6 +171,14 @@ class BoosterService : Service() {
         const val RESUME = "app.openbooster.RESUME"
         private const val CHANNEL = "boost"
         private const val ID = 1
+
+        /** True while the service runs and isn't about to stop, so that it notices changes by itself. */
+        private var alive = false
+
+        /** Starts the service, if needed, after the booster was turned on. */
+        fun keepAlive(c: Context) {
+            if (!alive) send(c, KEEP_ALIVE)
+        }
 
         fun send(c: Context, action: String) {
             c.startForegroundService(Intent(c, BoosterService::class.java).setAction(action))
