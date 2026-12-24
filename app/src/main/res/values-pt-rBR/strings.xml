@@ -517,4 +517,7 @@
     <string name="keep_both">Manter os dois</string>
     <string name="manage_vibes">Meus padrões salvos</string>
     <string name="phone_language">Usar o idioma do celular</string>
+    <string name="reset_app">Redefinir o app</string>
+    <string name="reset_message">Isso apaga todas as configurações, predefinições salvas, padrões de vibração e gravações de voz e inicia o app como se fosse recém-instalado. Não é possível desfazer. Exporte ou compartilhe antes o que quiser manter. As permissões do Android não mudam.</string>
+    <string name="reset_now">Apagar e reiniciar</string>
 </resources>

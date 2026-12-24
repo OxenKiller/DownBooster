@@ -111,7 +111,7 @@ def check():
             print(f"{folder}: {problem}")
         bad += len(problems)
     tags = {"en"} | {{v: k for k, v in FOLDERS.items()}.get(f[7:], f[7:]) for f in folders}
-    picker = (RES.parent / "kotlin/app/openbooster/Look.kt").read_text().split("val ALL")[1].split(").sorted")[0]
+    picker = (RES.parent / "kotlin/app/openbooster/Look.kt").read_text().split("val TAGS")[1].split("\n    )")[0]
     system = re.findall('locale android:name="(.*?)"', (RES / "xml/locales.xml").read_text())
     for place, listed in (("Look.kt", set(re.findall('"(.*?)"', picker))), ("locales.xml", set(system))):
         for tag in sorted(tags ^ listed):

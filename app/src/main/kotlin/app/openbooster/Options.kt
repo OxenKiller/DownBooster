@@ -134,6 +134,12 @@ object Options {
         get() = prefs.getString("openGroups", null)?.split(",")?.filter { it.isNotEmpty() }?.toSet().orEmpty()
         set(value) = save { putString("openGroups", value.joinToString(",")) }
 
+    /**
+     * What [Reset] must not delete, as it is about more than this app: how to put other apps back that
+     * were changed with [Together], and that Android ignores some effects until the phone restarts.
+     */
+    val KEPT_BY_RESET = listOf(Together.BEFORE, Booster.BLOCKED)
+
     val stepDb get() = boostStep / 10f
 
     fun text(key: String) = prefs.getString(key, null)

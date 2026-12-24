@@ -517,4 +517,7 @@
     <string name="keep_both">Залишити обидва</string>
     <string name="manage_vibes">Мої візерунки</string>
     <string name="phone_language">Використовувати мову телефона</string>
+    <string name="reset_app">Скинути застосунок</string>
+    <string name="reset_message">Буде видалено всі налаштування, збережені пресети, візерунки вібрації та записи голосу, після чого застосунок запуститься як щойно встановлений. Скасувати це неможливо. Спершу експортуйте або надішліть те, що хочете зберегти. Дозволи Android не зміняться.</string>
+    <string name="reset_now">Видалити й перезапустити</string>
 </resources>

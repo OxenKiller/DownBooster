@@ -517,4 +517,7 @@
     <string name="keep_both">İkisini de tut</string>
     <string name="manage_vibes">Kayıtlı desenlerim</string>
     <string name="phone_language">Telefonun dilini kullan</string>
+    <string name="reset_app">Uygulamayı sıfırla</string>
+    <string name="reset_message">Tüm ayarlar, kayıtlı hazır ayarlar, titreşim desenleri ve ses kayıtları silinir, ardından uygulama yeni yüklenmiş gibi başlar. Bu işlem geri alınamaz. Saklamak istediklerinizi önce dışa aktarın veya paylaşın. Android izinleri olduğu gibi kalır.</string>
+    <string name="reset_now">Sil ve yeniden başlat</string>
 </resources>

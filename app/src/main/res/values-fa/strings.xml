@@ -517,4 +517,7 @@
     <string name="keep_both">نگه داشتن هر دو</string>
     <string name="manage_vibes">الگوهای ذخیره‌شدهٔ من</string>
     <string name="phone_language">استفاده از زبان گوشی</string>
+    <string name="reset_app">بازنشانی برنامه</string>
+    <string name="reset_message">همهٔ تنظیمات، پیش‌تنظیم‌های ذخیره‌شده، الگوهای لرزش و صداهای ضبط‌شده حذف می‌شوند و سپس برنامه مانند تازه نصب‌شده اجرا می‌شود. این کار قابل بازگشت نیست. ابتدا آنچه را می‌خواهید نگه دارید صادر یا هم‌رسانی کنید. مجوزهای Android تغییر نمی‌کنند.</string>
+    <string name="reset_now">حذف و راه‌اندازی دوباره</string>
 </resources>

@@ -517,4 +517,7 @@
     <string name="keep_both">Beide behalten</string>
     <string name="manage_vibes">Meine Muster</string>
     <string name="phone_language">Sprache des Handys verwenden</string>
+    <string name="reset_app">App zurücksetzen</string>
+    <string name="reset_message">Alle Einstellungen, gespeicherten Voreinstellungen, Vibrationsmuster und Sprachaufnahmen werden gelöscht. Danach startet die App wie neu installiert. Das lässt sich nicht rückgängig machen. Exportiere oder teile vorher, was du behalten möchtest. Android-Berechtigungen bleiben unverändert.</string>
+    <string name="reset_now">Löschen und neu starten</string>
 </resources>

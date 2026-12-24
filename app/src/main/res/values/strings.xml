@@ -521,4 +521,7 @@
     <string name="keep_both">Keep both</string>
     <string name="manage_vibes">My saved patterns</string>
     <string name="phone_language">Use the phone\'s language</string>
+    <string name="reset_app">Reset the app</string>
+    <string name="reset_message">This deletes all settings, saved presets, vibration patterns and voice recordings, then starts the app as if it were newly installed. You can\'t undo this. Export or share first what you want to keep. Android permissions stay as they are.</string>
+    <string name="reset_now">Delete and restart</string>
 </resources>

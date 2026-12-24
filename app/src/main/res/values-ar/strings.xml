@@ -517,4 +517,7 @@
     <string name="keep_both">الإبقاء على كليهما</string>
     <string name="manage_vibes">أنماطي المحفوظة</string>
     <string name="phone_language">استخدام لغة الهاتف</string>
+    <string name="reset_app">إعادة ضبط التطبيق</string>
+    <string name="reset_message">سيؤدي هذا إلى حذف جميع الإعدادات والإعدادات المسبقة المحفوظة وأنماط الاهتزاز والتسجيلات الصوتية، ثم يبدأ التطبيق كأنه مثبّت حديثًا. لا يمكن التراجع عن ذلك. صدِّر أو شارِك أولًا ما تريد الاحتفاظ به. تبقى أذونات Android كما هي.</string>
+    <string name="reset_now">حذف وإعادة التشغيل</string>
 </resources>

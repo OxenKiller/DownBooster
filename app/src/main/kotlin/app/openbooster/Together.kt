@@ -21,6 +21,7 @@ object Together {
     val MODES = setOf("allow", "ignore", "deny", "foreground")
     /** What an untouched app has. */
     val USUAL = if (Build.VERSION.SDK_INT >= 36) "foreground" else "allow"
+    const val BEFORE = "focusBefore"
     private const val OP = "android:take_audio_focus"
 
     /** Apps the user chose. */
@@ -31,11 +32,11 @@ object Together {
     /** The setting each changed app had before, to put it back. */
     var originals: Map<String, String>
         get() = try {
-            JSONObject(Options.text("focusBefore") ?: "{}").let { j -> j.keys().asSequence().associateWith { j.getString(it) } }
+            JSONObject(Options.text(BEFORE) ?: "{}").let { j -> j.keys().asSequence().associateWith { j.getString(it) } }
         } catch (e: JSONException) {
             emptyMap()
         }
-        private set(value) = Options.setText("focusBefore", JSONObject(value).toString())
+        private set(value) = Options.setText(BEFORE, JSONObject(value).toString())
 
     /** The app's setting now, or null when Android doesn't say. */
     fun mode(c: Context, app: String): String? = if (Build.VERSION.SDK_INT < 29) null else try {

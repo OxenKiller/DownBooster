@@ -517,4 +517,7 @@
     <string name="keep_both">Mantener ambos</string>
     <string name="manage_vibes">Mis patrones guardados</string>
     <string name="phone_language">Usar el idioma del teléfono</string>
+    <string name="reset_app">Restablecer la app</string>
+    <string name="reset_message">Se borrarán todos los ajustes, preajustes guardados, patrones de vibración y grabaciones de voz, y la app se iniciará como recién instalada. No se puede deshacer. Exporta o comparte antes lo que quieras conservar. Los permisos de Android no cambian.</string>
+    <string name="reset_now">Borrar y reiniciar</string>
 </resources>

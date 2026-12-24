@@ -517,4 +517,7 @@
     <string name="keep_both">Păstrează ambele</string>
     <string name="manage_vibes">Modelele mele salvate</string>
     <string name="phone_language">Folosește limba telefonului</string>
+    <string name="reset_app">Resetează aplicația</string>
+    <string name="reset_message">Se vor șterge toate setările, presetările salvate, modelele de vibrație și înregistrările vocale, apoi aplicația va porni ca și cum ar fi fost abia instalată. Acțiunea nu poate fi anulată. Exportă sau distribuie mai întâi ce vrei să păstrezi. Permisiunile Android rămân neschimbate.</string>
+    <string name="reset_now">Șterge și repornește</string>
 </resources>

@@ -517,4 +517,7 @@
     <string name="keep_both">Giữ cả hai</string>
     <string name="manage_vibes">Mẫu rung đã lưu của tôi</string>
     <string name="phone_language">Dùng ngôn ngữ của điện thoại</string>
+    <string name="reset_app">Đặt lại ứng dụng</string>
+    <string name="reset_message">Thao tác này xóa mọi cài đặt, mẫu đã lưu, mẫu rung và bản ghi âm giọng nói, rồi khởi động ứng dụng như mới cài đặt. Bạn không thể hoàn tác. Hãy xuất hoặc chia sẻ trước những gì bạn muốn giữ. Các quyền Android vẫn giữ nguyên.</string>
+    <string name="reset_now">Xóa và khởi động lại</string>
 </resources>

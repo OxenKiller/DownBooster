@@ -517,4 +517,7 @@
     <string name="keep_both">Nechat obojí</string>
     <string name="manage_vibes">Moje uložené vzory</string>
     <string name="phone_language">Použít jazyk telefonu</string>
+    <string name="reset_app">Resetovat aplikaci</string>
+    <string name="reset_message">Smaže všechna nastavení, uložené předvolby, vzory vibrací a hlasové nahrávky a pak aplikaci spustí jako nově nainstalovanou. Tuto akci nelze vrátit zpět. Nejdřív exportujte nebo sdílejte, co si chcete ponechat. Oprávnění Androidu se nezmění.</string>
+    <string name="reset_now">Smazat a restartovat</string>
 </resources>

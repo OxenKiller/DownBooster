@@ -517,4 +517,7 @@
     <string name="keep_both">دونوں رکھیں</string>
     <string name="manage_vibes">میرے محفوظ نمونے</string>
     <string name="phone_language">فون کی زبان استعمال کریں</string>
+    <string name="reset_app">ایپ ری سیٹ کریں</string>
+    <string name="reset_message">اس سے تمام ترتیبات، محفوظ کردہ پری سیٹس، تھرتھراہٹ کے نمونے اور آواز کی ریکارڈنگز حذف ہو جائیں گی، پھر ایپ نئی انسٹال شدہ کی طرح شروع ہوگی۔ اسے واپس نہیں کیا جا سکتا۔ جو رکھنا چاہیں اسے پہلے برآمد یا شیئر کریں۔ Android کی اجازتیں ویسی ہی رہیں گی۔</string>
+    <string name="reset_now">حذف کریں اور دوبارہ شروع کریں</string>
 </resources>

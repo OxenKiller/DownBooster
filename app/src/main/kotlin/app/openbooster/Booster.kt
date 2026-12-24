@@ -30,7 +30,7 @@ object Booster {
     /** Between two changes to the effects while dragging. */
     private const val APPLY_EVERY_MS = 40L
     private const val APP_EFFECTS = "appEffectsSinceBoot"
-    private const val BLOCKED = "blockedSinceBoot"
+    const val BLOCKED = "blockedSinceBoot"
 
     var on = false
         private set

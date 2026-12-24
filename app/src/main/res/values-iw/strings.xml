@@ -517,4 +517,7 @@
     <string name="keep_both">להשאיר את שניהם</string>
     <string name="manage_vibes">הדפוסים השמורים שלי</string>
     <string name="phone_language">שימוש בשפת הטלפון</string>
+    <string name="reset_app">איפוס האפליקציה</string>
+    <string name="reset_message">פעולה זו מוחקת את כל ההגדרות, ההגדרות המוכנות השמורות, דפוסי הרטט וההקלטות הקוליות, ואז מפעילה את האפליקציה כאילו הותקנה עכשיו. אי אפשר לבטל את הפעולה. כדאי לייצא או לשתף קודם את מה שרוצים לשמור. הרשאות Android לא ישתנו.</string>
+    <string name="reset_now">מחיקה והפעלה מחדש</string>
 </resources>

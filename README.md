@@ -142,6 +142,8 @@ needed for anything else, except that playing apps at the same time needs one of
 
 ## Problems and limits
 
+- **Something is stuck?** **Settings > Reset the app** makes it like newly installed, so there is no need to delete
+  and download it again. It also deletes your presets and recordings.
 - **No difference, or odd sound?** Another equalizer may be running on the same sound. Many music
   apps, Spotify for example, open Android's own equalizer from their settings. Turn it off there, and
   don't run two booster apps at once.

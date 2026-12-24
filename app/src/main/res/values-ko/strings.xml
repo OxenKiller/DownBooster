@@ -517,4 +517,7 @@
     <string name="keep_both">둘 다 유지</string>
     <string name="manage_vibes">저장한 패턴</string>
     <string name="phone_language">휴대전화 언어 사용</string>
+    <string name="reset_app">앱 초기화</string>
+    <string name="reset_message">모든 설정, 저장된 프리셋, 진동 패턴, 음성 녹음을 삭제한 다음 새로 설치한 것처럼 앱을 다시 시작합니다. 되돌릴 수 없습니다. 보관하려는 항목은 먼저 내보내거나 공유하세요. Android 권한은 그대로 유지됩니다.</string>
+    <string name="reset_now">삭제 후 다시 시작</string>
 </resources>

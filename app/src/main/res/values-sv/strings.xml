@@ -517,4 +517,7 @@
     <string name="keep_both">Behåll båda</string>
     <string name="manage_vibes">Mina sparade mönster</string>
     <string name="phone_language">Använd telefonens språk</string>
+    <string name="reset_app">Återställ appen</string>
+    <string name="reset_message">Detta raderar alla inställningar, sparade förinställningar, vibrationsmönster och röstinspelningar och startar sedan appen som om den vore nyinstallerad. Det går inte att ångra. Exportera eller dela först det du vill behålla. Android-behörigheter ändras inte.</string>
+    <string name="reset_now">Radera och starta om</string>
 </resources>

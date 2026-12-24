@@ -517,4 +517,7 @@
     <string name="keep_both">दोनों रखें</string>
     <string name="manage_vibes">मेरे सेव किए पैटर्न</string>
     <string name="phone_language">फ़ोन की भाषा इस्तेमाल करें</string>
+    <string name="reset_app">ऐप रीसेट करें</string>
+    <string name="reset_message">इससे सभी सेटिंग, सेव किए प्रीसेट, कंपन के पैटर्न और आवाज़ की रिकॉर्डिंग मिट जाएँगी, फिर ऐप नए इंस्टॉल की तरह शुरू होगा। इसे वापस नहीं लाया जा सकता। जो रखना हो, उसे पहले एक्सपोर्ट या शेयर करें। Android की अनुमतियाँ वैसी ही रहेंगी।</string>
+    <string name="reset_now">मिटाएँ और फिर शुरू करें</string>
 </resources>

@@ -517,4 +517,7 @@
     <string name="keep_both">Beide houden</string>
     <string name="manage_vibes">Mijn opgeslagen patronen</string>
     <string name="phone_language">Taal van de telefoon gebruiken</string>
+    <string name="reset_app">App resetten</string>
+    <string name="reset_message">Alle instellingen, opgeslagen presets, trilpatronen en spraakopnamen worden verwijderd. Daarna start de app alsof die net is geïnstalleerd. Dit kan niet ongedaan worden gemaakt. Exporteer of deel eerst wat je wilt bewaren. Android-machtigingen blijven zoals ze zijn.</string>
+    <string name="reset_now">Verwijderen en herstarten</string>
 </resources>

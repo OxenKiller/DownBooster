@@ -517,4 +517,7 @@
     <string name="keep_both">Zostaw oba</string>
     <string name="manage_vibes">Moje zapisane wzory</string>
     <string name="phone_language">Użyj języka telefonu</string>
+    <string name="reset_app">Zresetuj aplikację</string>
+    <string name="reset_message">Spowoduje to usunięcie wszystkich ustawień, zapisanych presetów, wzorów wibracji i nagrań głosu, a potem aplikacja uruchomi się jak nowo zainstalowana. Tego nie można cofnąć. Najpierw wyeksportuj lub udostępnij to, co chcesz zachować. Uprawnienia Androida pozostaną bez zmian.</string>
+    <string name="reset_now">Usuń i uruchom ponownie</string>
 </resources>

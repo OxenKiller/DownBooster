@@ -517,4 +517,7 @@
     <string name="keep_both">两个都保留</string>
     <string name="manage_vibes">我保存的振动模式</string>
     <string name="phone_language">使用手机的语言</string>
+    <string name="reset_app">重置应用</string>
+    <string name="reset_message">这将删除所有设置、已保存的预设、振动模式和语音录音,然后像刚安装一样重新启动应用。此操作无法撤消。请先导出或分享您想保留的内容。Android 权限保持不变。</string>
+    <string name="reset_now">删除并重新启动</string>
 </resources>

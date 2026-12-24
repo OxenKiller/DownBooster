@@ -39,6 +39,11 @@ object Manner {
         if (Options.mannerMuted) restore()
     }
 
+    /** Brings the sound back if this muted it. */
+    fun putBack() {
+        if (Options.mannerMuted && ::context.isInitialized) restore()
+    }
+
     private fun check() {
         val now = Options.manner && Booster.output == Output.SPEAKER && audio.ringerMode != AudioManager.RINGER_MODE_NORMAL
         if (!now && Options.mannerMuted) restore() // Also after the app was closed by force.

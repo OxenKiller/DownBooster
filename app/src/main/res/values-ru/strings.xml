@@ -517,4 +517,7 @@
     <string name="keep_both">Оставить оба</string>
     <string name="manage_vibes">Мои узоры</string>
     <string name="phone_language">Использовать язык телефона</string>
+    <string name="reset_app">Сбросить приложение</string>
+    <string name="reset_message">Будут удалены все настройки, сохранённые пресеты, узоры вибрации и записи голоса, а затем приложение запустится как только что установленное. Отменить это нельзя. Сначала экспортируйте или отправьте то, что хотите сохранить. Разрешения Android не изменятся.</string>
+    <string name="reset_now">Удалить и перезапустить</string>
 </resources>

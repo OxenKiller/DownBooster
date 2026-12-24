@@ -482,6 +482,15 @@ class MainActivity : BoostPage() {
                 message(R.string.license, resources.openRawResource(R.raw.license).bufferedReader().use { it.readText() })
             }
         }
+
+        button(R.id.page_settings, { getString(R.string.reset_app) }) {
+            AlertDialog.Builder(this)
+                .setTitle(R.string.reset_app)
+                .setMessage(R.string.reset_message)
+                .setPositiveButton(R.string.reset_now) { _, _ -> Reset.now(this) }
+                .setNegativeButton(android.R.string.cancel, null)
+                .show()
+        }
     }
 
     /** Phone makers add sound processing and battery limits that apps can neither see nor change. */

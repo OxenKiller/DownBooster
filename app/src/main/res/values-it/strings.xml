@@ -517,4 +517,7 @@
     <string name="keep_both">Tieni entrambi</string>
     <string name="manage_vibes">I miei schemi salvati</string>
     <string name="phone_language">Usa la lingua del telefono</string>
+    <string name="reset_app">Ripristina l\'app</string>
+    <string name="reset_message">Verranno eliminati tutte le impostazioni, i preset salvati, gli schemi di vibrazione e le registrazioni vocali, poi l\'app si avvierà come appena installata. L\'operazione non può essere annullata. Prima esporta o condividi ciò che vuoi conservare. Le autorizzazioni di Android non cambiano.</string>
+    <string name="reset_now">Elimina e riavvia</string>
 </resources>

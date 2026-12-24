@@ -517,4 +517,7 @@
     <string name="keep_both">Pertahankan keduanya</string>
     <string name="manage_vibes">Pola tersimpan saya</string>
     <string name="phone_language">Pakai bahasa ponsel</string>
+    <string name="reset_app">Atur ulang aplikasi</string>
+    <string name="reset_message">Semua setelan, preset tersimpan, pola getaran, dan rekaman suara akan dihapus, lalu aplikasi dimulai seperti baru dipasang. Tindakan ini tidak dapat dibatalkan. Ekspor atau bagikan dulu yang ingin Anda simpan. Izin Android tidak berubah.</string>
+    <string name="reset_now">Hapus dan mulai ulang</string>
 </resources>

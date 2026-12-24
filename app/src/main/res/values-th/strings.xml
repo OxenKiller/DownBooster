@@ -517,4 +517,7 @@
     <string name="keep_both">เก็บไว้ทั้งคู่</string>
     <string name="manage_vibes">รูปแบบที่ฉันบันทึกไว้</string>
     <string name="phone_language">ใช้ภาษาของโทรศัพท์</string>
+    <string name="reset_app">รีเซ็ตแอป</string>
+    <string name="reset_message">การดำเนินการนี้จะลบการตั้งค่า ค่าสำเร็จรูปที่บันทึกไว้ รูปแบบการสั่น และเสียงที่บันทึกไว้ทั้งหมด แล้วเริ่มแอปใหม่เหมือนเพิ่งติดตั้ง ไม่สามารถเลิกทำได้ ส่งออกหรือแชร์สิ่งที่ต้องการเก็บไว้ก่อน สิทธิ์ของ Android จะยังคงเหมือนเดิม</string>
+    <string name="reset_now">ลบและเริ่มใหม่</string>
 </resources>

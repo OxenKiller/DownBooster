@@ -71,6 +71,7 @@ Status: **DONE** works, with a test or real-phone check as proof. **PARTLY** som
 | S7 | Source code link and issue reports on GitHub | DONE | Emulator: Source code and Report issue open GitHub; address is OxenKiller/DownBooster |
 | S8 | Sleep timer | DONE | Emulator 9 and 17: set from its card, whose heading shows the time left |
 | S9 | Asks whether the boost is audible, switches method | DONE | Emulator, Android 9 and 13 |
+| S10 | Reset the app: delete everything saved and start again | DONE | Emulator, Android 9 and 17: booster on, settings, recording and language gone, new process, Cancel keeps all; 6 more resets with rapid taps |
 
 ## 6. Rules
 

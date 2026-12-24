@@ -517,4 +517,7 @@
     <string name="keep_both">Garder les deux</string>
     <string name="manage_vibes">Mes motifs enregistrés</string>
     <string name="phone_language">Utiliser la langue du téléphone</string>
+    <string name="reset_app">Réinitialiser l\'appli</string>
+    <string name="reset_message">Tous les réglages, préréglages enregistrés, motifs de vibration et enregistrements vocaux seront supprimés, puis l\'appli redémarrera comme si elle venait d\'être installée. Cette action est irréversible. Exportez ou partagez d\'abord ce que vous voulez garder. Les autorisations Android ne changent pas.</string>
+    <string name="reset_now">Supprimer et redémarrer</string>
 </resources>

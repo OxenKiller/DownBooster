@@ -517,4 +517,7 @@
     <string name="keep_both">দুটোই রাখুন</string>
     <string name="manage_vibes">আমার সেভ করা প্যাটার্ন</string>
     <string name="phone_language">ফোনের ভাষা ব্যবহার করুন</string>
+    <string name="reset_app">অ্যাপ রিসেট করুন</string>
+    <string name="reset_message">এতে সব সেটিংস, সেভ করা প্রিসেট, কম্পনের প্যাটার্ন ও ভয়েস রেকর্ডিং মুছে যাবে, তারপর অ্যাপটি নতুন ইনস্টল করার মতো চালু হবে। এটি ফেরানো যাবে না। যা রাখতে চান তা আগে এক্সপোর্ট বা শেয়ার করুন। Android-এর অনুমতি যেমন আছে তেমনই থাকবে।</string>
+    <string name="reset_now">মুছে আবার চালু করুন</string>
 </resources>
