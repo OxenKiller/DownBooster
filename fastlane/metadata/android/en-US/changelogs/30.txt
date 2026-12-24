@@ -1,0 +1,2 @@
+- Easier to press: the song title and the help under each equalizer effect have larger touch areas.
+- Checked: large text, right-to-left languages, rotation, memory, battery use and updating from an older version.
