@@ -1,18 +1,18 @@
-# DownBooster
+<h1 align="center"><img src="docs/images/banner.png" alt="DownBooster. Past 100%, without the ads. Volume booster, equalizer and sound panel for Android."></h1>
 
-Control the sound of your phone without feeling like someone is listening.
+<p align="center">
+  <b><a href="https://github.com/OxenKiller/DownBooster/releases/latest">Download the latest version</a></b><br>
+  Android 9 or later · English and Spanish
+</p>
 
-A free, open-source volume booster, equalizer and sound panel for Android. No ads, no trackers, no
+Control the sound of your phone without feeling like someone is listening. No ads, no trackers, no
 accounts, no paywalls, and no internet permission.
 
-**[Download the latest version](https://github.com/OxenKiller/DownBooster/releases/latest)** · Android 9 or later · English and Spanish
-
 <p>
-  <img src="docs/screenshots/boost.png" width="24%" alt="Boost page with a large dial, media volume and quick buttons">
-  <img src="docs/screenshots/equalizer.png" width="24%" alt="Equalizer page with bass, sub-bass and virtualizer dials and ten bands">
-  <img src="docs/screenshots/panel.png" width="24%" alt="Sound panel open above the home screen">
-  <img src="docs/screenshots/settings.png" width="24%" alt="Settings, grouped into cards">
+  <img src="docs/images/equalizer.png" width="49%" alt="Equalizer page with bass, sub-bass and virtualizer dials and ten bands">
+  <img src="docs/images/panel.png" width="49%" alt="Sound panel with boost and media sliders, open above another screen">
 </p>
+<img src="docs/images/themes.png" alt="The Boost page in seven of the ready-made themes">
 
 > **Start low.** High boost can damage your hearing and small speakers.
 
