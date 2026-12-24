@@ -66,12 +66,23 @@ class MainActivity : BoostPage() {
         }
         click(R.id.other_eq_keep) { Booster.keepOtherEqualizer() }
         Tab.entries.forEach { click(it.button) { openTab(it.button) } }
-        openTab(savedInstanceState?.getInt("tab") ?: Options.tabs.first().button)
-
         addBoost()
-        addEqualizer()
-        addCheck()
-        addSettings()
+        openTab(savedInstanceState?.getInt("tab") ?: Options.tabs.first().button)
+    }
+
+    /** Fill the pages other than the first one. Each waits until it is opened, so that the app starts faster. */
+    private val unfilled = mutableMapOf(
+        Tab.EQUALIZER to ::addEqualizer, Tab.CHECK to ::addCheck, Tab.SETTINGS to ::addSettings,
+    )
+
+    /** Fills the page of [tab] the first time. Its controls are only updated while it is open. */
+    private fun fill(tab: Tab) {
+        val add = unfilled.remove(tab) ?: return
+        val before = updates.size
+        add()
+        val its = updates.drop(before)
+        updates.subList(before, updates.size).clear()
+        updates += { if (this.tab == tab.button) its.forEach { it() } }
     }
 
     override fun onSaveInstanceState(out: Bundle) {
@@ -130,6 +141,7 @@ class MainActivity : BoostPage() {
         if (id != R.id.tab_check && meter.running) meter.stop()
         if (id != tab) findViewById<View>(R.id.scroll).scrollTo(0, 0)
         tab = id
+        Tab.entries.find { it.button == id }?.let(::fill)
         Tab.entries.forEach {
             val open = it.button == id
             findViewById<View>(it.page).visibility = if (open) View.VISIBLE else View.GONE
@@ -137,6 +149,7 @@ class MainActivity : BoostPage() {
         }
         showSpectrum()
         findViewById<View>(R.id.player).visibility = if (Options.playerBar && playerFits) View.VISIBLE else View.GONE
+        if (started) show() // What changed while the page was closed.
     }
 
     // Pages

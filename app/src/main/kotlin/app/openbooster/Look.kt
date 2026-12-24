@@ -12,16 +12,18 @@ import java.util.Locale
 
 /**
  * The app's language. To add one: write its texts with tools/languages.py,
- * then add its tag to [ALL] and to res/xml/locales.xml.
+ * then add its tag to [TAGS] and to res/xml/locales.xml.
  */
 object Language {
     const val SYSTEM = ""
 
-    /** Every translation in the app, ordered by the name each language gives itself. */
-    val ALL = listOf(SYSTEM) + listOf(
+    private val TAGS = listOf(
         "en", "es", "pt-BR", "fr", "de", "it", "ru", "uk", "pl", "nl", "tr", "id", "vi", "ar", "fa", "he", "hi",
         "zh-Hans", "zh-Hant", "ja", "ko", "ro", "cs", "sv", "el", "th", "bn", "ur",
-    ).sortedBy { name(it).lowercase() }
+    )
+
+    /** Every translation in the app, ordered by the name each language gives itself. Slow to find out, so only when asked for. */
+    val ALL by lazy { listOf(SYSTEM) + TAGS.sortedBy { name(it).lowercase() } }
 
     fun chosen(c: Context): String =
         if (Build.VERSION.SDK_INT >= 33) {
@@ -32,7 +34,7 @@ object Language {
 
     /** Android may give back a longer or older form of the tag, such as zh-Hant-TW or iw. */
     private fun known(locale: Locale): String {
-        val matches = ALL.filter { it != SYSTEM && Locale.forLanguageTag(it).language == locale.language }
+        val matches = TAGS.filter { Locale.forLanguageTag(it).language == locale.language }
         return matches.find { Locale.forLanguageTag(it).script == locale.script } ?: matches.firstOrNull() ?: SYSTEM
     }
 

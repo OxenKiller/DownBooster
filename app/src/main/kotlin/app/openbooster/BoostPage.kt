@@ -19,24 +19,34 @@ abstract class BoostPage : PageActivity() {
     protected val boostDial by lazy { findViewById<KnobView>(R.id.boost_dial) }
     private val limitNote by lazy { findViewById<View>(R.id.limit_note) }
 
-    /** Fills the sections that aren't complete in the layout, and keeps them in the user's order. */
+    /** Fills a section that isn't complete in the layout. Only once it is wanted, as most people never see most of them. */
+    private var fill: ((Section) -> Unit)? = null
+    private val filled = mutableSetOf<Section>()
+
+    /** Shows the sections in the user's order from now on. */
     protected fun addSections(choosePreset: () -> Unit) {
-        slider(
+        fill = { fillSection(it, choosePreset) }
+    }
+
+    private fun fillSection(section: Section, choosePreset: () -> Unit) = when (section) {
+        Section.VOLUME -> slider(
             R.id.volume_slot, R.string.media_volume, 0..audio.getStreamMaxVolume(AudioManager.STREAM_MUSIC), 1,
             { audio.getStreamVolume(AudioManager.STREAM_MUSIC) }, { setVolume(it) }, { Options.volumeStep },
         ) { it.toString() }
-        for (section in listOf(Section.RING, Section.NOTIFICATION, Section.ALARM)) {
-            val stream = Slot.valueOf(section.name).stream ?: continue
+        Section.RING, Section.NOTIFICATION, Section.ALARM -> {
+            val stream = checkNotNull(Slot.valueOf(section.name).stream)
             slider(
                 section.view, section.label, audio.getStreamMinVolume(stream)..audio.getStreamMaxVolume(stream), 1,
                 { audio.getStreamVolume(stream) }, { setVolume(it, stream) }, { Options.volumeStep },
             ) { it.toString() }
         }
-        button(R.id.section_presets, { getString(R.string.section_presets) }, action = choosePreset)
-        bassKnobs(R.id.section_bass)
-        choice(R.id.section_max, R.string.max_boost, MAX_BOOSTS, { Booster.maxBoost }, { Booster.changeSettings(maxBoost = it) }) { db(it) }
-        updates += ::arrange
-        updates += ::arrangeTabs
+        Section.PRESETS -> {
+            button(R.id.section_presets, { getString(R.string.section_presets) }, action = choosePreset)
+            Unit
+        }
+        Section.BASS -> bassKnobs(R.id.section_bass)
+        Section.MAX -> choice(R.id.section_max, R.string.max_boost, MAX_BOOSTS, { Booster.maxBoost }, { Booster.changeSettings(maxBoost = it) }) { db(it) }
+        Section.KNOB, Section.SPECTRUM, Section.QUICK -> Unit
     }
 
     /** False on pages that don't need the player buttons. */
@@ -70,6 +80,8 @@ abstract class BoostPage : PageActivity() {
         val views = Section.entries.associateWith { sectionViews.getOrPut(it) { page.findViewById(it.view) } }
         views.values.forEach(page::removeView)
         wanted.forEachIndexed { i, section -> page.addView(views.getValue(section), i) }
+        // Only now, because they are looked up on the page.
+        for (section in wanted) if (filled.add(section)) fill?.invoke(section)
     }
 
     private var arrangedTabs: List<Tab>? = null
@@ -124,6 +136,10 @@ abstract class BoostPage : PageActivity() {
         findViewById<TextView>(R.id.player_text).put(getString(if (audio.isMusicActive) R.string.playing else R.string.tap_to_play))
         limitNote.visibility =
             if (Booster.on && sound.boost > Booster.WARN_ABOVE_DB) View.VISIBLE else View.GONE
+        if (fill != null) { // Before the updates, because it can add some.
+            arrange()
+            arrangeTabs()
+        }
         super.show()
     }
 
