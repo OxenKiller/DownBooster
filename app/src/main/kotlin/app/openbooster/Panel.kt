@@ -202,7 +202,7 @@ class Panel(private val base: Context, private val type: Int, private val onHide
             button to action(button.label) {
                 when (button) {
                     PanelButton.APPS -> open(AppsActivity::class.java)
-                    PanelButton.OPEN -> open(MainActivity::class.java)
+                    PanelButton.OPEN -> open(HomeActivity::class.java)
                     PanelButton.CLOSE -> hide()
                     PanelButton.OFF -> {
                         hide()
@@ -339,7 +339,7 @@ class Panel(private val base: Context, private val type: Int, private val onHide
             bar.max = max
             bar.value = Math.round(Booster.sound.boost * 2)
             bar.lit = Booster.on && !Booster.bypassed
-            bar.text = context.say(R.string.db, Booster.sound.boost)
+            bar.text = context.boostTexts(Booster.sound.boost).first
         }
     }
 

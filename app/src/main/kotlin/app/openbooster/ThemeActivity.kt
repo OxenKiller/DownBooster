@@ -1,6 +1,10 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 package app.openbooster
 
+import android.app.AlertDialog
+import android.content.ActivityNotFoundException
+import android.content.Context
+import android.content.Intent
 import android.graphics.drawable.GradientDrawable
 import android.os.Build
 import android.os.Bundle
@@ -14,6 +18,8 @@ class ThemeActivity : BoostPage() {
         super.onCreate(savedInstanceState)
         val page = openPage(R.string.theme)
         addThemes(page)
+        addPair(page)
+        addTouches(page)
 
         val own = group(page, "ownTheme", R.string.theme_own, R.drawable.ic_look) { say(R.string.theme_own_about) }
         val backgrounds = Background.entries.filter { it.available }
@@ -43,6 +49,11 @@ class ThemeActivity : BoostPage() {
             recreate()
         }
         note(own, R.string.accent_hint)
+        button(own, { say(R.string.theme_picture) }) { pick(Intent.ACTION_OPEN_DOCUMENT, "image/*", PICTURE) }
+        note(own, R.string.theme_picture_hint)
+        button(own, { say(R.string.theme_save) }) { pick(Intent.ACTION_CREATE_DOCUMENT, "application/json", SAVE) }
+        button(own, { say(R.string.theme_load) }) { pick(Intent.ACTION_OPEN_DOCUMENT, "*/*", LOAD) }
+        note(own, R.string.theme_file_hint)
 
         colorGroup(page, "pageColors", R.string.exact_page_title, R.string.exact_page_about, Part.Place.PAGE).let { note(it, R.string.exact_page) }
         colorGroup(page, "pieceColors", R.string.exact_pieces, R.string.exact_pieces_about, Part.Place.PIECE)
@@ -63,11 +74,92 @@ class ThemeActivity : BoostPage() {
         contentDescription = say(label)
         max = if (label == R.string.accent) Accent.HUES else Accent.SHADES - 1
         value = start
+        fun name(it: Int) = if (label == R.string.accent) hueName(it * 360 / Accent.HUES, it == Accent.HUES)
+            else resources.getStringArray(R.array.shade_names)[it]
         text = "${start + 1}"
+        spoken = name(start)
         onSlide = {
             text = "${it + 1}"
+            spoken = name(it)
             choose(it)
         }
+    }
+
+    /** One theme while the phone is in light mode, another in dark mode. */
+    private fun addPair(page: Int) {
+        val card = group(page, "themePair", R.string.pair, R.drawable.ic_look) { say(R.string.pair_about) }
+        toggle(card, R.string.pair_use, { Theme.paired(this) }) {
+            Theme.pair(this, it)
+            recreate()
+        }
+        val themes = Theme.entries.filter { it.available && it != Theme.SYSTEM && it != Theme.PHONE && (it != Theme.OWN || Theme.hasOwn(this)) }
+        for ((dark, label) in listOf(false to R.string.pair_light, true to R.string.pair_dark)) {
+            choice(card, label, themes.indices.toList(), { themes.indexOf(Theme.half(this, dark)) }, {
+                Theme.chooseHalf(this, dark, themes[it])
+                recreate()
+            }, { Theme.paired(this) }) { say((themes.getOrNull(it) ?: Theme.BLACK_RED).label) }
+        }
+    }
+
+    private fun addTouches(page: Int) {
+        val card = group(page, "touches", R.string.touches, R.drawable.ic_fun) { say(R.string.touches_about) }
+        whenOpen(card) {
+            choice(card, R.string.app_icon, AppIcon.entries.indices.toList(), { AppIcon.chosen(this).ordinal }, {
+                if (!AppIcon.choose(this, AppIcon.entries[it])) toast(R.string.app_icon_refused)
+                show()
+            }) { say(AppIcon.entries[it].label) }
+            note(card, R.string.app_icon_hint)
+            toggle(card, R.string.lizard, { Looks.lizard }) { Looks.lizard = it }
+            note(card, R.string.lizard_hint)
+            toggle(card, R.string.seasons, { Looks.seasons }) { Looks.seasons = it }
+            note(card, R.string.seasons_hint)
+            toggle(card, R.string.intro, { Looks.intro }) {
+                Looks.intro = it
+                if (it) Overlay.intro(this)
+            }
+        }
+    }
+
+    private fun pick(action: String, type: String, code: Int) {
+        val intent = Intent(action).addCategory(Intent.CATEGORY_OPENABLE).setType(type)
+        if (code == SAVE) intent.putExtra(Intent.EXTRA_TITLE, "downbooster-theme.json")
+        try {
+            startActivityForResult(intent, code)
+        } catch (e: ActivityNotFoundException) {
+            toast(R.string.file_failed)
+        }
+    }
+
+    override fun onActivityResult(code: Int, result: Int, data: Intent?) {
+        val file = data?.data ?: return
+        if (result != RESULT_OK) return
+        val c: Context = applicationContext
+        when (code) {
+            SAVE -> {
+                val text = ThemeFile.make(this)
+                withFile({ ThemeFile.write(c, file, text) }) { toast(R.string.theme_saved) }
+            }
+            LOAD -> withFile({ ThemeFile.read(c, file) }, ::use)
+            PICTURE -> withFile({ ThemeFile.from(c, file) }, ::use)
+        }
+    }
+
+    private fun use(theme: ThemeFile) {
+        if (isFinishing || isDestroyed) return
+        if (!Theme.hasOwn(this)) return apply(theme)
+        AlertDialog.Builder(this)
+            .setTitle(R.string.theme_own)
+            .setMessage(say(R.string.theme_replace))
+            .setPositiveButton(R.string.theme_replace_yes) { _, _ -> apply(theme) }
+            .setNegativeButton(android.R.string.cancel, null)
+            .show()
+    }
+
+    private fun apply(theme: ThemeFile) {
+        theme.use(this)
+        BoosterWidget.refresh(this)
+        Booster.refresh()
+        recreate()
     }
 
     private fun colorGroup(page: Int, key: String, title: Int, about: Int, vararg places: Part.Place): Int {
@@ -109,4 +201,14 @@ class ThemeActivity : BoostPage() {
             setSize(size, size)
         }
     }
+
+    private companion object {
+        const val SAVE = 1
+        const val LOAD = 2
+        const val PICTURE = 3
+    }
 }
+
+/** A color in words, for [degrees] around the color wheel. */
+fun Context.hueName(degrees: Int, gray: Boolean = false): String =
+    if (gray) say(R.string.gray) else resources.getStringArray(R.array.hue_names).let { it[(degrees + 15) / 30 % it.size] }

@@ -157,7 +157,7 @@ class BoosterService : Service() {
         fun screen(screen: Intent) = PendingIntent.getActivity(this, 0, screen, PendingIntent.FLAG_IMMUTABLE)
         val pause = pending(this, if (Booster.bypassed) RESUME else PAUSE)
         val tap = when (Controls.noteTap) {
-            NoteTap.APP -> screen(Intent(this, MainActivity::class.java))
+            NoteTap.APP -> screen(Intent(this, HomeActivity::class.java))
             NoteTap.PANEL -> screen(PanelNowActivity.intent(this))
             NoteTap.PAUSE -> pause
         }

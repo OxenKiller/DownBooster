@@ -23,6 +23,7 @@ object Reset {
             edit().apply { all.keys.filter { it !in keep }.forEach(::remove) }.commit()
         }
         listOf(c.filesDir, c.cacheDir, c.codeCacheDir).forEach { folder -> folder.listFiles().orEmpty().forEach { it.deleteRecursively() } }
+        if (AppIcon.chosen(c) != AppIcon.BARS) AppIcon.choose(c, AppIcon.BARS)
         BoosterWidget.refresh(c)
         if (Build.VERSION.SDK_INT >= 33) c.getSystemService(LocaleManager::class.java).applicationLocales = LocaleList.getEmptyLocaleList()
         restart(screen)
@@ -41,7 +42,7 @@ object Reset {
 
     /** Starts the app in a new process. Nothing may run in between, as it could save something again. */
     fun restart(screen: Activity) {
-        screen.startActivity(Intent.makeRestartActivityTask(ComponentName(screen, MainActivity::class.java)))
+        screen.startActivity(Intent.makeRestartActivityTask(ComponentName(screen, HomeActivity::class.java)))
         exitProcess(0)
     }
 }

@@ -319,7 +319,7 @@ class FloatingButton(private val base: Context) {
     private fun update(bar: LevelBar) {
         bar.max = Booster.maxBoost * 2
         bar.value = (Booster.sound.boost * 2).roundToInt()
-        bar.text = context.say(R.string.db, Booster.sound.boost)
+        bar.text = context.boostTexts(Booster.sound.boost).first
     }
 
     private inner class Touch : View.OnTouchListener {

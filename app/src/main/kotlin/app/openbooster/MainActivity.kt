@@ -27,11 +27,9 @@ import android.widget.TextView
 import android.widget.Toast
 import java.io.IOException
 
-class MainActivity : SafetyPage() {
+open class MainActivity : ExtrasPage() {
 
     private val spectrum by lazy { findViewById<SpectrumView>(R.id.spectrum) }
-    /** Its button's id. */
-    private var tab = 0
     private var warning: AlertDialog? = null
     private val askLater = Runnable { askIfAudible() }
     private var waitingForOverlay = false
@@ -59,7 +57,7 @@ class MainActivity : SafetyPage() {
         }
         Tab.entries.forEach { click(it.button) { openTab(it.button) } }
         addBoost()
-        openTab(savedInstanceState?.getInt("tab") ?: wantedTabs.first().button)
+        openTab(savedInstanceState?.getInt("tab") ?: (Looks.firstTab?.takeIf { it in wantedTabs } ?: wantedTabs.first()).button)
     }
 
     /** Fill the pages other than the first one. Each waits until it is opened, so that the app starts faster. */
@@ -135,7 +133,7 @@ class MainActivity : SafetyPage() {
 
     override fun openTest() = openTab(R.id.tab_check)
 
-    private fun openTab(id: Int) {
+    override fun openTab(id: Int) {
         if (id != R.id.tab_check && meter.running) meter.stop()
         if (id != tab) findViewById<View>(R.id.scroll).scrollTo(0, 0)
         tab = id
@@ -312,13 +310,7 @@ class MainActivity : SafetyPage() {
         val more = group(R.id.eq_more, "eqMore", R.string.group_eq_more, R.drawable.ic_saved) { say(R.string.group_eq_more_about) }
         bandCount(more)
         note(more, R.string.eq_bands_hint)
-        slider(more, R.string.balance, -100..100, 5, { Booster.sound.balance }, { set(Booster.sound.copy(balance = it)) }) {
-            when {
-                it < 0 -> say(R.string.balance_left, -it)
-                it > 0 -> say(R.string.balance_right, it)
-                else -> say(R.string.balance_center)
-            }
-        }
+        balance(more)
         Matched.attach(button(more, { say(R.string.matched) }) {})
         note(more, R.string.matched_hint)
         if (Booster.eqBands != null) {
@@ -486,6 +478,8 @@ class MainActivity : SafetyPage() {
             addSafetyLook(look)
         }
 
+        addEasier()
+
         val tools = card("tools", R.string.group_tools, R.drawable.ic_apps, R.string.group_tools_about)
         whenOpen(tools) {
             button(tools, { say(R.string.rules_title) }) { RuleGuard.ask(this) { open(ScenesActivity::class.java) } }
@@ -509,6 +503,8 @@ class MainActivity : SafetyPage() {
             }
         }
 
+        addFun()
+        addOpenAll()
         button(R.id.page_settings, { say(R.string.reset_app) }) { RuleGuard.ask(this) {
             AlertDialog.Builder(this)
                 .setTitle(R.string.reset_app)
@@ -690,7 +686,6 @@ class MainActivity : SafetyPage() {
         private const val MAX_FILE = 1_000_000
         private val BOOST_STEPS = listOf(5, 10, 20, 30, 50)
         private val VOLUME_STEPS = listOf(1, 2, 3, 5)
-        private val TIMERS = listOf(0, 15, 30, 45, 60, 90)
         private val BASS_LEVELS = listOf(6, 12, 18, 24)
     }
 }

@@ -243,7 +243,7 @@ object RuleHabits {
         val words = Language.wrap(context)
         val manager = context.getSystemService(NotificationManager::class.java)
         manager.createNotificationChannel(NotificationChannel(CHANNEL, words.say(R.string.reminders), NotificationManager.IMPORTANCE_DEFAULT))
-        val open = PendingIntent.getActivity(context, 0, Intent(context, MainActivity::class.java), PendingIntent.FLAG_IMMUTABLE)
+        val open = PendingIntent.getActivity(context, 0, Intent(context, HomeActivity::class.java), PendingIntent.FLAG_IMMUTABLE)
         manager.notify(id, Notification.Builder(context, CHANNEL).setSmallIcon(R.drawable.ic_boost)
             .setContentTitle(words.say(title)).setContentText(words.say(text, minutes))
             .setStyle(Notification.BigTextStyle().bigText(words.say(text, minutes)))

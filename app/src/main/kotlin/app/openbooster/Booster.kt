@@ -151,6 +151,7 @@ object Booster {
         Options.init(context)
         Comfort.init(context)
         Controls.init(context)
+        Looks.init(context)
         audio = context.getSystemService(AudioManager::class.java)
         maxBoost = prefs.getInt("maxBoost", maxBoost)
         engine = Engine.entries.find { it.name == prefs.getString("engine", null) } ?: engine

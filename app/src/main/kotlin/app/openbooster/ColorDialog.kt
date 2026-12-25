@@ -75,6 +75,8 @@ class ColorDialog(private val screen: Activity, private val part: Part, private 
         bars[2].palette = IntArray(STEPS + 1) { Color.HSVToColor(floatArrayOf(mix[0], mix[1], it.toFloat() / STEPS)) }
         bars[0].value = (mix[0] / 360 * HUES).roundToInt() % HUES
         for (i in 1..2) bars[i].value = (mix[i] * STEPS).roundToInt()
+        bars[0].spoken = screen.hueName(mix[0].toInt())
+        for (i in 1..2) bars[i].spoken = screen.say(R.string.percent, (mix[i] * 100).roundToInt())
     }
 
     /** The lowest contrast that something would have with this color, so that nobody ends up with text they can't see. */

@@ -54,7 +54,7 @@ abstract class PageActivity : Activity() {
     private val listener = NextFrame(::show)
     private val volumeObserver = VolumeObserver(handler, ::show)
 
-    override fun attachBaseContext(base: Context) = super.attachBaseContext(Theme.base(Language.wrap(base)))
+    override fun attachBaseContext(base: Context) = super.attachBaseContext(Theme.base(Layouts.wrap(Language.wrap(base))))
 
     override fun onCreate(savedInstanceState: Bundle?) {
         Theme.apply(this)
@@ -126,6 +126,9 @@ abstract class PageActivity : Activity() {
      * invisible, but not gone, while another app is in front, and it must be current on return.
      */
     private fun opened(card: View) = generateSequence(card) { it.parent as? View }.none { it.visibility == View.GONE }
+
+    /** The keys of all cards on this screen. */
+    protected val cards = mutableSetOf<String>()
 
     /** What to put in each card once it is opened. */
     private val waiting = mutableMapOf<Int, () -> Unit>()
@@ -251,6 +254,7 @@ abstract class PageActivity : Activity() {
      * [key] is how its state is saved.
      */
     protected fun group(parent: Int, key: String, title: Int, icon: Int, summary: () -> String): Int {
+        cards += key
         val card = add(parent, R.layout.group)
         val head = card.findViewById<View>(R.id.group_head)
         val about = card.findViewById<TextView>(R.id.group_summary)
@@ -259,6 +263,7 @@ abstract class PageActivity : Activity() {
         body.id = id
         body.tag = GROUP
         card.findViewById<TextView>(R.id.group_title).setText(title)
+        head.isAccessibilityHeading = true
         card.findViewById<ImageView>(R.id.group_icon).setImageResource(icon)
         head.setOnClickListener {
             val open = Options.openGroups
@@ -326,6 +331,7 @@ abstract class PageActivity : Activity() {
     fun toast(text: Int) = Toast.makeText(this, say(text), Toast.LENGTH_LONG).show()
 
     protected fun avoidSystemBars() {
+        Layouts.fit(this)
         if (Build.VERSION.SDK_INT < 30) return
         findViewById<View>(R.id.root).setOnApplyWindowInsetsListener { v, insets ->
             val bars = insets.getInsets(WindowInsets.Type.systemBars() or WindowInsets.Type.displayCutout())

@@ -83,7 +83,7 @@ object Rest {
             .setContentTitle(words.say(R.string.rest_title))
             .setContentText(words.say(R.string.rest_text))
             .setStyle(Notification.BigTextStyle().bigText(words.say(R.string.rest_text)))
-            .setContentIntent(PendingIntent.getActivity(c, 0, Intent(c, MainActivity::class.java), PendingIntent.FLAG_IMMUTABLE))
+            .setContentIntent(PendingIntent.getActivity(c, 0, Intent(c, HomeActivity::class.java), PendingIntent.FLAG_IMMUTABLE))
             .setAutoCancel(true)
             .setTimeoutAfter(REST_MS * 3)
             .build())
