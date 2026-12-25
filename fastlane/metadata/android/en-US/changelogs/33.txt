@@ -1,0 +1,11 @@
+The biggest update so far, with everything still off until you want it.
+
+- Scenes and rules: sound by app, device or time of day
+- Child lock and a limit for each device
+- 29 more presets, search, folders and QR codes
+- Headphone correction, a curve for each ear, step by step help
+- "Why is there no sound?" finds the reason
+- Sound tools such as Bluetooth delay
+- Sleep timer can let the song finish
+- Backups with a password, or by QR code
+- Simple mode, new themes, dials and icons

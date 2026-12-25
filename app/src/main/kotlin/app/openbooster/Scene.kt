@@ -81,6 +81,7 @@ enum class ReadyScene(
     AUDIOBOOK(R.string.preset_audiobook, R.string.scene_audiobook_about, 2f, true, null, 60 to -4f, 200 to 0f, 1000 to 1f, 3000 to 2f, 6000 to -1f, 10000 to -3f),
     CLASSICAL(R.string.scene_classical, R.string.scene_classical_about, 0f, false, null, 40 to 1f, 200 to 0f, 2000 to 0f, 8000 to 1f, 14000 to 2f),
     PARTY(R.string.scene_party, R.string.scene_party_about, 4f, false, 6f, 40 to 3f, 90 to 4f, 250 to 1f, 700 to -1f, 3000 to 1f, 9000 to 3f),
+    RADIO(R.string.preset_old_radio, R.string.preset_old_radio_about, 0f, false, null, 60 to -15f, 150 to -10f, 300 to -4f, 700 to 3f, 1500 to 5f, 3500 to -2f, 6000 to -15f),
     WHISPER(R.string.scene_whisper, R.string.scene_whisper_about, 8f, true, null, 60 to -8f, 200 to -3f, 1000 to 1f, 3000 to 4f, 7000 to 3f, 12000 to 0f),
     HEARING(R.string.scene_hearing, R.string.scene_hearing_about, 0f, true, null, 60 to 0f, 10000 to 0f);
 

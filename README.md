@@ -37,27 +37,41 @@ accounts, no paywalls, and no internet permission.
 
 **Equalizer**
 - 5, 10, 15 or 31 bands, or your phone's own
-- 25 presets. Save, rename, import and export yours, or paste a GraphicEQ curve such as those from AutoEq
+- 54 presets with search, folders, notes and favorites. Blend two, hear one while you hold it, or share yours as a QR code
+- Headphone correction from AutoEq as its own layer, exact points, and separate curves for each ear
+- "Too boomy" or "too sharp"? The app fixes it with you step by step
+- Fine-tuning: warmer or brighter, less hiss and rumble, softer sharp sounds, even loudness, width
 - **Clear voices**: lifts quiet speech and holds back sudden loud sounds, for films, podcasts and late evenings
 - Bass boost, sub-bass, and a virtualizer without echo. Strong bass doesn't muffle the voices
 - Separate settings for the speaker, wired headphones and each Bluetooth or USB device that gives its name
 - Balance between left and right
+
+**Scenes and rules**
+- A scene saves boost, equalizer and volumes together, such as Car, Lecture, Party or Whisper
+- Rules change the sound by app, device, time of day or kind of sound, and the app tells you which rule did it
+- Child lock with a PIN, a limit for each device, guest mode, and breaks for your ears
+- Commands for Tasker and similar apps, off until you allow them
 
 **Controls above other apps**
 - Floating button: tap for the panel, drag to move it, hold and slide to change the boost. Drop it
   on one circle to hide it for now, or on the other to turn it off
 - Sound panel with sliders for the boost, volumes and single apps
 - Volume keys can open the panel, skip tracks when held, or change only the app you are using
-- Notification, home screen widget and Quick Settings tile
+- Notification, home screen widgets and Quick Settings tiles
+- Optional gestures: shake to mute, or turn the phone over to pause
 
 **Make it yours**
-- 11 ready-made themes, and any hex color for every part, the panel and the widget included
+- 16 ready-made themes, 7 dials, 15 pictures of the music, 5 app icons, and any hex color for every part, the panel and the widget included
 - Move, add or remove tabs, parts of the Boost and Equalizer pages, sliders and buttons, with a live preview
+- Simple mode with one dial and one switch, large controls, high contrast and less movement
 
 **Extras**
-- Save all settings to a file and restore them, for example on a new phone
-- Sleep timer that fades the boost out gently, remembered boost, volume step size, and media that goes quiet with the phone
-- Vibration pattern maker, and a voice changer for recordings made in the app
+- "Why is there no sound?" looks for the reason and leads you to the fix
+- Sound tools: tone generator, left and right check, Bluetooth delay, rattle finder, speaker tuning, metronome, tuner note, a quiz and more
+- Save all settings to a file, with a password if you like, or move them to a new phone by QR code
+- Sleep timer that fades the boost out gently and can let the song finish, remembered boost, volume step size, and media that goes quiet with the phone
+- Vibration pattern maker, and a voice changer with effects of your own for recordings made in the app
+- A lizard. It does very little
 - Let chosen apps play at the same time
 - Optional bars that follow the music
 - Tells you when another equalizer, such as the one Spotify opens, changes the same sound
@@ -72,10 +86,10 @@ Tiếng Việt · 简体中文 · 繁體中文
 That covers an official language in 225 of the world's 257 countries and territories (counted with Unicode CLDR data).
 
 The app follows your phone, or choose one in **Settings > Look and feel**. Every language is built in, so
-nothing is looked up or sent. The translations were made with AI and native speakers have not checked
+nothing is looked up or sent. There is also Pirate English. The translations were made with AI and native speakers have not checked
 them yet: [corrections](#contribute) are very welcome.
 
-[FEATURES.md](FEATURES.md) lists every feature with its status and how it was tested.
+[FEATURES.md](FEATURES.md) says how the main features were tested, and [docs/IDEAS.md](docs/IDEAS.md) what became of 325 ideas.
 
 ## Install
 

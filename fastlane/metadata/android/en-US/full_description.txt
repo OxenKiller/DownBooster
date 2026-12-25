@@ -8,17 +8,19 @@ Louder
 - Measure your speaker with and without the boost, to see that it works
 
 Your sound
-- Equalizer with 5 to 31 bands and 24 presets, plus your own
+- Equalizer with 5 to 31 bands and 54 presets, plus your own
 - Clear voices: lifts quiet speech and holds back sudden loud sounds, for films, podcasts and late evenings
 - Bass boost, sub-bass and virtualizer
 - Separate settings for the speaker, wired headphones and Bluetooth
+- Headphone correction, and step by step help for boomy, dull or sharp sound
+- Scenes and rules by app, device or time of day, and a child lock
 
 Always in reach
 - Floating button and sound panel above other apps
-- Volume keys, notification, widget and Quick Settings tile
+- Volume keys, notification, widgets and Quick Settings tiles
 
 Yours
-- 11 themes, or any color for every part
+- 16 themes, or any color for every part
 - Move, add or remove tabs, sliders and buttons
 - 38 languages, all built in
 

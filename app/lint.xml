@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<lint>
+    <!-- Pirate English has only the texts that differ. tools/languages.py checks the other languages. -->
+    <issue id="MissingTranslation"><ignore regexp='is not translated in &quot;qaa&quot;' /></issue>
+</lint>

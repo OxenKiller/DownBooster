@@ -17,6 +17,7 @@ import android.view.animation.LinearInterpolator
 import android.widget.Toast
 import java.time.LocalDate
 import java.time.MonthDay
+import kotlin.math.cos
 import kotlin.math.sin
 import kotlin.random.Random
 
@@ -95,7 +96,7 @@ object Overlay {
     fun season(screen: Activity) {
         val dark = Color.luminance(screen.themeColor(R.attr.obBackground)) < 0.18f
         when (Season.now() ?: return) {
-            Season.NEW_YEAR -> confetti(screen)
+            Season.NEW_YEAR -> fireworks(screen)
             Season.BIRTHDAY -> {
                 confetti(screen)
                 Toast.makeText(screen, screen.say(R.string.birthday), Toast.LENGTH_LONG).show()
@@ -109,21 +110,55 @@ object Overlay {
         }
     }
 
-    fun confetti(screen: Activity) = fall(screen, listOf(0xFFFFC107.toInt(), 0xFF29B6F6.toInt(), 0xFFEC407A.toInt(), 0xFF66BB6A.toInt())) { canvas, size, turn, paint ->
+    private val PARTY = listOf(0xFFFFC107.toInt(), 0xFF29B6F6.toInt(), 0xFFEC407A.toInt(), 0xFF66BB6A.toInt())
+
+    fun confetti(screen: Activity) = fall(screen, PARTY) { canvas, size, turn, paint ->
         canvas.rotate(turn * 90)
         canvas.scale(1f, sin(turn * 5))
         canvas.drawRect(-size * 0.5f, -size * 0.3f, size * 0.5f, size * 0.3f, paint)
     }
 
+    private class Rocket(val x: Float, val y: Float, val start: Float, val color: Int)
+
+    /** Rockets that rise and burst one after the other. Each spark only fades, so nothing flashes. */
+    private fun fireworks(screen: Activity) {
+        val density = screen.resources.displayMetrics.density
+        val paint = Paint(Paint.ANTI_ALIAS_FLAG)
+        val rockets = List(ROCKETS) { Rocket(0.15f + 0.7f * Random.nextFloat(), 0.12f + 0.35f * Random.nextFloat(), it * 0.7f / ROCKETS, PARTY[it % PARTY.size]) }
+        play(screen, 5000) { canvas, w, h, time ->
+            for (rocket in rockets) {
+                val age = (time - rocket.start) / 0.3f
+                if (age !in 0f..1f) continue
+                paint.color = rocket.color
+                if (age < RISE) {
+                    canvas.drawCircle(w * rocket.x, h * (1 - (1 - rocket.y) * age / RISE), 3 * density, paint)
+                    continue
+                }
+                val burst = (age - RISE) / (1 - RISE)
+                paint.alpha = (255 * (1 - burst)).toInt()
+                val far = 110 * density * (1 - (1 - burst) * (1 - burst))
+                for (i in 0 until SPARKS) {
+                    val angle = i * 2 * Math.PI.toFloat() / SPARKS
+                    val reach = if (i % 2 == 0) far else far * 0.6f
+                    canvas.drawCircle(w * rocket.x + cos(angle) * reach, h * rocket.y + sin(angle) * reach + 40 * density * burst * burst, 2.5f * density, paint)
+                }
+            }
+        }
+    }
+
+    private const val ROCKETS = 7
+    private const val SPARKS = 20
+    /** The part of its time that a rocket needs to get up. */
+    private const val RISE = 0.35f
+
     /** Spots of light from a mirror ball at the top. */
     fun disco(screen: Activity) {
         val density = screen.resources.displayMetrics.density
         val paint = Paint(Paint.ANTI_ALIAS_FLAG)
-        val lights = listOf(0xFFFFC107.toInt(), 0xFF29B6F6.toInt(), 0xFFEC407A.toInt(), 0xFF66BB6A.toInt())
         play(screen, 3500) { canvas, w, h, time ->
             val shown = minOf(time, 1 - time, 0.12f) / 0.12f
             for (i in 0 until SPOTS) {
-                paint.color = lights[i % lights.size]
+                paint.color = PARTY[i % PARTY.size]
                 paint.alpha = (90 * shown).toInt()
                 val x = (i * 0.383f + time * 0.5f) % 1f
                 canvas.drawCircle(w * x, h * ((i * 0.617f) % 1f), 16 * density, paint)
