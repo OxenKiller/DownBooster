@@ -1,0 +1,71 @@
+name: Something doesn't work
+description: Report a problem with the app
+title: "[Problem] "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Everything here is public.** Please leave out names, e-mail addresses, phone numbers, serial numbers and
+        the names of your Bluetooth devices, and look closely at screenshots before you add them.
+        You can write in any language.
+  - type: textarea
+    id: what
+    attributes:
+      label: What went wrong?
+      description: What did you do, what happened, and what did you expect instead?
+    validations:
+      required: true
+  - type: input
+    id: phone
+    attributes:
+      label: Phone
+      description: Only the maker and the model.
+      placeholder: "Example: Google Pixel 10a"
+    validations:
+      required: true
+  - type: input
+    id: android
+    attributes:
+      label: Android version
+      placeholder: "Example: 17"
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: DownBooster version
+      placeholder: "Example: 4.6.1"
+    validations:
+      required: true
+  - type: dropdown
+    id: output
+    attributes:
+      label: Where was the sound playing?
+      options:
+        - It has nothing to do with sound
+        - Phone speaker
+        - Wired headphones
+        - Bluetooth
+        - USB
+        - Something else
+  - type: input
+    id: player
+    attributes:
+      label: Which app was playing?
+      description: Optional. Some apps have an equalizer of their own, which can get in the way.
+  - type: dropdown
+    id: often
+    attributes:
+      label: How often does it happen?
+      options:
+        - Every time
+        - Sometimes
+        - Once
+  - type: textarea
+    id: report
+    attributes:
+      label: Report from the app
+      description: >-
+        Optional, but helpful. In the app: Settings > Help and about > Report a problem > Copy. Read it before you
+        paste it, and delete anything you don't want to be public.

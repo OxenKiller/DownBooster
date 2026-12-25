@@ -1,0 +1,84 @@
+name: How it works on my phone
+description: Tell others what works on your phone, also when everything does
+title: "[Phone] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you! These reports fill [COMPATIBILITY.md](https://github.com/OxenKiller/DownBooster/blob/main/COMPATIBILITY.md).
+        **Everything here is public**, so please leave out names, serial numbers and the names of your Bluetooth
+        devices. Choose "Not tried" wherever you are not sure. **Start low**: high boost can damage your hearing.
+  - type: input
+    id: phone
+    attributes:
+      label: Phone
+      description: Only the maker and the model.
+      placeholder: "Example: Google Pixel 10a"
+    validations:
+      required: true
+  - type: input
+    id: android
+    attributes:
+      label: Android version
+      description: And the maker's own version, if it has one.
+      placeholder: "Example: 16, One UI 8"
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: DownBooster version
+      placeholder: "Example: 4.6.1"
+    validations:
+      required: true
+  - type: input
+    id: measured
+    attributes:
+      label: Result of the sound test
+      description: >-
+        Turn the boost on, set it to about +6 dB, then start the sound test in the app. Copy its result. It measures
+        only loudness, only with the phone's speaker.
+      placeholder: "Example: Measured +5.8 dB, boost set to +6.0 dB"
+  - type: dropdown
+    id: speaker
+    attributes:
+      label: Boost on the phone speaker
+      options: [Not tried, Louder, No difference, Sounds wrong]
+    validations:
+      required: true
+  - type: dropdown
+    id: wired
+    attributes:
+      label: Boost on wired or USB headphones
+      options: [Not tried, Louder, No difference, Sounds wrong]
+    validations:
+      required: true
+  - type: dropdown
+    id: bluetooth
+    attributes:
+      label: Boost over Bluetooth
+      options: [Not tried, Louder, No difference, Sounds wrong]
+    validations:
+      required: true
+  - type: dropdown
+    id: equalizer
+    attributes:
+      label: Equalizer
+      description: For example, the presets Bass and Treble should sound clearly different.
+      options: [Not tried, Works, No difference, Sounds wrong]
+    validations:
+      required: true
+  - type: dropdown
+    id: background
+    attributes:
+      label: Does it keep working with the screen off for 30 minutes?
+      options: [Not tried, "Yes", "Yes, after changing a battery setting", "No"]
+    validations:
+      required: true
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything else
+      description: >-
+        For example what you had to change in the phone's settings, or how the floating button, the panel or the
+        volume keys behave. Boost method (Settings) if it isn't Automatic.
