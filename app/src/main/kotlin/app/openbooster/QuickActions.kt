@@ -130,12 +130,12 @@ abstract class SeeThroughActivity : Activity() {
     override fun attachBaseContext(base: Context) = super.attachBaseContext(Theme.base(Language.wrap(base)))
 
     override fun onCreate(savedInstanceState: Bundle?) {
+        Booster.init(this) // The theme depends on the settings.
         Theme.apply(this)
         super.onCreate(savedInstanceState)
         window.setBackgroundDrawable(ColorDrawable(Color.TRANSPARENT))
         @Suppress("DEPRECATION") // From Android 15 on it always is.
         window.statusBarColor = Color.TRANSPARENT
-        Booster.init(this)
     }
 }
 
@@ -144,7 +144,10 @@ class ConfirmOffActivity : SeeThroughActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        if (!Booster.on) return finish()
+        if (!Booster.on) { // A widget from before the app was closed still asks.
+            BoosterWidget.refresh(this)
+            return finish()
+        }
         dialog = AlertDialog.Builder(this)
             .setTitle(say(R.string.confirm_off_title))
             .setMessage(say(R.string.confirm_off_message))

@@ -57,6 +57,7 @@ class Panel(private val base: Context, private val type: Int, private val onHide
     var focus: String? = null
 
     /** Shows the panel at the chosen side, or at [left] or right if the user left that open. */
+    @SuppressLint("RtlHardcoded") // The user chooses the side as it is seen.
     fun show(left: Boolean, hideAfter: Long = 0) {
         autoHide = if (Controls.panelSeconds > 0) longEnough(Controls.panelSeconds * 1000) else hideAfter
         if (view != null) {
@@ -72,7 +73,7 @@ class Panel(private val base: Context, private val type: Int, private val onHide
         ).apply {
             gravity = Gravity.CENTER_VERTICAL or if (onLeft) Gravity.LEFT else Gravity.RIGHT
             title = context.say(R.string.panel)
-            windowAnimations = if (onLeft) R.style.PanelLeftMotion else R.style.PanelRightMotion
+            windowAnimations = if (Stillness.wanted()) 0 else if (onLeft) R.style.PanelLeftMotion else R.style.PanelRightMotion
         }
         val frame = Frame(context)
         try {
@@ -106,8 +107,10 @@ class Panel(private val base: Context, private val type: Int, private val onHide
         listener.cancel()
         base.contentResolver.unregisterContentObserver(volumes)
         volumes.cancel()
+        moving = false // Or the next one would stay empty, if this closes while something is being dragged.
         bars.clear()
         updates.clear()
+        columns.clear()
         windows.removeView(old)
         onHide()
     }
@@ -149,13 +152,13 @@ class Panel(private val base: Context, private val type: Int, private val onHide
         val frame = view as Frame? ?: return
         val apps = if (Slot.APPS in Options.slots && Booster.perApp) shownApps() else listOfNotNull(focus)
         dual = dualApp(apps)
-        val wanted = listOf(Options.slots, Options.buttons, apps, dual ?: "", Booster.perApp, Options.panelColor, Options.panelSize, focus ?: "",
-            Controls.panelLocked, Controls.panelEq, look)
         if (look != Theme.key(base)) { // The theme was changed, perhaps with the button here.
             look = Theme.key(base)
             context = Theme.wrap(base, Part.Place.PANEL)
             frame.background = PanelLook(context)
         }
+        val wanted = listOf(Options.slots, Options.buttons, apps, dual ?: "", Booster.perApp, Options.panelColor, Options.panelSize, focus ?: "",
+            Controls.panelLocked, Controls.panelEq && Booster.eqBands != null, look)
         // Rebuilding would take the slider away from under the finger.
         if (wanted != built && !moving && bars.none { it.held } && !frame.touched) {
             built = wanted
@@ -305,8 +308,9 @@ class Panel(private val base: Context, private val type: Int, private val onHide
                     dragging = false
                     moving = false
                     val at = view.x + view.width / 2
-                    // The first one to the right of where it was dropped comes after it.
-                    val next = shown.firstOrNull { (other, its) -> other != item && its.x + its.width / 2 > at }?.first
+                    val fromRight = (view.parent as View).layoutDirection == View.LAYOUT_DIRECTION_RTL
+                    // The first one beyond the place where it was dropped comes after it.
+                    val next = shown.firstOrNull { (other, its) -> other != item && (its.x + its.width / 2 > at) != fromRight }?.first
                     view.translationX = 0f
                     view.translationZ = 0f
                     view.alpha = 1f

@@ -79,7 +79,7 @@ abstract class ExtrasPage : SafetyPage() {
     }
 
     override fun onKeyShortcut(code: Int, event: KeyEvent): Boolean {
-        val tab = Options.tabs.getOrNull(code - KeyEvent.KEYCODE_1)
+        val tab = wantedTabs.getOrNull(code - KeyEvent.KEYCODE_1)
         if (tab == null || !event.hasModifiers(KeyEvent.META_CTRL_ON)) return super.onKeyShortcut(code, event)
         openTab(tab.button)
         return true
@@ -87,7 +87,7 @@ abstract class ExtrasPage : SafetyPage() {
 
     override fun onProvideKeyboardShortcuts(data: MutableList<KeyboardShortcutGroup>, menu: Menu?, deviceId: Int) {
         super.onProvideKeyboardShortcuts(data, menu, deviceId)
-        data += KeyboardShortcutGroup(say(R.string.tabs), Options.tabs.mapIndexed { i, tab ->
+        data += KeyboardShortcutGroup(say(R.string.tabs), wantedTabs.mapIndexed { i, tab ->
             KeyboardShortcutInfo(say(tab.label), KeyEvent.KEYCODE_1 + i, KeyEvent.META_CTRL_ON)
         })
     }

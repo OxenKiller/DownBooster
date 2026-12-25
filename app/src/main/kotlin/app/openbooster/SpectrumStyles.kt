@@ -10,6 +10,7 @@ import android.graphics.RectF
 import android.util.TypedValue
 import kotlin.math.PI
 import kotlin.math.cos
+import kotlin.math.roundToInt
 import kotlin.math.sin
 
 /**
@@ -29,7 +30,7 @@ enum class SpectrumStyle(val label: Int, val height: Int = 64, val levels: Boole
 
 /** Draws every [SpectrumStyle] but the bars, which [SpectrumView] does itself. */
 class SpectrumPainter(private val context: Context, private val style: SpectrumStyle, private val color: Int) {
-    private val calm = Stillness.wanted()
+    private val calm get() = Stillness.wanted()
     private val paint = Paint(Paint.ANTI_ALIAS_FLAG)
     private val letters = Paint(Paint.ANTI_ALIAS_FLAG).apply {
         color = context.themeColor(R.attr.obText)
@@ -42,6 +43,9 @@ class SpectrumPainter(private val context: Context, private val style: SpectrumS
     private val path = Path()
     private val box = RectF()
     private val lizard by lazy { Lizard(context) }
+    private val mood = Lizard.Mood(headphones = true)
+    private val peakName = context.say(R.string.level_peak)
+    private val averageName = context.say(R.string.level_average)
 
     /** Blue and orange can be told apart by nearly everyone, and the stripes by all. */
     private val quiet: Int
@@ -72,7 +76,9 @@ class SpectrumPainter(private val context: Context, private val style: SpectrumS
             SpectrumStyle.LIZARD -> {
                 val level = strength(average)
                 val hop = if (calm) 0f else level * h * 0.22f * (0.5f + 0.5f * sin(seconds * 9))
-                lizard.draw(canvas, w / 2 - h * 0.8f, h * 0.98f - hop, h * 1.6f, Lizard.Mood(asleep = level == 0f, headphones = true, step = seconds * 2 * level))
+                mood.asleep = level == 0f
+                mood.step = if (calm) 0f else seconds * 2 * level
+                lizard.draw(canvas, w / 2 - h * 0.8f, h * 0.98f - hop, h * 1.6f, mood)
             }
         }
     }
@@ -104,7 +110,8 @@ class SpectrumPainter(private val context: Context, private val style: SpectrumS
         // The same on both sides, from the deep notes below to the high ones above.
         for ((i, note) in notes.withIndex()) for (side in SIDES) {
             val turned = PI / 2 + side * PI * (i + 0.5) / notes.size
-            val (dx, dy) = cos(turned).toFloat() to sin(turned).toFloat()
+            val dx = cos(turned).toFloat()
+            val dy = sin(turned).toFloat()
             val end = inner + (0.02f + note * 0.24f) * h
             canvas.drawLine(w / 2 + dx * inner, h / 2 + dy * inner, w / 2 + dx * end, h / 2 + dy * end, paint)
         }
@@ -160,7 +167,8 @@ class SpectrumPainter(private val context: Context, private val style: SpectrumS
     }
 
     private fun sonar(canvas: Canvas, w: Float, h: Float, notes: FloatArray, seconds: Float) {
-        val (x, y) = w / 2 to h / 2
+        val x = w / 2
+        val y = h / 2
         val r = h * 0.48f
         paint.style = Paint.Style.STROKE
         paint.strokeWidth = density
@@ -186,21 +194,27 @@ class SpectrumPainter(private val context: Context, private val style: SpectrumS
         }
     }
 
-    private fun db(value: Float) = if (value <= SILENT) "–" else context.say(R.string.db, value)
+    private val written = mutableMapOf<Int, String>()
+
+    /** Kept, because the same few hundred texts are drawn again and again. */
+    private fun db(value: Float) = if (value <= SILENT) "–" else written.getOrPut((value * 10).roundToInt()) { context.say(R.string.db, value) }
 
     private fun levels(canvas: Canvas, w: Float, h: Float, peak: Float, average: Float) {
-        val names = listOf(context.say(R.string.level_peak) to peak, context.say(R.string.level_average) to average)
-        val label = names.maxOf { letters.measureText(it.first) } + 12 * density
+        val label = maxOf(letters.measureText(peakName), letters.measureText(averageName)) + 12 * density
         val value = letters.measureText(db(-88.8f)) + 12 * density
         val each = h / 2
-        names.forEachIndexed { i, (name, level) ->
-            val (top, bottom) = i * each + each * 0.2f to (i + 1) * each - each * 0.2f
+        for (i in 0..1) {
+            val name = if (i == 0) peakName else averageName
+            val level = if (i == 0) peak else average
+            val top = (i + 0.2f) * each
+            val bottom = (i + 0.8f) * each
             val line = (top + bottom) / 2 - (letters.ascent() + letters.descent()) / 2
             letters.textAlign = Paint.Align.LEFT
             canvas.drawText(name, 0f, line, letters)
             letters.textAlign = Paint.Align.RIGHT
             canvas.drawText(db(level), w, line, letters)
-            val (left, room) = label to (w - label - value).coerceAtLeast(1f)
+            val left = label
+            val room = (w - label - value).coerceAtLeast(1f)
             paint.color = track
             canvas.drawRect(left, top, left + room, bottom, paint)
             val end = left + room * strength(level)
@@ -230,7 +244,8 @@ class SpectrumPainter(private val context: Context, private val style: SpectrumS
 
     private fun needle(canvas: Canvas, w: Float, h: Float, peak: Float, average: Float) {
         val r = minOf(h * 0.95f, w * 0.6f)
-        val (x, y) = w / 2 to h * 1.02f
+        val x = w / 2
+        val y = h * 1.02f
         fun angle(db: Float) = 270 - SPREAD + 2 * SPREAD * strength(db)
         box.set(x - r * 0.8f, y - r * 0.8f, x + r * 0.8f, y + r * 0.8f)
         paint.style = Paint.Style.STROKE
@@ -248,18 +263,20 @@ class SpectrumPainter(private val context: Context, private val style: SpectrumS
         }
         fun hand(db: Float, width: Float, color: Int, from: Float) {
             val turned = Math.toRadians(angle(db).toDouble())
-            val (dx, dy) = cos(turned).toFloat() to sin(turned).toFloat()
+            val dx = cos(turned).toFloat()
+            val dy = sin(turned).toFloat()
             paint.strokeWidth = width * density
             paint.color = color
             canvas.drawLine(x + dx * r * from, y + dy * r * from, x + dx * r * 0.78f, y + dy * r * 0.78f, paint)
         }
         hand(peak, 2f, dim, 0.62f) // Short: the loudest moments. Long: the average.
         hand(average, 3f, letters.color, 0.12f)
-        canvas.drawText(context.say(R.string.level_average) + " " + db(average), x, y - r * 0.3f, letters)
+        canvas.drawText(averageName + " " + db(average), x, y - r * 0.3f, letters)
     }
 
     private fun volcano(canvas: Canvas, w: Float, h: Float, level: Float, seconds: Float) {
-        val (x, top) = w / 2 to h * 0.55f
+        val x = w / 2
+        val top = h * 0.55f
         // Stones fly in curves of their own, further when it is louder.
         if (level > 0) for (i in 0 until STONES) {
             val flight = if (calm) (i + 0.5f) / STONES else (seconds * 0.8f + i * 0.37f) % 1f

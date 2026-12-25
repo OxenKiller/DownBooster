@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: AGPL-3.0-or-later -->
+<!-- For themed icons, which have one color only: the eye is a hole. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <group android:translateX="24" android:translateY="38" android:scaleX="0.45" android:scaleY="0.45">
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="5" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M48,43l4,7l-2,6M56,43l4,7l-2,6M76,43l4,7l-2,6M84,43l4,7l-2,6" />
+    <path android:fillColor="#FFFFFF" android:pathData="M44,37C30,42 22,52 4,46C20,60 32,52 46,47z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M46,35l4,-8l3,7zM52,34.2l4,-7.7l3,6.7zM58,33.4l4,-7.4l3,6.4zM64,32.6l4,-7.1l3,6.1zM70,31.8l4,-6.8l3,5.8zM76,31l4,-6.5l3,5.5z" />
+    <path android:fillColor="#FFFFFF" android:fillType="evenOdd" android:pathData="M40,38C52,28 72,28 84,30C90,19 108,19 114,27C119,32 117,38 108,39C98,43 92,42 86,44C72,50 52,50 40,46zM101.5,27a3,3 0,1 0,6 0a3,3 0,1 0,-6 0z" />
+    </group>
+</vector>

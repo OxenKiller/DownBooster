@@ -42,13 +42,17 @@ class FloatingButton(private val base: Context) {
     private var look = emptyList<Any>()
     private var view: TextView? = null
     private var guide: LevelBar? = null
-    private val fade = Runnable { view?.animate()?.alpha(Controls.floatIdle / 100f)?.setDuration(120)?.start() }
+    private val fade = Runnable {
+        val alpha = Controls.floatIdle / 100f
+        if (Stillness.wanted()) view?.alpha = alpha else view?.animate()?.alpha(alpha)?.setDuration(120)?.start()
+    }
 
     private val places = FloatPlaces(base, prefs, handler) { goHome() }
 
     /** Glides the button to the side of the screen. */
     private var glide: ValueAnimator? = null
 
+    @SuppressLint("RtlHardcoded") // Places are counted from the left, whatever the language.
     private val place = params(WindowManager.LayoutParams.FLAG_NOT_FOCUSABLE).apply {
         gravity = Gravity.TOP or Gravity.LEFT
         x = places.x
@@ -58,7 +62,7 @@ class FloatingButton(private val base: Context) {
     private fun params(flags: Int) = WindowManager.LayoutParams(
         WindowManager.LayoutParams.WRAP_CONTENT, WindowManager.LayoutParams.WRAP_CONTENT,
         WindowManager.LayoutParams.TYPE_APPLICATION_OVERLAY, flags, PixelFormat.TRANSLUCENT,
-    ).apply { windowAnimations = R.style.PopMotion }
+    ).apply { windowAnimations = if (Stillness.wanted()) 0 else R.style.PopMotion }
 
     /** Shows, updates or removes the button to match the current state. */
     fun refresh() {
@@ -133,6 +137,7 @@ class FloatingButton(private val base: Context) {
             // Otherwise a drag from the edge of the screen can turn into Android's back gesture.
             if (Build.VERSION.SDK_INT >= 29) systemGestureExclusionRects = listOf(Rect(0, 0, size, size))
         }
+        place.windowAnimations = if (Stillness.wanted()) 0 else R.style.PopMotion // It may have changed since the last time.
         return try {
             windows.addView(new, place)
             view = new
@@ -223,6 +228,7 @@ class FloatingButton(private val base: Context) {
     private var over: DropTarget? = null
 
     /** The circles to drop the button on: one hides it for now, one turns it off. They never take touches. */
+    @SuppressLint("RtlHardcoded")
     private fun showTargets(show: Boolean) {
         over = null
         if (!show) {
@@ -334,6 +340,8 @@ class FloatingButton(private val base: Context) {
         private var downAt = 0L
         /** Waits to see whether a second tap follows. */
         private var waiting: Runnable? = null
+        /** This touch came soon enough after a tap to be the second one. */
+        private var second = false
         private val hold = Runnable {
             sliding = true
             fromBoost = Booster.sound.boost
@@ -344,11 +352,15 @@ class FloatingButton(private val base: Context) {
             showTargets(true)
         }
 
+        @SuppressLint("ClickableViewAccessibility") // Taps go through performClick().
         override fun onTouch(v: View, event: MotionEvent): Boolean {
             val dx = event.rawX - startX
             val dy = event.rawY - startY
             when (event.actionMasked) {
                 MotionEvent.ACTION_DOWN -> {
+                    second = waiting != null
+                    waiting?.let(handler::removeCallbacks) // Decided by when the finger comes, not by when it goes.
+                    waiting = null
                     glide?.cancel() // Caught on its way.
                     touched = true
                     downAt = event.eventTime
@@ -387,7 +399,7 @@ class FloatingButton(private val base: Context) {
                         QuickPresets.step(base, flick)
                     } else if (dragging) {
                         if (drop != null) moveTo(fromX, fromY) // Where it comes back.
-                        settle(glides = drop == null && !Options.calm)
+                        settle(glides = drop == null && !Stillness.wanted())
                     }
                     sliding = false
                     dragging = false
@@ -401,12 +413,9 @@ class FloatingButton(private val base: Context) {
         /** With something to do on a double tap, a single one has to wait for it. */
         private fun tapped(v: View) {
             val action = Controls.floatDouble
-            val first = waiting
-            waiting = null
-            if (first != null) handler.removeCallbacks(first)
             when {
                 action == QuickAction.NONE -> v.performClick()
-                first != null -> action.run(base)
+                second -> action.run(base)
                 else -> waiting = Runnable {
                     waiting = null
                     v.performClick()

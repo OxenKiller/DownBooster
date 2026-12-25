@@ -12,6 +12,7 @@ import android.graphics.Paint
 import android.graphics.Path
 import android.graphics.PixelFormat
 import android.graphics.drawable.Drawable
+import android.view.View
 import android.view.animation.LinearInterpolator
 import java.time.LocalDate
 import java.time.MonthDay
@@ -60,6 +61,7 @@ object Overlay {
                 addUpdateListener {
                     time = it.animatedValue as Float
                     picture.invalidateSelf()
+                    if (window.windowVisibility != View.VISIBLE) it.cancel() // Nobody would see the rest.
                 }
                 addListener(object : AnimatorListenerAdapter() {
                     override fun onAnimationEnd(animation: Animator) = window.overlay.remove(picture)

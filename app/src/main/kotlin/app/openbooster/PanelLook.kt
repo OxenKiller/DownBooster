@@ -21,7 +21,10 @@ class PanelLook(private val c: Context) : Drawable() {
 
     override fun draw(canvas: Canvas) {
         val edge = GLOW * density
-        val (l, t, r, b) = listOf(bounds.left + edge, bounds.top + edge, bounds.right - edge, bounds.bottom - edge)
+        val l = bounds.left + edge
+        val t = bounds.top + edge
+        val r = bounds.right - edge
+        val b = bounds.bottom - edge
         val round = 24 * density
         paint.style = Paint.Style.FILL
         paint.color = c.themeColor(R.attr.obBackground)
@@ -61,7 +64,7 @@ class PanelLook(private val c: Context) : Drawable() {
 
         paint.style = Paint.Style.STROKE
         paint.color = accent(c)
-        val light = Options.panelLight.let { if (it == BREATHE && Options.calm) GLOWING else it }
+        val light = Options.panelLight.let { if (it == BREATHE && Stillness.wanted()) GLOWING else it }
         if (light != NO_LIGHT) {
             val strength = if (light == BREATHE) 0.65f + 0.35f * sin(SystemClock.uptimeMillis() % 3000 / 3000f * 2 * PI).toFloat() else 1f
             for (i in 1..RINGS) {

@@ -17,8 +17,8 @@ import kotlin.math.sin
 class Lizard(context: Context) {
     /** [step] moves the legs and the tail, [tongue] goes from 0 to 1. */
     class Mood(
-        val asleep: Boolean = false, val muffs: Boolean = false, val headphones: Boolean = false, val hat: Boolean = false,
-        val step: Float = 0f, val tongue: Float = 0f,
+        var asleep: Boolean = false, var muffs: Boolean = false, val headphones: Boolean = false, val hat: Boolean = false,
+        var step: Float = 0f, var tongue: Float = 0f,
     )
 
     private val accent = context.themeColor(R.attr.obAccent)
@@ -137,37 +137,36 @@ class Lizard(context: Context) {
 @SuppressLint("ViewConstructor") // Made in code only.
 class LizardView(context: Context) : View(context) {
     private val lizard = Lizard(context)
-    private val still = Stillness.wanted()
-    private val hat = Looks.seasons && Season.now() == Season.WINTER
+    private val mood = Lizard.Mood(asleep = true, hat = Looks.seasons && Season.now() == Season.WINTER)
     private val density = resources.displayMetrics.density
     private var place = 0f
-    private var tongue = 0f
+    private var lick: ValueAnimator? = null
     private var walk: ValueAnimator? = null
     private var goal = 0f
-    private var asleep = true
-    private var muffs = false
 
     init {
         contentDescription = context.say(R.string.lizard)
         isFocusable = true
         setOnClickListener {
             Stats.add(Stats.Count.PATS)
-            if (still) return@setOnClickListener
-            ValueAnimator.ofFloat(0f, 1f, 0f, 1f, 0f).setDuration(500).apply {
-                addUpdateListener { tongue = it.animatedValue as Float; invalidate() }
-            }.start()
+            if (Stillness.wanted()) return@setOnClickListener
+            lick?.cancel()
+            lick = ValueAnimator.ofFloat(0f, 1f, 0f, 1f, 0f).setDuration(500).apply {
+                addUpdateListener { mood.tongue = it.animatedValue as Float; invalidate() }
+                start()
+            }
         }
     }
 
     fun show(on: Boolean, part: Float, loud: Boolean) {
         val target = if (on) part.coerceIn(0f, 1f) else goal
-        if (target == goal && asleep == !on && muffs == loud) return
-        asleep = !on
-        muffs = loud
+        if (target == goal && mood.asleep == !on && mood.muffs == loud) return
+        mood.asleep = !on
+        mood.muffs = loud
         goal = target
         if (Build.VERSION.SDK_INT >= 30) stateDescription = context.say(if (!on) R.string.lizard_asleep else if (loud) R.string.lizard_muffs else R.string.lizard_awake)
         walk?.cancel()
-        if (still || !isLaidOut) place = goal
+        if (Stillness.wanted() || !isLaidOut) place = goal
         else walk = ValueAnimator.ofFloat(place, goal).setDuration((200 + 900 * abs(goal - place)).toLong()).apply {
             addUpdateListener { place = it.animatedValue as Float; invalidate() }
             start()
@@ -177,6 +176,7 @@ class LizardView(context: Context) : View(context) {
 
     override fun onDetachedFromWindow() {
         walk?.cancel()
+        lick?.end()
         super.onDetachedFromWindow()
     }
 
@@ -185,7 +185,8 @@ class LizardView(context: Context) : View(context) {
     override fun onDraw(canvas: Canvas) {
         val size = height * 0.9f / Lizard.HIGH * Lizard.WIDE
         val left = (width - size).coerceAtLeast(0f) * place
-        lizard.draw(canvas, left, height - density, size, Lizard.Mood(asleep, muffs, false, hat, place * 12, tongue))
+        mood.step = place * 12
+        lizard.draw(canvas, left, height - density, size, mood)
         if (isFocused && !isInTouchMode) drawFocus(canvas)
     }
 
