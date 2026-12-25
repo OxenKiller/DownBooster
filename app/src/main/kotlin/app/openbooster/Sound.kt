@@ -55,7 +55,8 @@ data class Sound(
 
         /** A device that was never used before starts with what its [output] had. */
         fun load(prefs: SharedPreferences, place: String, output: Output): Sound {
-            val text = prefs.getString("sound.$place", null) ?: prefs.getString("sound.$output", null) ?: return Sound()
+            val text = prefs.getString("sound.$place", null)
+                ?: (if (':' in place) prefs.getString("sound.${RuleDevices.NEW}", null) else null) ?: prefs.getString("sound.$output", null) ?: return Sound()
             return try {
                 val j = JSONObject(text)
                 Sound(eq = Eq.fromJson(j.getJSONArray("eq")), bass = j.getInt("bass"), surround = j.getInt("surround"),
