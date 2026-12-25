@@ -215,16 +215,18 @@ abstract class BoostPage : PageActivity() {
         knob.onSlide = {
             set(with(it * 5))
         }
-        view.findViewById<Button>(R.id.help).apply {
-            contentDescription = say(R.string.help_for, say(label))
-            setOnClickListener { message(label, say(help)) }
-        }
+        explain(view, label, help)
         follow(knob, missing) {
             knob.lit = get() > 0
             knob.value = get() / 5
             knob.text = say(R.string.percent, get())
         }
         return missing
+    }
+
+    private fun explain(view: View, label: Int, help: Int) = view.findViewById<Button>(R.id.help).apply {
+        contentDescription = say(R.string.help_for, say(label))
+        setOnClickListener { message(label, say(help)) }
     }
 
     private fun follow(knob: View, missing: () -> Int?, show: () -> Unit) {
@@ -246,11 +248,7 @@ abstract class BoostPage : PageActivity() {
         knob.onTurn = {
             set(with(it * 5))
         }
-        view.findViewById<Button>(R.id.help).apply {
-            text = say(label)
-            contentDescription = say(R.string.help_for, say(label))
-            setOnClickListener { message(label, say(help)) }
-        }
+        explain(view, label, help).text = say(label)
         follow(knob, missing) {
             knob.lit = get() > 0
             knob.value = get() / 5

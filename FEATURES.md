@@ -41,7 +41,7 @@ Status: **DONE** works, with a test or real-phone check as proof. **PARTLY** som
 
 | ID | Feature | Status | Proof |
 |---|---|---|---|
-| P1 | 25 built-in presets with original curves | DONE | Emulator, measured at ten frequencies: the first 24 within 0.5 dB of their curves; Deep, Treble and Vocals also on the phone |
+| P1 | 54 built-in presets with original curves | DONE | Emulator, measured at ten frequencies: the first 24 within 0.5 dB of their curves; Deep, Treble and Vocals also on the phone. The 29 added in 4.7 are starting points that nobody has judged by ear |
 | P2 | Save, rename, edit, delete | DONE | Phone: save, rename, delete; emulator: Replace |
 | P3 | Import and export as a local file | DONE | Emulator |
 
@@ -64,7 +64,7 @@ Status: **DONE** works, with a test or real-phone check as proof. **PARTLY** som
 |---|---|---|---|
 | S1 | Vibration strength, off to strong | PARTLY | Emulator: off sends nothing; light, medium and strong send three different vibrations. How they feel was not compared on phone |
 | S2 | Booster memory, off by default | DONE | Phone: off starts at 0 dB, on starts at the last boost |
-| S3 | Themes: light, dark, system, black with red | DONE | Emulator 9 and 17: 11 ready-made themes in a drop-down, and any hex color for each part; colors that would hide something are refused |
+| S3 | Themes: light, dark, system, black with red | DONE | Emulator 9 and 17: 16 ready-made themes in a drop-down, and any hex color for each part; colors that would hide something are refused |
 | S4 | 38 languages, and a button back to the phone's language | DONE | Emulator, Android 9 and 17: main pages opened in every language, right to left included; button tested both ways. Wording not checked by native speakers |
 | S4b | Warning when another equalizer changes the same sound | DONE | Emulator, Android 9 and 17: shown for Android's own equalizer, can be kept, gone when it is switched off |
 | S5 | Spectrum bars, off by default, explained first | DONE | Emulator 9 and 17: switched on, removed and moved in Customize this page; smooth at the full frame rate |
@@ -122,3 +122,24 @@ No feature may depend on Shizuku alone: each needs another way to work, and the 
 |---|---|---|---|
 | N11 | Voice changer for recordings made in the app | DONE | Every effect measured; recording, play, save, share and delete on emulator |
 | N12 | Live voice change in other apps | BLOCKED | Android gives a normal app no way to replace another app's microphone sound; needs root or system access |
+
+## 11. New in 4.7
+
+All of these are new. "Emulator" is Android 17 and 9 where both are named; nothing here was tried on a real phone yet.
+[docs/IDEAS.md](docs/IDEAS.md) has the full list of ideas and what became of them.
+
+| ID | Feature | Status | Proof |
+|---|---|---|---|
+| X1 | Scenes, by button, tile, command or rule | DONE | Emulator 17 and 9: boost and curve arrive, the tile shows the name and updates while visible |
+| X2 | Rules by app, device, time and kind of sound | DONE | Emulator 17: time over midnight, app in front, and music, film and speech told apart. Rules by Bluetooth device were not tried with a real one |
+| X3 | Child lock with a PIN, limits for devices, guest mode | DONE | Emulator 17: nine ways to get louder tried, none got past |
+| X4 | Commands for other apps, off by default | DONE | Emulator 17: wrong key refused, never above +12 dB |
+| X5 | Sleep timer lets the song finish | DONE | Emulator 17: off 0.2 s after the end of the song |
+| X6 | Boost fades in when music resumes | DONE | Emulator 17, measured: 2 dB per second up to the chosen boost |
+| X7 | Backup with a password, or as a QR code | DONE | Emulator 17 and 9: wrong password refused, file unreadable without it, code read by a scanner and pasted on the other phone |
+| X8 | Dial and vibration follow the beat | DONE | Emulator 17: filmed with two beats a second. How the vibration feels was not tried |
+| X9 | Offer to save a curve made three times | DONE | Emulator 9 |
+| X10 | Widgets with buttons and presets | DONE | Emulator 17 |
+| X11 | Speaker tuning, rattle finder, Bluetooth delay, before and after | PARTLY | Open and run on an emulator, which has no real speaker or microphone. The results were not checked on a phone |
+| X12 | Hearing comparison and hearing aid scene | PARTLY | Work on an emulator; not tried by people with hearing loss. Not medical |
+| X13 | Update from 4.6.1 keeps the settings | DONE | Emulator 9, with the release build |

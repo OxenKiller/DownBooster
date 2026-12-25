@@ -87,9 +87,11 @@ class Phone:
             text = self.shell("uiautomator dump /sdcard/window.xml >/dev/null 2>&1; cat /sdcard/window.xml 2>/dev/null || true")
             if "<?xml" in text:
                 for node in ET.fromstring(text[text.index("<?xml"):]).iter("node"):
+                    left, top, right, bottom = map(int, re.findall(r"\d+", node.get("bounds")))
                     if node.get("resource-id") == f"{APP}:id/power":
-                        left, top, right, bottom = map(int, re.findall(r"\d+", node.get("bounds")))
                         return node.get("checked") == "true", (left + right) // 2, (top + bottom) // 2
+                    if node.get("resource-id") == "android:id/button1":  # What's new, or a tip.
+                        self.shell(f"input tap {(left + right) // 2} {(top + bottom) // 2}")
             time.sleep(1)
         stop("the booster's switch is not on the screen")
 
