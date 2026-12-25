@@ -2,42 +2,24 @@
 package app.openbooster
 
 import android.app.ActivityManager
-import android.app.Application
 import android.app.ApplicationExitInfo
 import android.content.Context
+import android.content.res.Configuration
+import android.media.AudioManager
+import android.media.audiofx.AudioEffect
 import android.net.Uri
 import android.os.Build
-import java.io.File
-import java.io.IOException
 import java.util.Date
-
-/** Remembers the last crash on this phone, so the user can choose to report it. */
-class App : Application() {
-    override fun onCreate() {
-        super.onCreate()
-        val system = Thread.getDefaultUncaughtExceptionHandler()
-        Thread.setDefaultUncaughtExceptionHandler { thread, error ->
-            try {
-                Report.crashFile(this).writeText("${Date()}\n${error.stackTraceToString()}")
-            } catch (e: IOException) {
-                // Nothing more can be done while crashing.
-            }
-            system?.uncaughtException(thread, error)
-        }
-    }
-}
+import java.util.Locale
 
 /** A problem report. The app never sends it: the user reads it, then submits it on GitHub. */
 object Report {
-    private const val MAX_CRASH = 2500
-
-    fun crashFile(c: Context) = File(c.filesDir, "last-crash.txt")
-
     fun text(c: Context, checkResult: String): String {
         val sound = Booster.sound
         val version = c.packageManager.getPackageInfo(c.packageName, 0).versionName
         val problems = Booster.problems.entries.joinToString { "${it.key}: ${it.value}" }.ifEmpty { "none" }
-        return """
+        val audio = c.getSystemService(AudioManager::class.java)
+        val report = """
             |**What went wrong?**
             |(Please describe it here, and which app was playing.)
             |
@@ -54,13 +36,42 @@ object Report {
             |- Shaping: ${sound.shape}, rests after: ${Comfort.restAfter} min, slow rise: ${Comfort.slowRise}, fuller: ${Comfort.fuller}
             |- Reported problems: $problems
             |- Loudness check: ${checkResult.ifEmpty { "not run" }}
+            |- Method that worked before: ${Safety.workedMethod ?: "unknown"}
+            |- Balance: ${sound.balance}, single apps: ${Booster.perApp} (sees all apps: ${AppSessions.seesAll(c)}), another equalizer: ${Booster.otherEqualizer != null}
+            |- Paused: ${Booster.bypassed}, safe start: ${SafeStart.active}, restricted in the background: ${c.getSystemService(ActivityManager::class.java).isBackgroundRestricted}
+            |- Changed settings: ${changed(c)}
+            |
+            |**Sound of the phone**
+            |- Media volume: ${audio.getStreamVolume(AudioManager.STREAM_MUSIC)} of ${audio.getStreamMaxVolume(AudioManager.STREAM_MUSIC)}, playing: ${audio.isMusicActive}, mode: ${audio.mode}
+            |- Sample rate: ${audio.getProperty(AudioManager.PROPERTY_OUTPUT_SAMPLE_RATE)} Hz, buffer: ${audio.getProperty(AudioManager.PROPERTY_OUTPUT_FRAMES_PER_BUFFER)}
+            |- DynamicsProcessing setup: ${Effects.setup ?: "not used yet"}
+            |- Effects:
+            |${effects()}
             |
             |**Last crash**
             |```
-            |${lastCrash(c)}
+            |${Crashes.all(c).firstOrNull() ?: systemRecord(c) ?: "none"}
             |```
         """.trimMargin()
+        return withoutNames(report)
     }
+
+    /** In English, whatever the language of the app is. */
+    private fun changed(c: Context): String {
+        val words = c.createConfigurationContext(Configuration().apply { setLocale(Locale.ENGLISH) })
+        return Catalog.ALL.filter { it.changed(c) }.joinToString { "${words.say(it.title)}: ${it.value(words)}" }.ifEmpty { "none" }
+    }
+
+    /** Every effect that the phone offers. Its makers name them, so nothing here is about the user. */
+    private fun effects() = try {
+        AudioEffect.queryEffects().sortedBy { it.name }.joinToString("\n") { "  - ${it.name} (${it.implementor}, ${it.connectMode})" }
+    } catch (e: RuntimeException) {
+        "  - can't be listed: $e"
+    }
+
+    /** People name headphones after themselves, and such a name could be part of the text of an error. */
+    fun withoutNames(text: String) = (Booster.savedDevices.map { it.substringAfter(':') } + listOfNotNull(Booster.device))
+        .filter { it.length > 2 }.sortedByDescending { it.length }.fold(text) { all, name -> all.replace(name, "(device)") }
 
     /**
      * An empty new issue, or null while the project has no GitHub page. The report is not part of the
@@ -69,15 +80,6 @@ object Report {
     fun issue(c: Context): Uri? {
         val project = c.say(R.string.github_project).ifEmpty { return null }
         return Uri.parse("https://github.com/$project/issues/new")
-    }
-
-    private fun lastCrash(c: Context): String {
-        val saved = try {
-            crashFile(c).readText().take(MAX_CRASH)
-        } catch (e: IOException) {
-            null
-        }
-        return saved ?: systemRecord(c) ?: "none"
     }
 
     /** Freezes and native crashes, which the app can't record itself. */

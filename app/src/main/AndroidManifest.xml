@@ -91,6 +91,8 @@
         <activity android:name=".AppsActivity" android:exported="false" android:label="@string/apps_title" />
         <activity android:name=".VibrationActivity" android:exported="false" android:label="@string/vibe_title" />
         <activity android:name=".ShapeActivity" android:exported="false" android:label="@string/shape_title" />
+        <activity android:name=".NoSoundActivity" android:exported="false" android:label="@string/no_sound" />
+        <activity android:name=".ChangedActivity" android:exported="false" android:label="@string/changed_title" />
         <activity android:name=".VoiceActivity" android:exported="false" android:label="@string/voice_title" />
 
         <!-- Hands a recording to the app the user shares it with, and nothing else. -->

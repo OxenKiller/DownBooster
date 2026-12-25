@@ -34,7 +34,7 @@ object Booster {
     private const val FADE_STEP_MS = 1000L
     private const val APP_EFFECTS = "appEffectsSinceBoot"
     /** Not "methodConfirmed": that was about the other method, which automatic mode used until 4.4.3. */
-    private const val CONFIRMED = "dynamicsConfirmed"
+    const val CONFIRMED = "dynamicsConfirmed"
     const val BLOCKED = "blockedSinceBoot"
 
     var on = false
@@ -146,6 +146,7 @@ object Booster {
     fun init(c: Context) {
         if (::context.isInitialized) return
         context = c.applicationContext
+        Safety.start(context) // Before anything is read or changed.
         prefs = context.getSharedPreferences("booster", Context.MODE_PRIVATE)
         Options.init(context)
         Comfort.init(context)
@@ -171,6 +172,7 @@ object Booster {
             rawDevice = name
         }
         loadSound()
+        unplug.listen(context)
         audio.registerAudioDeviceCallback(deviceCallback, handler)
         audio.registerAudioPlaybackCallback(playbackCallback, handler)
     }
@@ -439,7 +441,7 @@ object Booster {
 
     private fun loadCurves(): Map<String, List<Float>> = try {
         val json = JSONObject(prefs.getString("curves", null) ?: "{}")
-        json.keys().asSequence().sorted().associateWith { Eq.fromJson(json[it] as JSONArray) }
+        json.keys().asSequence().sorted().associateWith { Eq.fromJson(json.getJSONArray(it)) }
     } catch (e: JSONException) {
         emptyMap()
     }
@@ -455,7 +457,7 @@ object Booster {
             val now = Comfort.adjust(blended)
             val left = if (timerEnd == 0L) 1f else (timerEnd - SystemClock.elapsedRealtime()).toFloat() / FADE_MS
             val faded = now.copy(boost = now.boost * left.coerceIn(0f, 1f))
-            return if (matched) Matched.original(faded) else faded
+            return unplug.soften(if (matched) Matched.original(faded) else faded)
         }
 
     /** Whole minutes until the booster turns itself off, or 0 without a timer. */
@@ -496,7 +498,23 @@ object Booster {
         override fun onAudioDevicesAdded(added: Array<out AudioDeviceInfo>) {
             if (initial) initial = false else devicesChanged()
         }
-        override fun onAudioDevicesRemoved(removed: Array<out AudioDeviceInfo>) = devicesChanged()
+        override fun onAudioDevicesRemoved(removed: Array<out AudioDeviceInfo>) {
+            if (output != Output.SPEAKER && removed.any { it.isSink && outputOf(it.type) == output }) unplug.quiet()
+            devicesChanged()
+        }
+    }
+
+    private val unplug = Unplug(handler) { if (on) apply(stayPaused = true) }
+
+    /** Makes every effect anew, trying again what the phone refused before. The sound comes back slowly, as it may have been silent. */
+    fun repair() {
+        if (!on) return
+        unplug.quiet()
+        releaseAll()
+        effects.forget()
+        apply()
+        unplug.settled()
+        changed()
     }
 
     private val wakeEffects = Runnable { (appEffects.values + effects).forEach { it.wake() } }
@@ -529,6 +547,7 @@ object Booster {
             releaseAll()
             apply(stayPaused = true)
         }
+        unplug.settled()
         changed()
     }
 

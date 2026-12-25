@@ -22,6 +22,8 @@ object KeptAlive {
     private const val CLOSED = "closedByPhone"
     private const val PENDING = "yes"
     private const val TOLD = "told"
+    /** Says nothing about another phone, or about this one later, so it doesn't belong in a backup. */
+    val ABOUT_THIS_PHONE = listOf(RUNNING, CLOSED)
 
     /** A restart of the phone or an update of the app closes it as well, and is nobody's fault. */
     private fun era(c: Context) =
@@ -51,6 +53,22 @@ object KeptAlive {
         if (Options.text(CLOSED) != PENDING) return false
         Options.setText(CLOSED, TOLD)
         return true
+    }
+
+    /** Whether the maker's pages were looked for since the app started, which is slow. */
+    private var looked = false
+
+    /**
+     * True once while the booster is on, before the phone has closed the app: when the user or the phone has
+     * restricted it, or the maker is known to close apps. Not for Android's usual battery saving, which spares it.
+     */
+    fun shouldWarn(c: Context): Boolean {
+        if (!Booster.on) return false
+        val first = !looked
+        looked = true
+        val restricted = c.getSystemService(ActivityManager::class.java).isBackgroundRestricted
+        val key = if (restricted) "warnedRestricted" else "warnedMaker"
+        return (restricted || (first && Options.text(CLOSED) == null && makerPage(c) != null)) && Safety.once(key)
     }
 
     /** The maker's own page for apps in the background, or null. */

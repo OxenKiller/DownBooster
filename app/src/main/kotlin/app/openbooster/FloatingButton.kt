@@ -36,7 +36,7 @@ import kotlin.math.roundToInt
 class FloatingButton(private val base: Context) {
     private var context: Context = base
     private val windows = base.getSystemService(WindowManager::class.java)
-    private val prefs = base.getSharedPreferences("floating", Context.MODE_PRIVATE)
+    private val prefs = base.applicationContext.getSharedPreferences("floating", Context.MODE_PRIVATE)
     private val handler = Handler(Looper.getMainLooper())
     private val panel = Panel(base, WindowManager.LayoutParams.TYPE_APPLICATION_OVERLAY) { refresh() }
     private var look = emptyList<Any>()
@@ -387,7 +387,7 @@ class FloatingButton(private val base: Context) {
                         QuickPresets.step(base, flick)
                     } else if (dragging) {
                         if (drop != null) moveTo(fromX, fromY) // Where it comes back.
-                        settle(glides = drop == null)
+                        settle(glides = drop == null && !Options.calm)
                     }
                     sliding = false
                     dragging = false

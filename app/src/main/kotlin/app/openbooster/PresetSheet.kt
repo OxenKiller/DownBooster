@@ -229,6 +229,7 @@ class PresetSheet(
         if (preset.curve.isEmpty()) return dialogs.toast(R.string.wrong_bands)
         Presets.change(preset.id) { it.copy(used = System.currentTimeMillis()) }
         PresetPlayer.use(preset::on, set)
+        if (preset.own) CurveOrigin.warning(screen, preset.name)?.let(dialogs::toast)
         mark()
     }
 

@@ -7,6 +7,12 @@
         <item name="android:activityCloseEnterAnimation">@anim/stay</item>
         <item name="android:activityCloseExitAnimation">@anim/page_out</item>
     </style>
+    <style name="StillMotion">
+        <item name="android:activityOpenEnterAnimation">@anim/still</item>
+        <item name="android:activityOpenExitAnimation">@anim/still</item>
+        <item name="android:activityCloseEnterAnimation">@anim/still</item>
+        <item name="android:activityCloseExitAnimation">@anim/still</item>
+    </style>
     <style name="PopMotion">
         <item name="android:windowEnterAnimation">@anim/pop_in</item>
         <item name="android:windowExitAnimation">@anim/pop_out</item>

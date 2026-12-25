@@ -70,11 +70,14 @@ abstract class BoostPage : PageActivity() {
         return pinPreview(copy, 0.5f, fullWidth = true)
     }
 
+    protected open val wantedSections get() = Options.sections
+    protected open val wantedTabs get() = Options.tabs
+
     private var arranged: List<Section>? = null
 
     /** Puts the parts of the page in the user's order and leaves out the rest. */
     private fun arrange() {
-        val wanted = Options.sections
+        val wanted = wantedSections
         if (wanted == arranged) return
         arranged = wanted
         val page = findViewById<ViewGroup>(R.id.page_boost)
@@ -89,7 +92,7 @@ abstract class BoostPage : PageActivity() {
 
     /** Hidden tabs stay in the row, unseen, so that they can still be found. */
     private fun arrangeTabs() {
-        val wanted = Options.tabs
+        val wanted = wantedTabs
         if (wanted == arrangedTabs) return
         arrangedTabs = wanted
         val tabs = Tab.entries - Tab.SETTINGS

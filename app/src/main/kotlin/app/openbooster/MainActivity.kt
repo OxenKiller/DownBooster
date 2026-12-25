@@ -27,7 +27,7 @@ import android.widget.TextView
 import android.widget.Toast
 import java.io.IOException
 
-class MainActivity : EqPage() {
+class MainActivity : SafetyPage() {
 
     private val spectrum by lazy { findViewById<SpectrumView>(R.id.spectrum) }
     /** Its button's id. */
@@ -59,7 +59,7 @@ class MainActivity : EqPage() {
         }
         Tab.entries.forEach { click(it.button) { openTab(it.button) } }
         addBoost()
-        openTab(savedInstanceState?.getInt("tab") ?: Options.tabs.first().button)
+        openTab(savedInstanceState?.getInt("tab") ?: wantedTabs.first().button)
     }
 
     /** Fill the pages other than the first one. Each waits until it is opened, so that the app starts faster. */
@@ -88,7 +88,8 @@ class MainActivity : EqPage() {
             waitingForOverlay = false
             if (FloatingButton.allowed(this)) Booster.changeSettings(floating = true)
         }
-        if (KeptAlive.shouldTell()) phoneTips(R.string.tip_battery, makerTip(Build.MANUFACTURER, Build.BRAND))
+        if (KeptAlive.shouldTell() || KeptAlive.shouldWarn(this)) phoneTips(R.string.tip_battery, makerTip(Build.MANUFACTURER, Build.BRAND))
+        else tellNews()
     }
 
     override fun onResume() {
@@ -122,10 +123,7 @@ class MainActivity : EqPage() {
     override fun onActivityResult(code: Int, result: Int, data: Intent?) {
         val file = data?.data ?: return
         if (result != RESULT_OK) return
-        when (code) {
-            BACKUP -> return saveBackup(file)
-            RESTORE -> return restoreBackup(file)
-        }
+        if (backupFile(code, file)) return
         val bands = Booster.eqBands ?: return
         when (code) {
             EXPORT -> exportTo(file, bands)
@@ -134,6 +132,8 @@ class MainActivity : EqPage() {
     }
 
     override val playerFits get() = (tab == R.id.tab_boost || tab == R.id.tab_eq) && resources.configuration.screenHeightDp >= 480
+
+    override fun openTest() = openTab(R.id.tab_check)
 
     private fun openTab(id: Int) {
         if (id != R.id.tab_check && meter.running) meter.stop()
@@ -146,7 +146,7 @@ class MainActivity : EqPage() {
             findViewById<View>(it.button).isSelected = open
         }
         showSpectrum()
-        findViewById<View>(R.id.player).visibility = if (Options.playerBar && playerFits) View.VISIBLE else View.GONE
+        findViewById<View>(R.id.player).visibility = if (Options.playerBar && playerFits && !simple) View.VISIBLE else View.GONE
         if (started) show() // What changed while the page was closed.
     }
 
@@ -178,7 +178,7 @@ class MainActivity : EqPage() {
             val full = audio.getStreamMaxVolume(AudioManager.STREAM_MUSIC)
             for (id in QuickButtons.IDS) findViewById<View>(id)?.isSelected = loudnessIs(QuickButtons.percent(id), volume, full)
         }
-        findViewById<View>(R.id.customize).setOnClickListener { openCustomize(Tab.BOOST) }
+        findViewById<View>(R.id.customize).setOnClickListener { if (simple) Options.simple = false else openCustomize(Tab.BOOST) }
     }
 
     /** 0 to 100% is the media volume without boost; 200% is full volume with the highest boost. */
@@ -231,6 +231,7 @@ class MainActivity : EqPage() {
             .setMessage(say(R.string.audible_message))
             .setPositiveButton(R.string.audible_yes) { _, _ ->
                 Booster.confirmMethod()
+                Safety.methodWorks()
                 toast(R.string.thanks)
             }
             .setNegativeButton(R.string.audible_no) { _, _ ->
@@ -396,6 +397,7 @@ class MainActivity : EqPage() {
         if (meter.tooNoisy) return say(R.string.check_noisy)
         val gain = after - before
         val set = Booster.sound.boost
+        if (meter.running && gain >= set / 2) Safety.methodWorks() // Later the method may be another one.
         val result = say(R.string.check_result, say(R.string.db, gain), say(R.string.db, set))
         return result + "\n" + say(
             when {
@@ -410,6 +412,7 @@ class MainActivity : EqPage() {
     private fun addSettings() {
         fun card(key: String, title: Int, icon: Int, about: Int) = group(R.id.page_settings, key, title, icon) { say(about) }
 
+        addSafetyTop(R.id.page_settings)
         val boosting = card("boost", R.string.group_boost, R.drawable.ic_boost, R.string.group_boost_about)
         whenOpen(boosting) {
             choice(boosting, R.string.max_boost, MAX_BOOSTS, { Booster.maxBoost }, { Booster.changeSettings(maxBoost = it) }, format = ::db)
@@ -480,6 +483,7 @@ class MainActivity : EqPage() {
                 Vibes.turned(this, 1f) // To try it.
             }) { strengths[it] }
             button(look, { say(R.string.vibe_title) }) { open(VibrationActivity::class.java) }
+            addSafetyLook(look)
         }
 
         val tools = card("tools", R.string.group_tools, R.drawable.ic_apps, R.string.group_tools_about)
@@ -488,12 +492,13 @@ class MainActivity : EqPage() {
             button(tools, { say(R.string.together_title) }) { open(TogetherActivity::class.java) }
             button(tools, { say(R.string.apps_title) }) { open(AppsActivity::class.java) }
             button(tools, { say(R.string.voice_title) }) { open(VoiceActivity::class.java) }
-            button(tools, { say(R.string.backup_save) }) { pickFile(Intent.ACTION_CREATE_DOCUMENT, "application/json", BACKUP) }
-            button(tools, { say(R.string.backup_restore) }) { RuleGuard.ask(this) { pickFile(Intent.ACTION_OPEN_DOCUMENT, "*/*", RESTORE) } }
         }
+
+        addSafetyCards(R.id.page_settings)
 
         val help = card("help", R.string.group_help, R.drawable.ic_help, R.string.group_help_about)
         whenOpen(help) {
+            addSafetyHelp(help)
             button(help, { say(R.string.report) }) { report() }
             button(help, { say(R.string.tips) }) { phoneTips() }
             button(help, { say(R.string.faq) }) { message(R.string.faq, pairs(questions())) }
@@ -570,7 +575,7 @@ class MainActivity : EqPage() {
     // Spectrum
 
     private fun showSpectrum() {
-        val on = Booster.spectrum && canListen()
+        val on = Booster.spectrum && canListen() && !Options.calm
         spectrum.visibility = if (on) View.VISIBLE else View.GONE
         if (!on || !started || tab != R.id.tab_boost) return spectrum.stop()
         if (!spectrum.start()) {
@@ -619,10 +624,10 @@ class MainActivity : EqPage() {
 
     // Preset files
 
-    private fun pickFile(action: String, type: String, code: Int) {
+    override fun pickFile(action: String, type: String, code: Int) {
         val intent = Intent(action).addCategory(Intent.CATEGORY_OPENABLE).setType(type)
         if (code == EXPORT) intent.putExtra(Intent.EXTRA_TITLE, "downbooster-presets.json")
-        if (code == BACKUP) intent.putExtra(Intent.EXTRA_TITLE, "downbooster-settings.json")
+        if (code == SAVE || code == SAVE_LOCKED) intent.putExtra(Intent.EXTRA_TITLE, "downbooster-settings.json")
         try {
             startActivityForResult(intent, code)
         } catch (e: ActivityNotFoundException) {
@@ -635,10 +640,10 @@ class MainActivity : EqPage() {
         withFile({ write(file, text) }) { toast(R.string.exported) }
     }
 
-    private fun write(file: Uri, text: String) =
+    override fun write(file: Uri, text: String) =
         (contentResolver.openOutputStream(file, "wt") ?: throw IOException("No stream")).use { it.write(text.toByteArray()) }
 
-    private fun read(file: Uri): String {
+    override fun read(file: Uri): String {
         val bytes = (contentResolver.openInputStream(file) ?: throw IOException("No stream")).use { input ->
             val buffer = ByteArray(MAX_FILE + 1)
             var size = 0
@@ -653,18 +658,6 @@ class MainActivity : EqPage() {
         return bytes.decodeToString()
     }
 
-    private fun saveBackup(file: Uri) = withFile({ write(file, Backup.make(applicationContext)) }) { toast(R.string.backup_saved) }
-
-    private fun restoreBackup(file: Uri) = withFile({ Backup.read(read(file)) }) { files ->
-        if (isFinishing || isDestroyed) return@withFile
-        AlertDialog.Builder(this)
-            .setTitle(R.string.backup_restore)
-            .setMessage(say(R.string.backup_warning))
-            .setPositiveButton(R.string.backup_replace) { _, _ -> Backup.restore(this, files) }
-            .setNegativeButton(android.R.string.cancel, null)
-            .show()
-    }
-
     private fun importFrom(file: Uri, bands: EqBands) =
         withFile({ PresetText.read(read(file), PresetDialogs.fileName(applicationContext, file), bands) }) { found ->
             Toast.makeText(this, say(R.string.imported, Presets.add(found).size), Toast.LENGTH_LONG).show()
@@ -673,7 +666,7 @@ class MainActivity : EqPage() {
     // Display
 
     override fun show() {
-        if (Options.tabs.none { it.button == tab }) openTab(Options.tabs.first().button) // Hidden just now.
+        if (wantedTabs.none { it.button == tab }) openTab(wantedTabs.first().button) // Hidden just now.
         findViewById<TextView>(R.id.problems).apply {
             put(BoosterService.problemText(this@MainActivity))
             visibility = if (Booster.problems.isEmpty()) View.GONE else View.VISIBLE
@@ -687,14 +680,13 @@ class MainActivity : EqPage() {
         }
         showSpectrum()
         super.show()
+        showSimple(onBoost = tab == R.id.tab_boost)
     }
 
     companion object {
         private const val ASK_MICROPHONE = 1
         private const val EXPORT = 3
         private const val IMPORT = 4
-        private const val BACKUP = 5
-        private const val RESTORE = 6
         private const val MAX_FILE = 1_000_000
         private val BOOST_STEPS = listOf(5, 10, 20, 30, 50)
         private val VOLUME_STEPS = listOf(1, 2, 3, 5)

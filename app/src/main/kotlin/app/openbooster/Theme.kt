@@ -12,7 +12,7 @@ fun Context.themeColor(attr: Int): Int = theme.obtainStyledAttributes(intArrayOf
     getColor(0, 0).also { recycle() }
 }
 
-fun lookPrefs(c: Context) = c.getSharedPreferences("look", Context.MODE_PRIVATE)
+fun lookPrefs(c: Context) = c.applicationContext.getSharedPreferences("look", Context.MODE_PRIVATE)
 
 /** Something that can have an exact color of its own. The names are saved, so keep them. */
 enum class Part(val label: Int, val place: Place) {

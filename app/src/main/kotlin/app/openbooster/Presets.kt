@@ -204,6 +204,7 @@ object Presets {
     /** Under a name that exists, replaces the curve and keeps the rest. */
     fun put(name: String, curve: List<Float>, extras: Extras?) {
         Booster.savedCurves += name to curve
+        CurveOrigin.saved(name)
         change(OWN + name) { it.copy(extras = extras, archived = false) }
         Booster.refresh()
     }
@@ -215,6 +216,7 @@ object Presets {
         if (new in Booster.savedCurves) return false
         val its = details(OWN + old)
         Booster.savedCurves = Booster.savedCurves - old + (new to curve)
+        CurveOrigin.renamed(old, new)
         change(OWN + new) { its }
         Booster.refresh()
         return true

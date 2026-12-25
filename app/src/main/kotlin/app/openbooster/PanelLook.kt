@@ -61,7 +61,7 @@ class PanelLook(private val c: Context) : Drawable() {
 
         paint.style = Paint.Style.STROKE
         paint.color = accent(c)
-        val light = Options.panelLight
+        val light = Options.panelLight.let { if (it == BREATHE && Options.calm) GLOWING else it }
         if (light != NO_LIGHT) {
             val strength = if (light == BREATHE) 0.65f + 0.35f * sin(SystemClock.uptimeMillis() % 3000 / 3000f * 2 * PI).toFloat() else 1f
             for (i in 1..RINGS) {
@@ -89,6 +89,7 @@ class PanelLook(private val c: Context) : Drawable() {
         const val GLOW = 8
         private const val RINGS = 5
         private const val NO_LIGHT = 0
+        private const val GLOWING = 1
         private const val BREATHE = 2
         private const val LINES = 1
         private const val WEAVE = 2

@@ -143,6 +143,14 @@ class Effects(private val session: Int = 0, private val onProblem: () -> Unit) {
         problems.clear()
     }
 
+    /** Also forgets what the phone refused, so that everything is tried again. */
+    fun forget() {
+        release()
+        toneRefused = false
+        dynamicsRefused = false
+        givenSetups = emptyMap()
+    }
+
     /** Applies one effect, or drops it when it isn't [wanted]. */
     private fun use(kind: Kind, wanted: Boolean, configure: () -> Unit) {
         if (!wanted) {
@@ -498,6 +506,8 @@ class Effects(private val session: Int = 0, private val onProblem: () -> Unit) {
         @Volatile private var givenSetups = emptyMap<Int, Pair<Float, Boolean>>()
         /** The phone boosts, but can't react to the loudness of each range. */
         val refusesRanges get() = givenSetups.values.any { !it.second }
+        /** The same for a report, or null. */
+        val setup get() = givenSetups.entries.joinToString { (count, it) -> "${it.first} ms, $count ranges: ${it.second}" }.ifEmpty { null }
         private const val LEFTOVER_TRIES = 3
         /** Places within a fine band where the curve is read. */
         private const val POINTS = 5
