@@ -166,6 +166,14 @@ object Scenes {
         return worked
     }
 
+    /** The name of the scene that is heard now, or null once anything about it was changed. */
+    fun current(c: Context): String? {
+        init(c)
+        val now = Booster.sound
+        val last = Rules.active?.takeIf { it.act == Act.SCENE }?.let { find(it.scene) } ?: recent.firstOrNull()
+        return last?.takeIf { it.hasSound && it.on(now) == now }?.name(c)
+    }
+
     fun ended() {
         cap = null
     }

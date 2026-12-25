@@ -46,7 +46,7 @@ class VibrationActivity : PageActivity() {
     private fun buttons(group: ViewGroup, vararg actions: Pair<Int, () -> Unit>) {
         val row = LinearLayout(this)
         for ((label, action) in actions) row.addView(Button(this, null, 0, R.style.Quick).apply {
-            setText(label)
+            text = say(label)
             setOnClickListener { action() }
             layoutParams = LinearLayout.LayoutParams(0, (48 * resources.displayMetrics.density).toInt(), 1f).apply { setMargins(6, 0, 6, 0) }
         })

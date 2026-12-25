@@ -408,4 +408,863 @@
     <string name="backup_restore">Restore settings</string>
     <string name="backup_saved">Settings saved</string>
     <string name="backup_replace">Replace and restart</string>
+
+    <string name="shape_circle">Circle</string>
+    <string name="shape_rounded">Rounded square</string>
+    <string name="shape_square">Square</string>
+    <string name="shape_drop">Drop</string>
+    <string name="note_pause">Pause the boost</string>
+    <string name="next_preset">Next preset</string>
+    <string name="too_loud">Too loud</string>
+    <string name="cant_hear">Can\'t hear</string>
+    <string name="note_compact">Small</string>
+    <string name="note_normal">Normal</string>
+    <string name="note_detailed">Detailed</string>
+    <string name="opens_app">Opens the app</string>
+    <string name="opens_panel">Opens the sound panel</string>
+    <string name="quick_none">Nothing</string>
+    <string name="quick_mute">Mute or unmute media</string>
+    <string name="lock_all">Show everything</string>
+    <string name="lock_less">Hide the details</string>
+    <string name="lock_nothing">Don\'t show it</string>
+    <string name="lock_on">DownBooster is on</string>
+    <string name="face_music">Pause the music</string>
+    <string name="cant_hear_missing">This phone can\'t make voices clearer.</string>
+    <string name="voices_on">Clear voices is on</string>
+    <string name="voices_off">Clear voices is off</string>
+    <string name="confirm_off_title">Turn off DownBooster?</string>
+    <string name="confirm_off_message">The boost and the equalizer stop.</string>
+    <string name="preset_cycle">Presets to switch through</string>
+    <string name="preset_tile">Equalizer preset</string>
+    <string name="matched_short">Hold: original</string>
+    <string name="matched_needs">Turn on the boost first.</string>
+    <string name="quick_edit">Change this button</string>
+    <string name="quick_percent">Value from 0 to 200</string>
+    <string name="controls_title">Buttons and gestures</string>
+    <string name="confirm_off">Ask before turning off</string>
+    <string name="controls_floating_about">Shape, taps, swipes, place</string>
+    <string name="float_shape">Shape</string>
+    <string name="float_idle">Visible when not used</string>
+    <string name="float_no_fade">Fully</string>
+    <string name="float_double">Double tap</string>
+    <string name="float_swipe">Swipe for presets</string>
+    <string name="float_per_app">Own place for each app</string>
+    <string name="controls_note">Notification</string>
+    <string name="controls_note_about">Size, buttons, lock screen</string>
+    <string name="note_style">Size</string>
+    <string name="note_tap">A tap on it</string>
+    <string name="note_lock">On the lock screen</string>
+    <string name="timer_start">Off in 30 min</string>
+    <string name="timer_more">+10 min</string>
+    <string name="controls_tiles">Tiles and widgets</string>
+    <string name="controls_tiles_about">Holding a tile, see-through widgets</string>
+    <string name="tile_app">Holding a tile opens the app</string>
+    <string name="controls_gestures">Gestures</string>
+    <string name="controls_gestures_about">Shake, lay face down</string>
+    <string name="shake">Shake to mute</string>
+    <string name="face_down">Lay face down</string>
+    <string name="key_both">Both volume keys</string>
+    <string name="panel_eq">Small equalizer</string>
+    <string name="panel_lock">Lock the layout</string>
+    <string name="panel_time">Stays open</string>
+    <string name="seconds">%1$d s</string>
+    <string name="side_title">Speaker and headphones compared</string>
+    <string name="side_now">in use</string>
+    <string name="side_copy">Copy here</string>
+    <string name="shortcut_toggle">On or off</string>
+    <string name="widget_small">DownBooster, small</string>
+    <string name="widget_small_about">Turns the boost on and off</string>
+    <string name="widget_large">DownBooster, large</string>
+    <string name="widget_large_about">Boost, presets and quick help</string>
+    <!-- Sleep timer -->
+    <string name="timer_song">Sleep timer lets the song finish</string>
+    <string name="song_access">DownBooster: when does the song end?</string>
+    <string name="region_bass">Bass</string>
+    <string name="region_voices">Voices and instruments</string>
+    <string name="region_treble">Treble</string>
+    <string name="band_name">%1$s, %2$s</string>
+    <string name="zone_rumble">Rumble</string>
+    <string name="zone_punch">Punch</string>
+    <string name="zone_body">Body</string>
+    <string name="zone_clarity">Clarity</string>
+    <string name="zone_sparkle">Sparkle</string>
+    <string name="much_more">much more</string>
+    <string name="clearly_more">clearly more</string>
+    <string name="little_more">a little more</string>
+    <string name="much_less">much less</string>
+    <string name="clearly_less">clearly less</string>
+    <string name="little_less">a little less</string>
+    <string name="explain_line">%1$s, %2$s: %3$s</string>
+    <string name="curve_flat">Flat</string>
+    <string name="graph_shows">Equalizer curve: %1$s</string>
+    <string name="undo">Undo</string>
+    <string name="redo">Redo</string>
+    <string name="left_ear">Left ear</string>
+    <string name="right_ear">Right ear</string>
+    <string name="curve_tools">Curve tools</string>
+    <string name="tool_explain">Explain this curve</string>
+    <string name="tool_compare">Compare with another curve</string>
+    <string name="tool_recent">Last 20 curves</string>
+    <string name="tool_change">Change the whole curve</string>
+    <string name="tool_part">Take only one part of another curve</string>
+    <string name="tool_lock">Lock bands</string>
+    <string name="tool_together">Move bands together</string>
+    <string name="tool_ears">Separate curves for left and right</string>
+    <string name="tool_ears_end">One curve for both ears</string>
+    <string name="tool_points">Precise points</string>
+    <string name="tool_view">Display and step size</string>
+    <string name="compared_with">Dashed line: %1$s</string>
+    <string name="compare_title">Compare</string>
+    <string name="compare_swap">Listen to the other curve</string>
+    <string name="compare_stop">Stop comparing</string>
+    <string name="compare_yours">Your curve</string>
+    <string name="change_smooth">Smooth</string>
+    <string name="change_halve">Half as strong</string>
+    <string name="change_invert">Upside down</string>
+    <string name="change_mirror">Swap bass and treble</string>
+    <string name="change_flat">Set all bands to 0</string>
+    <string name="part_from">Take it from</string>
+    <string name="bands_none">None</string>
+    <string name="view_fine">Steps of 0.1 dB</string>
+    <string name="view_colors">Colors for bass, voices and treble</string>
+    <string name="view_played">Line for what the phone really plays</string>
+    <string name="view_music">Show the music in the bars</string>
+    <string name="filters_found">Precise filters found: %1$d</string>
+    <string name="filters_as_correction">Use as headphone correction</string>
+    <string name="filters_as_points">Use as precise points (replaces yours)</string>
+    <string name="filters_as_bands">Fit to my equalizer bands (less exact)</string>
+    <string name="correction">Headphone correction</string>
+    <string name="correction_none">none</string>
+    <string name="correction_off">off</string>
+    <string name="correction_use">Use the correction</string>
+    <string name="correction_none_yet">No correction yet.</string>
+    <string name="correction_paste">Paste a copied correction</string>
+    <string name="correction_file">Choose a file</string>
+    <string name="correction_remove">Remove the correction</string>
+    <string name="correction_unnamed">My headphones</string>
+    <string name="point">Point</string>
+    <string name="point_none">none</string>
+    <string name="point_name">%1$d, at %2$s, %3$s</string>
+    <string name="point_note">%1$s, note %2$s</string>
+    <string name="point_add">Add a point</string>
+    <string name="point_remove">Remove this point</string>
+    <string name="point_shape">Shape</string>
+    <string name="shape_bell">Hill</string>
+    <string name="shape_low">Everything below</string>
+    <string name="shape_high">Everything above</string>
+    <string name="point_hz">Place</string>
+    <string name="point_gain">Strength</string>
+    <string name="point_width">Width</string>
+    <string name="width_narrow">Narrow (Q %1$.1f)</string>
+    <string name="width_medium">Medium (Q %1$.1f)</string>
+    <string name="width_wide">Wide (Q %1$.1f)</string>
+    <string name="points_notes">Keep points on musical notes</string>
+    <string name="points_level">Level of everything</string>
+    <string name="guided_title">Improve the sound step by step</string>
+    <string name="guided_question">What bothers you most?</string>
+    <string name="guided_question_again">Is there anything else?</string>
+    <string name="guided_turn_on">The equalizer is off. Turn it on</string>
+    <string name="guided_changes">This changes:</string>
+    <string name="guided_bass">%1$s: from %2$d%% to %3$d%%</string>
+    <string name="guided_keep">Yes, keep it</string>
+    <string name="guided_more">A bit more</string>
+    <string name="guided_less">That is too much</string>
+    <string name="guided_wrong">No, put it back</string>
+    <string name="guided_kept">Kept</string>
+    <string name="guided_put_back">Put back as before</string>
+    <string name="guided_undo_all">Undo everything I changed here</string>
+    <string name="boomy">Too boomy</string>
+    <string name="muddy">Muddy or unclear</string>
+    <string name="weak_bass">Too little bass</string>
+    <string name="quiet_voices">Voices are too quiet</string>
+    <string name="thin">Too thin</string>
+    <string name="nasal">Like through a telephone</string>
+    <string name="sharp">Too sharp or tiring</string>
+    <string name="hissing">S sounds hiss</string>
+    <string name="dull">Too dull</string>
+    <!-- Easier to see and use -->
+    <string name="easier">Easier to see and use</string>
+    <string name="high_contrast">High contrast</string>
+    <string name="safe_meters">Meters in blue and orange</string>
+    <string name="control_size">Size of controls</string>
+    <string-array name="control_sizes">
+        <item>Normal</item>
+        <item>Large</item>
+        <item>Extra large</item>
+    </string-array>
+    <string name="one_handed">Tabs and switch at the bottom</string>
+    <string name="columns">Two columns on wide screens</string>
+    <string name="swipe_tabs">Swipe between tabs</string>
+    <string name="percent_first">Show the boost in percent first</string>
+    <string name="decimals">Always show decimals of the boost</string>
+    <string name="open_all">Open all cards</string>
+    <string name="close_all">Close all cards</string>
+    <string name="first_tab">Opens first</string>
+    <string name="first_in_row">The first tab</string>
+    <string name="gray">Gray</string>
+    <string-array name="hue_names">
+        <item>Red</item>
+        <item>Orange</item>
+        <item>Yellow</item>
+        <item>Lime</item>
+        <item>Green</item>
+        <item>Sea green</item>
+        <item>Cyan</item>
+        <item>Sky blue</item>
+        <item>Blue</item>
+        <item>Purple</item>
+        <item>Pink</item>
+        <item>Rose</item>
+    </string-array>
+    <string-array name="shade_names">
+        <item>Very light</item>
+        <item>Light</item>
+        <item>Medium</item>
+        <item>Dark</item>
+        <item>Very dark</item>
+    </string-array>
+    <!-- Themes -->
+    <string name="theme_red_lizard">Red Lizard</string>
+    <string name="theme_terminal">Green screen</string>
+    <string name="theme_amber">Amber screen</string>
+    <string name="theme_pocket">Pocket game</string>
+    <string name="theme_synth">Neon night</string>
+    <string name="back_lizard">Black with red lines</string>
+    <string name="pair">Day and night</string>
+    <string name="pair_use">Change with the phone</string>
+    <string name="pair_light">In light mode</string>
+    <string name="pair_dark">In dark mode</string>
+    <string name="theme_picture">Take the colors of a picture</string>
+    <string name="theme_save">Save this theme to a file</string>
+    <string name="theme_load">Load a theme from a file</string>
+    <string name="theme_saved">Theme saved.</string>
+    <string name="theme_replace_yes">Replace</string>
+    <!-- Icon and extras -->
+    <string name="touches">Icon and extras</string>
+    <string name="app_icon">App icon</string>
+    <string name="app_icon_refused">Your phone didn\'t allow another icon.</string>
+    <string name="icon_red">Bars on red</string>
+    <string name="icon_light">Bars on white</string>
+    <string name="icon_record">Record</string>
+    <string name="lizard">Lizard</string>
+    <string name="lizard_asleep">Asleep</string>
+    <string name="lizard_awake">Awake</string>
+    <string name="lizard_muffs">Protecting its ears</string>
+    <string name="seasons">Special days</string>
+    <string name="intro">Short start picture</string>
+    <!-- Dials and spectrum -->
+    <string name="knob_style">Style of the dials</string>
+    <string name="knob_plain">Standard</string>
+    <string name="knob_minimal">Thin ring</string>
+    <string name="knob_neon">Neon</string>
+    <string name="knob_record">Record</string>
+    <string name="knob_cheese">Cheese</string>
+    <string name="knob_lizard">Curled lizard</string>
+    <string name="knob_tube">Glowing tube</string>
+    <string name="spectrum_style">Picture of the spectrum</string>
+    <string name="spectrum_bars">Bars</string>
+    <string name="spectrum_wave">Wave</string>
+    <string name="spectrum_dots">Dots</string>
+    <string name="spectrum_lava">Lava lamp</string>
+    <string name="spectrum_skyline">City at night</string>
+    <string name="spectrum_sonar">Sonar</string>
+    <string name="spectrum_levels">Peak and average</string>
+    <string name="spectrum_needle">Needle</string>
+    <string name="spectrum_volcano">Volcano</string>
+    <string name="spectrum_lizard">Dancing lizard</string>
+    <string name="spectrum_orchestra">Lizard orchestra</string>
+    <string name="spectrum_pot">Boiling pot</string>
+    <string name="spectrum_boss">Boss fight</string>
+    <string name="spectrum_weather">Weather</string>
+    <string name="boss_name">SILENCE</string>
+    <string name="level_peak">Peak</string>
+    <string name="level_average">Average</string>
+    <!-- Fun -->
+    <string name="fun_title">Fun</string>
+    <string name="fun_about">Nothing here is needed</string>
+    <string name="eleven">Goes to 11</string>
+    <string name="of_eleven">%1$.1f of 11</string>
+    <string name="knob_sound">Sound of sliders and dials</string>
+    <string name="sound_click">Click</string>
+    <string name="sound_key">Key</string>
+    <string name="sound_soft">Soft</string>
+    <string name="sound_squeak">Needs oil</string>
+    <string name="stats">Statistics and awards</string>
+    <string name="stats_show">Show statistics and awards</string>
+    <string name="stats_time">Booster switched on: %1$d h %2$d min</string>
+    <string name="stats_starts">Times turned on: %1$d</string>
+    <string name="stats_cookies">Fortune cookies: %1$d</string>
+    <string name="stats_pats">Lizard petted: %1$d</string>
+    <string name="stats_forget">Delete all</string>
+    <string name="award_new">New award: %1$s</string>
+    <string name="award_line">★ %1$s: %2$s</string>
+    <string name="award_open_line">☆ %1$s: %2$s</string>
+    <string name="award_first">Hello</string>
+    <string name="award_first_about">turn the booster on</string>
+    <string name="award_regular">Regular guest</string>
+    <string name="award_regular_about">turn it on 50 times</string>
+    <string name="award_hour">One album</string>
+    <string name="award_hour_about">one hour in all</string>
+    <string name="award_day">Day and night</string>
+    <string name="award_day_about">24 hours in all</string>
+    <string name="award_cookie">Sweet tooth</string>
+    <string name="award_cookie_about">open 10 fortune cookies</string>
+    <string name="award_friend">Lizard friend</string>
+    <string name="award_friend_about">pet the lizard 25 times</string>
+    <string name="confetti">Confetti for a new award</string>
+    <string name="surprises">Small surprises</string>
+    <string name="neighbors">The neighbors have been informed.</string>
+    <string name="haiku">Problems as haiku</string>
+    <string-array name="haikus">
+        <item>The effect was called.\nOnly silence made reply.\nTry another way.</item>
+        <item>A song without wings:\nthe phone holds the door tightly\nand will not say why.</item>
+        <item>Bass was meant to bloom.\nAnother app came by first\nand picked the flower.</item>
+        <item>Still water, no wave.\nThe slider moves, the sound rests.\nOne line below: why.</item>
+    </string-array>
+    <string name="cookie">Open a fortune cookie</string>
+    <string name="cookie_title">Your fortune</string>
+    <string-array name="cookies">
+        <item>A song you had forgotten is about to find you.</item>
+        <item>The best volume is the one you stop noticing.</item>
+        <item>Someone near you would like this song too. Ask first.</item>
+        <item>Silence between two songs is also part of the album.</item>
+        <item>Your neighbors think of you. Turn it down a little.</item>
+        <item>Today is a good day to hear an album from start to end.</item>
+        <item>More bass will not solve it. But it may help.</item>
+        <item>You will soon skip a song and regret it.</item>
+        <item>Rest your ears for ten minutes. They have carried you far.</item>
+        <item>A lizard wishes you well.</item>
+        <item>The next song is better than the one before.</item>
+        <item>Great things begin at 0 dB.</item>
+        <item>You will hum the wrong words with great confidence.</item>
+        <item>An old favorite sounds new on other headphones.</item>
+        <item>Whoever boosts everything hears nothing. Leave some quiet.</item>
+        <item>Charge your headphones tonight.</item>
+        <item>Your lucky frequency is 440 Hz.</item>
+        <item>The quiet instrument in the back has been waiting for you.</item>
+        <item>Dance as if the floating button were watching.</item>
+        <item>This cookie contains no calories and no trackers.</item>
+    </string-array>
+    <string name="go_listen">Go listen</string>
+    <string name="listen_open">Open my music</string>
+    <string name="listen_missing">No music app was found.</string>
+    <string name="credits">Credits</string>
+    <string name="preset_shelf_music">Music</string>
+    <string name="preset_shelf_listening">Speech, films and games</string>
+    <string name="preset_shelf_places">Places and situations</string>
+    <string name="preset_shelf_effects">Sound effects</string>
+    <string name="preset_shelf_fun">Just for fun</string>
+    <string name="preset_podcast">Podcast</string>
+    <string name="preset_podcast_about">Clearer speech, less rumble</string>
+    <string name="preset_audiobook">Audiobook</string>
+    <string name="preset_audiobook_about">Soft voice for long listening</string>
+    <string name="preset_movie">Movie</string>
+    <string name="preset_movie_about">Clear dialogue with some depth</string>
+    <string name="preset_tv">TV</string>
+    <string name="preset_game">Game</string>
+    <string name="preset_game_about">Impact and small details</string>
+    <string name="preset_footsteps">Footsteps</string>
+    <string name="preset_rain">Rain</string>
+    <string name="preset_car">Car</string>
+    <string name="preset_car_about">Stands out from the noise of the road</string>
+    <string name="preset_outdoor">Outdoor</string>
+    <string name="preset_outdoor_about">Stands out from wind and traffic</string>
+    <string name="preset_shower">Shower</string>
+    <string name="preset_shower_about">Stands out from the sound of water</string>
+    <string name="preset_quiet_room">Quiet room</string>
+    <string name="preset_cup">Phone in a cup</string>
+    <string name="preset_face_down">Phone face down</string>
+    <string name="preset_thick_case">Thick case</string>
+    <string name="preset_small_speaker">Small Bluetooth speaker</string>
+    <string name="preset_small_speaker_about">Leaves out bass that it can\'t play</string>
+    <string name="preset_old_radio">Old radio</string>
+    <string name="preset_old_radio_about">Only the middle, like an old radio</string>
+    <string name="preset_next_room">Next room</string>
+    <string name="preset_next_room_about">As if the music played behind a wall</string>
+    <string name="preset_underwater">Underwater</string>
+    <string name="preset_underwater_about">As if you were under water</string>
+    <string name="preset_dad">Dad volume</string>
+    <string name="preset_dad_about">\"Turn that down!\"</string>
+    <string name="preset_librarian">Librarian</string>
+    <string name="preset_librarian_about">Shhh.</string>
+    <string name="preset_elevator">Elevator</string>
+    <string name="preset_mercury">Mercury</string>
+    <string name="preset_venus">Venus</string>
+    <string name="preset_earth">Earth</string>
+    <string name="preset_mars">Mars</string>
+    <string name="preset_jupiter">Jupiter</string>
+    <string name="preset_saturn">Saturn</string>
+    <string name="preset_uranus">Uranus</string>
+    <string name="preset_neptune">Neptune</string>
+    <string name="preset_planet_about">Made up. Nobody has heard music there.</string>
+    <string name="preset_icon_none">No icon</string>
+    <string name="preset_icon_headphones">Headphones</string>
+    <string name="preset_icon_speaker">Speaker</string>
+    <string name="preset_icon_music">Music note</string>
+    <string name="preset_icon_film">Film</string>
+    <string name="preset_icon_book">Book</string>
+    <string name="preset_icon_game">Game controller</string>
+    <string name="preset_icon_home">House</string>
+    <string name="preset_icon_moon">Moon</string>
+    <string name="preset_icon_heart">Heart</string>
+    <string name="preset_color_theme">Main color of the app</string>
+    <string name="preset_color_red">Red</string>
+    <string name="preset_color_orange">Orange</string>
+    <string name="preset_color_yellow">Yellow</string>
+    <string name="preset_color_green">Green</string>
+    <string name="preset_color_blue">Blue</string>
+    <string name="preset_color_purple">Purple</string>
+    <string name="preset_color_pink">Pink</string>
+    <string name="preset_for">Best for</string>
+    <string name="preset_for_any">Anything</string>
+    <string name="preset_for_speaker">For speakers</string>
+    <string name="preset_for_headphones">For headphones</string>
+    <string name="preset_sort_mine">My order</string>
+    <string name="preset_sort_used">Last used</string>
+    <string name="preset_favorites">Favorites</string>
+    <string name="preset_daily">Preset of the day</string>
+    <string name="preset_mine">My presets</string>
+    <string name="preset_archive">Archive</string>
+    <string name="preset_search">Search a name or a sound, like warm</string>
+    <string name="preset_more">More</string>
+    <string name="preset_more_for">More for %1$s</string>
+    <string name="preset_favorite">Add to favorites</string>
+    <string name="preset_unfavorite">Remove from favorites</string>
+    <string name="preset_hear">Hear it for 5 seconds</string>
+    <string name="preset_share">Share as text or QR code</string>
+    <string name="preset_archive_it">Move to the archive</string>
+    <string name="preset_unarchive">Take out of the archive</string>
+    <string name="preset_note">Note</string>
+    <string name="preset_note_hint">For example, where you use it</string>
+    <string name="preset_look">Icon and color</string>
+    <string name="preset_folder">Folder</string>
+    <string name="preset_folder_none">No folder</string>
+    <string name="preset_folder_new">New folder</string>
+    <string name="preset_blend">Blend with another preset</string>
+    <string name="preset_blend_with">Blend %1$s with</string>
+    <string name="preset_blend_title">%1$s and %2$s</string>
+    <string name="preset_extras_off">Set only the equalizer curve</string>
+    <string name="preset_has_extras">Also sets bass and voices</string>
+    <string name="preset_idea_two">%1$s and %2$s</string>
+    <string name="preset_up">Move up</string>
+    <string name="preset_down">Move down</string>
+    <string name="preset_surprise">Surprise me</string>
+    <string name="preset_from_text">Add from text</string>
+    <string name="preset_text_copied">Preset copied</string>
+    <string name="preset_add">Add</string>
+    <string name="preset_added">Added: %1$s</string>
+    <string name="preset_imported">Added preset</string>
+    <string name="preset_select">Select several</string>
+    <string name="preset_selected">Selected: %1$d</string>
+    <string name="preset_arrange">Change the order</string>
+    <string name="preset_all">All</string>
+    <string name="preset_move">Move</string>
+    <string name="preset_export">Export</string>
+    <string name="preset_match">Similar loudness (estimate)</string>
+    <string name="preset_fade">Change gradually</string>
+    <string name="preset_deleted">Deleted: %1$s</string>
+    <string name="preset_deleted_several">Presets deleted: %1$d</string>
+    <string name="preset_share_text">Share text</string>
+    <string name="preset_qr">QR code of %1$s</string>
+    <string name="preset_help">How presets work</string>
+    <!-- For Feel in PresetMath.kt, in its order: the word for a name first, then others to find it by. -->
+    <string-array name="preset_feels">
+        <item>Bassy|bass|boomy|punchy|drums</item>
+        <item>Deep|sub|low|rumble</item>
+        <item>Warm|cozy|full</item>
+        <item>Clear|voice|speech|vocal|detail|present</item>
+        <item>Bright|treble|sharp|crisp|airy|sparkle</item>
+        <item>Soft|mellow|dark|gentle|smooth|relaxed|sleep</item>
+        <item>Light|thin|lean|tinny</item>
+        <item>Quiet|calm|low volume</item>
+        <item>Even|flat|neutral|plain|natural</item>
+    </string-array>
+    <string name="rules_title">Scenes, rules and child lock</string>
+    <!-- Why the sound changed -->
+    <string name="why_title">Why did the sound change?</string>
+    <string name="why_scene">You chose the scene “%1$s”</string>
+    <string name="why_rule">%1$s, %2$s</string>
+    <string name="why_back">Back to your own sound</string>
+    <string name="why_timed">Boost until %1$s</string>
+    <string name="why_try">Trying: %1$s</string>
+    <string name="why_call">Paused during a call</string>
+    <string name="why_child">Child lock is on</string>
+    <string name="why_idle">Turned off because nothing played</string>
+    <string name="because_app">because of %1$s</string>
+    <string name="because_kind">because of the kind of sound: %1$s</string>
+    <string name="because_device">because it plays on %1$s</string>
+    <string name="because_time">from %1$s to %2$s</string>
+    <!-- Scenes -->
+    <string name="scenes">My scenes</string>
+    <string name="scenes_ready">Ready scenes</string>
+    <string name="scenes_ready_about">Car, lecture, audiobook, party and more</string>
+    <string name="scene_save">Save the current sound as a scene</string>
+    <string name="scene_saved">Scene saved</string>
+    <string name="scene_taken">Another scene already has that name.</string>
+    <string name="scene_again">Used recently: %1$s</string>
+    <string name="scene_replace">Replace with the current sound</string>
+    <string name="scene_gone">A deleted scene</string>
+    <string name="scene_parts">What should it remember?</string>
+    <string name="scene_part_shape">Equalizer, bass and effects</string>
+    <string name="scene_part_others">Ring, notification and alarm volumes</string>
+    <string name="scene_empty">Choose at least one thing.</string>
+    <string name="scene_lecture">Lecture</string>
+    <string name="scene_classical">Classical music</string>
+    <string name="scene_party">Party</string>
+    <string name="scene_whisper">Whisper</string>
+    <string name="scene_hearing">Hearing aids</string>
+    <!-- Rules -->
+    <string name="rules">Rules</string>
+    <string name="rules_about">Change the sound by app, device or time</string>
+    <string name="rules_paused">All rules are paused</string>
+    <string name="rules_now">Now: %1$s</string>
+    <string name="rules_pause">Pause all rules</string>
+    <string name="rule_add">Add a rule</string>
+    <string name="rule_text">%2$s, %1$s</string>
+    <string name="rule_more">Change: %1$s</string>
+    <string name="rule_try">Try it for 10 seconds</string>
+    <string name="rule_on">Turn this rule on</string>
+    <string name="rule_off">Turn this rule off</string>
+    <string name="rule_change">Change what it does</string>
+    <string name="rule_same">You already have this rule.</string>
+    <string name="when_app">When an app plays</string>
+    <string name="when_kind">For a kind of sound</string>
+    <string name="when_device">When a device is connected</string>
+    <string name="when_time">At a time of day</string>
+    <string name="kind_music">Music</string>
+    <string name="kind_video">Films and videos</string>
+    <string name="kind_speech">Speech</string>
+    <string name="kind_game">Games</string>
+    <string name="time_from">From</string>
+    <string name="time_to">Until</string>
+    <string name="time_days">On which days does it start?</string>
+    <string name="time_no_day">Choose at least one day.</string>
+    <string name="act_title">What should it do?</string>
+    <string name="act_volume">Set the media volume</string>
+    <string name="does_volume">Media volume %1$d%%</string>
+    <string name="does_no_boost">No boost</string>
+    <!-- For a while -->
+    <string name="for_now">Only for a while</string>
+    <string name="for_now_about">Boost for a set time, guest mode</string>
+    <string name="timed">Boost for a set time</string>
+    <string name="timed_minutes">For how long?</string>
+    <string name="timed_stop">End the boost now (%1$d min left)</string>
+    <string name="guest">Guest mode</string>
+    <string name="guest_on">Guest mode is on</string>
+    <!-- Calls, volume and reminders -->
+    <string name="habits">Calls, volume and reminders</string>
+    <string name="call_pause">Pause during calls</string>
+    <string name="volume_boost">A boost for each media volume</string>
+    <string name="listen">Remind me to rest my ears after</string>
+    <string name="idle">When nothing plays</string>
+    <string name="idle_remind">Remind me</string>
+    <string name="idle_off">Turn off the booster</string>
+    <string name="idle_after">Nothing played for</string>
+    <string name="reminders">Reminders</string>
+    <string name="listen_softer">Softer treble</string>
+    <string name="listen_title">Time for a short break?</string>
+    <string name="idle_title">The booster is still on</string>
+    <!-- Child lock and limits -->
+    <string name="child">Child lock and limits</string>
+    <string name="child_about">Limit the boost, with a PIN if you like</string>
+    <string name="child_on">The child lock is on</string>
+    <string name="child_start">Turn on the child lock</string>
+    <string name="child_end">Turn off the child lock</string>
+    <string name="child_limit">Highest boost for the child</string>
+    <string name="child_locked">The child lock is on. Rules wait.</string>
+    <string name="pin">PIN</string>
+    <string name="pin_new">Choose a PIN</string>
+    <string name="pin_again">Type the PIN again</string>
+    <string name="pin_enter">The child lock is on</string>
+    <string name="pin_enter_about">Type the PIN to go on.</string>
+    <string name="pin_short">A PIN has at least 4 digits.</string>
+    <string name="pin_wrong">That is not the PIN.</string>
+    <string name="pin_wait">Too many tries. Wait %1$d seconds.</string>
+    <string name="stopped_scene">This scene allows no more than %1$s.</string>
+    <!-- Devices -->
+    <string name="device_limited">up to %1$s</string>
+    <string name="device_shared">shared by others: %1$d</string>
+    <string name="device_limit">Highest boost</string>
+    <string name="device_no_limit">No limit of its own</string>
+    <string name="device_copy">Copy the sound from another device</string>
+    <string name="device_merge">Share one sound with another device</string>
+    <string name="device_no_other">There is no other device yet.</string>
+    <string name="device_separate">Give each device its own sound again</string>
+    <string name="new_devices">Sound for new devices</string>
+    <string name="new_as_kind">The general sound for its type</string>
+    <string name="new_as_now">The sound I have now</string>
+    <string name="new_flat">No changes to the sound</string>
+    <!-- Commands -->
+    <string name="commands">Commands from other apps</string>
+    <string name="commands_about">For Tasker and similar apps</string>
+    <string name="commands_allow">Allow commands</string>
+    <string name="commands_copy">Copy the key</string>
+    <string name="key_copied">Key copied</string>
+    <string name="command_done">Command from another app: %1$s</string>
+    <string name="whats_new">What\'s new</string>
+    <!-- Settings page -->
+    <string name="search_settings">Search settings</string>
+    <string name="search_nothing">No setting found. Try another word.</string>
+    <string name="group_hearing">Hearing help</string>
+    <string name="group_hearing_about">Easy setup, one ear, rest for the ears</string>
+    <string name="group_safe">Backup and changes</string>
+    <string name="changed_title">Changed settings</string>
+    <string name="standard_is">Normally: %1$s\nNow: %2$s</string>
+    <string name="normally">(normally %1$s)</string>
+    <string name="put_back">Put back</string>
+    <string name="settings_text">Settings as text</string>
+    <string name="sound_for">Sound for: %1$s</string>
+    <string name="no_share">No app on this phone can take a text.</string>
+    <!-- Explanations of single settings -->
+    <string name="help_language">The language of this app only.</string>
+    <string name="help_theme">The colors of the app.</string>
+    <string name="help_decimals">On: +6.0 dB. Off: +6 dB.</string>
+    <!-- Simple mode, battery -->
+    <string name="simple_mode">Simple mode</string>
+    <string name="simple_leave">Show everything</string>
+    <string name="calm">Fewer moving pictures</string>
+    <!-- Why is there no sound? -->
+    <string name="no_sound">Why is there no sound?</string>
+    <string name="no_sound_more">Still nothing?</string>
+    <string name="ns_volume">The media volume is at zero.</string>
+    <string name="ns_volume_fix">Set the media volume to %1$d%%</string>
+    <string name="ns_low">The media volume is very low.</string>
+    <string name="ns_manner_fix">Stop muting in silent mode</string>
+    <string name="ns_bluetooth_fix">Open Bluetooth settings</string>
+    <string name="ns_idle">No app is playing right now.</string>
+    <string name="ns_idle_fix">Press play</string>
+    <string name="ns_balance_fix">Put the balance in the center</string>
+    <string name="ns_eq_fix">Make the equalizer flat</string>
+    <string name="ns_method_fix">Use %1$s, starting at 0 dB</string>
+    <string name="ns_paused_fix">Continue the boost</string>
+    <string name="hum_play">Play a short test hum</string>
+    <string name="phone_sound_settings">Open the phone\'s sound settings</string>
+    <!-- Restart the effects -->
+    <string name="fix_sound">Restart the effects</string>
+    <string name="fix_running">Making the effects again…</string>
+    <!-- Crashes and safe start -->
+    <string name="crash_log">Crash log</string>
+    <string name="crash_none">No crash has been recorded.</string>
+    <string name="safe_start">Safe start</string>
+    <string name="safe_start_leave">Start normally</string>
+    <string name="safe_start_stay">Stay in safe start</string>
+    <!-- Backup -->
+    <string name="copies">Earlier settings</string>
+    <string name="copy_update">%1$s, before an update</string>
+    <string name="copy_restore">%1$s, before a restore</string>
+    <string name="password">Password</string>
+    <string name="password_optional">Password (optional)</string>
+    <string name="password_again">Password again</string>
+    <string name="password_needed">This file has a password.</string>
+    <string name="password_wrong">Wrong password, or the file is damaged.</string>
+    <string name="part_presets">Saved equalizer presets: %1$d</string>
+    <string name="part_apps">Choices for single apps: %1$d</string>
+    <string name="part_look">Look and vibration (settings: %1$d)</string>
+    <string name="part_other">Everything else (settings: %1$d)</string>
+    <string name="restore_dropped">Not usable and left out: %1$d</string>
+    <string name="restore_empty">This backup has no settings in it.</string>
+    <!-- After an update of Android -->
+    <string name="phone_updated">Your phone was updated</string>
+    <!-- First steps and guide -->
+    <string name="first_steps">First steps</string>
+    <string name="first_of">Step %1$d of %2$d</string>
+    <string name="skip">Skip</string>
+    <string name="guide">Short guide to share</string>
+    <!-- Hearing -->
+    <string name="easy_setup">Easy setup</string>
+    <string name="easy_what">What is hard for you?</string>
+    <string-array name="hard_to_hear">
+        <item>Speech is hard to understand</item>
+        <item>High sounds are too quiet, such as birds or bells</item>
+        <item>Deep sounds are too quiet, such as drums</item>
+        <item>Sharp sounds hurt</item>
+    </string-array>
+    <string name="easy_sides">Do both ears hear equally well?</string>
+    <string-array name="hearing_sides">
+        <item>Yes, or I don\'t know</item>
+        <item>The left ear hears less</item>
+        <item>The right ear hears less</item>
+        <item>I hear with one ear only</item>
+    </string-array>
+    <string name="easy_nothing">Then nothing needs to change.</string>
+    <string name="easy_better">Is it better?</string>
+    <string name="easy_keep">Keep it</string>
+    <string name="one_side">Hearing with one ear</string>
+    <string name="rest_reminder">Remind me to rest my ears</string>
+    <string name="shape_title">Fine-tune the sound</string>
+    <string name="shape_reset">Back to normal</string>
+    <string name="shape_reset_yes">Undo it all</string>
+    <string name="shape_light">Light</string>
+    <string name="shape_medium">Medium</string>
+    <string name="shape_strong">Strong</string>
+    <string name="shape_level_title">Quiet and loud</string>
+    <string name="shape_level_voices_light">Clear voices, light</string>
+    <string name="shape_level_voices">Clear voices, medium</string>
+    <string name="shape_level_voices_strong">Clear voices, strong</string>
+    <string name="shape_level_speech">Talking only</string>
+    <string name="shape_level_movie">Movie night</string>
+    <string name="shape_level_steady">Steady volume</string>
+    <string name="shape_level_quiet">Lift quiet parts</string>
+    <string name="shape_soften">Soften sharp sounds</string>
+    <string name="shape_tone_title">Tone</string>
+    <string name="shape_tone_neutral">Neutral</string>
+    <string name="shape_tilt">Warm or bright</string>
+    <string name="shape_tilt_warm">Warm %1$d%%</string>
+    <string name="shape_tilt_bright">Bright %1$d%%</string>
+    <string name="shape_body">Fullness</string>
+    <string name="shape_body_less">Less muddy %1$d%%</string>
+    <string name="shape_body_more">Fuller %1$d%%</string>
+    <string name="shape_air">Air</string>
+    <string name="shape_cleanup">Clean up</string>
+    <string name="shape_cleanup_rumble">Rumble</string>
+    <string name="shape_cleanup_old">Old recording</string>
+    <string name="shape_bass_title">Bass details</string>
+    <string name="shape_tight">Tight bass</string>
+    <string name="shape_bass_hz">Bass reaches up to about</string>
+    <string name="shape_ease_bass">Less bass as the boost rises</string>
+    <string name="shape_fuller">Fuller bass at low volume</string>
+    <string name="shape_wide_title">Width</string>
+    <string name="shape_wide_about">For low notes, voices and high notes</string>
+    <string name="shape_wide_low">Low notes</string>
+    <string name="shape_wide_voices">Voices</string>
+    <string name="shape_wide_high">High notes</string>
+    <string name="shape_slow_rise">Raise the boost slowly</string>
+    <string name="shape_rest_after">Lower the boost after long listening</string>
+    <string name="shape_rest_minutes">After %1$d min</string>
+    <string name="shape_rest_now">The boost is now %1$s.</string>
+    <string name="shape_limiter_title">Protection from crackling</string>
+    <string name="shape_limiter">Limiter</string>
+    <string name="shape_limiter_gentle">Gentle</string>
+    <string name="shape_limiter_normal">Normal</string>
+    <string name="shape_limiter_loud">Loud</string>
+    <string name="shape_headroom">Make room for the equalizer</string>
+    <string name="shape_expert_title">For experts</string>
+    <string name="shape_attack">Attack</string>
+    <string name="shape_release">Release</string>
+    <string name="shape_ms">%1$.0f ms</string>
+    <string name="shape_values_range">%1$.0f to %2$.0f Hz</string>
+    <string name="shape_values_idle">%1$s: resting, as nothing is boosted</string>
+    <string name="tools_title">Sound tools</string>
+    <string name="tools_stop">Stop all sounds</string>
+    <string name="tools_start">Start</string>
+    <string name="tools_loudness">Loudness</string>
+    <string name="tools_nothing_yet">Nothing yet.</string>
+    <string name="tools_needs_booster">Turn on the booster first.</string>
+    <string name="tools_unknown">unknown</string>
+    <string name="tools_ms">%1$d ms</string>
+    <string name="tools_sides">Left and right</string>
+    <string name="tools_left">Left</string>
+    <string name="tools_right">Right</string>
+    <string name="tools_both">Both sides</string>
+    <string name="tools_accessibility">Open accessibility settings</string>
+    <string name="tools_tone">Tones</string>
+    <string name="tools_tone_kind">What to play</string>
+    <string name="tools_tone_steady">Steady tone</string>
+    <string name="tools_tone_sweep">Sweep from low to high</string>
+    <string name="tools_tone_deep">Falling bass</string>
+    <string name="tools_tone_rattle">Find a rattle</string>
+    <string name="tools_tone_water">Water in the speaker</string>
+    <string name="tools_tone_stay">Stay here</string>
+    <string name="tools_pitch">Height</string>
+    <string name="tools_limit">Highest useful boost</string>
+    <string name="tools_limit_trying">Trying %1$s.</string>
+    <string name="tools_limit_step">Boost %1$s: really %2$s</string>
+    <string name="tools_limit_use">Make %1$s the maximum boost</string>
+    <string name="tools_use_curve">Use this curve</string>
+    <string name="tools_curve_used">The equalizer was changed.</string>
+    <string name="tools_speaker">Tune the speaker</string>
+    <string name="tools_hearing">Compare your hearing</string>
+    <string name="tools_hearing_heard">I hear it</string>
+    <string name="tools_hearing_progress">Round %1$d of %2$d</string>
+    <string name="tools_clips">Before and after</string>
+    <string name="tools_clips_record">Record both</string>
+    <string name="tools_clips_ask">Record with the microphone?</string>
+    <string name="tools_clips_recording">Recording. Please be quiet.</string>
+    <string name="tools_clips_before">Play without booster</string>
+    <string name="tools_clips_after">Play with booster</string>
+    <string name="tools_delay">Bluetooth delay</string>
+    <string name="tools_delay_start">Measure with the microphone</string>
+    <string name="tools_delay_first">Listening to the phone\'s speaker.</string>
+    <string name="tools_eye_light">Light</string>
+    <string name="tools_eye_start">Start light and beep</string>
+    <string name="tools_eye_delay">Delay</string>
+    <string name="tools_listen">Listen to presets</string>
+    <string name="tools_preset">Preset</string>
+    <string name="tools_play_plain">Play the original</string>
+    <string name="tools_play_preset">Play with the preset</string>
+    <string name="tools_preset_use">Use this preset</string>
+    <string name="tools_compare_first">First</string>
+    <string name="tools_compare_second">Second</string>
+    <string name="tools_compare_play_first">Play the first</string>
+    <string name="tools_compare_play_second">Play the second</string>
+    <string name="tools_compare_off">%1$s: equalizer off</string>
+    <string name="tools_quiz">Ear training</string>
+    <string name="tools_quiz_changed">Play the changed one</string>
+    <string name="tools_quiz_1">Deep bass (%1$s)</string>
+    <string name="tools_quiz_2">Upper bass (%1$s)</string>
+    <string name="tools_quiz_3">Middle (%1$s)</string>
+    <string name="tools_quiz_4">Presence (%1$s)</string>
+    <string name="tools_quiz_5">Treble (%1$s)</string>
+    <string name="tools_quiz_score">%1$d of %2$d right.</string>
+    <string name="tools_quiz_right">Right!</string>
+    <string name="tools_quiz_wrong">It was %1$s.</string>
+    <string name="tools_quiz_next">Next question</string>
+    <string name="tools_practice">Play along</string>
+    <string name="tools_practice_bass">Less bass</string>
+    <string name="tools_practice_voices">Less voices</string>
+    <string name="tools_practice_on">Ready. Play your music now.</string>
+    <string name="tools_practice_back">Put my equalizer back</string>
+    <string name="tools_metronome">Metronome and tuning tone</string>
+    <string name="tools_metronome_about">Keep time and tune instruments</string>
+    <string name="tools_metronome_start">Start the metronome</string>
+    <string name="tools_tempo">Beats per minute</string>
+    <string name="tools_beats">Beats per bar</string>
+    <string name="tools_tuning_start">Start the tuning tone</string>
+    <string name="tools_note">Note</string>
+    <string name="tools_concert">A is tuned to</string>
+    <string name="tools_synth">Small keyboard</string>
+    <string name="tools_synth_about">Play a few notes</string>
+    <string name="tools_synth_sound">Sound</string>
+    <string name="tools_synth_octave">Octave</string>
+    <string name="tools_synth_soft">Soft</string>
+    <string name="tools_synth_organ">Organ</string>
+    <string name="tools_synth_pluck">Plucked</string>
+    <string name="tools_noise">Soft noise</string>
+    <string name="tools_noise_kind">Kind</string>
+    <string name="tools_noise_soft">Deep, like distant wind</string>
+    <string name="tools_noise_rain">Even, like rain</string>
+    <string name="tools_noise_hiss">Bright, like a waterfall</string>
+    <string name="tools_noise_timer">Stop after</string>
+    <string name="tools_output">Where sound goes</string>
+    <string name="tools_output_now">Playing on: %1$s</string>
+    <string name="tools_output_rate">Android\'s usual sample rate: %1$s</string>
+    <string name="tools_output_can">Rates that this output reports: %1$s</string>
+    <string name="tools_output_channels">Numbers of channels: %1$s</string>
+    <string name="voice_backwards">Backwards</string>
+    <string name="voice_second">Second effect</string>
+    <string name="voice_sort">Sort by</string>
+    <string name="voice_sort_newest">Newest first</string>
+    <string name="voice_sort_oldest">Oldest first</string>
+    <string name="voice_sort_longest">Longest first</string>
+    <string name="voice_own">Make your own effect</string>
+    <string name="voice_own_about">Listen to it while you change it</string>
+    <string name="voice_own_listen">Listen to the top recording</string>
+    <string name="voice_own_pitch">Height of the voice</string>
+    <string name="voice_own_rough">Old telephone</string>
+    <string name="voice_own_save">Save as my effect</string>
+    <string name="voice_own_change">Change a saved effect</string>
+    <string name="voice_own_delete">Delete a saved effect</string>
+    <string name="voice_more">Rename or trim</string>
+    <string name="voice_trim">Trim</string>
+    <string name="voice_trim_from">From</string>
+    <string name="voice_trim_to">To</string>
+    <string name="voice_trim_short">This recording is too short to trim.</string>
+    <string name="voice_trimmed">%1$s (trimmed)</string>
+    <string name="voice_seconds">%1$.1f s</string>
+    <string name="pulse">The dial pulses with the music</string>
+    <string name="bass_vibration">Vibrate with the bass</string>
+    <string name="credits_melody">Play the melody</string>
+    <string name="curve_again">You keep coming back to this curve</string>
+    <string name="move_phone">Move to another phone by QR code</string>
+    <string name="move_paste">Settings from text</string>
 </resources>

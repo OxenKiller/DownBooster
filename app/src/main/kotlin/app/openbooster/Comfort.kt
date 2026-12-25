@@ -4,6 +4,7 @@ package app.openbooster
 import android.annotation.SuppressLint
 import android.content.Context
 import android.media.AudioManager
+import android.media.AudioPlaybackConfiguration
 import android.os.Handler
 import android.os.Looper
 import android.os.SystemClock
@@ -22,6 +23,9 @@ object Comfort {
     private const val REST_DB = 0.5f
     private const val BACK_DB = 1f
     private const val BREAK_MINUTES = 10
+    /** Longer than the pause between two songs often is. */
+    private const val IDLE_MS = 2000L
+
     /** The part of the full volume where the ear starts to miss bass, and where it misses most. */
     private const val LOW_FROM = 0.6f
     private const val LOW_TO = 0.1f
@@ -70,6 +74,50 @@ object Comfort {
         Booster.listeners += ::look
     }
 
+    /** Nothing has played for a moment, so with [slowRise] the next sound starts without boost. */
+    private var idle = false
+    private val fallIdle = Runnable {
+        if (audio.isMusicActive) return@Runnable
+        idle = true
+        Booster.reapply()
+    }
+    private val players = object : AudioManager.AudioPlaybackCallback() {
+        override fun onPlaybackConfigChanged(configs: MutableList<AudioPlaybackConfiguration>?) = heardPlayers(configs.orEmpty().isNotEmpty())
+    }
+    private var following = false
+
+    private fun heardPlayers(any: Boolean) {
+        handler.removeCallbacks(fallIdle)
+        if (!any) handler.postDelayed(fallIdle, IDLE_MS)
+        else if (idle) {
+            idle = false
+            steppedAt = SystemClock.elapsedRealtime()
+            Booster.reapply()
+        }
+    }
+
+    /** For sounds of this app that are measured, which must have the whole boost at once. */
+    fun wake() {
+        handler.removeCallbacks(fallIdle)
+        if (!idle) return
+        idle = false
+        level = chosen
+        Booster.reapply()
+    }
+
+    private fun follow(on: Boolean) {
+        if (on == following) return
+        following = on
+        if (on) {
+            audio.registerAudioPlaybackCallback(players, handler)
+            heardPlayers(audio.activePlaybackConfigurations.isNotEmpty())
+        } else {
+            audio.unregisterAudioPlaybackCallback(players)
+            handler.removeCallbacks(fallIdle)
+            idle = false
+        }
+    }
+
     private var rising = false
     private val step = Runnable {
         rising = false
@@ -101,7 +149,7 @@ object Comfort {
             }
         }
         chosen = sound.boost
-        val target = maxOf(0f, sound.boost - rested)
+        val target = if (idle) 0f else maxOf(0f, sound.boost - rested)
         if (target > level && (slowRise || returning)) {
             level = minOf(target, level + RISE_DB_PER_S * (now - steppedAt).coerceIn(0, 3 * STEP_MS) / 1000)
         } else level = target
@@ -115,7 +163,7 @@ object Comfort {
     }
 
     private fun rise() {
-        if (rising || level >= maxOf(0f, chosen - rested)) return
+        if (rising || idle || level >= maxOf(0f, chosen - rested)) return
         rising = true
         handler.postDelayed(step, STEP_MS)
     }
@@ -137,6 +185,7 @@ object Comfort {
                 volume.cancel()
             }
         }
+        follow(Booster.on && slowRise)
         if (!Booster.on) {
             handler.removeCallbacks(step)
             rising = false

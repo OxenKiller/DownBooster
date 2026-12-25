@@ -208,8 +208,14 @@ abstract class ExtrasPage : SafetyPage() {
 
     /** Like at the end of a film. */
     private fun rollCredits() {
-        val dialog = AlertDialog.Builder(this).setTitle(R.string.credits).setMessage(say(R.string.credits_text)).setPositiveButton(android.R.string.ok, null).showHere()
-        val text = dialog?.findViewById<TextView>(android.R.id.message) ?: return
+        val dialog = AlertDialog.Builder(this).setTitle(R.string.credits).setMessage(say(R.string.credits_text))
+            .setPositiveButton(android.R.string.ok, null)
+            .setNeutralButton(R.string.credits_melody, null)
+            .setOnDismissListener { SillySound.MELODY.stop() }
+            .showHere() ?: return
+        // Set here, or the button would close the credits.
+        dialog.getButton(AlertDialog.BUTTON_NEUTRAL).setOnClickListener { SillySound.MELODY.play(this) }
+        val text = dialog.findViewById<TextView>(android.R.id.message) ?: return
         text.gravity = Gravity.CENTER_HORIZONTAL
         if (Stillness.wanted()) return
         text.post {

@@ -14,6 +14,7 @@ import android.graphics.PixelFormat
 import android.graphics.drawable.Drawable
 import android.view.View
 import android.view.animation.LinearInterpolator
+import android.widget.Toast
 import java.time.LocalDate
 import java.time.MonthDay
 import kotlin.math.sin
@@ -21,7 +22,9 @@ import kotlin.random.Random
 
 /** Days with a small touch of their own. By date only, so they are the same everywhere. */
 enum class Season {
-    NEW_YEAR, WINTER, HEARTS, BATS;
+    NEW_YEAR, WINTER, HEARTS, BATS,
+    /** Of this app. */
+    BIRTHDAY;
 
     companion object {
         fun now(day: LocalDate = LocalDate.now()): Season? {
@@ -29,6 +32,7 @@ enum class Season {
             fun between(month: Int, from: Int, to: Int) = today.monthValue == month && today.dayOfMonth in from..to
             return when {
                 between(12, 31, 31) || between(1, 1, 1) -> NEW_YEAR
+                between(12, 23, 23) -> BIRTHDAY
                 between(12, 1, 30) || between(1, 2, 6) -> WINTER
                 between(2, 14, 14) -> HEARTS
                 between(10, 25, 31) -> BATS
@@ -92,6 +96,10 @@ object Overlay {
         val dark = Color.luminance(screen.themeColor(R.attr.obBackground)) < 0.18f
         when (Season.now() ?: return) {
             Season.NEW_YEAR -> confetti(screen)
+            Season.BIRTHDAY -> {
+                confetti(screen)
+                Toast.makeText(screen, screen.say(R.string.birthday), Toast.LENGTH_LONG).show()
+            }
             Season.WINTER -> fall(screen, listOf(if (dark) 0xFFFFFFFF.toInt() else 0xFF7FA6C9.toInt())) { canvas, size, _, paint -> canvas.drawCircle(0f, 0f, size * 0.4f, paint) }
             Season.HEARTS -> fall(screen, listOf(0xFFE53950.toInt(), 0xFFFF8FA3.toInt())) { canvas, size, _, paint -> shape(canvas, HEART, size, paint) }
             Season.BATS -> fall(screen, listOf(if (dark) 0xFFFF8A1F.toInt() else 0xFF3A2A4A.toInt())) { canvas, size, turn, paint ->

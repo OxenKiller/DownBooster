@@ -50,7 +50,7 @@ class GuidedActivity : PageActivity() {
         val question = heading(ask.id)
         note(ask.id, R.string.guided_hint)
         for (region in Region.entries) {
-            heading(ask.id).setText(region.label)
+            heading(ask.id).text = say(region.label)
             for (complaint in Complaint.entries.filter { it.region == region }) {
                 button(ask.id, { say(complaint.label) }, { Booster.sound.eqOn }) { begin(complaint) }
             }

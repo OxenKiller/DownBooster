@@ -4,19 +4,24 @@ package app.openbooster
 import android.annotation.SuppressLint
 import android.app.Activity
 import android.content.Context
-import org.json.JSONException
-import org.json.JSONObject
+import java.io.ByteArrayOutputStream
 import java.io.IOException
 import java.security.GeneralSecurityException
 import java.security.MessageDigest
 import java.security.SecureRandom
 import java.util.Base64
+import java.util.zip.Deflater
+import java.util.zip.DeflaterOutputStream
+import java.util.zip.Inflater
+import java.util.zip.InflaterInputStream
 import javax.crypto.AEADBadTagException
 import javax.crypto.Cipher
 import javax.crypto.SecretKeyFactory
 import javax.crypto.spec.GCMParameterSpec
 import javax.crypto.spec.PBEKeySpec
 import javax.crypto.spec.SecretKeySpec
+import org.json.JSONException
+import org.json.JSONObject
 
 /** All settings in one file that the user keeps. */
 object Backup {
@@ -26,6 +31,9 @@ object Backup {
     private const val LONGEST_KEY = 300
     private const val MOST_KEYS = 5000
     private const val DEEPEST = 20
+    /** Before the text of [small]. */
+    private const val SMALL = "DownBooster1:"
+    private const val MOST_UNPACKED = 2_000_000
 
     // Encryption with a password
     private const val ROUNDS = 300_000
@@ -90,7 +98,8 @@ object Backup {
 
         /** What the user would recognize [part] by, as a number. */
         fun count(part: Part) = when (part) {
-            Part.SOUND -> all.count { (file, key) -> part(file, key) == part && key.startsWith("sound.") && key != "sound.${RuleDevices.NEW}" }
+            Part.SOUND -> all.map { it.second }.filter { it.startsWith("sound.") || it.startsWith("boost.") }
+                .map { it.substringAfter('.') }.toSet().minus(RuleDevices.NEW).size
             Part.PRESETS -> entries("curves")
             Part.APPS -> entries("apps")
             else -> all.count { (file, key) -> part(file, key) == part }
@@ -120,6 +129,33 @@ object Backup {
         val content = files.toString()
         val json = JSONObject().put("format", FORMAT).put("version", 1).put("check", check(content)).put("content", content)
         return (if (password.isEmpty()) json else lock(json.toString(), password)).toString(2)
+    }
+
+    /** The whole backup as a short text, for a QR code. */
+    fun small(c: Context): String {
+        val out = ByteArrayOutputStream()
+        DeflaterOutputStream(out, Deflater(Deflater.BEST_COMPRESSION, true)).use { it.write(make(c).toByteArray()) }
+        return SMALL + Base64.getUrlEncoder().withoutPadding().encodeToString(out.toByteArray())
+    }
+
+    /** The backup in a text from [small], or null when there is none. Cameras and messengers may add spaces and line breaks. */
+    fun fromSmall(text: String): String? = try {
+        val packed = Base64.getUrlDecoder().decode(text.filterNot(Char::isWhitespace).substringAfter(SMALL, ""))
+        InflaterInputStream(packed.inputStream(), Inflater(true)).use { input ->
+            val out = ByteArrayOutputStream()
+            val part = ByteArray(8192)
+            while (true) {
+                val count = input.read(part)
+                if (count < 0) break
+                out.write(part, 0, count)
+                if (out.size() > MOST_UNPACKED) return null // Made to fill the memory.
+            }
+            out.toString("UTF-8").ifEmpty { null }
+        }
+    } catch (e: IllegalArgumentException) {
+        null
+    } catch (e: IOException) {
+        null
     }
 
     private fun parse(text: String) = try {

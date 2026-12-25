@@ -97,4 +97,91 @@
         <item name="android:textColor">?attr/obTextDim</item>
         <item name="android:textSize">14sp</item>
     </style>
+
+    <style name="SeeThrough" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowAnimationStyle">@null</item>
+    </style>
+    <!-- For less motion: screens appear at once. -->
+    <style name="StillMotion" parent="android:Animation.Activity">
+        <item name="android:activityOpenEnterAnimation">@null</item>
+        <item name="android:activityOpenExitAnimation">@null</item>
+        <item name="android:activityCloseEnterAnimation">@null</item>
+        <item name="android:activityCloseExitAnimation">@null</item>
+    </style>
+    <style name="Still">
+        <item name="android:windowAnimationStyle">@style/StillMotion</item>
+    </style>
+    <style name="LizardTheme" parent="AmoledTheme">
+        <item name="obTrack">#2A0A0A</item>
+        <item name="obLine">#5A1414</item>
+        <item name="obText">#F0E0E0</item>
+        <item name="obTextDim">#B89A9A</item>
+        <item name="android:textColorPrimary">#F0E0E0</item>
+        <item name="android:textColorSecondary">#B89A9A</item>
+    </style>
+    <style name="TerminalTheme" parent="AmoledTheme">
+        <item name="obBackground">#020802</item>
+        <item name="obSurface">#061206</item>
+        <item name="obTrack">#103010</item>
+        <item name="obLine">#1E5A1E</item>
+        <item name="obText">#B8F5B8</item>
+        <item name="obTextDim">#7FC27F</item>
+        <item name="android:windowBackground">#020802</item>
+        <item name="android:statusBarColor">#020802</item>
+        <item name="android:navigationBarColor">#020802</item>
+        <item name="android:textColorPrimary">#B8F5B8</item>
+        <item name="android:textColorSecondary">#7FC27F</item>
+        <item name="android:colorBackgroundFloating">#061206</item>
+    </style>
+    <style name="AmberTheme" parent="AmoledTheme">
+        <item name="obBackground">#0A0600</item>
+        <item name="obSurface">#160E02</item>
+        <item name="obTrack">#33230A</item>
+        <item name="obLine">#5C4112</item>
+        <item name="obText">#FFE2AE</item>
+        <item name="obTextDim">#CFA766</item>
+        <item name="android:windowBackground">#0A0600</item>
+        <item name="android:statusBarColor">#0A0600</item>
+        <item name="android:navigationBarColor">#0A0600</item>
+        <item name="android:textColorPrimary">#FFE2AE</item>
+        <item name="android:textColorSecondary">#CFA766</item>
+        <item name="android:colorBackgroundFloating">#160E02</item>
+    </style>
+    <style name="PocketTheme" parent="CreamTheme">
+        <item name="obBackground">#CDD6A8</item>
+        <item name="obSurface">#DCE3BE</item>
+        <item name="obTrack">#AEB98A</item>
+        <item name="obLine">#7F8C5C</item>
+        <item name="obText">#1A220E</item>
+        <item name="obTextDim">#434D2C</item>
+        <item name="obAccent">#35500F</item>
+        <item name="obOnAccent">#FFFFFF</item>
+        <item name="android:colorAccent">#35500F</item>
+        <item name="android:windowBackground">#CDD6A8</item>
+        <item name="android:statusBarColor">#CDD6A8</item>
+        <item name="android:navigationBarColor">#CDD6A8</item>
+        <item name="android:textColorPrimary">#1A220E</item>
+        <item name="android:textColorSecondary">#434D2C</item>
+        <item name="android:colorBackgroundFloating">#DCE3BE</item>
+    </style>
+    <style name="SynthTheme" parent="AmoledTheme">
+        <item name="obBackground">#0B0620</item>
+        <item name="obSurface">#1A0F3A</item>
+        <item name="obTrack">#2F1D60</item>
+        <item name="obLine">#00000000</item>
+        <item name="obText">#F3E8FF</item>
+        <item name="obTextDim">#BBA8DE</item>
+        <item name="android:windowBackground">#0B0620</item>
+        <item name="android:statusBarColor">#0B0620</item>
+        <item name="android:navigationBarColor">#0B0620</item>
+        <item name="android:textColorPrimary">#F3E8FF</item>
+        <item name="android:textColorSecondary">#BBA8DE</item>
+        <item name="android:colorBackgroundFloating">#1A0F3A</item>
+    </style>
+    <color name="icon_red_back">#C31818</color>
+    <color name="icon_light_back">#F6F6F7</color>
+    <!-- The first version that has what whats_new_text says. Change both together. -->
+    <integer name="whats_new_version">33</integer>
 </resources>

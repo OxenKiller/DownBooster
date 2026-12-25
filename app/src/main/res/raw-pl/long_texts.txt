@@ -71,7 +71,6 @@ O ile zmienia jedno naciśnięcie + lub −. Krok głośności dotyczy też przy
 Wycisza multimedia na głośniku, gdy telefon jest wyciszony lub w trybie wibracji. Działa, gdy włączone jest wzmocnienie lub panel przycisków głośności.
 Więcej pasm to dokładniejsza regulacja. Metoda zaawansowana odtwarza wszystkie; inne dopasowują je do pasm telefonu. Na niektórych telefonach najniższe pasma częściowo się nakładają.
 Opcjonalne. Tylko do ściszenia dzwonka lub powiadomień do zera.
-Opcjonalne. Tylko aby widzieć, która aplikacja jest otwarta, gdy wybierasz aplikacje do wzmocnienia.
 Opcjonalne i może je nadać tylko komputer. Znajduje dźwięk każdej aplikacji, aby wzmacniać je osobno.
 Rysuj na osi czasu: od lewej do prawej to 2 sekundy, wyżej znaczy mocniej. Albo ułóż wzór przyciskami, po jednej dziesiątej sekundy.
 Rysuj na osi czasu: od lewej do prawej to 2 sekundy. Ten telefon wibruje tylko z jedną siłą, więc słabo, średnio i mocno odczujesz tak samo.
@@ -92,7 +91,6 @@ Podłącz telefon do komputera z debugowaniem USB i uruchom to tam. Potem wróć
 Opcjonalne. Tylko jeśli używasz aplikacji Shizuku: pozwala DownBooster prosić ją o wybrane przez ciebie zmiany.
 Może nie działać: %1$s. Android nadal trzyma efekty sprzed zatrzymania tej aplikacji. Uruchom telefon ponownie lub wzmacniaj pojedyncze aplikacje.
 Dodawaj, usuwaj lub przenoś. Bez przycisku Zamknij dotknij gdziekolwiek poza panelem, aby go zamknąć.
-Kilka aplikacji naraz, głośność aplikacji, zmieniacz głosu
 Pływający przycisk, panel dźwięku, przyciski głośności
 Zgłoś problem, wskazówki, pytania, licencja
 Liczba pasm, zapisane presety, import, kopiowanie
@@ -111,6 +109,336 @@ Pływający przycisk wyłączony. Możesz go znów włączyć w ustawieniach.
 Pływający przycisk ukryty. Wróci, gdy otworzysz DownBooster.
 Dla aplikacji %1$s działa też inny korektor. Dodaje się do twoich ustawień, więc mogą brzmieć źle lub wydawać się bez efektu. Wyłącz go w ustawieniach aplikacji %1$s, zwykle w sekcji Korektor, i odtwórz ponownie.
 Spowoduje to usunięcie wszystkich ustawień, zapisanych presetów, wzorów wibracji i nagrań głosu, a potem aplikacja uruchomi się jak nowo zainstalowana. Tego nie można cofnąć. Najpierw wyeksportuj lub udostępnij to, co chcesz zachować. Uprawnienia Androida pozostaną bez zmian.
+Żadne inne urządzenie nie ma jeszcze własnego dźwięku. Urządzenia Bluetooth i USB są dodawane, gdy zmieniasz dźwięk, kiedy grają.
+Usunąć dźwięk zapisany dla tego urządzenia? Następnym razem zacznie z ogólnym dźwiękiem dla swojego typu.
+To zastąpi wszystkie twoje ustawienia i presety tymi z pliku. Nagrania głosowe zostaną usunięte, a wzmocnienie wyłączone.
+Wyraźne głosy są włączone, a z nimi korektor
+Najpierw wybierz presety w „Przyciski i gesty”.
+„Następny preset” przechodzi przez nie po kolei. Znajdziesz go jako kafelek, przycisk i po przytrzymaniu ikony aplikacji.
+Przytrzymaj, by słyszeć oryginał, podobnie głośno
+Głośniejsze często wydaje się lepsze, nawet gdy takie nie jest. To odtwarza oryginał z mniej więcej tą samą głośnością, by można było porównać samo brzmienie. Głośność jest szacowana i może się różnić. W razie wątpliwości oryginał jest trochę cichszy.
+Niemożliwe przy tej metodzie wzmocnienia i tych ustawieniach.
+Ten telefon nie ma czujnika ruchu, który by się do tego nadał.
+Wyciszone. Podgłośnij, aby znów słyszeć.
+Do 100 to głośność multimediów. Od 101 do 200 to pełna głośność z coraz większym wzmocnieniem.
+Aby przypadkowe dotknięcie nie zatrzymało wzmocnienia.
+Przy dwukrotnym dotknięciu panel otwiera się chwilę po pojedynczym dotknięciu.
+Przesuń szybko od boku ku środkowi ekranu, by przejść do następnego presetu, a w drugą stronę do poprzedniego. Przeciągaj powoli, by przenieść przycisk.
+Przycisk pamięta, gdzie go umieszczono w każdej aplikacji. Wymaga dostępu do danych o użyciu.
+Aby wiedzieć, która aplikacja jest otwarta, DownBooster potrzebuje dostępu do danych o użyciu. Używa go tylko do wyboru miejsca przycisku i nic nie opuszcza telefonu. Na następnej stronie wybierz DownBooster i zezwól.
+Opcjonalne. Tylko po to, by widzieć otwartą aplikację, gdy wybierasz aplikacje do wzmocnienia lub gdy pływający przycisk ma osobne miejsce w każdej aplikacji.
+„Ukryj szczegóły” działa tylko, gdy telefon ukrywa prywatne powiadomienia na ekranie blokady. „Nie pokazuj” działa zawsze, gdy ustawiona jest blokada ekranu.
+Wybierz do trzech przycisków. „Zatrzymaj” wyłącza DownBooster. Wyłącznik czasowy zaczyna od 30 minut, a każde kolejne dotknięcie dodaje 10. „Za głośno” od razu ścisza o 6 dB. „Nie słyszę” włącza lub wyłącza Wyraźne głosy.
+Mieszczą się tylko trzy. Najpierw usuń jeden.
+W przeciwnym razie otwiera panel dźwięku. Są dwa kafelki: jeden włącza i wyłącza wzmocnienie, drugi przechodzi do następnego presetu. Dodaj je, edytując szybkie ustawienia telefonu.
+Przy 0% widżety nie mają tła. Są trzy rozmiary.
+Potrząśnij mocno telefonem kilka razy. Aby znów słyszeć, podgłośnij. To i następne działa tylko przy włączonym wzmocnieniu, zużywa trochę baterii, a na niektórych telefonach nie działa przy wyłączonym ekranie.
+Połóż telefon na ekranie na sekundę. Po podniesieniu dźwięk nie wraca sam, aby nic nie zagrało nagle głośno.
+Naciśnij na chwilę oba przyciski naraz. Zastępuje to odtwarzanie i pauzę ze skrótów powyżej. Dłuższe przytrzymanie należy do Androida.
+Rysuj po nim, by zmienić dźwięk. Dotknij nazwy poniżej, by przejść do następnego presetu.
+Przytrzymanie suwaka lub przycisku w panelu już go nie przesuwa.
+„Automatycznie” zamyka panel po kilku sekundach, jeśli otworzyły go przyciski głośności. W innym razie zostaje, aż dotkniesz poza nim.
+Każde ma własne ustawienia. Wzmocnienia nie pokazano, bo zaczyna od 0, chyba że DownBooster je pamięta. Pojedyncze urządzenia z własną nazwą mogą się różnić.
+„Kopiuj tutaj” bierze dźwięk używany teraz, bez wzmocnienia.
+To zastąpi korektor, basy i inne ustawienia dźwięku %1$s tymi, które są teraz w użyciu.
+Zamiast przerywać w połowie, czeka na koniec utworu, najwyżej 15 minut. Odtwarzacz musi podać Androidowi długość utworu; radio nie ma końca. Wzmocnienie i tak wycisza się wcześniej.
+Android mówi, ile zostało utworu, tylko aplikacjom, które mogą widzieć powiadomienia. DownBooster żadnego nie czyta: od Androida 12 prosi też Androida, by żadnych mu nie wysyłał. Dostęp służy tylko do sprawdzenia długości i pozycji utworu, gdy wyłącznik ma zadziałać.\n\nWybierz DownBooster na liście i zezwól.
+Mocniej czujesz najniższe nuty. Małe głośniki ich nie zagrają i mogą zniekształcać.
+Mniej głębokich wstrząsów, np. od wybuchów w filmach. Reszta brzmi czyściej.
+Bębny i gitara basowa uderzają mocniej. Za dużo brzmi dudniąco.
+Bębny i bas są lżejsze. Za mało brzmi cienko.
+Głosy i instrumenty brzmią pełniej i bliżej. Za dużo brzmi jak telefon.
+Głosy i instrumenty cofają się. Za mało brzmi pusto.
+Słowa łatwiej zrozumieć. Za dużo męczy.
+Dźwięk jest miększy i mniej męczy, ale słowa trudniej zrozumieć.
+Talerze i drobne detale się wybijają. Za dużo brzmi ostro i syczy.
+Mniej syku i ostrości. Za mało brzmi głucho.
+Ta krzywa jest płaska lub prawie płaska. Zostawia dźwięk bez zmian.
+Do tej krzywej dochodzą wzmocnienie basów, precyzyjne punkty i korekcja słuchawek. Cienka linia nad słupkami pokazuje wszystko razem.
+Głośniki telefonów nie zagrają tak niskich nut. Tyle basu może je zniekształcać. Lepsze będą słuchawki.
+%1$s podbito o %2$s. To bardzo dużo i może zniekształcać. Połowa często brzmi lepiej.
+Dwa sąsiednie pasma są bardzo daleko od siebie, co może brzmieć nienaturalnie. Pomaga „Wygładź” w narzędziach krzywej.
+To pasmo jest zablokowane. Odblokujesz je w narzędziach krzywej.
+Krzywe pojawią się tu, gdy posłuchasz ich kilka sekund, a potem je zmienisz.
+Wybierz ucho nad słupkami i zmień jego krzywą. Presety i narzędzia krzywej też zmieniają tylko to ucho. Precyzyjne punkty i korekcja słuchawek są dla obu. Aby rozróżnić uszy, muzyka musi być w stereo.
+Linie, których DownBooster nie umie użyć i pominął: %1$d. Wynik może różnić się od oryginału.
+Każde słuchawki trochę zmieniają dźwięk. Korekcja z pomiarów to wyrównuje. Działa pod twoim korektorem, więc twoja krzywa zostaje bez zmian. Działa też przy wyłączonym korektorze.
+Zapisano tylko dla %1$s, podłączonego teraz.
+Zapisano dla tego typu połączenia. Telefon nie wie, które to słuchawki, więc inne, których nie potrafi nazwać, dostaną tę samą korekcję.
+Dźwięk idzie teraz z głośnika telefonu. Najpierw podłącz słuchawki, inaczej korekcja zapisze się dla głośnika.
+%1$s. Filtry lub punkty: %2$d. Wszystko jest ściszone o %3$.1f dB, by korekcja nie mogła pogłośnić żadnego tonu.
+Nie ma tu ustawień ParametricEQ ani GraphicEQ.
+Darmowy projekt AutoEq ma korekcje dla tysięcy słuchawek. Znajdź tam dokładny model i skopiuj jego tekst ParametricEQ lub GraphicEQ albo zapisz plik. Sam DownBooster nigdy nie łączy się z siecią.
+Przeciągnij punkt tam, gdzie chcesz zmienić dźwięk. Dotknij go dwa razy, by wrócił do 0. Punkty działają razem z pasmami korektora.
+Prawdziwe telefony działają w krokach około 94 Hz, niektóre co 47 Hz. Dlatego poniżej około 300 Hz (zacieniona część) drobnych szczegółów nie da się zachować: wąskie kształty stają się szersze i słabsze, a sąsiednie się zlewają.
+Krzywa z precyzyjnymi punktami: %1$d. Użyj elementów poniżej.
+Obniż to tak bardzo, jak wysoko sięga twój najwyższy punkt. Wtedy głośna muzyka zachowa siłę bez zniekształceń.
+Coś brzmi źle? Napraw to krok po kroku
+Włącz muzykę lub film, który dobrze znasz. Wybierz jedną rzecz, a usłyszysz zmianę od razu. Nic nie przepada: zawsze możesz wrócić.
+Nic nie gra. Najpierw włącz muzykę, inaczej nie usłyszysz zmiany.
+Nic tu nie da się zmienić. Pasma są zablokowane albo już na granicy.
+Słyszysz ze zmianą. Posłuchaj wcześniejszego
+Słyszysz jak przedtem. Posłuchaj zmiany
+Czy jest lepiej? Słuchaj tego, co przeszkadzało. Cichszy dźwięk może na początku wydawać się gorszy.
+Włącz też Wyraźne głosy, które podbijają cichą mowę
+Bas buczy i zagłusza resztę. To ścisza nuty, które dudnią.
+Wszystko się zlewa, jak za zasłoną. To robi miejsce między basem a głosami.
+Brakuje bębnów i basu. Głośniki telefonów nie grają niskich nut, więc to podbija najniższe, które potrafią zagrać.
+Muzyka lub hałas zagłuszają słowa. To podbija to, co czyni słowa wyraźnymi, i ścisza to, co je przykrywa.
+Dźwięk jest mały i bez ciepła. To wypełnia zakres głosów i instrumentów.
+Głosy brzmią ściśnięte, jak przez nos. To ścisza środek dźwięku.
+Głośne fragmenty bolą lub męczą. To łagodzi zakres, na który uszy są najwrażliwsze.
+Każde S i każdy talerz się wybija. To ścisza tylko ten wąski zakres.
+Dźwięk jest jak spod koca. To przywraca wysokie szczegóły.
+Kontrast, większe elementy, jedna ręka, mniej ruchu
+Dla osób, które nie rozróżniają niektórych kolorów. Głośna część miernika ma też paski lub grubszą linię. Dotyczy obrazów widma „Szczyt i średnia” i „Wskazówka”.
+Teksty i przyciski w tej aplikacji. Na wąskim ekranie rosną tylko, dopóki wszystko się mieści.
+Łatwiej dosięgnąć, trzymając telefon w jednej ręce.
+Wykorzystuje miejsce na tablecie lub telefonie w poziomie. Na wąskim ekranie nic się nie zmienia.
+Przesuń szybko w bok, gdziekolwiek poza suwakiem i pokrętłem.
+Z klawiaturą: lewo i prawo przesuwają suwak, Page up i Page down dalej, a Home ustawia minimum. Ctrl z 1, 2, 3 lub 4 otwiera kartę.
+Jeden motyw dla trybu jasnego, inny dla ciemnego
+Wybierz zdjęcie, a twój motyw weźmie z niego kolory. Samo zdjęcie nie jest przechowywane.
+Plik zawiera kolory i obrazy pokręteł i widma. Plik z kolorami, które coś by ukryły, nie jest przyjmowany.
+To zastąpi motyw, który masz jako własny.
+Ikona, jaszczurka, specjalne dni, obraz na start
+Ekran główny może potrzebować chwili. Jeśli ikona była tam umieszczona ręcznie, może trzeba ją dodać od nowa.
+Mieszka pod stroną Wzmocnienie i idzie tam, gdzie jest twoje wzmocnienie. Śpi, gdy wzmocnienie jest wyłączone, i chroni uszy, gdy jest bardzo wysokie. Tańczy też jako obraz widma i siedzi na panelu dźwięku. Każdy motyw ma własną jaszczurkę.
+Kilka sekund śniegu, nietoperzy, serc lub konfetti przy otwarciu aplikacji: w grudniu i na początku stycznia, pod koniec października, 14 lutego i w Nowy Rok.
+Wszystkie obrazy śledzą muzykę taką, jaka jest przed wzmocnieniem. „Szczyt i średnia”, „Wskazówka”, „Wulkan” i „Tańcząca jaszczurka” pokazują, jak jest głośna, pozostałe jej niskie i wysokie nuty.
+Pokazuje wzmocnienie od 0 do 11 zamiast procentów. Nie robi się głośniej niż przedtem.
+Dźwięki klawiszy twojego telefonu, przy każdym kroku. Ciche, gdy telefon jest cichy.
+Liczone od chwili włączenia i tylko na tym telefonie. Czasy są przybliżone.
+Coś może się zdarzyć, gdy ustawisz pokrętło dokładnie na 100% lub do samego końca. Nie zmienia to nic w dźwięku.
+Pominięto ekran ładowania. Nie było nic do załadowania.
+Gdy efekt nie działa, najpierw pojawia się krótki wiersz. Prawdziwy powód jest zawsze pod nim.
+Wszystko ustawione. Nic więcej nie trzeba tu robić.\n\nZamknij aplikację, włącz coś, co kochasz, i przez cały utwór nie patrz na suwaki.
+DownBooster\nRobiony po godzinach, darmowy dla wszystkich.\n\nW rolach głównych\nTrzy czerwone słupki\nJedna jaszczurka\n\nZ pomocą\nAndroid, Kotlin i Shizuku\n\nA przede wszystkim\nTy i twórcy muzyki, którą zaraz usłyszysz.\n\nPrzy tworzeniu tej aplikacji nie obejrzano żadnej reklamy.
+Do seriali, mowa na pierwszym miejscu
+Do gier: mniej dudnienia, więcej zakresu kroków
+Do deszczu i innych dźwięków do snu, bez syku
+Na luzie, gdy nie trzeba niczego zagłuszać
+Usuwa część pustego brzmienia kubka
+Przywraca wyraźność, gdy głośnik jest zakryty
+Przywraca wyraźność, którą zabiera etui
+Jazda w górę z maleńkim głośnikiem w suficie
+Nic nie znaleziono. Spróbuj innego słowa, np. bas, ciepły, wyraźny lub miękki.
+Najpierw włącz wzmocnienie. Potem posłuchasz presetu bez wybierania go.
+Ustaw też basy, wirtualizator i Wyraźne głosy, jak teraz
+Zapisz też basy, wirtualizator i Wyraźne głosy
+Wklej udostępniony preset, krzywą GraphicEQ lub listę filtrów z Equalizer APO albo AutoEq.
+Ten tekst nie zawiera presetu, którego można użyć.
+Od teraz presety, które byłyby głośniejsze, są ściszane. O ile, to szacunek, bo zależy od twojej muzyki i głośnika. Nic nie jest pogłaśniane.
+Zeskanuj to aparatem innego telefonu i skopiuj tekst. W DownBooster na tamtym otwórz Presety, dotknij menu u góry i wybierz „Dodaj z tekstu”. Notatki nie są udostępniane.
+Ten preset jest za długi na kod QR. Możesz udostępnić go jako tekst.
+Import czyta pliki DownBooster, krzywe GraphicEQ i listy filtrów z Equalizer APO i AutoEq.
+Dotknij presetu, aby go użyć.\n\nPrzytrzymaj, aby go usłyszeć. Puść, a wróci twój dźwięk.\n\nTrzy kropki przy presecie mają całą resztę, np. ulubione, udostępnianie i foldery.\n\nWyszukiwanie znajduje nazwy, notatki i foldery, a także słowa opisujące brzmienie: bas, głęboki, ciepły, wyraźny, jasny, miękki, cienki lub cichy.\n\nPresety dla miejsc i sytuacji to punkt wyjścia. Nie były mierzone na twoim telefonie.
+Scena to dźwięk z nazwą. Reguły mogą same zmieniać dźwięk, ale tylko przy włączonym wzmocnieniu. Gdy jest wyłączone, nic tutaj nie działa.
+Od uruchomienia aplikacji nic samo nie zmieniło dźwięku.
+Dźwięk zmieniony ręcznie, więc tak zostaje
+Wzmocnienie użyte ostatnio przy tej głośności
+Zapisz razem wzmocnienie, korektor i głośności
+Dotknij sceny, by jej użyć, zmienić ją lub usunąć. Każda scena włącza się płynnie przez dwie sekundy.
+Usunąć tę scenę? Reguły, które jej używają, też zostaną usunięte.
+Wzmocnienie jest niższe niż w scenie z powodu najwyższego wzmocnienia, na które teraz pozwalasz.
+Android nie pozwolił zmienić jednej z głośności. Powodem może być tryb Nie przeszkadzać.
+Trochę głośniej, z wyraźniejszym basem i głosami ponad szum drogi. Wybierz przed jazdą.
+Podbija cichą mowę i ścisza dudnienie, do wykładów i lekcji nagranych z daleka.
+Wyrównuje głos lektora i łagodzi ostre dźwięki, do długiego słuchania.
+Bez wzmocnienia, więc ciche i głośne fragmenty różnią się tak, jak je nagrano.
+Więcej basu i trochę wzmocnienia. Wzmocnienie nie przekroczy +6 dB, aż wybierzesz inną scenę lub wyłączysz wzmocnienie. Jak głośno to jest, nadal zależy od głośnika, więc zachowaj odległość.
+Ułatwia słyszenie bardzo cichych głosów. Nagłe głośne dźwięki są hamowane, ale nie całkowicie, więc zacznij od małej głośności.
+Bez wzmocnienia i dodatkowego basu, bo aparaty słuchowe już dopasowują dźwięk do ciebie. Tylko wyrównuje cichą i głośną mowę. To nie jest ustawienie medyczne.
+Gdy pasuje kilka reguł, liczy się ta najwyżej na liście. Przesuwaj strzałkami. Gdy reguła się kończy, wraca twój dźwięk. Jeśli zmienisz dźwięk ręcznie, twoja zmiana zostaje.
+Reguły nigdy nie wzmacniają ponad +12 dB, a dźwięk rośnie powoli. Aby oszczędzać baterię, DownBooster sprawdza otwartą aplikację tylko, gdy zaczyna się dźwięk. Każda aplikacja sama podaje rodzaj dźwięku, a niektóre się mylą lub go nie podają.
+Aby wiedzieć, która aplikacja jest otwarta, DownBooster potrzebuje „dostępu do danych o użyciu”. Włączasz go w ustawieniach telefonu. To, co widzi, zostaje na tym telefonie.
+Początek i koniec nie mogą być takie same.
+Potem wszystko jest jak przedtem. Jeśli w międzyczasie zmienisz dźwięk, zmiana zostaje, a czas przestaje się liczyć.
+Do pożyczania telefonu. Zmiany wzmocnienia, korektora i efektów nie są zapisywane, a po wyłączeniu wraca twój dźwięk. Reguły czekają. Głośności i inne ustawienia nie są chronione.
+Pauza przy rozmowach, odpoczynek, bateria
+Także przy rozmowach przez internet. Na Androidzie 11 i starszym zauważane są tylko rozmowy, które coś przerywają.
+Pamięta wzmocnienie wybrane przy każdej głośności i powoli je przywraca, gdy wracasz do tej głośności, do +12 dB. Wyłączenie tego je usuwa.
+Liczy czas, gdy coś gra przy włączonym wzmocnieniu. Przerwa 10 minut zaczyna od nowa. Nie mierzy głośności.
+Powiadomienia DownBooster są wyłączone, więc przypomnień nie można pokazać.
+Słuchasz od około %1$d minut. Trochę ciszy dobrze zrobi uszom.
+Od około %1$d minut nic nie grało.
+Każde urządzenie może mieć własne najwyższe wzmocnienie.
+Ogranicza wzmocnienie na każdym urządzeniu. Korektor może tylko ściszać, a wzmocnienie basów jest wyłączone. Ta strona, twoje urządzenia, resetowanie i przywracanie wymagają PIN-u. To, co dziecko zmieni w dźwięku, jest zapominane po wyłączeniu blokady.\n\nNie ogranicza głośności samego telefonu, a kto może otworzyć ustawienia telefonu, może usunąć aplikację lub jej dane.
+Co najmniej 4 cyfry. Jeśli zapomnisz PIN, jedyne wyjście to usunięcie danych aplikacji w ustawieniach telefonu, co usuwa wszystko, co tu zapisano.
+Dwa PIN-y się różnią. Nic nie zablokowano.
+Blokada rodzicielska pozwala najwyżej na %1$s.
+To urządzenie ma limit %1$s ustawiony w „Moje urządzenia”.
+Każde urządzenie ma własny dźwięk. Dotknij, aby zmienić nazwę, ograniczyć wzmocnienie lub współdzielić dźwięk. Urządzenia Bluetooth i USB pojawiają się, gdy zmieniasz dźwięk, kiedy grają.
+To urządzenie będzie odtąd używać dźwięku tamtego, a jego własny zostanie usunięty. Zmiany na którymkolwiek dotyczą obu.
+Z czym urządzenie Bluetooth lub USB zaczyna przy pierwszym użyciu.
+Pozwala aplikacji do automatyzacji sterować wzmocnieniem. Mogą to tylko aplikacje, którym dasz tajny klucz, i nigdy ponad +12 dB.
+W drugiej aplikacji wyślij intent jako broadcast:\n\nAction: %1$s\nPackage: %2$s\nClass: %3$s\nExtra “key”: %4$s\nExtra “do”: jedno z tych słów\nExtra “value”: tylko tam, gdzie zaznaczono\n\non: włącz wzmocnienie\noff: wyłącz je\npause, resume: zatrzymaj i wznów\nboost: value to wzmocnienie w dB, od 0 do 12\nscene: value to nazwa sceny\ntimer: value to minuty do wyłączenia, 0 to nigdy\n\nNie dawaj klucza nikomu innemu. Polecenia są odrzucane w trybie gościa i przy blokadzie rodzicielskiej. Android często zabrania włączać wzmocnienie, gdy DownBooster jest w tle; reszta działa, gdy jest włączone. Co się stało, zobaczysz w „Dlaczego dźwięk się zmienił?”.
+Nowy klucz (stary przestanie działać)
+Polecenie z innej aplikacji nie zadziałało: %1$s
+Inna aplikacja wysłała polecenie ze złym kluczem. Odrzucono.
+Głośność aplikacji, sceny, reguły, blokada, głos
+• Nowe narzędzia dźwięku: dostrajanie, czyszczenie mętnego lub syczącego dźwięku krok po kroku, osobne krzywe dla każdego ucha, precyzyjne punkty i korekcja słuchawek.\n\n• Lista presetów ma więcej presetów, wyszukiwanie, foldery i kody QR do udostępniania.\n\n• Sceny i reguły zmieniają dźwięk wg aplikacji, urządzenia lub pory dnia. Blokada rodzicielska ogranicza wzmocnienie.\n\n• „Dlaczego nie ma dźwięku?” w Ustawieniach szuka powodu i prowadzi do rozwiązania.\n\n• Strona Test potrafi znaleźć brzęczenie, zmierzyć opóźnienie Bluetooth, dostroić głośnik i dużo więcej.\n\n• Wyłącznik czasowy może poczekać na koniec utworu. Powiadomienie, widżety, kafelki i pływający przycisk potrafią więcej.\n\n• W ustawieniach można szukać. Przytrzymaj, by zobaczyć, co robi. Kropka oznacza twoje zmiany.\n\n• Kopie zapasowe mogą mieć hasło, a aplikacja przed każdą aktualizacją zachowuje kopię ustawień.\n\n• Nowość: tryb prosty, łatwa konfiguracja, więcej motywów, pokręteł i obrazów widma oraz jaszczurka.
+Przytrzymaj ustawienie, by zobaczyć, co robi. Kropka oznacza zmiany.
+Zapisz, przywróć, zobacz zmiany, zresetuj
+Te różnią się od nowej instalacji. Dotknij, by przeczytać o nim lub przywrócić.
+Wszystkie ustawienia są jak po nowej instalacji.
+Jak daleko sięga regulacja wzmocnienia. Powyżej +12 dB dźwięk może się zniekształcać i może zaszkodzić słuchowi i głośnikowi.
+Jak mocne są wzmocnienie basów i subbas, gdy ich suwaki są na 100%.
+Ostrzega, zanim wzmocnienie pierwszy raz przekroczy +12 dB. Do czasu zgody zatrzymuje się na tym poziomie.
+Jak mocno telefon wibruje, gdy obracasz regulator.
+Mocniejsze kolory tekstu, obramowań i elementów.
+Duży tekst pokazuje procenty, a mały dB. Zwykle jest odwrotnie.
+Przyciski odtwarzania, pauzy, następnego i poprzedniego na dole stron Wzmocnienie i Korektor.
+Wyższe suwaki łatwiej ustawić dokładnie. Niższe zostawiają więcej miejsca na resztę.
+Jak wygląda panel dźwięku. Nie wpływa na dźwięk.
+Pokazuje tylko regulację wzmocnienia i przełącznik. Inne ustawienia zostają bez zmian.
+Oszczędza trochę baterii: bez słupków widma, pulsującego światła i ruchomych stron. Dźwięk bez zmian.
+Zostaw tę stronę otwartą podczas prób. Ona dalej sprawdza.
+Nie znaleziono niczego, co wycisza ten telefon. Głośność w odtwarzającej aplikacji lub sam film może być na zerze.
+DownBooster wyciszył multimedia, bo telefon jest w trybie cichym lub wibracji.
+Nie przeszkadzać jest ustawione na całkowitą ciszę. Blokuje też muzykę.
+Trwa rozmowa lub aplikacja używa mikrofonu jak przy rozmowie. Do jej końca muzyka może być niesłyszalna lub bardzo cicha.
+Dźwięk idzie do %1$s, nie do głośnika tego telefonu. Czy jest włączone, blisko i podgłośnione?
+Dźwięk idzie do urządzenia na kablu lub USB, nie do głośnika telefonu. Wyjmij wtyczkę i włóż ponownie. Jeśli nic nie jest podłączone, w gnieździe może być kurz.
+Głośność %1$s jest w DownBooster ustawiona na zero.
+Balans jest do końca w lewo. Prawa strona milczy lub prawie milczy.
+Balans jest do końca w prawo. Lewa strona milczy lub prawie milczy.
+Android gra to samo po obu stronach (dźwięk mono), więc surround i osobna krzywa prawego ucha nie zabrzmią zgodnie z zamysłem.
+Balans Androida nie jest na środku. Dodaje się do balansu w tej aplikacji.
+Korektor mocno wszystko ścisza.
+„%1$s” działało wcześniej na tym telefonie. Teraz używana jest inna metoda wzmocnienia.
+Wzmocnienie jest wstrzymane. Słyszysz oryginalny dźwięk.
+DownBooster jest wyłączony, więc teraz nic nie zmienia w dźwięku.
+Wstrzymuje inne aplikacje na kilka sekund. Jeśli słyszysz pomruk, telefon działa, a powód leży w aplikacji, która ma grać.
+Pomruk nie może teraz zagrać. Być może trwa rozmowa.
+Jeśli pomruku też nie słychać, uruchom telefon ponownie. Potem spróbuj bez słuchawek i bez etui zakrywającego głośnik.
+Usuwa wszystkie efekty DownBooster i tworzy je od nowa. Ustawienia zostają. Dźwięk wraca powoli.
+DownBooster jest wyłączony, więc nie ma efektów, które mogłyby być zepsute. Jeśli brakuje wzmocnienia, najpierw go włącz.
+Wszystkie efekty usunięto i utworzono od nowa. Pomaga to, gdy telefon lub inna aplikacja je zaburzy.
+Telefon przyjął je wszystkie. Jeśli nadal nie słychać różnicy, użyj strony Test.
+Problem nadal występuje. Zamknij inne aplikacje dźwiękowe lub uruchom telefon ponownie. Jeśli to nie pomoże, zgłoś to.
+Ostatnie awarie, od najnowszych. Zostają na telefonie, chyba że je udostępnisz.
+DownBooster dwa razy uległ awarii tuż po starcie. Powodem może być któreś z twoich ustawień, więc działa teraz jak nowy. Twoje ustawienia są zapisane, ale nieużywane. Zmiany zrobione teraz przepadną po normalnym uruchomieniu.\n\nMożesz spróbować swoich ustawień ponownie albo wrócić do ich wcześniejszej kopii.
+DownBooster sam zachowuje kopie przed każdą aktualizacją i przywróceniem. Zostają na tym telefonie.
+Nie ma jeszcze kopii. Pierwsza powstanie przed następną aktualizacją aplikacji.
+Nie udało się zapisać kopii ustawień. Pamięć może być pełna. Ustawienia nie zostały zmienione.
+Z hasłem nikt nie przeczyta pliku bez niego. Jeśli je zapomnisz, pliku nie da się już otworzyć. Zostaw oba pola puste, aby zapisać bez hasła.
+Hasła się różnią. Nic nie zapisano.
+Nic nie zapisano, bo hasło w międzyczasie zostało zapomniane. Spróbuj ponownie. Pusty plik możesz usunąć.
+Wzmocnienie i dźwięk (wyjścia i urządzenia: %1$d)
+To jest w pliku. To, co wybierzesz, zastąpi obecne; reszta zostanie. Aplikacja uruchomi się ponownie z wyłączonym wzmocnieniem. Kopia dotychczasowych ustawień trafi do „Wcześniejsze ustawienia”.
+Nic nie wybrano, więc nic się nie zmieniło.
+„%1$s” powstało dla %2$s. Tutaj może brzmieć źle.
+Aktualizacja może zmienić sposób, w jaki telefon traktuje efekty dźwiękowe. Test pokaże, czy wzmocnienie nadal dociera do głośnika.
+Włącz muzykę. Potem powoli obracaj duży regulator, aż będzie wystarczająco głośno. Przełącznik u góry włącza i wyłącza wszystko.
+Ostrożnie. Bardzo głośny dźwięk może zaszkodzić słuchowi i głośnikowi. Jeśli trzeszczy, zmniejsz trochę wzmocnienie.
+Brak dźwięku lub różnicy? Dotknij koła zębatego u góry, potem „Dlaczego nie ma dźwięku?”.\n\nCoś trudno usłyszeć, np. mowę? Łatwa konfiguracja zada kilka pytań i ustawi dźwięk za ciebie.
+DownBooster na jednej stronie\n\n1. Włącz muzykę lub film.\n2. Otwórz DownBooster i obracaj duży regulator, aż będzie wystarczająco głośno. 0 dB to normalny dźwięk.\n3. Przełącznik u góry włącza i wyłącza wzmocnienie. „Słuchaj oryginału” pozwala porównać.\n4. Korektor: wybierz preset albo sam podnoś i obniżaj niskie i wysokie dźwięki.\n5. Trudno nadążyć za mową? Na stronie Korektor dotknij „Cicho i głośno” i wybierz „Wyraźne głosy”.\n6. Wzmocnienie działa dalej po wyjściu z aplikacji. Jej powiadomienie ma przyciski głośniej, ciszej i zatrzymaj.\n7. Brak dźwięku? Dotknij koła zębatego, potem „Dlaczego nie ma dźwięku?”.\n\nUwaga: głośny dźwięk przez długi czas szkodzi słuchowi. Jeśli trzeszczy, ścisz.\n\nDownBooster jest darmowy, bez reklam i nie może korzystać z internetu.
+Pyta, co trudno ci usłyszeć, i ustawia pod to korektor. To nie jest badanie słuchu.
+Korektor zostanie tak ustawiony. Zastąpi twoją krzywą dla używanego wyjścia. Wzmocnienie zostaje bez zmian.
+Prawa strona ciszej, by lewa się wybijała
+Lewa strona ciszej, by prawa się wybijała
+Włącz coś znanego i posłuchaj chwilę. Wszystko możesz później zmienić na stronie Korektor.
+Muzyka i filmy dają różne dźwięki po lewej i po prawej. Z jednym uchem lub jedną słuchawką część z nich umyka.\n\nAndroid może połączyć obie strony: otwórz ustawienia ułatwień dostępu i włącz „Dźwięk mono”. Często jest w sekcji Słuch lub Dźwięk.\n\nNie używaj do tego balansu. On tylko ścisza jedną stronę i nie przenosi jej dźwięków na drugą.\n\nJeśli słuch nagle się pogorszył, jak najszybciej idź do lekarza.
+Po godzinie słuchania z włączonym wzmocnieniem powiadomienie proponuje przerwę. Dziesięć minut ciszy zaczyna godzinę od nowa. Strona Sceny ma inne czasy.
+Zmieniaj po jednej rzeczy i słuchaj. Głośnik i każda para słuchawek pamiętają własne ustawienia. Tylko „Pełniejszy bas przy cichym słuchaniu” jest wspólne dla wszystkich.
+Korektor jest wyłączony, więc większości z tego nie słychać. Włącz go u góry strony Korektor.
+Ten telefon nie ma efektu, którego potrzebują te elementy.
+Ten telefon nie potrafi traktować zakresów dźwięku osobno. Dlatego „Złagodź ostre dźwięki” i „Zwarty bas” tutaj oraz „Cicho i głośno” na stronie Korektor nic nie robią. Reszta działa.
+Cofa to, co wybrano tu dla używanego głośnika lub słuchawek. „Pełniejszy bas przy cichym słuchaniu” zostaje bez zmian.
+Ciche i głośne fragmenty zostają takie, jak je nagrano.
+Trochę pomaga cichej mowie, a muzykę zostawia prawie bez zmian.
+Do hałaśliwych miejsc i trudnej do śledzenia mowy. Muzyka brzmi z tym płasko.
+Do podcastów i audiobooków. Podbija mowę i ścisza dudnienie i syk wokół niej. Nie dla muzyki.
+Hamuje wybuchy i podbija mowę, więc nie trzeba sięgać do głośności.
+Powoli wyrównuje ciche i głośne utwory. Nie zna następnego, więc pierwsze sekundy mogą się różnić.
+Wydobywa ciche fragmenty, np. w muzyce klasycznej. Szum tła też rośnie.
+Hamuje syczące S i przeszywające nuty, ale tylko wtedy, gdy są głośne.
+Ciepło lub jasno, ostre dźwięki, stare nagrania
+Przesuwa całe brzmienie ku niskim lub wysokim nutom.
+Dźwięk mętny lub głuchy? W lewo. Cienki? W prawo.
+Podbija najwyższe nuty, dla bardziej otwartego brzmienia.
+„Dudnienie” ścisza najgłębsze buczenie i łupnięcia, a z nimi subbas. „Stare nagranie” ścisza też najwyższe nuty, gdzie jest najwięcej syku. Syk i trzaski w samej muzyce zostają.
+Zwarty bas, mniej trzasków, pełniej przy cichym
+Zachowuje uderzenie bębna i skraca dudnienie po nim.
+Niżej działa tylko na głębokie nuty. Wyżej pasuje do małych głośników. Słychać to, gdy wzmocnienie basów jest podkręcone.
+Pomaga, gdy głośnik trzeszczy lub brzęczy przy dużym wzmocnieniu.
+Uszy gubią bas, gdy jest cicho. To dodaje go przy małej głośności multimediów i odejmuje, gdy podgłaśniasz.
+Wybiera, gdzie działa wirtualizator. Najpierw zwiększ wirtualizator na stronie Korektor. Najniższe nuty zawsze zostają na środku.
+Wzmocnienie rośnie przez kilka sekund zamiast skakać, także gdy muzyka rusza po przerwie. Zmniejszanie działa zawsze od razu.
+Po takim czasie słuchania ze wzmocnieniem powoli ono maleje, o pół dB na minutę. Dziesięć minut ciszy lub podkręcenie wzmocnienia je przywraca. Nie mierzy to głośności przy uszach.
+Hamuje najgłośniejsze momenty. „Łagodny” jest cichszy i czystszy. „Głośny” jest trochę głośniejszy i może trzeszczeć.
+Obniża wszystko o tyle, o ile podbija najmocniejsze ustawienie korektora lub basów. Czyściej, ale ciszej.
+Atak, powrót i prawdziwe wartości limitera
+Atak to szybkość, z jaką hamowany jest głośny dźwięk, a powrót to szybkość, z jaką to się kończy. Zakresy przed limiterem są proporcjonalne. Krótki powrót może brzmieć szorstko, a długi atak przepuszcza trzaski na szczytach.
+Włącz wzmocnienie, aby zobaczyć wartości używane przez telefon.
+Odczytane z telefonu, dla lewej strony. Android nie mówi, ile jest w tej chwili hamowane. Działa w krokach co %1$.0f ms.
+%1$s: od %2$.1f dB, stosunek %3$.1f do 1, atak %4$.0f ms, powrót %5$.0f ms, podbicie %6$.1f dB
+Te narzędzia tworzą własne dźwięki, po jednym naraz. Zaczynają cicho, używają głośności multimediów i kończą, gdy opuszczasz ten ekran. Wzmocnienie się wtedy wstrzymuje, chyba że właśnie je testujesz.
+Nie udało się odtworzyć dźwięku. Rozmowa lub inna aplikacja może używać wyjścia.
+Test przerwano. Powodem może być rozmowa, inna aplikacja albo zmiana wyjścia lub głośności. Spróbuj ponownie.
+Najpierw nasłuch pokoju. Prosimy o ciszę.
+Nasłuch trwa. Prosimy o ciszę i nie ruszaj telefonu.
+Dźwięk nie odróżniał się dość od tła. Podgłośnij trochę multimedia lub znajdź cichsze miejsce i spróbuj ponownie.
+To za głośno dla mikrofonu, więc wynik byłby błędny. Ścisz multimedia i spróbuj ponownie.
+Sprawdź, czy każda strona gra swój dźwięk
+Trzy nuty grają tylko po wybranej stronie.
+Czy obie strony grają tak samo, czy jedna ciszej? Telefon może mieć dźwięk mono lub inny balans. Android nie mówi tego tej aplikacji, ale możesz sprawdzić w ustawieniach ułatwień dostępu. Wiele głośników Bluetooth i niektóre telefony mają tylko jeden głośnik.
+Jedna nuta, przemiatanie, niskie nuty, brzęczenie i woda w głośniku
+Jeden czysty ton. Wybierz niżej jego wysokość. Wysokie tony są cichsze, by chronić uszy. Jeśli nie słyszysz bardzo wysokiego tonu, nie podgłaśniaj.
+Przesuwa się od 20 do 16000 Hz. Usłyszysz, gdzie zaczynają i kończą się możliwości głośnika lub uszu.
+Opada od 160 do 20 Hz. Dotknij „Zostań tutaj”, gdy przestaniesz go słyszeć. To mniej więcej najniższa nuta, jaką usłyszysz na tym głośniku. Brzęczenie zamiast nuty to znak, że głośnik się męczy.
+Rośnie powoli od 50 do 1000 Hz. Gdy coś brzęczy, dotknij „Zostań tutaj” i dotykaj rzeczy w pobliżu, aż ucichnie. Wysokość dostroisz poniżej.
+Niski ton przez 30 sekund, który może wytrząsnąć kilka kropel z otworu głośnika. Trzymaj otwór w dół. Powoli zwiększaj głośność. Nie osuszy wnętrza telefonu i nie naprawi uszkodzeń. Jeśli telefon mocno zamókł, wyłącz go i nie ładuj.
+Znajdź, gdzie ten głośnik przestaje być głośniejszy
+Gra pomruk mocny jak muzyka i podnosi wzmocnienie krok po kroku, do maksimum, na które teraz pozwalasz. Mikrofon słyszy, o ile naprawdę robi się głośniej. Robi się głośno, więc nie trzymaj telefonu przy uszach. Potem wzmocnienie wraca jak było. Działa z głośnikiem telefonu, przy obecnej głośności multimediów.
+Powyżej %1$s ten głośnik prawie nie jest głośniejszy. Do tego miejsca naprawdę zyskujesz %2$s.
+Robiło się coraz głośniej, łącznie o %1$s. Przy tej głośności multimediów nie osiągnięto limitu.
+Wzmocnienie nie pogłaśnia tego głośnika przy tej głośności multimediów. Jest już na granicy.
+Zmieniono maksymalne wzmocnienie. Dotyczy też słuchawek. Zmienisz to w Ustawieniach.
+Mikrofon proponuje krzywą korektora
+Gra nuty o jednakowej sile i słucha, które wychodzą za głośno lub za cicho. Połóż telefon tam, gdzie słuchasz, w cichym pokoju. Mikrofony telefonów to nie przyrządy pomiarowe: mają własne brzmienie, którego nikt tu nie odejmie. Traktuj wynik jako punkt wyjścia i ufaj uszom.
+Ta krzywa wyrównuje część tego, co usłyszał mikrofon. Nut za niskich dla głośnika nie podbija.
+To, co słyszy mikrofon, służy tylko do tego wyniku. Nie jest zapisywane, a aplikacja nie ma dostępu do internetu.
+Proponuje łagodną krzywą dla twoich uszu. To nie badanie medyczne.
+To nie jest badanie medyczne i nie może wykryć ani wykluczyć utraty słuchu. Jeśli martwisz się o słuch, idź do lekarza.\n\nUżyj słuchawek w cichym pokoju. Każdy ton zaczyna od ciszy i rośnie małymi krokami. Dotknij „Słyszę”, gdy tylko go zauważysz. Jest 12 krótkich rund. Jeśli nic nie słyszysz, po prostu czekaj. Wynik zależy też od słuchawek i nie jest zapisywany.
+Nie było jeszcze nic słychać. Ten sam ton zaczyna od nowa.
+Ta krzywa lekko podbija tony zauważone później niż inne.
+Niektóre odpowiedzi mocno się różniły, więc może być niedokładna. Cichszy pokój pomaga.
+Nagraj głośnik bez wzmocnienia i ze wzmocnieniem
+Gra kawałek muzyki dwa razy, najpierw bez, potem z obecnym wzmocnieniem i korektorem, i nagrywa oba mikrofonem. Potem możesz je porównać. Działa z głośnikiem telefonu.
+Przez około 13 sekund mikrofon nagrywa wszystko w pokoju, także głosy. Nagrania nie są zapisywane: znikają po opuszczeniu ekranu.
+Ze wzmocnieniem było %1$s w porównaniu z wcześniejszym. Oba nagrania grają przy tym samym ustawieniu, więc różnica jest prawdziwa.
+Jak późno dźwięk dociera do słuchawek
+Najpierw piszczy głośnik telefonu, potem słuchawki lub głośnik Bluetooth. Mikrofon słyszy, o ile później dociera ten drugi. Przyłóż jedną słuchawkę do mikrofonu na dole telefonu. To, co słyszy, służy tylko do wyniku i nie jest zapisywane.
+Najpierw podłącz słuchawki Bluetooth lub przewodowe.
+Nasłuch słuchawek. Trzymaj jedną słuchawkę przy mikrofonie.
+Około %1$d ms później niż głośnik telefonu. Poniżej 40 ms mało kto to zauważa. Aplikacje wideo często ukrywają opóźnienie, gry nie mogą.
+Sygnałów z obu nie słychać było wyraźnie, więc nie ma wyniku. Pogłośnij trochę oba i spróbuj ponownie albo użyj światła poniżej.
+Bez mikrofonu: światło błyska raz na sekundę. Przesuwaj suwak, aż błysk i sygnał zbiegną się. Suwak pokaże opóźnienie z dokładnością do 50 ms.
+Wypróbuj presety lub porównaj dźwięk dwóch urządzeń
+Krótki utwór stworzony przez aplikację gra w kółko. Wszystkie wersje są mniej więcej równie głośne, więc porównujesz barwę, nie głośność. Twoje ustawienia zostają bez zmian.
+Każde słuchawki i głośnik mają własny dźwięk. Porównaj tu dwa. Słyszysz ich korektor, basy i subbas na tym, co jest teraz podłączone, a nie same słuchawki.
+Na razie tylko jedno urządzenie ma własny dźwięk. Podłącz inne i zmień jego dźwięk.
+%1$s: basy %2$d%%, subbas %3$d%%, surround %4$d%%
+Którą część muzyki pogłośniono?
+Porównaj oryginał ze zmienioną muzyką i wybierz część, która bardziej się wybija. Głęboki bas słabo słychać na głośniku telefonu, więc użyj słuchawek.
+Ścisz basy lub głosy, by grać razem
+Ścisza korektorem jedną część całej muzyki, aby można ją było samemu zagrać lub zaśpiewać. Robi się cichsza, ale nie znika, bo inne instrumenty grają w tym samym zakresie. Zostaje włączone po wyjściu, aż to przywrócisz.
+Ton do strojenia gra jeden dźwięk. Większość muzyki używa A 440 Hz.
+Naciśnij kilka klawiszy naraz, by zagrać akord. Przez Bluetooth słychać je z opóźnieniem.
+Stały dźwięk do relaksu, z wyłącznikiem czasowym
+Tylko dla komfortu. To nie leczenie problemów ze snem, szumów usznych ani niczego innego. Słuchaj cicho. Kończy się po opuszczeniu ekranu i wycisza, gdy czas minie.
+Używane wyjście i co mówi o nim Android
+Zwykła częstotliwość dotyczy głównego wyjścia telefonu. Android nie mówi aplikacjom, z jaką częstotliwością i jakością naprawdę wysyła Bluetooth.
+Wybierz część do zachowania. Zapisze się jako nowe nagranie, a oryginał zostanie.
+Oba śledzą widmo na stronie Wzmocnienie, więc go potrzebują i działają tylko, gdy ta strona jest otwarta.
+Zapisz to jako preset, a znajdziesz to jednym dotknięciem.
+Żaden telefon nie potrzebuje do tego internetu. Bez aparatu możesz wysłać tekst, jak chcesz.
+Zeskanuj to aparatem drugiego telefonu i skopiuj tekst. W DownBooster na tamtym wybierz „Ustawienia z tekstu” i wklej go.
+Zapisanych rzeczy jest za dużo na kod QR. Udostępnij je jako tekst albo użyj „Zapisz wszystkie ustawienia”, by utworzyć plik.
+Ten tekst nie zawiera ustawień DownBooster.
+DownBooster jest dziś o rok starszy. Dziękujemy, że tu jesteś.
 Dlaczego nie jest głośniej?
 Niektóre telefony ignorują efekt oferowany przez Androida. W ustawieniach zmień metodę wzmocnienia na zaawansowaną i zmierz różnicę na stronie Test.
 Dlaczego powyżej +12 dB różnica jest mała?

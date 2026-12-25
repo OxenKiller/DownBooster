@@ -36,6 +36,11 @@ class SpectrumView(context: Context, attrs: AttributeSet?) : View(context, attrs
     private var drawnPeak = peak
     private var drawnAverage = average
 
+    /** Called with each beat of the music, stronger ones closer to 1. */
+    var onBeat: ((Float) -> Unit)? = null
+    private var usual = 0f
+    private var beatAt = 0L
+
     private val tick = object : Runnable {
         override fun run() {
             val source = visualizer ?: return
@@ -123,20 +128,34 @@ class SpectrumView(context: Context, attrs: AttributeSet?) : View(context, attrs
     private fun measureLoudness() {
         val top = (loudness.mPeak / 100f).coerceIn(SpectrumPainter.SILENT, 0f)
         val now = (loudness.mRms / 100f).coerceIn(SpectrumPainter.SILENT, 0f)
+        listenForBeat(1 - now / SpectrumPainter.SILENT)
         peak = maxOf(top, peak - 0.6f, SpectrumPainter.SILENT)
         average = if (now <= SpectrumPainter.SILENT && average < SpectrumPainter.SILENT + 1) now else average + (now - average) * 0.3f
     }
 
+    /** A beat is when the bass, or the whole sound where only that is known, is suddenly stronger than it usually is. */
+    private fun listenForBeat(strength: Float) {
+        val more = strength - usual
+        usual += more * if (more > 0) 0.25f else 0.1f
+        val now = SystemClock.uptimeMillis()
+        if (more < 0.1f || now - beatAt < SHORTEST_BEAT_MS) return
+        beatAt = now
+        onBeat?.invoke((0.4f + more * 2).coerceAtMost(1f))
+    }
+
     private fun measure(rate: Int) {
         val hzPerBin = rate.toFloat() / fft.size
+        var bass = 0f
         for (i in 0 until BARS) {
             val from = (EDGES_HZ[i] / hzPerBin).toInt().coerceIn(1, fft.size / 2 - 1)
             val to = (EDGES_HZ[i + 1] / hzPerBin).toInt().coerceIn(from + 1, fft.size / 2)
             var peak = 0f
             for (bin in from until to) peak = maxOf(peak, hypot(fft[2 * bin].toFloat(), fft[2 * bin + 1].toFloat()))
             val height = sqrt(peak / 128).coerceIn(0f, 1f) // Loud notes stand out, quiet ones still show.
+            if (EDGES_HZ[i] < BASS_HZ) bass = maxOf(bass, height)
             bars[i] = maxOf(height, bars[i] - 0.08f) // Rise at once, fall slowly.
         }
+        listenForBeat(bass)
     }
 
     override fun onDraw(canvas: Canvas) {
@@ -171,6 +190,8 @@ class SpectrumView(context: Context, attrs: AttributeSet?) : View(context, attrs
 
     private companion object {
         const val BARS = 24
+        const val BASS_HZ = 130f
+        const val SHORTEST_BEAT_MS = 200L
         /** Between the bars, from 40 Hz to 16 kHz. */
         val EDGES_HZ = FloatArray(BARS + 1) { 40f * 400f.pow(it / BARS.toFloat()) }
     }

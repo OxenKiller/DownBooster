@@ -71,7 +71,6 @@ Bu telefonda bunday sozlamalar sahifasi yoʻq.
 Telefon ovozsiz yoki tebranish rejimida boʻlganda karnaydagi media tovushini oʻchiradi. Kuchaytirgich yoki tovush tugmalari paneli yoniq paytda ishlaydi.
 Chastotalar koʻp boʻlsa, boshqaruv aniqroq boʻladi. Kengaytirilgan usul hammasini ijro etadi; boshqa usullar ularni telefonning oʻz chastotalariga moslaydi. Baʼzi telefonlarda eng past chastotalar qisman ustma-ust tushadi.
 Ixtiyoriy. Faqat jiringlash yoki bildirishnoma tovushini ovozsizgacha tushirish uchun.
-Ixtiyoriy. Faqat kuchaytiriladigan ilovalarni tanlaganingizda qaysi ilova ochiqligini koʻrish uchun.
 Ixtiyoriy, uni faqat kompyuter bera oladi. Ilovalarni alohida kuchaytirish uchun har birining tovushini topadi.
 Vaqt chizigʻida chizing: chapdan oʻngga 2 soniya, qancha baland boʻlsa, shuncha kuchli. Yoki tugmalar bilan, soniyaning oʻndan biri boʻyicha tuzing.
 Vaqt chizigʻida chizing: chapdan oʻngga 2 soniya. Bu telefon faqat bir xil kuchda tebranadi, shuning uchun past, oʻrta va yuqori bir xil seziladi.
@@ -92,7 +91,6 @@ Telefonni USB orqali nosozliklarni tuzatish yoqilgan holda kompyuterga ulang va 
 Ixtiyoriy. Faqat Shizuku ilovasidan foydalansangiz: DownBooster undan siz tanlagan oʻzgarishlarni soʻrashi mumkin.
 %1$s ishlamayotgan boʻlishi mumkin: Android bu ilova toʻxtatilishidan oldingi effektlarni hali ushlab turibdi. Telefonni qayta yoqing yoki oʻrniga alohida ilovalarni kuchaytiring.
 Qoʻshing, olib tashlang yoki koʻchiring. Yopish tugmasi boʻlmasa, panelni yopish uchun uning tashqarisiga bosing.
-Bir nechta ilova birga, har bir ilova tovushi, ovoz oʻzgartirgich
 Suzuvchi tugma, tovush paneli, tovush tugmalari
 Muammo haqida xabar, maslahatlar, savollar, litsenziya
 Chastotalar soni, saqlangan sozlamalar, import, nusxalash
@@ -111,6 +109,336 @@ Suzuvchi tugma oʻchirildi. Uni Sozlamalarda qayta yoqishingiz mumkin.
 Suzuvchi tugma yashirildi. DownBoosterni ochganingizda qaytadi.
 %1$s uchun boshqa ekvalayzer ham yoqilgan. U bu yerda tanlaganingiz ustiga qoʻshiladi, shuning uchun sozlamalaringiz notoʻgʻri eshitilishi yoki ishlamayotgandek tuyulishi mumkin. Uni %1$s sozlamalarida, odatda Ekvalayzer boʻlimida oʻchiring va qayta ijro eting.
 Bu barcha sozlamalar, saqlangan sozlamalar toʻplamlari, tebranish naqshlari va ovoz yozuvlarini oʻchirib tashlaydi, keyin ilovani yangi oʻrnatilgandek boshlaydi. Buni ortga qaytarib boʻlmaydi. Avval saqlamoqchi boʻlganlaringizni eksport qiling yoki ulashing. Android ruxsatlari oʻzgarmaydi.
+Hali boshqa hech bir qurilmaning oʻz tovushi yoʻq. Bluetooth va USB qurilmalar ular ijro etayotganda tovushni oʻzgartirsangiz qoʻshiladi.
+Bu qurilma uchun saqlangan tovush oʻchirilsinmi? Keyingi safar u turi uchun umumiy tovush bilan boshlaydi.
+Bu barcha sozlamalaringiz va tayyor sozlamalaringizni fayldagilari bilan almashtiradi. Ovoz yozuvlari oʻchiriladi va kuchaytirgich oʻchiriladi.
+Aniq ovozlar yoqilgan, ekvalayzer ham u bilan birga
+Avval “Tugmalar va imo-ishoralar” ostida bir nechta sozlama tanlang.
+“Keyingi sozlama” shularni birin-ketin almashtiradi. U plitka va tugma sifatida hamda ilova belgisini bosib turganda chiqadi.
+Bosib turing: asli, taxminan bir xil balandlikda
+Balandroq tovush yaxshiroq boʻlmasa ham, koʻpincha yaxshiroq tuyuladi. Bu asl tovushni taxminan bir xil balandlikda ijro etadi, shunda tovushning oʻzini taqqoslaysiz. Balandlik taxminiy va farq qilishi mumkin. Aniq boʻlmaganda asli biroz pastroq boʻladi.
+Bu kuchaytirish usuli va sozlamalar bilan imkonsiz.
+Bu telefonda bunga mos harakat datchigi yoʻq.
+Ovozsiz qilindi. Yana eshitish uchun tovushni balandlating.
+100 gacha media tovushi. 101 dan 200 gacha toʻliq tovush va tobora koʻproq kuchaytirish.
+Tasodifiy bosish kuchaytirishni toʻxtatib qoʻymasligi uchun.
+Ikki marta bosish bilan panel bir marta bosilganda biroz keyinroq ochiladi.
+Keyingi sozlama uchun ekran chetidan oʻrtaga tez suring, oldingisi uchun teskari tomonga. Tugmani koʻchirish uchun sekin torting.
+Tugma har bir ilovada uni qoʻygan joyingizni eslab qoladi. Foydalanish maʼlumotlariga ruxsat kerak.
+Qaysi ilova ochiqligini bilish uchun DownBooster foydalanish maʼlumotlariga ruxsat soʻraydi. U buni faqat tugma joyini tanlash uchun ishlatadi va telefoningizdan hech narsa chiqib ketmaydi. Keyingi sahifada DownBooster-ni tanlab, ruxsat bering.
+Ixtiyoriy. Faqat kuchaytiriladigan ilovalarni tanlayotganda yoki suzuvchi tugmaning har ilovada oʻz joyi boʻlganda qaysi ilova ochiqligini koʻrish uchun.
+“Tafsilotlarni yashirish” faqat telefoningiz qulf ekranida shaxsiy bildirishnomalarni yashirsa ishlaydi. “Umuman koʻrsatmaslik” ekran qulfi oʻrnatilgan boʻlsa, doim ishlaydi.
+Uchtagacha tugma tanlang. “Toʻxtatish” DownBooster-ni oʻchiradi. Uyqu taymeri 30 daqiqadan boshlanadi, har bosishda yana 10 daqiqa qoʻshiladi. “Juda baland” darhol 6 dB pasaytiradi. “Eshitilmayapti” Aniq ovozlarni yoqadi yoki oʻchiradi.
+Faqat uchtasiga joy bor. Avval bittasini olib tashlang.
+Aks holda tovush panelini ochadi. Ikkita plitka bor: biri kuchaytirishni yoqadi va oʻchiradi, ikkinchisi keyingi sozlamaga oʻtadi. Ularni telefonning tezkor sozlamalarini tahrirlab qoʻshing.
+0% da vidjetlarning foni boʻlmaydi. Uchta oʻlcham bor.
+Telefonni bir necha marta qattiq silkiting. Yana eshitish uchun tovushni balandlating. Bu va keyingisi faqat kuchaytirgich yoqiqligida ishlaydi, batareyani biroz sarflaydi va baʼzi telefonlarda ekran oʻchiqligida toʻxtaydi.
+Telefonni bir soniyaga ekrani bilan pastga qoʻying. Koʻtarganda tovush qayta boshlanmaydi, shunda hech narsa toʻsatdan baland chiqmaydi.
+Ikkala tugmani birga qisqa bosing. Bu yuqoridagi yorliqlardagi ijro yoki pauza oʻrnini egallaydi. Uzoqroq bosib turish Androidga qoladi.
+Tovushni oʻzgartirish uchun ustiga chizing. Keyingi sozlama uchun pastdagi nomni bosing.
+Paneldagi slayder yoki tugmani bosib turish endi uni siljitmaydi.
+“Avtomatik” panelni tovush tugmalari ochgan boʻlsa, bir necha soniyadan keyin yopadi. Aks holda tashqarisiga bosmaguningizcha ochiq turadi.
+Har birining oʻz sozlamalari bor. Kuchaytirish koʻrsatilmaydi, chunki DownBooster eslab qolmasa, u 0 dan boshlanadi. Oʻz nomiga ega alohida qurilmalar farq qilishi mumkin.
+“Bu yerga nusxalash” hozir ishlatilayotgan tovushni kuchaytirishsiz oladi.
+Bu %1$s uchun ekvalayzer, bas va boshqa tovush sozlamalarini hozir ishlatilayotganlari bilan almashtiradi.
+Oʻrtasida toʻxtash oʻrniga qoʻshiq tugashini 15 daqiqagacha kutadi. Pleyer Androidga qoʻshiq uzunligini aytishi kerak; radioning oxiri yoʻq. Tovush baribir undan oldin asta pasayadi.
+Android qoʻshiq yana qancha davom etishini faqat bildirishnomalarni koʻra oladigan ilovalarga aytadi. DownBooster birortasini ham oʻqimaydi: Android 12 dan boshlab u Androidga hech qanday bildirishnoma yubormaslikni ham aytadi. Ruxsat faqat taymer tugay deganda qoʻshiqning uzunligi va joyini soʻrash uchun ishlatiladi.\n\nRoʻyxatdan DownBooster-ni tanlab, ruxsat bering.
+Eng chuqur notalarni koʻproq his qilasiz. Kichik karnaylar ularni chala olmaydi va buzib yuborishi mumkin.
+Chuqur silkinish kamayadi, masalan film portlashlaridan. Qolgani tozaroq boʻladi.
+Nogʻora va bas gitara kuchliroq uradi. Ortiqchasi gumburlaydi.
+Nogʻora va bas yengilroq. Juda kami ingichka eshitiladi.
+Ovozlar va cholgʻular toʻlaroq va yaqinroq eshitiladi. Ortiqchasi telefondagidek boʻladi.
+Ovozlar va cholgʻular orqaga chekinadi. Juda kami boʻsh eshitiladi.
+Soʻzlarni tushunish osonroq. Ortiqchasi charchatadi.
+Tovush mayinroq va kamroq charchatadi, lekin soʻzlarni tushunish qiyinroq.
+Tarelkalar va mayda tafsilotlar ajralib turadi. Ortiqchasi keskin va vishillagan boʻladi.
+Vishillash va keskinlik kamroq. Juda kami xira eshitiladi.
+Bu egri chiziq tekis yoki deyarli tekis. U tovushni oʻzgarishsiz qoldiradi.
+Bu egri chiziqqa bas kuchi, aniq nuqtalar va quloqchin tuzatishi qoʻshiladi. Ustunlar ustidagi ingichka chiziq hammasini birga koʻrsatadi.
+Telefon karnaylari bunchalik chuqur notalarni chala olmaydi. Buncha bas ularda buzilishga olib kelishi mumkin. Buning uchun quloqchin yaxshiroq.
+%1$s %2$s ga koʻtarilgan. Bu juda kuchli va buzilishi mumkin. Yarmi koʻpincha yaxshiroq eshitiladi.
+Ikki qoʻshni chastota bir-biridan juda uzoq, bu gʻayritabiiy eshitilishi mumkin. Egri chiziq vositalaridagi “Silliqlash” yordam beradi.
+Bu chastota qulflangan. Uni egri chiziq vositalarida ochishingiz mumkin.
+Egri chiziqlarni bir necha soniya tinglab, keyin oʻzgartirsangiz, ular shu yerda paydo boʻladi.
+Ustunlar ustidan quloqni tanlab, uning chizigʻini oʻzgartiring. Tayyor sozlamalar va egri chiziq vositalari ham faqat oʻsha quloqni oʻzgartiradi. Aniq nuqtalar va quloqchin tuzatishi ikkala quloq uchun. Quloqlarni farqlash uchun musiqa stereo boʻlishi kerak.
+DownBooster ishlata olmay tashlab ketgan qatorlar: %1$d. Natija aslidan farq qilishi mumkin.
+Har bir quloqchin tovushni biroz oʻzgartiradi. Oʻlchovlardan tayyorlangan tuzatish buni tekislaydi. U oʻz ekvalayzeringiz ostida ishlaydi, egri chizigʻingiz oʻzgarmaydi. Ekvalayzer oʻchiqligida ham yoqiq qoladi.
+Faqat hozir ulangan %1$s uchun saqlandi.
+Shu ulanish turi uchun saqlandi. Telefon bu qaysi quloqchinligini ayta olmaydi, shuning uchun nomini bilolmaydigan boshqalari ham shu tuzatishni oladi.
+Tovush hozir telefonning oʻz karnayidan chiqyapti. Avval quloqchinni ulang, aks holda tuzatish karnay uchun saqlanadi.
+%1$s. Filtr yoki nuqtalar: %2$d. Tuzatish hech bir tonni balandlatmasligi uchun hammasi %3$.1f dB pasaytirildi.
+Bunda ParametricEQ yoki GraphicEQ sozlamalari yoʻq.
+Bepul AutoEq loyihasida minglab quloqchinlar uchun tuzatishlar bor. U yerdan aynan oʻz modelingizni topib, ParametricEQ yoki GraphicEQ matnini nusxalang yoki faylni saqlang. DownBooster-ning oʻzi hech qachon internetga chiqmaydi.
+Tovushni oʻzgartirmoqchi boʻlgan joyga nuqtani torting. 0 ga qaytarish uchun ikki marta bosing. Nuqtalar ekvalayzer chastotalari bilan birga ishlaydi.
+Haqiqiy telefonlar taxminan 94 Hz, baʼzilari 47 Hz qadam bilan ishlaydi. Shuning uchun taxminan 300 Hz dan pastda, soyali qismda mayda tafsilotlar saqlanmaydi: tor shakllar kengayib zaiflashadi, qoʻshnilar qoʻshilib ketadi.
+Aniq nuqtali egri chiziq: %1$d. Quyidagi boshqaruvlardan foydalaning.
+Eng yuqori nuqtangiz qancha koʻtarilsa, buni shuncha pasaytiring. Shunda baland musiqa buzilmasdan kuchini saqlaydi.
+Tovushda nimadir notoʻgʻrimi? Qadamma-qadam tuzating
+Yaxshi biladigan musiqa yoki videoni qoʻying. Bitta narsani tanlang va oʻzgarishni darhol eshiting. Hech narsa yoʻqolmaydi: doim ortga qaytishingiz mumkin.
+Hech narsa ijro etilmayapti. Avval musiqa qoʻying, aks holda oʻzgarishni eshitolmaysiz.
+Bu yerda oʻzgaradigan narsa yoʻq. Chastotalar qulflangan yoki allaqachon chegarada.
+Oʻzgarish bilan eshityapsiz. Oldingisini tinglash
+Avvalgidek eshityapsiz. Oʻzgarishni tinglash
+Yaxshiroqmi? Sizni bezovta qilgan narsaga quloq tuting. Pastroq tovush avvaliga yomonroq tuyulishi mumkin.
+Past nutqni koʻtaradigan Aniq ovozlarni ham yoqish
+Bas guvillab, hamma narsani bosib ketyapti. Bu gumburlaydigan notalarni pasaytiradi.
+Hammasi parda ortidagidek qoʻshilib ketyapti. Bu bas va ovozlar orasida joy ochadi.
+Nogʻora va bas yetishmayapti. Telefon karnaylari chuqur notalarni chala olmaydi, shuning uchun u yerda ular chala oladigan eng past notalar koʻtariladi.
+Musiqa yoki shovqin soʻzlarni bosib ketyapti. Bu soʻzlarni aniq qiladigan tovushlarni koʻtarib, bosayotganlarini pasaytiradi.
+Tovush kichik va iliqligi yoʻq. Bu ovoz va cholgʻular diapazonini toʻldiradi.
+Ovozlar siqilgandek, burundan chiqayotgandek. Bu tovushning oʻrtasini pasaytiradi.
+Baland joylar quloqni ogʻritadi yoki charchatadi. Bu quloq eng sezgir boʻlgan diapazonni yumshatadi.
+Har bir S va tarelka ajralib chiqyapti. Bu faqat oʻsha tor diapazonni pasaytiradi.
+Tovush koʻrpa ostidan chiqayotgandek. Bu yuqori tafsilotlarni qaytaradi.
+Kontrast, kattaroq boshqaruv, bir qoʻl, kam harakat
+Baʼzi ranglarni ajrata olmaydiganlar uchun. Oʻlchagichning baland qismiga chiziqchalar yoki qalinroq chiziq ham qoʻshiladi. Bu spektrning “Choʻqqi va oʻrtacha” va “Strelka” rasmlari uchun.
+Bu ilovadagi matnlar va tugmalar. Tor ekranda ular faqat hammasi sigʻadigan darajada kattalashadi.
+Telefonni bir qoʻlda ushlaganda yetish osonroq.
+Planshet yoki yonlama turgan telefon joyidan foydalanadi. Tor ekranda hech narsa oʻzgarmaydi.
+Slayder yoki regulyatordan tashqari istalgan joyda yonga tez suring.
+Klaviaturada: chap va oʻng slayderni suradi, Page up va Page down uzoqroq suradi, Home eng pastga qoʻyadi. Ctrl bilan 1, 2, 3 yoki 4 varaqni ochadi.
+Yorugʻ rejimga bir mavzu, qorongʻi rejimga boshqasi
+Rasm tanlang, oʻz mavzuingiz uning ranglarini oladi. Rasmning oʻzi saqlanmaydi.
+Faylda ranglar hamda regulyator va spektr rasmlari boʻladi. Ranglari biror narsani koʻrinmas qiladigan fayl qabul qilinmaydi.
+Bu oʻzingiz yaratgan mavzu oʻrnini egallaydi.
+Ilova belgisi, kaltakesak, maxsus kunlar, boshlanish rasmi
+Bosh ekranga biroz vaqt kerak boʻlishi mumkin. Belgini u yerga oʻzingiz qoʻygan boʻlsangiz, qayta qoʻyishingiz kerak boʻlishi mumkin.
+Kuchaytirish sahifasi ostida yashaydi va kuchaytirishingiz turgan joyga yuradi. Kuchaytirgich oʻchiqligida uxlaydi, kuchaytirish juda baland boʻlsa quloqlarini asraydi. U spektr rasmi sifatida raqsga ham tushadi va tovush panelida ham oʻtiradi. Har bir mavzuning oʻz kaltakesagi bor.
+Ilova ochilganda bir necha soniya qor, koʻrshapalaklar, yuraklar yoki konfetti: dekabr va yanvar boshida, oktyabr oxirida, 14-fevralda va Yangi yilda.
+Barcha rasmlar musiqaga uning kuchaytirishdan oldingi holicha ergashadi. “Choʻqqi va oʻrtacha”, “Strelka”, “Vulqon” va “Raqsga tushayotgan kaltakesak” qanchalik balandligini, qolganlari past va yuqori notalarni koʻrsatadi.
+Kuchaytirishni foiz oʻrniga 0 dan 11 gacha koʻrsatadi. Tovush avvalgidan balandlashmaydi.
+Har bir qadamda telefoningizning oʻz klavish tovushi. Telefon ovozsiz boʻlsa, u ham jim.
+Buni yoqqaningizdan boshlab va faqat shu telefonda hisoblanadi. Vaqtlar taxminiy.
+Regulyatorni aynan 100% ga yoki oxirigacha burganingizda nimadir boʻlishi mumkin. Bu tovushda hech narsani oʻzgartirmaydi.
+Yuklanish ekrani oʻtkazib yuborildi. Yuklaydigan narsa yoʻq edi.
+Effekt ishlamasa, avval qisqa sheʼr chiqadi. Haqiqiy sabab doim uning ostida.
+Hammasi sozlandi. Bu yerda boshqa qiladigan ish yoʻq.\n\nBu ilovani yoping, oʻzingiz yoqtirgan narsani qoʻying va butun bir qoʻshiq davomida slayderlarga qaramang.
+DownBooster\nBoʻsh vaqtda yaratilgan, hamma uchun bepul.\n\nRollarda\nUchta qizil ustun\nBitta kaltakesak\n\nKoʻmak berganlar\nAndroid, Kotlin va Shizuku\n\nVa eng avvalo\nSiz hamda hozir eshitadigan musiqangizni yaratganlar.\n\nBu ilovani yaratishda hech qanday reklama koʻrilmadi.
+Serial koʻrish uchun, nutq birinchi oʻrinda
+Oʻyinlar uchun: kamroq guvillash, qadamlar diapazoni kuchliroq
+Yomgʻir va uyquga ketish uchun boshqa tovushlarga, vishillashsiz
+Bosib ketadigan narsa yoʻqligida, xotirjam
+Stakanning boʻsh jarangini biroz kamaytiradi
+Karnay yopilganda tiniqlikni qaytaradi
+Gʻilof olib qoʻygan tiniqlikni qaytaradi
+Yuqoriga chiqyapmiz, shiftda mittigina karnay
+Hech narsa topilmadi. Bas, iliq, aniq yoki mayin kabi boshqa soʻzni sinang.
+Avval kuchaytirgichni yoqing. Keyin sozlamani tanlamasdan tinglashingiz mumkin.
+Bas, virtualizator va Aniq ovozlarni ham hozirgidek qilish
+Bas, virtualizator va Aniq ovozlarni ham saqlash
+Ulashilgan sozlamani, GraphicEQ egri chizigʻini yoki Equalizer APO yoxud AutoEq filtrlar roʻyxatini qoʻying.
+Bu matnda ishlatsa boʻladigan sozlama yoʻq.
+Bundan buyon balandroq chiqadigan sozlamalar pasaytiriladi. Qanchaga ekani taxminiy, chunki bu musiqangiz va karnayga bogʻliq. Hech narsa balandlatilmaydi.
+Buni boshqa telefon kamerasi bilan skanerlab, matnni nusxalang. U yerdagi DownBooster-da “Tayyor sozlamalar”ni oching, yuqoridagi menyuni bosib, “Matndan qoʻshish”ni tanlang. Izohlar ulashilmaydi.
+Bu sozlama QR kod uchun juda uzun. Uni matn qilib ulashishingiz mumkin.
+Import DownBooster fayllarini, GraphicEQ egri chiziqlarini hamda Equalizer APO va AutoEq filtr roʻyxatlarini oʻqiydi.
+Ishlatish uchun sozlamani bosing.\n\nTinglash uchun bosib turing. Qoʻyib yuborsangiz, oʻz tovushingiz qaytadi.\n\nSozlama yonidagi uch nuqtada qolgan hammasi bor: sevimlilar, ulashish va jildlar.\n\nQidiruv nomlar, izohlar va jildlarni hamda tovushni tasvirlovchi soʻzlarni topadi: bas, chuqur, iliq, aniq, jarangdor, mayin, ingichka yoki sokin.\n\nJoylar va vaziyatlar uchun sozlamalar boshlangʻich nuqtadir. Ular telefoningizda oʻlchanmagan.
+Sahna bu nomli tovush. Qoidalar tovushni oʻzi oʻzgartirishi mumkin, lekin faqat kuchaytirgich yoqiqligida. U oʻchiqligida bu yerdagi hech narsa hech nima qilmaydi.
+Ilova ishga tushgandan beri tovushni hech narsa oʻzicha oʻzgartirmadi.
+Tovushni oʻzingiz oʻzgartirdingiz, shuning uchun shunday qoladi
+Shu balandlikda oxirgi marta ishlatgan kuchaytirishingiz
+Kuchaytirish, ekvalayzer va tovushlarni birga saqlash
+Sahnani ishlatish, oʻzgartirish yoki oʻchirish uchun bosing. Har bir sahna ikki soniyada ravon kiradi.
+Bu sahna oʻchirib tashlansinmi? Uni ishlatadigan qoidalar ham oʻchiriladi.
+Hozir ruxsat bergan eng yuqori kuchaytirishingiz sababli kuchaytirish sahnadagidan pastroq.
+Android tovushlardan birini oʻzgartirishga ruxsat bermadi. Bunga “Bezovta qilinmasin” sabab boʻlishi mumkin.
+Biroz balandroq, yoʻl shovqini ustida aniqroq bas va ovozlar. Haydashdan oldin tanlang.
+Uzoqdan yozilgan maʼruza va darslar uchun past nutqni koʻtarib, guvillashni pasaytiradi.
+Uzoq tinglash uchun oʻquvchi ovozini tekislab, keskin tovushlarni yumshatadi.
+Kuchaytirishsiz, shunda past va baland joylar qanday yozilgan boʻlsa, shunday farq qiladi.
+Koʻproq bas va biroz kuchaytirish. Boshqa sahna tanlamaguningizcha yoki kuchaytirgichni oʻchirmaguningizcha kuchaytirish +6 dB dan oshmaydi. Bu qanchalik balandligi baribir karnayingizga bogʻliq, shuning uchun undan biroz uzoqroq turing.
+Juda past ovozlarni eshitishni osonlashtiradi. Toʻsatdan baland tovushlar ushlab qolinadi, lekin toʻliq emas, shuning uchun past ovozdan boshlang.
+Kuchaytirish va qoʻshimcha bas yoʻq, chunki eshitish apparatingiz tovushni sizga allaqachon moslaydi. U faqat past va baland nutqni tekislaydi. Bu tibbiy sozlama emas.
+Bir nechta qoida mos kelsa, roʻyxatda eng yuqoridagisi hisobga olinadi. Uni strelkalar bilan suring. Qoida tugaganda oʻz tovushingiz qaytadi. Tovushni oʻzingiz oʻzgartirsangiz, oʻzgarishingiz qoladi.
+Qoidalar hech qachon +12 dB dan oshirmaydi va tovush asta balandlashadi. Batareyani tejash uchun DownBooster qaysi ilova ochiqligiga faqat tovush boshlanganda qaraydi. Har bir ilova qanday tovush chalayotganini oʻzi aytadi, baʼzilari notoʻgʻri aytadi yoki aytmaydi.
+Qaysi ilova ochiqligini bilish uchun DownBooster-ga “foydalanish maʼlumotlariga ruxsat” kerak. Uni telefon sozlamalarida yoqasiz. U koʻrgan narsalar shu telefonda qoladi.
+Boshlanishi va tugashi bir xil boʻlolmaydi.
+Keyin hammasi avvalgidek boʻladi. Shu orada tovushni oʻzgartirsangiz, oʻzgarishingiz qoladi va vaqt endi hisoblanmaydi.
+Telefonni birovga berib turish uchun. Kuchaytirish, ekvalayzer va effektlardagi oʻzgarishlar saqlanmaydi, buni oʻchirsangiz oʻz tovushingiz qaytadi. Qoidalar kutadi. Tovush balandliklari va boshqa sozlamalar himoyalanmaydi.
+Qoʻngʻiroqda pauza, quloqlarga dam, batareyani tejash
+Internet orqali qoʻngʻiroqlar uchun ham. Android 11 va undan eskisida faqat ijroni toʻxtatadigan qoʻngʻiroqlar seziladi.
+Har bir balandlikda tanlagan kuchaytirishingizni eslab qoladi va oʻsha balandlikka qaytganingizda uni +12 dB gacha asta qaytaradi. Buni oʻchirsangiz, ular unutiladi.
+Kuchaytirgich yoqiqligida biror narsa ijro etilgan vaqtni sanaydi. 10 daqiqalik tanaffus uni qaytadan boshlaydi. U qanchalik balandligini oʻlchamaydi.
+DownBooster uchun bildirishnomalar oʻchirilgan, shuning uchun eslatmalarni koʻrsatib boʻlmaydi.
+Siz taxminan %1$d daqiqadan beri tinglayapsiz. Biroz sukunat quloqlaringizga foydali.
+Taxminan %1$d daqiqadan beri hech narsa ijro etilmadi.
+Har bir qurilmaning oʻz eng yuqori kuchaytirishi boʻlishi mumkin.
+Har bir qurilmada kuchaytirishni cheklaydi. Ekvalayzer tovushlarni faqat pasaytira oladi, bas kuchi esa oʻchiq qoladi. Bu sahifa, qurilmalaringiz, asl holiga qaytarish va tiklash uchun PIN kerak. Bola tovushda oʻzgartirgan narsalar qulfni oʻchirganingizda unutiladi.\n\nU telefonning oʻz tovush balandligini cheklamaydi va telefon sozlamalarini ocha oladigan kishi ilovani yoki uning maʼlumotlarini oʻchirishi mumkin.
+Kamida 4 ta raqam. Uni unutsangiz, yagona yoʻl telefon sozlamalarida ilova maʼlumotlarini oʻchirishdir, bu esa bu yerda saqlagan hamma narsangizni oʻchiradi.
+Ikkala PIN har xil. Hech narsa qulflanmadi.
+Bolalar qulfi %1$s dan oshirishga ruxsat bermaydi.
+Siz “Qurilmalarim” ostida bu qurilmani %1$s bilan cheklagansiz.
+Har bir qurilma oʻz tovushini saqlaydi. Nomini oʻzgartirish, kuchaytirishini cheklash yoki tovushni umumiy qilish uchun bittasini bosing. Bluetooth va USB qurilmalar ular ijro etayotganda tovushni oʻzgartirsangiz paydo boʻladi.
+Bu qurilma bundan buyon boshqasining tovushini ishlatadi va oʻzinikisi oʻchiriladi. Shunda har qaysisidagi oʻzgarish ikkalasiga ham tegishli boʻladi.
+Bluetooth yoki USB qurilma birinchi marta ishlatilganda boshlanadigan tovush.
+Avtomatlashtirish ilovasiga kuchaytirgichni boshqarish imkonini beradi. Buni faqat maxfiy kalitni bergan ilovalaringiz qila oladi va hech qachon +12 dB dan oshirmaydi.
+Boshqa ilovada intent-ni broadcast sifatida yuboring:\n\nAction: %1$s\nPackage: %2$s\nClass: %3$s\nExtra “key”: %4$s\nExtra “do”: shu soʻzlardan biri\nExtra “value”: faqat aytilgan joyda\n\non: kuchaytirgichni yoqish\noff: oʻchirish\npause, resume: toʻxtatish va davom ettirish\nboost: value dB dagi kuchaytirish, 0 dan 12 gacha\nscene: value sahna nomi\ntimer: value oʻchguncha daqiqalar, 0 hech qachon\n\nKalitni boshqa hech kimga bermang. Mehmon rejimi va bolalar qulfida buyruqlar rad etiladi. DownBooster fonda boʻlganda Android koʻpincha kuchaytirgichni yoqishni taqiqlaydi; yoqilgandan keyin qolgan hammasi ishlaydi. Nima boʻlganini “Tovush nega oʻzgardi?” ostida koʻrishingiz mumkin.
+Yangi kalit yaratish (eskisi ishlamay qoladi)
+Boshqa ilovadan kelgan buyruq ishlamadi: %1$s
+Boshqa ilova notoʻgʻri kalit bilan buyruq yubordi. U rad etildi.
+Ilova boʻyicha tovush, sahnalar, qoidalar, bolalar qulfi, ovoz oʻzgartirgich
+• Yangi tovush vositalari: tovushni nozik sozlang, boʻgʻiq yoki vishillagan tovushni qadamma-qadam tozalang, har quloqqa alohida egri chiziq, aniq nuqtalar va quloqchin tuzatishi.\n\n• Tayyor sozlamalar roʻyxatida koʻproq sozlama, qidiruv, jildlar va ulashish uchun QR kodlar bor.\n\n• Sahnalar va qoidalar tovushni ilova, qurilma yoki vaqtga qarab oʻzgartiradi. Bolalar qulfi kuchaytirishni cheklaydi.\n\n• Sozlamalardagi “Nega tovush yoʻq?” sababni qidirib, yechimga olib boradi.\n\n• Sinov sahifasi diringlashni topadi, Bluetooth kechikishini oʻlchaydi, karnayni sozlaydi va yana koʻp narsa qiladi.\n\n• Uyqu taymeri qoʻshiq tugashini kutishi mumkin. Bildirishnoma, vidjetlar, plitkalar va suzuvchi tugma koʻproq ish qiladi.\n\n• Sozlamalardan qidirish mumkin. Nima qilishini koʻrish uchun bittasini bosib turing. Nuqta siz oʻzgartirganlarni belgilaydi.\n\n• Zaxiralarga parol qoʻyish mumkin va ilova har yangilanishdan oldin sozlamalaringiz nusxasini saqlaydi.\n\n• Yangi: oddiy rejim, oson sozlash, koʻproq mavzular, regulyator va spektr rasmlari hamda kaltakesak.
+Nima qilishini koʻrish uchun sozlamani bosib turing. Nuqta siz oʻzgartirganlarni belgilaydi.
+Saqlash, tiklash, oʻzgarganini koʻrish, asl holi
+Bular yangi oʻrnatilgandagidan farq qiladi. Haqida oʻqish yoki qaytarish uchun bittasini bosing.
+Bu yerdagi barcha sozlamalar yangi oʻrnatilgandagidek.
+Kuchaytirish boshqaruvi qayergacha borishi. +12 dB dan yuqorida tovush buzilishi mumkin, u eshitishingizga va karnayga zarar yetkazishi mumkin.
+Boshqaruvlari 100% da boʻlganda bas kuchi va sub-bas qanchalik kuchli.
+Kuchaytirish birinchi marta +12 dB dan oshishidan oldin ogohlantirish koʻrsatadi. Uni qabul qilmaguningizcha kuchaytirish oʻsha yerda toʻxtaydi.
+Boshqaruvni burganingizda telefon qanchalik kuchli tebranishi.
+Matn, chegaralar va boshqaruvlar uchun kuchliroq ranglar.
+Katta yozuv foizni, kichigi dB ni koʻrsatadi. Odatda aksincha.
+Kuchaytirish va Ekvalayzer sahifalari pastida ijro, pauza, keyingi va oldingi tugmalari.
+Uzunroq slayderlarni aniq sozlash osonroq. Kaltalari qolganlarga koʻproq joy qoldiradi.
+Tovush panelining koʻrinishi. Tovushga taʼsir qilmaydi.
+Faqat kuchaytirish boshqaruvi va yoqish/oʻchirish kalitini koʻrsatadi. Boshqa sozlamalaringiz oʻzgarmaydi.
+Batareyani biroz tejaydi: spektr ustunlari, nafas oluvchi nur va harakatlanuvchi sahifalar yoʻq. Tovush oʻzgarmaydi.
+Sinab koʻrayotganda bu sahifani ochiq qoldiring. U qidirishda davom etadi.
+Bu telefonni jim ushlab turgan narsa topilmadi. Ijro etayotgan ilovadagi tovush yoki videoning oʻzi nolda boʻlishi mumkin.
+Telefon ovozsiz yoki tebranish rejimida boʻlgani uchun DownBooster media tovushini oʻchirdi.
+“Bezovta qilinmasin” toʻliq sukunatga sozlangan. U musiqani ham toʻsadi.
+Qoʻngʻiroq yoki mikrofonni qoʻngʻiroqdek ishlatadigan ilova ishlayapti. U tugagunicha musiqa jim yoki juda past boʻlishi mumkin.
+Tovush telefon karnayiga emas, %1$s ga ketyapti. U yoqilganmi, yaqiningizdami va ovozi balandmi?
+Tovush telefon karnayiga emas, kabel yoki USB qurilmaga ketyapti. Shtekerni sugʻurib, qayta tiqing. Hech narsa ulanmagan boʻlsa, uyada chang boʻlishi mumkin.
+Siz DownBooster-da %1$s tovushini nolga qoʻygansiz.
+Balans butunlay chapda. Oʻng tomon jim yoki deyarli jim.
+Balans butunlay oʻngda. Chap tomon jim yoki deyarli jim.
+Android ikkala tomonda bir xil tovush chalyapti (mono audio), shuning uchun surround va oʻng quloqning alohida chizigʻi moʻljaldagidek eshitilmaydi.
+Androidning oʻz balansi markazda emas. U bu ilovadagi balansga qoʻshiladi.
+Ekvalayzer hamma narsani ancha pastlatyapti.
+“%1$s” bu telefonda avval ishlagan. Hozir boshqa kuchaytirish usuli ishlatilmoqda.
+Kuchaytirish pauzada. Siz asl tovushni eshityapsiz.
+DownBooster oʻchiq, shuning uchun hozir tovushda hech narsani oʻzgartirmaydi.
+Boshqa ilovalarni bir necha soniyaga toʻxtatadi. Guvillash eshitsangiz, bu telefon ishlayapti va sabab ijro etishi kerak boʻlgan ilovada.
+Guvillashni hozir chalib boʻlmaydi. Balki qoʻngʻiroq ketayotgandir.
+Guvillash ham eshitilmasa, telefonni qayta yoqing. Shundan keyin quloqchinsiz va karnayni yopadigan gʻilofsiz sinab koʻring.
+DownBooster-ning barcha effektlarini olib tashlab, qaytadan yaratadi. Sozlamalaringiz qoladi. Tovush asta qaytadi.
+DownBooster oʻchiq, demak buzilishi mumkin boʻlgan effektlari yoʻq. Kuchaytirish yoʻq boʻlsa, avval uni yoqing.
+Barcha effektlar olib tashlanib, qayta yaratildi. Telefon yoki boshqa ilova ularni buzganda bu yordam beradi.
+Telefon hammasini qabul qildi. Hali ham farq eshitmasangiz, Sinov sahifasidan foydalaning.
+Bu hali ham muammo. Boshqa tovush ilovalarini yoping yoki telefonni qayta yoqing. Yordam bermasa, iltimos, bu haqda xabar bering.
+Oxirgi qulashlar, avval yangilari. Ulashmaguningizcha bu telefoningizda qoladi.
+DownBooster ishga tushgach darrov ikki marta quladi. Sozlamalaringizdan biri sabab boʻlishi mumkin, shuning uchun u hozir yangidek ishlayapti. Oʻz sozlamalaringiz hali saqlangan, lekin ishlatilmayapti. Odatdagidek boshlaganingizda hozir qilgan oʻzgarishlaringiz yoʻqoladi.\n\nSozlamalaringizni yana sinab koʻrishingiz yoki ularning oldingi nusxasiga qaytishingiz mumkin.
+DownBooster har yangilanish va har tiklashdan oldin oʻzi nusxa saqlaydi. Ular shu telefonda qoladi.
+Hali nusxa yoʻq. Birinchisi ilovaning keyingi yangilanishidan oldin yaratiladi.
+Sozlamalaringiz nusxasini saqlab boʻlmadi. Xotira toʻlgan boʻlishi mumkin. Sozlamalaringiz oʻzgartirilmadi.
+Parol qoʻyilsa, faylni usiz hech kim oʻqiy olmaydi. Uni unutsangiz, faylni boshqa ochib boʻlmaydi. Parolsiz saqlash uchun ikkala maydonni boʻsh qoldiring.
+Ikkala parol har xil. Hech narsa saqlanmadi.
+Parol oraliqda unutilgani uchun hech narsa saqlanmadi. Iltimos, qayta urinib koʻring. Boʻsh faylni oʻchirib tashlashingiz mumkin.
+Kuchaytirish va tovush (chiqish va qurilmalar: %1$d)
+Faylda shular bor. Tanlaganingiz hozirgisining oʻrnini egallaydi, qolgani qoladi. Ilova kuchaytirgich oʻchiq holda qayta ishga tushadi. Shu paytgacha boʻlgan sozlamalaringiz nusxasi “Oldingi sozlamalar” ostida saqlanadi.
+Hech narsa tanlanmadi, shuning uchun hech narsa oʻzgarmadi.
+“%1$s” %2$s uchun yaratilgan. Bu yerda notoʻgʻri eshitilishi mumkin.
+Yangilanish telefonning tovush effektlari bilan ishlashini oʻzgartirishi mumkin. Sinov kuchaytirish karnayingizga hali ham yetib borayotganini koʻrsatadi.
+Musiqa qoʻying. Keyin yetarlicha baland boʻlguncha katta regulyatorni asta burang. Yuqoridagi kalit hammasini yoqadi va oʻchiradi.
+Ehtiyot boʻlib oshiring. Juda baland tovush eshitishingizga va karnayga zarar yetkazishi mumkin. Shitirlasa, kuchaytirishni biroz pasaytiring.
+Tovush yoʻqmi yoki farq sezilmayaptimi? Yuqoridagi tishli gʻildirakni, keyin “Nega tovush yoʻq?”ni bosing.\n\nNutq kabi biror narsani eshitish qiyinmi? Oson sozlash bir necha savol berib, tovushni siz uchun sozlaydi.
+DownBooster bir sahifada\n\n1. Musiqa yoki video qoʻying.\n2. DownBooster-ni ochib, yetarlicha baland boʻlguncha katta regulyatorni burang. 0 dB oddiy tovush.\n3. Yuqoridagi kalit kuchaytirishni yoqadi va oʻchiradi. “Asl tovush” taqqoslash imkonini beradi.\n4. Ekvalayzer: tayyor sozlamani tanlang yoki past va yuqori tovushlarni oʻzingiz koʻtarib tushiring.\n5. Nutqni ilgʻash qiyinmi? Ekvalayzer sahifasida “Past va baland tovushlar”ni bosib, “Aniq ovozlar”ni tanlang.\n6. Ilovadan chiqsangiz ham kuchaytirgich ishlayveradi. Bildirishnomasida balandroq, pastroq va toʻxtatish tugmalari bor.\n7. Tovush yoʻqmi? Tishli gʻildirakni, keyin “Nega tovush yoʻq?”ni bosing.\n\nEhtiyot boʻling: uzoq vaqt baland tovush eshitishga zarar yetkazadi. Shitirlasa, pasaytiring.\n\nDownBooster bepul, reklamasiz va internetdan foydalana olmaydi.
+Nimani eshitish qiyinligini soʻrab, ekvalayzerni shunga moslaydi. Bu eshitish testi emas.
+Ekvalayzer shunga moslanadi. U ishlatilayotgan chiqish chizigʻi oʻrnini egallaydi. Kuchaytirish oʻzgarmaydi.
+Chap tomon ajralib tursin deb oʻng tomon pastroq
+Oʻng tomon ajralib tursin deb chap tomon pastroq
+Oʻzingiz bilgan biror narsani qoʻyib, biroz tinglang. Keyin hammasini Ekvalayzer sahifasida oʻzgartirishingiz mumkin.
+Musiqa va filmlar chap va oʻngga har xil tovush qoʻyadi. Bitta quloq yoki bitta quloqchin bilan ularning bir qismini eshitmay qolasiz.\n\nAndroid ikkala tomonni birlashtira oladi: maxsus imkoniyatlar sozlamalarini ochib, “Mono audio”ni yoqing. U koʻpincha Eshitish yoki Audio ostida boʻladi.\n\nBuning uchun balansdan foydalanmang. U faqat bir tomonni pasaytiradi, uning tovushlarini ikkinchisiga oʻtkazmaydi.\n\nEshitishingiz toʻsatdan yomonlashgan boʻlsa, iltimos, darhol shifokorga koʻrining.
+Kuchaytirgich yoqiqligida bir soat tinglagandan keyin bildirishnoma tanaffus taklif qiladi. Oʻn daqiqalik sukunat soatni qaytadan boshlaydi. Sahnalar sahifasida boshqa vaqtlar bor.
+Bir vaqtda bitta narsani oʻzgartirib tinglang. Karnay va har bir quloqchin oʻz sozlamalarini eslab qoladi. Faqat past ovozda toʻlaroq bas hammasi uchun bir xil.
+Ekvalayzer oʻchirilgan, shuning uchun bularning koʻpi eshitilmaydi. Uni Ekvalayzer sahifasi tepasida yoqing.
+Bu telefonda bu boshqaruvlarga kerakli effekt yoʻq.
+Bu telefon tovushning alohida diapazonlarini ayri-ayri qayta ishlay olmaydi. Shuning uchun bu yerdagi “Keskin tovushlarni yumshatish” va “Zich bas” hamda Ekvalayzer sahifasidagi “Past va baland tovushlar” hech narsa qilmaydi. Qolgani ishlaydi.
+Bu hozir ishlatilayotgan karnay yoki quloqchin uchun shu yerda tanlaganlaringizni bekor qiladi. Past ovozda toʻlaroq bas oʻzgarmaydi.
+Past va baland joylar qanday yaratilgan boʻlsa, shunday qoladi.
+Past nutqqa biroz yordam beradi va musiqani deyarli oʻzgartirmaydi.
+Shovqinli joylar va ilgʻash qiyin nutq uchun. Musiqa u bilan yassi eshitiladi.
+Podkast va audiokitoblar uchun. Nutqni koʻtarib, atrofidagi guvillash va vishillashni pasaytiradi. Musiqa uchun emas.
+Portlashlarni ushlab, nutqni koʻtaradi, shunda tovush tugmasiga qoʻl choʻzishga hojat qolmaydi.
+Past va baland qoʻshiqlarni asta tekislaydi. U keyingi qoʻshiqni bila olmaydi, shuning uchun dastlabki soniyalar baribir farq qilishi mumkin.
+Klassik musiqadagi kabi mayin parchalarni koʻtaradi. Fon shovqini ham balandlashadi.
+Vishillagan S va chiyildoq notalarni ushlab qoladi, lekin faqat ular baland boʻlgan paytda.
+Iliq yoki jarangdor, keskin tovushlar, eski yozuvlar
+Butun tovushni past yoki yuqori notalar tomon suradi.
+Tovush boʻgʻiq yoki xirami? Chapga suring. Ingichkami? Oʻngga.
+Ochiqroq tovush uchun eng yuqori notalarni koʻtaradi.
+“Guvillash” eng chuqur guvillash va dukurlarni, ular bilan sub-basni ham pasaytiradi. “Eski yozuv” vishillash eng koʻp boʻladigan eng yuqori notalarni ham pasaytiradi. Musiqa ichidagi vishillash va shitirlash qoladi.
+Zich bas, kamroq shitirlash, past ovozda toʻlaroq
+Nogʻora zarbini saqlab, undan keyingi guvillashni qisqartiradi.
+Pastrogʻi faqat chuqur notalarga taʼsir qiladi. Yuqorirogʻi kichik karnaylarga mos. Bas kuchi oshirilganda eshitasiz.
+Karnay yuqori kuchaytirishda shitirlasa yoki vizillasa, yordam beradi.
+Tovush past boʻlganda quloq basni ilgʻamaydi. Bu media tovushi past boʻlganda biroz bas qoʻshadi va balandlatganingizda olib tashlaydi.
+Virtualizator qayerda ishlashini tanlaydi. Avval Ekvalayzer sahifasida virtualizatorni oshiring. Eng chuqur notalar doim oʻrtada qoladi.
+Kuchaytirish sakrash oʻrniga bir necha soniyada koʻtariladi, tanaffusdan keyin musiqa qayta boshlanganda ham. Pasaytirish doim darhol ishlaydi.
+Kuchaytirish bilan shuncha tinglagandan keyin kuchaytirish asta pasayadi, har daqiqada yarim dB. Oʻn daqiqalik sukunat yoki kuchaytirishni oshirish uni qaytaradi. Bu qulogʻingizdagi balandlikni oʻlchamaydi.
+Eng baland lahzalarni ushlab qoladi. “Mayin” pastroq va tozaroq. “Baland” biroz balandroq va shitirlashi mumkin.
+Eng kuchli ekvalayzer yoki bas koʻtarishingiz qancha boʻlsa, hammasini shuncha pasaytiradi. Tozaroq, lekin pastroq.
+Ataka, qoʻyib yuborish va cheklagichning haqiqiy qiymatlari
+Ataka baland tovush qanchalik tez ushlanishi, qoʻyib yuborish esa bu qanchalik tez tugashi. Cheklagichdan oldingi diapazonlar ham mutanosib ergashadi. Qisqa qoʻyib yuborish gʻadir eshitilishi, uzun ataka esa choʻqqilarni shitirlatishi mumkin.
+Telefon ishlatayotgan qiymatlarni koʻrish uchun kuchaytirgichni yoqing.
+Telefondan chap tomon uchun oʻqiladi. Android ayni paytda qancha ushlab qolinayotganini aytmaydi. %1$.0f ms qadamlar bilan ishlaydi.
+%1$s: %2$.1f dB dan, nisbat %3$.1f:1, ataka %4$.0f ms, qoʻyib yuborish %5$.0f ms, koʻtarish %6$.1f dB
+Bu vositalar oʻz tovushlarini bittadan chiqaradi. Ular past boshlanadi, media tovushingizdan foydalanadi va bu ekrandan chiqsangiz toʻxtaydi. Ular chalinayotganda kuchaytirgich pauza qiladi, sinayotganingiz oʻzi boʻlgan holatlardan tashqari.
+Tovushni chalib boʻlmadi. Chiqishni qoʻngʻiroq yoki boshqa ilova ishlatayotgan boʻlishi mumkin.
+Sinov uzildi. Sabab qoʻngʻiroq, boshqa ilova yoki chiqish yoxud tovush balandligi oʻzgarishi boʻlishi mumkin. Qayta urinib koʻring.
+Avval xona tinglanmoqda. Iltimos, jim turing.
+Tinglanmoqda. Iltimos, jim turing va telefonni qimirlatmang.
+Tovush xonadan yetarlicha aniq ajralmadi. Media tovushini biroz balandlating yoki tinchroq joy toping va qayta urinib koʻring.
+Bu mikrofon uchun juda baland, natija notoʻgʻri chiqadi. Media tovushini pasaytirib, qayta urinib koʻring.
+Har bir tomon oʻz tovushini chalayotganini tekshiring
+Uchta nota faqat siz tanlagan tomonda chalinadi.
+Ikkala tomon bir xil chalyaptimi yoki biri pastroqmi? Telefoningiz mono tovushga yoki boshqa balansga sozlangan boʻlishi mumkin. Android buni bu ilovaga aytmaydi, lekin maxsus imkoniyatlar sozlamalaridan qarashingiz mumkin. Koʻp Bluetooth karnaylarda va baʼzi telefonlarda faqat bitta karnay bor.
+Bitta nota, surilish, chuqur notalar, diringlash va karnaydagi suv
+Bitta sof ton. Balandligini pastda tanlang. Quloqlaringizni asrash uchun yuqori tonlar pastroq chalinadi. Juda yuqori tonni eshitmasangiz, tovushni balandlatmang.
+20 dan 16000 Hz gacha suriladi. Karnayingiz yoki quloqlaringiz qayerda boshlanib, qayerda tugashini eshitasiz.
+160 dan 20 Hz gacha pasayadi. Eshitilmay qolganda "Shu yerda qolish"ni bosing. Bu karnayda eshita oladigan eng past notangiz taxminan shu. Nota oʻrniga vizillash karnay qiynalayotganini bildiradi.
+50 dan 1000 Hz gacha asta koʻtariladi. Biror narsa diringlasa, "Shu yerda qolish"ni bosing va u toʻxtaguncha yaqindagi narsalarga tegib koʻring. Balandlikni pastda nozik sozlashingiz mumkin.
+30 soniyalik chuqur ton, u karnay teshigidan bir necha tomchini silkib chiqarishi mumkin. Teshikni pastga qarating. Ovozni asta balandlating. U telefon ichini quritolmaydi va shikastni tuzatmaydi. Telefon rostdan hoʻl boʻlgan boʻlsa, uni oʻchiring va quvvatlamang.
+Bu karnay qayerda balandlashmay qolishini toping
+Musiqadek kuchli guvillash chalib, kuchaytirishni hozir ruxsat bergan eng yuqori darajagacha qadamma-qadam oshiradi. Mikrofon tovush aslida qancha balandlashganini eshitadi. U balandlashadi, shuning uchun telefonni quloqqa yaqin tutmang. Keyin kuchaytirishingiz avvalgidek boʻladi. Bu telefonning oʻz karnayi bilan, hozirgi media balandligida ishlaydi.
+%1$s dan yuqorida bu karnay deyarli balandlashmaydi. Oʻsha yergacha aslida %2$s yutasiz.
+Oxirigacha balandlashib bordi, jami %1$s. Bu media balandligida chegaraga yetilmadi.
+Bu media balandligida kuchaytirish bu karnayni balandlatmaydi. U allaqachon chegarasida.
+Eng yuqori kuchaytirish oʻzgartirildi. U quloqchinlarga ham tegishli. Uni Sozlamalarda oʻzgartirishingiz mumkin.
+Mikrofon ekvalayzer egri chizigʻini taklif qiladi
+Hammasi bir xil kuchli notalarni chalib, qaysilari juda baland yoki juda past chiqishini tinglaydi. Telefonni sokin xonada, oʻzingiz tinglaydigan joyga qoʻying. Telefon mikrofonlari oʻlchov asbobi emas: ularning oʻz ohangi bor va uni bu yerda hech kim ayirib tashlay olmaydi. Shuning uchun natijani boshlangʻich nuqta deb oling va quloqlaringizga ishoning.
+Bu egri chiziq mikrofon eshitganining bir qismini tekislaydi. Karnay uchun juda chuqur notalar koʻtarilmaydi.
+Mikrofon eshitgani faqat shu natija uchun ishlatiladi. U saqlanmaydi va bu ilovada internetga kirish yoʻq.
+Quloqlaringiz uchun mayin egri chiziq taklif qiladi. Tibbiy test emas.
+Bu tibbiy test emas va eshitish pasayishini aniqlay ham, inkor qila ham olmaydi. Eshitishingizdan xavotirda boʻlsangiz, shifokorga koʻrining.\n\nSokin xonada quloqchin ishlating. Har bir ton jim boshlanib, kichik qadamlar bilan balandlashadi. Sezishingiz bilan "Eshityapman"ni bosing. 12 ta qisqa tur bor. Hech narsa eshitmasangiz, shunchaki kuting. Natija quloqchiningizga ham bogʻliq va saqlanmaydi.
+Hali eshitadigan narsa yoʻq edi. Oʻsha ton qaytadan boshlanadi.
+Bu egri chiziq boshqalariga qaraganda kech sezgan tonlaringizni ohista koʻtaradi.
+Baʼzi javoblaringiz bir-biridan juda uzoq edi, shuning uchun natija notoʻgʻri boʻlishi mumkin. Tinchroq xona yordam beradi.
+Karnayingizni kuchaytirishsiz va kuchaytirish bilan yozib oling
+Qisqa musiqani ikki marta, avval kuchaytirishsiz, keyin hozirgi kuchaytirish va ekvalayzeringiz bilan chaladi va ikkalasini mikrofon bilan yozib oladi. Keyin ularni taqqoslaysiz. Bu telefonning oʻz karnayi bilan ishlaydi.
+Taxminan 13 soniya davomida mikrofon xonadagi hamma narsani, jumladan ovozlarni ham yozadi. Yozuvlar saqlanmaydi: bu ekrandan chiqsangiz, ular yoʻqoladi.
+Kuchaytirgich bilan avvalgiga nisbatan %1$s boʻldi. Ikkala yozuv bir xil sozlamada chalinadi, shuning uchun farq haqiqiy.
+Tovush quloqchinga qanchalik kech yetib boradi
+Avval telefon karnayi, keyin quloqchin yoki Bluetooth karnayingiz signal beradi. Mikrofon ikkinchisi qancha kechikkanini eshitadi. Bitta quloqchinni telefon pastidagi mikrofonga zich tutib turing. U eshitgani faqat natija uchun ishlatiladi va saqlanmaydi.
+Avval Bluetooth yoki simli quloqchin ulang.
+Quloqchiningiz tinglanmoqda. Bittasini mikrofonga tutib turing.
+Telefon karnayidan taxminan %1$d ms kech. 40 ms dan kamini deyarli hech kim sezmaydi. Video ilovalar koʻpincha kechikishni yashiradi, oʻyinlar esa yashira olmaydi.
+Signallar ikkalasidan ham aniq eshitilmadi, shuning uchun natija yoʻq. Ikkalasini biroz balandlatib qayta urinib koʻring yoki pastdagi chiroqdan foydalaning.
+Mikrofonsiz: chiroq soniyada bir marta yonadi. Chiroq va signal birga kelguncha slayderni suring. Shunda slayder kechikishni koʻrsatadi, 50 ms aniqlikda.
+Sozlamalarni sinang yoki ikki qurilma tovushini taqqoslang
+Shu ilova yaratgan qisqa musiqa qayta-qayta chalinadi. Barcha variantlar taxminan bir xil balandlikda, shunda siz balandlikni emas, ohangni taqqoslaysiz. Oʻz sozlamalaringiz oʻzgarmaydi.
+Har bir quloqchin yoki karnay oʻz tovushini saqlaydi. Bu yerda ikkitasini taqqoslang. Siz quloqchinlarning oʻzini emas, ularning ekvalayzer, bas va sub-basini hozir ulangan qurilmada eshitasiz.
+Hozircha faqat bitta qurilmaning oʻz tovushi bor. Boshqasini ulab, tovushini oʻzgartiring.
+%1$s: bas %2$d%%, sub-bas %3$d%%, surround %4$d%%
+Musiqaning qaysi qismi balandlatildi?
+Asl va oʻzgartirilgan musiqani taqqoslang, keyin koʻproq ajralib turgan qismni tanlang. Chuqur bas telefon karnayida yaxshi eshitilmaydi, shuning uchun quloqchin ishlating.
+Joʻr boʻlish uchun bas yoki ovozlarni pasaytiring
+Har qanday musiqaning bir qismini ekvalayzer bilan pasaytiradi, shunda uni oʻzingiz chalishingiz yoki aytishingiz mumkin. U pastlaydi, lekin yoʻqolmaydi, chunki boshqa cholgʻular ham shu diapazonda. Qaytarmaguningizcha chiqib ketsangiz ham yoqiq qoladi.
+Sozlash toni bitta nota chaladi. Koʻp musiqada Lya 440 Hz.
+Akkord uchun bir nechta klavishni birga bosing. Bluetooth ularni kech chaladi.
+Dam olish uchun bir tekis tovush, taymer bilan
+Faqat qulaylik uchun. Bu uyqu muammolari, quloq shangʻillashi yoki boshqa narsani davolash emas. Past ovozda qoʻying. Bu ekrandan chiqsangiz toʻxtaydi, vaqt tugaganda asta soʻnadi.
+Ishlatilayotgan chiqish va u haqda Android aytadiganlar
+Odatiy chastota telefonning asosiy chiqishiga tegishli. Android ilovalarga Bluetooth aslida qanday chastota yoki sifatda uzatishini aytmaydi.
+Qoldiriladigan qismni tanlang. U yangi yozuv sifatida saqlanadi, asli ham qoladi.
+Ikkalasi ham Kuchaytirish sahifasidagi spektrga ergashadi, shuning uchun ularga u kerak va faqat shu sahifa ochiqligida ishlaydi.
+Uni tayyor sozlama qilib saqlang va bir bosishda qayta toping.
+Buning uchun ikkala telefonga ham internet kerak emas. Kamerasiz ham matnni istagan yoʻlingiz bilan yuborishingiz mumkin.
+Buni boshqa telefon kamerasi bilan skanerlab, matnni nusxalang. U yerdagi DownBooster-da “Matndan sozlamalar”ni tanlab, matnni qoʻying.
+QR kod uchun juda koʻp narsa saqlagansiz. Matn qilib ulashing yoki fayl uchun “Barcha sozlamalarni saqlash”dan foydalaning.
+Bu matnda DownBooster sozlamalari yoʻq.
+DownBooster bugun yana bir yoshga toʻldi. Shu yerda ekaningiz uchun rahmat.
 Nega tovush balandroq emas?
 Baʼzi telefonlar Android taklif qiladigan effektni eʼtiborsiz qoldiradi. Sozlamalarda kuchaytirish usulini Kengaytirilganga oʻzgartiring, keyin Sinov sahifasida farqni oʻlchang.
 Nega +12 dB dan yuqorida farq kam?

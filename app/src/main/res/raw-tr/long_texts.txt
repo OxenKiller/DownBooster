@@ -71,7 +71,6 @@ Bu telefonda o ayar sayfası yok.
 Telefon sessizde veya titreşimdeyken hoparlördeki medyayı susturur. Güçlendirme veya ses tuşu paneli açıkken çalışır.
 Daha çok bant daha ince ayar sağlar. Gelişmiş yöntem hepsini çalar; diğerleri telefonun bantlarına uydurur. Bazı telefonlarda en düşük bantlar kısmen çakışır.
 İsteğe bağlı. Yalnızca zil veya bildirim sesini sessize kadar kısmak için.
-İsteğe bağlı. Yalnızca güçlendirilecek uygulamaları seçerken hangi uygulamanın açık olduğunu görmek için.
 İsteğe bağlı ve yalnızca bir bilgisayar verebilir. Uygulamaları ayrı güçlendirmek için her birinin sesini bulur.
 Zaman çizgisine çizin: soldan sağa 2 saniyedir, yukarısı daha güçlüdür. Ya da düğmelerle, saniyenin onda biri kadar parçalarla oluşturun.
 Zaman çizgisine çizin: soldan sağa 2 saniyedir. Bu telefon tek güçte titreşebilir, bu yüzden zayıf, orta ve güçlü aynı hissedilir.
@@ -92,7 +91,6 @@ Telefonu USB hata ayıklama ile bir bilgisayara bağlayıp bunu orada çalışt�
 İsteğe bağlı. Yalnızca Shizuku uygulamasını kullanıyorsanız: DownBooster'ın seçtiğiniz değişiklikleri ondan istemesini sağlar.
 %1$s çalışmıyor olabilir: Android, bu uygulama durdurulmadan önceki efektleri hâlâ tutuyor. Telefonu yeniden başlatın veya uygulamaları tek tek güçlendirin.
 Ekleyin, kaldırın veya taşıyın. Kapat düğmesi yoksa paneli kapatmak için dışında bir yere dokunun.
-Aynı anda birden çok uygulama, uygulama başına ses, ses değiştirici
 Kayan düğme, ses paneli, ses tuşları
 Sorun bildir, ipuçları, sorular, lisans
 Bant sayısı, kayıtlı ayarlar, içe aktarma, kopyalama
@@ -111,6 +109,336 @@ Kayan düğme kapatıldı. Ayarlar'dan yeniden açabilirsiniz.
 Kayan düğme gizlendi. DownBooster'ı açtığınızda geri gelir.
 %1$s için başka bir ekolayzer de açık. Burada seçtiklerinize eklenir, bu yüzden ayarlarınız yanlış gelebilir veya hiçbir şey yapmıyor gibi görünebilir. %1$s ayarlarında, genellikle Ekolayzer altında kapatın ve yeniden çalın.
 Tüm ayarlar, kayıtlı hazır ayarlar, titreşim desenleri ve ses kayıtları silinir, ardından uygulama yeni yüklenmiş gibi başlar. Bu işlem geri alınamaz. Saklamak istediklerinizi önce dışa aktarın veya paylaşın. Android izinleri olduğu gibi kalır.
+Henüz başka hiçbir cihazın kendi sesi yok. Bluetooth ve USB cihazları, onlar çalarken sesi değiştirdiğinizde eklenir.
+Bu cihaz için kayıtlı ses silinsin mi? Bir dahaki sefere türünün genel sesiyle başlar.
+Bu işlem tüm ayarlarınızı ve hazır ayarlarınızı dosyadakilerle değiştirir. Ses kayıtları silinir ve güçlendirme kapatılır.
+Net sesler açık, ekolayzer de onunla birlikte
+Önce Düğmeler ve hareketler altından birkaç hazır ayar seçin.
+“Sonraki hazır ayar” bunlar arasında sırayla geçer. Onu kutucuk olarak, düğme olarak ve uygulama simgesine basılı tutunca bulursunuz.
+Basılı tutun, orijinali yaklaşık aynı yükseklikte dinleyin
+Daha yüksek ses, daha iyi olmasa da çoğu zaman daha iyi gelir. Bu, orijinal sesi yaklaşık aynı yükseklikte çalar; böylece sesin kendisini karşılaştırabilirsiniz. Ses yüksekliği tahminidir ve farklı olabilir. Emin olunamadığında orijinal biraz daha kısıktır.
+Bu güçlendirme yöntemi ve bu ayarlarla mümkün değil.
+Bu telefonda buna uygun hareket algılayıcı yok.
+Susturuldu. Tekrar duymak için sesi açın.
+100'e kadar medya sesidir. 101-200 arası, tam ses ile giderek artan güçlendirmedir.
+Yanlış bir dokunuş güçlendirmeyi durdurmasın diye.
+Çift dokunma açıkken tek dokunuşta panel biraz sonra açılır.
+Sonraki hazır ayar için kenardan ekranın ortasına hızla kaydırın, önceki için ters yöne. Düğmeyi taşımak için yavaşça sürükleyin.
+Düğme, her uygulamada onu koyduğunuz yeri hatırlar. Kullanım erişimi gerekir.
+Hangi uygulamanın açık olduğunu bilmek için DownBooster'ın kullanım erişimine ihtiyacı var. Bunu yalnızca düğmenin yerini seçmek için kullanır ve telefonunuzdan hiçbir şey çıkmaz. Sonraki sayfada DownBooster'ı seçip izin verin.
+İsteğe bağlı. Yalnızca güçlendirilecek uygulamaları seçerken veya kayan düğmenin her uygulamada ayrı yeri olduğunda hangi uygulamanın açık olduğunu görmek için.
+“Ayrıntıları gizle” yalnızca telefonunuz kilit ekranında özel bildirimleri gizliyorsa çalışır. “Hiç gösterme”, ekran kilidi ayarlı olduğu sürece her zaman çalışır.
+En fazla üç düğme seçin. “Durdur” DownBooster'ı kapatır. Uyku zamanlayıcısı 30 dakikayla başlar, her dokunuş 10 dakika ekler. “Çok yüksek” sesi hemen 6 dB kısar. “Duyamıyorum” Net sesler'i açar veya kapatır.
+Yalnızca üç tanesine yer var. Önce birini kaldırın.
+Yoksa ses panelini açar. İki kutucuk var: biri güçlendirmeyi açıp kapatır, diğeri sonraki hazır ayara geçer. Telefonun hızlı ayarlarını düzenleyerek ekleyin.
+%0'da widget'ların arka planı olmaz. Üç boyut vardır.
+Telefonu birkaç kez sertçe sallayın. Tekrar duymak için sesi açın. Bu ve sonraki yalnızca güçlendirme açıkken çalışır, biraz pil kullanır ve bazı telefonlarda ekran kapalıyken durur.
+Telefonu bir saniyeliğine ekranı üstüne koyun. Kaldırınca ses yeniden başlamaz; böylece birden yüksek ses çıkmaz.
+İki tuşa birlikte kısa süre basın. Bu, yukarıdaki kısayollardaki oynat veya duraklatın yerini alır. Daha uzun basmak Android'e kalır.
+Sesi değiştirmek için üzerine çizin. Sonraki hazır ayar için altındaki ada dokunun.
+Panelde bir kaydırıcıyı veya düğmeyi basılı tutmak artık onu taşımaz.
+“Otomatik”, panel ses tuşlarıyla açıldıysa onu birkaç saniye sonra kapatır. Aksi halde dışına dokunana kadar açık kalır.
+Her birinin kendi ayarları vardır. Güçlendirme gösterilmez, çünkü DownBooster hatırlamıyorsa 0'dan başlar. Kendi adı olan tek tek cihazlar farklı olabilir.
+“Buraya kopyala”, şu anda kullanılan sesi güçlendirme olmadan alır.
+Bu işlem %1$s için ekolayzer, bas ve diğer ses ayarlarını şu an kullanılanlarla değiştirir.
+Ortada durmak yerine en fazla 15 dakika şarkının bitmesini bekler. Oynatıcının Android'e şarkının süresini bildirmesi gerekir; radyonun sonu yoktur. Ses yine öncesinde yavaşça kısılır.
+Android, bir şarkının daha ne kadar çalacağını yalnızca bildirimleri görebilen uygulamalara söyler. DownBooster hiçbirini okumaz: Android 12'den itibaren Android'e kendisine hiç bildirim göndermemesini de söyler. Erişim yalnızca zamanlayıcı bitmek üzereyken şarkının süresini ve konumunu sormak için kullanılır.\n\nListeden DownBooster'ı seçip izin verin.
+En derin notaları daha çok hissedersiniz. Küçük hoparlörler bunları çalamaz ve bozulma yapabilir.
+Daha az derin sarsıntı, örneğin film patlamalarından. Geri kalan daha temiz olur.
+Davul ve bas gitar daha sert vurur. Fazlası uğultulu duyulur.
+Davul ve bas daha hafif olur. Azı cılız duyulur.
+Vokaller ve çalgılar daha dolgun ve yakın duyulur. Fazlası telefondan geliyor gibidir.
+Vokaller ve çalgılar geri çekilir. Azı içi boş duyulur.
+Sözler daha kolay anlaşılır. Fazlası yorucudur.
+Ses daha yumuşak ve az yorucu olur ama sözleri anlamak zorlaşır.
+Ziller ve küçük ayrıntılar öne çıkar. Fazlası keskin duyulur ve tıslar.
+Daha az tıslama ve keskinlik. Azı donuk duyulur.
+Bu eğri düz veya düze yakın. Sesi olduğu gibi bırakır.
+Bu eğriye bas güçlendirme, hassas noktalar ve kulaklık düzeltmesi eklenir. Çubukların üzerindeki ince çizgi hepsini birlikte gösterir.
+Telefon hoparlörleri bu kadar derin notaları çalamaz. Bu kadar bas onlarda bozulma yapabilir. Kulaklık bunun için daha iyidir.
+%1$s %2$s yükseltildi. Bu çok güçlüdür ve bozulma yapabilir. Yarısı çoğu zaman daha iyi duyulur.
+Yan yana iki bant birbirinden çok uzak; bu doğal olmayan bir ses verebilir. Eğri araçlarındaki “Yumuşat” yardımcı olur.
+Bu bant kilitli. Kilidini eğri araçlarından açabilirsiniz.
+Eğriler, onları birkaç saniye dinleyip sonra değiştirdiğinizde burada görünür.
+Çubukların üstünden bir kulak seçip eğrisini değiştirin. Hazır ayarlar ve eğri araçları da yalnızca o kulağı değiştirir. Hassas noktalar ve kulaklık düzeltmesi iki kulak içindir. Kulakları ayırt edebilmek için müziğin stereo olması gerekir.
+DownBooster'ın kullanamayıp atladığı satır: %1$d. Sonuç orijinalden farklı olabilir.
+Her kulaklık sesi biraz değiştirir. Ölçümlerden yapılan bir düzeltme bunu dengeler. Kendi ekolayzerinizin altında çalışır, eğriniz olduğu gibi kalır. Ekolayzer kapalıyken de açık kalır.
+Yalnızca şu anda bağlı olan %1$s için kaydedildi.
+Bu bağlantı türü için kaydedildi. Telefon bunun hangi kulaklık olduğunu bilemiyor, bu yüzden adını bilemediği diğerleri de aynı düzeltmeyi alır.
+Ses şu anda telefonun kendi hoparlöründen geliyor. Önce kulaklığınızı bağlayın, yoksa düzeltme hoparlör için kaydedilir.
+%1$s. Filtre veya nokta: %2$d. Düzeltme hiçbir tonu yükseltmesin diye her şey %3$.1f dB kısıldı.
+Bunda ParametricEQ veya GraphicEQ ayarı yok.
+Ücretsiz AutoEq projesinde binlerce kulaklık için düzeltme var. Orada tam modelinizi bulup ParametricEQ veya GraphicEQ metnini kopyalayın ya da dosyayı kaydedin. DownBooster'ın kendisi hiç internete bağlanmaz.
+Sesi değiştirmek istediğiniz yere bir nokta sürükleyin. 0'a döndürmek için iki kez dokunun. Noktalar ekolayzer bantlarınızla birlikte çalışır.
+Gerçek telefonlar yaklaşık 94 Hz'lik, bazıları 47 Hz'lik adımlarla çalışır. Bu yüzden yaklaşık 300 Hz'in altında, gölgeli bölümde küçük ayrıntılar korunamaz: dar şekiller genişleyip zayıflar, komşular birbirine karışır.
+Hassas noktalı eğri: %1$d. Aşağıdaki denetimleri kullanın.
+Bunu en yüksek noktanız ne kadar çıkıyorsa o kadar kısın. O zaman yüksek sesli müzik bozulmadan gücünü korur.
+Ses bir tuhaf mı? Adım adım düzeltin
+İyi bildiğiniz bir müzik veya video oynatın. Bir şey seçin, değişikliği hemen duyun. Hiçbir şey kaybolmaz: her zaman geri dönebilirsiniz.
+Hiçbir şey çalmıyor. Önce müzik başlatın, yoksa değişikliği duyamazsınız.
+Burada değişecek bir şey yok. Bantlar kilitli ya da zaten sınırda.
+Değişiklikle duyuyorsunuz. Öncesini dinle
+Önceki gibi duyuyorsunuz. Değişikliği dinle
+Daha iyi mi? Sizi rahatsız eden şeye kulak verin. Daha kısık bir ses başta daha kötü gelebilir.
+Kısık konuşmayı yükselten Net sesler'i de aç
+Bas uğulduyor ve her şeyi örtüyor. Bu, gümleyen notaları kısar.
+Her şey perde arkasındaymış gibi birbirine karışıyor. Bu, bas ile vokaller arasında yer açar.
+Davul ve bas eksik. Telefon hoparlörleri derin notaları çalamaz, bu yüzden orada çalabildikleri en kalın notalar yükseltilir.
+Müzik veya gürültü sözleri örtüyor. Bu, sözleri netleştiren sesleri yükseltir, örtenleri kısar.
+Ses küçük ve sıcaklıktan yoksun. Bu, vokal ve çalgı aralığını doldurur.
+Sesler sıkışmış, burundan geliyor gibi. Bu, sesin ortasını kısar.
+Yüksek bölümler rahatsız ediyor veya yoruyor. Bu, kulağın en hassas olduğu aralığı yumuşatır.
+Her S ve her zil sesi sivriliyor. Bu, yalnızca o dar aralığı kısar.
+Ses battaniye altından geliyor gibi. Bu, ince ayrıntıları geri getirir.
+Karşıtlık, büyük denetimler, tek el, daha az hareket
+Bazı renkleri ayırt edemeyenler için. Göstergenin yüksek kısmına ayrıca çizgiler veya daha kalın bir hat eklenir. Bu, spektrumun “Tepe ve ortalama” ile “İbre” görüntüleri içindir.
+Bu uygulamadaki metinler ve düğmeler. Dar ekranda yalnızca her şey sığdığı kadar büyür.
+Telefonu tek elle tutarken ulaşması daha kolay.
+Tabletin veya yan tutulan telefonun alanını kullanır. Dar ekranda bir şey değişmez.
+Kaydırıcı veya kadran dışında herhangi bir yerde yana hızla kaydırın.
+Klavyeyle: sol ve sağ tuşlar kaydırıcıyı hareket ettirir, Page up ve Page down daha çok ettirir, Home en alta alır. Ctrl ile 1, 2, 3 veya 4 bir sekme açar.
+Açık mod için bir tema, koyu mod için başka bir tema
+Bir resim seçin, kendi temanız onun renklerini alsın. Resmin kendisi saklanmaz.
+Dosyada renkler ile kadran ve spektrum görüntüleri bulunur. Renkleri bir şeyi görünmez yapacak bir dosya kabul edilmez.
+Bu işlem kendi yaptığınız temanın yerine geçer.
+Uygulama simgesi, kertenkele, özel günler, açılış resmi
+Ana ekranın biraz zamana ihtiyacı olabilir. Simgeyi oraya kendiniz koyduysanız yeniden koymanız gerekebilir.
+Güçlendirme sayfasının altında yaşar ve güçlendirmenizin olduğu yere yürür. Güçlendirme kapalıyken uyur, güçlendirme çok yüksekken kulaklarını korur. Spektrum görüntüsü olarak dans da eder, ses panelinde de oturur. Her temanın kendi kertenkelesi vardır.
+Uygulama açılırken birkaç saniye kar, yarasa, kalp veya konfeti: aralıkta ve ocak başında, ekim sonunda, 14 Şubat'ta ve yılbaşında.
+Tüm görüntüler müziği güçlendirmeden önceki haliyle izler. “Tepe ve ortalama”, “İbre”, “Yanardağ” ve “Dans eden kertenkele” ne kadar yüksek olduğunu, diğerleri kalın ve ince notalarını gösterir.
+Güçlendirmeyi yüzde yerine 0-11 olarak gösterir. Ses eskisinden daha yüksek olmaz.
+Her adımda telefonunuzun kendi tuş sesi. Telefon sessizken o da sessizdir.
+Bunu açtığınız andan itibaren ve yalnızca bu telefonda sayılır. Süreler yaklaşıktır.
+Kadranı tam %100'e veya sonuna kadar çevirdiğinizde bir şey olabilir. Seste hiçbir şeyi değiştirmez.
+Yükleme ekranı atlandı. Yüklenecek bir şey yoktu.
+Bir efekt çalışmadığında önce kısa bir şiir gelir. Gerçek nedeni her zaman altındadır.
+Her şey ayarlandı. Burada yapılacak başka bir şey yok.\n\nBu uygulamayı kapatın, sevdiğiniz bir şey açın ve bir şarkı boyunca kaydırıcılara bakmayın.
+DownBooster\nBoş zamanlarda yapıldı, herkese ücretsiz.\n\nOyuncular\nÜç kırmızı çubuk\nBir kertenkele\n\nKatkıda bulunanlar\nAndroid, Kotlin ve Shizuku\n\nVe her şeyden önce\nSiz ve birazdan dinleyeceğiniz müziği yapanlar.\n\nBu uygulama yapılırken hiç reklam izlenmedi.
+Dizi izlerken konuşma öne gelir
+Oyunlar için: daha az gümbürtü, ayak seslerinin aralığı daha güçlü
+Yağmur ve uykuya dalarken dinlenen diğer sesler için, tıslamasız
+Bastırılacak bir şey yokken, rahat
+Bardağın boş tınısının bir kısmını alır
+Hoparlör kapalıyken netliği geri getirir
+Kılıfın götürdüğü netliği geri getirir
+Yukarı çıkıyor, tavanda minicik bir hoparlörle
+Bir şey bulunamadı. Bas, sıcak, net veya yumuşak gibi başka bir sözcük deneyin.
+Önce güçlendirmeyi açın. Sonra bir hazır ayarı seçmeden dinleyebilirsiniz.
+Bas, sanallaştırıcı ve Net sesler'i de şimdiki gibi ayarla
+Bas, sanallaştırıcı ve Net sesler'i de kaydet
+Paylaşılan bir hazır ayarı, GraphicEQ eğrisini veya Equalizer APO ya da AutoEq filtre listesini yapıştırın.
+Bu metinde kullanılabilecek hazır ayar yok.
+Bundan sonra daha yüksek çıkacak hazır ayarlar kısılır. Ne kadar kısılacağı tahminidir, çünkü müziğinize ve hoparlöre bağlıdır. Hiçbir şey yükseltilmez.
+Bunu başka bir telefonun kamerasıyla tarayıp metni kopyalayın. Oradaki DownBooster'da Hazır ayarlar'ı açın, üstteki menüye dokunup “Metinden ekle”yi seçin. Notlar paylaşılmaz.
+Bu hazır ayar QR kod için çok uzun. Metin olarak paylaşabilirsiniz.
+İçe aktarma; DownBooster dosyalarını, GraphicEQ eğrilerini ve Equalizer APO ile AutoEq filtre listelerini okur.
+Kullanmak için bir hazır ayara dokunun.\n\nDinlemek için basılı tutun. Bırakınca kendi sesiniz geri gelir.\n\nHazır ayarın yanındaki üç noktada favoriler, paylaşma ve klasörler gibi her şey vardır.\n\nArama; adları, notları, klasörleri ve sesi anlatan sözcükleri bulur: bas, derin, sıcak, net, parlak, yumuşak, hafif veya sessiz.\n\nYerler ve durumlar için hazır ayarlar birer başlangıç noktasıdır. Telefonunuzda ölçülmemiştir.
+Sahne, adı olan bir sestir. Kurallar sesi kendiliğinden değiştirebilir, ama yalnızca güçlendirme açıkken. Kapalıyken buradaki hiçbir şey bir şey yapmaz.
+Uygulama başladığından beri hiçbir şey sesi kendiliğinden değiştirmedi.
+Sesi kendiniz değiştirdiniz, bu yüzden öyle kalıyor
+Bu ses düzeyinde son kullandığınız güçlendirme
+Güçlendirme, ekolayzer ve ses düzeylerini birlikte kaydet
+Kullanmak, değiştirmek veya silmek için bir sahneye dokunun. Her sahne iki saniyede yumuşakça geçer.
+Bu sahne silinsin mi? Onu kullanan kurallar da silinir.
+Şu an izin verdiğiniz en yüksek güçlendirme yüzünden güçlendirme sahnedekinden düşük.
+Android ses düzeylerinden birinin değişmesine izin vermedi. Nedeni Rahatsız Etmeyin olabilir.
+Biraz daha yüksek; yol gürültüsünün üstünde daha net bas ve vokal. Yola çıkmadan önce seçin.
+Uzaktan kaydedilmiş konuşma ve dersler için kısık konuşmayı yükseltir, gümbürtüyü kısar.
+Uzun dinleme için okuyanın sesini dengeler ve keskin sesleri yumuşatır.
+Güçlendirme yok; kısık ve yüksek bölümler kaydedildiği kadar farklı kalır.
+Daha fazla bas ve biraz güçlendirme. Başka bir sahne seçene veya güçlendirmeyi kapatana kadar güçlendirme +6 dB'nin üstüne çıkamaz. Bunun ne kadar yüksek olduğu yine hoparlörünüze bağlıdır, bu yüzden ondan biraz uzak durun.
+Çok kısık sesleri duymayı kolaylaştırır. Ani yüksek sesler tutulur ama tamamen değil, bu yüzden düşük sesle başlayın.
+Güçlendirme ve ek bas yok, çünkü işitme cihazınız sesi zaten size göre ayarlıyor. Yalnızca kısık ve yüksek konuşmayı dengeler. Bu tıbbi bir ayar değildir.
+Birkaç kural uyuyorsa listede en üstte olan geçerlidir. Oklarla taşıyın. Kural bitince kendi sesiniz geri gelir. Sesi kendiniz değiştirirseniz değişikliğiniz kalır.
+Kurallar asla +12 dB'nin üstüne güçlendirmez ve ses yavaşça yükselir. Pil tasarrufu için DownBooster hangi uygulamanın açık olduğuna yalnızca bir ses başladığında bakar. Her uygulama ne tür ses çaldığını kendisi söyler; bazıları yanlış söyler veya hiç söylemez.
+Hangi uygulamanın açık olduğunu bilmek için DownBooster'ın “kullanım erişimi”ne ihtiyacı var. Bunu telefon ayarlarından açarsınız. Gördükleri bu telefonda kalır.
+Başlangıç ve bitiş aynı olamaz.
+Sonrasında her şey eskisi gibi olur. Bu arada sesi değiştirirseniz değişikliğiniz kalır ve süre artık sayılmaz.
+Telefonunuzu ödünç vermek için. Güçlendirme, ekolayzer ve efekt değişiklikleri kaydedilmez; bunu kapatınca kendi sesiniz geri gelir. Kurallar bekler. Ses düzeyleri ve diğer ayarlar korunmaz.
+Aramada duraklatma, kulak dinlendirme, pil tasarrufu
+İnternet üzerinden aramalarda da geçerli. Android 11 ve öncesinde yalnızca çalan bir şeyi kesen aramalar fark edilir.
+Her ses düzeyinde seçtiğiniz güçlendirmeyi hatırlar ve o düzeye döndüğünüzde +12 dB'ye kadar yavaşça geri getirir. Bunu kapatmak hatırlananları unutturur.
+Güçlendirme açıkken bir şeyin çaldığı süreyi sayar. 10 dakikalık bir ara sayacı baştan başlatır. Sesin ne kadar yüksek olduğunu ölçmez.
+DownBooster için bildirimler kapalı, bu yüzden hatırlatıcılar gösterilemiyor.
+Yaklaşık %1$d dakikadır dinliyorsunuz. Biraz sessizlik kulaklarınıza iyi gelir.
+Yaklaşık %1$d dakikadır hiçbir şey çalmadı.
+Her cihazın kendi en yüksek güçlendirmesi olabilir.
+Her cihazda güçlendirmeyi sınırlar. Ekolayzer sesleri yalnızca kısabilir ve bas güçlendirme kapalı kalır. Bu sayfa, cihazlarınız, sıfırlama ve geri yükleme PIN ister. Çocuğun seste değiştirdikleri, kilidi kapattığınızda unutulur.\n\nTelefonun kendi ses düzeyini sınırlamaz; telefon ayarlarını açabilen biri uygulamayı veya verilerini silebilir.
+En az 4 rakam. Unutursanız tek çıkış yolu, telefon ayarlarından uygulama verilerini silmektir; bu, burada kaydettiğiniz her şeyi siler.
+İki PIN farklı. Hiçbir şey kilitlenmedi.
+Çocuk kilidi en fazla %1$s izin verir.
+Cihazlarım altında bu cihazı %1$s ile sınırladınız.
+Her cihaz kendi sesini saklar. Adını değiştirmek, güçlendirmesini sınırlamak veya sesini paylaşmak için birine dokunun. Bluetooth ve USB cihazları, onlar çalarken sesi değiştirdiğinizde görünür.
+Bu cihaz bundan sonra diğerinin sesini kullanacak ve kendi sesi silinecek. İkisinden birindeki değişiklikler ikisi için de geçerli olur.
+Bir Bluetooth veya USB cihazının ilk kullanımda başladığı ses.
+Bir otomasyon uygulamasının güçlendirmeyi yönetmesini sağlar. Bunu yalnızca gizli anahtarı verdiğiniz uygulamalar yapabilir ve asla +12 dB'nin üstüne çıkamaz.
+Diğer uygulamada intent'i broadcast olarak gönderin:\n\nAction: %1$s\nPackage: %2$s\nClass: %3$s\nExtra “key”: %4$s\nExtra “do”: şu sözcüklerden biri\nExtra “value”: yalnızca belirtilen yerde\n\non: güçlendirmeyi açar\noff: kapatır\npause, resume: durdurur ve sürdürür\nboost: value, dB olarak güçlendirmedir, 0-12\nscene: value bir sahnenin adıdır\ntimer: value kapanmaya kalan dakikadır, 0 hiçbir zaman demektir\n\nAnahtarı başka kimseye vermeyin. Misafir modunda ve çocuk kilidinde komutlar reddedilir. Android, DownBooster arka plandayken güçlendirmenin açılmasını çoğu zaman engeller; açıldıktan sonra diğer her şey çalışır. Neler olduğunu “Ses neden değişti?” altında görebilirsiniz.
+Yeni anahtar oluştur (eskisi çalışmaz olur)
+Başka bir uygulamadan gelen komut çalışmadı: %1$s
+Başka bir uygulama yanlış anahtarla komut gönderdi. Reddedildi.
+Uygulama başına ses, sahneler, kurallar, çocuk kilidi, ses değiştirici
+• Yeni ses araçları: sese ince ayar yapın, boğuk veya tıslayan sesi adım adım temizleyin, her kulak için ayrı eğri, hassas noktalar ve kulaklık düzeltmesi.\n\n• Hazır ayarlar listesinde daha çok ayar, arama, klasörler ve paylaşmak için QR kodlar var.\n\n• Sahneler ve kurallar sesi uygulama, cihaz veya saate göre değiştirir. Çocuk kilidi güçlendirmeyi sınırlar.\n\n• Ayarlar'daki “Neden ses yok?” nedeni arar ve çözüme götürür.\n\n• Test sayfası zırıltı bulabilir, Bluetooth gecikmesini ölçebilir, hoparlörü ayarlayabilir ve çok daha fazlasını yapabilir.\n\n• Uyku zamanlayıcısı şarkının bitmesini bekleyebilir. Bildirim, widget'lar, kutucuklar ve kayan düğme artık daha fazlasını yapıyor.\n\n• Ayarlarda arama yapılabilir. Ne yaptığını görmek için birine basılı tutun. Nokta, değiştirdiklerinizi gösterir.\n\n• Yedeklere parola konabilir ve uygulama her güncellemeden önce ayarlarınızın bir kopyasını saklar.\n\n• Yeni: basit mod, kolay kurulum, daha çok tema, kadran ve spektrum görüntüsü ve bir kertenkele.
+Ne yaptığını görmek için bir ayara basılı tutun. Nokta, değiştirdiklerinizi gösterir.
+Kaydet, geri yükle, değişiklikleri gör, sıfırla
+Bunlar yeni kurulumdakinden farklı. Hakkında bilgi almak veya geri almak için birine dokunun.
+Buradaki tüm ayarlar yeni kurulumdaki gibi.
+Güçlendirme denetiminin ne kadar ileri gittiği. +12 dB'nin üstünde ses bozulabilir, işitmenize ve hoparlörünüze zarar verebilir.
+Denetimleri %100'deyken bas güçlendirme ve alt basın ne kadar güçlü olduğu.
+Güçlendirme ilk kez +12 dB'nin üstüne çıkmadan önce uyarı gösterir. Siz kabul edene kadar güçlendirme orada durur.
+Bir denetimi çevirdiğinizde telefonun ne kadar güçlü titrediği.
+Metin, kenarlık ve denetimler için daha güçlü renkler.
+Büyük yazı yüzdeyi, küçük yazı dB'yi gösterir. Normalde tersidir.
+Güçlendirme ve Ekolayzer sayfalarının altında oynat, duraklat, sonraki ve önceki düğmeleri.
+Uzun kaydırıcıları tam ayarlamak daha kolaydır. Kısaları diğer şeylere daha çok yer bırakır.
+Ses panelinin görünüşü. Sese etkisi yoktur.
+Yalnızca güçlendirme denetimini ve aç/kapat anahtarını gösterir. Diğer ayarlarınız olduğu gibi kalır.
+Biraz pil tasarrufu sağlar: spektrum çubuğu, nefes alan ışık ve hareketli sayfa yok. Ses aynı kalır.
+Denerken bu sayfayı açık bırakın. Aramaya devam eder.
+Bu telefonu sessiz tutan bir şey bulunamadı. Çalan uygulamanın veya videonun kendi sesi sıfırda olabilir.
+Telefon sessiz veya titreşimde olduğu için DownBooster medya sesini kapattı.
+Rahatsız Etmeyin tam sessizliğe ayarlı. Müziği de engeller.
+Bir arama ya da mikrofonu arama gibi kullanan bir uygulama çalışıyor. Bitene kadar müzik sessiz veya çok kısık olabilir.
+Ses telefonun hoparlörüne değil, %1$s cihazına gidiyor. Cihaz açık, yakınınızda ve sesi yeterli mi?
+Ses telefonun hoparlörüne değil, bir kabloya veya USB cihazına gidiyor. Fişi çıkarıp yeniden takın. Hiçbir şey takılı değilse girişte toz olabilir.
+DownBooster'da %1$s ses düzeyini sıfıra ayarladınız.
+Denge tamamen solda. Sağ taraf sessiz veya neredeyse sessiz.
+Denge tamamen sağda. Sol taraf sessiz veya neredeyse sessiz.
+Android iki tarafta aynı sesi çalıyor (mono ses), bu yüzden surround ve sağ kulağın kendi eğrisi istendiği gibi duyulamaz.
+Android'in kendi dengesi ortada değil. Bu uygulamadaki dengeye eklenir.
+Ekolayzer her şeyi çok daha kısık yapıyor.
+Bu telefonda daha önce “%1$s” çalıştı. Şu an başka bir güçlendirme yöntemi kullanılıyor.
+Güçlendirme duraklatıldı. Orijinal sesi duyuyorsunuz.
+DownBooster kapalı, bu yüzden şu anda seste hiçbir şeyi değiştirmiyor.
+Diğer uygulamaları birkaç saniye duraklatır. Uğultu duyuyorsanız bu telefon çalışıyor; neden, çalması gereken uygulamadadır.
+Uğultu şu an çalınamıyor. Belki bir arama vardır.
+Uğultu da duyulmuyorsa telefonu yeniden başlatın. Ardından kulaklıksız ve hoparlörü kapatan kılıf olmadan deneyin.
+DownBooster'ın tüm efektlerini kaldırıp yeniden oluşturur. Ayarlarınız kalır. Ses yavaşça geri gelir.
+DownBooster kapalı, yani bozulabilecek bir efekti yok. Güçlendirme eksikse önce onu açın.
+Tüm efektler kaldırılıp yeniden oluşturuldu. Telefon veya başka bir uygulama onları bozduğunda bu işe yarar.
+Telefon hepsini kabul etti. Hâlâ fark duymuyorsanız Test sayfasını kullanın.
+Bu hâlâ bir sorun. Diğer ses uygulamalarını kapatın veya telefonu yeniden başlatın. İşe yaramazsa lütfen bildirin.
+Son çökmeler, en yenisi önce. Siz paylaşmadıkça telefonunuzda kalır.
+DownBooster başladıktan hemen sonra iki kez çöktü. Neden ayarlarınızdan biri olabilir, bu yüzden şimdi yeniymiş gibi çalışıyor. Kendi ayarlarınız hâlâ kayıtlı ama kullanılmıyor. Normal başlattığınızda şimdi yaptığınız değişiklikler kaybolur.\n\nAyarlarınızı yeniden deneyebilir veya onların daha önceki bir kopyasına dönebilirsiniz.
+DownBooster her güncellemeden ve her geri yüklemeden önce kendiliğinden kopya saklar. Bunlar bu telefonda kalır.
+Henüz kopya yok. İlki, bu uygulamanın sonraki güncellemesinden önce oluşturulur.
+Ayarlarınızın kopyası kaydedilemedi. Depolama dolu olabilir. Ayarlarınız değiştirilmedi.
+Parola koyarsanız dosyayı parolasız kimse okuyamaz. Unutursanız dosya bir daha açılamaz. Parolasız kaydetmek için iki alanı da boş bırakın.
+İki parola farklı. Hiçbir şey kaydedilmedi.
+Parola bu arada unutulduğu için hiçbir şey kaydedilmedi. Lütfen yeniden deneyin. Boş dosyayı silebilirsiniz.
+Güçlendirme ve ses (çıkış ve cihaz: %1$d)
+Dosyada bunlar var. Seçtikleriniz şimdikilerin yerine geçer, gerisi kalır. Uygulama, güçlendirme kapalı olarak yeniden başlar. Şimdiye kadarki ayarlarınızın bir kopyası “Önceki ayarlar” altında saklanır.
+Hiçbir şey seçilmedi, bu yüzden hiçbir şey değişmedi.
+“%1$s”, %2$s için yapılmış. Burada yanlış duyulabilir.
+Bir güncelleme, telefonun ses efektlerine davranışını değiştirebilir. Test, güçlendirmenin hoparlörünüze hâlâ ulaşıp ulaşmadığını gösterir.
+Biraz müzik çalın. Sonra büyük denetimi yeterince yüksek olana kadar yavaşça çevirin. Üstteki anahtar her şeyi açıp kapatır.
+Yavaş gidin. Çok yüksek ses işitmenize ve hoparlöre zarar verebilir. Cızırtı olursa güçlendirmeyi biraz kısın.
+Ses yok mu, ya da fark yok mu? Üstteki dişliye, sonra “Neden ses yok?”a dokunun.\n\nKonuşma gibi bir şeyi duymak zor mu? Kolay kurulum birkaç soru sorar ve sesi sizin için ayarlar.
+Tek sayfada DownBooster\n\n1. Müzik veya video oynatın.\n2. DownBooster'ı açın ve büyük denetimi yeterince yüksek olana kadar çevirin. 0 dB normal sestir.\n3. Üstteki anahtar güçlendirmeyi açıp kapatır. “Orijinali dinle” ile karşılaştırabilirsiniz.\n4. Ekolayzer: bir hazır ayar seçin veya kalın ve ince sesleri kendiniz artırıp azaltın.\n5. Konuşmayı takip etmek zor mu? Ekolayzer sayfasında “Kısık ve yüksek sesler”e dokunup “Net sesler”i seçin.\n6. Uygulamadan çıkınca güçlendirme çalışmaya devam eder. Bildiriminde daha yüksek, daha sessiz ve durdur düğmeleri vardır.\n7. Ses yok mu? Dişliye, sonra “Neden ses yok?”a dokunun.\n\nDikkat: uzun süre yüksek ses işitmenize zarar verir. Cızırtı olursa kısın.\n\nDownBooster ücretsizdir, reklamsızdır ve interneti kullanamaz.
+Neyi duymakta zorlandığınızı sorar ve ekolayzeri ona göre ayarlar. Bu bir işitme testi değildir.
+Ekolayzer buna göre ayarlanacak. Kullanılan çıkışın eğrisinin yerine geçer. Güçlendirme olduğu gibi kalır.
+Sol taraf öne çıksın diye sağ taraf daha kısık
+Sağ taraf öne çıksın diye sol taraf daha kısık
+Bildiğiniz bir şey çalıp biraz dinleyin. Her şeyi sonra Ekolayzer sayfasında değiştirebilirsiniz.
+Müzik ve filmler sola ve sağa farklı sesler koyar. Tek kulakla veya tek kulaklıkla bazılarını kaçırırsınız.\n\nAndroid iki tarafı birleştirebilir: erişilebilirlik ayarlarını açıp “Mono ses”i açın. Çoğu zaman İşitme veya Ses altındadır.\n\nBunun için dengeyi kullanmayın. Denge yalnızca bir tarafı kısar, o tarafın seslerini diğerine taşımaz.\n\nİşitmeniz birden kötüleştiyse lütfen hemen bir doktora görünün.
+Güçlendirme açıkken bir saat dinledikten sonra bir bildirim ara vermeyi önerir. On dakikalık sessizlik saati baştan başlatır. Sahneler sayfasında başka süreler vardır.
+Her seferinde bir şeyi değiştirip dinleyin. Hoparlör ve her kulaklık kendi ayarlarını hatırlar. Yalnızca düşük seste daha dolgun bas hepsinde aynıdır.
+Ekolayzer kapalı, bu yüzden bunların çoğu duyulmaz. Ekolayzer sayfasının üstünden açın.
+Bu telefonda bu denetimlerin gerektirdiği efekt yok.
+Bu telefon sesin aralıklarını ayrı ayrı işleyemiyor. Bu yüzden buradaki “Keskin sesleri yumuşat” ve “Sıkı bas” ile Ekolayzer sayfasındaki “Kısık ve yüksek sesler” bir şey yapmaz. Gerisi çalışır.
+Bu, şu an kullanılan hoparlör veya kulaklık için burada seçtiklerinizi geri alır. Düşük seste daha dolgun bas olduğu gibi kalır.
+Kısık ve yüksek bölümler yapıldığı gibi kalır.
+Kısık konuşmaya biraz yardım eder, müziği neredeyse olduğu gibi bırakır.
+Gürültülü yerler ve takibi zor konuşmalar için. Müzik bununla yavan duyulur.
+Podcast ve sesli kitaplar için. Konuşmayı yükseltir, çevresindeki gümbürtü ve tıslamayı azaltır. Müzik için değildir.
+Patlamaları tutar ve konuşmayı yükseltir; böylece sürekli ses düğmesine uzanmazsınız.
+Kısık ve yüksek şarkıları yavaşça dengeler. Sıradaki şarkıyı bilemez, bu yüzden ilk saniyeler yine farklı olabilir.
+Klasik müzikteki gibi kısık pasajları yükseltir. Arka plan gürültüsü de yükselir.
+Tıslayan S'leri ve tiz notaları tutar, ama yalnızca yüksek oldukları anlarda.
+Sıcak veya parlak, keskin sesler, eski kayıtlar
+Tüm sesi kalın veya ince notalara doğru kaydırır.
+Ses boğuk veya donuk mu? Sola gidin. Cılız mı? Sağa gidin.
+Daha ferah bir ses için en ince notaları yükseltir.
+“Gümbürtü” en derin uğultu ve vuruşları, onlarla birlikte alt bası da azaltır. “Eski kayıt” tıslamanın çoğunun bulunduğu en ince notaları da azaltır. Müziğin içindeki tıslama ve cızırtı kalır.
+Sıkı bas, daha az cızırtı, düşük seste daha dolgun
+Davulun vuruşunu korur, ardındaki uğultuyu kısaltır.
+Düşük değer yalnızca derin notaları etkiler. Yüksek değer küçük hoparlörlere uyar. Bas güçlendirme açıkken duyarsınız.
+Hoparlör yüksek güçlendirmede cızırdıyor veya vızıldıyorsa yardımcı olur.
+Ses kısıkken kulak bası kaçırır. Bu, medya sesi düşükken biraz bas ekler, sesi açtıkça geri çeker.
+Sanallaştırıcının nerede çalışacağını seçer. Önce Ekolayzer sayfasında sanallaştırıcıyı açın. En derin notalar hep ortada kalır.
+Güçlendirme sıçramak yerine birkaç saniyede yükselir; bir aradan sonra müzik yeniden başladığında da. Kısmak her zaman hemen etki eder.
+Bu kadar süre güçlendirmeli dinlemeden sonra güçlendirme dakikada yarım dB yavaşça azalır. On dakikalık sessizlik veya güçlendirmeyi artırmak onu geri getirir. Bu, kulağınızdaki ses yüksekliğini ölçmez.
+En yüksek anları tutar. “Yumuşak” daha sessiz ve temizdir. “Yüksek” biraz daha yüksektir ve cızırdayabilir.
+En güçlü ekolayzer veya bas artışınız kadar her şeyi kısar. Daha temiz ama daha sessiz.
+Atak, bırakma ve sınırlayıcının gerçek değerleri
+Atak, yüksek sesin ne kadar hızlı tutulduğu; bırakma ise bunun ne kadar hızlı bittiğidir. Sınırlayıcıdan önceki aralıklar da orantılı olarak izler. Kısa bırakma pürüzlü duyulabilir, uzun atak tepelerin cızırdamasına yol açar.
+Telefonun kullandığı değerleri görmek için güçlendirmeyi açın.
+Telefondan, sol taraf için okunur. Android şu anda ne kadar kısıldığını söylemez. %1$.0f ms'lik adımlarla çalışır.
+%1$s: %2$.1f dB'den itibaren, oran %3$.1f:1, atak %4$.0f ms, bırakma %5$.0f ms, artış %6$.1f dB
+Bu araçlar kendi seslerini tek tek üretir. Sessiz başlar, medya ses düzeyinizi kullanır ve bu ekrandan çıkınca dururlar. Onlar çalarken güçlendirme duraklar; sınadığınız şey güçlendirmeyse durmaz.
+Ses çalınamadı. Çıkışı bir arama veya başka bir uygulama kullanıyor olabilir.
+Test yarıda kesildi. Nedeni bir arama, başka bir uygulama ya da çıkışta veya ses düzeyinde bir değişiklik olabilir. Yeniden deneyin.
+Önce oda dinleniyor. Lütfen sessiz olun.
+Dinleniyor. Lütfen sessiz olun ve telefonu oynatmayın.
+Ses odadan yeterince ayrışmadı. Medya sesini biraz açın veya daha sessiz bir yer bulup yeniden deneyin.
+Bu mikrofon için çok yüksek, sonuç yanlış olurdu. Medya sesini kısıp yeniden deneyin.
+Her tarafın kendi sesini çaldığını kontrol edin
+Yalnızca seçtiğiniz tarafta üç nota çalar.
+İki taraf aynı mı çalıyor, yoksa biri daha mı kısık? Telefonunuz mono sese veya farklı bir dengeye ayarlı olabilir. Android bunu bu uygulamaya söylemez, ama erişilebilirlik ayarlarından bakabilirsiniz. Birçok Bluetooth hoparlörde ve bazı telefonlarda tek hoparlör vardır.
+Tek nota, tarama, derin notalar, zırıltı ve hoparlörde su
+Tek bir saf ton. Perdesini aşağıdan seçin. Kulaklarınızı korumak için ince tonlar daha kısık tutulur. Çok ince bir tonu duyamıyorsanız sesi açmayın.
+20'den 16000 Hz'e kayar. Hoparlörünüzün veya kulaklarınızın nerede başlayıp bittiğini duyabilirsiniz.
+160'tan 20 Hz'e iner. Artık duymadığınızda "Burada kal"a dokunun. Bu, bu hoparlörde duyabileceğiniz yaklaşık en kalın notadır. Nota yerine vızıltı, hoparlörün zorlandığını gösterir.
+50'den 1000 Hz'e yavaşça yükselir. Bir şey zırıldarsa "Burada kal"a dokunun ve durana kadar yakındaki eşyalara dokunun. Perdeye aşağıdan ince ayar yapabilirsiniz.
+30 saniyelik derin bir ton; hoparlör deliğinden birkaç damlayı silkip atabilir. Deliği aşağı tutun. Sesi yavaşça açın. Telefonun içini kurutamaz ve hasarı onarmaz. Telefon gerçekten ıslandıysa kapatın ve şarj etmeyin.
+Bu hoparlörün sesinin nerede artmayı bıraktığını bulun
+Müzik kadar güçlü bir uğultu çalar ve güçlendirmeyi şu an izin verdiğiniz sınıra kadar adım adım artırır. Mikrofon sesin gerçekte ne kadar yükseldiğini duyar. Ses yükselir, bu yüzden telefonu kulaklarınıza yaklaştırmayın. Sonrasında güçlendirmeniz eskisi gibi olur. Telefonun kendi hoparlörüyle, şu anki medya ses düzeyinde çalışır.
+%1$s üzerinde bu hoparlörün sesi neredeyse hiç artmıyor. Oraya kadar gerçek kazancınız %2$s.
+Ses sonuna kadar yükseldi, toplam %1$s. Bu medya ses düzeyinde sınıra ulaşılmadı.
+Bu medya ses düzeyinde güçlendirme bu hoparlörü daha yüksek yapmıyor. Zaten sınırında.
+En yüksek güçlendirme değişti. Kulaklık için de geçerlidir. Ayarlar'dan değiştirebilirsiniz.
+Mikrofon bir ekolayzer eğrisi önerir
+Hepsi eşit güçte notalar çalar ve hangilerinin fazla yüksek veya fazla kısık çıktığını dinler. Telefonu sessiz bir odada, dinlediğiniz yere koyun. Telefon mikrofonları ölçüm aleti değildir: burada kimsenin çıkaramayacağı kendi tınıları vardır. Bu yüzden sonucu başlangıç noktası olarak alın ve kulaklarınıza güvenin.
+Bu eğri, mikrofonun duyduğunun bir kısmını dengeler. Hoparlör için fazla derin notalar yükseltilmez.
+Mikrofonun duydukları yalnızca bu sonuç için kullanılır. Kaydedilmez ve bu uygulamanın internet erişimi yoktur.
+Kulaklarınız için yumuşak bir eğri önerir. Tıbbi test değildir.
+Bu tıbbi bir test değildir ve işitme kaybını ne bulabilir ne de olmadığını gösterebilir. İşitmenizle ilgili endişeniz varsa bir doktora görünün.\n\nSessiz bir odada kulaklık kullanın. Her ton sessiz başlar ve küçük adımlarla yükselir. Fark eder etmez "Duyuyorum"a dokunun. 12 kısa tur vardır. Hiçbir şey duymazsanız bekleyin. Sonuç kulaklığınıza da bağlıdır ve kaydedilmez.
+Henüz duyulacak bir şey yoktu. Aynı ton yeniden başlıyor.
+Bu eğri, diğerlerine göre geç fark ettiğiniz tonları hafifçe yükseltir.
+Bazı cevaplarınız birbirinden çok farklıydı, bu yüzden sonuç yanlış olabilir. Daha sessiz bir oda yardımcı olur.
+Hoparlörünüzü güçlendirmesiz ve güçlendirmeli kaydedin
+Kısa bir müziği iki kez, önce güçlendirmesiz sonra şu anki güçlendirme ve ekolayzerinizle çalar ve ikisini de mikrofonla kaydeder. Sonra karşılaştırabilirsiniz. Telefonun kendi hoparlörüyle çalışır.
+Mikrofon yaklaşık 13 saniye boyunca, konuşmalar dahil odadaki her şeyi kaydeder. Kayıtlar saklanmaz: bu ekrandan çıkınca silinirler.
+Güçlendirmeyle ses öncesine göre %1$s idi. İki kayıt aynı ayarla oynatılır, yani fark gerçektir.
+Sesin kulaklığınıza ne kadar geç ulaştığı
+Önce telefonun hoparlörü, sonra kulaklığınız veya Bluetooth hoparlörünüz bip sesi çıkarır. Mikrofon ikincisinin ne kadar geç geldiğini duyar. Kulaklığın bir tekini telefonun altındaki mikrofona dayayın. Duyulanlar yalnızca sonuç için kullanılır ve kaydedilmez.
+Önce Bluetooth veya kablolu kulaklık bağlayın.
+Kulaklığınız dinleniyor. Bir tekini mikrofona dayalı tutun.
+Telefonun hoparlöründen yaklaşık %1$d ms geç. 40 ms'nin altını neredeyse kimse fark etmez. Video uygulamaları gecikmeyi çoğu zaman gizler, ama oyunlar gizleyemez.
+Bip sesleri ikisinden de net duyulamadı, bu yüzden sonuç yok. İkisinin sesini biraz açıp yeniden deneyin veya aşağıdaki ışığı kullanın.
+Mikrofonsuz: ışık saniyede bir yanıp söner. Işık ve bip aynı anda gelene kadar kaydırıcıyı oynatın. Kaydırıcı o zaman gecikmeyi gösterir, 50 ms yanılma payıyla.
+Hazır ayarları deneyin veya iki cihazın sesini karşılaştırın
+Bu uygulamanın yaptığı kısa bir müzik tekrar tekrar çalar. Tüm sürümler yaklaşık eşit yüksekliktedir; böylece ses düzeyini değil tınıyı karşılaştırırsınız. Kendi ayarlarınız olduğu gibi kalır.
+Her kulaklık veya hoparlör kendi sesini saklar. Burada ikisini karşılaştırın. Kulaklıkların kendisini değil, onların ekolayzer, bas ve alt bas ayarlarını şu an bağlı olanda duyarsınız.
+Şimdilik yalnızca bir cihazın kendi sesi var. Başka bir cihaz bağlayıp sesini değiştirin.
+%1$s: bas %%%2$d, alt bas %%%3$d, surround %%%4$d
+Müziğin hangi bölümü yükseltildi?
+Orijinali değiştirilmiş müzikle karşılaştırın, sonra daha çok öne çıkan bölümü seçin. Derin bas telefon hoparlöründe zor duyulur, bu yüzden kulaklık kullanın.
+Eşlik etmek için bası veya vokalleri kısın
+Tüm müziklerin bir bölümünü ekolayzerle kısar; böylece onu kendiniz çalıp söyleyebilirsiniz. Kısılır ama kaybolmaz, çünkü başka çalgılar da aynı aralıkta. Siz geri getirene kadar, ekrandan çıksanız da açık kalır.
+Akort sesi tek bir nota çalar. Müziklerin çoğu 440 Hz'lik La kullanır.
+Akor için birkaç tuşa birlikte basın. Bluetooth sesi geç çalar.
+Rahatlamak için sabit bir ses, zamanlayıcılı
+Yalnızca rahatlık içindir. Uyku sorunları, kulak çınlaması veya başka bir şey için tedavi değildir. Sesi kısık tutun. Bu ekrandan çıkınca durur, süre dolunca yavaşça kesilir.
+Kullanılan çıkış ve Android'in onun hakkında söyledikleri
+Olağan hız telefonun ana çıkışına aittir. Android, Bluetooth'un gerçekte hangi hız veya kaliteyle gönderdiğini uygulamalara söylemez.
+Tutulacak bölümü seçin. Yeni bir kayıt olarak saklanır, orijinal de kalır.
+İkisi de Güçlendirme sayfasındaki spektrumu izler; bu yüzden ona ihtiyaç duyar ve yalnızca o sayfa açıkken çalışır.
+Hazır ayar olarak kaydedin, tek dokunuşla yeniden bulun.
+Bunun için iki telefonun da internete ihtiyacı yok. Kamera olmadan da metni istediğiniz yolla gönderebilirsiniz.
+Bunu diğer telefonun kamerasıyla tarayıp metni kopyalayın. Oradaki DownBooster'da “Metinden ayarlar”ı seçip yapıştırın.
+QR kod için fazla şey kaydettiniz. Metin olarak paylaşın veya dosya için “Tüm ayarları kaydet”i kullanın.
+Bu metinde DownBooster ayarı yok.
+DownBooster bugün bir yaş daha büyüdü. Burada olduğunuz için teşekkürler.
 Neden daha yüksek değil?
 Bazı telefonlar Android'in sunduğu efekti yok sayar. Ayarlar'da güçlendirme yöntemini Gelişmiş yapın, sonra Test sayfasında farkı ölçün.
 +12 dB üzerinde neden az fark var?

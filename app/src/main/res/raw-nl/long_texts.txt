@@ -71,7 +71,6 @@ Hoeveel één druk op + of − verandert. De volumestap geldt ook voor de volume
 Dempt media op de luidspreker terwijl de telefoon op stil of trillen staat. Werkt terwijl de versterking of het volumeknoppenpaneel aan staat.
 Meer banden geven fijnere controle. De methode Geavanceerd speelt ze allemaal; andere methoden passen ze aan de banden van de telefoon aan. Op sommige telefoons overlappen de laagste banden deels.
 Optioneel. Alleen om het volume van beltoon of meldingen naar stil te schuiven.
-Optioneel. Alleen om te zien welke app open is als je apps kiest om te versterken.
 Optioneel, en alleen een computer kan dit verlenen. Vindt het geluid van elke app, om apps apart te versterken.
 Teken op de tijdlijn: van links naar rechts is 2 seconden, hoger is sterker. Of bouw het met de knoppen, steeds een tiende seconde.
 Teken op de tijdlijn: van links naar rechts is 2 seconden. Deze telefoon trilt maar op één sterkte, dus zwak, middel en sterk voelen hetzelfde.
@@ -92,7 +91,6 @@ Verbind de telefoon via USB-foutopsporing met een computer en voer dit daar uit.
 Optioneel. Alleen als je de app Shizuku gebruikt: laat DownBooster die vragen om de wijzigingen die jij kiest.
 %1$s werkt misschien niet: Android houdt nog effecten vast van voordat deze app werd gestopt. Start de telefoon opnieuw of versterk losse apps.
 Voeg toe, verwijder of verplaats ze. Zonder Sluiten tik je ergens buiten het paneel om het te sluiten.
-Meerdere apps tegelijk, volume per app, stemvervormer
 Zwevende knop, geluidspaneel, volumeknoppen
 Probleem melden, tips, vragen, licentie
 Aantal banden, opgeslagen presets, importeren, kopiëren
@@ -111,6 +109,336 @@ Zwevende knop uitgezet. Je kunt hem weer aanzetten in Instellingen.
 Zwevende knop verborgen. Hij komt terug als je DownBooster opent.
 Er staat ook een andere equalizer aan voor %1$s. Die komt bovenop wat je hier kiest, dus je instellingen kunnen verkeerd klinken of niets lijken te doen. Zet hem uit in de instellingen van %1$s, meestal onder Equalizer, en speel opnieuw af.
 Alle instellingen, opgeslagen presets, trilpatronen en spraakopnamen worden verwijderd. Daarna start de app alsof die net is geïnstalleerd. Dit kan niet ongedaan worden gemaakt. Exporteer of deel eerst wat je wilt bewaren. Android-machtigingen blijven zoals ze zijn.
+Nog geen ander apparaat heeft een eigen geluid. Bluetooth- en USB-apparaten komen erbij als je het geluid wijzigt terwijl ze spelen.
+Het opgeslagen geluid voor dit apparaat verwijderen? De volgende keer start het met je algemene geluid voor zijn type.
+Dit vervangt al je instellingen en presets door die uit het bestand. Spraakopnamen worden verwijderd en de versterking wordt uitgezet.
+Heldere stemmen staat aan, en daarmee de equalizer
+Kies eerst presets onder “Knoppen en gebaren”.
+“Volgende preset” gaat ze een voor een af. Je vindt het als tegel, als knop en als je het app-pictogram vasthoudt.
+Vasthouden voor het origineel, ongeveer even luid
+Harder lijkt vaak beter, ook als het dat niet is. Dit speelt het origineel ongeveer even luid af, zodat je de klank zelf kunt vergelijken. De luidheid is een schatting en kan afwijken. Bij twijfel is het origineel iets zachter.
+Niet mogelijk met deze versterkingsmethode en deze instellingen.
+Deze telefoon heeft geen bewegingssensor die hiervoor werkt.
+Gedempt. Zet het volume hoger om weer te horen.
+Tot 100 is het mediavolume. Van 101 tot 200 is vol volume met steeds meer versterking.
+Zodat een verkeerde tik de versterking niet stopt.
+Met dubbeltik opent het paneel na een enkele tik iets later.
+Veeg snel van de zijkant naar het midden van het scherm voor de volgende preset, of andersom voor de vorige. Sleep langzaam om de knop te verplaatsen.
+De knop onthoudt waar je hem in elke app neerzette. Toegang tot gebruiksgegevens nodig.
+Om te weten welke app open is, heeft DownBooster toegang tot gebruiksgegevens nodig. Die wordt alleen gebruikt om de plek van de knop te kiezen, en niets verlaat je telefoon. Kies op de volgende pagina DownBooster en sta het toe.
+Optioneel. Alleen om te zien welke app open is als je apps kiest om te versterken, of als de zwevende knop in elke app een eigen plek heeft.
+“Details verbergen” werkt alleen als je telefoon privémeldingen op het vergrendelscherm verbergt. “Niet tonen” werkt altijd zolang er een schermvergrendeling is ingesteld.
+Kies tot drie knoppen. “Stoppen” zet DownBooster uit. De slaaptimer begint met 30 minuten en elke tik erbij voegt 10 toe. “Te hard” maakt het meteen 6 dB zachter. “Hoor niets” zet Heldere stemmen aan of uit.
+Er is maar plaats voor drie. Haal er eerst een weg.
+Anders opent het het geluidspaneel. Er zijn twee tegels: de ene zet de versterking aan en uit, de andere gaat naar de volgende preset. Voeg ze toe via de snelle instellingen van je telefoon.
+Bij 0% hebben de widgets geen achtergrond. Er zijn drie formaten.
+Schud de telefoon een paar keer stevig. Zet het volume hoger om weer te horen. Dit en het volgende werken alleen als de versterking aan staat, gebruiken wat batterij en stoppen op sommige telefoons als het scherm uit is.
+Leg de telefoon een seconde op het scherm. Oppakken start het geluid niet opnieuw, zodat niets ineens hard klinkt.
+Druk beide knoppen even samen in. Dit vervangt afspelen of pauzeren van de snelkoppelingen hierboven. Langer vasthouden blijft van Android.
+Teken erop om het geluid te wijzigen. Tik op de naam eronder voor de volgende preset.
+Een schuif of knop in het paneel vasthouden verplaatst die niet meer.
+“Automatisch” sluit het paneel na een paar seconden als de volumeknoppen het openden. Anders blijft het tot je ernaast tikt.
+Elk heeft eigen instellingen. De versterking wordt niet getoond, omdat die op 0 begint, tenzij DownBooster hem onthoudt. Losse apparaten met een eigen naam kunnen afwijken.
+“Hierheen kopiëren” neemt het geluid dat nu in gebruik is, zonder de versterking.
+Dit vervangt de equalizer, bas en andere geluidsinstellingen van %1$s door die van nu.
+In plaats van middenin te stoppen wacht hij op het einde van het nummer, tot 15 minuten. De speler moet Android vertellen hoe lang het nummer duurt; radio heeft geen einde. De versterking neemt vooraf wel af.
+Android vertelt alleen apps die meldingen mogen zien hoe lang een nummer nog duurt. DownBooster leest er geen: vanaf Android 12 vraagt het Android ook om er geen te sturen. De toegang wordt alleen gebruikt om lengte en positie van het nummer op te vragen als de timer bijna afloopt.\n\nKies DownBooster in de lijst en sta het toe.
+Je voelt de diepste tonen meer. Kleine luidsprekers kunnen ze niet spelen en vervormen mogelijk.
+Minder diep schudden, bijvoorbeeld bij filmexplosies. De rest wordt schoner.
+Drums en basgitaren komen harder aan. Te veel klinkt dreunend.
+Drums en bas zijn lichter. Te weinig klinkt dun.
+Stemmen en instrumenten klinken voller en dichterbij. Te veel klinkt als een telefoon.
+Stemmen en instrumenten treden terug. Te weinig klinkt hol.
+Woorden zijn makkelijker te verstaan. Te veel is vermoeiend.
+Het geluid is zachter en minder vermoeiend, maar woorden zijn lastiger te verstaan.
+Bekkens en kleine details springen eruit. Te veel klinkt scherp en sist.
+Minder gesis en scherpte. Te weinig klinkt dof.
+Deze curve is vlak, of bijna vlak. Hij laat het geluid zoals het is.
+Basversterking, precieze punten en koptelefooncorrectie komen bij deze curve. De dunne lijn boven de balken toont alles samen.
+Luidsprekers van telefoons kunnen zulke diepe tonen niet spelen. Zoveel bas kan ze laten vervormen. Een koptelefoon is beter.
+%1$s wordt %2$s opgetild. Dat is heel sterk en kan vervormen. Half zoveel klinkt vaak beter.
+Twee naburige banden liggen heel ver uit elkaar, wat onnatuurlijk kan klinken. “Gladstrijken” bij het curvegereedschap helpt.
+Deze band is vergrendeld. Je kunt hem ontgrendelen bij het curvegereedschap.
+Curves verschijnen hier nadat je ze een paar seconden hebt beluisterd en daarna gewijzigd.
+Kies een oor boven de balken en wijzig de curve. Presets en curvegereedschap wijzigen ook alleen dat oor. Precieze punten en koptelefooncorrectie gelden voor beide. Om de oren te onderscheiden moet de muziek in stereo zijn.
+Regels die DownBooster niet kan gebruiken en heeft weggelaten: %1$d. Het resultaat kan van het origineel afwijken.
+Elke koptelefoon verandert het geluid een beetje. Een correctie op basis van metingen trekt dat recht. Ze werkt onder je eigen equalizer, dus je curve blijft zoals hij is. Ze blijft ook aan als de equalizer uit staat.
+Alleen opgeslagen voor %1$s, dat nu verbonden is.
+Opgeslagen voor dit soort verbinding. De telefoon kan niet zien welke koptelefoon dit is, dus andere die hij niet kan benoemen krijgen dezelfde correctie.
+Het geluid komt nu uit de luidspreker van de telefoon. Verbind eerst je koptelefoon, anders wordt de correctie voor de luidspreker opgeslagen.
+%1$s. Filters of punten: %2$d. Alles gaat %3$.1f dB omlaag, zodat de correctie geen enkele toon harder kan maken.
+Dit bevat geen ParametricEQ- of GraphicEQ-instellingen.
+Het vrije project AutoEq heeft correcties voor duizenden koptelefoons. Zoek daar je exacte model en kopieer de ParametricEQ- of GraphicEQ-tekst, of sla het bestand op. DownBooster zelf gaat nooit online.
+Sleep een punt naar waar je het geluid wilt veranderen. Tik er twee keer op om het op 0 te zetten. De punten werken samen met je equalizerbanden.
+Echte telefoons werken in stappen van ongeveer 94 Hz, sommige van 47 Hz. Onder ongeveer 300 Hz, het gearceerde deel, gaan kleine details dus verloren: smalle vormen worden breder en zwakker, en buren smelten samen.
+Curve met precieze punten: %1$d. Gebruik de knoppen hieronder.
+Draai dit zo ver omlaag als je hoogste punt omhoog gaat. Dan houdt harde muziek zijn kracht zonder vervorming.
+Klinkt er iets niet goed? Los het stap voor stap op
+Speel muziek of een video die je goed kent. Kies één ding en je hoort de verandering meteen. Niets gaat verloren: je kunt altijd terug.
+Er speelt niets. Start eerst muziek, anders hoor je de verandering niet.
+Hier kan niets veranderen. De banden zijn vergrendeld of staan al zo ver als kan.
+Je hoort het met de verandering. Ervoor beluisteren
+Je hoort het zoals ervoor. De verandering beluisteren
+Is het beter? Let op wat je stoorde. Een zachter geluid kan eerst slechter lijken.
+Ook Heldere stemmen aanzetten, dat zachte spraak optilt
+De bas dreunt en overstemt alles. Dit zet de dreunende tonen zachter.
+Alles smelt samen, als achter een gordijn. Dit maakt ruimte tussen bas en stemmen.
+Drums en bas ontbreken. Telefoonluidsprekers kunnen geen diepe tonen spelen, dus daar tilt dit de laagste tonen op die ze wel aankunnen.
+Muziek of lawaai overstemt de woorden. Dit tilt op wat woorden helder maakt en zet zachter wat ze overstemt.
+Het geluid is klein en mist warmte. Dit vult het gebied van stemmen en instrumenten.
+Stemmen klinken geknepen, als door de neus. Dit zet het midden van het geluid zachter.
+Harde stukken doen pijn of vermoeien. Dit verzacht het gebied waar oren het gevoeligst zijn.
+Elke S en elk bekken springt eruit. Dit zet alleen dat smalle gebied zachter.
+Het geluid is als onder een deken. Dit brengt de hoge details terug.
+Contrast, grotere knoppen, één hand, minder beweging
+Voor mensen die sommige kleuren niet kunnen onderscheiden. Het harde deel van een meter krijgt ook strepen of een dikkere lijn. Dit geldt voor de spectrumbeelden “Piek en gemiddelde” en “Naald”.
+Teksten en knoppen in deze app. Op een smal scherm groeien ze alleen zolang alles nog past.
+Makkelijker te bereiken als je de telefoon in één hand houdt.
+Gebruikt de ruimte van een tablet, of van een gekantelde telefoon. Op een smal scherm verandert niets.
+Veeg snel opzij, overal behalve op een schuif of draaiknop.
+Met een toetsenbord: links en rechts bewegen een schuif, Page up en Page down verder, en Home zet hem op het laagst. Ctrl met 1, 2, 3 of 4 opent een tabblad.
+Een thema voor de lichte modus, een ander voor de donkere
+Kies een afbeelding en je eigen thema krijgt de kleuren ervan. De afbeelding zelf wordt niet bewaard.
+Een bestand bevat de kleuren en de beelden voor draaiknoppen en spectrum. Een bestand met kleuren die iets zouden verbergen wordt niet geaccepteerd.
+Dit vervangt het thema dat je zelf maakte.
+App-pictogram, hagedis, speciale dagen, startbeeld
+Het startscherm heeft misschien even nodig. Als je het pictogram daar zelf neerzette, moet je het misschien opnieuw plaatsen.
+Woont onder de pagina Versterking en loopt naar waar je versterking staat. Hij slaapt als de versterking uit is en beschermt zijn oren als de versterking heel hoog is. Hij danst ook als spectrumbeeld en zit op het geluidspaneel. Elk thema heeft een eigen hagedis.
+Een paar seconden sneeuw, vleermuizen, hartjes of confetti als de app opent: in december en begin januari, eind oktober, op 14 februari en met oud en nieuw.
+Alle beelden volgen de muziek zoals die vóór de versterking is. “Piek en gemiddelde”, “Naald”, “Vulkaan” en “Dansende hagedis” tonen hoe luid ze is, de andere de lage en hoge tonen.
+Toont de versterking als 0 tot 11 in plaats van procenten. Harder dan eerst wordt het niet.
+De toetsgeluiden van je telefoon, bij elke stap. Stil als de telefoon stil is.
+Geteld vanaf het moment dat je dit aanzet, en alleen op deze telefoon. De tijden zijn bij benadering.
+Er kan iets gebeuren als je de draaiknop op precies 100% of helemaal open draait. Aan het geluid verandert niets.
+Laadscherm overgeslagen. Er viel niets te laden.
+Als een effect niet werkt, komt eerst een kort gedicht. De echte reden staat er altijd onder.
+Alles is ingesteld. Hier is niets meer te doen.\n\nSluit deze app, zet iets op waar je van houdt en kijk een heel nummer lang niet naar de schuiven.
+DownBooster\nGemaakt in de vrije tijd, gratis voor iedereen.\n\nMet in de hoofdrol\nDrie rode balken\nEén hagedis\n\nMet hulp van\nAndroid, Kotlin en Shizuku\n\nEn bovenal\nJij, en wie de muziek maakte die je zo gaat horen.\n\nBij het maken van deze app zijn geen advertenties bekeken.
+Voor series, spraak komt eerst
+Voor spellen: minder gerommel, meer van het gebied van voetstappen
+Voor regen en andere geluiden om bij in te slapen, zonder gesis
+Ontspannen, als niets overstemd hoeft te worden
+Haalt wat van de holle klank van het kopje weg
+Geeft helderheid terug als de luidspreker bedekt is
+Geeft helderheid terug die een hoesje wegneemt
+Omhoog, met een piepklein luidsprekertje in het plafond
+Niets gevonden. Probeer een ander woord, zoals bas, warm, helder of zacht.
+Zet eerst de versterking aan. Dan kun je een preset horen zonder hem te kiezen.
+Ook bas, virtualizer en Heldere stemmen zetten zoals nu
+Ook bas, virtualizer en Heldere stemmen opslaan
+Plak een gedeelde preset, een GraphicEQ-curve of een filterlijst van Equalizer APO of AutoEq.
+Die tekst bevat geen bruikbare preset.
+Vanaf nu worden presets die harder zouden zijn zachter gezet. Hoeveel is een schatting, want het hangt af van je muziek en luidspreker. Niets wordt harder gemaakt.
+Scan dit met de camera van een andere telefoon en kopieer de tekst. Open daar in DownBooster de presets, tik bovenaan op het menu en kies “Toevoegen uit tekst”. Notities worden niet gedeeld.
+Deze preset is te lang voor een QR-code. Je kunt hem als tekst delen.
+Importeren leest bestanden van DownBooster, GraphicEQ-curves en filterlijsten van Equalizer APO en AutoEq.
+Tik op een preset om hem te gebruiken.\n\nHoud vast om hem te horen. Laat los en je eigen geluid is terug.\n\nDe drie puntjes naast een preset bieden al het andere, zoals favorieten, delen en mappen.\n\nZoeken vindt namen, notities en mappen, en ook woorden voor de klank: bas, diep, warm, helder, fris, zacht, dun of stil.\n\nPresets voor plekken en situaties zijn beginpunten. Ze zijn niet op jouw telefoon gemeten.
+Een scène is een geluid met een naam. Regels kunnen het geluid zelf wijzigen, maar alleen als de versterking aan is. Staat die uit, dan doet hier niets iets.
+Sinds de app startte heeft niets het geluid vanzelf gewijzigd.
+Je wijzigde het geluid zelf, dus het blijft zo
+De versterking die je de vorige keer bij dit volume gebruikte
+Versterking, equalizer en volumes samen opslaan
+Tik op een scène om hem te gebruiken, wijzigen of verwijderen. Elke scène komt in twee seconden op.
+Deze scène verwijderen? Regels die hem gebruiken worden ook verwijderd.
+De versterking is lager dan in de scène, door de hoogste versterking die je nu toestaat.
+Android stond niet toe dat een van de volumes veranderde. Niet storen kan de reden zijn.
+Iets harder, met duidelijkere bas en stemmen boven het weggeluid. Kies dit voordat je gaat rijden.
+Tilt zachte spraak op en zet gerommel zachter, voor lezingen en lessen die van ver zijn opgenomen.
+Maakt de stem van de voorlezer gelijkmatig en verzacht scherpe geluiden, om lang te luisteren.
+Geen versterking, zodat zachte en harde stukken zo verschillend blijven als opgenomen.
+Meer bas en een beetje versterking. De versterking kan niet boven +6 dB tot je een andere scène kiest of de versterking uitzet. Hoe hard dat is hangt nog van je luidspreker af, dus houd wat afstand.
+Maakt heel zachte stemmen beter hoorbaar. Plotselinge harde geluiden worden geremd, maar niet helemaal, dus begin met een laag volume.
+Geen versterking en geen extra bas, omdat je hoorapparaten het geluid al aanpassen. Het maakt alleen zachte en harde spraak gelijkmatiger. Dit is geen medische instelling.
+Als meerdere regels passen, telt de bovenste in de lijst. Verplaats met de pijltjes. Als een regel eindigt, komt je eigen geluid terug. Wijzig je het geluid zelf, dan blijft je wijziging.
+Regels versterken nooit boven +12 dB en het geluid wordt langzaam harder. Om batterij te sparen kijkt DownBooster alleen welke app open is als er geluid start. Elke app zegt zelf welk soort geluid hij speelt, en sommige hebben het fout of zeggen niets.
+Om te weten welke app open is, heeft DownBooster “toegang tot gebruiksgegevens” nodig. Je zet dit aan in de instellingen van de telefoon. Wat het ziet blijft op deze telefoon.
+Begin en einde mogen niet hetzelfde zijn.
+Daarna is alles weer zoals eerst. Wijzig je het geluid intussen, dan blijft je wijziging en telt de tijd niet meer.
+Voor als je je telefoon uitleent. Wijzigingen aan versterking, equalizer en effecten worden niet opgeslagen, en je eigen geluid keert terug als je dit uitzet. Regels wachten. Volumes en andere instellingen zijn niet beschermd.
+Pauze bij gesprekken, oorrust, batterij sparen
+Ook bij gesprekken via internet. Op Android 11 en ouder worden alleen gesprekken opgemerkt die iets dat speelt onderbreken.
+Onthoudt de versterking die je bij elk volume kiest en brengt die langzaam terug als je naar dat volume terugkeert, tot +12 dB. Uitzetten vergeet ze.
+Telt de tijd dat er iets speelt terwijl de versterking aan is. Een pauze van 10 minuten start opnieuw. Het meet niet hoe luid het is.
+Meldingen staan uit voor DownBooster, dus herinneringen kunnen niet getoond worden.
+Je luistert al ongeveer %1$d minuten. Wat stilte is goed voor je oren.
+Er heeft ongeveer %1$d minuten niets gespeeld.
+Elk apparaat kan een eigen hoogste versterking hebben.
+Begrenst de versterking op elk apparaat. De equalizer kan geluiden alleen zachter maken en basversterking blijft uit. Deze pagina, je apparaten, resetten en herstellen vragen de PIN. Wat het kind aan het geluid wijzigt, wordt vergeten als je het slot uitzet.\n\nHet begrenst niet het volume van de telefoon zelf, en wie de instellingen van de telefoon kan openen, kan de app of de gegevens verwijderen.
+Minstens 4 cijfers. Als je hem vergeet, is de enige uitweg de gegevens van de app wissen in de instellingen van de telefoon, waarmee alles wat je hier opsloeg verdwijnt.
+De twee PINs zijn verschillend. Er is niets vergrendeld.
+Het kinderslot staat niet meer toe dan %1$s.
+Je hebt dit apparaat bij “Mijn apparaten” begrensd tot %1$s.
+Elk apparaat houdt zijn eigen geluid. Tik op een apparaat om de naam te wijzigen, de versterking te begrenzen of een geluid te delen. Bluetooth- en USB-apparaten verschijnen als je het geluid wijzigt terwijl ze spelen.
+Dit apparaat gebruikt voortaan het geluid van het andere, en zijn eigen geluid wordt verwijderd. Wijzigingen op een van beide gelden dan voor beide.
+Waarmee een Bluetooth- of USB-apparaat begint als je het voor het eerst gebruikt.
+Laat een automatiseringsapp de versterking bedienen. Alleen apps die je de geheime sleutel geeft kunnen dat, en nooit boven +12 dB.
+Stuur in de andere app een intent als broadcast:\n\nAction: %1$s\nPackage: %2$s\nClass: %3$s\nExtra “key”: %4$s\nExtra “do”: een van deze woorden\nExtra “value”: alleen waar het staat\n\non: de versterking aanzetten\noff: uitzetten\npause, resume: stoppen en verdergaan\nboost: value is de versterking in dB, van 0 tot 12\nscene: value is de naam van een scène\ntimer: value is het aantal minuten tot uitschakelen, 0 voor nooit\n\nGeef de sleutel aan niemand anders. Opdrachten worden geweigerd in gastmodus en bij kinderslot. Android verbiedt vaak het aanzetten van de versterking terwijl DownBooster op de achtergrond is; al het andere werkt als hij aan is. Wat er gebeurde zie je onder “Waarom is het geluid veranderd?”.
+Nieuwe sleutel maken (de oude werkt niet meer)
+Een opdracht van een andere app lukte niet: %1$s
+Een andere app stuurde een opdracht met een verkeerde sleutel. Die is geweigerd.
+Volume per app, scènes, regels, kinderslot, stemvervormer
+• Nieuwe geluidstools: het geluid fijnafstellen, modderig of sissend geluid stap voor stap opschonen, aparte curves per oor, precieze punten en koptelefooncorrectie.\n\n• De lijst met presets heeft meer presets, zoeken, mappen en QR-codes om ze te delen.\n\n• Scènes en regels wijzigen het geluid per app, apparaat of tijdstip. Een kinderslot begrenst de versterking.\n\n• “Waarom is er geen geluid?” in Instellingen zoekt de oorzaak en leidt je naar de oplossing.\n\n• De pagina Test kan een rammel vinden, Bluetooth-vertraging meten, de luidspreker afstemmen en veel meer.\n\n• De slaaptimer kan het nummer laten uitspelen. Melding, widgets, tegels en zwevende knop kunnen meer.\n\n• Instellingen zijn doorzoekbaar. Houd er een vast om te zien wat ze doet. Een stip markeert wat je wijzigde.\n\n• Back-ups kunnen een wachtwoord hebben, en de app bewaart vóór elke update een kopie van je instellingen.\n\n• Nieuw: eenvoudige modus, makkelijk instellen, meer thema's, draaiknoppen en spectrumbeelden, en een hagedis.
+Houd een instelling vast om te zien wat ze doet. Een stip markeert wat je wijzigde.
+Opslaan, herstellen, wijzigingen bekijken, resetten
+Deze wijken af van een nieuwe installatie. Tik op een instelling voor uitleg of om ze terug te zetten.
+Alle instellingen hier zijn als bij een nieuwe installatie.
+Hoe ver de versterkingsregelaar gaat. Boven +12 dB kan het geluid vervormen, en het kan je gehoor en je luidspreker beschadigen.
+Hoe sterk basversterking en subbas zijn als hun regelaars op 100% staan.
+Toont een waarschuwing voordat de versterking voor het eerst boven +12 dB gaat. Tot je die accepteert, stopt de versterking daar.
+Hoe sterk de telefoon trilt als je aan een regelaar draait.
+Sterkere kleuren voor tekst, randen en knoppen.
+De grote tekst toont procenten en de kleine dB. Normaal is het andersom.
+Knoppen voor afspelen, pauze, volgend en vorig onderaan de pagina's Versterking en Equalizer.
+Hogere schuiven zijn makkelijker precies te zetten. Kleinere laten meer ruimte voor de rest.
+Hoe het geluidspaneel eruitziet. Geen invloed op het geluid.
+Toont alleen de versterkingsregelaar en de aan/uit-schakelaar. Je andere instellingen blijven zoals ze zijn.
+Spaart wat batterij: geen spectrumbalken, geen ademend licht en geen bewegende pagina's. Het geluid blijft hetzelfde.
+Laat deze pagina open terwijl je probeert. Ze blijft zoeken.
+Niets gevonden dat deze telefoon stil houdt. Het volume in de app die speelt, of de video zelf, staat misschien op nul.
+DownBooster dempte het mediavolume omdat de telefoon op stil of trillen staat.
+Niet storen staat op totale stilte. Dat blokkeert ook muziek.
+Er loopt een gesprek, of een app die de microfoon als een gesprek gebruikt. Muziek kan tot het einde stil of heel zacht zijn.
+Het geluid gaat naar %1$s, niet naar de luidspreker van deze telefoon. Staat het aan, in de buurt en hard genoeg?
+Het geluid gaat naar een kabel- of USB-apparaat, niet naar de luidspreker van deze telefoon. Trek de stekker eruit en steek hem er weer in. Zit er niets in, dan zit er misschien stof in de aansluiting.
+Je zette het volume van %1$s in DownBooster op nul.
+De balans staat helemaal links. De rechterkant is stil of bijna stil.
+De balans staat helemaal rechts. De linkerkant is stil of bijna stil.
+Android speelt op beide kanten hetzelfde (mono-audio), dus surround en de eigen curve van het rechteroor hoor je niet zoals bedoeld.
+De balans van Android staat niet in het midden. Die komt boven op de balans in deze app.
+De equalizer maakt alles veel zachter.
+“%1$s” werkte eerder op deze telefoon. Nu is een andere versterkingsmethode in gebruik.
+De versterking is gepauzeerd. Je hoort het originele geluid.
+DownBooster staat uit en verandert nu dus niets aan het geluid.
+Pauzeert andere apps een paar seconden. Als je een toon hoort, werkt deze telefoon en ligt de oorzaak bij de app die zou moeten spelen.
+De toon kan nu niet spelen. Misschien is er een gesprek.
+Is de toon ook stil, herstart dan de telefoon. Probeer daarna zonder koptelefoon en zonder hoesje over de luidspreker.
+Haalt alle effecten van DownBooster weg en maakt ze opnieuw. Je instellingen blijven. Het geluid komt langzaam terug.
+DownBooster staat uit, dus er zijn geen effecten die kapot kunnen zijn. Zet het eerst aan als de versterking ontbreekt.
+Alle effecten zijn verwijderd en opnieuw gemaakt. Dit helpt als de telefoon of een andere app ze heeft verstoord.
+De telefoon accepteerde ze allemaal. Hoor je nog geen verschil, gebruik dan de pagina Test.
+Dit is nog een probleem. Sluit andere geluidsapps of herstart de telefoon. Helpt dat niet, meld het dan.
+De laatste crashes, nieuwste eerst. Dit blijft op je telefoon tenzij je het deelt.
+DownBooster crashte twee keer vlak na het starten. Misschien ligt het aan een van je instellingen, dus het draait nu alsof het nieuw is. Je eigen instellingen zijn nog opgeslagen, maar niet in gebruik. Wijzigingen van nu gaan verloren als je normaal start.\n\nJe kunt je instellingen opnieuw proberen of teruggaan naar een eerdere kopie ervan.
+DownBooster bewaart zelf kopieën vóór elke update en vóór elk herstel. Ze blijven op deze telefoon.
+Er is nog geen kopie. De eerste wordt gemaakt vóór de volgende update van deze app.
+Een kopie van je instellingen kon niet worden opgeslagen. Misschien is de opslag vol. Je instellingen zijn niet gewijzigd.
+Met een wachtwoord kan niemand het bestand zonder lezen. Als je het vergeet, kan het bestand niet meer worden geopend. Laat beide velden leeg om zonder wachtwoord op te slaan.
+De twee wachtwoorden zijn verschillend. Er is niets opgeslagen.
+Er is niets opgeslagen, omdat het wachtwoord intussen vergeten was. Probeer het opnieuw. Je kunt het lege bestand verwijderen.
+Versterking en geluid (uitgangen en apparaten: %1$d)
+Dit staat in het bestand. Wat je kiest vervangt wat je nu hebt, de rest blijft. De app herstart met de versterking uit. Een kopie van je instellingen tot nu toe staat onder “Eerdere instellingen”.
+Er is niets gekozen, dus niets gewijzigd.
+“%1$s” is gemaakt voor %2$s. Het kan hier verkeerd klinken.
+Een update kan veranderen hoe een telefoon met geluidseffecten omgaat. De test laat zien of de versterking je luidspreker nog bereikt.
+Speel wat muziek. Draai dan de grote knop langzaam tot het hard genoeg is. De schakelaar bovenaan zet alles aan en uit.
+Doe rustig aan. Heel hard geluid kan je gehoor en de luidspreker beschadigen. Als het kraakt, zet de versterking iets lager.
+Geen geluid, of geen verschil? Tik bovenaan op het tandwiel en dan op “Waarom is er geen geluid?”.\n\nIs iets moeilijk te horen, zoals spraak? Makkelijk instellen stelt een paar vragen en stelt het geluid voor je in.
+DownBooster op één pagina\n\n1. Speel muziek of een video af.\n2. Open DownBooster en draai de grote knop tot het hard genoeg is. 0 dB is het normale geluid.\n3. De schakelaar bovenaan zet de versterking aan en uit. Met “Origineel horen” vergelijk je.\n4. Equalizer: kies een preset, of zet zelf lage en hoge tonen hoger en lager.\n5. Spraak moeilijk te volgen? Tik op de pagina Equalizer op “Zacht en hard” en kies “Heldere stemmen”.\n6. De versterking blijft werken als je de app verlaat. De melding heeft knoppen voor harder, zachter en stoppen.\n7. Geen geluid? Tik op het tandwiel en dan op “Waarom is er geen geluid?”.\n\nPas op: lang hard geluid beschadigt je gehoor. Als het kraakt, zet het zachter.\n\nDownBooster is gratis, heeft geen advertenties en kan het internet niet gebruiken.
+Vraagt wat je moeilijk hoort en stelt de equalizer erop in. Dit is geen gehoortest.
+De equalizer wordt hiervoor ingesteld. Hij vervangt je curve voor de uitgang in gebruik. De versterking blijft zoals ze is.
+Rechterkant zachter, zodat de linker eruit springt
+Linkerkant zachter, zodat de rechter eruit springt
+Speel iets dat je kent en luister even. Je kunt later alles wijzigen op de pagina Equalizer.
+Muziek en films zetten verschillende geluiden links en rechts. Met één oor, of één oordopje, mis je er sommige.\n\nAndroid kan beide kanten samenvoegen: open de toegankelijkheidsinstellingen en zet “Mono-audio” aan. Vaak staat het onder Gehoor of Audio.\n\nGebruik hiervoor niet de balans. Die maakt alleen één kant zachter en brengt de geluiden niet naar de andere.\n\nAls je gehoor plotseling slechter is geworden, ga dan meteen naar een arts.
+Na een uur luisteren met versterking stelt een melding een pauze voor. Tien stille minuten beginnen het uur opnieuw. De pagina Scènes biedt andere tijden.
+Verander één ding per keer en luister. De luidspreker en elke koptelefoon onthouden eigen instellingen. Alleen vollere bas bij laag volume is voor alle gelijk.
+De equalizer staat uit, dus het meeste hiervan hoor je niet. Zet hem aan bovenaan de pagina Equalizer.
+Deze telefoon heeft niet het effect dat deze knoppen nodig hebben.
+Deze telefoon kan losse geluidsgebieden niet apart bewerken. Daarom doen “Scherpe geluiden verzachten” en “Strakke bas” hier, en “Zacht en hard” op de pagina Equalizer, niets. De rest werkt.
+Dit maakt ongedaan wat je hier koos voor de luidspreker of koptelefoon die nu in gebruik is. Vollere bas bij laag volume blijft zoals het is.
+Zachte en harde stukken blijven zoals ze gemaakt zijn.
+Helpt zachte spraak een beetje en laat de muziek bijna zoals ze is.
+Voor lawaaiige plekken en moeilijk te volgen spraak. Muziek klinkt er vlak mee.
+Voor podcasts en luisterboeken. Tilt spraak op en verlaagt gerommel en gesis eromheen. Niet bedoeld voor muziek.
+Houdt explosies tegen en tilt spraak op, zodat je niet naar het volume hoeft te grijpen.
+Maakt zachte en harde nummers langzaam gelijk. Het volgende nummer is onbekend, dus de eerste seconden kunnen nog verschillen.
+Haalt zachte passages naar voren, zoals in klassieke muziek. Achtergrondgeluid wordt ook harder.
+Houdt een sissende S en doordringende tonen tegen, maar alleen op momenten dat ze hard zijn.
+Warm of helder, scherpe geluiden, oude opnamen
+Schuift het hele geluid naar lage of hoge tonen.
+Modderig of dof geluid? Ga naar links. Dun geluid? Ga naar rechts.
+Tilt de allerhoogste tonen op, voor een opener geluid.
+“Gerommel” verlaagt het diepste gebrom en gebonk, en de subbas mee. “Oude opname” verlaagt ook de hoogste tonen, waar het meeste gesis zit. Gesis en gekraak in de muziek blijven.
+Strakke bas, minder kraken, voller bij laag volume
+Houdt de klap van een trommel en verkort de dreun erna.
+Lager raakt alleen diepe tonen. Hoger past bij kleine luidsprekers. Je hoort het als basversterking hoger staat.
+Helpt als een luidspreker kraakt of zoemt bij hoge versterking.
+Oren missen bas als het zacht is. Dit voegt wat toe bij laag mediavolume en haalt het weg als je harder zet.
+Kiest waar de virtualizer werkt. Zet eerst de virtualizer op de pagina Equalizer hoger. De diepste tonen blijven altijd in het midden.
+De versterking klimt in een paar seconden in plaats van te springen, ook als de muziek na een pauze weer begint. Zachter zetten werkt altijd meteen.
+Na zo lang luisteren met versterking zakt die langzaam, met een halve dB per minuut. Tien stille minuten, of harder zetten, brengen ze terug. Dit meet niet hoe luid het bij je oren is.
+Houdt de hardste momenten tegen. Mild is zachter en schoner. Luid is iets harder en kan kraken.
+Verlaagt alles met evenveel als je sterkste equalizer- of basverhoging optilt. Schoner, maar zachter.
+Attack, release en de echte limiterwaarden
+Attack is hoe snel hard geluid wordt tegengehouden, release hoe snel dat stopt. De gebieden vóór de limiter volgen naar verhouding. Een korte release kan ruw klinken en een lange attack laat pieken kraken.
+Zet de versterking aan om de waarden te zien die de telefoon gebruikt.
+Van de telefoon gelezen, voor de linkerkant. Android zegt niet hoeveel er nu wordt tegengehouden. Werkt in stappen van %1$.0f ms.
+%1$s: vanaf %2$.1f dB, verhouding %3$.1f tot 1, attack %4$.0f ms, release %5$.0f ms, verhoging %6$.1f dB
+Deze tools maken eigen geluiden, één tegelijk. Ze beginnen zacht, gebruiken je mediavolume en stoppen als je dit scherm verlaat. De versterking pauzeert terwijl ze spelen, behalve waar die juist getest wordt.
+Het geluid kon niet worden afgespeeld. Misschien gebruikt een gesprek of andere app de uitgang.
+De test is onderbroken. Een gesprek, een andere app of een wijziging van uitgang of volume kan de reden zijn. Probeer opnieuw.
+Eerst naar de kamer luisteren. Wees even stil.
+Aan het luisteren. Wees stil en beweeg de telefoon niet.
+Het geluid kwam niet duidelijk genoeg boven de kamer uit. Zet het mediavolume iets hoger of zoek een stillere plek en probeer opnieuw.
+Dit is te hard voor de microfoon, dus het resultaat zou niet kloppen. Zet het mediavolume lager en probeer opnieuw.
+Controleren of elke kant zijn eigen geluid speelt
+Drie tonen spelen alleen aan de kant die je kiest.
+Spelen beide kanten hetzelfde, of is er een zachter? Je telefoon staat misschien op mono of op een andere balans. Android vertelt dat niet aan deze app, maar je kunt kijken in de toegankelijkheidsinstellingen. Veel Bluetooth-luidsprekers en sommige telefoons hebben maar één luidspreker.
+Eén toon, een verloop, lage tonen, rammels en water in de luidspreker
+Eén zuivere toon. Kies hieronder de hoogte. Hoge tonen blijven zachter om je oren te beschermen. Hoor je een heel hoge toon niet, zet het volume dan niet hoger.
+Glijdt van 20 tot 16000 Hz. Je hoort waar je luidspreker of je oren beginnen en eindigen.
+Zakt van 160 naar 20 Hz. Tik op “Hier blijven” als je hem niet meer hoort. Dat is ongeveer de laagste toon die je op deze luidspreker hoort. Gezoem in plaats van een toon komt van een overbelaste luidspreker.
+Stijgt langzaam van 50 naar 1000 Hz. Als er iets rammelt, tik op “Hier blijven” en raak dingen in de buurt aan tot het stopt. Hieronder kun je de hoogte fijn instellen.
+Een diepe toon van 30 seconden die een paar druppels uit de luidsprekeropening kan schudden. Houd de opening naar beneden. Zet de luidheid langzaam hoger. Het droogt de binnenkant van de telefoon niet en repareert geen schade. Is de telefoon echt nat geworden, zet hem uit en laad hem niet op.
+Zoek waar deze luidspreker niet meer harder wordt
+Speelt een toon zo sterk als muziek en verhoogt de versterking stap voor stap, tot het maximum dat je nu toestaat. De microfoon hoort hoeveel harder het echt wordt. Het wordt luid, dus houd de telefoon niet bij je oren. Daarna is je versterking weer als eerst. Dit werkt met de eigen luidspreker van de telefoon, op het huidige mediavolume.
+Boven %1$s wordt deze luidspreker nauwelijks harder. Tot daar win je echt %2$s.
+Hij werd de hele weg harder, in totaal %1$s. De grens is bij dit mediavolume niet bereikt.
+Versterking maakt deze luidspreker niet harder bij dit mediavolume. Hij zit al aan zijn grens.
+Maximale versterking gewijzigd. Geldt ook voor koptelefoons. Je kunt dit wijzigen in Instellingen.
+De microfoon stelt een equalizercurve voor
+Speelt even sterke tonen en luistert welke te luid of te zacht uitkomen. Leg de telefoon waar je luistert, in een stille kamer. Telefoonmicrofoons zijn geen meetinstrumenten: ze hebben een eigen klank, die niemand hier kan aftrekken. Zie het resultaat dus als beginpunt en vertrouw je oren.
+Deze curve trekt een deel recht van wat de microfoon hoorde. Tonen die te laag zijn voor de luidspreker worden niet opgetild.
+Wat de microfoon hoort wordt alleen voor dit resultaat gebruikt. Het wordt niet opgeslagen, en deze app heeft geen internettoegang.
+Stelt een milde curve voor je oren voor. Geen medische test.
+Dit is geen medische test en kan gehoorverlies niet vaststellen of uitsluiten. Maak je je zorgen over je gehoor, ga dan naar een arts.\n\nGebruik een koptelefoon in een stille kamer. Elke toon begint stil en wordt in kleine stappen harder. Tik op “Ik hoor het” zodra je hem merkt. Er zijn 12 korte rondes. Hoor je niets, wacht dan gewoon. Het resultaat hangt ook af van je koptelefoon en wordt niet opgeslagen.
+Er was nog niets te horen. Dezelfde toon begint opnieuw.
+Deze curve tilt de tonen mild op die je later opmerkte dan de andere.
+Sommige antwoorden lagen ver uit elkaar, dus het kan afwijken. Een stillere kamer helpt.
+Je luidspreker zonder en met versterking opnemen
+Speelt twee keer een stukje muziek, eerst zonder en dan met je huidige versterking en equalizer, en neemt beide op met de microfoon. Daarna kun je vergelijken. Dit werkt met de eigen luidspreker van de telefoon.
+Ongeveer 13 seconden neemt de microfoon alles in de kamer op, ook stemmen. De opnamen worden niet opgeslagen: ze zijn weg als je dit scherm verlaat.
+Met versterking was het %1$s vergeleken met ervoor. Beide opnamen spelen met dezelfde stand, dus het verschil is echt.
+Hoe laat het geluid in je koptelefoon aankomt
+Eerst piept de luidspreker van de telefoon, dan je koptelefoon of Bluetooth-luidspreker. De microfoon hoort hoeveel later de tweede komt. Houd één oorstuk tegen de microfoon onderaan de telefoon. Wat hij hoort wordt alleen voor het resultaat gebruikt en niet opgeslagen.
+Verbind eerst een Bluetooth- of bedrade koptelefoon.
+Aan het luisteren naar je koptelefoon. Houd een oorstuk tegen de microfoon.
+Ongeveer %1$d ms later dan de luidspreker van de telefoon. Onder 40 ms merkt bijna niemand het. Video-apps verbergen de vertraging vaak, spellen niet.
+De piepjes waren niet van beide goed te horen, dus geen resultaat. Zet beide iets harder en probeer opnieuw, of gebruik het licht hieronder.
+Zonder microfoon: het licht flitst elke seconde. Verschuif de regelaar tot flits en piep samenvallen. De regelaar toont dan de vertraging, op ongeveer 50 ms nauwkeurig.
+Presets proberen of het geluid van twee apparaten vergelijken
+Een kort muziekstuk van deze app speelt steeds opnieuw. Alle versies zijn ongeveer even luid, zodat je de klank vergelijkt en niet het volume. Je eigen instellingen blijven zoals ze zijn.
+Elke koptelefoon of luidspreker houdt zijn eigen geluid. Vergelijk er hier twee. Je hoort de equalizer, bas en subbas op wat nu verbonden is, niet de koptelefoon zelf.
+Tot nu toe heeft maar één apparaat een eigen geluid. Verbind een ander en wijzig het geluid ervan.
+%1$s: bas %2$d%%, subbas %3$d%%, surround %4$d%%
+Welk deel van de muziek is harder gemaakt?
+Vergelijk het origineel met de veranderde muziek en kies het deel dat meer opvalt. Diepe bas is slecht te horen op een telefoonluidspreker, gebruik dus een koptelefoon.
+Bas of stemmen zachter om mee te spelen
+Zet met de equalizer één deel van alle muziek zachter, zodat je het zelf kunt spelen of zingen. Het wordt zachter maar verdwijnt niet, want andere instrumenten delen hetzelfde gebied. Dit blijft aan als je weggaat, tot je het terugzet.
+De stemtoon speelt één noot. De meeste muziek gebruikt een A van 440 Hz.
+Druk meerdere toetsen tegelijk in voor akkoorden. Bluetooth speelt ze vertraagd.
+Een gelijkmatig geluid om te ontspannen, met timer
+Alleen voor je comfort. Het is geen behandeling voor slaapproblemen, oorsuizen of iets anders. Houd het zacht. Het stopt als je dit scherm verlaat en vervaagt als de tijd om is.
+De uitgang in gebruik en wat Android erover vertelt
+De gebruikelijke frequentie hoort bij de hoofduitgang van de telefoon. Android vertelt apps niet met welke frequentie of kwaliteit Bluetooth echt verzendt.
+Kies het deel dat je wilt houden. Het wordt als nieuwe opname opgeslagen en het origineel blijft.
+Beide volgen het spectrum op de pagina Versterking, dus ze hebben het nodig en werken alleen als die pagina open is.
+Sla hem op als preset, dan vind je hem met één tik terug.
+Geen van beide telefoons heeft hiervoor internet nodig. Zonder camera kun je de tekst sturen op elke manier die je wilt.
+Scan dit met de camera van de andere telefoon en kopieer de tekst. Kies daar in DownBooster “Instellingen uit tekst” en plak hem.
+Je hebt te veel opgeslagen voor een QR-code. Deel het als tekst, of gebruik “Alle instellingen opslaan” voor een bestand.
+Die tekst bevat geen instellingen van DownBooster.
+DownBooster is vandaag een jaar ouder. Fijn dat je er bent.
 Waarom klinkt het niet harder?
 Sommige telefoons negeren het effect dat Android biedt. Zet in Instellingen de versterkingsmethode op Geavanceerd en meet het verschil op de pagina Test.
 Waarom is er boven +12 dB weinig verschil?

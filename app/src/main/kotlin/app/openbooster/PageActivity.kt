@@ -72,7 +72,7 @@ abstract class PageActivity : Activity() {
         setContentView(R.layout.page)
         avoidSystemBars()
         setTitle(heading)
-        findViewById<TextView>(R.id.heading).setText(heading)
+        findViewById<TextView>(R.id.heading).text = say(heading)
         click(R.id.back) { finish() }
         return R.id.page
     }
@@ -224,7 +224,7 @@ abstract class PageActivity : Activity() {
     protected fun toggle(parent: Int, label: Int, get: () -> Boolean, set: (Boolean) -> Unit) {
         val switch = add(parent, R.layout.toggle) as Switch
         switch.isSaveEnabled = false
-        switch.setText(label)
+        switch.text = say(label)
         switch.setOnClickListener { set(switch.isChecked) }
         switch.countEveryTap()
         update(parent) { switch.put(get()) }

@@ -71,7 +71,6 @@ So viel ändert ein Druck auf + oder −. Der Lautstärkeschritt gilt auch für 
 Schaltet Medien am Lautsprecher stumm, solange das Handy auf lautlos oder Vibration steht. Funktioniert, während die Verstärkung oder die Klangleiste per Lautstärketasten an ist.
 Mehr Bänder erlauben feinere Einstellungen. Die Methode Erweitert spielt alle; andere Methoden passen sie an die Bänder des Handys an. Die tiefsten Bänder überlappen sich auf manchen Handys teilweise.
 Optional. Nur um Klingelton oder Benachrichtigungen bis auf lautlos zu schieben.
-Optional. Nur um zu sehen, welche App offen ist, wenn du Apps zum Verstärken wählst.
 Optional und nur per Computer erteilbar. Findet den Ton jeder App, um Apps einzeln zu verstärken.
 Zeichne auf der Zeitleiste: von links nach rechts sind es 2 Sekunden, höher ist stärker. Oder baue es mit den Tasten, jeweils eine Zehntelsekunde.
 Zeichne auf der Zeitleiste: von links nach rechts sind es 2 Sekunden. Dieses Handy vibriert nur in einer Stärke, daher fühlen sich schwach, mittel und stark gleich an.
@@ -92,7 +91,6 @@ Verbinde das Handy per USB-Debugging mit einem Computer und führe dies dort aus
 Optional. Nur wenn du die App Shizuku nutzt: DownBooster kann sie dann um die von dir gewählten Änderungen bitten.
 %1$s funktioniert vielleicht nicht: Android hält noch Effekte von vor dem Beenden dieser App fest. Starte das Handy neu oder verstärke einzelne Apps.
 Hinzufügen, entfernen oder verschieben. Ohne Schließen tippst du zum Schließen einfach neben die Leiste.
-Mehrere Apps gleichzeitig, Lautstärke pro App, Stimmverzerrer
 Schwebende Taste, Klangleiste, Lautstärketasten
 Problem melden, Tipps, Fragen, Lizenz
 Anzahl der Bänder, Voreinstellungen, Import, Kopieren
@@ -111,6 +109,336 @@ Schwebende Taste ausgeschaltet. Du kannst sie in den Einstellungen wieder einsch
 Schwebende Taste ausgeblendet. Sie kommt zurück, wenn du DownBooster öffnest.
 Für %1$s ist noch ein anderer Equalizer an. Er kommt zu deiner Auswahl hier hinzu, daher können deine Einstellungen falsch klingen oder scheinbar nichts bewirken. Schalte ihn in den Einstellungen von %1$s aus, meist unter Equalizer, und starte die Wiedergabe neu.
 Alle Einstellungen, gespeicherten Voreinstellungen, Vibrationsmuster und Sprachaufnahmen werden gelöscht. Danach startet die App wie neu installiert. Das lässt sich nicht rückgängig machen. Exportiere oder teile vorher, was du behalten möchtest. Android-Berechtigungen bleiben unverändert.
+Noch hat kein anderes Gerät eigenen Klang. Bluetooth- und USB-Geräte kommen dazu, wenn du den Klang änderst, während sie spielen.
+Gespeicherten Klang für dieses Gerät löschen? Nächstes Mal startet es mit deinem allgemeinen Klang für seinen Typ.
+Das ersetzt alle deine Einstellungen und Voreinstellungen durch die in der Datei. Sprachaufnahmen werden gelöscht, und die Verstärkung wird ausgeschaltet.
+Klare Stimmen ist an, und damit auch der Equalizer
+Wähle zuerst Voreinstellungen unter „Tasten und Gesten“.
+„Nächste Voreinstellung“ geht diese nacheinander durch. Du findest es als Kachel, als Taste und beim Halten des App-Symbols.
+Halten für das Original, etwa gleich laut
+Lauter wirkt oft besser, auch wenn es das nicht ist. Hier spielt das Original etwa gleich laut, damit du den Klang selbst vergleichen kannst. Die Lautheit ist geschätzt und kann abweichen. Im Zweifel ist das Original etwas leiser.
+Mit dieser Verstärkungsmethode und diesen Einstellungen nicht möglich.
+Dieses Handy hat keinen Bewegungssensor, der dafür taugt.
+Stumm. Dreh lauter, um wieder zu hören.
+Bis 100 ist es die Medienlautstärke. Von 101 bis 200 volle Lautstärke mit immer mehr Verstärkung.
+Damit ein falscher Tipp die Verstärkung nicht stoppt.
+Mit Doppeltipp öffnet sich die Klangleiste nach einfachem Tippen einen Moment später.
+Wisch schnell von der Seite zur Bildschirmmitte für die nächste Voreinstellung, andersherum für die vorige. Zieh langsam, um die Taste zu verschieben.
+Die Taste merkt sich, wo du sie in jeder App hingelegt hast. Braucht Nutzungsdatenzugriff.
+Um zu wissen, welche App offen ist, braucht DownBooster Nutzungsdatenzugriff. Er wird nur für den Platz der Taste genutzt, und nichts verlässt dein Handy. Wähle auf der nächsten Seite DownBooster und erlaube es.
+Optional. Nur um zu sehen, welche App offen ist, wenn du Apps zum Verstärken wählst oder die schwebende Taste in jeder App ihren eigenen Platz hat.
+„Details ausblenden“ wirkt nur, wenn dein Handy private Benachrichtigungen auf dem Sperrbildschirm verbirgt. „Nicht anzeigen“ wirkt immer, solange eine Bildschirmsperre eingerichtet ist.
+Wähle bis zu drei Tasten. „Stopp“ schaltet DownBooster aus. Der Sleeptimer startet mit 30 Minuten, jeder weitere Tipp gibt 10 dazu. „Zu laut“ macht sofort 6 dB leiser. „Höre nichts“ schaltet Klare Stimmen an oder aus.
+Nur Platz für drei. Entferne zuerst eine.
+Sonst öffnet es die Klangleiste. Es gibt zwei Kacheln: eine schaltet die Verstärkung an und aus, die andere geht zur nächsten Voreinstellung. Füge sie über die Schnelleinstellungen deines Handys hinzu.
+Bei 0% haben die Widgets keinen Hintergrund. Es gibt drei Größen.
+Schüttle das Handy ein paarmal kräftig. Um wieder zu hören, dreh lauter. Das und das Nächste gehen nur bei eingeschalteter Verstärkung, brauchen etwas Akku und pausieren auf manchen Handys bei ausgeschaltetem Bildschirm.
+Leg das Handy eine Sekunde auf das Display. Das Aufheben startet den Ton nicht wieder, damit nichts plötzlich laut wird.
+Drück beide Tasten kurz zusammen. Das ersetzt Wiedergabe oder Pause der Kurzbefehle oben. Längeres Halten bleibt bei Android.
+Zeichne darauf, um den Klang zu ändern. Tippe auf den Namen darunter für die nächste Voreinstellung.
+Halten eines Reglers oder einer Taste in der Klangleiste verschiebt sie nicht mehr.
+„Automatisch“ schließt die Klangleiste nach ein paar Sekunden, wenn die Lautstärketasten sie geöffnet haben. Sonst bleibt sie, bis du daneben tippst.
+Jedes hat eigene Einstellungen. Die Verstärkung wird nicht gezeigt, weil sie bei 0 startet, außer DownBooster merkt sie sich. Einzelne Geräte mit eigenem Namen können abweichen.
+„Hierher kopieren“ übernimmt den gerade genutzten Klang, ohne die Verstärkung.
+Das ersetzt Equalizer, Bass und andere Klangeinstellungen von %1$s durch die gerade genutzten.
+Statt mittendrin zu stoppen, wartet er auf das Liedende, bis zu 15 Minuten. Der Player muss Android sagen, wie lang das Lied ist; Radio hat kein Ende. Die Verstärkung wird trotzdem vorher leiser.
+Wie lange ein Lied noch läuft, sagt Android nur Apps, die Benachrichtigungen sehen dürfen. DownBooster liest keine: Ab Android 12 sagt es Android auch, ihm keine zu schicken. Der Zugriff wird nur genutzt, um Länge und Position des Liedes abzufragen, wenn der Timer gleich endet.\n\nWähle DownBooster in der Liste und erlaube es.
+Du spürst die tiefsten Töne stärker. Kleine Lautsprecher schaffen sie nicht und können verzerren.
+Weniger tiefes Beben, z. B. bei Filmexplosionen. Der Rest wird sauberer.
+Schlagzeug und Bassgitarre treffen härter. Zu viel dröhnt.
+Schlagzeug und Bass sind leichter. Zu wenig klingt dünn.
+Stimmen und Instrumente klingen voller und näher. Zu viel klingt wie ein Telefon.
+Stimmen und Instrumente treten zurück. Zu wenig klingt hohl.
+Wörter sind leichter zu verstehen. Zu viel ist anstrengend.
+Der Klang ist weicher und weniger anstrengend, aber Wörter sind schwerer zu verstehen.
+Becken und feine Details treten hervor. Zu viel klingt scharf und zischt.
+Weniger Zischen und Schärfe. Zu wenig klingt dumpf.
+Diese Kurve ist flach oder fast flach. Sie lässt den Klang, wie er ist.
+Bassverstärkung, genaue Punkte und Kopfhörerkorrektur kommen zu dieser Kurve dazu. Die dünne Linie über den Balken zeigt alles zusammen.
+Handylautsprecher können so tiefe Töne nicht. So viel Bass kann sie verzerren lassen. Kopfhörer sind dafür besser.
+%1$s ist um %2$s angehoben. Das ist sehr stark und kann verzerren. Halb so viel klingt oft besser.
+Zwei Nachbarbänder liegen sehr weit auseinander, das kann unnatürlich klingen. „Glätten“ in den Kurvenwerkzeugen hilft.
+Dieses Band ist gesperrt. Entsperren kannst du es in den Kurvenwerkzeugen.
+Kurven erscheinen hier, wenn du sie ein paar Sekunden gehört und dann geändert hast.
+Wähle ein Ohr über den Balken und ändere dann seine Kurve. Voreinstellungen und Kurvenwerkzeuge ändern auch nur dieses Ohr. Genaue Punkte und Kopfhörerkorrektur gelten für beide. Um die Ohren zu trennen, muss die Musik in Stereo sein.
+Zeilen, die DownBooster nicht nutzen kann und ausgelassen hat: %1$d. Das Ergebnis kann vom Original abweichen.
+Jeder Kopfhörer verändert den Klang ein wenig. Eine aus Messungen erstellte Korrektur gleicht das aus. Sie wirkt unter deinem eigenen Equalizer, deine Kurve bleibt also wie sie ist. Sie bleibt auch an, wenn der Equalizer aus ist.
+Nur für %1$s gespeichert, das gerade verbunden ist.
+Für diese Verbindungsart gespeichert. Das Handy erkennt nicht, welche Kopfhörer das sind, daher bekommen andere, die es nicht benennen kann, dieselbe Korrektur.
+Der Ton kommt jetzt aus dem Lautsprecher des Handys. Verbinde zuerst deine Kopfhörer, sonst wird die Korrektur für den Lautsprecher gespeichert.
+%1$s. Filter oder Punkte: %2$d. Alles wird um %3$.1f dB leiser, damit die Korrektur keinen Ton lauter machen kann.
+Darin sind keine ParametricEQ- oder GraphicEQ-Einstellungen.
+Das freie Projekt AutoEq hat Korrekturen für Tausende Kopfhörer. Such dort dein genaues Modell und kopiere den ParametricEQ- oder GraphicEQ-Text oder speichere die Datei. DownBooster selbst geht nie online.
+Zieh einen Punkt dorthin, wo du den Klang ändern willst. Tippe zweimal darauf, um ihn auf 0 zu setzen. Die Punkte wirken zusammen mit deinen Equalizer-Bändern.
+Echte Handys arbeiten in Schritten von etwa 94 Hz, manche 47 Hz. Unter etwa 300 Hz, im schattierten Teil, gehen daher feine Details verloren: schmale Formen werden breiter und schwächer, Nachbarn verschmelzen.
+Kurve mit genauen Punkten: %1$d. Nutze die Regler unten.
+Dreh das so weit herunter, wie dein höchster Punkt nach oben geht. Dann behält laute Musik ihre Kraft ohne Verzerrung.
+Klingt etwas falsch? Schritt für Schritt beheben
+Spiel Musik oder ein Video, das du gut kennst. Wähle eine Sache, und du hörst die Änderung sofort. Nichts geht verloren: du kannst immer zurück.
+Es läuft nichts. Starte zuerst Musik, sonst hörst du die Änderung nicht.
+Hier kann sich nichts ändern. Die Bänder sind gesperrt oder schon am Anschlag.
+Du hörst es mit der Änderung. Vorher anhören
+Du hörst es wie vorher. Änderung anhören
+Ist es besser? Achte auf das, was dich gestört hat. Ein leiserer Klang kann zuerst schlechter wirken.
+Auch Klare Stimmen einschalten, das leise Sprache anhebt
+Der Bass dröhnt und überdeckt alles. Das senkt die dröhnenden Töne.
+Alles verschwimmt wie hinter einem Vorhang. Das schafft Platz zwischen Bass und Stimmen.
+Schlagzeug und Bass fehlen. Handylautsprecher schaffen keine tiefen Töne, daher hebt das hier die tiefsten Töne an, die sie schaffen.
+Musik oder Lärm überdeckt die Wörter. Das hebt an, was Wörter klar macht, und senkt, was sie überdeckt.
+Der Klang ist klein und ohne Wärme. Das füllt den Bereich von Stimmen und Instrumenten auf.
+Stimmen klingen gequetscht, wie durch die Nase. Das senkt die Mitte des Klangs.
+Laute Stellen tun weh oder strengen an. Das mildert den Bereich, in dem Ohren am empfindlichsten sind.
+Jedes S und jedes Becken sticht heraus. Das senkt nur diesen schmalen Bereich.
+Der Klang ist wie unter einer Decke. Das holt die hohen Details zurück.
+Kontrast, größere Elemente, eine Hand, weniger Bewegung
+Für Menschen, die manche Farben nicht unterscheiden können. Der laute Teil einer Pegelanzeige bekommt auch Streifen oder eine dickere Linie. Das gilt für die Spektrumbilder „Spitze und Mittelwert“ und „Nadel“.
+Texte und Tasten in dieser App. Auf schmalen Bildschirmen wachsen sie nur, soweit noch alles passt.
+Leichter erreichbar, wenn du das Handy in einer Hand hältst.
+Nutzt den Platz eines Tablets oder eines quer gehaltenen Handys. Auf schmalen Bildschirmen ändert sich nichts.
+Wisch schnell zur Seite, überall außer auf einem Regler oder Drehregler.
+Mit Tastatur: Links und rechts bewegen einen Regler, Bild auf und Bild ab bewegen ihn weiter, Pos1 setzt ihn ganz nach unten. Strg mit 1, 2, 3 oder 4 öffnet einen Tab.
+Ein Design für den hellen Modus, ein anderes für den dunklen
+Wähle ein Bild, und dein eigenes Design bekommt seine Farben. Das Bild selbst wird nicht behalten.
+Eine Datei enthält die Farben und die Bilder für Drehregler und Spektrum. Eine Datei mit Farben, die etwas verstecken würden, wird nicht angenommen.
+Das ersetzt das Design, das du selbst erstellt hast.
+App-Symbol, Echse, besondere Tage, Startbild
+Der Startbildschirm braucht vielleicht einen Moment. Wenn du das Symbol selbst dort abgelegt hast, musst du es eventuell neu ablegen.
+Wohnt unter der Seite Verstärkung und läuft dorthin, wo deine Verstärkung ist. Sie schläft, während die Verstärkung aus ist, und schützt ihre Ohren bei sehr hoher Verstärkung. Sie tanzt auch als Bild des Spektrums und sitzt auf der Klangleiste. Jedes Design hat seine eigene Echse.
+Ein paar Sekunden Schnee, Fledermäuse, Herzen oder Konfetti beim Öffnen der App: im Dezember und Anfang Januar, Ende Oktober, am 14. Februar und an Neujahr.
+Alle Bilder folgen der Musik, wie sie vor der Verstärkung ist. „Spitze und Mittelwert“, „Nadel“, „Vulkan“ und „Tanzende Echse“ zeigen, wie laut sie ist, die anderen ihre tiefen und hohen Töne.
+Zeigt die Verstärkung als 0 bis 11 statt in Prozent. Lauter als vorher wird es nicht.
+Die Tastentöne deines Handys, bei jedem Schritt. Still, wenn das Handy still ist.
+Gezählt ab dem Einschalten, und nur auf diesem Handy. Die Zeiten sind ungefähr.
+Vielleicht passiert etwas, wenn du den Drehregler auf genau 100% oder ganz nach oben drehst. Am Klang ändert es nichts.
+Ladebildschirm übersprungen. Es gab nichts zu laden.
+Wenn ein Effekt nicht geht, kommt zuerst ein kurzes Gedicht. Der wahre Grund steht immer darunter.
+Alles ist eingestellt. Hier gibt es nichts mehr zu tun.\n\nSchließ die App, leg etwas auf, das du liebst, und schau ein ganzes Lied lang nicht auf die Regler.
+DownBooster\nIn der Freizeit gemacht, für alle kostenlos.\n\nIn den Hauptrollen\nDrei rote Balken\nEine Echse\n\nMit Hilfe von\nAndroid, Kotlin und Shizuku\n\nUnd vor allem\nDu, und wer die Musik gemacht hat, die du gleich hörst.\n\nBei der Entstehung dieser App wurde keine Werbung angesehen.
+Für Serien, Sprache steht vorne
+Für Spiele: weniger Grollen, mehr vom Bereich der Schritte
+Für Regen und andere Klänge zum Einschlafen, ohne Zischen
+Entspannt, wenn nichts übertönt werden muss
+Nimmt etwas vom hohlen Klang der Tasse
+Bringt Klarheit zurück bei verdecktem Lautsprecher
+Bringt Klarheit zurück, die eine Hülle nimmt
+Es geht aufwärts, mit winzigem Lautsprecher in der Decke
+Nichts gefunden. Versuch ein anderes Wort, z. B. Bass, warm, klar oder weich.
+Schalte zuerst die Verstärkung ein. Dann kannst du eine Voreinstellung hören, ohne sie zu wählen.
+Auch Bass, Virtualizer und Klare Stimmen wie jetzt einstellen
+Auch Bass, Virtualizer und Klare Stimmen speichern
+Füg eine geteilte Voreinstellung, eine GraphicEQ-Kurve oder eine Filterliste von Equalizer APO oder AutoEq ein.
+In diesem Text ist keine nutzbare Voreinstellung.
+Ab jetzt werden Voreinstellungen, die lauter wären, leiser gemacht. Wie viel, ist geschätzt, da es von Musik und Lautsprecher abhängt. Nichts wird lauter.
+Scann das mit der Kamera eines anderen Handys und kopiere den Text. Öffne dort in DownBooster die Voreinstellungen, tippe oben auf das Menü und wähle „Aus Text hinzufügen“. Notizen werden nicht geteilt.
+Diese Voreinstellung ist zu lang für einen QR-Code. Du kannst sie als Text teilen.
+Der Import liest Dateien von DownBooster, GraphicEQ-Kurven und Filterlisten von Equalizer APO und AutoEq.
+Tippe eine Voreinstellung an, um sie zu nutzen.\n\nHalte sie, um sie zu hören. Lass los und dein Klang ist zurück.\n\nDie drei Punkte daneben haben alles andere, wie Favoriten, Teilen und Ordner.\n\nDie Suche findet Namen, Notizen und Ordner und auch Wörter für den Klang: bass, tief, warm, klar, hell, weich, dünn oder leise.\n\nVoreinstellungen für Orte und Situationen sind Ausgangspunkte. Sie sind nicht auf deinem Handy gemessen.
+Eine Szene ist ein Klang mit Namen. Regeln können den Klang selbst ändern, aber nur bei eingeschalteter Verstärkung. Ist sie aus, bewirkt hier nichts etwas.
+Seit dem App-Start hat nichts den Klang von selbst geändert.
+Du hast den Klang selbst geändert, also bleibt er so
+Die Verstärkung, die du zuletzt bei dieser Lautstärke genutzt hast
+Verstärkung, Equalizer und Lautstärken zusammen speichern
+Tippe eine Szene an, um sie zu nutzen, ändern oder löschen. Jede Szene blendet über zwei Sekunden ein.
+Diese Szene löschen? Regeln, die sie nutzen, werden mitgelöscht.
+Die Verstärkung ist niedriger als in der Szene, wegen der höchsten Verstärkung, die du jetzt erlaubst.
+Android hat die Änderung einer Lautstärke nicht zugelassen. Der Grund kann „Bitte nicht stören“ sein.
+Etwas lauter, mit klarerem Bass und Stimmen über dem Straßenlärm. Wähle sie vor der Fahrt.
+Hebt leise Sprache an und senkt Grollen, für weit entfernt aufgenommene Vorträge und Unterricht.
+Gleicht die Vorlesestimme aus und mildert scharfe Töne, für langes Zuhören.
+Keine Verstärkung, damit leise und laute Stellen so verschieden bleiben wie aufgenommen.
+Mehr Bass und etwas Verstärkung. Die Verstärkung kann nicht über +6 dB, bis du eine andere Szene wählst oder die Verstärkung ausschaltest. Wie laut das ist, hängt trotzdem vom Lautsprecher ab, halte also etwas Abstand.
+Macht sehr leise Stimmen leichter hörbar. Plötzliche laute Töne werden gebremst, aber nicht ganz, also starte mit niedriger Lautstärke.
+Keine Verstärkung und kein Extra-Bass, weil deine Hörgeräte den Klang schon anpassen. Es gleicht nur leise und laute Sprache aus. Dies ist keine medizinische Einstellung.
+Passen mehrere Regeln, zählt die oberste in der Liste. Verschieb sie mit den Pfeilen. Endet eine Regel, kommt dein eigener Klang zurück. Änderst du den Klang selbst, bleibt deine Änderung.
+Regeln verstärken nie über +12 dB, und der Ton wird langsam lauter. Um Akku zu sparen, schaut DownBooster nur beim Start eines Tons, welche App offen ist. Jede App sagt selbst, welche Art Klang sie abspielt, und manche liegen falsch oder sagen nichts.
+Um zu wissen, welche App offen ist, braucht DownBooster „Nutzungsdatenzugriff“. Du schaltest ihn in den Einstellungen des Handys ein. Was er sieht, bleibt auf diesem Handy.
+Start und Ende dürfen nicht gleich sein.
+Danach ist alles wie vorher. Änderst du den Klang in der Zwischenzeit, bleibt deine Änderung und die Zeit zählt nicht mehr.
+Zum Verleihen deines Handys. Änderungen an Verstärkung, Equalizer und Effekten werden nicht gespeichert, und dein Klang kommt zurück, wenn du das ausschaltest. Regeln warten. Lautstärken und andere Einstellungen sind nicht geschützt.
+Pause bei Anrufen, Ohren schonen, Akku sparen
+Auch bei Anrufen übers Internet. Bei Android 11 und älter werden nur Anrufe bemerkt, die etwas Laufendes unterbrechen.
+Merkt sich die Verstärkung, die du bei jeder Lautstärke wählst, und holt sie langsam zurück, wenn du zu dieser Lautstärke zurückkehrst, bis +12 dB. Ausschalten vergisst sie.
+Zählt die Zeit, in der bei eingeschalteter Verstärkung etwas läuft. Eine Pause von 10 Minuten startet neu. Wie laut es ist, wird nicht gemessen.
+Benachrichtigungen sind für DownBooster ausgeschaltet, daher können Erinnerungen nicht gezeigt werden.
+Du hörst seit etwa %1$d Minuten. Etwas Ruhe tut deinen Ohren gut.
+Seit etwa %1$d Minuten lief nichts.
+Jedes Gerät kann seine eigene höchste Verstärkung haben.
+Begrenzt die Verstärkung auf jedem Gerät. Der Equalizer kann Töne nur leiser machen, und die Bassverstärkung bleibt aus. Diese Seite, deine Geräte, Zurücksetzen und Wiederherstellen brauchen die PIN. Was das Kind am Klang ändert, wird beim Ausschalten der Sicherung vergessen.\n\nSie begrenzt nicht die Lautstärke des Handys selbst, und wer die Einstellungen des Handys öffnen kann, kann die App oder ihre Daten löschen.
+Mindestens 4 Ziffern. Wenn du sie vergisst, hilft nur, die App-Daten in den Handy-Einstellungen zu löschen, was alles hier Gespeicherte löscht.
+Die zwei PINs sind verschieden. Nichts wurde gesperrt.
+Die Kindersicherung erlaubt höchstens %1$s.
+Du hast dieses Gerät unter „Meine Geräte“ auf %1$s begrenzt.
+Jedes Gerät behält seinen eigenen Klang. Tippe eines an, um den Namen zu ändern, die Verstärkung zu begrenzen oder einen Klang zu teilen. Bluetooth- und USB-Geräte erscheinen, sobald du den Klang änderst, während sie spielen.
+Dieses Gerät nutzt ab jetzt den Klang des anderen, und sein eigener wird gelöscht. Änderungen an einem gelten dann für beide.
+Womit ein Bluetooth- oder USB-Gerät bei der ersten Nutzung startet.
+Lässt eine Automations-App die Verstärkung steuern. Nur Apps, denen du den geheimen Schlüssel gibst, können das, und nie über +12 dB.
+Sende in der anderen App einen Intent als Broadcast:\n\nAction: %1$s\nPackage: %2$s\nClass: %3$s\nExtra „key“: %4$s\nExtra „do“: eines dieser Wörter\nExtra „value“: nur wo angegeben\n\non: Verstärkung einschalten\noff: ausschalten\npause, resume: anhalten und weitermachen\nboost: value ist die Verstärkung in dB, von 0 bis 12\nscene: value ist der Name einer Szene\ntimer: value sind die Minuten bis zum Ausschalten, 0 für nie\n\nGib den Schlüssel niemand anderem. Befehle werden im Gastmodus und bei Kindersicherung abgelehnt. Android verbietet oft, die Verstärkung einzuschalten, während DownBooster im Hintergrund ist; alles andere geht, sobald sie an ist. Was passiert ist, siehst du unter „Warum hat sich der Klang geändert?“.
+Neuen Schlüssel erstellen (der alte gilt nicht mehr)
+Ein Befehl einer anderen App hat nicht funktioniert: %1$s
+Eine andere App hat einen Befehl mit falschem Schlüssel gesendet. Er wurde abgelehnt.
+Lautstärke pro App, Szenen, Regeln, Kindersicherung, Stimmverzerrer
+• Neue Klangwerkzeuge: Klang fein einstellen, matschigen oder zischenden Klang Schritt für Schritt aufräumen, eigene Kurven für jedes Ohr, genaue Punkte und Kopfhörerkorrektur.\n\n• Die Liste der Voreinstellungen hat mehr Voreinstellungen, Suche, Ordner und QR-Codes zum Teilen.\n\n• Szenen und Regeln ändern den Klang nach App, Gerät oder Tageszeit. Eine Kindersicherung begrenzt die Verstärkung.\n\n• „Warum gibt es keinen Ton?“ in den Einstellungen sucht die Ursache und führt dich zur Lösung.\n\n• Die Seite Test kann ein Klappern finden, die Bluetooth-Verzögerung messen, den Lautsprecher abstimmen und vieles mehr.\n\n• Der Sleeptimer kann das Lied zu Ende laufen lassen. Benachrichtigung, Widgets, Kacheln und schwebende Taste können mehr.\n\n• Einstellungen sind durchsuchbar. Halte eine, um zu sehen, was sie tut. Ein Punkt markiert, was du geändert hast.\n\n• Sicherungen können ein Passwort haben, und die App behält vor jedem Update eine Kopie deiner Einstellungen.\n\n• Neu: einfacher Modus, einfache Einrichtung, mehr Designs, Drehregler und Spektrumbilder, und eine Echse.
+Halte eine Einstellung, um zu sehen, was sie tut. Ein Punkt markiert, was du geändert hast.
+Sichern, wiederherstellen, Änderungen ansehen, zurücksetzen
+Diese weichen von einer neuen Installation ab. Tippe eine an, um darüber zu lesen oder sie zurückzusetzen.
+Alle Einstellungen hier sind wie bei einer neuen Installation.
+Wie weit der Verstärkungsregler geht. Über +12 dB kann der Klang verzerren, und es kann deinem Gehör und deinem Lautsprecher schaden.
+Wie stark Bassverstärkung und Subbass sind, wenn ihre Regler auf 100% stehen.
+Zeigt eine Warnung, bevor die Verstärkung zum ersten Mal über +12 dB geht. Bis du sie bestätigst, stoppt sie dort.
+Wie stark das Handy beim Drehen eines Reglers vibriert.
+Stärkere Farben für Text, Ränder und Bedienelemente.
+Der große Text zeigt Prozent und der kleine dB. Normal ist es umgekehrt.
+Tasten für Wiedergabe, Pause, nächsten und vorherigen Titel unten auf den Seiten Verstärkung und Equalizer.
+Höhere Regler lassen sich leichter genau stellen. Kleinere lassen mehr Platz für den Rest.
+Wie die Klangleiste aussieht. Kein Einfluss auf den Klang.
+Zeigt nur den Verstärkungsregler und den An/Aus-Schalter. Deine anderen Einstellungen bleiben.
+Spart etwas Akku: keine Spektrumbalken, kein atmendes Licht, keine bewegten Seiten. Der Klang bleibt gleich.
+Lass diese Seite beim Ausprobieren offen. Sie sucht weiter.
+Nichts gefunden, was dieses Handy stumm hält. Vielleicht steht die Lautstärke in der abspielenden App oder im Video auf null.
+DownBooster hat die Medienlautstärke stummgeschaltet, weil das Handy auf lautlos oder Vibration steht.
+„Bitte nicht stören“ steht auf völlige Stille. Das blockiert auch Musik.
+Ein Anruf oder eine App, die das Mikrofon wie ein Anruf nutzt, läuft. Musik kann bis zum Ende stumm oder sehr leise sein.
+Der Ton geht an %1$s, nicht an den Lautsprecher dieses Handys. Ist es an, in deiner Nähe und laut genug?
+Der Ton geht an ein Kabel- oder USB-Gerät, nicht an den Lautsprecher dieses Handys. Zieh den Stecker und steck ihn wieder ein. Ist nichts eingesteckt, ist vielleicht Staub in der Buchse.
+Du hast die Lautstärke von %1$s in DownBooster auf null gestellt.
+Die Balance steht ganz links. Die rechte Seite ist stumm oder fast stumm.
+Die Balance steht ganz rechts. Die linke Seite ist stumm oder fast stumm.
+Android spielt auf beiden Seiten dasselbe (Mono-Audio), daher hörst du Surround und die eigene Kurve des rechten Ohrs nicht wie gedacht.
+Die Balance von Android steht nicht in der Mitte. Sie kommt zur Balance in dieser App dazu.
+Der Equalizer macht alles viel leiser.
+„%1$s“ hat auf diesem Handy früher funktioniert. Jetzt wird eine andere Verstärkungsmethode genutzt.
+Die Verstärkung ist pausiert. Du hörst den Originalklang.
+DownBooster ist aus und ändert gerade nichts am Klang.
+Hält andere Apps ein paar Sekunden an. Wenn du einen Ton hörst, funktioniert dieses Handy, und die Ursache liegt in der App, die spielen sollte.
+Der Ton kann gerade nicht abgespielt werden. Vielleicht läuft ein Anruf.
+Ist der Testton auch stumm, starte das Handy neu. Versuch es danach ohne Kopfhörer und ohne Hülle über dem Lautsprecher.
+Entfernt alle Effekte von DownBooster und erstellt sie neu. Deine Einstellungen bleiben. Der Ton kommt langsam zurück.
+DownBooster ist aus, hat also keine Effekte, die kaputt sein könnten. Schalte es zuerst ein, wenn die Verstärkung fehlt.
+Alle Effekte wurden entfernt und neu erstellt. Das hilft, wenn das Handy oder eine andere App sie gestört hat.
+Das Handy hat alle angenommen. Wenn du noch keinen Unterschied hörst, nutz die Seite Test.
+Das ist noch ein Problem. Schließ andere Klang-Apps oder starte das Handy neu. Hilft das nicht, melde es bitte.
+Die letzten Abstürze, neueste zuerst. Das bleibt auf deinem Handy, außer du teilst es.
+DownBooster ist zweimal kurz nach dem Start abgestürzt. Vielleicht ist eine deiner Einstellungen schuld, daher läuft es jetzt wie neu. Deine Einstellungen sind noch gespeichert, aber nicht in Gebrauch. Änderungen von jetzt gehen verloren, wenn du normal startest.\n\nDu kannst deine Einstellungen erneut versuchen oder zu einer früheren Kopie zurückgehen.
+DownBooster legt selbst vor jedem Update und vor jeder Wiederherstellung Kopien an. Sie bleiben auf diesem Handy.
+Es gibt noch keine Kopie. Die erste entsteht vor dem nächsten Update dieser App.
+Eine Kopie deiner Einstellungen konnte nicht gespeichert werden. Vielleicht ist der Speicher voll. Deine Einstellungen wurden nicht geändert.
+Mit Passwort kann niemand die Datei ohne es lesen. Wenn du es vergisst, lässt sich die Datei nicht mehr öffnen. Lass beide Felder leer, um ohne Passwort zu speichern.
+Die zwei Passwörter sind verschieden. Nichts wurde gespeichert.
+Nichts wurde gespeichert, weil das Passwort zwischenzeitlich vergessen wurde. Bitte versuch es erneut. Du kannst die leere Datei löschen.
+Verstärkung und Klang (Ausgänge und Geräte: %1$d)
+Das steht in der Datei. Was du wählst, ersetzt, was du jetzt hast, der Rest bleibt. Die App startet mit ausgeschalteter Verstärkung neu. Eine Kopie deiner bisherigen Einstellungen liegt unter „Frühere Einstellungen“.
+Nichts wurde gewählt, also wurde nichts geändert.
+„%1$s“ wurde für %2$s gemacht. Hier kann es falsch klingen.
+Ein Update kann ändern, wie ein Handy Klangeffekte behandelt. Der Test zeigt, ob die Verstärkung noch am Lautsprecher ankommt.
+Spiel etwas Musik. Dreh dann den großen Regler langsam, bis es laut genug ist. Der Schalter oben schaltet alles an und aus.
+Sei vorsichtig. Sehr lauter Ton kann deinem Gehör und dem Lautsprecher schaden. Wenn es knistert, dreh die Verstärkung etwas herunter.
+Kein Ton oder kein Unterschied? Tippe oben auf das Zahnrad, dann „Warum gibt es keinen Ton?“.\n\nIst etwas schwer zu hören, etwa Sprache? Die einfache Einrichtung stellt ein paar Fragen und stellt den Klang für dich ein.
+DownBooster auf einer Seite\n\n1. Spiel Musik oder ein Video ab.\n2. Öffne DownBooster und dreh den großen Regler, bis es laut genug ist. 0 dB ist der normale Klang.\n3. Der Schalter oben schaltet die Verstärkung an und aus. Mit „Original hören“ kannst du vergleichen.\n4. Equalizer: Wähle eine Voreinstellung oder hebe und senke tiefe und hohe Töne selbst.\n5. Sprache schwer zu verstehen? Tippe auf der Seite Equalizer auf „Leise und laut“ und wähle „Klare Stimmen“.\n6. Die Verstärkung läuft weiter, wenn du die App verlässt. Ihre Benachrichtigung hat Tasten für lauter, leiser und Stopp.\n7. Kein Ton? Tippe auf das Zahnrad, dann „Warum gibt es keinen Ton?“.\n\nPass auf: Lauter Ton über lange Zeit schadet deinem Gehör. Wenn es knistert, dreh leiser.\n\nDownBooster ist kostenlos, hat keine Werbung und kann das Internet nicht nutzen.
+Fragt, was du schwer hörst, und stellt den Equalizer dafür ein. Dies ist kein Hörtest.
+Der Equalizer wird dafür eingestellt. Er ersetzt deine Kurve für den genutzten Ausgang. Die Verstärkung bleibt wie sie ist.
+Rechte Seite leiser, damit die linke hervortritt
+Linke Seite leiser, damit die rechte hervortritt
+Spiel etwas, das du kennst, und hör kurz zu. Du kannst alles später auf der Seite Equalizer ändern.
+Musik und Filme legen verschiedene Töne links und rechts. Mit einem Ohr oder einem Ohrhörer entgehen dir manche.\n\nAndroid kann beide Seiten zusammenlegen: Öffne die Bedienungshilfen und schalte „Mono-Audio“ ein. Es steht oft unter Hören oder Audio.\n\nNutz dafür nicht die Balance. Sie macht nur eine Seite leiser und bringt ihre Töne nicht auf die andere.\n\nWenn dein Gehör plötzlich schlechter wurde, geh bitte sofort zum Arzt.
+Nach einer Stunde Hören mit eingeschalteter Verstärkung schlägt eine Benachrichtigung eine Pause vor. Zehn ruhige Minuten starten die Stunde neu. Die Seite Szenen bietet andere Zeiten.
+Ändere eins nach dem anderen und hör zu. Der Lautsprecher und jeder Kopfhörer merken sich eigene Einstellungen. Nur der vollere Bass bei leiser Lautstärke gilt für alle.
+Der Equalizer ist aus, daher ist das meiste hiervon nicht zu hören. Schalte ihn oben auf der Seite Equalizer ein.
+Dieses Handy hat den Effekt nicht, den diese Regler brauchen.
+Dieses Handy kann einzelne Klangbereiche nicht getrennt behandeln. Daher bewirken „Scharfe Töne mildern“ und „Straffer Bass“ hier und „Leise und laut“ auf der Seite Equalizer nichts. Der Rest funktioniert.
+Das macht rückgängig, was du hier für den gerade genutzten Lautsprecher oder Kopfhörer gewählt hast. Vollerer Bass bei leiser Lautstärke bleibt wie er ist.
+Leise und laute Stellen bleiben wie gemacht.
+Hilft leiser Sprache etwas und lässt die Musik fast wie sie ist.
+Für laute Orte und schwer verständliche Sprache. Musik klingt damit flach.
+Für Podcasts und Hörbücher. Hebt Sprache an und senkt Grollen und Zischen darum. Nicht für Musik gemacht.
+Bremst Explosionen und hebt Sprache an, damit du nicht zur Lautstärke greifen musst.
+Gleicht leise und laute Lieder langsam aus. Das nächste Lied ist unbekannt, daher können die ersten Sekunden noch abweichen.
+Hebt leise Passagen an, etwa in klassischer Musik. Hintergrundgeräusche werden auch lauter.
+Bremst zischende S und stechende Töne, aber nur in Momenten, in denen sie laut sind.
+Warm oder hell, scharfe Töne, alte Aufnahmen
+Verschiebt den ganzen Klang zu tiefen oder hohen Tönen.
+Matschiger oder dumpfer Klang? Geh nach links. Dünner Klang? Geh nach rechts.
+Hebt die allerhöchsten Töne an, für offeneren Klang.
+„Grollen“ senkt das tiefste Brummen und Poltern, und den Subbass mit. „Alte Aufnahme“ senkt auch die höchsten Töne, wo das meiste Zischen ist. Zischen und Knistern in der Musik bleiben.
+Straffer Bass, weniger Knistern, voller bei leiser Lautstärke
+Behält den Anschlag einer Trommel und kürzt das Dröhnen danach.
+Niedriger betrifft nur tiefe Töne. Höher passt zu kleinen Lautsprechern. Du hörst es, wenn die Bassverstärkung aufgedreht ist.
+Hilft, wenn ein Lautsprecher bei hoher Verstärkung knistert oder summt.
+Ohren hören Bass schlecht, wenn es leise ist. Das gibt bei niedriger Medienlautstärke etwas dazu und nimmt es beim Lauterdrehen wieder weg.
+Wählt, wo der Virtualizer wirkt. Dreh zuerst den Virtualizer auf der Seite Equalizer auf. Die tiefsten Töne bleiben immer in der Mitte.
+Die Verstärkung steigt über ein paar Sekunden statt zu springen, auch wenn nach einer Pause wieder Musik beginnt. Leiser stellen wirkt immer sofort.
+Nach so langem Hören mit Verstärkung sinkt sie langsam, um ein halbes dB pro Minute. Zehn ruhige Minuten oder Aufdrehen holen sie zurück. Das misst nicht, wie laut es an deinen Ohren ist.
+Bremst die lautesten Momente. Sanft ist leiser und sauberer. Laut ist etwas lauter und kann knistern.
+Senkt alles so weit, wie deine stärkste Equalizer- oder Bassanhebung anhebt. Sauberer, aber leiser.
+Attack, Release und die echten Limiter-Werte
+Attack ist, wie schnell lauter Ton gebremst wird, Release, wie schnell das endet. Die Bereiche vor dem Limiter folgen im Verhältnis. Kurzes Release kann rau klingen, langes Attack lässt Spitzen knistern.
+Schalte die Verstärkung ein, um die Werte des Handys zu sehen.
+Vom Handy gelesen, für die linke Seite. Android sagt nicht, wie viel gerade gebremst wird. Arbeitet in Schritten von %1$.0f ms.
+%1$s: ab %2$.1f dB, Verhältnis %3$.1f zu 1, Attack %4$.0f ms, Release %5$.0f ms, Anhebung %6$.1f dB
+Diese Werkzeuge erzeugen eigene Töne, immer einen. Sie starten leise, nutzen deine Medienlautstärke und stoppen, wenn du diese Seite verlässt. Die Verstärkung pausiert währenddessen, außer wenn du genau sie testest.
+Der Ton konnte nicht abgespielt werden. Vielleicht nutzt ein Anruf oder eine andere App den Ausgang.
+Der Test wurde unterbrochen. Ein Anruf, eine andere App oder ein Wechsel von Ausgang oder Lautstärke kann der Grund sein. Versuch es erneut.
+Höre zuerst in den Raum. Bitte sei leise.
+Höre zu. Bitte sei leise und beweg das Handy nicht.
+Der Ton hob sich nicht klar genug vom Raum ab. Dreh die Medienlautstärke etwas auf oder such einen leiseren Ort und versuch es erneut.
+Das ist zu laut für das Mikrofon, das Ergebnis wäre falsch. Senk die Medienlautstärke und versuch es erneut.
+Prüfe, ob jede Seite ihren eigenen Ton spielt
+Drei Töne spielen nur auf der Seite, die du wählst.
+Spielen beide Seiten gleich, oder ist eine leiser? Dein Handy steht vielleicht auf Mono oder auf andere Balance. Android sagt das dieser App nicht, aber du kannst in den Bedienungshilfen nachsehen. Viele Bluetooth-Lautsprecher und manche Handys haben nur einen Lautsprecher.
+Ein Ton, ein Durchlauf, tiefe Töne, Klappern und Wasser im Lautsprecher
+Ein reiner Ton. Wähle unten die Tonhöhe. Hohe Töne bleiben leiser, um deine Ohren zu schützen. Wenn du einen sehr hohen Ton nicht hörst, dreh nicht lauter.
+Gleitet von 20 bis 16000 Hz. Du hörst, wo dein Lautsprecher oder deine Ohren anfangen und aufhören.
+Fällt von 160 auf 20 Hz. Tippe auf „Hier bleiben“, wenn du ihn nicht mehr hörst. Das ist etwa der tiefste Ton, den du auf diesem Lautsprecher hörst. Summen statt Ton kommt vom überforderten Lautsprecher.
+Steigt langsam von 50 bis 1000 Hz. Wenn etwas klappert, tippe auf „Hier bleiben“ und fass Dinge in der Nähe an, bis es aufhört. Unten kannst du die Tonhöhe fein einstellen.
+Ein tiefer Ton für 30 Sekunden, der ein paar Tropfen aus der Lautsprecheröffnung schütteln kann. Halt die Öffnung nach unten. Dreh die Lautstärke langsam auf. Er kann das Innere des Handys nicht trocknen und repariert keine Schäden. Ist das Handy richtig nass geworden, schalte es aus und lade es nicht.
+Finde, wo dieser Lautsprecher nicht mehr lauter wird
+Spielt einen Ton so stark wie Musik und erhöht die Verstärkung schrittweise bis zu deinem erlaubten Maximum. Das Mikrofon hört, wie viel lauter es wirklich wird. Es wird laut, halt das Handy also nicht ans Ohr. Danach ist deine Verstärkung wie vorher. Das geht mit dem eigenen Lautsprecher, bei deiner jetzigen Medienlautstärke.
+Über %1$s wird dieser Lautsprecher kaum lauter. Bis dahin gewinnst du wirklich %2$s.
+Er wurde durchgehend lauter, insgesamt um %1$s. Die Grenze wurde bei dieser Medienlautstärke nicht erreicht.
+Verstärkung macht diesen Lautsprecher bei dieser Medienlautstärke nicht lauter. Er ist schon am Limit.
+Maximale Verstärkung geändert. Sie gilt auch für Kopfhörer. Du kannst sie in den Einstellungen ändern.
+Das Mikrofon schlägt eine Equalizer-Kurve vor
+Spielt gleich starke Töne und hört, welche zu laut oder zu leise herauskommen. Leg das Handy in einem leisen Raum dorthin, wo du hörst. Handymikrofone sind keine Messgeräte: Sie haben einen eigenen Klang, den hier niemand abziehen kann. Sieh das Ergebnis also als Ausgangspunkt und trau deinen Ohren.
+Diese Kurve gleicht einen Teil dessen aus, was das Mikrofon gehört hat. Töne, die für den Lautsprecher zu tief sind, werden nicht angehoben.
+Was das Mikrofon hört, wird nur für dieses Ergebnis genutzt. Es wird nicht gespeichert, und diese App hat keinen Internetzugriff.
+Schlägt eine sanfte Kurve für deine Ohren vor. Kein medizinischer Test.
+Dies ist kein medizinischer Test und kann Hörverlust weder feststellen noch ausschließen. Wenn du dir um dein Gehör Sorgen machst, geh zum Arzt.\n\nNutz Kopfhörer in einem leisen Raum. Jeder Ton beginnt stumm und wird in kleinen Schritten lauter. Tippe auf „Ich höre es“, sobald du ihn bemerkst. Es gibt 12 kurze Runden. Hörst du nichts, warte einfach. Das Ergebnis hängt auch von deinen Kopfhörern ab und wird nicht gespeichert.
+Es gab noch nichts zu hören. Derselbe Ton beginnt erneut.
+Diese Kurve hebt sanft die Töne an, die du im Vergleich zu den anderen spät bemerkt hast.
+Manche Antworten lagen weit auseinander, es kann also ungenau sein. Ein leiserer Raum hilft.
+Deinen Lautsprecher ohne und mit Verstärkung aufnehmen
+Spielt zweimal etwas Musik, erst ohne und dann mit deiner Verstärkung und deinem Equalizer, und nimmt beides mit dem Mikrofon auf. Danach kannst du vergleichen. Das geht mit dem eigenen Lautsprecher.
+Etwa 13 Sekunden lang nimmt das Mikrofon alles im Raum auf, auch Stimmen. Die Aufnahmen werden nicht gespeichert: Sie sind weg, wenn du diese Seite verlässt.
+Mit Verstärkung war es %1$s im Vergleich zu vorher. Beide Aufnahmen laufen mit derselben Einstellung, der Unterschied ist also echt.
+Wie spät der Ton in deinen Kopfhörern ankommt
+Zuerst piept der Lautsprecher des Handys, dann deine Kopfhörer oder dein Bluetooth-Lautsprecher. Das Mikrofon hört, wie viel später der zweite kommt. Halt einen Ohrhörer direkt an das Mikrofon unten am Handy. Was es hört, wird nur für das Ergebnis genutzt und nicht gespeichert.
+Verbinde zuerst Bluetooth- oder kabelgebundene Kopfhörer.
+Höre deinen Kopfhörern zu. Halt einen Ohrhörer ans Mikrofon.
+Etwa %1$d ms später als der Lautsprecher des Handys. Unter 40 ms merkt das kaum jemand. Video-Apps verstecken die Verzögerung oft, Spiele können das nicht.
+Die Pieptöne waren nicht von beiden klar zu hören, daher gibt es kein Ergebnis. Mach beide etwas lauter und versuch es erneut, oder nutz das Licht unten.
+Ohne Mikrofon: Das Licht blinkt einmal pro Sekunde. Beweg den Regler, bis Blinken und Piepton zusammenkommen. Der Regler zeigt dann die Verzögerung, etwa 50 ms genau.
+Voreinstellungen testen oder den Klang zweier Geräte vergleichen
+Ein kurzes Musikstück dieser App läuft immer wieder. Alle Versionen sind etwa gleich laut, damit du den Klang und nicht die Lautstärke vergleichst. Deine Einstellungen bleiben, wie sie sind.
+Jeder Kopfhörer oder Lautsprecher behält seinen Klang. Vergleiche hier zwei. Du hörst Equalizer, Bass und Subbass auf dem, was gerade verbunden ist, nicht die Kopfhörer selbst.
+Bisher hat nur ein Gerät eigenen Klang. Verbinde ein anderes und ändere seinen Klang.
+%1$s: Bass %2$d%%, Subbass %3$d%%, Surround %4$d%%
+Welcher Teil der Musik wurde lauter?
+Vergleiche das Original mit der geänderten Musik und wähle den Teil, der stärker hervortritt. Tiefer Bass ist auf Handylautsprechern schwer zu hören, nutz also Kopfhörer.
+Bass oder Stimmen leiser drehen und mitspielen
+Macht mit dem Equalizer einen Teil aller Musik leiser, damit du ihn selbst spielen oder singen kannst. Er wird leiser, verschwindet aber nicht, weil andere Instrumente im selben Bereich liegen. Das bleibt an, wenn du gehst, bis du es zurücksetzt.
+Der Stimmton spielt einen Ton. Die meiste Musik nutzt ein A mit 440 Hz.
+Drück mehrere Tasten zugleich für Akkorde. Bluetooth spielt sie verspätet.
+Ein gleichmäßiger Klang zum Entspannen, mit Timer
+Nur zum Wohlfühlen. Es ist keine Behandlung für Schlafprobleme, Ohrgeräusche oder sonst etwas. Halt es leise. Es stoppt, wenn du diese Seite verlässt, und wird ausgeblendet, wenn die Zeit um ist.
+Der genutzte Ausgang und was Android darüber sagt
+Die übliche Rate gehört zum Hauptausgang des Handys. Android sagt Apps nicht, mit welcher Rate oder Qualität Bluetooth wirklich sendet.
+Wähle den Teil, der bleiben soll. Er wird als neue Aufnahme gespeichert, und das Original bleibt.
+Beide folgen dem Spektrum auf der Seite Verstärkung. Sie brauchen es also und gehen nur, während diese Seite offen ist.
+Speichere sie als Voreinstellung, dann findest du sie mit einem Tipp wieder.
+Keines der Handys braucht dafür Internet. Ohne Kamera kannst du den Text auf jedem beliebigen Weg senden.
+Scann das mit der Kamera des anderen Handys und kopiere den Text. Wähle dort in DownBooster „Einstellungen aus Text“ und füge ihn ein.
+Du hast zu viel für einen QR-Code gespeichert. Teile es als Text oder nutz „Alle Einstellungen speichern“ für eine Datei.
+In diesem Text sind keine Einstellungen von DownBooster.
+DownBooster ist heute ein Jahr älter geworden. Schön, dass du da bist.
 Warum ist es nicht lauter?
 Manche Handys ignorieren den Effekt, den Android anbietet. Stelle in den Einstellungen die Verstärkungsmethode auf Erweitert und miss den Unterschied auf der Seite Test.
 Warum ändert sich über +12 dB so wenig?

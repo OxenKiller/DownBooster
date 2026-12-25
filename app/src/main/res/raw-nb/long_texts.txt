@@ -71,7 +71,6 @@ Hvor mye ett trykk på + eller − endrer. Volumtrinnet gjelder også volumknapp
 Demper medier i høyttaleren mens telefonen er på lydløs eller vibrering. Virker mens forsterkeren eller panelet for volumknappene er på.
 Flere bånd gir finere kontroll. Metoden Avansert spiller alle; andre metoder tilpasser dem til telefonens egne bånd. De laveste båndene overlapper delvis på noen telefoner.
 Valgfri. Bare for å skyve ringe- eller varselvolumet ned til lydløs.
-Valgfri. Bare for å se hvilken app som er åpen når du velger apper som skal forsterkes.
 Valgfri, og bare en datamaskin kan gi den. Finner lyden fra hver app, slik at apper kan forsterkes hver for seg.
 Tegn på tidslinjen: Venstre til høyre er 2 sekunder, og høyere er kraftigere. Eller bygg det med knappene, et tidels sekund om gangen.
 Tegn på tidslinjen: Venstre til høyre er 2 sekunder. Denne telefonen kan bare vibrere med én styrke, så lav, middels og høy føles likt.
@@ -92,7 +91,6 @@ Koble telefonen til en datamaskin med USB-feilsøking og kjør dette der. Kom s�
 Valgfri. Bare hvis du bruker appen Shizuku: Lar DownBooster be den om endringene du velger.
 %1$s virker kanskje ikke: Android holder fortsatt på effekter fra før appen ble stoppet. Start telefonen på nytt, eller forsterk enkeltapper i stedet.
 Legg til, fjern eller flytt dem. Uten Lukk trykker du utenfor panelet for å lukke det.
-Flere apper samtidig, volum per app, stemmeforvrenger
 Flytende knapp, lydpanel, volumknapper
 Rapporter et problem, tips, spørsmål, lisens
 Antall bånd, lagrede forvalg, import, kopiering
@@ -111,6 +109,336 @@ Den flytende knappen er slått av. Du kan slå den på igjen i Innstillinger.
 Den flytende knappen er skjult. Den kommer tilbake når du åpner DownBooster.
 En annen equalizer er også på for %1$s. Den legges oppå det du velger her, så innstillingene dine kan høres feil ut eller se ut til å ikke gjøre noe. Slå den av i innstillingene for %1$s, vanligvis under Equalizer, og spill av igjen.
 Dette sletter alle innstillinger, lagrede forvalg, vibrasjonsmønstre og stemmeopptak, og starter appen som om den nettopp ble installert. Dette kan ikke angres. Eksporter eller del først det du vil beholde. Androids tillatelser forblir som de er.
+Ingen annen enhet har sin egen lyd ennå. Bluetooth- og USB-enheter legges til når du endrer lyden mens de spiller.
+Slette lyden som er lagret for denne enheten? Neste gang starter den med den generelle lyden din for typen.
+Dette erstatter alle innstillingene og forvalgene dine med dem i filen. Taleopptak slettes, og forsterkeren slås av.
+Tydelige stemmer er på, og equalizeren også
+Velg noen forvalg først, under Knapper og bevegelser.
+Neste forvalg går gjennom disse, ett etter ett. Du finner det som flis, som knapp og når du holder på appens ikon.
+Hold for å høre originalen, omtrent like høyt
+Høyere virker ofte bedre, selv når det ikke er det. Dette spiller den originale lyden med omtrent samme lydstyrke, så du kan sammenligne selve lyden. Lydstyrken er et anslag og kan avvike. Ved tvil er originalen litt lavere.
+Ikke mulig med denne forsterkningsmetoden og disse innstillingene.
+Denne telefonen har ingen bevegelsessensor som virker til dette.
+Dempet. Skru opp volumet for å høre igjen.
+Opptil 100 er medievolumet. Fra 101 til 200 er fullt volum med mer og mer forsterkning.
+Så et feiltrykk ikke stopper forsterkningen.
+Med dobbelttrykk åpnes panelet litt senere etter et enkelt trykk.
+Sveip raskt fra siden mot midten av skjermen for neste forvalg, eller motsatt vei for det forrige. Dra sakte for å flytte knappen.
+Knappen husker hvor du satte den i hver app. Krever tilgang til bruksdata.
+For å vite hvilken app som er åpen trenger DownBooster tilgang til bruksdata. Den bruker det bare til å velge plassen til knappen, og ingenting forlater telefonen. Velg DownBooster på neste side og tillat det.
+Valgfritt. Bare for å se hvilken app som er åpen når du velger apper som skal forsterkes, eller når den flytende knappen har egen plass i hver app.
+Skjul detaljene virker bare hvis telefonen skjuler private varsler på låseskjermen. Ikke vis den virker alltid så lenge en skjermlås er satt.
+Velg opptil tre knapper. Stopp slår av DownBooster. Innsovningstimeren starter på 30 minutter, og hvert nye trykk legger til 10. For høyt gjør det 6 dB lavere med en gang. Hører ikke slår Tydelige stemmer av eller på.
+Det er bare plass til tre. Fjern én først.
+Ellers åpnes lydpanelet. Det finnes to fliser: én slår forsterkningen av og på, den andre går til neste forvalg. Legg dem til ved å redigere telefonens hurtiginnstillinger.
+Ved 0 % har modulene ingen bakgrunn. Det finnes tre størrelser.
+Rist telefonen bestemt noen ganger. Skru opp volumet for å høre igjen. Denne og den neste virker bare mens forsterkeren er på, bruker litt batteri, og stopper på noen telefoner når skjermen er av.
+Legg telefonen på skjermen i et sekund. Lyden starter ikke igjen når du løfter den, så ingenting plutselig blir høyt.
+Trykk begge knappene samtidig et øyeblikk. Dette erstatter spill av eller pause i snarveiene over. Holder du dem lenger, er det fortsatt Android som styrer.
+Tegn på den for å endre lyden. Trykk på navnet under for neste forvalg.
+Å holde på en glidebryter eller knapp i panelet flytter den ikke lenger.
+Automatisk lukker panelet etter noen sekunder hvis volumknappene åpnet det. Ellers blir det til du trykker utenfor.
+Hver har sine egne innstillinger. Forsterkningen vises ikke, fordi den starter på 0 med mindre DownBooster husker den. Enkelte enheter med eget navn kan være annerledes.
+Kopier hit tar lyden som er i bruk nå, uten forsterkningen.
+Dette erstatter equalizer, bass og andre lydinnstillinger for %1$s med dem som er i bruk nå.
+I stedet for å stoppe midt i venter den til sangen er slutt, i opptil 15 minutter. Spilleren må fortelle Android hvor lang sangen er; radio har ingen slutt. Forsterkningen tones likevel ut før.
+Android forteller bare hvor lenge en sang har igjen til apper som får se varsler. DownBooster leser ingen: fra Android 12 ber den også Android om ikke å sende den noen. Tilgangen brukes bare til å spørre om sangens lengde og posisjon når timeren snart er ferdig.\n\nVelg DownBooster i listen og tillat det.
+Du kjenner de dypeste tonene mer. Små høyttalere kan ikke spille dem og kan forvrenge.
+Mindre dyp risting, for eksempel fra filmeksplosjoner. Resten blir renere.
+Trommer og bassgitarer slår hardere. For mye høres dundrende ut.
+Trommer og bass blir lettere. For lite høres tynt ut.
+Stemmer og instrumenter høres fyldigere og nærmere ut. For mye høres ut som en telefon.
+Stemmer og instrumenter trekker seg tilbake. For lite høres hult ut.
+Ord blir lettere å forstå. For mye er slitsomt.
+Lyden blir mykere og mindre slitsom, men ord blir vanskeligere å forstå.
+Cymbaler og små detaljer trer frem. For mye høres skarpt ut og freser.
+Mindre fresing og skarphet. For lite høres matt ut.
+Denne kurven er flat, eller nesten flat. Den lar lyden være som den er.
+Bassforsterkning, presise punkter og hodetelefonkorreksjon legges til denne kurven. Den tynne linjen over søylene viser alt samlet.
+Telefonhøyttalere kan ikke spille så dype toner. Så mye bass kan få dem til å forvrenge. Hodetelefoner egner seg bedre.
+%1$s er løftet med %2$s. Det er veldig kraftig og kan forvrenge. Halvparten så mye høres ofte bedre ut.
+To nabobånd ligger veldig langt fra hverandre, noe som kan høres unaturlig ut. «Jevn ut» i kurveverktøyene hjelper.
+Dette båndet er låst. Du kan låse det opp i kurveverktøyene.
+Kurver vises her etter at du har lyttet til dem i noen sekunder og så endret dem.
+Velg et øre over søylene, og endre så kurven for det. Forvalg og kurveverktøy endrer da også bare det øret. Presise punkter og hodetelefonkorreksjon gjelder begge. For å skille ørene må musikken være i stereo.
+Linjer DownBooster ikke kan bruke og har utelatt: %1$d. Resultatet kan avvike fra originalen.
+Alle hodetelefoner endrer lyden litt. En korreksjon laget ut fra målinger jevner ut det. Den virker under din egen equalizer, så kurven din blir som den er. Den er også på mens equalizeren er av.
+Lagret bare for %1$s, som er koblet til nå.
+Lagret for denne typen tilkobling. Telefonen kan ikke se hvilke hodetelefoner dette er, så andre den ikke kan navngi, får samme korreksjon.
+Lyden kommer fra telefonens egen høyttaler nå. Koble til hodetelefonene først, ellers lagres korreksjonen for høyttaleren.
+%1$s. Filtre eller punkter: %2$d. Alt skrus ned med %3$.1f dB, så korreksjonen ikke kan gjøre noen tone høyere.
+Dette har ingen ParametricEQ- eller GraphicEQ-innstillinger.
+Det frie prosjektet AutoEq har korreksjoner for tusenvis av hodetelefoner. Finn akkurat din modell der og kopier ParametricEQ- eller GraphicEQ-teksten, eller lagre filen. DownBooster selv går aldri på nett.
+Dra et punkt dit du vil endre lyden. Trykk to ganger på det for å sette det til 0. Punktene virker sammen med equalizerbåndene dine.
+Ekte telefoner arbeider i trinn på cirka 94 Hz, noen på 47 Hz. Derfor kan små detaljer under omtrent 300 Hz, det skraverte området, ikke beholdes: smale former blir bredere og svakere, og naboer smelter sammen.
+Kurve med presise punkter: %1$d. Bruk kontrollene under.
+Skru denne ned like mye som det høyeste punktet ditt går opp. Da beholder høy musikk kraften uten forvrengning.
+Høres noe feil ut? Fiks det steg for steg
+Spill musikk eller en video du kjenner godt. Velg én ting, så hører du endringen med en gang. Ingenting går tapt: du kan alltid gå tilbake.
+Ingenting spilles. Sett på musikk først, ellers hører du ikke endringen.
+Ingenting kan endres her. Båndene er låst, eller allerede så langt de går.
+Du hører det med endringen. Lytt til før
+Du hører det som før. Lytt til endringen
+Er det bedre? Hør etter det som plaget deg. En lavere lyd kan virke dårligere i starten.
+Slå også på Tydelige stemmer, som løfter svak tale
+Bassen drønner og dekker alt annet. Dette skrur ned tonene som dundrer.
+Alt flyter sammen, som bak et forheng. Dette lager rom mellom bass og stemmer.
+Trommer og bass mangler. Telefonhøyttalere kan ikke spille dype toner, så der løfter dette de laveste tonene de klarer.
+Musikk eller støy dekker ordene. Dette løfter det som gjør ord tydelige, og skrur ned det som dekker dem.
+Lyden er liten og uten varme. Dette fyller ut området for stemmer og instrumenter.
+Stemmer høres sammenklemte ut, som gjennom nesen. Dette skrur ned midten av lyden.
+Høye partier gjør vondt eller blir slitsomme. Dette demper området der ørene er mest følsomme.
+Hver S og hver cymbal stikker seg ut. Dette skrur bare ned det smale området.
+Lyden er som under et teppe. Dette henter tilbake de lyse detaljene.
+Kontrast, større kontroller, én hånd, mindre bevegelse
+For dem som ikke kan skille enkelte farger. Den høye delen av en måler får også striper eller en tykkere linje. Gjelder spektrumbildene «Topp og snitt» og «Viser».
+Tekster og knapper i appen. På en smal skjerm vokser de bare så mye at alt fortsatt får plass.
+Lettere å nå når du holder telefonen i én hånd.
+Bruker plassen på et nettbrett, eller på en telefon på siden. Ingenting endres på en smal skjerm.
+Sveip raskt til siden, hvor som helst unntatt på en glidebryter eller dreieknapp.
+Med tastatur: venstre og høyre flytter en glidebryter, Page up og Page down flytter den lenger, og Home setter den til det laveste. Ctrl med 1, 2, 3 eller 4 åpner en fane.
+Ett tema for lys modus, et annet for mørk
+Velg et bilde, så får ditt eget tema fargene fra det. Selve bildet lagres ikke.
+En fil inneholder fargene og bildene for dreieknapper og spektrum. En fil med farger som ville skjult noe, godtas ikke.
+Dette erstatter temaet du har laget selv.
+Appikon, øgle, spesielle dager, startbilde
+Startskjermen kan trenge et øyeblikk. Hvis du la ikonet der selv, må du kanskje legge det dit på nytt.
+Bor nedenfor siden Forsterk og går dit forsterkningen din er. Den sover mens forsterkeren er av, og verner ørene når forsterkningen er veldig høy. Den danser også som spektrumbilde og sitter på lydpanelet. Hvert tema har sin egen øgle.
+Noen sekunder med snø, flaggermus, hjerter eller konfetti når appen åpnes: i desember og tidlig i januar, sent i oktober, 14. februar og ved nyttår.
+Alle bildene følger musikken slik den er før forsterkningen. «Topp og snitt», «Viser», «Vulkan» og «Dansende øgle» viser hvor høyt det er, de andre de dype og lyse tonene.
+Viser forsterkningen som 0 til 11 i stedet for prosent. Det blir ikke høyere enn før.
+Telefonens egne tastelyder, for hvert trinn. Stille når telefonen er det.
+Telles fra du slår på dette, og bare på denne telefonen. Tidene er omtrentlige.
+Noe kan skje når du vrir knappen til nøyaktig 100 % eller helt opp. Det endrer ingenting ved lyden.
+Lasteskjermen hoppet over. Det var ingenting å laste.
+Når en effekt ikke virker, kommer et lite dikt først. Den egentlige årsaken står alltid under.
+Alt er klart. Det er ikke mer å gjøre her.\n\nLukk appen, sett på noe du elsker, og ikke se på glidebryterne en hel sang.
+DownBooster\nLaget på fritiden, gratis for alle.\n\nI rollene\nTre røde søyler\nÉn øgle\n\nMed hjelp fra\nAndroid, Kotlin og Shizuku\n\nOg fremfor alt\nDeg, og den som laget musikken du snart skal høre.\n\nIngen reklame ble sett under arbeidet med denne appen.
+For TV-programmer, talen kommer først
+For spill: mindre rumling, mer av området der skrittene høres
+For regn og andre lyder å sovne til, uten fresingen
+Avslappet, når ingenting må overdøves
+Tar bort noe av den hule klangen fra koppen
+Gir tilbake klarheten når høyttaleren er dekket
+Gir tilbake klarheten et deksel tar bort
+På vei opp, med en bitte liten høyttaler i taket
+Fant ingenting. Prøv et annet ord, som bass, varm, tydelig eller myk.
+Slå på forsterkeren først. Da kan du høre et forvalg uten å velge det.
+Still også inn bass, virtualizer og Tydelige stemmer slik de er nå
+Lagre også bass, virtualizer og Tydelige stemmer
+Lim inn et delt forvalg, en GraphicEQ-kurve eller en filterliste fra Equalizer APO eller AutoEq.
+Den teksten har ikke noe forvalg som kan brukes.
+Fra nå av skrus forvalg som ville vært høyere, ned. Hvor mye er et anslag, for det avhenger av musikken og høyttaleren. Ingenting gjøres høyere.
+Skann denne med kameraet på en annen telefon og kopier teksten. Åpne Forvalg i DownBooster der, trykk på menyen øverst og velg Legg til fra tekst. Merknader deles ikke.
+Dette forvalget er for langt for en QR-kode. Du kan dele det som tekst.
+Import leser filer fra DownBooster, GraphicEQ-kurver og filterlister fra Equalizer APO og AutoEq.
+Trykk på et forvalg for å bruke det.\n\nHold på det for å høre det. Slipp, så er din egen lyd tilbake.\n\nDe tre prikkene ved et forvalg har alt annet, som favoritter, deling og mapper.\n\nSøket finner navn, merknader og mapper, og også ord for klangen: bass, dyp, varm, tydelig, lys, myk, tynn eller stille.\n\nForvalg for steder og situasjoner er utgangspunkter. De er ikke målt på din telefon.
+En scene er en lyd med et navn. Regler kan endre lyden av seg selv, men bare mens forsterkeren er på. Når den er av, gjør ingenting her noe.
+Ingenting har endret lyden av seg selv siden appen startet.
+Du endret lyden selv, så den blir slik
+Forsterkningen du brukte sist ved dette volumet
+Lagre forsterkning, equalizer og volumer sammen
+Trykk på en scene for å bruke, endre eller slette den. Hver scene tones inn over to sekunder.
+Slette denne scenen? Regler som bruker den, slettes også.
+Forsterkningen er lavere enn i scenen, på grunn av den største forsterkningen du tillater nå.
+Android tillot ikke at et av volumene ble endret. Ikke forstyrr kan være årsaken.
+Litt høyere, med tydeligere bass og stemmer over veistøyen. Velg den før du kjører.
+Løfter svak tale og demper rumling, for foredrag og leksjoner tatt opp på lang avstand.
+Jevner ut oppleserens stemme og demper skarpe lyder, for lang lytting.
+Ingen forsterkning, så svake og høye partier forblir så forskjellige som de ble tatt opp.
+Mer bass og litt forsterkning. Forsterkningen kan ikke gå over +6 dB før du velger en annen scene eller slår av forsterkeren. Hvor høyt det er, avhenger fortsatt av høyttaleren, så hold litt avstand til den.
+Gjør veldig svake stemmer lettere å høre. Plutselige høye lyder holdes igjen, men ikke helt, så start med lavt volum.
+Ingen forsterkning og ingen ekstra bass, fordi høreapparatene dine allerede tilpasser lyden til deg. Den jevner bare ut svak og høy tale. Dette er ikke en medisinsk innstilling.
+Når flere regler passer, gjelder den øverste i listen. Flytt den med pilene. Når en regel slutter, kommer din egen lyd tilbake. Endrer du lyden selv, blir endringen din stående.
+Regler forsterker aldri over +12 dB, og lyden blir høyere sakte. For å spare batteri ser DownBooster bare hvilken app som er åpen når en lyd starter. Hver app sier selv hva slags lyd den spiller, og noen sier feil eller ingenting.
+For å vite hvilken app som er åpen trenger DownBooster «tilgang til bruksdata». Du slår det på i telefonens innstillinger. Det den ser, blir på telefonen.
+Start og slutt kan ikke være like.
+Etterpå er alt som før. Endrer du lyden i mellomtiden, blir endringen din stående og tiden teller ikke lenger.
+For å låne bort telefonen. Endringer i forsterkning, equalizer og effekter lagres ikke, og din egen lyd kommer tilbake når du slår dette av. Reglene venter. Volumer og andre innstillinger er ikke beskyttet.
+Pause ved samtaler, hvile for ørene, spare batteri
+Også for samtaler over internett. På Android 11 og eldre merkes bare samtaler som avbryter noe som spilles.
+Husker forsterkningen du velger ved hvert volum, og henter den sakte tilbake når du går tilbake til det volumet, opptil +12 dB. Slår du av dette, glemmes de.
+Teller tiden noe spilles mens forsterkeren er på. En pause på 10 minutter starter den på nytt. Den måler ikke hvor høyt det er.
+Varsler er slått av for DownBooster, så påminnelser kan ikke vises.
+Du har lyttet i omtrent %1$d minutter. Litt stillhet er godt for ørene.
+Ingenting har spilt på omtrent %1$d minutter.
+Hver enhet kan ha sin egen største forsterkning.
+Begrenser forsterkningen på alle enheter. Equalizeren kan bare gjøre lyder lavere, og bassforsterkningen forblir av. Denne siden, enhetene dine, tilbakestilling og gjenoppretting krever PIN-koden. Det barnet endrer i lyden, glemmes når du slår av sikringen.\n\nDen begrenser ikke telefonens eget volum, og den som kan åpne telefonens innstillinger, kan slette appen eller dataene den har.
+Minst 4 sifre. Glemmer du den, er eneste utvei å slette appens data i telefonens innstillinger, og da slettes alt du har lagret her.
+De to PIN-kodene er forskjellige. Ingenting ble låst.
+Barnesikringen tillater ikke mer enn %1$s.
+Du har begrenset denne enheten til %1$s under Mine enheter.
+Hver enhet beholder sin egen lyd. Trykk på en for å endre navnet, begrense forsterkningen eller dele en lyd. Bluetooth- og USB-enheter vises når du endrer lyden mens de spiller.
+Denne enheten bruker lyden til den andre fra nå av, og dens egen slettes. Endringer på en av dem gjelder da begge.
+Det en Bluetooth- eller USB-enhet starter med når du bruker den første gang.
+Lar en automatiseringsapp styre forsterkeren. Bare apper som du gir den hemmelige nøkkelen, kan gjøre det, og aldri over +12 dB.
+Send en intent som broadcast i den andre appen:\n\nAction: %1$s\nPackage: %2$s\nClass: %3$s\nExtra «key»: %4$s\nExtra «do»: ett av disse ordene\nExtra «value»: bare der det står\n\non: slå på forsterkeren\noff: slå den av\npause, resume: stopp og fortsett\nboost: value er forsterkningen i dB, fra 0 til 12\nscene: value er navnet på en scene\ntimer: value er minuttene til den slår seg av, 0 for aldri\n\nIkke gi nøkkelen til noen andre. Kommandoer avvises under gjestemodus og barnesikringen. Android forbyr ofte å slå på forsterkeren mens DownBooster er i bakgrunnen; alt annet virker når den først er på. Du kan se hva som skjedde under «Hvorfor endret lyden seg?».
+Lag en ny nøkkel (den gamle slutter å virke)
+En kommando fra en annen app virket ikke: %1$s
+En annen app sendte en kommando med feil nøkkel. Den ble avvist.
+Volum per app, scener, regler, barnesikring, stemmeforvrenger
+• Nye lydverktøy: finjuster lyden, rydd opp i grumsete eller fresende lyd steg for steg, egne kurver for hvert øre, presise punkter og hodetelefonkorreksjon.\n\n• Listen Forvalg har flere forvalg, søk, mapper og QR-koder til å dele dem.\n\n• Scener og regler endrer lyden etter app, enhet eller tid på døgnet. En barnesikring begrenser forsterkningen.\n\n• «Hvorfor er det ingen lyd?» i Innstillinger leter etter årsaken og leder deg til løsningen.\n\n• Siden Test kan finne noe som skrangler, måle Bluetooth-forsinkelse, tilpasse høyttaleren og mye mer.\n\n• Innsovningstimeren kan la sangen spille ferdig. Varselet, modulene, flisene og den flytende knappen kan mer.\n\n• Du kan søke i innstillingene. Hold på en for å se hva den gjør. En prikk markerer det du har endret.\n\n• Sikkerhetskopier kan ha passord, og appen tar vare på en kopi av innstillingene dine før hver oppdatering.\n\n• Nytt: enkel modus, enkelt oppsett, flere temaer, dreieknapper og spektrumbilder, og en øgle.
+Hold på en innstilling for å se hva den gjør. En prikk markerer det du har endret.
+Lagre, gjenopprette, se hva du har endret, tilbakestille
+Disse er annerledes enn i en ny installasjon. Trykk på en for å lese om den eller sette den tilbake.
+Alle innstillinger her er som i en ny installasjon.
+Hvor langt forsterkningskontrollen går. Over +12 dB kan lyden forvrenges, og den kan skade hørselen og høyttaleren.
+Hvor sterke bassforsterkningen og dypbassen er når kontrollene står på 100 %.
+Viser en advarsel før forsterkningen går over +12 dB for første gang. Til du godtar den, stopper forsterkningen der.
+Hvor kraftig telefonen vibrerer når du vrir på en kontroll.
+Sterkere farger på tekst, kanter og kontroller.
+Den store teksten viser prosent og den lille dB. Vanligvis er det omvendt.
+Knapper for spill av, pause, neste og forrige nederst på sidene Forsterk og Equalizer.
+Høyere glidebrytere er lettere å stille nøyaktig. Lavere gir mer plass til resten.
+Hvordan lydpanelet ser ut. Det påvirker ikke lyden.
+Viser bare forsterkningskontrollen og av/på-bryteren. De andre innstillingene dine blir som de er.
+Sparer litt batteri: ingen spektrumsøyler, ikke noe pustende lys og ingen bevegelige sider. Lyden er den samme.
+La denne siden være åpen mens du prøver. Den fortsetter å lete.
+Fant ingenting som holder telefonen stille. Volumet i appen som spiller, eller i selve videoen, kan stå på null.
+DownBooster dempet medievolumet fordi telefonen er på lydløs eller vibrering.
+Ikke forstyrr er satt til total stillhet. Det blokkerer også musikk.
+En samtale, eller en app som bruker mikrofonen som en samtale, pågår. Musikk kan være stille eller veldig svak til den er slutt.
+Lyden går til %1$s, ikke til telefonens høyttaler. Er den slått på, i nærheten og skrudd opp?
+Lyden går til en kabel eller USB-enhet, ikke til telefonens høyttaler. Trekk ut pluggen og sett den i igjen. Hvis ingenting er koblet til, kan det være støv i kontakten.
+Du har satt volumet for %1$s til null i DownBooster.
+Balansen er helt til venstre. Høyre side er stille eller nesten stille.
+Balansen er helt til høyre. Venstre side er stille eller nesten stille.
+Android spiller det samme på begge sider (monolyd), så surround og høyre øres egen kurve kan ikke høres som tenkt.
+Androids egen balanse står ikke i midten. Den kommer i tillegg til balansen i appen.
+Equalizeren gjør alt mye lavere.
+«%1$s» har virket på denne telefonen før. En annen forsterkningsmetode er i bruk nå.
+Forsterkningen er på pause. Du hører den originale lyden.
+DownBooster er av, så den endrer ingenting ved lyden akkurat nå.
+Setter andre apper på pause i noen sekunder. Hører du en summing, virker telefonen, og årsaken ligger i appen som skulle spille.
+Testtonen kan ikke spilles nå. Kanskje det pågår en samtale.
+Hvis testtonen også er stille, start telefonen på nytt. Prøv deretter uten hodetelefoner og uten deksel som dekker høyttaleren.
+Fjerner alle DownBoosters effekter og lager dem på nytt. Innstillingene dine blir. Lyden kommer sakte tilbake.
+DownBooster er av, så den har ingen effekter som kan være ødelagt. Slå den på først hvis forsterkningen mangler.
+Alle effekter ble fjernet og laget på nytt. Det hjelper når telefonen eller en annen app har forstyrret dem.
+Telefonen godtok alle. Hører du fortsatt ingen forskjell, bruk siden Test.
+Dette er fortsatt et problem. Lukk andre lydapper eller start telefonen på nytt. Hjelper ikke det, meld gjerne fra.
+De siste krasjene, nyeste først. Dette blir på telefonen din med mindre du deler det.
+DownBooster krasjet to ganger rett etter start. En av innstillingene dine kan være årsaken, så den kjører nå som om den var ny. Dine egne innstillinger er fortsatt lagret, men ikke i bruk. Endringer du gjør nå, går tapt når du starter normalt.\n\nDu kan prøve innstillingene dine igjen, eller gå tilbake til en tidligere kopi av dem.
+DownBooster tar selv vare på kopier før hver oppdatering og før hver gjenoppretting. De blir på denne telefonen.
+Det finnes ingen kopi ennå. Den første lages før neste oppdatering av appen.
+En kopi av innstillingene dine kunne ikke lagres. Lagringsplassen kan være full. Innstillingene dine er ikke endret.
+Med et passord kan ingen lese filen uten det. Glemmer du det, kan filen ikke åpnes igjen. La begge feltene stå tomme for å lagre uten.
+De to passordene er forskjellige. Ingenting ble lagret.
+Ingenting ble lagret, fordi passordet ble glemt i mellomtiden. Prøv igjen. Du kan slette den tomme filen.
+Forsterkning og lyd (utganger og enheter: %1$d)
+Dette finnes i filen. Det du velger, erstatter det du har nå, resten blir. Appen starter på nytt med forsterkeren av. En kopi av innstillingene dine frem til nå tas vare på under «Tidligere innstillinger».
+Ingenting ble valgt, så ingenting ble endret.
+«%1$s» ble laget for %2$s. Den kan høres feil ut her.
+En oppdatering kan endre hvordan en telefon behandler lydeffekter. Testen viser om forsterkningen fortsatt når høyttaleren din.
+Spill litt musikk. Vri så den store knappen sakte til det er høyt nok. Bryteren øverst slår alt av og på.
+Gå forsiktig frem. Veldig høy lyd kan skade hørselen og høyttaleren. Hvis det spraker, skru forsterkningen litt ned.
+Ingen lyd, eller ingen forskjell? Trykk på tannhjulet øverst, og så «Hvorfor er det ingen lyd?».\n\nEr noe vanskelig å høre, som tale? Enkelt oppsett stiller noen spørsmål og stiller inn lyden for deg.
+DownBooster på én side\n\n1. Spill musikk eller en video.\n2. Åpne DownBooster og vri den store knappen til det er høyt nok. 0 dB er den normale lyden.\n3. Bryteren øverst slår forsterkningen av og på. «Hør original» lar deg sammenligne.\n4. Equalizer: velg et forvalg, eller hev og senk dype og lyse lyder selv.\n5. Vanskelig å følge tale? På siden Equalizer trykker du på «Lavt og høyt» og velger «Tydelige stemmer».\n6. Forsterkeren fortsetter å virke når du går ut av appen. Varselet har knapper for høyere, lavere og stopp.\n7. Ingen lyd? Trykk på tannhjulet, og så «Hvorfor er det ingen lyd?».\n\nPass på: høy lyd over lang tid skader hørselen. Hvis det spraker, skru ned.\n\nDownBooster er gratis, har ingen reklame og kan ikke bruke internett.
+Spør hva du har vanskelig for å høre og stiller inn equalizeren etter det. Dette er ikke en hørselstest.
+Equalizeren stilles inn for dette. Det erstatter kurven din for utgangen som er i bruk. Forsterkningen blir som den er.
+Høyre side lavere, så den venstre trer frem
+Venstre side lavere, så den høyre trer frem
+Spill noe du kjenner og lytt en liten stund. Du kan endre alt senere på siden Equalizer.
+Musikk og film har ulike lyder til venstre og høyre. Med ett øre, eller én ørepropp, går du glipp av noen av dem.\n\nAndroid kan slå sidene sammen: åpne tilgjengelighetsinnstillingene og slå på «Monolyd». Det ligger ofte under Hørsel eller Lyd.\n\nIkke bruk balansen til dette. Den gjør bare den ene siden lavere og flytter ikke lydene over til den andre.\n\nHvis hørselen plutselig har blitt dårligere, oppsøk lege med en gang.
+Etter en times lytting med forsterkeren på foreslår et varsel en pause. Ti stille minutter starter timen på nytt. Siden Scener har andre tider.
+Endre én ting om gangen og lytt. Høyttaleren og hvert par hodetelefoner husker sine egne innstillinger. Bare fyldigere bass på lavt volum er lik for alle.
+Equalizeren er slått av, så det meste av dette høres ikke. Slå den på øverst på siden Equalizer.
+Denne telefonen har ikke effekten disse kontrollene trenger.
+Denne telefonen kan ikke behandle enkelte deler av lyden hver for seg. Derfor gjør «Demp skarpe lyder» og «Stram bass» her, og «Lavt og høyt» på siden Equalizer, ingenting. Resten virker.
+Dette angrer det du valgte her for høyttaleren eller hodetelefonene som er i bruk nå. Fyldigere bass på lavt volum blir som den er.
+Svake og høye partier blir slik de ble laget.
+Hjelper svak tale litt og lar musikken være nesten som den er.
+For støyende steder og tale som er vanskelig å følge. Musikk høres flat ut med den.
+For podkaster og lydbøker. Løfter tale og demper rumling og sus rundt den. Ikke laget for musikk.
+Holder igjen eksplosjoner og løfter tale, så du slipper å gripe etter volumet.
+Jevner sakte ut svake og høye sanger. Den kan ikke kjenne neste sang, så de første sekundene kan likevel være ulike.
+Løfter frem svake partier, som i klassisk musikk. Bakgrunnsstøy blir også høyere.
+Holder igjen en fresende S og stikkende toner, men bare når de er høye.
+Varm eller lys, skarpe lyder, gamle opptak
+Forskyver hele lyden mot lave eller høye toner.
+Grumsete eller matt lyd? Gå til venstre. Tynn lyd? Gå til høyre.
+Løfter de aller høyeste tonene, for en mer åpen lyd.
+Rumling senker den dypeste dur og dunkene, og dypbassen med dem. Gammelt opptak senker også de høyeste tonene, der det meste av suset er. Sus og knitring inne i musikken blir igjen.
+Stram bass, mindre spraking, fyldigere på lavt volum
+Beholder slaget i trommen og kutter drønnet etterpå.
+Lavere påvirker bare dype toner. Høyere passer små høyttalere. Du hører det når Bassforsterkning er skrudd opp.
+Hjelper når en høyttaler spraker eller surrer ved høy forsterkning.
+Ørene går glipp av bass når lyden er lav. Dette legger til litt når medievolumet er lavt, og tar det bort når du skrur opp.
+Velger hvor virtualizeren virker. Skru først opp virtualizeren på siden Equalizer. De dypeste tonene blir alltid i midten.
+Forsterkningen stiger over noen sekunder i stedet for å hoppe, også når musikken starter igjen etter en pause. Å skru ned virker alltid med en gang.
+Etter så lang lytting med forsterkning senkes forsterkningen sakte, med en halv dB i minuttet. Ti stille minutter, eller at du skrur opp forsterkningen, henter den tilbake. Dette måler ikke hvor høyt det er ved ørene dine.
+Holder igjen de høyeste øyeblikkene. Mild er lavere og renere. Kraftig er litt høyere og kan sprake.
+Senker alt like mye som den sterkeste equalizer- eller bassforsterkningen din løfter. Renere, men lavere.
+Attack, release og limiterens faktiske verdier
+Attack er hvor raskt høy lyd holdes igjen, og release hvor raskt det slutter. Områdene før limiteren følger i samme forhold. Kort release kan høres røff ut, og lang attack lar toppene sprake.
+Slå på forsterkeren for å se verdiene telefonen bruker.
+Lest fra telefonen, for venstre side. Android forteller ikke hvor mye som holdes igjen akkurat nå. Arbeider i trinn på %1$.0f ms.
+%1$s: fra %2$.1f dB, forhold %3$.1f til 1, attack %4$.0f ms, release %5$.0f ms, løft %6$.1f dB
+Disse verktøyene lager egne lyder, én om gangen. De starter stille, bruker medievolumet ditt og stopper når du går ut av denne skjermen. Forsterkeren settes på pause mens de spiller, unntatt der det er den du tester.
+Lyden kunne ikke spilles. En samtale eller en annen app bruker kanskje utgangen.
+Testen ble avbrutt. Årsaken kan være en samtale, en annen app eller en endring av utgang eller volum. Prøv igjen.
+Lytter til rommet først. Vær stille.
+Lytter. Vær stille og ikke flytt telefonen.
+Lyden skilte seg ikke tydelig nok ut fra rommet. Skru medievolumet litt opp eller finn et roligere sted, og prøv igjen.
+Dette er for høyt for mikrofonen, så resultatet ville blitt feil. Senk medievolumet og prøv igjen.
+Sjekk at hver side spiller sin egen lyd
+Tre toner spilles bare på siden du velger.
+Spiller begge sider likt, eller er den ene lavere? Telefonen kan være satt til monolyd eller en annen balanse. Android forteller ikke dette til appen, men du kan se i tilgjengelighetsinnstillingene. Mange Bluetooth-høyttalere og noen telefoner har bare én høyttaler.
+Én tone, et sveip, dype toner, skrangling og vann i høyttaleren
+Én ren tone. Velg høyden under. Lyse toner holdes lavere for å verne ørene dine. Hører du ikke en veldig lys tone, ikke skru opp volumet.
+Glir fra 20 til 16000 Hz. Du hører hvor høyttaleren eller ørene dine begynner og slutter.
+Faller fra 160 ned til 20 Hz. Trykk på «Bli her» når du ikke lenger hører den. Det er omtrent den laveste tonen du kan høre på denne høyttaleren. En summing i stedet for en tone kommer av at høyttaleren sliter.
+Stiger sakte fra 50 til 1000 Hz. Når noe skrangler, trykk på «Bli her» og ta på tingene i nærheten til det stopper. Du kan finjustere høyden under.
+En dyp tone i 30 sekunder, som kan riste noen dråper ut av høyttaleråpningen. Hold åpningen ned. Skru lydstyrken sakte opp. Den kan ikke tørke innsiden av telefonen, og den reparerer ikke skader. Hvis telefonen ble skikkelig våt, slå den av og ikke lad den.
+Finn hvor høyttaleren slutter å bli høyere
+Spiller en dur like sterk som musikk og øker forsterkningen trinn for trinn, opp til det meste du tillater nå. Mikrofonen hører hvor mye høyere det faktisk blir. Det blir høyt, så ikke hold telefonen nær ørene. Etterpå er forsterkningen din som før. Virker med telefonens egen høyttaler, på medievolumet du har nå.
+Over %1$s blir denne høyttaleren knapt høyere. Frem til dit vinner du faktisk %2$s.
+Det ble høyere hele veien, med %1$s til sammen. Grensen ble ikke nådd på dette medievolumet.
+Forsterkning gjør ikke denne høyttaleren høyere på dette medievolumet. Den er allerede på grensen.
+Største forsterkning er endret. Den gjelder også hodetelefoner. Du kan endre den i Innstillinger.
+Mikrofonen foreslår en equalizerkurve
+Spiller toner som alle er like sterke, og lytter etter hvilke som kommer ut for høye eller for svake. Legg telefonen der du lytter, i et stille rom. Telefonmikrofoner er ikke måleinstrumenter: de har sin egen klang, som ingen kan trekke fra her. Se derfor resultatet som et utgangspunkt og stol på ørene dine.
+Denne kurven jevner ut en del av det mikrofonen hørte. Toner som er for dype for høyttaleren, heves ikke.
+Det mikrofonen hører, brukes bare til dette resultatet. Det lagres ikke, og appen har ikke tilgang til internett.
+Foreslår en mild kurve for ørene dine. Ikke en medisinsk test.
+Dette er ikke en medisinsk test og kan verken påvise eller utelukke hørselstap. Er du bekymret for hørselen, oppsøk lege.\n\nBruk hodetelefoner i et stille rom. Hver tone starter stille og blir høyere i små trinn. Trykk på «Jeg hører det» så snart du merker den. Det er 12 korte runder. Hører du ingenting, bare vent. Resultatet avhenger også av hodetelefonene og lagres ikke.
+Det var ingenting å høre ennå. Samme tone starter på nytt.
+Denne kurven løfter forsiktig tonene du oppfattet sent sammenlignet med de andre.
+Noen av svarene dine lå langt fra hverandre, så den kan være unøyaktig. Et stillere rom hjelper.
+Ta opp høyttaleren uten og med forsterkningen
+Spiller litt musikk to ganger, først uten og så med forsterkningen og equalizeren du har nå, og tar opp begge med mikrofonen. Deretter kan du sammenligne dem. Virker med telefonens egen høyttaler.
+I omtrent 13 sekunder tar mikrofonen opp alt i rommet, også stemmer. Opptakene lagres ikke: de er borte når du går ut av denne skjermen.
+Med forsterkeren ble det %1$s sammenlignet med før. Begge opptakene spilles med samme innstilling, så forskjellen er ekte.
+Hvor sent lyden når hodetelefonene dine
+Telefonens høyttaler piper først, deretter hodetelefonene eller Bluetooth-høyttaleren. Mikrofonen hører hvor mye senere den andre kommer. Hold én øreplugg helt inntil mikrofonen nederst på telefonen. Det den hører, brukes bare til resultatet og lagres ikke.
+Koble til Bluetooth-hodetelefoner eller hodetelefoner med kabel først.
+Lytter til hodetelefonene. Hold én øreplugg mot mikrofonen.
+Omtrent %1$d ms senere enn telefonens høyttaler. Under 40 ms merker nesten ingen det. Videoapper skjuler ofte forsinkelsen, men spill kan ikke det.
+Pipene kunne ikke høres tydelig fra begge, så det er ikke noe resultat. Skru begge litt opp og prøv igjen, eller bruk lyset under.
+Uten mikrofonen: lyset blinker én gang i sekundet. Flytt bryteren til blinket og pipet kommer samtidig. Da viser den forsinkelsen, med 50 ms slingringsmonn.
+Prøv forvalg, eller sammenlign lyden på to enheter
+Et kort musikkstykke laget av appen spilles om og om igjen. Alle versjoner er omtrent like høye, så du sammenligner klangen og ikke volumet. Dine egne innstillinger blir som de er.
+Hver hodetelefon og høyttaler har sin egen lyd. Sammenlign to av dem her. Du hører equalizeren, bassen og dypbassen deres på det som er koblet til nå, ikke selve hodetelefonene.
+Bare én enhet har sin egen lyd så langt. Koble til en til og endre lyden på den.
+%1$s: bass %2$d%%, dypbass %3$d%%, surround %4$d%%
+Hvilken del av musikken ble gjort høyere?
+Sammenlign originalen med den endrede musikken, og velg så delen som skiller seg mer ut. Dyp bass er vanskelig å høre på en telefonhøyttaler, så bruk hodetelefoner.
+Skru ned bassen eller stemmene for å spille med
+Skrur ned én del av all musikk med equalizeren, så du kan spille eller synge den selv. Den blir svakere, men forsvinner ikke, fordi andre instrumenter deler samme område. Dette blir stående når du går ut, til du setter det tilbake.
+Stemmetonen spiller én tone. Det meste av musikken bruker en A på 440 Hz.
+Trykk flere tangenter samtidig for akkorder. Bluetooth spiller dem sent.
+En jevn lyd å slappe av til, med timer
+Bare for velvære. Det er ikke en behandling mot søvnproblemer, øresus eller noe annet. Hold det lavt. Den stopper når du går ut av denne skjermen, og tones ut når tiden er ute.
+Utgangen som er i bruk, og hva Android forteller om den
+Den vanlige frekvensen hører til telefonens hovedutgang. Android forteller ikke apper med hvilken frekvens eller kvalitet Bluetooth egentlig sender.
+Velg delen du vil beholde. Den lagres som et nytt opptak, og originalen blir.
+Begge følger spekteret på siden Forsterk, så de trenger det og virker bare mens den siden er åpen.
+Lagre den som et forvalg, så finner du den igjen med ett trykk.
+Ingen av telefonene trenger internett til dette. Uten kameraet kan du sende teksten slik du vil.
+Skann denne med kameraet på den andre telefonen og kopier teksten. Velg «Innstillinger fra tekst» i DownBooster der og lim den inn.
+Du har lagret for mye til en QR-kode. Del det som tekst, eller bruk «Lagre alle innstillinger» for å få en fil.
+Den teksten har ingen innstillinger fra DownBooster.
+DownBooster blir ett år eldre i dag. Takk for at du er her.
 Hvorfor er det ikke høyere?
 Noen telefoner ignorerer effekten Android tilbyr. Bytt forsterkningsmetode til Avansert i Innstillinger, og bruk så siden Test for å måle forskjellen.
 Hvorfor er det liten forskjell over +12 dB?

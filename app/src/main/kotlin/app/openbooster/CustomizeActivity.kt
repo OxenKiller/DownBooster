@@ -48,6 +48,9 @@ class CustomizeActivity : BoostPage() {
             recreate()
         }, ::spectrumOn) { say((pictures.getOrNull(it) ?: SpectrumStyle.BARS).label) }
         note(parts, R.string.spectrum_style_hint)
+        toggle(parts, R.string.pulse, { Looks.pulse }) { Looks.pulse = it }
+        if (Vibes.available(this)) toggle(parts, R.string.bass_vibration, { Looks.bassVibration }) { Looks.bassVibration = it }
+        note(parts, R.string.beat_hint)
         list = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
         findViewById<ViewGroup>(parts).addView(list)
         button(page, { say(R.string.customize_reset) }, { shown(Options.sections) != shown(Options.DEFAULT_SECTIONS) || Options.tabs != Tab.entries || Options.boostBar || !Options.playerBar || restyled() || Looks.firstTab != null }) {

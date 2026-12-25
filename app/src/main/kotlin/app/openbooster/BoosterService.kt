@@ -86,7 +86,7 @@ class BoosterService : Service() {
             // Already off again. Stops a little later, because someone may still be switching back and forth.
             listener()
             BoosterWidget.refresh(this)
-            BoosterTile.refresh(this)
+            LiveTile.refresh(this)
         }
         return START_STICKY
     }
@@ -135,7 +135,7 @@ class BoosterService : Service() {
             stopSelf(lastStartId)
         }
         BoosterWidget.refresh(this)
-        BoosterTile.refresh(this)
+        LiveTile.refresh(this)
     }
 
     /** Any problem, or the output with the sleep timer. */

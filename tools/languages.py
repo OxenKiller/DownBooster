@@ -90,6 +90,11 @@ def add(tag, file):
     if tag in RIGHT_TO_LEFT:
         lines = {i: LEVEL.sub("\u2066\\g<0>\u2069", text) for i, text in lines.items()}
     texts = {name: lines[i] for i, (_, names) in enumerate(everything, 1) for name in names}
+    write(tag, texts)
+
+
+def write(tag, texts):
+    """Writes every text of a language, given by name and without escapes."""
     plain = read("values")[1]
     long = long_names()
     out, arrays = [], {}
@@ -136,7 +141,7 @@ def check():
             print(f"{folder}: {problem}")
         bad += len(problems)
     tags = {"en"} | {{v: k for k, v in FOLDERS.items()}.get(f[7:], f[7:]) for f in folders}
-    picker = (RES.parent / "kotlin/app/openbooster/Look.kt").read_text().split("val TAGS")[1].split("\n    )")[0]
+    picker = (RES.parent / "kotlin/app/openbooster/Look.kt").read_text().split("val TAGS")[1].split("\n    )")[0].replace('PIRATE', '"en-XP"')
     system = re.findall('locale android:name="(.*?)"', (RES / "xml/locales.xml").read_text())
     for place, listed in (("Look.kt", set(re.findall('"(.*?)"', picker))), ("locales.xml", set(system))):
         for tag in sorted(tags ^ listed):

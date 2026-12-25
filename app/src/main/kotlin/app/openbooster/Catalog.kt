@@ -87,6 +87,8 @@ object Catalog {
         level(R.string.idle_after, null, 30, { RuleHabits.idleMinutes }, { RuleHabits.idleMinutes = it }) { say(R.string.minutes, it) },
         Setting(R.string.knob_style, null, KnobStyle.PLAIN, { Looks.knob }, { _, value -> Looks.knob = value }) { say(it.label) },
         Setting(R.string.spectrum_style, R.string.spectrum_style_hint, SpectrumStyle.BARS, { Looks.spectrum }, { _, value -> Looks.spectrum = value }) { say(it.label) },
+        switch(R.string.pulse, R.string.beat_hint, false, { Looks.pulse }) { Looks.pulse = it },
+        switch(R.string.bass_vibration, R.string.beat_hint, false, { Looks.bassVibration }) { Looks.bassVibration = it },
         switch(R.string.lizard, R.string.lizard_hint, false, { Looks.lizard }) { Looks.lizard = it },
         switch(R.string.seasons, R.string.seasons_hint, false, { Looks.seasons }) { Looks.seasons = it },
         switch(R.string.intro, null, false, { Looks.intro }) { Looks.intro = it },

@@ -10,42 +10,67 @@ import android.os.Build
 import android.service.quicksettings.Tile
 import android.service.quicksettings.TileService
 
-class BoosterTile : TileService() {
+/** Android asks a tile again only when the panel opens, so a visible one is also told about changes. */
+abstract class LiveTile : TileService() {
 
     override fun attachBaseContext(base: Context) = super.attachBaseContext(Language.wrap(base))
 
     override fun onStartListening() {
+        visible += this
+        show()
+    }
+
+    override fun onStopListening() {
+        visible -= this
+    }
+
+    override fun onDestroy() {
+        visible -= this
+        super.onDestroy()
+    }
+
+    private fun show() {
         Booster.init(this)
         val tile = qsTile ?: return
-        tile.state = if (Booster.on) Tile.STATE_ACTIVE else Tile.STATE_INACTIVE
-        if (Build.VERSION.SDK_INT >= 29) tile.subtitle = BoosterService.levelText(this)
+        draw(tile)
         tile.updateTile()
+    }
+
+    protected abstract fun draw(tile: Tile)
+
+    companion object {
+        private val visible = mutableSetOf<LiveTile>()
+
+        fun refresh(c: Context) {
+            visible.forEach { it.show() }
+            listOf(BoosterTile::class.java, PresetTile::class.java).forEach {
+                requestListeningState(c, ComponentName(c, it))
+            }
+        }
+    }
+}
+
+class BoosterTile : LiveTile() {
+
+    override fun draw(tile: Tile) {
+        tile.state = if (Booster.on) Tile.STATE_ACTIVE else Tile.STATE_INACTIVE
+        val scene = if (Booster.on && !Booster.bypassed) Scenes.current(this) else null
+        if (Build.VERSION.SDK_INT >= 29) tile.subtitle = listOfNotNull(BoosterService.levelText(this), scene).joinToString(" · ")
     }
 
     override fun onClick() {
         Booster.init(this)
         if (!TurnOff.askFrom(this)) BoosterService.send(this, BoosterService.TOGGLE)
     }
-
-    companion object {
-        fun refresh(c: Context) = listOf(BoosterTile::class.java, PresetTile::class.java).forEach {
-            requestListeningState(c, ComponentName(c, it))
-        }
-    }
 }
 
 /** Shows the equalizer preset, and goes on to the next one with each tap. */
-class PresetTile : TileService() {
+class PresetTile : LiveTile() {
 
-    override fun attachBaseContext(base: Context) = super.attachBaseContext(Language.wrap(base))
-
-    override fun onStartListening() {
-        Booster.init(this)
-        val tile = qsTile ?: return
+    override fun draw(tile: Tile) {
         tile.state = if (Booster.on && Booster.sound.eqOn) Tile.STATE_ACTIVE else Tile.STATE_INACTIVE
         val name = QuickPresets.current(this)
         if (Build.VERSION.SDK_INT >= 29) tile.subtitle = name else tile.label = name
-        tile.updateTile()
     }
 
     override fun onClick() = BoosterService.send(this, BoosterService.PRESET)

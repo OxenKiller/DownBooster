@@ -71,7 +71,6 @@ O kolik změní jedno stisknutí + nebo −. Krok hlasitosti platí i pro tlač�
 Ztlumí média na reproduktoru, když je telefon v tichém režimu nebo na vibracích. Funguje, dokud je zapnuté zesílení nebo panel tlačítek hlasitosti.
 Více pásem znamená jemnější ovládání. Pokročilá metoda přehrává všechna; ostatní je přizpůsobí pásmům telefonu. Na některých telefonech se nejnižší pásma částečně překrývají.
 Volitelné. Jen ke stažení hlasitosti vyzvánění nebo oznámení do ticha.
-Volitelné. Jen aby bylo vidět, která aplikace je otevřená, když vybíráte aplikace k zesílení.
 Volitelné a udělit ho může jen počítač. Najde zvuk každé aplikace, aby šly zesilovat zvlášť.
 Kreslete na časovou osu: zleva doprava jsou 2 sekundy, výš znamená silněji. Nebo vzor sestavte tlačítky po desetině sekundy.
 Kreslete na časovou osu: zleva doprava jsou 2 sekundy. Tento telefon vibruje jen jednou silou, takže slabě, středně a silně je stejné.
@@ -92,7 +91,6 @@ Připojte telefon k počítači s laděním USB a spusťte to tam. Pak se vraťt
 Volitelné. Jen pokud používáte aplikaci Shizuku: DownBooster ji může požádat o změny, které zvolíte.
 Možná nefunguje: %1$s. Android stále drží efekty z doby před zastavením této aplikace. Restartujte telefon nebo zesilujte jednotlivé aplikace.
 Přidejte je, odeberte nebo přesuňte. Bez tlačítka Zavřít panel zavřete klepnutím kamkoli mimo něj.
-Více aplikací najednou, hlasitost podle aplikace, měnič hlasu
 Plovoucí tlačítko, panel zvuku, tlačítka hlasitosti
 Nahlásit problém, tipy, otázky, licence
 Počet pásem, uložené předvolby, import, kopírování
@@ -111,6 +109,336 @@ Plovoucí tlačítko vypnuto. Znovu ho zapnete v Nastavení.
 Plovoucí tlačítko je skryté. Vrátí se, až otevřete DownBooster.
 Pro aplikaci %1$s je zapnutý ještě jiný ekvalizér. Přičítá se k tomu, co zvolíte zde, takže nastavení může znít špatně nebo zdánlivě nic nedělat. Vypněte ho v nastavení aplikace %1$s, obvykle pod položkou Ekvalizér, a přehrajte znovu.
 Smaže všechna nastavení, uložené předvolby, vzory vibrací a hlasové nahrávky a pak aplikaci spustí jako nově nainstalovanou. Tuto akci nelze vrátit zpět. Nejdřív exportujte nebo sdílejte, co si chcete ponechat. Oprávnění Androidu se nezmění.
+Žádné jiné zařízení zatím nemá vlastní zvuk. Zařízení Bluetooth a USB se přidají, když při jejich přehrávání změníte zvuk.
+Smazat zvuk uložený pro toto zařízení? Příště začne s vaším obecným zvukem pro daný typ.
+Tímto se všechna vaše nastavení a předvolby nahradí těmi ze souboru. Hlasové nahrávky se smažou a zesílení se vypne.
+Jasné hlasy jsou zapnuté a s nimi ekvalizér
+Nejdřív vyberte předvolby v části „Tlačítka a gesta“.
+„Další předvolba“ je prochází jednu po druhé. Najdete ji jako dlaždici, jako tlačítko a při podržení ikony aplikace.
+Podržte a uslyšíte originál, asi stejně hlasitý
+Hlasitější často zní lépe, i když lepší není. Tady zní původní zvuk asi stejně hlasitě, takže můžete porovnat samotný zvuk. Hlasitost je odhad a může se lišit. V nejistotě je originál o něco tišší.
+S touto metodou zesílení a těmito nastaveními to nejde.
+Tento telefon nemá pohybový senzor, který by to zvládl.
+Ztlumeno. Přidejte hlasitost a uslyšíte to znovu.
+Do 100 je to hlasitost médií. Od 101 do 200 je plná hlasitost se stále větším zesílením.
+Aby náhodné klepnutí nezastavilo zesílení.
+Při dvojitém klepnutí se panel po jednom klepnutí otevře o chvilku později.
+Rychlým přejetím od okraje ke středu displeje přepnete na další předvolbu, opačně na předchozí. Pomalým tažením tlačítko přesunete.
+Tlačítko si v každé aplikaci pamatuje, kam jste ho dali. Vyžaduje přístup k údajům o využití.
+Aby DownBooster věděl, která aplikace je otevřená, potřebuje přístup k údajům o využití. Používá ho jen k volbě místa tlačítka a nic neopustí váš telefon. Na další stránce vyberte DownBooster a povolte přístup.
+Nepovinné. Jen aby bylo vidět, která aplikace je otevřená, když vybíráte aplikace k zesílení nebo když má plovoucí tlačítko v každé aplikaci vlastní místo.
+„Skrýt podrobnosti“ funguje, jen když telefon na zamykací obrazovce skrývá soukromá oznámení. „Nezobrazovat“ funguje vždy, když je nastaven zámek obrazovky.
+Vyberte až tři tlačítka. „Zastavit“ vypne DownBooster. Časovač vypnutí začíná na 30 minutách a každé další klepnutí přidá 10. „Moc hlasité“ hned ztiší o 6 dB. „Neslyším“ zapne nebo vypne „Jasné hlasy“.
+Místo je jen pro tři. Nejdřív jedno odeberte.
+Jinak otevře panel zvuku. Dlaždice jsou dvě: jedna zapíná a vypíná zesílení, druhá přepne na další předvolbu. Přidáte je úpravou rychlého nastavení telefonu.
+Při 0 % widgety nemají pozadí. Velikosti jsou tři.
+Několikrát telefonem pevně zatřeste. Zvuk se vrátí, když přidáte hlasitost. Toto i další funguje, jen když je zesílení zapnuté, trochu to spotřebovává baterii a na některých telefonech to nefunguje s vypnutou obrazovkou.
+Položte telefon na vteřinu displejem dolů. Zvednutí zvuk znovu nespustí, aby nic náhle nezařvalo.
+Stiskněte na chvilku obě tlačítka najednou. Nahradí to přehrát či pozastavit ze zkratek výše. Delší podržení zůstává Androidu.
+Kreslením po něm měníte zvuk. Klepnutím na název pod ním přepnete na další předvolbu.
+Podržení posuvníku nebo tlačítka v panelu už panel neposouvá.
+„Automatická“ zavře panel po pár sekundách, pokud ho otevřela tlačítka hlasitosti. Jinak zůstane, dokud neklepnete mimo.
+Každé má vlastní nastavení. Zesílení se neukazuje, protože začíná na 0, pokud si ho DownBooster nepamatuje. Jednotlivá zařízení s vlastním názvem se mohou lišit.
+„Zkopírovat sem“ převezme právě používaný zvuk, bez zesílení.
+Tím se ekvalizér, basy a další nastavení zvuku pro %1$s nahradí těmi, které se používají teď.
+Místo zastavení uprostřed počká na konec skladby, nejdéle 15 minut. Přehrávač musí Androidu sdělit délku skladby; rádio konec nemá. Zesílení i tak předtím slábne.
+Android sděluje, jak dlouho skladba ještě hraje, jen aplikacím, které smějí vidět oznámení. DownBooster žádné nečte: od Androidu 12 také Androidu říká, ať mu žádná neposílá. Přístup slouží jen ke zjištění délky a pozice skladby, když časovač má skončit.\n\nVyberte v seznamu DownBooster a povolte přístup.
+Nejhlubší tóny cítíte víc. Malé reproduktory je nezahrají a mohou zkreslovat.
+Méně hlubokého otřásání, třeba od filmových výbuchů. Zbytek je čistší.
+Bubny a basové kytary udeří silněji. Moc zní dunivě.
+Bubny a basy jsou lehčí. Málo zní tence.
+Hlasy a nástroje znějí plněji a blíž. Moc zní jako z telefonu.
+Hlasy a nástroje ustoupí. Málo zní dutě.
+Slovům je lépe rozumět. Moc unavuje.
+Zvuk je měkčí a méně unavuje, ale slovům je hůř rozumět.
+Činely a drobné detaily vyniknou. Moc zní ostře a syčí.
+Méně syčení a ostrosti. Málo zní tupě.
+Tato křivka je rovná nebo téměř rovná. Zvuk nechává, jak je.
+K této křivce se přidává zesílení basů, přesné body a korekce sluchátek. Tenká čára nad sloupci ukazuje vše dohromady.
+Reproduktory telefonu tak hluboké tóny nezahrají. Tolik basů může způsobit zkreslení. Sluchátka jsou na to lepší.
+%1$s je zdviženo o %2$s. To je velmi silné a může zkreslovat. Polovina často zní lépe.
+Dvě sousední pásma jsou hodně daleko od sebe, což může znít nepřirozeně. Pomůže „Vyhladit“ v nástrojích křivky.
+Toto pásmo je zamknuté. Odemknete ho v nástrojích křivky.
+Křivky se tu objeví, až je pár sekund poslechnete a potom změníte.
+Nad sloupci vyberte ucho a pak měňte jeho křivku. Předvolby a nástroje křivky také mění jen toto ucho. Přesné body a korekce sluchátek platí pro obě. Aby šly uši rozlišit, musí být hudba stereo.
+Řádky, které DownBooster neumí použít a vynechal: %1$d. Výsledek se může od originálu lišit.
+Každá sluchátka trochu mění zvuk. Korekce vytvořená z měření to vyrovnává. Působí pod vaším ekvalizérem, takže vaše křivka zůstává, jak je. Zůstává zapnutá i při vypnutém ekvalizéru.
+Uloženo jen pro %1$s, které je teď připojené.
+Uloženo pro tento typ připojení. Telefon nepozná, která sluchátka to jsou, takže stejnou korekci dostanou i jiná, která neumí pojmenovat.
+Zvuk teď vychází z vlastního reproduktoru telefonu. Nejdřív připojte sluchátka, jinak se korekce uloží pro reproduktor.
+%1$s. Filtry nebo body: %2$d. Všechno se ztiší o %3$.1f dB, aby korekce žádný tón nezesílila.
+Tohle neobsahuje nastavení ParametricEQ ani GraphicEQ.
+Bezplatný projekt AutoEq má korekce pro tisíce sluchátek. Najděte tam přesně svůj model a zkopírujte jeho text ParametricEQ nebo GraphicEQ, nebo uložte soubor. DownBooster sám se k internetu nikdy nepřipojuje.
+Přetáhněte bod tam, kde chcete zvuk změnit. Dvojím klepnutím ho vrátíte na 0. Body působí spolu s pásmy ekvalizéru.
+Skutečné telefony pracují v krocích asi po 94 Hz, některé po 47 Hz. Pod asi 300 Hz, ve stínované části, proto nelze zachovat drobné detaily: úzké tvary se rozšíří a zeslábnou a sousední splynou.
+Křivka s přesnými body: %1$d. Použijte ovládání níže.
+Snižte to o tolik, o kolik stoupá váš nejvyšší bod. Hlasitá hudba si pak udrží sílu bez zkreslení.
+Něco zní špatně? Opravte to krok za krokem
+Pusťte si hudbu nebo video, které dobře znáte. Vyberte jednu věc a hned uslyšíte změnu. Nic se neztratí: vždy se můžete vrátit.
+Nic nehraje. Nejdřív pusťte hudbu, jinak změnu neuslyšíte.
+Tady se nic nemůže změnit. Pásma jsou zamknutá nebo už dál nejdou.
+Slyšíte to se změnou. Poslechnout stav předtím
+Slyšíte to jako předtím. Poslechnout změnu
+Je to lepší? Zaměřte se na to, co vám vadilo. Tišší zvuk se může zpočátku zdát horší.
+Zapnout i „Jasné hlasy“, které zdvihnou tichou řeč
+Basy hučí a překrývají všechno ostatní. Tohle ztiší dunivé tóny.
+Všechno splývá, jako za závěsem. Tohle udělá prostor mezi basy a hlasy.
+Chybí bubny a basy. Reproduktory telefonu nezahrají hluboké tóny, tam se proto zdvihnou nejnižší, které zvládnou.
+Hudba nebo hluk překrývají slova. Tohle zdvihne to, co dělá slova zřetelnými, a ztiší, co je překrývá.
+Zvuk je malý a bez tepla. Tohle doplní oblast hlasů a nástrojů.
+Hlasy znějí stlačeně, jako přes nos. Tohle ztiší střed zvuku.
+Hlasitá místa bolí nebo unavují. Tohle změkčí oblast, kde je sluch nejcitlivější.
+Každé S a každý činel vyčnívá. Tohle ztiší jen tuto úzkou oblast.
+Zvuk je jako pod dekou. Tohle vrátí vysoké detaily.
+Kontrast, větší prvky, jedna ruka, méně pohybu
+Pro ty, kdo nerozlišují některé barvy. Hlasitá část ukazatele má navíc pruhy nebo silnější čáru. Platí pro obrazy spektra „Špička a průměr“ a „Ručička“.
+Texty a tlačítka v této aplikaci. Na úzké obrazovce rostou, jen dokud se vše vejde.
+Snáz dosažitelné, když držíte telefon jednou rukou.
+Využije místo na tabletu nebo na telefonu na šířku. Na úzké obrazovce se nic nezmění.
+Rychle přejeďte do strany kdekoli mimo posuvník a ovladač.
+S klávesnicí: šipky vlevo a vpravo posouvají posuvník, Page up a Page down ho posunou dál a Home na minimum. Ctrl s 1, 2, 3 nebo 4 otevře kartu.
+Jeden motiv pro světlý režim, druhý pro tmavý
+Vyberte obrázek a váš motiv převezme jeho barvy. Samotný obrázek se neuchovává.
+Soubor obsahuje barvy a obrazy pro ovladače a spektrum. Soubor s barvami, které by něco skryly, se nepřijme.
+Tím se nahradí motiv, který jste si vytvořili.
+Ikona aplikace, ještěr, zvláštní dny, úvodní obrázek
+Domovské obrazovce to může chvíli trvat. Pokud jste si tam ikonu umístili sami, možná ji budete muset umístit znovu.
+Bydlí pod stránkou Zesílení a chodí tam, kde je vaše zesílení. Spí, když je zesílení vypnuté, a chrání si uši, když je zesílení velmi vysoké. Také tančí jako obraz spektra a sedí na panelu zvuku. Každý motiv má vlastního ještěra.
+Pár sekund sněhu, netopýrů, srdíček nebo konfet při otevření aplikace: v prosinci a začátkem ledna, koncem října, 14. února a na Nový rok.
+Všechny obrazy sledují hudbu před zesílením. „Špička a průměr“, „Ručička“, „Sopka“ a „Tančící ještěr“ ukazují, jak je hlasitá, ostatní její hluboké a vysoké tóny.
+Ukazuje zesílení jako 0 až 11 místo procent. Hlasitější to není.
+Vlastní zvuky kláves telefonu při každém kroku. Když telefon mlčí, mlčí i ony.
+Počítá se od chvíle, kdy to zapnete, a jen v tomto telefonu. Časy jsou přibližné.
+Něco se může stát, když otočíte ovladač přesně na 100 % nebo úplně nahoru. Na zvuku to nic nemění.
+Načítací obrazovka přeskočena. Nebylo co načítat.
+Když efekt nefunguje, nejdřív přijde krátká básnička. Skutečný důvod je vždy pod ní.
+Všechno je nastaveno. Víc tu není co dělat.\n\nZavřete aplikaci, pusťte si něco, co máte rádi, a celou jednu skladbu se na posuvníky nedívejte.
+DownBooster\nVytvořeno ve volném čase, zdarma pro všechny.\n\nHrají\nTři červené sloupce\nJeden ještěr\n\nS pomocí\nAndroid, Kotlin a Shizuku\n\nA především\nVy a ti, kdo stvořili hudbu, kterou se chystáte poslouchat.\n\nPři výrobě této aplikace nebyly sledovány žádné reklamy.
+Na seriály, řeč je na prvním místě
+Na hry: méně dunění, víc oblasti, kde jsou kroky
+Na déšť a jiné zvuky k usínání, bez syčení
+Uvolněné, když není třeba nic přehlušit
+Ubere trochu dutého zvuku hrnku
+Vrátí zřetelnost, když je reproduktor zakrytý
+Vrátí zřetelnost, kterou bere obal
+Jedeme nahoru, s maličkým reproduktorem ve stropě
+Nic nenalezeno. Zkuste jiné slovo, třeba bas, teplé, čisté nebo měkké.
+Nejdřív zapněte zesílení. Pak si předvolbu poslechnete, aniž ji zvolíte.
+Nastavit i basy, virtualizér a „Jasné hlasy“ podle současného stavu
+Uložit i basy, virtualizér a „Jasné hlasy“
+Vložte sdílenou předvolbu, křivku GraphicEQ nebo seznam filtrů z Equalizer APO či AutoEq.
+V tomto textu není žádná použitelná předvolba.
+Od teď se předvolby, které by byly hlasitější, ztiší. O kolik, je odhad, protože to závisí na hudbě a reproduktoru. Nic se nezesiluje.
+Naskenujte fotoaparátem jiného telefonu a zkopírujte text. V tamním DownBooster otevřete Předvolby, klepněte na nabídku nahoře a zvolte „Přidat z textu“. Poznámky se nesdílejí.
+Tato předvolba je na QR kód příliš dlouhá. Můžete ji sdílet jako text.
+Import čte soubory z DownBooster, křivky GraphicEQ a seznamy filtrů z Equalizer APO a AutoEq.
+Klepnutím předvolbu použijete.\n\nPodržením si ji poslechnete. Pusťte a váš zvuk je zpět.\n\nTři tečky vedle předvolby skrývají vše ostatní, třeba oblíbené, sdílení a složky.\n\nHledání najde názvy, poznámky a složky i slova pro zvuk: bas, hluboké, teplé, čisté, jasné, měkké, tenké nebo tiché.\n\nPředvolby pro místa a situace jsou jen výchozí body. Nejsou změřené na vašem telefonu.
+Scéna je zvuk se jménem. Pravidla mohou zvuk měnit sama, ale jen když je zesílení zapnuté. Když je vypnuté, nic tady nic nedělá.
+Od spuštění aplikace se zvuk sám nezměnil.
+Zvuk jste změnili sami, takže tak zůstává
+Zesílení, které jste při této hlasitosti použili naposledy
+Uložit zesílení, ekvalizér a hlasitosti dohromady
+Klepnutím scénu použijete, změníte nebo smažete. Každá scéna naběhne během dvou sekund.
+Smazat tuto scénu? Smažou se i pravidla, která ji používají.
+Zesílení je nižší než ve scéně kvůli nejvyššímu zesílení, které teď povolujete.
+Android nedovolil změnit jednu z hlasitostí. Důvodem může být režim Nerušit.
+O něco hlasitější, s jasnějšími basy a hlasy nad hlukem silnice. Zvolte před jízdou.
+Zdvihne tichou řeč a ztiší dunění, pro přednášky a hodiny nahrané zdálky.
+Vyrovná hlas předčítajícího a změkčí ostré zvuky, pro dlouhý poslech.
+Bez zesílení, takže tichá a hlasitá místa zůstanou tak odlišná, jak byla nahrána.
+Víc basů a trochu zesílení. Zesílení nepřekročí +6 dB, dokud nezvolíte jinou scénu nebo zesílení nevypnete. Jak hlasité to je, stále záleží na reproduktoru, držte si od něj proto trochu odstup.
+Velmi tiché hlasy je lépe slyšet. Náhlé hlasité zvuky se brzdí, ale ne úplně, začněte proto s nízkou hlasitostí.
+Bez zesílení a basů navíc, protože vaše naslouchadla už vám zvuk přizpůsobují. Jen vyrovnává tichou a hlasitou řeč. Není to lékařské nastavení.
+Když platí více pravidel, rozhoduje to nejvýše v seznamu. Posouvejte je šipkami. Když pravidlo skončí, vrátí se váš zvuk. Když zvuk změníte sami, vaše změna zůstane.
+Pravidla nikdy nezesilují nad +12 dB a zvuk zesiluje pomalu. Kvůli baterii se DownBooster dívá, která aplikace je otevřená, jen když začne zvuk. Každá aplikace sama říká, jaký druh zvuku hraje, a některé to říkají špatně nebo vůbec.
+Aby DownBooster věděl, která aplikace je otevřená, potřebuje „přístup k údajům o využití“. Zapnete ho v nastavení telefonu. Co vidí, zůstává v tomto telefonu.
+Začátek a konec nemohou být stejné.
+Potom je vše jako předtím. Pokud mezitím zvuk změníte, vaše změna zůstane a čas už neplatí.
+Pro půjčení telefonu. Změny zesílení, ekvalizéru a efektů se neukládají a po vypnutí se vrátí váš zvuk. Pravidla čekají. Hlasitosti a ostatní nastavení chráněny nejsou.
+Pauza při hovorech, odpočinek uší, úspora baterie
+Platí i pro hovory přes internet. Na Androidu 11 a starším se poznají jen hovory, které přeruší něco přehrávaného.
+Pamatuje si zesílení, které zvolíte při každé hlasitosti, a pomalu ho vrátí, když se na ni vrátíte, nejvýš do +12 dB. Vypnutím se zapomenou.
+Počítá dobu, kdy něco hraje se zapnutým zesílením. Po 10minutové pauze začíná znovu. Neměří, jak je to hlasité.
+Oznámení jsou pro DownBooster vypnutá, takže připomínky nelze zobrazit.
+Posloucháte už asi %1$d minut. Trocha ticha prospěje uším.
+Asi %1$d minut nic nehrálo.
+Každé zařízení může mít vlastní nejvyšší zesílení.
+Omezí zesílení na každém zařízení. Ekvalizér může zvuky jen ztišovat a zesílení basů zůstane vypnuté. Tato stránka, vaše zařízení, resetování a obnovení vyžadují PIN. Co dítě ve zvuku změní, se po vypnutí zámku zapomene.\n\nNeomezuje hlasitost samotného telefonu a kdo může otevřít nastavení telefonu, může smazat aplikaci nebo její data.
+Aspoň 4 číslice. Pokud ho zapomenete, jedinou cestou je smazat data aplikace v nastavení telefonu, čímž se smaže vše, co jste zde uložili.
+Oba PINy se liší. Nic nebylo zamknuto.
+Dětský zámek dovoluje nejvýše %1$s.
+Toto zařízení jste omezili na %1$s v části „Moje zařízení“.
+Každé zařízení si drží vlastní zvuk. Klepnutím ho přejmenujete, omezíte zesílení nebo sdílíte zvuk. Zařízení Bluetooth a USB se objeví, když při jejich přehrávání změníte zvuk.
+Toto zařízení bude od teď používat zvuk toho druhého a jeho vlastní se smaže. Změny na kterémkoli pak platí pro obě.
+S čím začne zařízení Bluetooth nebo USB při prvním použití.
+Dovolí automatizační aplikaci ovládat zesílení. Mohou to jen aplikace, kterým dáte tajný klíč, a nikdy nad +12 dB.
+V druhé aplikaci odešlete intent jako broadcast:\n\nAction: %1$s\nPackage: %2$s\nClass: %3$s\nExtra „key“: %4$s\nExtra „do“: jedno z těchto slov\nExtra „value“: jen kde je to uvedeno\n\non: zapnout zesílení\noff: vypnout ho\npause, resume: zastavit a pokračovat\nboost: value je zesílení v dB, od 0 do 12\nscene: value je název scény\ntimer: value jsou minuty do vypnutí, 0 znamená nikdy\n\nKlíč nedávejte nikomu jinému. Během režimu hosta a dětského zámku se příkazy odmítají. Android často zakazuje zapnout zesílení, když je DownBooster na pozadí; vše ostatní funguje, jakmile běží. Co se stalo, uvidíte v části „Proč se zvuk změnil?“.
+Vytvořit nový klíč (starý přestane platit)
+Příkaz z jiné aplikace nefungoval: %1$s
+Jiná aplikace poslala příkaz se špatným klíčem. Byl odmítnut.
+Hlasitost aplikací, scény, pravidla, dětský zámek, měnič hlasu
+• Nové zvukové nástroje: jemné doladění, postupné čištění zahuhlaného nebo syčivého zvuku, zvláštní křivky pro každé ucho, přesné body a korekce sluchátek.\n\n• Seznam Předvolby má víc předvoleb, hledání, složky a QR kódy ke sdílení.\n\n• Scény a pravidla mění zvuk podle aplikace, zařízení nebo denní doby. Dětský zámek omezuje zesílení.\n\n• „Proč není slyšet zvuk?“ v Nastavení hledá důvod a dovede vás k opravě.\n\n• Stránka Test umí najít drnčení, změřit zpoždění Bluetooth, vyladit reproduktor a mnohem víc.\n\n• Časovač vypnutí může nechat skladbu dohrát. Oznámení, widgety, dlaždice a plovoucí tlačítko umí víc.\n\n• V nastavení lze hledat. Podržením zjistíte, co dělá. Tečka značí, co jste změnili.\n\n• Zálohy mohou mít heslo a aplikace si před každou aktualizací uchová kopii nastavení.\n\n• Novinky: jednoduchý režim, snadné nastavení, víc motivů, ovladačů a obrazů spektra a ještěr.
+Podržením nastavení zjistíte, co dělá. Tečka značí, co jste změnili.
+Uložit, obnovit, zobrazit změny, resetovat
+Tohle se liší od nové instalace. Klepnutím si o položce přečtete nebo ji vrátíte.
+Všechna nastavení jsou zde jako po nové instalaci.
+Kam až sahá ovladač zesílení. Nad +12 dB se může zvuk zkreslit a může poškodit váš sluch i reproduktor.
+Jak silné je zesílení basů a hluboké basy při ovladačích na 100 %.
+Ukáže varování, než zesílení poprvé překročí +12 dB. Dokud ho nepřijmete, zesílení se tam zastaví.
+Jak silně telefon vibruje, když otáčíte ovladačem.
+Výraznější barvy textu, okrajů a ovládacích prvků.
+Velký text ukazuje procenta a malý dB. Obvykle je to naopak.
+Tlačítka přehrát, pozastavit, další a předchozí dole na stránkách Zesílení a Ekvalizér.
+Vyšší posuvníky se nastavují přesněji. Menší nechávají víc místa ostatnímu.
+Jak vypadá panel zvuku. Na zvuk to nemá vliv.
+Zobrazí jen ovladač zesílení a vypínač. Ostatní nastavení zůstanou, jak jsou.
+Trochu šetří baterii: žádné sloupce spektra, žádné dýchající světlo a žádné pohyblivé stránky. Zvuk zůstává stejný.
+Nechte stránku otevřenou, zatímco zkoušíte. Dál hledá.
+Nic, co by tento telefon umlčovalo, se nenašlo. Hlasitost v hrající aplikaci nebo samotné video může být na nule.
+DownBooster ztlumil média, protože telefon je v tichém nebo vibračním režimu.
+Režim Nerušit je nastaven na úplné ticho. Blokuje i hudbu.
+Probíhá hovor nebo aplikace, která používá mikrofon jako při hovoru. Hudba může být tichá nebo velmi slabá, dokud neskončí.
+Zvuk jde na %1$s, ne do reproduktoru telefonu. Je zapnutý, poblíž a dost nahlas?
+Zvuk jde do kabelového nebo USB zařízení, ne do reproduktoru telefonu. Vytáhněte konektor a zasuňte znovu. Pokud nic zapojeno není, v zásuvce může být prach.
+Hlasitost %1$s jste v DownBooster nastavili na nulu.
+Vyvážení je úplně vlevo. Pravá strana je tichá nebo téměř tichá.
+Vyvážení je úplně vpravo. Levá strana je tichá nebo téměř tichá.
+Android hraje na obou stranách totéž (mono zvuk), takže prostorový zvuk a vlastní křivku pravého ucha nelze slyšet, jak mají znít.
+Vyvážení samotného Androidu není na středu. Sčítá se s vyvážením v této aplikaci.
+Ekvalizér všechno hodně ztišuje.
+„%1$s“ na tomto telefonu dřív fungovala. Teď se používá jiná metoda zesílení.
+Zesílení je pozastaveno. Slyšíte původní zvuk.
+DownBooster je vypnutý, takže teď na zvuku nic nemění.
+Na pár sekund pozastaví ostatní aplikace. Uslyšíte-li tón, telefon funguje a příčina je v aplikaci, která má hrát.
+Tón teď nelze přehrát. Možná probíhá hovor.
+Když neslyšíte ani tón, restartujte telefon. Potom to zkuste bez sluchátek a bez obalu zakrývajícího reproduktor.
+Odebere všechny efekty DownBooster a vytvoří je znovu. Nastavení zůstanou. Zvuk se vrací pomalu.
+DownBooster je vypnutý, takže nemá žádné efekty, které by se mohly pokazit. Pokud chybí zesílení, nejdřív ho zapněte.
+Všechny efekty byly odebrány a vytvořeny znovu. Pomáhá to, když je rozhodí telefon nebo jiná aplikace.
+Telefon je všechny přijal. Pokud stále neslyšíte rozdíl, použijte stránku Test.
+Problém trvá. Zavřete ostatní zvukové aplikace nebo restartujte telefon. Pokud to nepomůže, nahlaste to prosím.
+Poslední pády, od nejnovějších. Zůstávají v telefonu, pokud je nebudete sdílet.
+DownBooster dvakrát spadl hned po spuštění. Příčinou může být některé vaše nastavení, proto teď běží jako nový. Vaše nastavení jsou uložená, ale nepoužívají se. Změny, které teď provedete, se při normálním spuštění ztratí.\n\nMůžete svá nastavení zkusit znovu nebo se vrátit k jejich dřívější kopii.
+DownBooster si sám uchovává kopie před každou aktualizací a před každým obnovením. Zůstávají v tomto telefonu.
+Zatím není žádná kopie. První vznikne před příští aktualizací aplikace.
+Kopii nastavení se nepodařilo uložit. Úložiště může být plné. Vaše nastavení se nezměnila.
+S heslem soubor bez něj nikdo nepřečte. Pokud ho zapomenete, soubor už nepůjde otevřít. Pro uložení bez hesla nechte obě pole prázdná.
+Hesla se liší. Nic nebylo uloženo.
+Nic nebylo uloženo, protože heslo se mezitím zapomnělo. Zkuste to prosím znovu. Prázdný soubor můžete smazat.
+Zesílení a zvuk (výstupy a zařízení: %1$d)
+Toto je v souboru. Co vyberete, nahradí to, co máte teď, zbytek zůstane. Aplikace se restartuje s vypnutým zesílením. Kopie dosavadních nastavení se uchová v části „Dřívější nastavení“.
+Nic nebylo vybráno, takže se nic nezměnilo.
+„%1$s“ bylo vytvořeno pro %2$s. Tady může znít špatně.
+Aktualizace může změnit, jak telefon zachází se zvukovými efekty. Test ukáže, zda zesílení stále dorazí do reproduktoru.
+Pusťte si hudbu. Potom pomalu otáčejte velkým ovladačem, dokud není dost hlasitá. Vypínač nahoře vše zapíná a vypíná.
+Opatrně. Velmi hlasitý zvuk může poškodit sluch i reproduktor. Když praská, zesílení trochu uberte.
+Žádný zvuk nebo žádný rozdíl? Klepněte nahoře na ozubené kolo a pak na „Proč není slyšet zvuk?“.\n\nNěco je špatně slyšet, třeba řeč? Snadné nastavení se zeptá na pár věcí a zvuk nastaví za vás.
+DownBooster na jedné stránce\n\n1. Pusťte hudbu nebo video.\n2. Otevřete DownBooster a otáčejte velkým ovladačem, dokud není dost hlasité. 0 dB je normální zvuk.\n3. Vypínač nahoře zapíná a vypíná zesílení. „Poslechnout originál“ umožní porovnání.\n4. Ekvalizér: vyberte předvolbu, nebo sami přidávejte a ubírejte hluboké a vysoké zvuky.\n5. Špatně rozumíte řeči? Na stránce Ekvalizér klepněte na „Tiché a hlasité“ a zvolte „Jasné hlasy“.\n6. Zesílení funguje i po opuštění aplikace. V oznámení jsou tlačítka hlasitěji, tišeji a zastavit.\n7. Žádný zvuk? Klepněte na ozubené kolo a pak na „Proč není slyšet zvuk?“.\n\nPozor: dlouhodobý hlasitý zvuk poškozuje sluch. Když praská, ztlumte.\n\nDownBooster je zdarma, bez reklam a nemůže na internet.
+Zeptá se, co špatně slyšíte, a nastaví podle toho ekvalizér. Není to test sluchu.
+Ekvalizér se nastaví podle toho. Nahradí vaši křivku pro používaný výstup. Zesílení zůstane, jak je.
+Pravá strana tišší, aby vynikla levá
+Levá strana tišší, aby vynikla pravá
+Pusťte si něco známého a chvíli poslouchejte. Vše můžete později změnit na stránce Ekvalizér.
+Hudba a filmy dávají vlevo a vpravo různé zvuky. S jedním uchem nebo jedním sluchátkem vám některé uniknou.\n\nAndroid umí obě strany spojit: otevřete nastavení přístupnosti a zapněte „Mono zvuk“. Často je v části Sluch nebo Zvuk.\n\nVyvážení k tomu nepoužívejte. Jen ztiší jednu stranu a její zvuky na druhou nepřenese.\n\nPokud se vám sluch náhle zhoršil, okamžitě navštivte lékaře.
+Po hodině poslechu se zapnutým zesílením navrhne oznámení pauzu. Deset tichých minut spustí hodinu znovu. Stránka Scény nabízí jiné časy.
+Měňte jednu věc po druhé a poslouchejte. Reproduktor i každá sluchátka si pamatují vlastní nastavení. Jen plnější basy při nízké hlasitosti jsou pro všechny stejné.
+Ekvalizér je vypnutý, takže většina z toho není slyšet. Zapněte ho nahoře na stránce Ekvalizér.
+Tento telefon nemá efekt, který tyto ovládací prvky potřebují.
+Tento telefon neumí zpracovat jednotlivé oblasti zvuku zvlášť. Proto „Změkčit ostré zvuky“ a „Pevné basy“ zde a „Tiché a hlasité“ na stránce Ekvalizér nic nedělají. Zbytek funguje.
+Vrátí, co jste zde zvolili pro právě používaný reproduktor nebo sluchátka. Plnější basy při nízké hlasitosti zůstanou.
+Tichá a hlasitá místa zůstanou, jak byla vytvořena.
+Trochu pomůže tiché řeči a hudbu nechá téměř beze změny.
+Pro hlučná místa a špatně srozumitelnou řeč. Hudba s tím zní ploše.
+Pro podcasty a audioknihy. Zdvihne řeč a ubere dunění a syčení kolem. Na hudbu se nehodí.
+Brzdí výbuchy a zdvihne řeč, abyste nemuseli sahat po hlasitosti.
+Pomalu vyrovnává tiché a hlasité skladby. Další skladbu nezná, takže první sekundy se ještě mohou lišit.
+Zdvihne tichá místa, třeba ve vážné hudbě. Hluk na pozadí také zesílí.
+Brzdí syčivé S a pronikavé tóny, ale jen ve chvílích, kdy jsou hlasité.
+Teplý či jasný zvuk, ostré zvuky, staré nahrávky
+Posune celý zvuk k hlubokým nebo vysokým tónům.
+Zahuhlaný nebo tupý zvuk? Doleva. Tenký? Doprava.
+Zdvihne úplně nejvyšší tóny, zvuk je otevřenější.
+„Dunění“ ubírá nejhlubší hučení a rány, a s nimi i hluboké basy. „Stará nahrávka“ ubírá i nejvyšší tóny, kde je nejvíc šumu. Šum a praskání uvnitř hudby zůstanou.
+Pevné basy, méně praskání, plnější při nízké hlasitosti
+Zachová úder bubnu a zkrátí dunění po něm.
+Níž působí jen na hluboké tóny. Výš se hodí pro malé reproduktory. Slyšíte to, když přidáte „Zesílení basů“.
+Pomáhá, když reproduktor při velkém zesílení praská nebo bzučí.
+Uši při tichém zvuku špatně slyší basy. Tohle je přidá při nízké hlasitosti médií a s přidáváním je zase ubírá.
+Volí, kde virtualizér působí. Nejdřív ho přidejte na stránce Ekvalizér. Nejhlubší tóny vždy zůstávají uprostřed.
+Zesílení stoupá pár sekund místo skoku, i když se hudba po přestávce spustí znovu. Ubrání působí vždy hned.
+Po takto dlouhém poslechu se zesílením se zesílení pomalu snižuje, o půl dB každou minutu. Deset tichých minut nebo přidání zesílení ho vrátí. Neměří to, jak hlasité je to u vašich uší.
+Brzdí nejhlasitější okamžiky. „Jemný“ je tišší a čistší. „Hlasitý“ je o něco hlasitější a může praskat.
+Sníží vše o tolik, o kolik zdvihá nejsilnější zesílení ekvalizéru nebo basů. Čistší, ale tišší.
+Náběh, doběh a skutečné hodnoty limiteru
+Náběh je, jak rychle se brzdí hlasitý zvuk, a doběh, jak rychle to skončí. Oblasti před limiterem se upraví úměrně. Krátký doběh může znít drsně a dlouhý náběh nechá špičky praskat.
+Zapněte zesílení a uvidíte hodnoty, které telefon používá.
+Přečteno z telefonu, pro levou stranu. Android nesděluje, kolik se v tuto chvíli tlumí. Pracuje v krocích po %1$.0f ms.
+%1$s: od %2$.1f dB, poměr %3$.1f ku 1, náběh %4$.0f ms, doběh %5$.0f ms, zdvih %6$.1f dB
+Tyto nástroje vytvářejí vlastní zvuky, vždy jeden. Začínají tiše, používají hlasitost médií a zastaví se, když obrazovku opustíte. Zesílení se během nich pozastaví, kromě případů, kdy testujete právě je.
+Zvuk nešlo přehrát. Výstup možná používá hovor nebo jiná aplikace.
+Test byl přerušen. Příčinou může být hovor, jiná aplikace nebo změna výstupu či hlasitosti. Zkuste to znovu.
+Nejdřív se poslouchá místnost. Buďte prosím potichu.
+Poslouchá se. Buďte prosím potichu a nehýbejte telefonem.
+Zvuk nevynikl dost zřetelně nad místností. Trochu přidejte hlasitost médií nebo najděte tišší místo a zkuste to znovu.
+Na mikrofon je to moc hlasité, výsledek by byl chybný. Snižte hlasitost médií a zkuste to znovu.
+Ověřte, že každá strana hraje svůj zvuk
+Tři tóny zazní jen na straně, kterou zvolíte.
+Hrají obě strany stejně, nebo je jedna tišší? Telefon může mít nastavený mono zvuk nebo jiné vyvážení. Android to této aplikaci nesdělí, ale můžete se podívat do nastavení přístupnosti. Mnoho Bluetooth reproduktorů a některé telefony mají jen jeden reproduktor.
+Jeden tón, přejezd, hluboké tóny, drnčení a voda v reproduktoru
+Jeden čistý tón. Výšku zvolte níže. Vysoké tóny jsou kvůli ochraně uší tišší. Pokud velmi vysoký tón neslyšíte, nepřidávejte hlasitost.
+Přejede od 20 do 16000 Hz. Uslyšíte, kde váš reproduktor nebo uši začínají a končí.
+Klesá ze 160 na 20 Hz. Až ho přestanete slyšet, klepněte na „Zůstat tady“. To je asi nejhlubší tón, který na tomto reproduktoru slyšíte. Bzučení místo tónu znamená, že reproduktor nestíhá.
+Pomalu stoupá z 50 na 1000 Hz. Když něco drnčí, klepněte na „Zůstat tady“ a dotýkejte se věcí poblíž, dokud to nepřestane. Výšku lze níže doladit.
+Hluboký tón na 30 sekund, který může z otvoru reproduktoru vytřást pár kapek. Držte otvor dolů. Pomalu přidávejte hlasitost. Vnitřek telefonu neosuší a neopraví poškození. Pokud telefon opravdu promokl, vypněte ho a nenabíjejte.
+Zjistit, kde reproduktor přestává zesilovat
+Přehraje tón silný jako hudba a krok za krokem přidává zesílení až po maximum, které teď povolujete. Mikrofon slyší, o kolik je to opravdu hlasitější. Bude to hlasité, nedržte telefon u uší. Poté se zesílení vrátí. Funguje s reproduktorem telefonu při současné hlasitosti médií.
+Nad %1$s tento reproduktor už skoro nezesiluje. Do té doby skutečně získáte %2$s.
+Hlasitost rostla po celou dobu, celkem o %1$s. Při této hlasitosti médií se meze nedosáhlo.
+Při této hlasitosti médií zesílení tento reproduktor nezesílí. Už je na své mezi.
+Maximální zesílení změněno. Platí i pro sluchátka. Změníte ho v Nastavení.
+Mikrofon navrhne křivku ekvalizéru
+Přehrává stejně silné tóny a poslouchá, které vycházejí moc hlasitě nebo tiše. Položte telefon tam, kde posloucháte, v tiché místnosti. Mikrofony telefonů nejsou měřicí přístroje: mají vlastní zvuk, který tu nikdo neodečte. Berte výsledek jako výchozí bod a věřte svým uším.
+Tato křivka vyrovná část toho, co mikrofon slyšel. Tóny příliš hluboké pro reproduktor se nezdvihají.
+Co mikrofon slyší, slouží jen pro tento výsledek. Neukládá se a aplikace nemá přístup k internetu.
+Navrhne mírnou křivku pro vaše uši. Není to lékařský test.
+Toto není lékařský test a nedokáže ztrátu sluchu zjistit ani vyloučit. Máte-li obavy o sluch, navštivte lékaře.\n\nPoužijte sluchátka v tiché místnosti. Každý tón začíná neslyšně a po malých krocích sílí. Klepněte na „Slyším to“, jakmile ho zaznamenáte. Kol je 12 a jsou krátká. Pokud nic neslyšíte, počkejte. Výsledek závisí i na sluchátkách a neukládá se.
+Zatím nebylo co slyšet. Stejný tón začíná znovu.
+Tato křivka mírně zdvihne tóny, které jste oproti ostatním zaznamenali pozdě.
+Některé vaše odpovědi se hodně lišily, takže křivka nemusí být přesná. Pomůže tišší místnost.
+Nahrát reproduktor bez zesílení a s ním
+Dvakrát přehraje kousek hudby, nejdřív bez a pak se současným zesílením a ekvalizérem, a obojí nahraje mikrofonem. Pak je porovnáte. Funguje s reproduktorem telefonu.
+Asi 13 sekund mikrofon nahrává vše v místnosti, i hlasy. Nahrávky se neukládají: po opuštění obrazovky zmizí.
+Se zesílením to bylo %1$s oproti předtím. Obě nahrávky hrají se stejným nastavením, takže rozdíl je skutečný.
+Jak pozdě zvuk dorazí do sluchátek
+Nejdřív pípne reproduktor telefonu, pak sluchátka nebo Bluetooth reproduktor. Mikrofon slyší, o kolik později přijde druhé pípnutí. Přiložte jedno sluchátko přímo k mikrofonu dole na telefonu. Co slyší, slouží jen pro výsledek a neukládá se.
+Nejdřív připojte Bluetooth nebo kabelová sluchátka.
+Poslouchají se sluchátka. Držte jedno u mikrofonu.
+Asi o %1$d ms později než reproduktor telefonu. Pod 40 ms si toho skoro nikdo nevšimne. Videoaplikace zpoždění často skryjí, hry nemohou.
+Pípnutí nebylo z obou dobře slyšet, takže výsledek není. Obojí trochu zesilte a zkuste to znovu, nebo použijte světlo níže.
+Bez mikrofonu: světlo blikne jednou za sekundu. Posouvejte posuvník, dokud záblesk a pípnutí nepřijdou naráz. Posuvník pak ukazuje zpoždění, plus minus 50 ms.
+Vyzkoušet předvolby nebo porovnat dvě zařízení
+Stále dokola hraje krátká skladba vytvořená touto aplikací. Všechny verze jsou asi stejně hlasité, takže porovnáváte zabarvení, ne hlasitost. Vaše nastavení zůstanou, jak jsou.
+Každá sluchátka a reproduktor mají vlastní zvuk. Tady porovnáte dva. Slyšíte jejich ekvalizér, basy a hluboké basy na tom, co je teď připojeno, ne samotná sluchátka.
+Vlastní zvuk má zatím jen jedno zařízení. Připojte další a změňte jeho zvuk.
+%1$s: basy %2$d %%, hluboké basy %3$d %%, prostorový zvuk %4$d %%
+Která část hudby byla zesílena?
+Porovnejte originál se změněnou hudbou a vyberte část, která víc vystupuje. Hluboké basy jsou na reproduktoru telefonu špatně slyšet, použijte sluchátka.
+Ztlumte basy nebo hlasy a hrajte s hudbou
+Ekvalizérem ztiší jednu část veškeré hudby, abyste ji mohli hrát nebo zpívat sami. Ztiší se, ale nezmizí, protože stejnou oblast sdílejí i jiné nástroje. Zůstane to i po odchodu, dokud to nevrátíte.
+Ladicí tón hraje jeden tón. Většina hudby používá A o 440 Hz.
+Stiskem více kláves najednou zahrajete akordy. Bluetooth je hraje se zpožděním.
+Stálý zvuk k odpočinku, s časovačem
+Jen pro pohodu. Neléčí potíže se spánkem, pískání v uších ani nic jiného. Nechte ho potichu. Zastaví se, když obrazovku opustíte, a po uplynutí času ztichne.
+Používaný výstup a co o něm říká Android
+Obvyklá frekvence patří hlavnímu výstupu telefonu. Android aplikacím nesděluje, s jakou frekvencí a kvalitou Bluetooth skutečně vysílá.
+Vyberte část, kterou chcete ponechat. Uloží se jako nová nahrávka a originál zůstane.
+Obojí se řídí spektrem na stránce Zesílení, takže ho potřebují a fungují, jen když je ta stránka otevřená.
+Uložte ji jako předvolbu a najdete ji jedním klepnutím.
+Žádný z telefonů k tomu nepotřebuje internet. Bez fotoaparátu můžete text poslat, jak chcete.
+Naskenujte fotoaparátem druhého telefonu a zkopírujte text. V tamním DownBooster zvolte „Nastavení z textu“ a vložte ho.
+Máte uloženo příliš mnoho na QR kód. Sdílejte to jako text, nebo použijte „Uložit všechna nastavení“ a vytvořte soubor.
+V tomto textu nejsou žádná nastavení z DownBooster.
+DownBooster je dnes o rok starší. Díky, že jste tu.
 Proč to není hlasitější?
 Některé telefony ignorují efekt, který Android nabízí. V Nastavení změňte metodu zesílení na pokročilou a pak na stránce Test změřte rozdíl.
 Proč je nad +12 dB malý rozdíl?

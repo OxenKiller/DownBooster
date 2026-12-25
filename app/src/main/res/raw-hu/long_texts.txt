@@ -71,7 +71,6 @@ Ennyit változtat egy koppintás a + vagy − gombra. A hangerő lépése a hang
 Elnémítja a médiát a hangszórón, amíg a telefon néma vagy rezgő módban van. Bekapcsolt erősítő vagy hangerőgomb-panel mellett működik.
 Több sáv finomabb szabályozást ad. A Haladó mód mindet lejátssza; a többi mód a telefon saját sávjaihoz igazítja. A legmélyebb sávok egyes telefonokon részben átfedik egymást.
 Nem kötelező. Csak ahhoz, hogy a csengő vagy az értesítések hangerejét némára húzd.
-Nem kötelező. Csak ahhoz, hogy lássa, melyik alkalmazás van megnyitva, ha alkalmazásonként erősítesz.
 Nem kötelező, és csak számítógépről adható meg. Megkeresi az egyes alkalmazások hangját, hogy külön lehessen erősíteni.
 Rajzolj az idővonalra: balról jobbra 2 másodperc, a magasabb erősebb. Vagy építsd fel a gombokkal, tizedmásodpercenként.
 Rajzolj az idővonalra: balról jobbra 2 másodperc. Ez a telefon csak egyféle erővel rezeg, ezért a gyenge, közepes és erős ugyanolyan.
@@ -92,7 +91,6 @@ Csatlakoztasd a telefont számítógéphez USB-hibakereséssel, és ott futtasd 
 Nem kötelező. Csak ha a Shizuku alkalmazást használod: a DownBooster ezen keresztül kéri az általad választott módosításokat.
 %1$s talán nem működik: az Android még az alkalmazás leállítása előtti effekteket tartja. Indítsd újra a telefont, vagy erősíts egyes alkalmazásokat.
 Add hozzá, távolítsd el vagy helyezd át őket. Bezárás gomb nélkül koppints a panelen kívülre a bezáráshoz.
-Több alkalmazás egyszerre, külön hangerő, hangváltoztató
 Lebegő gomb, hangpanel, hangerőgombok
 Hibajelentés, tippek, kérdések, licenc
 Sávok száma, mentett hangzások, importálás, másolás
@@ -111,6 +109,336 @@ Lebegő gomb kikapcsolva. A Beállításokban újra bekapcsolhatod.
 Lebegő gomb elrejtve. A DownBooster megnyitásakor visszatér.
 Egy másik hangszínszabályzó is be van kapcsolva itt: %1$s. Hozzáadódik ahhoz, amit itt választasz, ezért a beállításaid rosszul szólhatnak, vagy hatástalannak tűnhetnek. Kapcsold ki itt: %1$s, a beállításokban, általában a Hangszínszabályzó alatt, majd játszd le újra.
 Ez törli az összes beállítást, mentett hangzást, rezgésmintát és hangfelvételt, majd úgy indítja el az alkalmazást, mintha most telepítetted volna. Nem vonható vissza. Előbb exportáld vagy oszd meg, amit meg szeretnél tartani. Az Android-engedélyek megmaradnak.
+Még egy eszköznek sincs saját hangja. A Bluetooth- és USB-eszközök akkor kerülnek ide, ha lejátszás közben módosítod a hangot.
+Törlöd az ehhez az eszközhöz mentett hangot? Legközelebb a típusa szerinti általános hangoddal indul.
+Ez minden beállításodat és hangzásodat a fájlban lévőkre cseréli. A hangfelvételek törlődnek, és az erősítő kikapcsol.
+A Tiszta beszéd be van kapcsolva, vele a hangszínszabályzó is
+Előbb válassz hangzásokat a „Gombok és mozdulatok” alatt.
+A „Következő hangzás” ezeken megy végig, egymás után. Megtalálod csempeként, gombként és az app ikonját nyomva tartva.
+Tartsd nyomva: eredeti, kb. ugyanolyan hangosan
+A hangosabb gyakran jobbnak tűnik, akkor is, ha nem az. Ez az eredeti hangot kb. ugyanolyan hangerővel játssza le, hogy magát a hangot vethesd össze. A hangerő becslés, és eltérhet. Ha bizonytalan, az eredeti kicsit halkabb.
+Ezzel az erősítési móddal és beállításokkal nem lehetséges.
+Ezen a telefonon nincs ehhez működő mozgásérzékelő.
+Elnémítva. Hangosítsd fel, hogy újra halld.
+100-ig a médiahangerő. 101-től 200-ig teljes hangerő egyre nagyobb erősítéssel.
+Hogy egy téves koppintás ne állítsa le az erősítést.
+Dupla koppintással a panel egy sima koppintás után kicsit később nyílik meg.
+Húzd gyorsan oldalról a képernyő közepe felé a következő hangzáshoz, az ellenkező irányba az előzőhöz. A gomb mozgatásához húzd lassan.
+A gomb minden appban megjegyzi, hová tetted. Használati hozzáférés kell hozzá.
+A DownBoosternek használati hozzáférés kell, hogy tudja, melyik app van nyitva. Csak a gomb helyének kiválasztásához használja, és semmi nem hagyja el a telefonod. A következő oldalon válaszd a DownBoostert, és engedélyezd.
+Nem kötelező. Csak azt látja, melyik app van nyitva, amikor az erősítendő appokat választod, vagy ha a lebegő gombnak minden appban saját helye van.
+A „Részletek elrejtése” csak akkor működik, ha a telefonod elrejti a privát értesítéseket a zárképernyőn. A „Ne jelenjen meg” mindig működik, ha be van állítva képernyőzár.
+Válassz legfeljebb három gombot. A „Leállítás” kikapcsolja a DownBoostert. Az elalvási időzítő 30 perccel indul, és minden további koppintás 10-et ad hozzá. A „Túl hangos” azonnal 6 dB-lel halkít. A „Nem hallom” be- vagy kikapcsolja a Tiszta beszédet.
+Csak háromnak van hely. Előbb vegyél ki egyet.
+Egyébként a hangpanelt nyitja meg. Két csempe van: az egyik be- és kikapcsolja az erősítést, a másik a következő hangzásra lép. A telefon gyorsbeállításainak szerkesztésével adhatod hozzá őket.
+Ha az érték 0%, a moduloknak nincs hátterük. Három méret van.
+Rázd meg határozottan néhányszor a telefont. Ha újra hallani akarod, hangosítsd fel. Ez és a következő csak bekapcsolt erősítőnél működik, kicsit fogyasztja az akkumulátort, és egyes telefonokon leáll, ha a képernyő ki van kapcsolva.
+Fektesd a telefont a képernyőjére egy másodpercre. Felemeléskor a hang nem indul újra, hogy semmi ne szólaljon meg hirtelen hangosan.
+Nyomd meg egyszerre mindkét gombot egy pillanatra. Ez a fenti parancsok „lejátszás vagy szünet” műveletét váltja fel. A hosszabb nyomás továbbra is az Androidé.
+Rajzolj rá a hang módosításához. A következő hangzáshoz koppints az alatta lévő névre.
+A panelen egy csúszka vagy gomb nyomva tartása már nem mozgatja.
+Az „Automatikus” néhány másodperc után bezárja a panelt, ha a hangerőgombok nyitották meg. Egyébként nyitva marad, amíg kívülre nem koppintasz.
+Mindegyiknek saját beállításai vannak. Az erősítés nem látszik, mert 0-ról indul, hacsak a DownBooster meg nem jegyzi. Az egyedi nevű eszközök eltérhetnek.
+Az „Ide másolás” a most használt hangot veszi át, az erősítés nélkül.
+Ez a(z) %1$s hangszínszabályzó-, basszus- és más hangbeállításait a most használtakra cseréli.
+Nem áll le a közepén, hanem megvárja a szám végét, legfeljebb 15 percig. A lejátszónak meg kell mondania az Androidnak, milyen hosszú a szám; a rádiónak nincs vége. Az erősítés előtte így is elhalkul.
+Az Android csak azoknak az appoknak árulja el, mennyi van még hátra egy számból, amelyek láthatják az értesítéseket. A DownBooster egyet sem olvas: Android 12-től azt is kéri az Androidtól, hogy ne is küldjön neki. A hozzáférést csak arra használja, hogy lekérdezze a szám hosszát és pozícióját, amikor az időzítő a végéhez közeledik.\n\nVálaszd a DownBoostert a listában, és engedélyezd.
+Jobban érzed a legmélyebb hangokat. A kis hangszórók nem tudják lejátszani őket, és torzíthatnak.
+Kevesebb mély rázkódás, például filmbeli robbanásoknál. A többi tisztább lesz.
+A dobok és basszusgitárok erősebben ütnek. A túl sok döngő.
+A dobok és a basszus könnyedebbek. A túl kevés vékony.
+A beszéd és a hangszerek teltebbnek és közelebbinek hallatszanak. A túl sok telefonhangú.
+A beszéd és a hangszerek hátrébb lépnek. A túl kevés üreges.
+Könnyebb érteni a szavakat. A túl sok fárasztó.
+A hang lágyabb és kevésbé fárasztó, de nehezebb érteni a szavakat.
+A cintányérok és apró részletek kiemelkednek. A túl sok éles és sziszeg.
+Kevesebb sziszegés és élesség. A túl kevés fakó.
+Ez a görbe sima, vagy majdnem sima. Olyannak hagyja a hangot, amilyen.
+A basszuskiemelés, a pontos pontok és a fejhallgató-korrekció hozzáadódik ehhez a görbéhez. A sávok fölötti vékony vonal mindent együtt mutat.
+A telefonhangszórók nem tudnak ilyen mély hangot lejátszani. Ennyi basszustól torzíthatnak. Fejhallgató jobb hozzá.
+%1$s kiemelése: %2$s. Ez nagyon erős, és torzíthat. A fele gyakran jobban szól.
+Két szomszédos sáv nagyon messze van egymástól, ami természetellenesen szólhat. A görbeeszközök „Simítás” funkciója segít.
+Ez a sáv zárolva van. A görbeeszközöknél oldhatod fel.
+Itt azok a görbék jelennek meg, amelyeket néhány másodpercig hallgattál, majd módosítottál.
+Válassz egy fület a sávok fölött, majd módosítsd a görbéjét. A hangzások és görbeeszközök is csak azt a fület módosítják. A pontos pontok és a fejhallgató-korrekció mindkettőre érvényes. A fülek megkülönböztetéséhez a zenének sztereónak kell lennie.
+A DownBooster által nem használható, kihagyott sorok: %1$d. Az eredmény eltérhet az eredetitől.
+Minden fejhallgató változtat kicsit a hangon. A mérésekből készült korrekció ezt kiegyenlíti. A saját hangszínszabályzód alatt működik, így a görbéd változatlan marad. Akkor is be van kapcsolva, ha a hangszínszabályzó ki van.
+Csak ehhez mentve: %1$s, amely most csatlakozik.
+Ehhez a csatlakozástípushoz mentve. A telefon nem tudja megállapítani, milyen fejhallgató ez, ezért a többi meg nem nevezhető is ugyanezt a korrekciót kapja.
+A hang most a telefon saját hangszórójából jön. Előbb csatlakoztasd a fejhallgatót, különben a korrekció a hangszóróhoz mentődik.
+%1$s. Szűrők vagy pontok: %2$d. Minden %3$.1f dB-lel halkabb, hogy a korrekció egy hangot se tehessen hangosabbá.
+Ebben nincsenek ParametricEQ- vagy GraphicEQ-beállítások.
+Az ingyenes AutoEq projektben több ezer fejhallgatóhoz van korrekció. Keresd meg ott a pontos modelledet, és másold ki a ParametricEQ- vagy GraphicEQ-szövegét, vagy mentsd el a fájlt. A DownBooster maga soha nem megy fel a netre.
+Húzz egy pontot oda, ahol módosítani akarod a hangot. Koppints rá kétszer, és visszaáll 0-ra. A pontok együtt működnek a hangszínszabályzó sávjaival.
+A valódi telefonok kb. 94 Hz-es, némelyek 47 Hz-es lépésekben dolgoznak. Ezért kb. 300 Hz alatt, az árnyékolt részen, az apró részletek nem tarthatók meg: a keskeny formák szélesebbek és gyengébbek lesznek, a szomszédok összeolvadnak.
+Görbe pontos pontokkal: %1$d. Használd az alábbi vezérlőket.
+Vedd ezt lejjebb annyival, amennyire a legmagasabb pontod felmegy. Így a hangos zene megtartja az erejét torzítás nélkül.
+Valami rosszul szól? Javítsd ki lépésről lépésre
+Játssz le egy jól ismert zenét vagy videót. Válassz egy dolgot, és azonnal hallod a változást. Semmi nem vész el: bármikor visszaléphetsz.
+Semmi nem szól. Indíts el előbb egy zenét, különben nem hallod a változást.
+Itt semmi nem változhat. A sávok zárolva vannak, vagy már a határon állnak.
+Most a módosítással hallod. Előtte meghallgatása
+Most úgy hallod, mint előtte. A módosítás meghallgatása
+Jobb így? Figyelj arra, ami zavart. A halkabb hang eleinte rosszabbnak tűnhet.
+A Tiszta beszéd bekapcsolása is, ami kiemeli a halk beszédet
+A basszus zúg, és elnyom minden mást. Ez lehalkítja a döngő hangokat.
+Minden összemosódik, mint egy függöny mögött. Ez helyet csinál a basszus és a beszéd között.
+Hiányoznak a dobok és a basszus. A telefonhangszórók nem tudnak mély hangot adni, ezért ott ez a még lejátszható legmélyebb hangokat emeli ki.
+A zene vagy a zaj elfedi a szavakat. Ez kiemeli, ami érthetővé teszi őket, és lehalkítja, ami elfedi.
+A hang kicsi, és nincs benne melegség. Ez feltölti a beszéd és a hangszerek tartományát.
+A beszéd összenyomottnak hat, mintha orrhangon szólna. Ez lehalkítja a hang közepét.
+A hangos részek bántanak vagy fárasztanak. Ez tompítja azt a tartományt, ahol a fül a legérzékenyebb.
+Minden S és cintányér kiugrik. Ez csak azt a szűk tartományt halkítja.
+A hang olyan, mintha takaró alól szólna. Ez visszahozza a magas részleteket.
+Kontraszt, nagyobb vezérlők, egy kéz, kevesebb mozgás
+Azoknak, akik nem tudnak megkülönböztetni egyes színeket. A mérő hangos része csíkokat vagy vastagabb vonalat is kap. A spektrum „Csúcs és átlag” és „Mutató” képeire érvényes.
+Az app szövegei és gombjai. Keskeny képernyőn csak addig nőnek, amíg még minden elfér.
+Könnyebben eléred, ha egy kézben tartod a telefont.
+Kihasználja a táblagép vagy az elfordított telefon helyét. Keskeny képernyőn semmi nem változik.
+Húzd gyorsan oldalra bárhol, kivéve csúszkán vagy tárcsán.
+Billentyűzettel: a bal és jobb nyíl mozgat egy csúszkát, a Page up és Page down nagyobbat léptet, a Home a legalacsonyabbra állítja. A Ctrl és az 1, 2, 3 vagy 4 lapot nyit.
+Egy téma a világos, egy másik a sötét módhoz
+Válassz egy képet, és a saját témád átveszi a színeit. Maga a kép nem marad meg.
+Egy fájl tartalmazza a színeket, valamint a tárcsák és a spektrum képeit. Az olyan fájlt, amelynek színei eltakarnának valamit, az app nem fogadja el.
+Ez lecseréli a saját készítésű témádat.
+Appikon, gyík, különleges napok, indítókép
+A kezdőképernyőnek kellhet egy kis idő. Ha te tetted oda az ikont, lehet, hogy újra ki kell tenned.
+Az Erősítés oldal alján lakik, és odasétál, ahol az erősítés áll. Alszik, ha az erősítő ki van kapcsolva, és védi a fülét, ha nagyon nagy az erősítés. Spektrumképként táncol is, és a hangpanelen is üldögél. Minden témának saját gyíkja van.
+Pár másodpercnyi hó, denevér, szív vagy konfetti az app megnyitásakor: decemberben és január elején, október végén, február 14-én és újévkor.
+Minden kép az erősítés előtti zenét követi. A „Csúcs és átlag”, a „Mutató”, a „Vulkán” és a „Táncoló gyík” a hangosságot mutatja, a többi a mély és magas hangokat.
+Az erősítést százalék helyett 0-tól 11-ig mutatja. Nem lesz hangosabb, mint eddig.
+A telefon saját billentyűhangjai minden lépésnél. Néma, ha a telefon is az.
+A bekapcsolástól számolja, és csak ezen a telefonon. Az idők hozzávetőlegesek.
+Történhet valami, ha a tárcsát pontosan 100 százalékra vagy teljesen feltekered. A hangon semmit nem változtat.
+Betöltőképernyő kihagyva. Nem volt mit betölteni.
+Ha egy effekt nem működik, előbb egy rövid vers jön. A valódi ok mindig alatta olvasható.
+Minden be van állítva. Itt nincs több teendő.\n\nZárd be az appot, tegyél fel valamit, amit szeretsz, és egy teljes számig ne nézz a csúszkákra.
+DownBooster\nSzabadidőben készült, mindenkinek ingyen.\n\nSzereplők\nHárom piros sáv\nEgy gyík\n\nKözreműködött\nAndroid, Kotlin és Shizuku\n\nÉs mindenekelőtt\nTe, és aki a zenét alkotta, amit mindjárt hallani fogsz.\n\nAz app készítése közben egyetlen reklámot sem néztünk meg.
+Tévéműsorokhoz, a beszéd az első
+Játékokhoz: kevesebb dübörgés, több a léptek tartományából
+Esőhöz és más elalvós hangokhoz, sziszegés nélkül
+Laza, amikor semmit sem kell túlharsogni
+Elvesz valamit a bögre üreges hangjából
+Visszaadja a tisztaságot, ha a hangszóró takarva van
+Visszaadja, amit a tok elvesz a tisztaságból
+Felfelé, egy apró hangszóróval a mennyezetben
+Nincs találat. Próbálj más szót, például basszus, meleg, tiszta vagy lágy.
+Előbb kapcsold be az erősítőt. Utána kiválasztás nélkül is meghallgathatsz egy hangzást.
+Állítsa be a basszust, a virtualizálót és a Tiszta beszédet is a mostani szerint
+A basszus, a virtualizáló és a Tiszta beszéd mentése is
+Illessz be egy megosztott hangzást, GraphicEQ-görbét, vagy Equalizer APO-ból vagy AutoEq-ből származó szűrőlistát.
+Ebben a szövegben nincs használható hangzás.
+Mostantól a hangosabbnak szóló hangzásokat lehalkítja. A mérték becslés, mert a zenétől és a hangszórótól függ. Semmi nem lesz hangosabb.
+Olvasd be egy másik telefon kamerájával, és másold ki a szöveget. Az ottani DownBoosterben nyisd meg a Hangzások részt, koppints a fenti menüre, és válaszd a „Hozzáadás szövegből” lehetőséget. A jegyzetek nem kerülnek megosztásra.
+Ez a hangzás túl hosszú QR-kódhoz. Megoszthatod szövegként.
+Az importálás beolvassa a DownBooster fájljait, a GraphicEQ-görbéket, valamint az Equalizer APO és az AutoEq szűrőlistáit.
+Koppints egy hangzásra a használatához.\n\nTartsd nyomva a meghallgatásához. Engedd el, és visszatér a saját hangod.\n\nA hangzás melletti három pont alatt van minden más, például kedvencek, megosztás és mappák.\n\nA keresés megtalálja a neveket, jegyzeteket és mappákat, valamint a hangzást leíró szavakat: basszus, mély, meleg, tiszta, fényes, lágy, vékony vagy halk.\n\nA helyekhez és helyzetekhez tartozó hangzások kiindulópontok. Nem a te telefonodon mérték őket.
+A jelenet egy névvel ellátott hang. A szabályok maguktól is módosíthatják a hangot, de csak bekapcsolt erősítőnél. Ha ki van kapcsolva, itt semmi nem csinál semmit.
+Az app indulása óta semmi nem módosította magától a hangot.
+Magad módosítottad a hangot, ezért így marad
+Az ennél a hangerőnél legutóbb használt erősítés
+Erősítés, hangszínszabályzó és hangerők együtt mentése
+Koppints egy jelenetre a használatához, módosításához vagy törléséhez. Minden jelenet két másodperc alatt úszik be.
+Törlöd ezt a jelenetet? Az azt használó szabályok is törlődnek.
+Az erősítés alacsonyabb, mint a jelenetben, a most megengedett legnagyobb erősítés miatt.
+Az Android nem engedte az egyik hangerő módosítását. Lehet, hogy a Ne zavarjanak az oka.
+Kicsit hangosabb, tisztább basszussal és beszéddel az útzaj fölött. Vezetés előtt válaszd ki.
+Kiemeli a halk beszédet és csökkenti a dübörgést, messziről felvett előadásokhoz és órákhoz.
+Kiegyenlíti a felolvasó hangját és tompítja az éles hangokat, hosszú hallgatáshoz.
+Nincs erősítés, így a halk és hangos részek olyan különbözőek maradnak, ahogy felvették őket.
+Több basszus és kis erősítés. Az erősítés nem mehet +6 dB fölé, amíg másik jelenetet nem választasz, vagy ki nem kapcsolod az erősítőt. Hogy ez mennyire hangos, az így is a hangszórótól függ, ezért tarts tőle egy kis távolságot.
+Könnyebben hallhatóvá teszi a nagyon halk beszédet. A hirtelen hangos zajokat visszafogja, de nem teljesen, ezért kis hangerővel kezdj.
+Nincs erősítés és plusz basszus, mert a hallókészüléked már rád igazítja a hangot. Csak a halk és hangos beszédet egyenlíti ki. Ez nem orvosi beállítás.
+Ha több szabály illik, a listában legfelül álló számít. A nyilakkal mozgathatod. Ha egy szabály véget ér, visszatér a saját hangod. Ha magad módosítod a hangot, a módosításod marad.
+A szabályok soha nem erősítenek +12 dB fölé, és a hang lassan lesz hangosabb. Az akkumulátor kímélésére a DownBooster csak akkor nézi meg, melyik app van nyitva, amikor egy hang elindul. Minden app maga mondja meg, milyen hangot játszik, és némelyik rosszul vagy egyáltalán nem mondja.
+Ahhoz, hogy tudja, melyik app van nyitva, a DownBoosternek „használati hozzáférés” kell. A telefon beállításaiban kapcsolhatod be. Amit lát, ezen a telefonon marad.
+A kezdés és a befejezés nem lehet azonos.
+Utána minden olyan lesz, mint előtte. Ha közben módosítod a hangot, a módosításod marad, és az idő már nem számít.
+Ha kölcsönadod a telefonod. Az erősítés, a hangszínszabályzó és az effektek módosításai nem mentődnek, és a saját hangod visszatér, amikor ezt kikapcsolod. A szabályok várnak. A hangerők és más beállítások nincsenek védve.
+Szünet hívásnál, fülpihentetés, akkumulátorkímélés
+Internetes hívásoknál is. Android 11-en és régebbin csak a lejátszást megszakító hívásokat veszi észre.
+Megjegyzi a hangerőnként választott erősítést, és lassan visszahozza, amikor visszatérsz arra a hangerőre, legfeljebb +12 dB-ig. Ha kikapcsolod, elfelejti őket.
+Azt az időt számolja, amíg bekapcsolt erősítőnél szól valami. 10 perc szünet újraindítja. Nem méri, milyen hangos.
+A DownBooster értesítései ki vannak kapcsolva, ezért nem jelenhetnek meg emlékeztetők.
+Már kb. %1$d perce hallgatsz. Egy kis csend jót tesz a fülednek.
+Kb. %1$d perce semmi nem szólt.
+Minden eszköznek lehet saját legnagyobb erősítése.
+Minden eszközön korlátozza az erősítést. A hangszínszabályzó csak halkítani tud, a basszuskiemelés pedig kikapcsolva marad. Ehhez az oldalhoz, az eszközeidhez, az alaphelyzetbe állításhoz és a visszaállításhoz PIN kell. Amit a gyerek módosít a hangon, a zár kikapcsolásakor elfelejtődik.\n\nA telefon saját hangerejét nem korlátozza, és aki meg tudja nyitni a telefon beállításait, törölheti az appot vagy az adatait.
+Legalább 4 számjegy. Ha elfelejted, az egyetlen megoldás az app adatainak törlése a telefon beállításaiban, ami mindent töröl, amit itt elmentettél.
+A két PIN nem egyezik. Semmi nem lett lezárva.
+A gyerekzár legfeljebb ennyit enged: %1$s.
+Ezt az eszközt a „Saját eszközök” alatt erre korlátoztad: %1$s.
+Minden eszköz megtartja a saját hangját. Koppints egyre a neve módosításához, az erősítése korlátozásához vagy egy hang megosztásához. A Bluetooth- és USB-eszközök akkor jelennek meg, ha lejátszás közben módosítod a hangot.
+Ez az eszköz mostantól a másik hangját használja, a sajátja pedig törlődik. Bármelyiken módosítasz, mindkettőre érvényes.
+Amivel egy Bluetooth- vagy USB-eszköz indul, amikor először használod.
+Lehetővé teszi, hogy egy automatizáló app vezérelje az erősítőt. Ezt csak azok az appok tehetik meg, amelyeknek megadod a titkos kulcsot, és soha nem +12 dB fölött.
+A másik appban küldj egy intentet broadcastként:\n\nAction: %1$s\nPackage: %2$s\nClass: %3$s\nExtra „key”: %4$s\nExtra „do”: e szavak egyike\nExtra „value”: csak ahol jelezve van\n\non: az erősítő bekapcsolása\noff: kikapcsolása\npause, resume: leállítás és folytatás\nboost: a value az erősítés dB-ben, 0-tól 12-ig\nscene: a value egy jelenet neve\ntimer: a value a kikapcsolásig hátralévő percek száma, 0 = soha\n\nA kulcsot ne add meg senki másnak. Vendég módban és gyerekzár alatt a parancsokat elutasítja. Az Android gyakran tiltja az erősítő bekapcsolását, amíg a DownBooster a háttérben van; minden más működik, ha már be van kapcsolva. A történteket a „Miért változott a hang?” alatt láthatod.
+Új kulcs készítése (a régi nem működik tovább)
+Egy másik app parancsa nem sikerült: %1$s
+Egy másik app rossz kulccsal küldött parancsot. El lett utasítva.
+Hangerő appokként, jelenetek, szabályok, gyerekzár, hangváltoztató
+• Új hangeszközök: a hang finomhangolása, a tompa vagy sziszegő hang javítása lépésről lépésre, külön görbe mindkét fülre, pontos pontok és fejhallgató-korrekció.\n\n• A Hangzások listában több hangzás, keresés, mappák és megosztáshoz QR-kódok vannak.\n\n• A jelenetek és szabályok app, eszköz vagy napszak szerint módosítják a hangot. A gyerekzár korlátozza az erősítést.\n\n• A Beállítások „Miért nincs hang?” pontja megkeresi az okot, és elvezet a megoldáshoz.\n\n• A Teszt oldal megtalálhatja a zörgést, megméri a Bluetooth-késést, behangolja a hangszórót, és még sok mást tud.\n\n• Az elalvási időzítő megvárhatja a szám végét. Az értesítés, a modulok, a csempék és a lebegő gomb többet tud.\n\n• A beállításokban lehet keresni. Tartsd nyomva valamelyiket, és megtudod, mit csinál. Pont jelöli, amit módosítottál.\n\n• A biztonsági mentés lehet jelszavas, és az app minden frissítés előtt megőrzi a beállításaid másolatát.\n\n• Új: egyszerű mód, egyszerű beállítás, több téma, tárcsa és spektrumkép, valamint egy gyík.
+Tarts nyomva egy beállítást, és megtudod, mit csinál. Pont jelöli, amit módosítottál.
+Mentés, visszaállítás, módosítások, alaphelyzet
+Ezek eltérnek az új telepítéstől. Koppints egyre, ha olvasnál róla vagy visszaállítanád.
+Itt minden beállítás olyan, mint új telepítéskor.
+Meddig megy az erősítésszabályzó. +12 dB fölött a hang torzíthat, és károsíthatja a hallásod és a hangszórót.
+Milyen erős a basszuskiemelés és a mélybasszus, amikor a szabályzóik 100 százalékon állnak.
+Figyelmeztetést mutat, mielőtt az erősítés először +12 dB fölé menne. Amíg el nem fogadod, az erősítés ott megáll.
+Milyen erősen rezeg a telefon, amikor egy vezérlőt tekersz.
+Erősebb színek a szövegen, szegélyeken és vezérlőkön.
+A nagy szöveg a százalékot, a kicsi a dB-t mutatja. Általában fordítva van.
+Lejátszás, szünet, következő és előző gombok az Erősítés és a Hangszínszabályzó oldal alján.
+A magasabb csúszkákat könnyebb pontosan állítani. Az alacsonyabbak több helyet hagynak a többinek.
+A hangpanel kinézete. A hangra nincs hatással.
+Csak az erősítésszabályzót és a be/ki kapcsolót mutatja. A többi beállításod változatlan marad.
+Kímél egy kis akkumulátort: nincs spektrumsáv, lélegző fény és mozgó oldal. A hang ugyanaz marad.
+Hagyd nyitva ezt az oldalt, amíg próbálkozol. Tovább figyel.
+Nem talált semmit, ami némán tartaná a telefont. A lejátszó appban vagy magán a videón lehet nullán a hangerő.
+A DownBooster elnémította a médiahangerőt, mert a telefon néma vagy rezgő módban van.
+A Ne zavarjanak teljes csendre van állítva. Ez a zenét is blokkolja.
+Egy hívás, vagy a mikrofont hívásként használó app fut. A zene néma vagy nagyon halk lehet, amíg véget nem ér.
+A hang ide megy: %1$s, nem a telefon hangszórójára. Be van kapcsolva, a közeledben van, és fel van hangosítva?
+A hang kábeles vagy USB-eszközre megy, nem a telefon hangszórójára. Húzd ki a dugót, és dugd vissza. Ha nincs semmi bedugva, por lehet az aljzatban.
+A DownBoosterben nullára állítottad ennek a hangerejét: %1$s.
+Az egyensúly teljesen balra van. A jobb oldal néma vagy majdnem néma.
+Az egyensúly teljesen jobbra van. A bal oldal néma vagy majdnem néma.
+Az Android mindkét oldalon ugyanazt játssza (monó hang), így a térhatás és a jobb fül saját görbéje nem hallható úgy, ahogy kellene.
+Az Android saját egyensúlya nincs középen. Hozzáadódik az app egyensúlyához.
+A hangszínszabályzó mindent sokkal halkabbá tesz.
+A(z) „%1$s” korábban működött ezen a telefonon. Most másik erősítési mód van használatban.
+Az erősítés szünetel. Az eredeti hangot hallod.
+A DownBooster ki van kapcsolva, így most semmit nem változtat a hangon.
+Néhány másodpercre szünetelteti a többi appot. Ha zúgást hallasz, a telefon működik, és az ok a lejátszani kívánó appban van.
+A próbahang most nem játszható le. Talán hívás van.
+Ha a próbahang is néma, indítsd újra a telefont. Utána próbáld fejhallgató és a hangszórót takaró tok nélkül.
+Eltávolítja a DownBooster összes effektjét, és újra létrehozza őket. A beállításaid megmaradnak. A hang lassan jön vissza.
+A DownBooster ki van kapcsolva, így nincs hibás effektje. Ha hiányzik az erősítés, előbb kapcsold be.
+Minden effekt eltávolításra került, és újra létrejött. Ez segít, ha a telefon vagy egy másik app megzavarta őket.
+A telefon mindet elfogadta. Ha még mindig nem hallasz különbséget, használd a Teszt oldalt.
+A hiba még fennáll. Zárd be a többi hangos appot, vagy indítsd újra a telefont. Ha nem segít, kérlek, jelentsd.
+A legutóbbi összeomlások, a legújabb elöl. Ez a telefonodon marad, hacsak meg nem osztod.
+A DownBooster kétszer összeomlott rögtön indulás után. Lehet, hogy az egyik beállításod az oka, ezért most úgy fut, mintha új lenne. A saját beállításaid megvannak, de nincsenek használatban. A most végzett módosítások elvesznek, ha normál módon indítod.\n\nÚjra kipróbálhatod a beállításaidat, vagy visszatérhetsz egy korábbi másolatukhoz.
+A DownBooster magától másolatot készít minden frissítés és visszaállítás előtt. Ezek ezen a telefonon maradnak.
+Még nincs másolat. Az első az app következő frissítése előtt készül.
+Nem sikerült elmenteni a beállításaid másolatát. Lehet, hogy megtelt a tárhely. A beállításaid nem változtak.
+Jelszóval a fájlt nélküle senki nem tudja elolvasni. Ha elfelejted, a fájlt nem lehet újra megnyitni. Hagyd üresen mindkét mezőt, ha jelszó nélkül mentenél.
+A két jelszó nem egyezik. Semmi nem lett elmentve.
+Semmi nem lett elmentve, mert a jelszó közben elveszett a memóriából. Próbáld újra. Az üres fájlt törölheted.
+Erősítés és hang (kimenetek és eszközök: %1$d)
+Ez van a fájlban. Amit kiválasztasz, felülírja a mostanit, a többi marad. Az app kikapcsolt erősítővel indul újra. A mostanáig érvényes beállításaid másolata a „Korábbi beállítások” alatt megmarad.
+Semmit nem választottál, így semmi nem változott.
+A(z) „%1$s” ehhez készült: %2$s. Itt rosszul szólhat.
+Egy frissítés megváltoztathatja, hogyan kezeli a telefon a hangeffekteket. A teszt megmutatja, eljut-e még az erősítés a hangszóródhoz.
+Játssz le egy zenét. Aztán tekerd lassan a nagy tárcsát, amíg elég hangos nem lesz. A fenti kapcsoló mindent be- és kikapcsol.
+Csak óvatosan. A nagyon hangos hang károsíthatja a hallásod és a hangszórót. Ha recseg, vedd kicsit lejjebb az erősítést.
+Nincs hang, vagy nincs különbség? Koppints fent a fogaskerékre, majd a „Miért nincs hang?” pontra.\n\nValamit nehéz hallani, például a beszédet? Az egyszerű beállítás feltesz pár kérdést, és beállítja neked a hangot.
+DownBooster egy oldalon\n\n1. Játssz le zenét vagy videót.\n2. Nyisd meg a DownBoostert, és tekerd a nagy tárcsát, amíg elég hangos nem lesz. A 0 dB a normál hang.\n3. A fenti kapcsoló be- és kikapcsolja az erősítést. Az „Eredeti hang” segít az összevetésben.\n4. Hangszínszabályzó: válassz hangzást, vagy emeld és csökkentsd magad a mély és magas hangokat.\n5. Nehéz követni a beszédet? A Hangszínszabályzó oldalon koppints a „Halk és hangos” pontra, és válaszd a „Tiszta beszéd” lehetőséget.\n6. Az erősítő akkor is működik, ha kilépsz az appból. Az értesítésében hangosabb, halkabb és leállítás gomb van.\n7. Nincs hang? Koppints a fogaskerékre, majd a „Miért nincs hang?” pontra.\n\nVigyázz magadra: a hosszan tartó hangos hang károsítja a hallásod. Ha recseg, halkítsd le.\n\nA DownBooster ingyenes, reklámmentes, és nem tudja használni az internetet.
+Megkérdezi, mit hallasz nehezen, és ahhoz állítja a hangszínszabályzót. Ez nem hallásvizsgálat.
+A hangszínszabályzó ehhez lesz beállítva. A használt kimenet görbéjét lecseréli. Az erősítés változatlan marad.
+A jobb oldal halkabb, hogy a bal jobban kitűnjön
+A bal oldal halkabb, hogy a jobb jobban kitűnjön
+Játssz le valami ismerőset, és hallgasd egy kicsit. Később mindent módosíthatsz a Hangszínszabályzó oldalon.
+A zenék és filmek mást játszanak balra és jobbra. Egy füllel vagy egy fülhallgatóval némelyikről lemaradsz.\n\nAz Android össze tudja vonni a két oldalt: nyisd meg a kisegítő beállításokat, és kapcsold be a „Monó hang” lehetőséget. Gyakran a Hallás vagy a Hang alatt van.\n\nErre ne használd az egyensúlyt. Az csak az egyik oldalt halkítja, és nem viszi át a hangjait a másikra.\n\nHa a hallásod hirtelen romlott meg, azonnal fordulj orvoshoz.
+Egy óra bekapcsolt erősítős hallgatás után egy értesítés szünetet javasol. Tíz csendes perc újraindítja az órát. A Jelenetek oldalon más időket is választhatsz.
+Egyszerre egy dolgot módosíts, és figyelj. A hangszóró és minden fejhallgató megjegyzi a saját beállításait. Csak a „Teltebb basszus kis hangerőn” közös mindegyikre.
+A hangszínszabályzó ki van kapcsolva, ezért ennek nagy része nem hallható. Kapcsold be a Hangszínszabályzó oldal tetején.
+Ezen a telefonon nincs meg az effekt, amely ezekhez a vezérlőkhöz kell.
+Ez a telefon nem tudja külön kezelni a hang egyes tartományait. Ezért itt az „Éles hangok tompítása” és a „Feszes basszus”, a Hangszínszabályzó oldalon pedig a „Halk és hangos” nem csinál semmit. A többi működik.
+Ez visszavonja, amit itt a most használt hangszóróhoz vagy fejhallgatóhoz választottál. A „Teltebb basszus kis hangerőn” változatlan marad.
+A halk és hangos részek olyanok maradnak, amilyennek készültek.
+Kicsit segít a halk beszéden, a zenét szinte változatlanul hagyja.
+Zajos helyekre és nehezen követhető beszédhez. A zene laposan szól vele.
+Podcastokhoz és hangoskönyvekhez. Kiemeli a beszédet, és csökkenti körülötte a dübörgést és sziszegést. Nem zenéhez készült.
+Visszafogja a robbanásokat és kiemeli a beszédet, hogy ne kelljen a hangerőhöz nyúlnod.
+Lassan kiegyenlíti a halk és hangos számokat. A következő számot nem ismerheti, ezért az első másodpercek így is eltérhetnek.
+Felhozza a halk részeket, például a komolyzenében. A háttérzaj is hangosabb lesz.
+Visszafogja a sziszegő S-t és a bántó hangokat, de csak amikor hangosak.
+Meleg vagy fényes, éles hangok, régi felvételek
+Az egész hangot a mély vagy a magas hangok felé tolja.
+Tompa vagy fakó a hang? Menj balra. Vékony? Menj jobbra.
+Kiemeli a legmagasabb hangokat, nyitottabb hangzásért.
+A „Dübörgés” csökkenti a legmélyebb zúgást és puffanást, vele a mélybasszust is. A „Régi felvétel” a legmagasabb hangokat is csökkenti, ahol a legtöbb sziszegés van. A zenén belüli sziszegés és recsegés marad.
+Feszes basszus, kevesebb recsegés, teltebb kis hangerőn
+Megtartja a dob ütését, és lerövidíti az utána jövő döngést.
+Az alacsonyabb csak a mély hangokra hat. A magasabb a kis hangszórókhoz jó. Akkor hallod, ha a Basszuskiemelés fel van tekerve.
+Segít, ha egy hangszóró nagy erősítésnél recseg vagy berreg.
+A fül halk hangnál nem hallja jól a basszust. Ez kis médiahangerőnél hozzáad egy keveset, és hangosításkor elveszi.
+Megadja, hol hasson a virtualizáló. Előbb tekerd fel a virtualizálót a Hangszínszabályzó oldalon. A legmélyebb hangok mindig középen maradnak.
+Az erősítés ugrás helyett néhány másodperc alatt emelkedik, akkor is, ha a zene szünet után újraindul. A csökkentés mindig azonnal működik.
+Ennyi erősítéssel töltött hallgatás után az erősítés lassan csökken, percenként fél dB-lel. Tíz csendes perc, vagy az erősítés feltekerése visszahozza. Ez nem méri, milyen hangos a füleidnél.
+Visszafogja a leghangosabb pillanatokat. Az enyhe halkabb és tisztább. A hangos kicsit hangosabb, és recseghet.
+Mindent annyival halkít, amennyit a legerősebb hangszín- vagy basszuskiemelésed emel. Tisztább, de halkabb.
+Attack, release és a limiter valódi értékei
+Az attack azt jelenti, milyen gyorsan fogja vissza a hangos hangot, a release azt, milyen gyorsan szűnik ez meg. A limiter előtti tartományok arányosan követik. A rövid release érdesen szólhat, a hosszú attack pedig recsegő csúcsokat enged.
+Kapcsold be az erősítőt, hogy lásd a telefon által használt értékeket.
+A telefonról kiolvasva, a bal oldalra. Az Android nem árulja el, mennyit fog vissza épp most. %1$.0f ms-os lépésekben dolgozik.
+%1$s: %2$.1f dB-től, arány %3$.1f az 1-hez, attack %4$.0f ms, release %5$.0f ms, emelés %6$.1f dB
+Ezek az eszközök saját hangot adnak, egyszerre csak egyet. Halkan indulnak, a médiahangerőt használják, és leállnak, ha elhagyod ezt a képernyőt. Közben az erősítő szünetel, kivéve, ha épp azt teszteled.
+A hang nem játszható le. Lehet, hogy egy hívás vagy másik app használja a kimenetet.
+A teszt megszakadt. Oka lehet hívás, másik app, vagy a kimenet vagy a hangerő változása. Próbáld újra.
+Előbb a szobát figyeli. Maradj csendben.
+Figyel. Maradj csendben, és ne mozgasd a telefont.
+A hang nem vált ki eléggé a szoba zajából. Hangosítsd fel kicsit a médiát, vagy keress csendesebb helyet, majd próbáld újra.
+Ez túl hangos a mikrofonnak, így az eredmény hibás lenne. Csökkentsd a médiahangerőt, és próbáld újra.
+Ellenőrizd, hogy mindkét oldal a saját hangját adja
+Három hang szól, csak a választott oldalon.
+Mindkét oldal egyformán szól, vagy az egyik halkabb? Lehet, hogy a telefon monó hangra vagy más egyensúlyra van állítva. Az Android ezt nem árulja el az appnak, de megnézheted a kisegítő beállításokban. Sok Bluetooth-hangszóróban és néhány telefonban csak egy hangszóró van.
+Egy hang, pásztázás, mély hangok, zörgés és víz a hangszóróban
+Egyetlen tiszta hang. Válaszd ki alább a magasságát. A magas hangok halkabbak, hogy óvják a füled. Ha egy nagyon magas hangot nem hallasz, ne hangosítsd fel.
+20-tól 16000 Hz-ig csúszik. Hallhatod, hol kezdődik és hol ér véget a hangszóród vagy a füled.
+160-ról 20 Hz-ig ereszkedik. Koppints az „Itt maradok” gombra, amikor már nem hallod. Nagyjából ez a legmélyebb hang, amit ezen a hangszórón hallhatsz. Ha hang helyett berregést hallasz, a hangszóró küszködik.
+Lassan emelkedik 50-től 1000 Hz-ig. Ha valami zörög, koppints az „Itt maradok” gombra, és érintsd meg a közeli tárgyakat, amíg abba nem marad. A magasságot alább finomíthatod.
+30 másodpercig szóló mély hang, amely kirázhat néhány cseppet a hangszóró nyílásából. Tartsd a nyílást lefelé. Lassan növeld a hangerőt. A telefon belsejét nem tudja megszárítani, és a sérülést nem javítja meg. Ha a telefon nagyon vizes lett, kapcsold ki, és ne töltsd.
+Keresd meg, honnan nem lesz hangosabb ez a hangszóró
+Zene erősségű zúgást játszik, és lépésenként emeli az erősítést, a most megengedett maximumig. A mikrofon hallja, mennyivel lesz valójában hangosabb. Hangos lesz, ezért ne tartsd a telefont a füled közelében. Utána az erősítés olyan, mint előtte. A telefon saját hangszórójával működik, a mostani médiahangerőn.
+%1$s fölött ez a hangszóró alig lesz hangosabb. Eddig ennyit nyersz ténylegesen: %2$s.
+Végig hangosodott, összesen ennyit: %1$s. Ezen a médiahangerőn nem érte el a határt.
+Ezen a médiahangerőn az erősítés nem teszi hangosabbá ezt a hangszórót. Már a határán van.
+A legnagyobb erősítés módosult. A fejhallgatókra is érvényes. A Beállításokban módosíthatod.
+A mikrofon hangszíngörbét javasol
+Egyforma erősségű hangokat játszik, és figyeli, melyik szól túl hangosan vagy túl halkan. Tedd a telefont oda, ahol hallgatni szoktál, csendes szobában. A telefonmikrofon nem mérőműszer: saját hangzása van, amit itt senki nem tud levonni. Az eredményt ezért kiindulópontnak tekintsd, és bízz a füledben.
+Ez a görbe a mikrofon által hallottak egy részét egyenlíti ki. A hangszórónak túl mély hangokat nem emeli.
+Amit a mikrofon hall, csak ehhez az eredményhez használja. Nem menti el, és az appnak nincs internet-hozzáférése.
+Enyhe görbét javasol a füleidnek. Nem orvosi vizsgálat.
+Ez nem orvosi vizsgálat, és nem tudja sem kimutatni, sem kizárni a halláscsökkenést. Ha aggódsz a hallásod miatt, fordulj orvoshoz.\n\nHasználj fejhallgatót csendes szobában. Minden hang némán indul, és kis lépésekben hangosodik. Koppints a „Hallom” gombra, amint észreveszed. 12 rövid kör van. Ha semmit sem hallasz, csak várj. Az eredmény a fejhallgatódtól is függ, és nem mentődik el.
+Még nem volt mit hallani. Ugyanaz a hang újraindul.
+Ez a görbe finoman kiemeli azokat a hangokat, amelyeket a többihez képest későn vettél észre.
+Néhány válaszod messze volt egymástól, ezért pontatlan lehet. Csendesebb szoba segít.
+Vedd fel a hangszórót erősítés nélkül és erősítéssel
+Kétszer lejátszik egy kis zenét, előbb erősítés nélkül, majd a mostani erősítéssel és hangszínszabályzóval, és mindkettőt felveszi a mikrofonnal. Utána összevetheted őket. A telefon saját hangszórójával működik.
+Kb. 13 másodpercig a mikrofon mindent felvesz a szobában, a beszélgetéseket is. A felvételeket nem menti el: eltűnnek, ha elhagyod ezt a képernyőt.
+Az erősítővel ennyi lett az előtte mérthez képest: %1$s. Mindkét felvétel azonos beállítással szól, így a különbség valódi.
+Mennyit késik a hang a fejhallgatódban
+Előbb a telefon hangszórója sípol, majd a fejhallgató vagy a Bluetooth-hangszóró. A mikrofon hallja, mennyivel később szól a második. Tartsd az egyik fülest közvetlenül a telefon alján lévő mikrofonhoz. Amit hall, csak az eredményhez használja, és nem menti el.
+Előbb csatlakoztass Bluetooth- vagy vezetékes fejhallgatót.
+A fejhallgató figyelése. Tartsd az egyik fülest a mikrofonhoz.
+Kb. %1$d ms-mal később, mint a telefon hangszórója. 40 ms alatt szinte senki nem veszi észre. A videóappok gyakran elrejtik a késést, a játékok nem tudják.
+A sípszók nem voltak mindkettőből tisztán hallhatók, ezért nincs eredmény. Hangosítsd fel kicsit mindkettőt, és próbáld újra, vagy használd az alábbi fényt.
+Mikrofon nélkül: a fény másodpercenként egyszer felvillan. Told a csúszkát, amíg a villanás és a sípszó egybe nem esik. A csúszka ekkor a késést mutatja, plusz-mínusz 50 ms pontossággal.
+Próbálj hangzásokat, vagy vesd össze két eszköz hangját
+Az app által készített rövid zene szól újra meg újra. Minden változat nagyjából egyforma hangos, hogy a hangszínt vesd össze, ne a hangerőt. A saját beállításaid változatlanok maradnak.
+Minden fejhallgatónak és hangszórónak saját hangja van. Itt kettőt vethetsz össze. A hangszínszabályzójukat, basszusukat és mélybasszusukat a most csatlakoztatott eszközön hallod, nem magukat a fejhallgatókat.
+Eddig csak egy eszköznek van saját hangja. Csatlakoztass még egyet, és módosítsd a hangját.
+%1$s: basszus %2$d%%, mélybasszus %3$d%%, térhatás %4$d%%
+A zene melyik része lett hangosabb?
+Vesd össze az eredetit a módosított zenével, majd válaszd ki a jobban kitűnő részt. A mélybasszust nehéz hallani a telefon hangszóróján, ezért használj fejhallgatót.
+Halkítsd a basszust vagy a beszédhangot az együtt játszáshoz
+A hangszínszabályzóval minden zene egy részét lehalkítja, hogy azt te játszhasd vagy énekelhesd. Halkabb lesz, de nem tűnik el, mert más hangszerek is ugyanabban a tartományban szólnak. Kilépés után is így marad, amíg vissza nem állítod.
+A hangolóhang egyetlen hangot ad. A legtöbb zene 440 Hz-es A-t használ.
+Akkordhoz nyomj le több billentyűt egyszerre. Bluetoothon késve szólnak.
+Egyenletes hang a pihenéshez, időzítővel
+Csak a kényelmedért van. Nem kezelés alvászavarra, fülzúgásra vagy bármi másra. Hallgasd halkan. Leáll, ha elhagyod ezt a képernyőt, és elhalkul, amikor lejár az idő.
+A használt kimenet, és amit az Android elárul róla
+A szokásos frekvencia a telefon fő kimenetéé. Az Android nem árulja el az appoknak, milyen frekvenciával vagy minőségben küld valójában a Bluetooth.
+Válaszd ki a megtartandó részt. Új felvételként mentődik, az eredeti megmarad.
+Mindkettő az Erősítés oldal spektrumát követi, ezért szükségük van rá, és csak akkor működnek, ha az az oldal nyitva van.
+Mentsd el hangzásként, és egy koppintással újra megtalálod.
+Ehhez egyik telefonnak sem kell internet. Kamera nélkül a szöveget úgy küldheted el, ahogy akarod.
+Olvasd be a másik telefon kamerájával, és másold ki a szöveget. Az ottani DownBoosterben válaszd a „Beállítások szövegből” pontot, és illeszd be.
+Túl sok mindent mentettél egy QR-kódhoz. Oszd meg szövegként, vagy fájlhoz használd a „Minden beállítás mentése” pontot.
+Ebben a szövegben nincsenek DownBooster-beállítások.
+A DownBooster ma egy évvel idősebb lett. Köszönjük, hogy itt vagy.
 Miért nem hangosabb?
 Egyes telefonok figyelmen kívül hagyják az Android effektjét. A Beállításokban válaszd a Haladó erősítési módot, majd a Teszt oldalon mérd meg a különbséget.
 Miért kicsi a különbség +12 dB fölött?

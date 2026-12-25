@@ -30,7 +30,7 @@ abstract class SafetyPage : EqPage() {
 
     private fun notice(title: Int, build: AlertDialog.Builder.() -> Unit) {
         notice?.dismiss()
-        notice = AlertDialog.Builder(this).setTitle(title).apply(build).showHere()
+        notice = AlertDialog.Builder(this).setTitle(say(title)).apply(build).showHere()
     }
 
     // Things to tell once
@@ -129,6 +129,9 @@ abstract class SafetyPage : EqPage() {
             button(safe, { say(R.string.backup_restore) }) { RuleGuard.ask(this) { pickFile(Intent.ACTION_OPEN_DOCUMENT, "*/*", RESTORE) } }
             button(safe, { say(R.string.copies) }) { RuleGuard.ask(this) { chooseCopy() } }
             note(safe, R.string.copies_hint)
+            button(safe, { say(R.string.move_phone) }) { withFile({ Backup.small(applicationContext) }, ::moveByCode) }
+            button(safe, { say(R.string.move_paste) }) { RuleGuard.ask(this) { pasteSettings() } }
+            note(safe, R.string.move_hint)
             button(safe, { say(R.string.changed_title) }) { open(ChangedActivity::class.java) }
             button(safe, { say(R.string.settings_text) }) { readSettings() }
             button(safe, { say(R.string.reset_app) }, action = reset)
@@ -394,6 +397,32 @@ abstract class SafetyPage : EqPage() {
                     toast(R.string.password_wrong)
                     unlock(text)
                 }
+            }
+            setNegativeButton(android.R.string.cancel, null)
+        }
+    }
+
+    /** Shows all settings as a code for the camera of another phone, or offers the text when that is too long for one. */
+    private fun moveByCode(text: String) {
+        val code = QrCode.of(text)
+        notice(R.string.move_phone) {
+            setMessage(say(if (code == null) R.string.move_long else R.string.move_scan))
+            if (code != null) setView(box(QrView(context, code)))
+            setPositiveButton(R.string.preset_share_text) { _, _ -> if (!shareText(text)) toast(R.string.no_share) }
+            setNegativeButton(R.string.close, null)
+        }
+    }
+
+    private fun pasteSettings() {
+        val field = EditText(this).apply {
+            hint = say(R.string.part_text)
+            maxLines = 4
+        }
+        notice(R.string.move_paste) {
+            setView(box(field))
+            setPositiveButton(R.string.go_on) { _, _ ->
+                val text = field.text.toString()
+                withFile({ Backup.fromSmall(text)?.let(Backup::read) }) { found -> if (found == null) toast(R.string.move_wrong) else chooseParts(found) }
             }
             setNegativeButton(android.R.string.cancel, null)
         }

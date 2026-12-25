@@ -71,7 +71,6 @@ Quanto cambia con un tocco su + o −. Il passo del volume vale anche per i tast
 Silenzia i contenuti multimediali dall'altoparlante mentre il telefono è in silenzioso o vibrazione. Funziona mentre l'amplificazione o il pannello dei tasti volume è attivo.
 Più bande danno un controllo più fine. Il metodo Avanzato le riproduce tutte; gli altri le adattano alle bande del telefono. Su alcuni telefoni le bande più basse si sovrappongono in parte.
 Facoltativa. Solo per portare il volume di suoneria o notifiche fino a silenzioso.
-Facoltativa. Solo per vedere quale app è aperta quando scegli le app da amplificare.
 Facoltativa, e solo un computer può concederla. Trova l'audio di ogni app, per amplificarle separatamente.
 Disegna sulla linea del tempo: da sinistra a destra sono 2 secondi, più in alto è più forte. Oppure costruiscilo con i pulsanti, un decimo di secondo alla volta.
 Disegna sulla linea del tempo: da sinistra a destra sono 2 secondi. Questo telefono vibra con una sola forza, quindi debole, media e forte si sentono uguali.
@@ -92,7 +91,6 @@ Collega il telefono a un computer con il debug USB ed esegui questo comando lì.
 Facoltativa. Solo se usi l'app Shizuku: permette a DownBooster di chiederle le modifiche che scegli.
 %1$s potrebbe non funzionare: Android conserva ancora effetti di prima che questa app venisse chiusa. Riavvia il telefono o amplifica singole app.
 Aggiungili, rimuovili o spostali. Senza Chiudi, tocca fuori dal pannello per chiuderlo.
-Più app insieme, volume per app, modificatore di voce
 Pulsante mobile, pannello audio, tasti volume
 Segnala un problema, consigli, domande, licenza
 Numero di bande, preset salvati, importa, copia
@@ -111,6 +109,336 @@ Pulsante mobile disattivato. Puoi riattivarlo in Impostazioni.
 Pulsante mobile nascosto. Torna quando apri DownBooster.
 Anche un altro equalizzatore è attivo per %1$s. Si somma a ciò che scegli qui, quindi le tue impostazioni possono suonare male o sembrare senza effetto. Disattivalo nelle impostazioni di %1$s, di solito in Equalizzatore, poi riavvia la riproduzione.
 Verranno eliminati impostazioni, preset salvati, schemi di vibrazione e registrazioni vocali, poi l'app si avvierà come appena installata. L'operazione non può essere annullata. Prima esporta o condividi ciò che vuoi conservare. Le autorizzazioni di Android non cambiano.
+Nessun altro dispositivo ha ancora un suono proprio. I dispositivi Bluetooth e USB si aggiungono quando cambi il suono mentre riproducono.
+Eliminare il suono salvato per questo dispositivo? La prossima volta parte con il tuo suono generale per il suo tipo.
+Sostituisce tutte le impostazioni e i preset con quelli del file. Le registrazioni vocali vengono eliminate e l'amplificazione viene disattivata.
+Voci chiare è attivo, e con esso l'equalizzatore
+Prima scegli dei preset, in Pulsanti e gesti.
+Preset successivo li scorre uno dopo l'altro. Lo trovi come riquadro, come pulsante e tenendo premuta l'icona dell'app.
+Tieni premuto per l'originale, a volume simile
+Più forte spesso sembra meglio, anche quando non lo è. Questo riproduce il suono originale circa allo stesso volume, per confrontare il suono in sé. Il volume è una stima e può differire. Nel dubbio, l'originale è un po' più piano.
+Non possibile con questo metodo di amplificazione e queste impostazioni.
+Questo telefono non ha un sensore di movimento adatto.
+Audio disattivato. Alza il volume per sentirlo di nuovo.
+Fino a 100 è il volume multimediale. Da 101 a 200 è volume pieno con sempre più amplificazione.
+Così un tocco sbagliato non ferma l'amplificazione.
+Con il doppio tocco, dopo un tocco singolo il pannello si apre un attimo più tardi.
+Scorri veloce dal lato verso il centro dello schermo per il preset successivo, o al contrario per il precedente. Trascina piano per spostare il pulsante.
+Il pulsante ricorda dove lo hai messo in ogni app. Serve l'accesso ai dati di utilizzo.
+Per sapere quale app è aperta, DownBooster ha bisogno dell'accesso ai dati di utilizzo. Lo usa solo per scegliere il posto del pulsante, e nulla lascia il telefono. Nella pagina seguente, scegli DownBooster e consentilo.
+Facoltativo. Solo per vedere quale app è aperta quando scegli le app da amplificare, o quando il pulsante mobile ha un posto diverso in ogni app.
+Nascondi i dettagli funziona solo se il telefono nasconde le notifiche private sulla schermata di blocco. Non mostrarla funziona sempre se è impostato un blocco schermo.
+Scegli fino a tre pulsanti. Ferma disattiva DownBooster. Il timer di spegnimento parte da 30 minuti e ogni altro tocco ne aggiunge 10. Troppo forte abbassa subito di 6 dB. Non sento attiva o disattiva Voci chiare.
+C'è posto solo per tre. Rimuovine prima uno.
+Altrimenti apre il pannello audio. Ci sono due riquadri: uno attiva e disattiva l'amplificazione, l'altro passa al preset successivo. Aggiungili modificando le impostazioni rapide del telefono.
+A 0% i widget non hanno sfondo. Ci sono tre dimensioni.
+Scuoti con decisione il telefono alcune volte. Per risentire, alza il volume. Questo e il prossimo funzionano solo con l'amplificazione attiva, usano un po' di batteria e su alcuni telefoni si fermano a schermo spento.
+Appoggia il telefono sullo schermo per un secondo. Sollevandolo il suono non riparte, così nulla è forte all'improvviso.
+Premi insieme i due tasti per un momento. Sostituisce riproduci o pausa delle scorciatoie qui sopra. Tenerli più a lungo resta una funzione di Android.
+Disegnaci sopra per cambiare il suono. Tocca il nome sotto per il preset successivo.
+Tenendo premuto un cursore o pulsante del pannello non lo si sposta più.
+Automatico chiude il pannello dopo qualche secondo se lo hanno aperto i tasti volume. Altrimenti resta finché non tocchi fuori.
+Ognuno ha le sue impostazioni. L'amplificazione non è indicata, perché parte da 0 a meno che DownBooster non la ricordi. I singoli dispositivi con un proprio nome possono differire.
+Copia qui prende il suono in uso ora, senza l'amplificazione.
+Sostituisce equalizzatore, bassi e altre impostazioni audio di %1$s con quelle in uso ora.
+Invece di fermarsi a metà, aspetta la fine del brano, fino a 15 minuti. Il lettore deve dire ad Android quanto dura il brano; la radio non finisce. L'amplificazione sfuma comunque prima.
+Android dice quanto manca a un brano solo alle app che possono vedere le notifiche. DownBooster non ne legge nessuna: da Android 12 in poi chiede anche ad Android di non inviargliene. L'accesso serve solo a chiedere durata e posizione del brano quando il timer sta per finire.\n\nScegli DownBooster nell'elenco e consentilo.
+Senti di più le note più profonde. I piccoli altoparlanti non le riproducono e possono distorcere.
+Meno vibrazioni profonde, per esempio dalle esplosioni nei film. Il resto è più pulito.
+Batteria e basso colpiscono di più. Troppo suona rimbombante.
+Batteria e basso sono più leggeri. Troppo poco suona sottile.
+Voci e strumenti suonano più pieni e vicini. Troppo suona come un telefono.
+Voci e strumenti arretrano. Troppo poco suona vuoto.
+Le parole si capiscono meglio. Troppo stanca.
+Il suono è più morbido e meno stancante, ma le parole si capiscono meno.
+Piatti e piccoli dettagli spiccano. Troppo suona pungente e sibila.
+Meno fruscio e asprezza. Troppo poco suona spento.
+Questa curva è piatta, o quasi. Lascia il suono com'è.
+A questa curva si aggiungono potenziamento bassi, punti precisi e correzione cuffie. La linea sottile sopra le barre mostra il tutto.
+Gli altoparlanti del telefono non riproducono note così profonde. Tanti bassi possono farli distorcere. Meglio le cuffie.
+%1$s è alzato di %2$s. È molto forte e può distorcere. La metà spesso suona meglio.
+Due bande vicine sono molto distanti, il che può suonare innaturale. Aiuta «Ammorbidisci» negli strumenti curva.
+Questa banda è bloccata. Puoi sbloccarla negli strumenti curva.
+Qui compaiono le curve che hai ascoltato per qualche secondo e poi cambiato.
+Scegli un orecchio sopra le barre, poi cambia la sua curva. Anche preset e strumenti curva cambiano solo quell'orecchio. Punti precisi e correzione cuffie valgono per entrambi. Per distinguere le orecchie, la musica deve essere stereo.
+Righe che DownBooster non può usare e ha ignorato: %1$d. Il risultato può differire dall'originale.
+Ogni cuffia cambia un po' il suono. Una correzione basata su misure lo compensa. Agisce sotto il tuo equalizzatore, quindi la tua curva resta com'è. Resta attiva anche con l'equalizzatore spento.
+Salvata solo per %1$s, collegato ora.
+Salvata per questo tipo di collegamento. Il telefono non sa quali cuffie siano, quindi le altre senza nome ricevono la stessa correzione.
+Ora il suono esce dall'altoparlante del telefono. Collega prima le cuffie, o la correzione viene salvata per l'altoparlante.
+%1$s. Filtri o punti: %2$d. Tutto è abbassato di %3$.1f dB, così la correzione non può rendere più forte nessun tono.
+Non contiene impostazioni ParametricEQ né GraphicEQ.
+Il progetto libero AutoEq ha correzioni per migliaia di cuffie. Trova lì il tuo modello esatto e copia il testo ParametricEQ o GraphicEQ, o salva il file. DownBooster stesso non va mai online.
+Trascina un punto dove vuoi cambiare il suono. Toccalo due volte per riportarlo a 0. I punti lavorano insieme alle bande dell'equalizzatore.
+I telefoni reali lavorano a passi di circa 94 Hz, alcuni di 47 Hz. Perciò sotto circa 300 Hz, la parte ombreggiata, i piccoli dettagli non si possono mantenere: le forme strette si allargano e indeboliscono, e quelle vicine si fondono.
+Curva con punti precisi: %1$d. Usa i comandi qui sotto.
+Abbassa questo di quanto sale il tuo punto più alto. Così la musica forte mantiene la forza senza distorsione.
+Qualcosa non suona bene? Sistemalo passo dopo passo
+Riproduci musica o un video che conosci bene. Scegli una cosa e senti subito il cambiamento. Nulla va perso: puoi sempre tornare indietro.
+Non suona nulla. Avvia prima della musica, o non sentirai il cambiamento.
+Qui non può cambiare nulla. Le bande sono bloccate o già al limite.
+Lo senti con la modifica. Ascolta prima
+Lo senti come prima. Ascolta la modifica
+Va meglio? Ascolta ciò che ti dava fastidio. All'inizio un suono più piano può sembrare peggiore.
+Attiva anche Voci chiare, che alza il parlato debole
+Il basso ronza e copre tutto il resto. Questo abbassa le note che rimbombano.
+Tutto si impasta, come dietro una tenda. Questo crea spazio tra bassi e voci.
+Mancano batteria e basso. Gli altoparlanti del telefono non riproducono note profonde, quindi qui si alzano le più basse che riescono a fare.
+Musica o rumore coprono le parole. Questo alza ciò che le rende chiare e abbassa ciò che le copre.
+Il suono è piccolo e senza calore. Questo riempie la zona di voci e strumenti.
+Le voci suonano schiacciate, come nasali. Questo abbassa il centro del suono.
+Le parti forti fanno male o stancano. Questo ammorbidisce la zona a cui le orecchie sono più sensibili.
+Ogni «s» e ogni piatto spicca. Questo abbassa solo quella zona stretta.
+Il suono sembra sotto una coperta. Questo riporta i dettagli acuti.
+Contrasto, comandi grandi, una mano, meno movimento
+Per chi non distingue bene alcuni colori. La parte forte di un indicatore ha anche righe o una linea più spessa. Vale per le immagini dello spettro «Picco e media» e «Lancetta».
+Testi e pulsanti di questa app. Su schermo stretto crescono solo finché tutto ci sta ancora.
+Più facile da raggiungere con il telefono in una mano.
+Sfrutta lo spazio di un tablet, o del telefono in orizzontale. Su schermo stretto non cambia nulla.
+Scorri veloce di lato, ovunque tranne che su un cursore o una manopola.
+Con una tastiera: sinistra e destra muovono un cursore, Pagina su e Pagina giù di più, e Home lo porta al minimo. Ctrl con 1, 2, 3 o 4 apre una scheda.
+Un tema per la modalità chiara, un altro per quella scura
+Scegli un'immagine e il tuo tema ne prende i colori. L'immagine non viene conservata.
+Un file contiene i colori e le immagini di manopole e spettro. Un file con colori che nasconderebbero qualcosa non viene accettato.
+Sostituisce il tema che hai creato.
+Icona, lucertola, giorni speciali, immagine di avvio
+La schermata Home può metterci un attimo. Se avevi messo lì l'icona, forse dovrai rimetterla.
+Vive sotto la pagina Amplifica e cammina fino al tuo livello di amplificazione. Dorme quando l'amplificazione è spenta e si protegge le orecchie quando è molto alta. Balla anche come immagine dello spettro e sta sul pannello audio. Ogni tema ha la sua lucertola.
+Qualche secondo di neve, pipistrelli, cuori o coriandoli all'apertura dell'app: a dicembre e inizio gennaio, a fine ottobre, il 14 febbraio e a Capodanno.
+Tutte le immagini seguono la musica com'è prima dell'amplificazione. «Picco e media», «Lancetta», «Vulcano» e «Lucertola ballerina» ne mostrano il volume, le altre le note basse e alte.
+Mostra l'amplificazione da 0 a 11 invece che in percentuale. Non diventa più forte di prima.
+I suoni dei tasti del tuo telefono, a ogni passo. Muto quando il telefono lo è.
+Contate da quando lo attivi, e solo su questo telefono. I tempi sono approssimativi.
+Può succedere qualcosa quando porti la manopola esattamente al 100% o al massimo. Il suono non cambia per niente.
+Schermata di caricamento saltata. Non c'era nulla da caricare.
+Quando un effetto non funziona, prima arriva una piccola poesia. Il vero motivo è sempre sotto.
+È tutto a posto. Qui non c'è altro da fare.\n\nChiudi l'app, metti qualcosa che ami e non guardare i cursori per un'intera canzone.
+DownBooster\nFatto nel tempo libero, gratis per tutti.\n\nCon\nTre barre rosse\nUna lucertola\n\nCon l'aiuto di\nAndroid, Kotlin e Shizuku\n\nE soprattutto\nTu, e chi ha fatto la musica che stai per ascoltare.\n\nNessuna pubblicità è stata guardata per realizzare questa app.
+Per guardare serie TV, prima il parlato
+Per i giochi: meno rombo, più della zona dei passi
+Per la pioggia e altri suoni per addormentarsi, senza fruscio
+Rilassato, quando non c'è nulla da coprire
+Toglie un po' del suono vuoto della tazza
+Ridà chiarezza quando l'altoparlante è coperto
+Ridà la chiarezza che una custodia toglie
+Si sale, con un altoparlante minuscolo sul soffitto
+Niente trovato. Prova un'altra parola, come bassi, caldo, chiaro o morbido.
+Prima attiva l'amplificazione. Poi potrai ascoltare un preset senza sceglierlo.
+Imposta anche bassi, virtualizzatore e Voci chiare come sono ora
+Salva anche bassi, virtualizzatore e Voci chiare
+Incolla un preset condiviso, una curva GraphicEQ o una lista di filtri di Equalizer APO o AutoEq.
+Quel testo non contiene preset utilizzabili.
+D'ora in poi, i preset che sarebbero più forti vengono abbassati. Di quanto è una stima, perché dipende da musica e altoparlante. Nulla viene reso più forte.
+Inquadra questo con la fotocamera di un altro telefono e copia il testo. In DownBooster su quel telefono, apri Preset, tocca il menu in alto e scegli Aggiungi da testo. Le note non vengono condivise.
+Questo preset è troppo lungo per un codice QR. Puoi condividerlo come testo.
+L'importazione legge file di DownBooster, curve GraphicEQ e liste di filtri di Equalizer APO e AutoEq.
+Tocca un preset per usarlo.\n\nTienilo premuto per ascoltarlo. Lascia e torna il tuo suono.\n\nI tre puntini accanto a un preset hanno tutto il resto, come preferiti, condivisione e cartelle.\n\nLa ricerca trova nomi, note e cartelle, e anche parole per il suono: bassi, profondo, caldo, chiaro, brillante, morbido, leggero o quieto.\n\nI preset per luoghi e situazioni sono punti di partenza. Non sono misurati sul tuo telefono.
+Una scena è un suono con un nome. Le regole possono cambiare il suono da sole, ma solo con l'amplificazione attiva. Quando è spenta, qui nulla fa niente.
+Nulla ha cambiato il suono da solo dall'avvio dell'app.
+Hai cambiato tu il suono, quindi resta così
+L'amplificazione usata l'ultima volta a questo volume
+Salva insieme amplificazione, equalizzatore e volumi
+Tocca una scena per usarla, modificarla o eliminarla. Ogni scena entra in dissolvenza in due secondi.
+Eliminare questa scena? Anche le regole che la usano vengono eliminate.
+L'amplificazione è più bassa che nella scena, per il massimo che consenti ora.
+Android non ha permesso di cambiare uno dei volumi. Il motivo può essere Non disturbare.
+Un po' più forte, con bassi e voci più chiari sopra il rumore della strada. Sceglila prima di guidare.
+Alza il parlato debole e abbassa il rombo, per conferenze e lezioni registrate da lontano.
+Uniforma la voce di chi legge e addolcisce i suoni pungenti, per ascolti lunghi.
+Senza amplificazione, così le parti piano e forti restano diverse come sono state registrate.
+Più bassi e un po' di amplificazione. L'amplificazione non può superare +6 dB finché non scegli un'altra scena o spegni l'amplificazione. Quanto sia forte dipende comunque dall'altoparlante, quindi tienilo a una certa distanza.
+Rende più udibili le voci molto deboli. I suoni forti improvvisi vengono frenati, ma non del tutto, quindi inizia a volume basso.
+Nessuna amplificazione e nessun basso in più, perché gli apparecchi acustici adattano già il suono. Uniforma solo il parlato debole e forte. Non è un'impostazione medica.
+Quando valgono più regole, conta la più alta nell'elenco. Spostala con le frecce. Quando una regola finisce, torna il tuo suono. Se cambi il suono tu, la tua modifica resta.
+Le regole non amplificano mai oltre +12 dB, e il volume sale piano. Per risparmiare batteria, DownBooster guarda quale app è aperta solo quando inizia un suono. Ogni app dichiara il tipo di suono che riproduce, e alcune sbagliano o non lo dicono.
+Per sapere quale app è aperta, DownBooster ha bisogno dell'“accesso ai dati di utilizzo”. Lo attivi nelle impostazioni del telefono. Ciò che vede resta su questo telefono.
+Inizio e fine non possono essere uguali.
+Dopo tutto torna com'era. Se nel frattempo cambi il suono, la tua modifica resta e il tempo non conta più.
+Per prestare il telefono. Le modifiche ad amplificazione, equalizzatore ed effetti non vengono salvate, e il tuo suono torna quando la disattivi. Le regole aspettano. Volumi e altre impostazioni non sono protetti.
+Pausa per chiamate, riposo orecchie, batteria
+Anche per le chiamate via internet. Su Android 11 e precedenti, si notano solo le chiamate che interrompono qualcosa in riproduzione.
+Ricorda l'amplificazione scelta a ogni volume e la riporta piano quando torni a quel volume, fino a +12 dB. Disattivandolo vengono dimenticate.
+Conta il tempo in cui qualcosa suona con l'amplificazione attiva. Una pausa di 10 minuti lo azzera. Non misura quanto è forte.
+Le notifiche di DownBooster sono disattivate, quindi i promemoria non possono apparire.
+Stai ascoltando da circa %1$d minuti. Un po' di silenzio fa bene alle orecchie.
+Non suona nulla da circa %1$d minuti.
+Ogni dispositivo può avere la sua amplificazione massima.
+Limita l'amplificazione su tutti i dispositivi. L'equalizzatore può solo abbassare i suoni, e il potenziamento bassi resta spento. Questa pagina, i dispositivi, il reset e il ripristino richiedono il PIN. Ciò che il bambino cambia nel suono viene dimenticato quando togli il blocco.\n\nNon limita il volume del telefono, e chi può aprire le impostazioni del telefono può eliminare l'app o i suoi dati.
+Almeno 4 cifre. Se lo dimentichi, l'unica soluzione è cancellare i dati dell'app nelle impostazioni del telefono, il che elimina tutto ciò che hai salvato qui.
+I due PIN sono diversi. Nulla è stato bloccato.
+Il blocco bambini non consente più di %1$s.
+Hai limitato questo dispositivo a %1$s in I miei dispositivi.
+Ogni dispositivo ha il suo suono. Toccane uno per cambiargli nome, limitarne l'amplificazione o condividere un suono. I dispositivi Bluetooth e USB compaiono quando cambi il suono mentre riproducono.
+Questo dispositivo userà d'ora in poi il suono dell'altro, e il suo viene eliminato. Le modifiche su uno valgono per entrambi.
+Ciò con cui parte un dispositivo Bluetooth o USB al primo uso.
+Permette a un'app di automazione di controllare l'amplificazione. Possono farlo solo le app a cui dai la chiave segreta, e mai oltre +12 dB.
+Nell'altra app, invia un intent come broadcast:\n\nAction: %1$s\nPackage: %2$s\nClass: %3$s\nExtra “key”: %4$s\nExtra “do”: una di queste parole\nExtra “value”: solo dove indicato\n\non: attiva l'amplificazione\noff: la disattiva\npause, resume: ferma e riprendi\nboost: value è l'amplificazione in dB, da 0 a 12\nscene: value è il nome di una scena\ntimer: value sono i minuti prima dello spegnimento, 0 per mai\n\nNon dare la chiave a nessun altro. I comandi vengono rifiutati in modalità ospite e con il blocco bambini. Android spesso vieta di attivare l'amplificazione con DownBooster in background; tutto il resto funziona quando è attiva. Puoi vedere cosa è successo in “Perché il suono è cambiato?”.
+Crea una nuova chiave (la vecchia non funziona più)
+Un comando da un'altra app non ha funzionato: %1$s
+Un'altra app ha inviato un comando con una chiave errata. È stato rifiutato.
+Volume per app, scene, regole, blocco bambini, modificatore di voce
+• Nuovi strumenti audio: affina il suono, pulisci passo dopo passo un suono impastato o sibilante, curve separate per orecchio, punti precisi e correzione cuffie.\n\n• L'elenco dei preset ha più preset, ricerca, cartelle e codici QR per condividerli.\n\n• Scene e regole cambiano il suono in base ad app, dispositivo o ora. Un blocco bambini limita l'amplificazione.\n\n• “Perché non si sente nulla?” nelle Impostazioni cerca il motivo e ti guida alla soluzione.\n\n• La pagina Test trova vibrazioni, misura il ritardo Bluetooth, regola l'altoparlante e molto altro.\n\n• Il timer di spegnimento può far finire il brano. Notifica, widget, riquadri e pulsante mobile fanno di più.\n\n• Si può cercare nelle impostazioni. Tienine premuta una per sapere cosa fa. Un punto segna ciò che hai cambiato.\n\n• I backup possono avere una password, e l'app conserva una copia delle impostazioni prima di ogni aggiornamento.\n\n• Novità: modalità semplice, configurazione facile, più temi, manopole e immagini dello spettro, e una lucertola.
+Tieni premuta un'impostazione per sapere cosa fa. Un punto segna ciò che hai cambiato.
+Salva, ripristina, vedi le modifiche, azzera
+Queste differiscono da una nuova installazione. Toccane una per leggerne o rimetterla.
+Tutte le impostazioni sono come in una nuova installazione.
+Fin dove arriva il comando di amplificazione. Oltre +12 dB il suono può distorcere, e può danneggiare l'udito e l'altoparlante.
+Quanto sono forti il potenziamento bassi e i sub-bassi con i comandi al 100%.
+Mostra un avviso prima che l'amplificazione superi +12 dB per la prima volta. Finché non lo accetti, si ferma lì.
+Quanto vibra il telefono quando giri un comando.
+Colori più forti per testo, bordi e comandi.
+Il testo grande mostra la percentuale e quello piccolo i dB. Di norma è il contrario.
+Pulsanti riproduci, pausa, successivo e precedente in fondo alle pagine Amplifica ed Equalizzatore.
+Cursori più alti si regolano con più precisione. Quelli più piccoli lasciano più spazio al resto.
+L'aspetto del pannello audio. Non ha effetto sul suono.
+Mostra solo il comando di amplificazione e l'interruttore on/off. Le altre impostazioni restano come sono.
+Risparmia un po' di batteria: niente barre dello spettro, luce pulsante o pagine animate. Il suono resta uguale.
+Lascia aperta questa pagina mentre provi. Continua a cercare.
+Non trovo nulla che renda muto il telefono. Il volume nell'app che riproduce, o il video stesso, potrebbe essere a zero.
+DownBooster ha silenziato il volume multimediale perché il telefono è in silenzioso o vibrazione.
+Non disturbare è su silenzio totale. Blocca anche la musica.
+È in corso una chiamata, o un'app che usa il microfono come una chiamata. La musica può essere muta o molto bassa finché non finisce.
+Il suono va a %1$s, non all'altoparlante del telefono. È acceso, vicino a te e con il volume alzato?
+Il suono va a un cavo o dispositivo USB, non all'altoparlante del telefono. Stacca la spina e reinseriscila. Se non c'è nulla collegato, potrebbe esserci polvere nella presa.
+In DownBooster hai messo a zero il volume di %1$s.
+Il bilanciamento è tutto a sinistra. Il lato destro è muto o quasi.
+Il bilanciamento è tutto a destra. Il lato sinistro è muto o quasi.
+Android riproduce lo stesso su entrambi i lati (audio mono), quindi surround e curva dell'orecchio destro non si sentono come previsto.
+Il bilanciamento di Android non è al centro. Si somma a quello di questa app.
+L'equalizzatore rende tutto molto più piano.
+“%1$s” funzionava su questo telefono. Ora è in uso un altro metodo di amplificazione.
+L'amplificazione è in pausa. Senti il suono originale.
+DownBooster è spento, quindi ora non cambia nulla nel suono.
+Mette in pausa le altre app per qualche secondo. Se senti un ronzio, il telefono funziona e il problema è nell'app che dovrebbe suonare.
+Il ronzio non può suonare ora. Forse c'è una chiamata.
+Se anche il ronzio è muto, riavvia il telefono. Poi prova senza cuffie e senza una custodia che copre l'altoparlante.
+Toglie tutti gli effetti di DownBooster e li ricrea. Le impostazioni restano. Il suono torna lentamente.
+DownBooster è spento, quindi non ha effetti che potrebbero essere guasti. Attivalo prima, se manca l'amplificazione.
+Tutti gli effetti sono stati rimossi e ricreati. Aiuta quando il telefono o un'altra app li ha disturbati.
+Il telefono li ha accettati tutti. Se non senti ancora differenza, usa la pagina Test.
+Il problema persiste. Chiudi le altre app audio o riavvia il telefono. Se non basta, segnalalo.
+Gli ultimi arresti anomali, dal più recente. Restano sul telefono a meno che tu non li condivida.
+DownBooster si è arrestato due volte subito dopo l'avvio. Il motivo può essere una tua impostazione, quindi ora funziona come nuovo. Le tue impostazioni sono ancora salvate, ma non in uso. Le modifiche fatte ora si perdono quando avvii normalmente.\n\nPuoi riprovare le tue impostazioni o tornare a una loro copia precedente.
+DownBooster conserva da solo copie prima di ogni aggiornamento e di ogni ripristino. Restano su questo telefono.
+Non c'è ancora una copia. La prima viene fatta prima del prossimo aggiornamento dell'app.
+Non è stato possibile salvare una copia delle impostazioni. La memoria potrebbe essere piena. Le impostazioni non sono state modificate.
+Con una password, nessuno può leggere il file senza di essa. Se la dimentichi, il file non si può più aprire. Lascia vuoti entrambi i campi per salvare senza.
+Le due password sono diverse. Nulla è stato salvato.
+Nulla è stato salvato, perché nel frattempo la password è stata dimenticata. Riprova. Puoi eliminare il file vuoto.
+Amplificazione e suono (uscite e dispositivi: %1$d)
+Questo è nel file. Ciò che scegli sostituisce quello che hai ora, il resto rimane. L'app si riavvia con l'amplificazione spenta. Una copia delle impostazioni attuali resta in “Impostazioni precedenti”.
+Non è stato scelto nulla, quindi nulla è cambiato.
+“%1$s” è stato fatto per %2$s. Qui può suonare male.
+Un aggiornamento può cambiare come il telefono tratta gli effetti audio. Il test mostra se l'amplificazione arriva ancora all'altoparlante.
+Metti della musica. Poi gira lentamente il comando grande finché è abbastanza forte. L'interruttore in alto accende e spegne tutto.
+Vacci piano. Un suono molto forte può danneggiare l'udito e l'altoparlante. Se gracchia, abbassa un po' l'amplificazione.
+Nessun suono, o nessuna differenza? Tocca l'ingranaggio in alto, poi “Perché non si sente nulla?”.\n\nQualcosa è difficile da sentire, come il parlato? La configurazione facile fa alcune domande e regola il suono per te.
+DownBooster in una pagina\n\n1. Riproduci musica o un video.\n2. Apri DownBooster e gira il comando grande finché è abbastanza forte. 0 dB è il suono normale.\n3. L'interruttore in alto attiva e disattiva l'amplificazione. “Ascolta l'originale” serve a confrontare.\n4. Equalizzatore: scegli un preset, o alza e abbassa tu i suoni gravi e acuti.\n5. Fatichi a seguire il parlato? Nella pagina Equalizzatore, tocca “Piano e forte” e scegli “Voci chiare”.\n6. L'amplificazione continua quando esci dall'app. La notifica ha pulsanti per più forte, più piano e ferma.\n7. Nessun suono? Tocca l'ingranaggio, poi “Perché non si sente nulla?”.\n\nAttenzione: un suono forte a lungo danneggia l'udito. Se gracchia, abbassalo.\n\nDownBooster è gratis, senza pubblicità e non può usare internet.
+Chiede cosa fai fatica a sentire e regola l'equalizzatore di conseguenza. Non è un test dell'udito.
+L'equalizzatore verrà regolato per questo. Sostituisce la tua curva per l'uscita in uso. L'amplificazione resta com'è.
+Lato destro più piano, così spicca il sinistro
+Lato sinistro più piano, così spicca il destro
+Metti qualcosa che conosci e ascolta un momento. Potrai cambiare tutto più tardi nella pagina Equalizzatore.
+Musica e film mettono suoni diversi a sinistra e a destra. Con un solo orecchio, o un solo auricolare, ne perdi alcuni.\n\nAndroid può unire i due lati: apri le impostazioni di accessibilità e attiva “Audio mono”. Spesso si trova sotto Udito o Audio.\n\nNon usare il bilanciamento per questo. Abbassa solo un lato e non porta i suoi suoni sull'altro.\n\nSe il tuo udito è peggiorato all'improvviso, rivolgiti subito a un medico.
+Dopo un'ora di ascolto con l'amplificazione, una notifica suggerisce una pausa. Dieci minuti di quiete fanno ripartire l'ora. La pagina Scene offre altri tempi.
+Cambia una cosa alla volta e ascolta. L'altoparlante e ogni paio di cuffie ricordano le proprie impostazioni. Solo i bassi più pieni a basso volume valgono per tutti.
+L'equalizzatore è spento, quindi quasi nulla di questo si sente. Accendilo in cima alla pagina Equalizzatore.
+Questo telefono non ha l'effetto che serve a questi comandi.
+Questo telefono non può trattare separatamente le singole zone del suono. Perciò qui “Addolcisci i suoni pungenti” e “Bassi asciutti”, e “Piano e forte” nella pagina Equalizzatore, non fanno nulla. Il resto funziona.
+Annulla ciò che hai scelto qui per l'altoparlante o le cuffie in uso. I bassi più pieni a basso volume restano come sono.
+Le parti piano e forti restano come sono state fatte.
+Aiuta un po' il parlato debole e lascia la musica quasi com'è.
+Per luoghi rumorosi e parlato difficile da seguire. La musica suona piatta.
+Per podcast e audiolibri. Alza il parlato e abbassa rombo e fruscio intorno. Non è pensato per la musica.
+Frena le esplosioni e alza il parlato, così non devi toccare il volume.
+Uniforma lentamente brani piano e forti. Non può conoscere il brano seguente, quindi i primi secondi possono ancora differire.
+Fa emergere i passaggi delicati, come nella musica classica. Anche il rumore di fondo aumenta.
+Frena le «s» sibilanti e le note penetranti, ma solo quando sono forti.
+Caldo o brillante, suoni pungenti, vecchie registrazioni
+Sposta tutto il suono verso le note basse o alte.
+Suono impastato o spento? Vai a sinistra. Suono sottile? Vai a destra.
+Alza le note più alte, per un suono più aperto.
+Rombo abbassa il ronzio e i colpi più profondi, e con essi i sub-bassi. Registrazione vecchia abbassa anche le note più alte, dove sta gran parte del fruscio. Fruscio e crepitii dentro la musica restano.
+Bassi asciutti, meno gracchiare, più pieno a basso volume
+Mantiene il colpo di un tamburo e accorcia il rimbombo dopo.
+Più basso agisce solo sulle note profonde. Più alto va bene per piccoli altoparlanti. Lo senti quando il potenziamento bassi è alzato.
+Aiuta se un altoparlante gracchia o ronza ad alta amplificazione.
+Le orecchie percepiscono poco i bassi quando il suono è piano. Questo ne aggiunge quando il volume è basso e li toglie man mano che lo alzi.
+Sceglie dove agisce il virtualizzatore. Prima alzalo nella pagina Equalizzatore. Le note più profonde restano sempre al centro.
+L'amplificazione sale in qualche secondo invece di saltare, anche quando la musica riparte dopo una pausa. Abbassarla funziona sempre subito.
+Dopo questo tempo di ascolto con amplificazione, essa scende lentamente, di mezzo dB al minuto. Dieci minuti di quiete, o rialzarla, la ripristinano. Non misura quanto è forte alle tue orecchie.
+Frena i momenti più forti. Delicato è più piano e pulito. Forte è un po' più forte e può gracchiare.
+Abbassa tutto di quanto alza il tuo più forte aumento di equalizzatore o bassi. Più pulito, ma più piano.
+Attacco, rilascio e i valori reali del limitatore
+L'attacco è la velocità con cui un suono forte viene frenato, il rilascio quella con cui finisce. Le zone prima del limitatore seguono in proporzione. Un rilascio breve può suonare ruvido, e un attacco lungo lascia gracchiare i picchi.
+Attiva l'amplificazione per vedere i valori usati dal telefono.
+Letti dal telefono, per il lato sinistro. Android non dice quanto viene frenato in questo momento. Lavora a passi di %1$.0f ms.
+%1$s: da %2$.1f dB, rapporto %3$.1f a 1, attacco %4$.0f ms, rilascio %5$.0f ms, aumento %6$.1f dB
+Questi strumenti producono suoni propri, uno alla volta. Partono piano, usano il volume multimediale e si fermano quando lasci la schermata. L'amplificazione si mette in pausa mentre suonano, tranne quando è lei che provi.
+Non è stato possibile riprodurre il suono. Forse una chiamata o un'altra app sta usando l'uscita.
+Il test è stato interrotto. Il motivo può essere una chiamata, un'altra app o un cambio di uscita o volume. Riprova.
+Prima ascolto la stanza. Silenzio, per favore.
+In ascolto. Silenzio, e non muovere il telefono.
+Il suono non si distingueva abbastanza dal rumore della stanza. Alza un po' il volume multimediale o trova un posto più silenzioso, poi riprova.
+È troppo forte per il microfono, quindi il risultato sarebbe sbagliato. Abbassa il volume multimediale e riprova.
+Controlla che ogni lato suoni per conto suo
+Tre note suonano solo dal lato che scegli.
+I due lati suonano uguali, o uno è più piano? Il telefono potrebbe essere in mono o con un altro bilanciamento. Android non lo dice a questa app, ma puoi guardare nelle impostazioni di accessibilità. Molti altoparlanti Bluetooth e alcuni telefoni hanno un solo altoparlante.
+Una nota, una scansione, note profonde, vibrazioni e acqua nell'altoparlante
+Un solo tono puro. Scegli l'altezza qui sotto. I toni alti sono tenuti più piano per proteggere le orecchie. Se non senti un tono molto alto, non alzare il volume.
+Scorre da 20 a 16000 Hz. Senti dove iniziano e finiscono l'altoparlante o le tue orecchie.
+Scende da 160 a 20 Hz. Tocca “Resta qui” quando non lo senti più. È circa la nota più bassa che puoi sentire con questo altoparlante. Un ronzio al posto di una nota viene dall'altoparlante in difficoltà.
+Sale lentamente da 50 a 1000 Hz. Quando qualcosa vibra, tocca “Resta qui” e tocca gli oggetti vicini finché smette. Puoi regolare l'altezza qui sotto.
+Un tono grave di 30 secondi, che può far uscire qualche goccia dall'apertura dell'altoparlante. Tieni l'apertura verso il basso. Alza lentamente il volume. Non può asciugare l'interno del telefono e non ripara danni. Se il telefono si è bagnato molto, spegnilo e non caricarlo.
+Trova dove questo altoparlante smette di diventare più forte
+Riproduce un ronzio forte quanto la musica e alza l'amplificazione passo dopo passo, fino al massimo che consenti ora. Il microfono sente quanto diventa davvero più forte. Il suono si fa forte, quindi non tenere il telefono vicino alle orecchie. Dopo l'amplificazione torna come prima. Funziona con l'altoparlante del telefono, al volume multimediale attuale.
+Oltre %1$s, questo altoparlante non diventa quasi più forte. Fino a lì guadagni davvero %2$s.
+È diventato più forte fino in fondo, di %1$s in totale. A questo volume multimediale il limite non è stato raggiunto.
+A questo volume multimediale l'amplificazione non rende più forte questo altoparlante. È già al limite.
+Amplificazione massima cambiata. Vale anche per le cuffie. Puoi cambiarla nelle Impostazioni.
+Il microfono suggerisce una curva dell'equalizzatore
+Riproduce note tutte ugualmente forti e ascolta quali risultano troppo forti o troppo deboli. Metti il telefono dove ascolti, in una stanza silenziosa. I microfoni dei telefoni non sono strumenti di misura: hanno un loro suono, che qui nessuno può sottrarre. Prendi il risultato come punto di partenza e fidati delle tue orecchie.
+Questa curva compensa una parte di ciò che ha sentito il microfono. Le note troppo profonde per l'altoparlante non vengono alzate.
+Ciò che sente il microfono serve solo per questo risultato. Non viene salvato, e questa app non ha accesso a internet.
+Suggerisce una curva delicata per le tue orecchie. Non è un test medico.
+Questo non è un test medico e non può rilevare né escludere una perdita dell'udito. Se ti preoccupa il tuo udito, consulta un medico.\n\nUsa le cuffie in una stanza silenziosa. Ogni tono parte muto e sale a piccoli passi. Tocca “Lo sento” appena lo noti. Ci sono 12 brevi turni. Se non senti nulla, aspetta. Il risultato dipende anche dalle cuffie e non viene salvato.
+Non c'era ancora nulla da sentire. Lo stesso tono ricomincia.
+Questa curva alza leggermente i toni che hai notato tardi rispetto agli altri.
+Alcune risposte erano molto distanti, quindi può essere imprecisa. Aiuta una stanza più silenziosa.
+Registra l'altoparlante senza e con amplificazione
+Riproduce un po' di musica due volte, prima senza e poi con l'amplificazione e l'equalizzatore attuali, e le registra col microfono. Poi puoi confrontarle. Funziona con l'altoparlante del telefono.
+Per circa 13 secondi il microfono registra tutto nella stanza, voci comprese. Le registrazioni non vengono salvate: spariscono quando lasci la schermata.
+Con l'amplificazione è stato %1$s rispetto a prima. Le due registrazioni si riproducono con la stessa impostazione, quindi la differenza è reale.
+Con quanto ritardo arriva il suono nelle cuffie
+Prima fa bip l'altoparlante del telefono, poi le cuffie o l'altoparlante Bluetooth. Il microfono sente quanto arriva dopo il secondo. Tieni un auricolare proprio contro il microfono in basso sul telefono. Ciò che sente serve solo per il risultato e non viene salvato.
+Collega prima cuffie Bluetooth o con filo.
+Ascolto delle cuffie. Tieni un auricolare contro il microfono.
+Circa %1$d ms dopo l'altoparlante del telefono. Sotto 40 ms quasi nessuno lo nota. Le app video spesso nascondono il ritardo, i giochi no.
+I bip non si sono sentiti bene da entrambi, quindi non c'è risultato. Alza un po' entrambi e riprova, o usa la luce qui sotto.
+Senza microfono: la luce lampeggia una volta al secondo. Muovi il cursore finché lampo e bip coincidono. Il cursore mostra allora il ritardo, con uno scarto di 50 ms.
+Prova i preset o confronta il suono di due dispositivi
+Un breve brano creato da questa app suona in continuazione. Tutte le versioni hanno circa lo stesso volume, così confronti il timbro e non il volume. Le tue impostazioni restano come sono.
+Ogni cuffia o altoparlante ha il suo suono. Confrontane due qui. Senti il loro equalizzatore, bassi e sub-bassi su ciò che è collegato ora, non le cuffie stesse.
+Finora un solo dispositivo ha un suono proprio. Collegane un altro e cambia il suo suono.
+%1$s: bassi %2$d%%, sub-bassi %3$d%%, surround %4$d%%
+Quale parte della musica è stata resa più forte?
+Confronta l'originale con la musica modificata, poi scegli la parte che spicca di più. I bassi profondi si sentono poco dall'altoparlante del telefono, quindi usa le cuffie.
+Abbassa bassi o voci per suonarci sopra
+Abbassa con l'equalizzatore una parte di tutta la musica, così puoi suonarla o cantarla tu. Diventa più debole ma non sparisce, perché altri strumenti condividono la stessa zona. Resta attivo quando esci, finché non lo rimetti a posto.
+Il tono di accordatura suona una nota. Quasi tutta la musica usa un La di 440 Hz.
+Premi più tasti insieme per gli accordi. Il Bluetooth li riproduce in ritardo.
+Un suono uniforme per rilassarsi, con timer
+Solo per comfort. Non è una cura per disturbi del sonno, acufeni o altro. Tieni il volume basso. Si ferma quando lasci la schermata e sfuma allo scadere del tempo.
+L'uscita in uso e cosa ne dice Android
+La frequenza abituale è quella dell'uscita principale del telefono. Android non dice alle app a quale frequenza o qualità trasmette davvero il Bluetooth.
+Scegli la parte da tenere. Viene salvata come nuova registrazione, e l'originale resta.
+Entrambi seguono lo spettro nella pagina Amplifica, quindi ne hanno bisogno e funzionano solo mentre quella pagina è aperta.
+Salvala come preset e la ritrovi con un tocco.
+Nessuno dei due telefoni ha bisogno di internet per questo. Senza fotocamera, puoi inviare il testo come preferisci.
+Inquadra questo con la fotocamera dell'altro telefono e copia il testo. In DownBooster su quel telefono, scegli “Impostazioni da testo” e incollalo.
+Hai salvato troppo per un codice QR. Condividilo come testo, o usa “Salva tutte le impostazioni” per un file.
+Quel testo non contiene impostazioni di DownBooster.
+Oggi DownBooster ha un anno in più. Grazie di essere qui.
 Perché non è più forte?
 Alcuni telefoni ignorano l'effetto offerto da Android. In Impostazioni scegli il metodo Avanzato, poi misura la differenza nella pagina Test.
 Perché c'è poca differenza sopra +12 dB?

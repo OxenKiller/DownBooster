@@ -7,6 +7,7 @@ import android.graphics.Canvas
 import android.graphics.Paint
 import android.os.Build
 import android.os.Bundle
+import android.os.SystemClock
 import android.util.AttributeSet
 import android.view.KeyEvent
 import android.view.MotionEvent
@@ -19,6 +20,7 @@ import android.widget.SeekBar
 import kotlin.math.abs
 import kotlin.math.atan2
 import kotlin.math.cos
+import kotlin.math.exp
 import kotlin.math.hypot
 import kotlin.math.min
 import kotlin.math.roundToInt
@@ -50,6 +52,8 @@ class KnobView(context: Context, attrs: AttributeSet?) : View(context, attrs) {
         set(new) { if (field != new) { field = new; invalidate() } }
     var lit = true
         set(new) { if (field != new) { field = new; invalidate() } }
+    /** From this step on, the knob feels heavier: it needs twice as long a turn and vibrates harder. */
+    var heavyFrom = Int.MAX_VALUE
     var onTurn: (Int) -> Unit = {}
     var onRelease: () -> Unit = {}
 
@@ -76,12 +80,30 @@ class KnobView(context: Context, attrs: AttributeSet?) : View(context, attrs) {
 
     private val painter = Looks.knob.takeIf { it != KnobStyle.PLAIN }?.let { KnobPainter(context, it) }
 
+    private var beat = 0f
+    private var beatAt = 0L
+
+    /** Swells a little and shrinks back, in time with the music. */
+    fun pulse(strength: Float) {
+        beat = strength
+        beatAt = SystemClock.uptimeMillis()
+        invalidate()
+    }
+
+    private fun swelling(): Float {
+        if (beat == 0f) return 1f
+        val left = beat * exp(-(SystemClock.uptimeMillis() - beatAt) / 120f)
+        if (left < 0.02f) beat = 0f
+        postInvalidateOnAnimation()
+        return 1 + 0.045f * left
+    }
+
     private val radius get() = min(width - paddingLeft - paddingRight, height - paddingTop - paddingBottom) / 2f * 0.95f
 
     override fun onDraw(canvas: Canvas) {
         val x = width / 2f
         val y = height / 2f
-        val r = radius
+        val r = radius * swelling()
         val on = lit && isEnabled
         val color = if (on) accent ?: context.themeColor(R.attr.obAccent) else context.themeColor(R.attr.obTextDim)
         val part = if (max == 0) 0f else value.toFloat() / max
@@ -142,7 +164,8 @@ class KnobView(context: Context, attrs: AttributeSet?) : View(context, attrs) {
                 val moved = (angle - lastAngle + 540) % 360 - 180
                 // Near the centre a tiny movement is a huge angle, so ignore it.
                 if (hypot(dx, dy) > radius * 0.25f) {
-                    position = (position + moved / SWEEP * max).coerceIn(0f, max.toFloat())
+                    val heavy = position + moved / SWEEP * max > heavyFrom && moved > 0
+                    position = (position + moved / SWEEP * max / if (heavy) 2 else 1).coerceIn(0f, max.toFloat())
                     val new = position.roundToInt()
                     if (new != value) {
                         turnTo(new)
@@ -180,7 +203,7 @@ class KnobView(context: Context, attrs: AttributeSet?) : View(context, attrs) {
         if (target == value) return
         value = target
         onTurn(target)
-        Vibes.turned(context, target / max.toFloat())
+        Vibes.turned(context, if (target > heavyFrom) 1f else target / max.toFloat())
         KnobSound.turned(context)
     }
 

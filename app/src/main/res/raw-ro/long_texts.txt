@@ -71,7 +71,6 @@ Cât schimbă o apăsare pe + sau −. Pasul de volum se aplică și butoanelor 
 Oprește sunetul media pe difuzor cât timp telefonul este pe silențios sau vibrații. Funcționează cât amplificarea sau panoul butoanelor de volum e pornit.
 Mai multe benzi oferă un control mai fin. Metoda Avansată le redă pe toate; celelalte le potrivesc cu benzile telefonului. Pe unele telefoane, cele mai joase benzi se suprapun parțial.
 Opțional. Doar pentru a coborî volumul soneriei sau al notificărilor până la silențios.
-Opțional. Doar pentru a vedea ce aplicație e deschisă când alegi aplicațiile de amplificat.
 Opțional și poate fi acordată doar de pe un computer. Găsește sunetul fiecărei aplicații, pentru a le amplifica separat.
 Desenează pe axa timpului: de la stânga la dreapta sunt 2 secunde, mai sus înseamnă mai puternic. Sau construiește-l din butoane, câte o zecime de secundă.
 Desenează pe axa timpului: de la stânga la dreapta sunt 2 secunde. Acest telefon vibrează cu o singură putere, deci slab, mediu și puternic se simt la fel.
@@ -92,7 +91,6 @@ Conectează telefonul la un computer cu depanarea USB și rulează asta acolo. A
 Opțional. Doar dacă folosești aplicația Shizuku: DownBooster îi poate cere modificările pe care le alegi.
 %1$s poate să nu funcționeze: Android încă păstrează efecte dinainte ca aplicația să fie oprită. Repornește telefonul sau amplifică aplicații individuale.
 Adaugă-le, elimină-le sau mută-le. Fără Închide, atinge oriunde în afara panoului pentru a-l închide.
-Mai multe aplicații simultan, volum pe aplicație, modificator de voce
 Buton flotant, panou de sunet, butoane de volum
 Raportează o problemă, sfaturi, întrebări, licență
 Număr de benzi, presetări salvate, import, copiere
@@ -111,6 +109,336 @@ Butonul flotant este oprit. Îl poți porni din nou în Setări.
 Butonul flotant este ascuns. Revine când deschizi DownBooster.
 Și alt egalizator este pornit pentru %1$s. Se adaugă la ce alegi aici, deci setările pot suna greșit sau pot părea fără efect. Oprește-l din setările %1$s, de obicei la Egalizator, apoi redă din nou.
 Se vor șterge toate setările, presetările salvate, modelele de vibrație și înregistrările vocale, apoi aplicația va porni ca și cum ar fi fost abia instalată. Acțiunea nu poate fi anulată. Exportă sau distribuie mai întâi ce vrei să păstrezi. Permisiunile Android rămân neschimbate.
+Niciun alt dispozitiv nu are încă sunet propriu. Dispozitivele Bluetooth și USB sunt adăugate când schimbi sunetul în timp ce redau.
+Ștergi sunetul salvat pentru acest dispozitiv? Data viitoare pornește cu sunetul tău general pentru tipul lui.
+Asta înlocuiește toate setările și presetările tale cu cele din fișier. Înregistrările vocale sunt șterse, iar amplificarea se oprește.
+Voci clare e pornit, și egalizatorul odată cu el
+Alege mai întâi niște presetări, la Butoane și gesturi.
+Presetarea următoare le parcurge pe rând. O găsești ca o casetă, ca buton și când ții apăsată pictograma aplicației.
+Ține apăsat ca să auzi originalul, la fel de tare
+Mai tare pare adesea mai bine, chiar când nu e. Asta redă sunetul original la aproximativ aceeași tărie, ca să compari sunetul în sine. Tăria e o estimare și poate diferi. În caz de dubiu, originalul e puțin mai încet.
+Nu se poate cu această metodă de amplificare și aceste setări.
+Acest telefon nu are un senzor de mișcare potrivit pentru asta.
+Fără sunet. Dă volumul mai tare ca să auzi din nou.
+Până la 100 este volumul media. De la 101 la 200 este volum maxim cu tot mai multă amplificare.
+Ca o atingere greșită să nu oprească amplificarea.
+Cu atingerea dublă, după o singură atingere panoul se deschide puțin mai târziu.
+Glisează rapid din margine spre mijlocul ecranului pentru presetarea următoare sau invers pentru cea anterioară. Trage încet ca să muți butonul.
+Butonul ține minte unde l-ai pus în fiecare aplicație. Are nevoie de acces la utilizare.
+Ca să știe ce aplicație e deschisă, DownBooster are nevoie de acces la utilizare. Îl folosește doar ca să aleagă locul butonului și nimic nu pleacă din telefon. Pe pagina următoare, alege DownBooster și permite-i.
+Opțional. Doar ca să vadă ce aplicație e deschisă când alegi aplicațiile de amplificat sau când butonul flotant are loc propriu în fiecare aplicație.
+Ascunde detaliile funcționează doar dacă telefonul ascunde notificările private pe ecranul de blocare. Nu o arăta funcționează mereu cât e setată o blocare a ecranului.
+Alege până la trei butoane. Oprește închide DownBooster. Temporizatorul de somn pornește cu 30 de minute și fiecare atingere în plus adaugă 10. Prea tare scade imediat cu 6 dB. Nu aud pornește sau oprește Voci clare.
+E loc doar pentru trei. Elimină mai întâi unul.
+Altfel deschide panoul de sunet. Există două casete: una pornește și oprește amplificarea, cealaltă trece la presetarea următoare. Adaugă-le editând setările rapide ale telefonului.
+La 0% widgeturile nu au fundal. Există trei mărimi.
+Scutură telefonul ferm de câteva ori. Ca să auzi din nou, dă volumul mai tare. Acesta și următorul funcționează doar cât amplificarea e pornită, consumă puțină baterie, iar pe unele telefoane se opresc când ecranul e stins.
+Așază telefonul cu ecranul în jos o secundă. Când îl ridici, sunetul nu repornește, ca nimic să nu fie brusc tare.
+Apasă ambele butoane împreună un moment. Asta înlocuiește redarea sau pauza din comenzile rapide de mai sus. Ținerea lor mai mult rămâne a Android.
+Desenează pe el ca să schimbi sunetul. Atinge numele de dedesubt pentru presetarea următoare.
+Ținerea unui glisor sau buton din panou nu îl mai mută.
+Automat închide panoul după câteva secunde dacă l-au deschis butoanele de volum. Altfel rămâne până atingi în afara lui.
+Fiecare are propriile setări. Amplificarea nu e afișată, pentru că pornește de la 0, afară de cazul în care DownBooster o ține minte. Dispozitivele cu nume propriu pot diferi.
+Copiază aici preia sunetul folosit acum, fără amplificare.
+Asta înlocuiește egalizatorul, basul și alte setări de sunet pentru %1$s cu cele folosite acum.
+În loc să se oprească la mijloc, așteaptă finalul piesei, până la 15 minute. Playerul trebuie să spună Androidului cât durează piesa; radioul nu are final. Amplificarea tot scade înainte.
+Android spune cât mai durează o piesă doar aplicațiilor care pot vedea notificările. DownBooster nu citește niciuna: de la Android 12 în sus, îi spune Androidului și să nu-i trimită vreuna. Accesul e folosit doar ca să ceară durata și poziția piesei când temporizatorul e pe cale să se termine.\n\nAlege DownBooster din listă și permite-i.
+Simți mai mult notele cele mai joase. Difuzoarele mici nu le pot reda și pot distorsiona.
+Mai puține vibrații joase, de exemplu de la exploziile din filme. Restul devine mai curat.
+Tobele și basul lovesc mai tare. Prea mult sună bubuitor.
+Tobele și basul sunt mai ușoare. Prea puțin sună subțire.
+Vocile și instrumentele sună mai pline și mai aproape. Prea mult sună ca un telefon.
+Vocile și instrumentele se retrag. Prea puțin sună gol.
+Cuvintele sunt mai ușor de înțeles. Prea mult obosește.
+Sunetul e mai moale și mai puțin obositor, dar cuvintele sunt mai greu de înțeles.
+Cinelele și detaliile fine ies în față. Prea mult sună ascuțit și șuieră.
+Mai puțin șuierat și ascuțime. Prea puțin sună șters.
+Curba e plată sau aproape plată. Lasă sunetul așa cum e.
+La curba aceasta se adaugă amplificarea basului, punctele precise și corecția de căști. Linia subțire de peste bare arată totul împreună.
+Difuzoarele de telefon nu pot reda note atât de joase. Atât de mult bas le poate face să distorsioneze. Căștile sunt mai bune pentru asta.
+%1$s e ridicat cu %2$s. E foarte puternic și poate distorsiona. Jumătate sună adesea mai bine.
+Două benzi vecine sunt foarte depărtate, ceea ce poate suna nefiresc. Ajută „Netezește” din uneltele pentru curbă.
+Banda e blocată. O poți debloca din uneltele pentru curbă.
+Aici apar curbele pe care le-ai ascultat câteva secunde și apoi le-ai schimbat.
+Alege o ureche deasupra barelor, apoi schimbă-i curba. Presetările și uneltele pentru curbă schimbă și ele doar acea ureche. Punctele precise și corecția de căști sunt pentru ambele. Ca să deosebești urechile, muzica trebuie să fie stereo.
+Rânduri pe care DownBooster nu le poate folosi și le-a omis: %1$d. Rezultatul poate diferi de original.
+Fiecare cască schimbă puțin sunetul. O corecție făcută din măsurători compensează asta. Lucrează sub egalizatorul tău, deci curba rămâne cum e. Rămâne activă și când egalizatorul e oprit.
+Salvată doar pentru %1$s, conectat acum.
+Salvată pentru acest tip de conexiune. Telefonul nu poate spune ce căști sunt, deci altele pe care nu le poate numi primesc aceeași corecție.
+Sunetul iese acum din difuzorul telefonului. Conectează întâi căștile, altfel corecția se salvează pentru difuzor.
+%1$s. Filtre sau puncte: %2$d. Totul e coborât cu %3$.1f dB, ca să nu facă niciun ton mai tare corecția.
+Aici nu există setări ParametricEQ sau GraphicEQ.
+Proiectul liber AutoEq are corecții pentru mii de căști. Găsește acolo modelul exact și copiază textul ParametricEQ sau GraphicEQ, ori salvează fișierul. DownBooster în sine nu intră niciodată online.
+Trage un punct unde vrei să schimbi sunetul. Atinge-l de două ori ca să-l pui la 0. Punctele lucrează împreună cu benzile egalizatorului.
+Telefoanele reale lucrează în pași de circa 94 Hz, unele de 47 Hz. Deci sub circa 300 Hz, partea umbrită, detaliile mici nu pot fi păstrate: formele înguste devin mai late și mai slabe, iar vecinele se contopesc.
+Curbă cu puncte precise: %1$d. Folosește comenzile de mai jos.
+Coboară asta cu cât urcă punctul tău cel mai înalt. Atunci muzica tare își păstrează forța fără distorsiuni.
+Ceva sună greșit? Repară pas cu pas
+Redă muzică sau un video pe care îl cunoști bine. Alege un lucru și auzi schimbarea imediat. Nimic nu se pierde: poți reveni oricând.
+Nu se redă nimic. Pornește mai întâi muzică, altfel nu auzi schimbarea.
+Aici nu se poate schimba nimic. Benzile sunt blocate sau deja la limită.
+Îl auzi cu schimbarea. Ascultă cum era
+Îl auzi ca înainte. Ascultă schimbarea
+E mai bine? Ascultă după ce te deranja. Un sunet mai încet poate părea mai slab la început.
+Pornește și Voci clare, care ridică vorbirea înceată
+Basul bâzâie și acoperă restul. Asta coboară notele care bubuie.
+Totul se contopește, ca după o perdea. Asta face loc între bas și voci.
+Lipsesc tobele și basul. Difuzoarele de telefon nu redau note joase, deci aici se ridică cele mai joase pe care le pot reda.
+Muzica sau zgomotul acoperă cuvintele. Asta ridică ce le face clare și coboară ce le acoperă.
+Sunetul e mic și fără căldură. Asta umple zona vocilor și instrumentelor.
+Vocile sună strangulate, ca pe nas. Asta coboară mijlocul sunetului.
+Părțile tari dor sau obosesc. Asta îndulcește zona la care urechile sunt cele mai sensibile.
+Fiecare „s” și fiecare cinel ies în față. Asta coboară doar acea zonă îngustă.
+Sunetul e ca sub o pătură. Asta aduce înapoi detaliile înalte.
+Contrast, comenzi mari, o mână, mai puțină mișcare
+Pentru cei care nu disting unele culori. Partea tare a unui indicator primește și dungi sau o linie mai groasă. Este pentru imaginile de spectru „Vârf și medie” și „Ac”.
+Textele și butoanele din această aplicație. Pe un ecran îngust cresc doar cât încă încape totul.
+Mai ușor de atins când ții telefonul într-o mână.
+Folosește spațiul unei tablete sau al unui telefon ținut pe lat. Pe un ecran îngust nu se schimbă nimic.
+Glisează rapid în lateral, oriunde în afară de un glisor sau cadran.
+Cu tastatură: stânga și dreapta mută un glisor, Page up și Page down îl mută mai mult, iar Home îl pune la minim. Ctrl cu 1, 2, 3 sau 4 deschide o filă.
+O temă pentru modul luminos, alta pentru cel întunecat
+Alege o imagine și tema ta îi ia culorile. Imaginea în sine nu e păstrată.
+Un fișier conține culorile și imaginile pentru cadrane și spectru. Un fișier cu culori care ar ascunde ceva nu e acceptat.
+Asta înlocuiește tema pe care ai creat-o.
+Pictogramă, șopârlă, zile speciale, imagine de pornire
+Ecranul principal poate avea nevoie de o clipă. Dacă ai pus tu pictograma acolo, poate trebuie să o pui din nou.
+Trăiește sub pagina Amplificare și merge până la nivelul amplificării. Doarme când amplificarea e oprită și își ferește urechile când e foarte mare. Dansează și ca imagine a spectrului și stă pe panoul de sunet. Fiecare temă are șopârla ei.
+Câteva secunde de ninsoare, lilieci, inimioare sau confetti când se deschide aplicația: în decembrie și început de ianuarie, la final de octombrie, pe 14 februarie și de Anul Nou.
+Toate imaginile urmează muzica așa cum e înainte de amplificare. „Vârf și medie”, „Ac”, „Vulcan” și „Șopârla dansatoare” arată cât de tare e, celelalte notele joase și înalte.
+Arată amplificarea de la 0 la 11 în loc de procente. Nu se aude mai tare decât înainte.
+Sunetele de taste ale telefonului tău, la fiecare pas. Mut când telefonul e mut.
+Se numără din momentul în care pornești asta și doar pe acest telefon. Timpii sunt aproximativi.
+Se poate întâmpla ceva când dai cadranul exact la 100% sau până sus. Nu schimbă nimic la sunet.
+Ecran de încărcare omis. Nu era nimic de încărcat.
+Când un efect nu funcționează, întâi vine o poezie scurtă. Motivul real e mereu dedesubt.
+Totul e gata. Nu mai e nimic de făcut aici.\n\nÎnchide aplicația, pune ceva ce iubești și nu te uita la glisoare o piesă întreagă.
+DownBooster\nFăcut în timpul liber, gratuit pentru toți.\n\nCu\nTrei bare roșii\nO șopârlă\n\nCu ajutorul\nAndroid, Kotlin și Shizuku\n\nȘi mai presus de toate\nTu și cei care au făcut muzica pe care o vei asculta.\n\nNicio reclamă nu a fost văzută la crearea acestei aplicații.
+Pentru seriale TV, vorbirea pe primul loc
+Pentru jocuri: mai puțin huruit, mai mult din zona pașilor
+Pentru ploaie și alte sunete de adormit, fără șuierat
+Relaxat, când nu trebuie acoperit nimic
+Ia o parte din sunetul gol al cănii
+Readuce claritatea când difuzorul e acoperit
+Readuce claritatea pe care o ia husa
+Urcăm, cu un difuzor micuț în tavan
+Nimic găsit. Încearcă alt cuvânt, ca bas, cald, clar sau moale.
+Pornește întâi amplificarea. Apoi poți asculta o presetare fără să o alegi.
+Setează și basul, virtualizatorul și Voci clare ca acum
+Salvează și basul, virtualizatorul și Voci clare
+Lipește o presetare partajată, o curbă GraphicEQ sau o listă de filtre din Equalizer APO ori AutoEq.
+Textul nu conține nicio presetare folosibilă.
+De acum, presetările care ar fi mai tari sunt coborâte. Cu cât e o estimare, pentru că depinde de muzică și difuzor. Nimic nu e făcut mai tare.
+Scanează asta cu camera altui telefon și copiază textul. În DownBooster de acolo, deschide Presetări, atinge meniul de sus și alege Adaugă din text. Notele nu se partajează.
+Presetarea e prea lungă pentru un cod QR. O poți distribui ca text.
+Importul citește fișiere DownBooster, curbe GraphicEQ și liste de filtre din Equalizer APO și AutoEq.
+Atinge o presetare ca să o folosești.\n\nȚine-o apăsat ca să o auzi. Dă drumul și sunetul tău revine.\n\nCele trei puncte de lângă o presetare au tot restul, ca favorite, distribuire și dosare.\n\nCăutarea găsește nume, note și dosare, și cuvinte pentru sunet: bas, profund, cald, clar, luminos, moale, subțire sau liniștit.\n\nPresetările pentru locuri și situații sunt puncte de plecare. Nu sunt măsurate pe telefonul tău.
+O scenă e un sunet cu nume. Regulile pot schimba sunetul singure, dar doar cât amplificarea e pornită. Când e oprită, nimic de aici nu face nimic.
+Nimic nu a schimbat sunetul singur de la pornirea aplicației.
+Ai schimbat tu sunetul, așa că rămâne așa
+Amplificarea folosită data trecută la acest volum
+Salvează împreună amplificarea, egalizatorul și volumele
+Atinge o scenă ca să o folosești, schimbi sau ștergi. Fiecare scenă intră treptat în două secunde.
+Ștergi această scenă? Regulile care o folosesc sunt șterse și ele.
+Amplificarea e mai mică decât în scenă, din cauza maximului pe care îl permiți acum.
+Android nu a permis schimbarea unuia dintre volume. Motivul poate fi Nu deranja.
+Puțin mai tare, cu bas și voci mai clare peste zgomotul drumului. Alege-o înainte să conduci.
+Ridică vorbirea înceată și coboară huruitul, pentru prelegeri și lecții înregistrate de departe.
+Egalizează vocea cititorului și îndulcește sunetele ascuțite, pentru ascultare lungă.
+Fără amplificare, ca părțile încete și tari să rămână la fel de diferite ca în înregistrare.
+Mai mult bas și puțină amplificare. Amplificarea nu poate trece de +6 dB până nu alegi altă scenă sau oprești amplificarea. Cât de tare e depinde totuși de difuzor, așa că păstrează distanța.
+Face vocile foarte slabe mai ușor de auzit. Sunetele tari bruște sunt ținute în frâu, dar nu complet, deci începe cu volum mic.
+Fără amplificare și fără bas în plus, pentru că aparatele auditive potrivesc deja sunetul. Doar egalizează vorbirea înceată și tare. Nu este o setare medicală.
+Când se potrivesc mai multe reguli, contează cea mai de sus din listă. Mut-o cu săgețile. Când o regulă se termină, sunetul tău revine. Dacă schimbi tu sunetul, schimbarea rămâne.
+Regulile nu amplifică niciodată peste +12 dB, iar sunetul crește încet. Ca să economisească bateria, DownBooster se uită ce aplicație e deschisă doar când începe un sunet. Fiecare aplicație spune singură ce fel de sunet redă, iar unele greșesc sau nu spun.
+Ca să știe ce aplicație e deschisă, DownBooster are nevoie de „acces la utilizare”. Îl pornești din setările telefonului. Ce vede rămâne pe acest telefon.
+Începutul și sfârșitul nu pot fi aceleași.
+După aceea totul e ca înainte. Dacă schimbi sunetul între timp, schimbarea rămâne și timpul nu mai contează.
+Pentru când împrumuți telefonul. Schimbările la amplificare, egalizator și efecte nu se salvează, iar sunetul tău revine când oprești asta. Regulile așteaptă. Volumele și alte setări nu sunt protejate.
+Pauză la apeluri, odihna urechilor, bateria
+Și pentru apelurile prin internet. Pe Android 11 și mai vechi, sunt observate doar apelurile care întrerup ceva în redare.
+Ține minte amplificarea aleasă la fiecare volum și o readuce încet când revii la acel volum, până la +12 dB. Oprirea acestei opțiuni le uită.
+Numără timpul în care se redă ceva cu amplificarea pornită. O pauză de 10 minute îl reia de la început. Nu măsoară cât de tare e.
+Notificările sunt oprite pentru DownBooster, deci mementourile nu pot fi afișate.
+Asculți de circa %1$d minute. Puțină liniște face bine urechilor.
+Nu s-a redat nimic de circa %1$d minute.
+Fiecare dispozitiv poate avea propria amplificare maximă.
+Limitează amplificarea pe toate dispozitivele. Egalizatorul poate doar să facă sunetele mai încete, iar amplificarea basului rămâne oprită. Această pagină, dispozitivele, resetarea și restaurarea cer PIN-ul. Ce schimbă copilul la sunet se uită când oprești blocarea.\n\nNu limitează volumul telefonului, iar cine poate deschide setările telefonului poate șterge aplicația sau datele ei.
+Cel puțin 4 cifre. Dacă îl uiți, singura soluție e să ștergi datele aplicației din setările telefonului, ceea ce șterge tot ce ai salvat aici.
+Cele două PIN-uri sunt diferite. Nimic nu a fost blocat.
+Blocarea pentru copii nu permite mai mult de %1$s.
+Ai limitat acest dispozitiv la %1$s în Dispozitivele mele.
+Fiecare dispozitiv își păstrează sunetul. Atinge unul ca să-i schimbi numele, să-i limitezi amplificarea sau să partajezi un sunet. Dispozitivele Bluetooth și USB apar după ce schimbi sunetul în timp ce redau.
+Acest dispozitiv va folosi de acum sunetul celuilalt, iar al lui se șterge. Schimbările de pe oricare contează pentru ambele.
+Cu ce pornește un dispozitiv Bluetooth sau USB la prima folosire.
+Permite unei aplicații de automatizare să controleze amplificarea. Doar aplicațiile cărora le dai cheia secretă pot face asta, și niciodată peste +12 dB.
+În cealaltă aplicație, trimite un intent ca broadcast:\n\nAction: %1$s\nPackage: %2$s\nClass: %3$s\nExtra „key”: %4$s\nExtra „do”: unul dintre aceste cuvinte\nExtra „value”: doar unde se spune\n\non: pornește amplificarea\noff: o oprește\npause, resume: oprește și reia\nboost: value este amplificarea în dB, de la 0 la 12\nscene: value este numele unei scene\ntimer: value sunt minutele până la oprire, 0 pentru niciodată\n\nNu da cheia nimănui altcuiva. Comenzile sunt refuzate în modul invitat și la blocarea pentru copii. Android interzice adesea pornirea amplificării când DownBooster e în fundal; restul funcționează odată pornită. Poți vedea ce s-a întâmplat la „De ce s-a schimbat sunetul?”.
+Fă o cheie nouă (cea veche nu mai merge)
+O comandă de la altă aplicație nu a mers: %1$s
+Altă aplicație a trimis o comandă cu cheie greșită. A fost refuzată.
+Volum pe aplicație, scene, reguli, blocare pentru copii, modificator de voce
+• Unelte noi de sunet: reglează fin sunetul, curăță pas cu pas un sunet încărcat sau șuierător, curbe separate pentru fiecare ureche, puncte precise și corecție de căști.\n\n• Lista de presetări are mai multe presetări, căutare, dosare și coduri QR pentru distribuire.\n\n• Scenele și regulile schimbă sunetul după aplicație, dispozitiv sau oră. O blocare pentru copii limitează amplificarea.\n\n• „De ce nu se aude nimic?” din Setări caută motivul și te duce la soluție.\n\n• Pagina Test găsește un zdrăngănit, măsoară întârzierea Bluetooth, reglează difuzorul și multe altele.\n\n• Temporizatorul de somn poate lăsa piesa să se termine. Notificarea, widgeturile, casetele și butonul flotant fac mai multe.\n\n• Poți căuta în setări. Ține apăsată una ca să vezi ce face. Un punct marchează ce ai schimbat.\n\n• Copiile de rezervă pot avea parolă, iar aplicația păstrează o copie a setărilor înaintea fiecărei actualizări.\n\n• Nou: mod simplu, configurare ușoară, mai multe teme, cadrane și imagini de spectru, și o șopârlă.
+Ține apăsată o setare ca să vezi ce face. Un punct marchează ce ai schimbat.
+Salvează, restaurează, vezi schimbările, resetează
+Acestea diferă de o instalare nouă. Atinge una ca să citești despre ea sau să o pui la loc.
+Toate setările de aici sunt ca la o instalare nouă.
+Cât de departe merge comanda de amplificare. Peste +12 dB sunetul poate distorsiona și poate dăuna auzului și difuzorului.
+Cât de puternice sunt amplificarea basului și sub-basul când comenzile lor sunt la 100%.
+Arată un avertisment înainte ca amplificarea să treacă prima dată de +12 dB. Până îl accepți, amplificarea se oprește acolo.
+Cât de puternic vibrează telefonul când rotești o comandă.
+Culori mai puternice pentru text, margini și comenzi.
+Textul mare arată procentul, iar cel mic dB. În mod normal e invers.
+Butoane pentru redare, pauză, următoarea și anterioara în josul paginilor Amplificare și Egalizator.
+Glisoarele mai înalte se reglează mai exact. Cele mai mici lasă mai mult loc restului.
+Cum arată panoul de sunet. Nu are efect asupra sunetului.
+Arată doar comanda de amplificare și comutatorul pornit/oprit. Celelalte setări rămân cum sunt.
+Economisește puțină baterie: fără bare de spectru, fără lumină pulsatorie și fără pagini animate. Sunetul rămâne la fel.
+Lasă pagina deschisă cât încerci. Ea caută în continuare.
+Nu s-a găsit nimic care să țină telefonul mut. Volumul din aplicația care redă sau chiar videoclipul poate fi la zero.
+DownBooster a oprit volumul media pentru că telefonul e pe silențios sau vibrații.
+Nu deranja e pe liniște totală. Blochează și muzica.
+Are loc un apel sau o aplicație folosește microfonul ca la un apel. Muzica poate fi mută sau foarte încetă până se termină.
+Sunetul merge la %1$s, nu în difuzorul telefonului. E pornit, aproape de tine și dat tare?
+Sunetul merge la un cablu sau dispozitiv USB, nu în difuzorul telefonului. Scoate mufa și bag-o din nou. Dacă nu e nimic conectat, poate e praf în mufă.
+Ai pus volumul pentru %1$s la zero în DownBooster.
+Balansul e complet în stânga. Partea dreaptă e mută sau aproape mută.
+Balansul e complet în dreapta. Partea stângă e mută sau aproape mută.
+Android redă același lucru în ambele părți (audio mono), așa că surround-ul și curba urechii drepte nu se aud cum trebuie.
+Balansul propriu al Android nu e la centru. Se adaugă la balansul din această aplicație.
+Egalizatorul face totul mult mai încet.
+„%1$s” mergea pe acest telefon. Acum se folosește altă metodă de amplificare.
+Amplificarea e în pauză. Auzi sunetul original.
+DownBooster e oprit, deci acum nu schimbă nimic la sunet.
+Pune alte aplicații pe pauză câteva secunde. Dacă auzi un zumzet, telefonul merge, iar problema e în aplicația care ar trebui să redea.
+Zumzetul nu poate fi redat acum. Poate e un apel.
+Dacă și zumzetul e mut, repornește telefonul. Apoi încearcă fără căști și fără o husă care acoperă difuzorul.
+Elimină toate efectele DownBooster și le face din nou. Setările rămân. Sunetul revine încet.
+DownBooster e oprit, deci nu are efecte care să fie stricate. Pornește-l întâi dacă lipsește amplificarea.
+Toate efectele au fost eliminate și refăcute. Ajută când telefonul sau altă aplicație le-a deranjat.
+Telefonul le-a acceptat pe toate. Dacă tot nu auzi nicio diferență, folosește pagina Test.
+Problema persistă. Închide alte aplicații de sunet sau repornește telefonul. Dacă nu ajută, te rugăm să o raportezi.
+Ultimele închideri bruște, cele mai noi întâi. Rămân pe telefon dacă nu le distribui.
+DownBooster s-a închis brusc de două ori imediat după pornire. Motivul poate fi una dintre setările tale, așa că acum rulează ca nou. Setările tale sunt încă salvate, dar nu sunt folosite. Schimbările făcute acum se pierd când pornești normal.\n\nPoți încerca din nou setările tale sau poți reveni la o copie mai veche a lor.
+DownBooster păstrează singur copii înaintea fiecărei actualizări și restaurări. Ele rămân pe acest telefon.
+Nu există încă o copie. Prima se face înainte de următoarea actualizare a aplicației.
+Nu s-a putut salva o copie a setărilor. Spațiul de stocare poate fi plin. Setările nu au fost schimbate.
+Cu o parolă, nimeni nu poate citi fișierul fără ea. Dacă o uiți, fișierul nu mai poate fi deschis. Lasă ambele câmpuri goale ca să salvezi fără.
+Cele două parole sunt diferite. Nu s-a salvat nimic.
+Nu s-a salvat nimic, pentru că parola a fost uitată între timp. Încearcă din nou. Poți șterge fișierul gol.
+Amplificare și sunet (ieșiri și dispozitive: %1$d)
+Asta e în fișier. Ce alegi înlocuiește ce ai acum, restul rămâne. Aplicația repornește cu amplificarea oprită. O copie a setărilor de până acum se păstrează la „Setări anterioare”.
+Nu s-a ales nimic, deci nimic nu s-a schimbat.
+„%1$s” a fost făcut pentru %2$s. Aici poate suna greșit.
+O actualizare poate schimba felul în care telefonul tratează efectele de sunet. Testul arată dacă amplificarea încă ajunge la difuzor.
+Redă niște muzică. Apoi rotește încet comanda mare până e destul de tare. Comutatorul de sus pornește și oprește totul.
+Ia-o ușor. Sunetul foarte tare îți poate dăuna auzului și difuzorului. Dacă pârâie, dă amplificarea puțin mai încet.
+Niciun sunet sau nicio diferență? Atinge roata dințată de sus, apoi „De ce nu se aude nimic?”.\n\nCeva se aude greu, de exemplu vorbirea? Configurarea ușoară pune câteva întrebări și reglează sunetul pentru tine.
+DownBooster într-o pagină\n\n1. Redă muzică sau un video.\n2. Deschide DownBooster și rotește comanda mare până e destul de tare. 0 dB e sunetul normal.\n3. Comutatorul de sus pornește și oprește amplificarea. „Ascultă originalul” te lasă să compari.\n4. Egalizator: alege o presetare sau ridică și coboară singur sunetele joase și înalte.\n5. Greu de urmărit vorbirea? Pe pagina Egalizator, atinge „Încet și tare” și alege „Voci clare”.\n6. Amplificarea continuă când ieși din aplicație. Notificarea are butoane pentru mai tare, mai încet și oprire.\n7. Niciun sunet? Atinge roata dințată, apoi „De ce nu se aude nimic?”.\n\nAi grijă: sunetul tare mult timp îți afectează auzul. Dacă pârâie, dă mai încet.\n\nDownBooster e gratuit, fără reclame și nu poate folosi internetul.
+Întreabă ce auzi greu și reglează egalizatorul pentru asta. Nu este un test de auz.
+Egalizatorul va fi reglat pentru asta. Înlocuiește curba ta pentru ieșirea folosită. Amplificarea rămâne cum e.
+Partea dreaptă mai încet, ca să iasă în față stânga
+Partea stângă mai încet, ca să iasă în față dreapta
+Redă ceva cunoscut și ascultă puțin. Poți schimba totul mai târziu pe pagina Egalizator.
+Muzica și filmele pun sunete diferite în stânga și în dreapta. Cu o singură ureche sau o singură cască pierzi unele dintre ele.\n\nAndroid poate uni ambele părți: deschide setările de accesibilitate și pornește „Audio mono”. Adesea e la Auz sau Audio.\n\nNu folosi balansul pentru asta. El doar face o parte mai încetă și nu aduce sunetele ei în cealaltă.\n\nDacă auzul ți s-a înrăutățit brusc, mergi imediat la medic.
+După o oră de ascultare cu amplificarea pornită, o notificare propune o pauză. Zece minute de liniște reiau ora. Pagina Scene oferă alte durate.
+Schimbă câte un lucru și ascultă. Difuzorul și fiecare pereche de căști își țin minte setările. Doar basul mai plin la volum mic e la fel pentru toate.
+Egalizatorul e oprit, deci cea mai mare parte de aici nu se aude. Pornește-l din partea de sus a paginii Egalizator.
+Acest telefon nu are efectul de care au nevoie aceste comenzi.
+Acest telefon nu poate trata separat zonele sunetului. De aceea „Îndulcește sunetele ascuțite” și „Bas strâns” de aici, și „Încet și tare” de pe pagina Egalizator, nu fac nimic. Restul funcționează.
+Asta anulează ce ai ales aici pentru difuzorul sau căștile folosite acum. Basul mai plin la volum mic rămâne cum e.
+Părțile încete și tari rămân cum au fost făcute.
+Ajută puțin vorbirea înceată și lasă muzica aproape cum e.
+Pentru locuri zgomotoase și vorbire greu de urmărit. Muzica sună plat cu el.
+Pentru podcasturi și cărți audio. Ridică vorbirea și coboară huruitul și șuieratul din jur. Nu e făcut pentru muzică.
+Ține în frâu exploziile și ridică vorbirea, ca să nu umbli la volum.
+Egalizează încet piesele încete și tari. Nu poate ști piesa următoare, deci primele secunde pot diferi.
+Scoate în față pasajele fine, ca în muzica clasică. Și zgomotul de fond devine mai tare.
+Ține în frâu un „s” șuierător și notele stridente, dar doar în clipele când sunt tari.
+Cald sau luminos, sunete ascuțite, înregistrări vechi
+Mută tot sunetul spre note joase sau înalte.
+Sunet încărcat sau șters? Mergi la stânga. Sunet subțire? Mergi la dreapta.
+Ridică notele cele mai înalte, pentru un sunet mai deschis.
+Huruit coboară cele mai joase bâzâituri și bufnituri, și sub-basul odată cu ele. Înregistrare veche coboară și notele cele mai înalte, unde e cel mai mult fâșâit. Fâșâitul și pârâiturile din muzică rămân.
+Bas strâns, mai puține pârâituri, mai plin la volum mic
+Păstrează lovitura tobei și scurtează bubuitul de după.
+Mai jos afectează doar notele joase. Mai sus se potrivește difuzoarelor mici. Se aude când amplificarea basului e ridicată.
+Ajută când un difuzor pârâie sau bâzâie la amplificare mare.
+Urechile percep slab basul când sunetul e încet. Asta adaugă puțin când volumul media e mic și îl ia înapoi pe măsură ce îl dai tare.
+Alege unde lucrează virtualizatorul. Ridică-l mai întâi pe pagina Egalizator. Notele cele mai joase rămân mereu în mijloc.
+Amplificarea urcă în câteva secunde în loc să sară, și când muzica repornește după o pauză. Coborârea ei merge mereu imediat.
+După atâta ascultare cu amplificare, ea scade încet, cu jumătate de dB pe minut. Zece minute de liniște sau ridicarea amplificării o readuc. Asta nu măsoară cât de tare e la urechile tale.
+Ține în frâu momentele cele mai tari. Blând e mai încet și mai curat. Tare e puțin mai tare și poate pârâi.
+Coboară totul cu cât ridică cea mai mare creștere din egalizator sau bas. Mai curat, dar mai încet.
+Atac, revenire și valorile reale ale limitatorului
+Atacul e cât de repede e ținut în frâu un sunet tare, iar revenirea cât de repede se termină asta. Zonele dinaintea limitatorului urmează în proporție. O revenire scurtă poate suna aspru, iar un atac lung lasă vârfurile să pârâie.
+Pornește amplificarea ca să vezi valorile folosite de telefon.
+Citite din telefon, pentru partea stângă. Android nu spune cât este ținut în frâu în acest moment. Lucrează în pași de %1$.0f ms.
+%1$s: de la %2$.1f dB, raport %3$.1f la 1, atac %4$.0f ms, revenire %5$.0f ms, ridicare %6$.1f dB
+Aceste unelte produc propriile sunete, câte unul. Pornesc încet, folosesc volumul media și se opresc când ieși de pe ecran. Amplificarea face pauză cât redau, în afară de cazul în care pe ea o testezi.
+Sunetul nu a putut fi redat. Poate un apel sau altă aplicație folosește ieșirea.
+Testul a fost întrerupt. Motivul poate fi un apel, altă aplicație sau o schimbare a ieșirii ori volumului. Încearcă din nou.
+Mai întâi se ascultă camera. Liniște, te rog.
+Se ascultă. Liniște, te rog, și nu mișca telefonul.
+Sunetul nu s-a distins destul de clar de zgomotul camerei. Dă volumul media puțin mai tare sau găsește un loc mai liniștit, apoi încearcă din nou.
+E prea tare pentru microfon, deci rezultatul ar fi greșit. Coboară volumul media și încearcă din nou.
+Verifică dacă fiecare parte redă propriul sunet
+Trei note se aud doar din partea pe care o alegi.
+Ambele părți redau la fel sau una e mai încetă? Telefonul poate fi pe sunet mono sau cu alt balans. Android nu spune asta aplicației, dar te poți uita în setările de accesibilitate. Multe boxe Bluetooth și unele telefoane au un singur difuzor.
+O notă, un baleiaj, note joase, zdrăngănituri și apa din difuzor
+Un singur ton pur. Alege înălțimea mai jos. Tonurile înalte sunt ținute mai încet ca să-ți protejeze urechile. Dacă nu auzi un ton foarte înalt, nu da volumul mai tare.
+Alunecă de la 20 la 16000 Hz. Auzi unde încep și unde se termină difuzorul sau urechile tale.
+Coboară de la 160 la 20 Hz. Atinge „Rămâi aici” când nu-l mai auzi. Aceea e aproximativ cea mai joasă notă pe care o poți auzi la acest difuzor. Un bâzâit în loc de notă vine de la difuzorul care se chinuie.
+Urcă încet de la 50 la 1000 Hz. Când ceva zdrăngăne, atinge „Rămâi aici” și atinge lucrurile din jur până se oprește. Poți regla fin înălțimea mai jos.
+Un ton jos timp de 30 de secunde, care poate scutura câteva picături din deschiderea difuzorului. Ține deschiderea în jos. Crește încet tăria. Nu poate usca interiorul telefonului și nu repară defecte. Dacă telefonul s-a udat tare, oprește-l și nu-l încărca.
+Află unde difuzorul nu se mai aude mai tare
+Redă un zumzet la fel de puternic ca muzica și crește amplificarea pas cu pas, până la maximul permis acum. Microfonul aude cu cât devine de fapt mai tare. Se face tare, așa că nu ține telefonul lângă urechi. După aceea amplificarea e ca înainte. Funcționează cu difuzorul telefonului, la volumul media de acum.
+Peste %1$s, difuzorul abia dacă mai crește. Până acolo câștigi de fapt %2$s.
+S-a auzit tot mai tare până la capăt, cu %1$s în total. Limita nu a fost atinsă la acest volum media.
+Amplificarea nu face acest difuzor mai tare la acest volum media. E deja la limită.
+Amplificarea maximă a fost schimbată. Contează și pentru căști. O poți schimba în Setări.
+Microfonul propune o curbă de egalizator
+Redă note la fel de puternice și ascultă care ies prea tare sau prea încet. Pune telefonul unde asculți, într-o cameră liniștită. Microfoanele de telefon nu sunt instrumente de măsură: au un sunet al lor, pe care nimeni nu-l poate scădea aici. Ia rezultatul ca punct de plecare și ai încredere în urechile tale.
+Curba compensează o parte din ce a auzit microfonul. Notele prea joase pentru difuzor nu sunt ridicate.
+Ce aude microfonul e folosit doar pentru acest rezultat. Nu se salvează, iar aplicația nu are acces la internet.
+Propune o curbă blândă pentru urechile tale. Nu e un test medical.
+Acesta nu este un test medical și nu poate depista sau exclude pierderea auzului. Dacă auzul te îngrijorează, mergi la medic.\n\nFolosește căști într-o cameră liniștită. Fiecare ton începe mut și crește în pași mici. Atinge „Îl aud” imediat ce îl observi. Sunt 12 runde scurte. Dacă nu auzi nimic, așteaptă. Rezultatul depinde și de căști și nu se salvează.
+Încă nu era nimic de auzit. Același ton începe din nou.
+Curba ridică ușor tonurile pe care le-ai observat târziu față de celelalte.
+Unele răspunsuri au fost foarte diferite, deci curba poate fi greșită. O cameră mai liniștită ajută.
+Înregistrează difuzorul fără și cu amplificare
+Redă puțină muzică de două ori, întâi fără și apoi cu amplificarea și egalizatorul actuale, și le înregistrează cu microfonul. Apoi le poți compara. Funcționează cu difuzorul telefonului.
+Timp de circa 13 secunde, microfonul înregistrează tot din cameră, inclusiv voci. Înregistrările nu se salvează: dispar când ieși de pe ecran.
+Cu amplificarea a fost %1$s față de înainte. Ambele înregistrări se redau cu aceeași setare, deci diferența e reală.
+Cât de târziu ajunge sunetul în căști
+Întâi piuie difuzorul telefonului, apoi căștile sau boxa Bluetooth. Microfonul aude cu cât întârzie al doilea. Ține o cască lipită de microfonul din josul telefonului. Ce aude e folosit doar pentru rezultat și nu se salvează.
+Conectează mai întâi căști Bluetooth sau cu fir.
+Se ascultă căștile. Ține o cască lipită de microfon.
+Cu circa %1$d ms mai târziu decât difuzorul telefonului. Sub 40 ms aproape nimeni nu observă. Aplicațiile video ascund adesea întârzierea, dar jocurile nu pot.
+Bipurile nu s-au auzit clar de la ambele, deci nu există rezultat. Dă-le pe ambele puțin mai tare și încearcă din nou sau folosește lumina de mai jos.
+Fără microfon: lumina clipește o dată pe secundă. Mișcă glisorul până când clipirea și bipul vin împreună. Glisorul arată atunci întârzierea, cu o marjă de 50 ms.
+Încearcă presetări sau compară sunetul a două dispozitive
+O scurtă piesă făcută de aplicație se reia mereu. Toate variantele au cam aceeași tărie, ca să compari timbrul, nu volumul. Setările tale rămân cum sunt.
+Fiecare cască sau boxă își păstrează sunetul. Compară două aici. Auzi egalizatorul, basul și sub-basul lor pe ce e conectat acum, nu căștile în sine.
+Deocamdată doar un dispozitiv are sunet propriu. Conectează altul și schimbă-i sunetul.
+%1$s: bas %2$d%%, sub-bas %3$d%%, surround %4$d%%
+Ce parte a muzicii a fost amplificată?
+Compară originalul cu muzica schimbată, apoi alege partea care iese mai mult în față. Basul profund se aude greu în difuzorul telefonului, deci folosește căști.
+Coboară basul sau vocile ca să cânți alături
+Coboară cu egalizatorul o parte din orice muzică, ca să o poți cânta tu. Devine mai încetă, dar nu dispare, pentru că alte instrumente împart aceeași zonă. Rămâne activ când ieși, până îl pui la loc.
+Tonul de acordaj redă o notă. Cea mai multă muzică folosește un La de 440 Hz.
+Apasă mai multe clape odată pentru acorduri. Bluetooth le redă cu întârziere.
+Un sunet constant de relaxare, cu temporizator
+Doar pentru confort. Nu este un tratament pentru probleme de somn, țiuit în urechi sau altceva. Ține-l încet. Se oprește când ieși de pe ecran și se stinge treptat când expiră timpul.
+Ieșirea folosită și ce spune Android despre ea
+Rata obișnuită ține de ieșirea principală a telefonului. Android nu spune aplicațiilor la ce rată sau calitate transmite de fapt Bluetooth.
+Alege partea de păstrat. Se salvează ca înregistrare nouă, iar originalul rămâne.
+Ambele urmează spectrul de pe pagina Amplificare, deci au nevoie de el și funcționează doar cât e deschisă pagina aceea.
+Salveaz-o ca presetare și o găsești din nou cu o atingere.
+Niciunul dintre telefoane nu are nevoie de internet pentru asta. Fără cameră, poți trimite textul cum vrei.
+Scanează asta cu camera celuilalt telefon și copiază textul. În DownBooster de acolo, alege „Setări din text” și lipește-l.
+Ai salvat prea mult pentru un cod QR. Distribuie-l ca text sau folosește „Salvează toate setările” pentru un fișier.
+Textul nu conține setări din DownBooster.
+DownBooster e azi cu un an mai mare. Mulțumim că ești aici.
 De ce nu e mai tare?
 Unele telefoane ignoră efectul oferit de Android. În Setări, schimbă metoda de amplificare la Avansată, apoi măsoară diferența pe pagina Test.
 De ce e o diferență mică peste +12 dB?

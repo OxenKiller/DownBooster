@@ -108,7 +108,10 @@ abstract class EqPage : BoostPage() {
             val sound = Booster.sound
             val count = bands.hz.size
             EqHistory.saw(EqHistory.State(sound.eq, sound.layers), "${Booster.output}:${Booster.device}:$count", SystemClock.uptimeMillis()) { old ->
-                if (old.eq.any { it != 0f }) EqOptions.remember(old.eq, System.currentTimeMillis())
+                if (old.eq.any { it != 0f }) {
+                    EqOptions.remember(old.eq, System.currentTimeMillis())
+                    if (Presets.all(this).none { it.curve == old.eq } && EqOptions.often(old.eq)) offerToSave(old.eq, bands)
+                }
             }
             undo.isEnabled = sound.eqOn && EqHistory.canUndo
             redo.isEnabled = sound.eqOn && EqHistory.canRedo
@@ -166,7 +169,7 @@ abstract class EqPage : BoostPage() {
     }
 
     private fun small(row: LinearLayout, text: Int, action: () -> Unit) = Button(this, null, 0, R.style.Quick).apply {
-        setText(text)
+        this.text = say(text)
         setOnClickListener { action() }
         countEveryTap()
         row.addView(this, LinearLayout.LayoutParams(0, (48 * resources.displayMetrics.density).toInt(), 1f).apply {
@@ -183,7 +186,7 @@ abstract class EqPage : BoostPage() {
 
     private fun menu(title: Int, items: List<Pair<Int, () -> Unit>>) {
         AlertDialog.Builder(this)
-            .setTitle(title)
+            .setTitle(say(title))
             .setItems(items.map { say(it.first) }.toTypedArray()) { _, i -> items[i].second() }
             .setNegativeButton(android.R.string.cancel, null)
             .showHere()
@@ -217,10 +220,19 @@ abstract class EqPage : BoostPage() {
     }
 
     /** Lets the user pick one of the presets, their own first. */
+    protected abstract fun saveCurve(eq: List<Float>, bands: EqBands)
+
+    /** For somebody who makes the same curve again and again. */
+    private fun offerToSave(eq: List<Float>, bands: EqBands) {
+        AlertDialog.Builder(this).setTitle(R.string.curve_again).setMessage(say(R.string.curve_again_about))
+            .setPositiveButton(R.string.save_preset) { _, _ -> saveCurve(eq, bands) }
+            .setNegativeButton(android.R.string.cancel, null).showHere()
+    }
+
     private fun chooseCurve(title: Int, action: (String, List<Float>) -> Unit) {
         val all = Presets.all(this).map { it.name to it.curve }
         AlertDialog.Builder(this)
-            .setTitle(title)
+            .setTitle(say(title))
             .setItems(all.map { it.first }.toTypedArray()) { _, i -> action(all[i].first, all[i].second) }
             .setNegativeButton(android.R.string.cancel, null)
             .showHere()
@@ -272,7 +284,7 @@ abstract class EqPage : BoostPage() {
         val hz = eqView.bands.hz
         val chosen = BooleanArray(hz.size) { it in now }
         AlertDialog.Builder(this)
-            .setTitle(title)
+            .setTitle(say(title))
             .setMultiChoiceItems(hz.map(::bandName).toTypedArray(), chosen) { _, i, on -> chosen[i] = on }
             .setPositiveButton(android.R.string.ok) { _, _ -> done(chosen.indices.filter { chosen[it] }.toSet()) }
             .setNeutralButton(R.string.bands_none) { _, _ -> done(emptySet()) }

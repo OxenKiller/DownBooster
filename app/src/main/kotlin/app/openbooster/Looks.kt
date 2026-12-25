@@ -47,6 +47,8 @@ object Looks {
     var surprises by switch(false)
     /** Problems are told in a poem first. */
     var haiku by switch(false)
+    var pulse by switch(false)
+    var bassVibration by switch(false)
     /** 0 is none, then one of [KnobSound]. */
     var knobSound by number(0)
 

@@ -47,6 +47,33 @@
     <string name="turn_off">Desactivar</string>
     <string name="channel">Controles del refuerzo</string>
     <string name="widget_description">Cambia el refuerzo desde la pantalla de inicio</string>
+    <string-array name="eq_presets">
+        <item>Plano</item>
+        <item>Graves</item>
+        <item>Profundo</item>
+        <item>Agudos</item>
+        <item>Voces</item>
+        <item>Rock</item>
+        <item>Pop</item>
+        <item>Hip hop</item>
+        <item>R&amp;B</item>
+        <item>Jazz</item>
+        <item>Blues</item>
+        <item>Clásica</item>
+        <item>Piano</item>
+        <item>Acústico</item>
+        <item>Folk</item>
+        <item>Country</item>
+        <item>Latina</item>
+        <item>Dance</item>
+        <item>Electrónica</item>
+        <item>Heavy metal</item>
+        <item>Lounge</item>
+        <item>Sala pequeña</item>
+        <item>Sala grande</item>
+        <item>Auditorio</item>
+        <item>Noche</item>
+    </string-array>
     <string name="eq_missing">Este teléfono no ofrece un ecualizador que DownBooster pueda usar.</string>
     <string name="engine">Método de refuerzo</string>
     <string name="automatic">Automático</string>
@@ -82,33 +109,6 @@
     <string name="loud_title">¿Pasar de +12 dB?</string>
     <string name="loud_accept">Permitir</string>
     <string name="loud_decline">Quedarme en +12 dB</string>
-    <string-array name="eq_presets">
-        <item>Plano</item>
-        <item>Graves</item>
-        <item>Profundo</item>
-        <item>Agudos</item>
-        <item>Voces</item>
-        <item>Rock</item>
-        <item>Pop</item>
-        <item>Hip hop</item>
-        <item>R&amp;B</item>
-        <item>Jazz</item>
-        <item>Blues</item>
-        <item>Clásica</item>
-        <item>Piano</item>
-        <item>Acústico</item>
-        <item>Folk</item>
-        <item>Country</item>
-        <item>Latina</item>
-        <item>Dance</item>
-        <item>Electrónica</item>
-        <item>Heavy metal</item>
-        <item>Lounge</item>
-        <item>Sala pequeña</item>
-        <item>Sala grande</item>
-        <item>Auditorio</item>
-        <item>Noche</item>
-    </string-array>
     <string name="mute">Silencio</string>
     <string name="max">Máx.</string>
     <string name="eq_switch">Ecualizador y graves</string>
@@ -395,4 +395,846 @@
     <string name="phone_language">Usar el idioma del teléfono</string>
     <string name="reset_app">Restablecer la app</string>
     <string name="reset_now">Borrar y reiniciar</string>
+    <string name="balance">Balance</string>
+    <string name="balance_left">Izquierda %1$d%%</string>
+    <string name="balance_right">Derecha %1$d%%</string>
+    <string name="balance_center">Centro</string>
+    <string name="devices">Mis dispositivos</string>
+    <string name="backup_save">Guardar todos los ajustes</string>
+    <string name="backup_restore">Restaurar ajustes</string>
+    <string name="backup_saved">Ajustes guardados</string>
+    <string name="backup_replace">Reemplazar y reiniciar</string>
+    <string name="shape_circle">Círculo</string>
+    <string name="shape_rounded">Cuadrado redondeado</string>
+    <string name="shape_square">Cuadrado</string>
+    <string name="shape_drop">Gota</string>
+    <string name="note_pause">Pausar el refuerzo</string>
+    <string name="next_preset">Siguiente preajuste</string>
+    <string name="too_loud">Muy alto</string>
+    <string name="cant_hear">No se oye</string>
+    <string name="note_compact">Pequeño</string>
+    <string name="note_normal">Normal</string>
+    <string name="note_detailed">Detallada</string>
+    <string name="opens_app">Abre la app</string>
+    <string name="opens_panel">Abre el panel de sonido</string>
+    <string name="quick_none">Nada</string>
+    <string name="quick_mute">Silenciar o no multimedia</string>
+    <string name="lock_all">Mostrar todo</string>
+    <string name="lock_less">Ocultar los detalles</string>
+    <string name="lock_nothing">No mostrarla</string>
+    <string name="lock_on">DownBooster está activado</string>
+    <string name="face_music">Pausar la música</string>
+    <string name="cant_hear_missing">Este teléfono no puede aclarar las voces.</string>
+    <string name="voices_on">Voces claras activado</string>
+    <string name="voices_off">Voces claras desactivado</string>
+    <string name="confirm_off_title">¿Desactivar DownBooster?</string>
+    <string name="confirm_off_message">El refuerzo y el ecualizador se detienen.</string>
+    <string name="preset_cycle">Preajustes para ir alternando</string>
+    <string name="preset_tile">Preajuste del ecualizador</string>
+    <string name="matched_short">Mantén: original</string>
+    <string name="matched_needs">Activa primero el refuerzo.</string>
+    <string name="quick_edit">Cambiar este botón</string>
+    <string name="quick_percent">Valor de 0 a 200</string>
+    <string name="controls_title">Botones y gestos</string>
+    <string name="confirm_off">Preguntar antes de desactivar</string>
+    <string name="controls_floating_about">Forma, toques, deslizar, lugar</string>
+    <string name="float_shape">Forma</string>
+    <string name="float_idle">Visibilidad en reposo</string>
+    <string name="float_no_fade">Total</string>
+    <string name="float_double">Doble toque</string>
+    <string name="float_swipe">Deslizar para preajustes</string>
+    <string name="float_per_app">Un sitio propio en cada app</string>
+    <string name="controls_note">Notificación</string>
+    <string name="controls_note_about">Tamaño, botones, pantalla de bloqueo</string>
+    <string name="note_style">Tamaño</string>
+    <string name="note_tap">Al tocarla</string>
+    <string name="note_lock">En la pantalla de bloqueo</string>
+    <string name="timer_start">Apagar en 30 min</string>
+    <string name="timer_more">+10 min</string>
+    <string name="controls_tiles">Mosaicos y widgets</string>
+    <string name="controls_tiles_about">Mantener un mosaico, widgets transparentes</string>
+    <string name="tile_app">Mantener un mosaico abre la app</string>
+    <string name="controls_gestures">Gestos</string>
+    <string name="controls_gestures_about">Agitar, poner boca abajo</string>
+    <string name="shake">Agitar para silenciar</string>
+    <string name="face_down">Poner boca abajo</string>
+    <string name="key_both">Ambas teclas de volumen</string>
+    <string name="panel_eq">Ecualizador pequeño</string>
+    <string name="panel_lock">Bloquear el diseño</string>
+    <string name="panel_time">Permanece abierto</string>
+    <string name="seconds">%1$d s</string>
+    <string name="side_title">Altavoz y auriculares comparados</string>
+    <string name="side_now">en uso</string>
+    <string name="side_copy">Copiar aquí</string>
+    <string name="shortcut_toggle">Sí o no</string>
+    <string name="widget_small">DownBooster, pequeño</string>
+    <string name="widget_small_about">Activa y desactiva el refuerzo</string>
+    <string name="widget_large">DownBooster, grande</string>
+    <string name="widget_large_about">Refuerzo, preajustes y ayuda rápida</string>
+    <string name="timer_song">El apagado espera al final de la canción</string>
+    <string name="song_access">DownBooster: ¿cuándo acaba la canción?</string>
+    <string name="region_bass">Graves</string>
+    <string name="region_voices">Voces e instrumentos</string>
+    <string name="region_treble">Agudos</string>
+    <string name="band_name">%1$s, %2$s</string>
+    <string name="zone_rumble">Retumbo</string>
+    <string name="zone_punch">Pegada</string>
+    <string name="zone_body">Cuerpo</string>
+    <string name="zone_clarity">Claridad</string>
+    <string name="zone_sparkle">Brillo</string>
+    <string name="much_more">mucho más</string>
+    <string name="clearly_more">claramente más</string>
+    <string name="little_more">un poco más</string>
+    <string name="much_less">mucho menos</string>
+    <string name="clearly_less">claramente menos</string>
+    <string name="little_less">un poco menos</string>
+    <string name="explain_line">%1$s, %2$s: %3$s</string>
+    <string name="curve_flat">Plano</string>
+    <string name="graph_shows">Curva del ecualizador: %1$s</string>
+    <string name="undo">Deshacer</string>
+    <string name="redo">Rehacer</string>
+    <string name="left_ear">Oído izquierdo</string>
+    <string name="right_ear">Oído derecho</string>
+    <string name="curve_tools">Herramientas de curva</string>
+    <string name="tool_explain">Explicar esta curva</string>
+    <string name="tool_compare">Comparar con otra curva</string>
+    <string name="tool_recent">Últimas 20 curvas</string>
+    <string name="tool_change">Cambiar toda la curva</string>
+    <string name="tool_part">Tomar solo una parte de otra curva</string>
+    <string name="tool_lock">Bloquear bandas</string>
+    <string name="tool_together">Mover bandas juntas</string>
+    <string name="tool_ears">Curvas separadas para izquierda y derecha</string>
+    <string name="tool_ears_end">Una curva para ambos oídos</string>
+    <string name="tool_points">Puntos precisos</string>
+    <string name="tool_view">Vista y tamaño del paso</string>
+    <string name="compared_with">Línea discontinua: %1$s</string>
+    <string name="compare_title">Comparar</string>
+    <string name="compare_swap">Escuchar la otra curva</string>
+    <string name="compare_stop">Dejar de comparar</string>
+    <string name="compare_yours">Tu curva</string>
+    <string name="change_smooth">Suavizar</string>
+    <string name="change_halve">A la mitad de intensidad</string>
+    <string name="change_invert">Invertir</string>
+    <string name="change_mirror">Intercambiar graves y agudos</string>
+    <string name="change_flat">Poner todas las bandas a 0</string>
+    <string name="part_from">Tomarla de</string>
+    <string name="bands_none">Ninguno</string>
+    <string name="view_fine">Pasos de 0,1 dB</string>
+    <string name="view_colors">Colores para graves, voces y agudos</string>
+    <string name="view_played">Línea de lo que el teléfono reproduce de verdad</string>
+    <string name="view_music">Mostrar la música en las barras</string>
+    <string name="filters_found">Filtros precisos encontrados: %1$d</string>
+    <string name="filters_as_correction">Usar como corrección de auriculares</string>
+    <string name="filters_as_points">Usar como puntos precisos (sustituye los tuyos)</string>
+    <string name="filters_as_bands">Ajustar a mis bandas (menos exacto)</string>
+    <string name="correction">Corrección de auriculares</string>
+    <string name="correction_none">ninguna</string>
+    <string name="correction_off">desactivada</string>
+    <string name="correction_use">Usar la corrección</string>
+    <string name="correction_none_yet">Aún no hay corrección.</string>
+    <string name="correction_paste">Pegar una corrección copiada</string>
+    <string name="correction_file">Elegir un archivo</string>
+    <string name="correction_remove">Quitar la corrección</string>
+    <string name="correction_unnamed">Mis auriculares</string>
+    <string name="point">Punto</string>
+    <string name="point_none">ninguna</string>
+    <string name="point_name">%1$d, en %2$s, %3$s</string>
+    <string name="point_note">%1$s, nota %2$s</string>
+    <string name="point_add">Añadir un punto</string>
+    <string name="point_remove">Quitar este punto</string>
+    <string name="point_shape">Forma</string>
+    <string name="shape_bell">Loma</string>
+    <string name="shape_low">Todo lo de abajo</string>
+    <string name="shape_high">Todo lo de arriba</string>
+    <string name="point_hz">Posición</string>
+    <string name="point_gain">Intensidad</string>
+    <string name="point_width">Anchura</string>
+    <string name="width_narrow">Estrecho (Q %1$.1f)</string>
+    <string name="width_medium">Medio (Q %1$.1f)</string>
+    <string name="width_wide">Ancho (Q %1$.1f)</string>
+    <string name="points_notes">Mantener los puntos en notas musicales</string>
+    <string name="points_level">Nivel de todo</string>
+    <string name="guided_title">Mejorar el sonido paso a paso</string>
+    <string name="guided_question">¿Qué es lo que más te molesta?</string>
+    <string name="guided_question_again">¿Hay algo más?</string>
+    <string name="guided_turn_on">El ecualizador está desactivado. Actívalo</string>
+    <string name="guided_changes">Esto cambia:</string>
+    <string name="guided_bass">%1$s: de %2$d%% a %3$d%%</string>
+    <string name="guided_keep">Sí, dejarlo</string>
+    <string name="guided_more">Un poco más</string>
+    <string name="guided_less">Es demasiado</string>
+    <string name="guided_wrong">No, volver atrás</string>
+    <string name="guided_kept">Guardado</string>
+    <string name="guided_put_back">Restaurado como antes</string>
+    <string name="guided_undo_all">Deshacer todo lo cambiado aquí</string>
+    <string name="boomy">Muy retumbante</string>
+    <string name="muddy">Turbio o poco claro</string>
+    <string name="weak_bass">Pocos graves</string>
+    <string name="quiet_voices">Voces demasiado bajas</string>
+    <string name="thin">Demasiado fino</string>
+    <string name="nasal">Como por un teléfono</string>
+    <string name="sharp">Demasiado agudo o cansado</string>
+    <string name="hissing">Las eses silban</string>
+    <string name="dull">Muy apagado</string>
+    <string name="easier">Más fácil de ver y usar</string>
+    <string name="high_contrast">Alto contraste</string>
+    <string name="safe_meters">Medidores en azul y naranja</string>
+    <string name="control_size">Tamaño de los controles</string>
+    <string-array name="control_sizes">
+        <item>Normal</item>
+        <item>Grande</item>
+        <item>Muy grande</item>
+    </string-array>
+    <string name="one_handed">Pestañas e interruptor abajo</string>
+    <string name="columns">Dos columnas en pantallas anchas</string>
+    <string name="swipe_tabs">Deslizar entre pestañas</string>
+    <string name="percent_first">Mostrar primero el refuerzo en porcentaje</string>
+    <string name="decimals">Mostrar siempre los decimales del refuerzo</string>
+    <string name="open_all">Abrir todas las tarjetas</string>
+    <string name="close_all">Cerrar todas las tarjetas</string>
+    <string name="first_tab">Se abre primero</string>
+    <string name="first_in_row">La primera pestaña</string>
+    <string name="gray">Gris</string>
+    <string-array name="hue_names">
+        <item>Rojo</item>
+        <item>Naranja</item>
+        <item>Amarillo</item>
+        <item>Lima</item>
+        <item>Verde</item>
+        <item>Verde mar</item>
+        <item>Cian</item>
+        <item>Azul cielo</item>
+        <item>Azul</item>
+        <item>Morado</item>
+        <item>Rosa</item>
+        <item>Rosa intenso</item>
+    </string-array>
+    <string-array name="shade_names">
+        <item>Muy claro</item>
+        <item>Luz</item>
+        <item>Mediano</item>
+        <item>Oscuro</item>
+        <item>Muy oscuro</item>
+    </string-array>
+    <string name="theme_red_lizard">Lagarto rojo</string>
+    <string name="theme_terminal">Pantalla verde</string>
+    <string name="theme_amber">Pantalla ámbar</string>
+    <string name="theme_pocket">Consola de bolsillo</string>
+    <string name="theme_synth">Noche de neón</string>
+    <string name="back_lizard">Negro con líneas rojas</string>
+    <string name="pair">Día y noche</string>
+    <string name="pair_use">Cambiar con el teléfono</string>
+    <string name="pair_light">En modo claro</string>
+    <string name="pair_dark">En modo oscuro</string>
+    <string name="theme_picture">Tomar los colores de una foto</string>
+    <string name="theme_save">Guardar este tema en un archivo</string>
+    <string name="theme_load">Cargar un tema de un archivo</string>
+    <string name="theme_saved">Tema guardado.</string>
+    <string name="theme_replace_yes">Reemplazar</string>
+    <string name="touches">Icono y extras</string>
+    <string name="app_icon">Icono de la app</string>
+    <string name="app_icon_refused">Tu teléfono no permitió otro icono.</string>
+    <string name="icon_red">Barras sobre rojo</string>
+    <string name="icon_light">Barras sobre blanco</string>
+    <string name="icon_record">Disco</string>
+    <string name="lizard">Lagarto</string>
+    <string name="lizard_asleep">Dormido</string>
+    <string name="lizard_awake">Despierto</string>
+    <string name="lizard_muffs">Cuidando sus oídos</string>
+    <string name="seasons">Días especiales</string>
+    <string name="intro">Breve imagen de inicio</string>
+    <string name="knob_style">Estilo de los diales</string>
+    <string name="knob_plain">Estándar</string>
+    <string name="knob_minimal">Anillo fino</string>
+    <string name="knob_neon">Neón</string>
+    <string name="knob_record">Disco</string>
+    <string name="knob_cheese">Queso</string>
+    <string name="knob_lizard">Lagarto enroscado</string>
+    <string name="knob_tube">Tubo luminoso</string>
+    <string name="spectrum_style">Imagen del espectro</string>
+    <string name="spectrum_bars">Barras</string>
+    <string name="spectrum_wave">Onda</string>
+    <string name="spectrum_dots">Puntos</string>
+    <string name="spectrum_lava">Lámpara de lava</string>
+    <string name="spectrum_skyline">Ciudad de noche</string>
+    <string name="spectrum_sonar">Sonar</string>
+    <string name="spectrum_levels">Pico y media</string>
+    <string name="spectrum_needle">Aguja</string>
+    <string name="spectrum_volcano">Volcán</string>
+    <string name="spectrum_lizard">Lagarto bailarín</string>
+    <string name="spectrum_orchestra">Orquesta de lagartos</string>
+    <string name="spectrum_pot">Olla hirviendo</string>
+    <string name="spectrum_boss">Jefe final</string>
+    <string name="spectrum_weather">El tiempo</string>
+    <string name="boss_name">SILENCIO</string>
+    <string name="level_peak">Pico</string>
+    <string name="level_average">Media</string>
+    <string name="fun_title">Diversión</string>
+    <string name="fun_about">Nada de esto es necesario</string>
+    <string name="eleven">Llega hasta 11</string>
+    <string name="of_eleven">%1$.1f de 11</string>
+    <string name="knob_sound">Sonido de controles y diales</string>
+    <string name="sound_click">Clic</string>
+    <string name="sound_key">Tecla</string>
+    <string name="sound_soft">Suave</string>
+    <string name="sound_squeak">Falta aceite</string>
+    <string name="stats">Estadísticas y premios</string>
+    <string name="stats_show">Mostrar estadísticas y premios</string>
+    <string name="stats_time">Refuerzo encendido: %1$d h %2$d min</string>
+    <string name="stats_starts">Veces activado: %1$d</string>
+    <string name="stats_cookies">Galletas de la suerte: %1$d</string>
+    <string name="stats_pats">Mimos al lagarto: %1$d</string>
+    <string name="stats_forget">Borrar todo</string>
+    <string name="award_new">Nuevo premio: %1$s</string>
+    <string name="award_line">★ %1$s: %2$s</string>
+    <string name="award_open_line">☆ %1$s: %2$s</string>
+    <string name="award_first">Hola</string>
+    <string name="award_first_about">activa el refuerzo</string>
+    <string name="award_regular">Cliente habitual</string>
+    <string name="award_regular_about">actívalo 50 veces</string>
+    <string name="award_hour">Un álbum</string>
+    <string name="award_hour_about">una hora en total</string>
+    <string name="award_day">Día y noche</string>
+    <string name="award_day_about">24 horas en total</string>
+    <string name="award_cookie">Goloso</string>
+    <string name="award_cookie_about">abre 10 galletas de la suerte</string>
+    <string name="award_friend">Amistad lagartija</string>
+    <string name="award_friend_about">acaricia al lagarto 25 veces</string>
+    <string name="confetti">Confeti por un premio nuevo</string>
+    <string name="surprises">Pequeñas sorpresas</string>
+    <string name="neighbors">Los vecinos han sido informados.</string>
+    <string name="haiku">Problemas en forma de haiku</string>
+    <string-array name="haikus">
+        <item>El efecto llamó.\nSolo respondió el silencio.\nPrueba otro camino.</item>
+        <item>Canción sin alas:\nel teléfono sujeta la puerta\ny no dice por qué.</item>
+        <item>El grave iba a florecer.\nOtra app llegó antes\ny cortó la flor.</item>
+        <item>Agua quieta, sin olas.\nEl control se mueve, el sonido duerme.\nAbajo está el porqué.</item>
+    </string-array>
+    <string name="cookie">Abrir una galleta de la suerte</string>
+    <string name="cookie_title">Tu suerte</string>
+    <string-array name="cookies">
+        <item>Una canción que habías olvidado está a punto de encontrarte.</item>
+        <item>El mejor volumen es el que dejas de notar.</item>
+        <item>A alguien cerca de ti también le gustaría esta canción. Pregunta antes.</item>
+        <item>El silencio entre dos canciones también es parte del álbum.</item>
+        <item>Tus vecinos piensan en ti. Baja un poco.</item>
+        <item>Hoy es un buen día para oír un álbum de principio a fin.</item>
+        <item>Más graves no lo arreglarán. Pero quizá ayuden.</item>
+        <item>Pronto saltarás una canción y te arrepentirás.</item>
+        <item>Descansa los oídos diez minutos. Te han llevado muy lejos.</item>
+        <item>Un lagarto te desea lo mejor.</item>
+        <item>La próxima canción es mejor que la anterior.</item>
+        <item>Las grandes cosas empiezan en 0 dB.</item>
+        <item>Tararearás la letra equivocada con gran seguridad.</item>
+        <item>Un viejo favorito suena nuevo en otros auriculares.</item>
+        <item>Quien lo refuerza todo no oye nada. Deja algo de silencio.</item>
+        <item>Carga tus auriculares esta noche.</item>
+        <item>Tu frecuencia de la suerte es 440 Hz.</item>
+        <item>El instrumento callado del fondo te estaba esperando.</item>
+        <item>Baila como si el botón flotante estuviera mirando.</item>
+        <item>Esta galleta no tiene calorías ni rastreadores.</item>
+    </string-array>
+    <string name="go_listen">Ve a escuchar</string>
+    <string name="listen_open">Abrir mi música</string>
+    <string name="listen_missing">No se encontró ninguna app de música.</string>
+    <string name="credits">Créditos</string>
+    <string name="preset_shelf_music">Música</string>
+    <string name="preset_shelf_listening">Voz, películas y juegos</string>
+    <string name="preset_shelf_places">Lugares y situaciones</string>
+    <string name="preset_shelf_effects">Efectos de sonido</string>
+    <string name="preset_shelf_fun">Por diversión</string>
+    <string name="preset_podcast">Pódcast</string>
+    <string name="preset_podcast_about">Voz más clara, menos retumbo</string>
+    <string name="preset_audiobook">Audiolibro</string>
+    <string name="preset_audiobook_about">Voz suave para escuchar mucho rato</string>
+    <string name="preset_movie">Película</string>
+    <string name="preset_movie_about">Diálogos claros con algo de profundidad</string>
+    <string name="preset_tv">TV</string>
+    <string name="preset_game">Juego</string>
+    <string name="preset_game_about">Impacto y detalles</string>
+    <string name="preset_footsteps">Pasos</string>
+    <string name="preset_rain">Lluvia</string>
+    <string name="preset_car">Coche</string>
+    <string name="preset_car_about">Destaca sobre el ruido de la carretera</string>
+    <string name="preset_outdoor">Exterior</string>
+    <string name="preset_outdoor_about">Destaca sobre el viento y el tráfico</string>
+    <string name="preset_shower">Ducha</string>
+    <string name="preset_shower_about">Destaca sobre el ruido del agua</string>
+    <string name="preset_quiet_room">Habitación tranquila</string>
+    <string name="preset_cup">Teléfono en un vaso</string>
+    <string name="preset_face_down">Teléfono boca abajo</string>
+    <string name="preset_thick_case">Funda gruesa</string>
+    <string name="preset_small_speaker">Altavoz Bluetooth pequeño</string>
+    <string name="preset_small_speaker_about">Quita los graves que no puede reproducir</string>
+    <string name="preset_old_radio">Radio antigua</string>
+    <string name="preset_old_radio_about">Solo los medios, como una radio antigua</string>
+    <string name="preset_next_room">Otro cuarto</string>
+    <string name="preset_next_room_about">Como si la música sonara tras una pared</string>
+    <string name="preset_underwater">Bajo el agua</string>
+    <string name="preset_underwater_about">Como si estuvieras bajo el agua</string>
+    <string name="preset_dad">Volumen de papá</string>
+    <string name="preset_dad_about">«¡Baja eso!»</string>
+    <string name="preset_librarian">Biblioteca</string>
+    <string name="preset_librarian_about">Shhh.</string>
+    <string name="preset_elevator">Ascensor</string>
+    <string name="preset_mercury">Mercurio</string>
+    <string name="preset_venus">Venus</string>
+    <string name="preset_earth">Tierra</string>
+    <string name="preset_mars">Marte</string>
+    <string name="preset_jupiter">Júpiter</string>
+    <string name="preset_saturn">Saturno</string>
+    <string name="preset_uranus">Urano</string>
+    <string name="preset_neptune">Neptuno</string>
+    <string name="preset_planet_about">Inventado. Allí nadie ha oído música.</string>
+    <string name="preset_icon_none">Sin icono</string>
+    <string name="preset_icon_headphones">Auriculares</string>
+    <string name="preset_icon_speaker">Altavoz</string>
+    <string name="preset_icon_music">Nota musical</string>
+    <string name="preset_icon_film">Película</string>
+    <string name="preset_icon_book">Libro</string>
+    <string name="preset_icon_game">Mando de juego</string>
+    <string name="preset_icon_home">Casa</string>
+    <string name="preset_icon_moon">Luna</string>
+    <string name="preset_icon_heart">Corazón</string>
+    <string name="preset_color_theme">Color principal de la app</string>
+    <string name="preset_color_red">Rojo</string>
+    <string name="preset_color_orange">Naranja</string>
+    <string name="preset_color_yellow">Amarillo</string>
+    <string name="preset_color_green">Verde</string>
+    <string name="preset_color_blue">Azul</string>
+    <string name="preset_color_purple">Morado</string>
+    <string name="preset_color_pink">Rosa</string>
+    <string name="preset_for">Ideal para</string>
+    <string name="preset_for_any">Cualquier cosa</string>
+    <string name="preset_for_speaker">Para altavoces</string>
+    <string name="preset_for_headphones">Para auriculares</string>
+    <string name="preset_sort_mine">Mi orden</string>
+    <string name="preset_sort_used">Último usado</string>
+    <string name="preset_favorites">Favoritos</string>
+    <string name="preset_daily">Preajuste del día</string>
+    <string name="preset_mine">Mis preajustes</string>
+    <string name="preset_archive">Archivo</string>
+    <string name="preset_search">Busca un nombre o un sonido, como cálido</string>
+    <string name="preset_more">Más</string>
+    <string name="preset_more_for">Más sobre %1$s</string>
+    <string name="preset_favorite">Añadir a favoritos</string>
+    <string name="preset_unfavorite">Quitar de favoritos</string>
+    <string name="preset_hear">Oírlo 5 segundos</string>
+    <string name="preset_share">Compartir como texto o código QR</string>
+    <string name="preset_archive_it">Mover al archivo</string>
+    <string name="preset_unarchive">Sacar del archivo</string>
+    <string name="preset_note">Nota</string>
+    <string name="preset_note_hint">Por ejemplo, dónde lo usas</string>
+    <string name="preset_look">Icono y color</string>
+    <string name="preset_folder">Carpeta</string>
+    <string name="preset_folder_none">Sin carpeta</string>
+    <string name="preset_folder_new">Nueva carpeta</string>
+    <string name="preset_blend">Mezclar con otro preajuste</string>
+    <string name="preset_blend_with">Mezclar %1$s con</string>
+    <string name="preset_blend_title">%1$s y %2$s</string>
+    <string name="preset_extras_off">Cambiar solo la curva</string>
+    <string name="preset_has_extras">También cambia graves y voces</string>
+    <string name="preset_idea_two">%1$s y %2$s</string>
+    <string name="preset_up">Subir</string>
+    <string name="preset_down">Bajar</string>
+    <string name="preset_surprise">Sorpréndeme</string>
+    <string name="preset_from_text">Añadir desde texto</string>
+    <string name="preset_text_copied">Preajuste copiado</string>
+    <string name="preset_add">Añadir</string>
+    <string name="preset_added">Añadido: %1$s</string>
+    <string name="preset_imported">Preajuste añadido</string>
+    <string name="preset_select">Seleccionar varios</string>
+    <string name="preset_selected">Seleccionados: %1$d</string>
+    <string name="preset_arrange">Cambiar el orden</string>
+    <string name="preset_all">Todos</string>
+    <string name="preset_move">Mover</string>
+    <string name="preset_export">Exportar</string>
+    <string name="preset_match">Volumen similar (estimado)</string>
+    <string name="preset_fade">Cambiar poco a poco</string>
+    <string name="preset_deleted">Eliminado: %1$s</string>
+    <string name="preset_deleted_several">Preajustes eliminados: %1$d</string>
+    <string name="preset_share_text">Compartir texto</string>
+    <string name="preset_qr">Código QR de %1$s</string>
+    <string name="preset_help">Cómo funcionan los preajustes</string>
+    <string-array name="preset_feels">
+        <item>Con graves|graves|retumbante|pegada|batería</item>
+        <item>Profundo|sub|grave|retumbo</item>
+        <item>Cálido|acogedor|lleno</item>
+        <item>Claro|voz|habla|vocal|detalle|presente</item>
+        <item>Brillante|agudos|nítido|fresco|aireado|chispa</item>
+        <item>Suave|meloso|oscuro|tierno|fluido|relajado|dormir</item>
+        <item>Ligero|fino|delgado|metálico</item>
+        <item>Bajito|calma|volumen bajo</item>
+        <item>Parejo|plano|neutro|sencillo|natural</item>
+    </string-array>
+    <string name="rules_title">Escenas, reglas y bloqueo infantil</string>
+    <string name="why_title">¿Por qué cambió el sonido?</string>
+    <string name="why_scene">Elegiste la escena «%1$s»</string>
+    <string name="why_rule">%1$s, %2$s</string>
+    <string name="why_back">De vuelta a tu sonido</string>
+    <string name="why_timed">Reforzar hasta %1$s</string>
+    <string name="why_try">Probando: %1$s</string>
+    <string name="why_call">En pausa durante una llamada</string>
+    <string name="why_child">El bloqueo infantil está activado</string>
+    <string name="why_idle">Se apagó porque no sonaba nada</string>
+    <string name="because_app">por %1$s</string>
+    <string name="because_kind">por el tipo de sonido: %1$s</string>
+    <string name="because_device">porque suena en %1$s</string>
+    <string name="because_time">de %1$s a %2$s</string>
+    <string name="scenes">Mis escenas</string>
+    <string name="scenes_ready">Escenas listas</string>
+    <string name="scenes_ready_about">Coche, clase, audiolibro, fiesta y más</string>
+    <string name="scene_save">Guardar el sonido actual como escena</string>
+    <string name="scene_saved">Escena guardada</string>
+    <string name="scene_taken">Ya hay otra escena con ese nombre.</string>
+    <string name="scene_again">Usado hace poco: %1$s</string>
+    <string name="scene_replace">Reemplazar con el sonido actual</string>
+    <string name="scene_gone">Una escena eliminada</string>
+    <string name="scene_parts">¿Qué debe recordar?</string>
+    <string name="scene_part_shape">Ecualizador, graves y efectos</string>
+    <string name="scene_part_others">Volúmenes de tono, avisos y alarma</string>
+    <string name="scene_empty">Elige al menos una cosa.</string>
+    <string name="scene_lecture">Clase</string>
+    <string name="scene_classical">Música clásica</string>
+    <string name="scene_party">Fiesta</string>
+    <string name="scene_whisper">Susurro</string>
+    <string name="scene_hearing">Audífonos</string>
+    <string name="rules">Reglas</string>
+    <string name="rules_about">Cambiar el sonido según app, dispositivo u hora</string>
+    <string name="rules_paused">Todas las reglas están en pausa</string>
+    <string name="rules_now">Ahora: %1$s</string>
+    <string name="rules_pause">Pausar todas las reglas</string>
+    <string name="rule_add">Añadir una regla</string>
+    <string name="rule_text">%2$s, %1$s</string>
+    <string name="rule_more">Cambiar: %1$s</string>
+    <string name="rule_try">Probar 10 segundos</string>
+    <string name="rule_on">Activar esta regla</string>
+    <string name="rule_off">Desactivar esta regla</string>
+    <string name="rule_change">Cambiar lo que hace</string>
+    <string name="rule_same">Ya tienes esta regla.</string>
+    <string name="when_app">Cuando suena una app</string>
+    <string name="when_kind">Para un tipo de sonido</string>
+    <string name="when_device">Al conectar un dispositivo</string>
+    <string name="when_time">A una hora del día</string>
+    <string name="kind_music">Música</string>
+    <string name="kind_video">Películas y vídeos</string>
+    <string name="kind_speech">Voz</string>
+    <string name="kind_game">Juegos</string>
+    <string name="time_from">Desde</string>
+    <string name="time_to">Hasta</string>
+    <string name="time_days">¿Qué días empieza?</string>
+    <string name="time_no_day">Elige al menos un día.</string>
+    <string name="act_title">¿Qué debe hacer?</string>
+    <string name="act_volume">Ajustar el volumen multimedia</string>
+    <string name="does_volume">Volumen multimedia %1$d%%</string>
+    <string name="does_no_boost">Sin refuerzo</string>
+    <string name="for_now">Solo por un rato</string>
+    <string name="for_now_about">Refuerzo por tiempo limitado, modo invitado</string>
+    <string name="timed">Refuerzo por tiempo limitado</string>
+    <string name="timed_minutes">¿Durante cuánto tiempo?</string>
+    <string name="timed_stop">Acabar el refuerzo ya (quedan %1$d min)</string>
+    <string name="guest">Modo invitado</string>
+    <string name="guest_on">El modo invitado está activado</string>
+    <string name="habits">Llamadas, volumen y recordatorios</string>
+    <string name="call_pause">Pausar durante las llamadas</string>
+    <string name="volume_boost">Un refuerzo para cada volumen multimedia</string>
+    <string name="listen">Recordarme descansar los oídos tras</string>
+    <string name="idle">Cuando no suena nada</string>
+    <string name="idle_remind">Recordármelo</string>
+    <string name="idle_off">Apagar el refuerzo</string>
+    <string name="idle_after">Nada ha sonado durante</string>
+    <string name="reminders">Recordatorios</string>
+    <string name="listen_softer">Agudos más suaves</string>
+    <string name="listen_title">¿Hora de un pequeño descanso?</string>
+    <string name="idle_title">El refuerzo sigue activado</string>
+    <string name="child">Bloqueo infantil y límites</string>
+    <string name="child_about">Limita el refuerzo, con PIN si quieres</string>
+    <string name="child_on">El bloqueo infantil está activado</string>
+    <string name="child_start">Activar el bloqueo infantil</string>
+    <string name="child_end">Desactivar el bloqueo infantil</string>
+    <string name="child_limit">Refuerzo máximo para el niño</string>
+    <string name="child_locked">El bloqueo infantil está activado. Las reglas esperan.</string>
+    <string name="pin">PIN</string>
+    <string name="pin_new">Elige un PIN</string>
+    <string name="pin_again">Escribe el PIN otra vez</string>
+    <string name="pin_enter">El bloqueo infantil está activado</string>
+    <string name="pin_enter_about">Escribe el PIN para continuar.</string>
+    <string name="pin_short">Un PIN tiene al menos 4 dígitos.</string>
+    <string name="pin_wrong">Ese no es el PIN.</string>
+    <string name="pin_wait">Demasiados intentos. Espera %1$d segundos.</string>
+    <string name="stopped_scene">Esta escena no permite más de %1$s.</string>
+    <string name="device_limited">hasta %1$s</string>
+    <string name="device_shared">compartido por otros: %1$d</string>
+    <string name="device_limit">Refuerzo máximo</string>
+    <string name="device_no_limit">Sin límite propio</string>
+    <string name="device_copy">Copiar el sonido de otro dispositivo</string>
+    <string name="device_merge">Compartir un sonido con otro dispositivo</string>
+    <string name="device_no_other">Todavía no hay otro dispositivo.</string>
+    <string name="device_separate">Dar otra vez a cada dispositivo su sonido</string>
+    <string name="new_devices">Sonido para dispositivos nuevos</string>
+    <string name="new_as_kind">El sonido general de su tipo</string>
+    <string name="new_as_now">El sonido que tengo ahora</string>
+    <string name="new_flat">Sin cambios en el sonido</string>
+    <string name="commands">Órdenes de otras apps</string>
+    <string name="commands_about">Para Tasker y apps similares</string>
+    <string name="commands_allow">Permitir órdenes</string>
+    <string name="commands_copy">Copiar la clave</string>
+    <string name="key_copied">Clave copiada</string>
+    <string name="command_done">Orden de otra app: %1$s</string>
+    <string name="whats_new">Novedades</string>
+    <string name="search_settings">Buscar en los ajustes</string>
+    <string name="search_nothing">No se encontró ningún ajuste. Prueba otra palabra.</string>
+    <string name="group_hearing">Ayuda auditiva</string>
+    <string name="group_hearing_about">Configuración fácil, un oído, descanso</string>
+    <string name="group_safe">Copia de seguridad y cambios</string>
+    <string name="changed_title">Ajustes cambiados</string>
+    <string name="standard_is">Normalmente: %1$s\nAhora: %2$s</string>
+    <string name="normally">(normalmente %1$s)</string>
+    <string name="put_back">Restaurar</string>
+    <string name="settings_text">Ajustes como texto</string>
+    <string name="sound_for">Sonido para: %1$s</string>
+    <string name="no_share">Ninguna app de este teléfono admite texto.</string>
+    <string name="help_language">Solo el idioma de esta app.</string>
+    <string name="help_theme">Los colores de la app.</string>
+    <string name="help_decimals">Activado: +6,0 dB. Desactivado: +6 dB.</string>
+    <string name="simple_mode">Modo sencillo</string>
+    <string name="simple_leave">Mostrar todo</string>
+    <string name="calm">Menos imágenes en movimiento</string>
+    <string name="no_sound">¿Por qué no hay sonido?</string>
+    <string name="no_sound_more">¿Todavía nada?</string>
+    <string name="ns_volume">El volumen multimedia está a cero.</string>
+    <string name="ns_volume_fix">Poner el volumen multimedia al %1$d%%</string>
+    <string name="ns_low">El volumen multimedia está muy bajo.</string>
+    <string name="ns_manner_fix">No silenciar en modo silencio</string>
+    <string name="ns_bluetooth_fix">Abrir ajustes de Bluetooth</string>
+    <string name="ns_idle">Ninguna app está sonando ahora.</string>
+    <string name="ns_idle_fix">Pulsar reproducir</string>
+    <string name="ns_balance_fix">Poner el balance en el centro</string>
+    <string name="ns_eq_fix">Poner el ecualizador plano</string>
+    <string name="ns_method_fix">Usar %1$s, empezando en 0 dB</string>
+    <string name="ns_paused_fix">Continuar el refuerzo</string>
+    <string name="hum_play">Reproducir un zumbido de prueba</string>
+    <string name="phone_sound_settings">Abrir ajustes de sonido del teléfono</string>
+    <string name="fix_sound">Reiniciar los efectos</string>
+    <string name="fix_running">Creando los efectos de nuevo…</string>
+    <string name="crash_log">Registro de fallos</string>
+    <string name="crash_none">No se ha registrado ningún fallo.</string>
+    <string name="safe_start">Inicio seguro</string>
+    <string name="safe_start_leave">Iniciar normalmente</string>
+    <string name="safe_start_stay">Seguir en inicio seguro</string>
+    <string name="copies">Ajustes anteriores</string>
+    <string name="copy_update">%1$s, antes de una actualización</string>
+    <string name="copy_restore">%1$s, antes de una restauración</string>
+    <string name="password">Contraseña</string>
+    <string name="password_optional">Contraseña (opcional)</string>
+    <string name="password_again">Repetir contraseña</string>
+    <string name="password_needed">Este archivo tiene contraseña.</string>
+    <string name="password_wrong">Contraseña incorrecta o archivo dañado.</string>
+    <string name="part_presets">Preajustes de ecualizador guardados: %1$d</string>
+    <string name="part_apps">Elecciones para apps concretas: %1$d</string>
+    <string name="part_look">Aspecto y vibración (ajustes: %1$d)</string>
+    <string name="part_other">Todo lo demás (ajustes: %1$d)</string>
+    <string name="restore_dropped">No utilizables y omitidos: %1$d</string>
+    <string name="restore_empty">Esta copia no contiene ajustes.</string>
+    <string name="phone_updated">Tu teléfono se actualizó</string>
+    <string name="first_steps">Primeros pasos</string>
+    <string name="first_of">Paso %1$d de %2$d</string>
+    <string name="skip">Saltar</string>
+    <string name="guide">Guía corta para compartir</string>
+    <string name="easy_setup">Configuración fácil</string>
+    <string name="easy_what">¿Qué te cuesta oír?</string>
+    <string-array name="hard_to_hear">
+        <item>Cuesta entender el habla</item>
+        <item>Los agudos suenan bajos, como pájaros o timbres</item>
+        <item>Los graves suenan bajos, como tambores</item>
+        <item>Los sonidos agudos molestan</item>
+    </string-array>
+    <string name="easy_sides">¿Oyen igual de bien los dos oídos?</string>
+    <string-array name="hearing_sides">
+        <item>Sí, o no lo sé</item>
+        <item>El oído izquierdo oye menos</item>
+        <item>El oído derecho oye menos</item>
+        <item>Solo oigo por un oído</item>
+    </string-array>
+    <string name="easy_nothing">Entonces no hace falta cambiar nada.</string>
+    <string name="easy_better">¿Suena mejor?</string>
+    <string name="easy_keep">Dejarlo así</string>
+    <string name="one_side">Oír con un solo oído</string>
+    <string name="rest_reminder">Recordarme descansar los oídos</string>
+    <string name="shape_title">Ajuste fino del sonido</string>
+    <string name="shape_reset">Volver a lo normal</string>
+    <string name="shape_reset_yes">Deshacerlo todo</string>
+    <string name="shape_light">Suave</string>
+    <string name="shape_medium">Media</string>
+    <string name="shape_strong">Fuerte</string>
+    <string name="shape_level_title">Suave y fuerte</string>
+    <string name="shape_level_voices_light">Voces claras, ligero</string>
+    <string name="shape_level_voices">Voces claras, medio</string>
+    <string name="shape_level_voices_strong">Voces claras, fuerte</string>
+    <string name="shape_level_speech">Solo conversación</string>
+    <string name="shape_level_movie">Noche de cine</string>
+    <string name="shape_level_steady">Volumen estable</string>
+    <string name="shape_level_quiet">Subir las partes suaves</string>
+    <string name="shape_soften">Suavizar sonidos estridentes</string>
+    <string name="shape_tone_title">Tono</string>
+    <string name="shape_tone_neutral">Neutro</string>
+    <string name="shape_tilt">Cálido o brillante</string>
+    <string name="shape_tilt_warm">Cálido %1$d%%</string>
+    <string name="shape_tilt_bright">Brillante %1$d%%</string>
+    <string name="shape_body">Cuerpo</string>
+    <string name="shape_body_less">Menos turbio %1$d%%</string>
+    <string name="shape_body_more">Más lleno %1$d%%</string>
+    <string name="shape_air">Aire</string>
+    <string name="shape_cleanup">Limpieza</string>
+    <string name="shape_cleanup_rumble">Retumbo</string>
+    <string name="shape_cleanup_old">Grabación antigua</string>
+    <string name="shape_bass_title">Detalles de graves</string>
+    <string name="shape_tight">Graves secos</string>
+    <string name="shape_bass_hz">Los graves llegan hasta unos</string>
+    <string name="shape_ease_bass">Menos graves al subir el refuerzo</string>
+    <string name="shape_fuller">Graves más llenos a bajo volumen</string>
+    <string name="shape_wide_title">Amplitud</string>
+    <string name="shape_wide_about">Para notas graves, voces y notas agudas</string>
+    <string name="shape_wide_low">Notas graves</string>
+    <string name="shape_wide_voices">Voces</string>
+    <string name="shape_wide_high">Notas agudas</string>
+    <string name="shape_slow_rise">Subir el refuerzo despacio</string>
+    <string name="shape_rest_after">Bajar el refuerzo tras escuchar mucho</string>
+    <string name="shape_rest_minutes">Tras %1$d min</string>
+    <string name="shape_rest_now">El refuerzo ahora es %1$s.</string>
+    <string name="shape_limiter_title">Protección contra chasquidos</string>
+    <string name="shape_limiter">Limitador</string>
+    <string name="shape_limiter_gentle">Suave</string>
+    <string name="shape_limiter_normal">Normal</string>
+    <string name="shape_limiter_loud">Fuerte</string>
+    <string name="shape_headroom">Dejar margen para el ecualizador</string>
+    <string name="shape_expert_title">Para expertos</string>
+    <string name="shape_attack">Ataque</string>
+    <string name="shape_release">Liberación</string>
+    <string name="shape_ms">%1$.0f ms</string>
+    <string name="shape_values_range">De %1$.0f a %2$.0f Hz</string>
+    <string name="shape_values_idle">%1$s: en reposo, pues no se refuerza nada</string>
+    <string name="tools_title">Herramientas de sonido</string>
+    <string name="tools_stop">Detener todo sonido</string>
+    <string name="tools_start">Iniciar</string>
+    <string name="tools_loudness">Sonoridad</string>
+    <string name="tools_nothing_yet">Aún no hay nada.</string>
+    <string name="tools_needs_booster">Activa primero el refuerzo.</string>
+    <string name="tools_unknown">desconocido</string>
+    <string name="tools_ms">%1$d ms</string>
+    <string name="tools_sides">Izquierda y derecha</string>
+    <string name="tools_left">Izquierdo</string>
+    <string name="tools_right">Derecho</string>
+    <string name="tools_both">Ambos lados</string>
+    <string name="tools_accessibility">Abrir ajustes de accesibilidad</string>
+    <string name="tools_tone">Tonos</string>
+    <string name="tools_tone_kind">Qué reproducir</string>
+    <string name="tools_tone_steady">Tono constante</string>
+    <string name="tools_tone_sweep">Barrido de grave a agudo</string>
+    <string name="tools_tone_deep">Graves descendentes</string>
+    <string name="tools_tone_rattle">Buscar una vibración</string>
+    <string name="tools_tone_water">Agua en el altavoz</string>
+    <string name="tools_tone_stay">Quedarme aquí</string>
+    <string name="tools_pitch">Altura</string>
+    <string name="tools_limit">Refuerzo útil máximo</string>
+    <string name="tools_limit_trying">Probando %1$s.</string>
+    <string name="tools_limit_step">Refuerzo %1$s: en realidad %2$s</string>
+    <string name="tools_limit_use">Fijar %1$s como refuerzo máximo</string>
+    <string name="tools_use_curve">Usar esta curva</string>
+    <string name="tools_curve_used">El ecualizador se cambió.</string>
+    <string name="tools_speaker">Ajustar el altavoz</string>
+    <string name="tools_hearing">Comparar tu oído</string>
+    <string name="tools_hearing_heard">Lo oigo</string>
+    <string name="tools_hearing_progress">Ronda %1$d de %2$d</string>
+    <string name="tools_clips">Antes y después</string>
+    <string name="tools_clips_record">Grabar ambos</string>
+    <string name="tools_clips_ask">¿Grabar con el micrófono?</string>
+    <string name="tools_clips_recording">Grabando. Silencio, por favor.</string>
+    <string name="tools_clips_before">Oír sin refuerzo</string>
+    <string name="tools_clips_after">Oír con refuerzo</string>
+    <string name="tools_delay">Retardo de Bluetooth</string>
+    <string name="tools_delay_start">Medir con el micrófono</string>
+    <string name="tools_delay_first">Escuchando el altavoz del teléfono.</string>
+    <string name="tools_eye_light">Luz</string>
+    <string name="tools_eye_start">Iniciar luz y pitido</string>
+    <string name="tools_eye_delay">Retardo</string>
+    <string name="tools_listen">Escuchar preajustes</string>
+    <string name="tools_preset">Preajuste</string>
+    <string name="tools_play_plain">Oír el original</string>
+    <string name="tools_play_preset">Oír con el preajuste</string>
+    <string name="tools_preset_use">Usar este preajuste</string>
+    <string name="tools_compare_first">Primero</string>
+    <string name="tools_compare_second">Segundo</string>
+    <string name="tools_compare_play_first">Oír el primero</string>
+    <string name="tools_compare_play_second">Oír el segundo</string>
+    <string name="tools_compare_off">%1$s: ecualizador desactivado</string>
+    <string name="tools_quiz">Entrenar el oído</string>
+    <string name="tools_quiz_changed">Oír el cambiado</string>
+    <string name="tools_quiz_1">Graves profundos (%1$s)</string>
+    <string name="tools_quiz_2">Graves altos (%1$s)</string>
+    <string name="tools_quiz_3">Medios (%1$s)</string>
+    <string name="tools_quiz_4">Presencia (%1$s)</string>
+    <string name="tools_quiz_5">Agudos (%1$s)</string>
+    <string name="tools_quiz_score">%1$d de %2$d aciertos.</string>
+    <string name="tools_quiz_right">¡Correcto!</string>
+    <string name="tools_quiz_wrong">Era %1$s.</string>
+    <string name="tools_quiz_next">Siguiente pregunta</string>
+    <string name="tools_practice">Tocar encima</string>
+    <string name="tools_practice_bass">Menos graves</string>
+    <string name="tools_practice_voices">Menos voces</string>
+    <string name="tools_practice_on">Listo. Pon tu música ahora.</string>
+    <string name="tools_practice_back">Recuperar mi ecualizador</string>
+    <string name="tools_metronome">Metrónomo y tono de afinación</string>
+    <string name="tools_metronome_about">Marca el compás y afina instrumentos</string>
+    <string name="tools_metronome_start">Iniciar el metrónomo</string>
+    <string name="tools_tempo">Pulsos por minuto</string>
+    <string name="tools_beats">Pulsos por compás</string>
+    <string name="tools_tuning_start">Iniciar el tono de afinación</string>
+    <string name="tools_note">Nota</string>
+    <string name="tools_concert">El la está afinado a</string>
+    <string name="tools_synth">Teclado pequeño</string>
+    <string name="tools_synth_about">Toca unas notas</string>
+    <string name="tools_synth_sound">Sonido</string>
+    <string name="tools_synth_octave">Octava</string>
+    <string name="tools_synth_soft">Suave</string>
+    <string name="tools_synth_organ">Órgano</string>
+    <string name="tools_synth_pluck">Pulsada</string>
+    <string name="tools_noise">Ruido suave</string>
+    <string name="tools_noise_kind">Tipo</string>
+    <string name="tools_noise_soft">Profundo, como viento lejano</string>
+    <string name="tools_noise_rain">Parejo, como lluvia</string>
+    <string name="tools_noise_hiss">Brillante, como una cascada</string>
+    <string name="tools_noise_timer">Parar después de</string>
+    <string name="tools_output">Adónde va el sonido</string>
+    <string name="tools_output_now">Sonando en: %1$s</string>
+    <string name="tools_output_rate">Frecuencia de muestreo habitual de Android: %1$s</string>
+    <string name="tools_output_can">Frecuencias que indica esta salida: %1$s</string>
+    <string name="tools_output_channels">Números de canales: %1$s</string>
+    <string name="voice_backwards">Al revés</string>
+    <string name="voice_second">Segundo efecto</string>
+    <string name="voice_sort">Ordenar por</string>
+    <string name="voice_sort_newest">Más recientes primero</string>
+    <string name="voice_sort_oldest">Más antiguas primero</string>
+    <string name="voice_sort_longest">Más largas primero</string>
+    <string name="voice_own">Crea tu propio efecto</string>
+    <string name="voice_own_about">Escucharlo mientras lo cambias</string>
+    <string name="voice_own_listen">Escuchar la grabación de arriba</string>
+    <string name="voice_own_pitch">Tono de la voz</string>
+    <string name="voice_own_rough">Teléfono antiguo</string>
+    <string name="voice_own_save">Guardar como mi efecto</string>
+    <string name="voice_own_change">Cambiar un efecto guardado</string>
+    <string name="voice_own_delete">Eliminar un efecto guardado</string>
+    <string name="voice_more">Renombrar o recortar</string>
+    <string name="voice_trim">Recortar</string>
+    <string name="voice_trim_from">Desde</string>
+    <string name="voice_trim_to">Hasta</string>
+    <string name="voice_trim_short">La grabación es muy corta para recortarla.</string>
+    <string name="voice_trimmed">%1$s (recortada)</string>
+    <string name="voice_seconds">%1$.1f s</string>
+    <string name="pulse">El dial late con la música</string>
+    <string name="bass_vibration">Vibrar con los graves</string>
+    <string name="credits_melody">Tocar la melodía</string>
+    <string name="curve_again">Siempre vuelves a esta curva</string>
+    <string name="move_phone">Pasar a otro teléfono con código QR</string>
+    <string name="move_paste">Ajustes desde texto</string>
 </resources>

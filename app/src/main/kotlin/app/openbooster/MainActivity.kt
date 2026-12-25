@@ -368,8 +368,10 @@ open class MainActivity : ExtrasPage() {
         startActivity(Intent(this, CustomizeActivity::class.java).putExtra(CustomizeActivity.TAB, tab.name))
 
     private fun savePreset() {
-        Booster.eqBands?.let { presetDialogs.save(shownEq(), it) }
+        Booster.eqBands?.let { saveCurve(shownEq(), it) }
     }
+
+    override fun saveCurve(eq: List<Float>, bands: EqBands) = presetDialogs.save(eq, bands)
 
     private fun addCheck() {
         val page = R.id.page_check
@@ -625,6 +627,12 @@ open class MainActivity : ExtrasPage() {
         val on = Booster.spectrum && canListen() && !Options.calm
         spectrum.visibility = if (on) View.VISIBLE else View.GONE
         if (!on || !started || tab != R.id.tab_boost) return spectrum.stop()
+        val pulse = Looks.pulse && !Stillness.wanted()
+        val vibrate = Looks.bassVibration
+        spectrum.onBeat = if (!pulse && !vibrate) null else { strength ->
+            if (pulse) boostDial.pulse(strength)
+            if (vibrate) Vibes.beat(this, strength)
+        }
         if (!spectrum.start()) {
             toast(R.string.spectrum_failed)
             Booster.changeSettings(spectrum = false)

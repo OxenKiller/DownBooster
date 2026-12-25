@@ -71,7 +71,6 @@ Besar perubahan untuk satu tekanan + atau −. Langkah volume juga berlaku untuk
 Membisukan media di speaker saat ponsel dalam mode senyap atau getar. Berfungsi saat penguatan atau panel tombol volume aktif.
 Lebih banyak pita memberi kontrol lebih halus. Metode Lanjutan memutar semuanya; metode lain menyesuaikannya dengan pita ponsel. Pita terendah sebagian tumpang tindih di beberapa ponsel.
 Opsional. Hanya untuk menggeser volume dering atau notifikasi sampai senyap.
-Opsional. Hanya untuk melihat aplikasi mana yang terbuka saat Anda memilih aplikasi yang dikuatkan.
 Opsional, dan hanya bisa diberikan lewat komputer. Menemukan suara tiap aplikasi, untuk menguatkannya secara terpisah.
 Gambar di garis waktu: kiri ke kanan adalah 2 detik, makin tinggi makin kuat. Atau susun dengan tombol, sepersepuluh detik setiap kali.
 Gambar di garis waktu: kiri ke kanan adalah 2 detik. Ponsel ini hanya bergetar dengan satu kekuatan, jadi lemah, sedang, dan kuat terasa sama.
@@ -92,7 +91,6 @@ Hubungkan ponsel ke komputer dengan proses debug USB dan jalankan ini di sana. L
 Opsional. Hanya jika Anda memakai aplikasi Shizuku: DownBooster bisa memintanya melakukan perubahan yang Anda pilih.
 %1$s mungkin tidak berfungsi: Android masih menahan efek dari sebelum aplikasi ini dihentikan. Mulai ulang ponsel, atau kuatkan aplikasi satu per satu.
 Tambah, hapus, atau pindahkan. Tanpa Tutup, ketuk di mana saja di luar panel untuk menutupnya.
-Beberapa aplikasi sekaligus, volume per aplikasi, pengubah suara
 Tombol mengambang, panel suara, tombol volume
 Laporkan masalah, tips, pertanyaan, lisensi
 Jumlah pita, preset tersimpan, impor, salin
@@ -111,6 +109,336 @@ Tombol mengambang dimatikan. Anda bisa mengaktifkannya lagi di Setelan.
 Tombol mengambang disembunyikan. Tombol kembali saat Anda membuka DownBooster.
 Ekualiser lain juga aktif untuk %1$s. Efeknya ditambahkan ke pilihan Anda di sini, jadi setelan Anda bisa terdengar salah atau seperti tidak berpengaruh. Matikan di setelan %1$s, biasanya di bagian Ekualiser, lalu putar lagi.
 Semua setelan, preset tersimpan, pola getaran, dan rekaman suara akan dihapus, lalu aplikasi dimulai seperti baru dipasang. Tindakan ini tidak dapat dibatalkan. Ekspor atau bagikan dulu yang ingin Anda simpan. Izin Android tidak berubah.
+Belum ada perangkat lain yang punya suara sendiri. Perangkat Bluetooth dan USB ditambahkan saat Anda mengubah suara ketika perangkat itu memutar.
+Hapus suara yang disimpan untuk perangkat ini? Lain kali ia mulai dengan suara umum untuk jenisnya.
+Ini mengganti semua setelan dan preset Anda dengan yang ada di file. Rekaman suara dihapus, dan penguat dimatikan.
+Suara jelas aktif, begitu juga ekualiser
+Pilih beberapa preset dulu, di Tombol dan gestur.
+Preset berikutnya berpindah melalui preset ini satu per satu. Tersedia sebagai ubin, sebagai tombol, dan saat Anda menahan ikon aplikasi.
+Tahan untuk mendengar suara asli, kira-kira sama keras
+Lebih keras sering terasa lebih bagus, padahal belum tentu. Ini memutar suara asli dengan kenyaringan kira-kira sama, sehingga Anda bisa membandingkan suaranya sendiri. Kenyaringan ini perkiraan dan bisa berbeda. Jika ragu, suara asli sedikit lebih pelan.
+Tidak bisa dengan metode penguatan dan setelan ini.
+Ponsel ini tidak punya sensor gerak yang bisa dipakai untuk ini.
+Dibisukan. Naikkan volume untuk mendengarnya lagi.
+Sampai 100 adalah volume media. Dari 101 sampai 200 volume penuh dengan penguatan yang makin besar.
+Agar salah ketuk tidak menghentikan penguatan.
+Dengan ketuk dua kali, panel terbuka sedikit lebih lambat setelah satu ketukan.
+Usap cepat dari tepi ke tengah layar untuk preset berikutnya, atau sebaliknya untuk yang sebelumnya. Seret pelan untuk memindahkan tombol.
+Tombol mengingat tempat Anda menaruhnya di tiap aplikasi. Perlu akses penggunaan.
+Untuk tahu aplikasi mana yang terbuka, DownBooster perlu akses penggunaan. Akses itu hanya dipakai untuk memilih tempat tombol, dan tidak ada yang keluar dari ponsel Anda. Di halaman berikutnya, pilih DownBooster dan izinkan.
+Opsional. Hanya untuk melihat aplikasi mana yang terbuka saat Anda memilih aplikasi yang dikuatkan, atau saat tombol mengambang punya tempat sendiri di tiap aplikasi.
+Sembunyikan detail hanya berfungsi jika ponsel Anda menyembunyikan notifikasi pribadi di layar kunci. Jangan tampilkan selalu berfungsi selama kunci layar dipasang.
+Pilih sampai tiga tombol. Berhenti mematikan DownBooster. Timer tidur mulai dengan 30 menit, dan tiap ketukan berikutnya menambah 10. Terlalu keras langsung memelankan 6 dB. Tak terdengar mengaktifkan atau mematikan Suara jelas.
+Hanya muat tiga. Hapus satu dulu.
+Jika tidak, ini membuka panel suara. Ada dua ubin: satu mengaktifkan dan mematikan penguatan, satu lagi pindah ke preset berikutnya. Tambahkan dengan mengedit setelan cepat ponsel Anda.
+Pada 0% widget tidak punya latar. Ada tiga ukuran.
+Goyangkan ponsel dengan kuat beberapa kali. Untuk mendengar lagi, naikkan volume. Ini dan yang berikutnya hanya berfungsi saat penguat aktif, memakai sedikit baterai, dan di sebagian ponsel berhenti saat layar mati.
+Letakkan ponsel dengan layar di bawah selama satu detik. Mengangkatnya tidak memulai suara lagi, agar tidak ada yang tiba-tiba keras.
+Tekan kedua tombol bersamaan sebentar. Ini menggantikan putar atau jeda dari pintasan di atas. Menahannya lebih lama tetap untuk Android.
+Gambar di atasnya untuk mengubah suara. Ketuk nama di bawahnya untuk preset berikutnya.
+Menahan penggeser atau tombol di panel tidak lagi memindahkannya.
+Otomatis menutup panel setelah beberapa detik jika dibuka oleh tombol volume. Selain itu panel tetap ada sampai Anda mengetuk di luarnya.
+Masing-masing punya setelan sendiri. Penguatan tidak ditampilkan, karena mulai dari 0 kecuali DownBooster mengingatnya. Perangkat tertentu dengan nama sendiri bisa berbeda.
+Salin ke sini mengambil suara yang sedang dipakai, tanpa penguatan.
+Ini mengganti ekualiser, bass, dan setelan suara lain milik %1$s dengan yang sedang dipakai sekarang.
+Alih-alih berhenti di tengah, timer menunggu lagu selesai, paling lama 15 menit. Pemutar harus memberi tahu Android panjang lagunya; radio tidak punya akhir. Penguatan tetap memudar sebelumnya.
+Android hanya memberi tahu sisa durasi lagu kepada aplikasi yang boleh melihat notifikasi. DownBooster tidak membacanya sama sekali: mulai Android 12, ia juga meminta Android agar tidak mengirim notifikasi apa pun. Akses ini hanya dipakai untuk menanyakan panjang dan posisi lagu saat timer hampir habis.\n\nPilih DownBooster di daftar dan izinkan.
+Nada terdalam lebih terasa. Speaker kecil tidak bisa memainkannya dan bisa pecah suaranya.
+Getaran dalam berkurang, misalnya dari ledakan di film. Sisanya jadi lebih bersih.
+Drum dan gitar bass lebih menghentak. Terlalu banyak terdengar berdentum.
+Drum dan bass lebih ringan. Terlalu sedikit terdengar tipis.
+Vokal dan instrumen terdengar lebih penuh dan dekat. Terlalu banyak terdengar seperti telepon.
+Vokal dan instrumen mundur. Terlalu sedikit terdengar kopong.
+Kata-kata lebih mudah dipahami. Terlalu banyak melelahkan.
+Suara lebih lembut dan tidak melelahkan, tetapi kata-kata lebih sulit dipahami.
+Simbal dan detail kecil menonjol. Terlalu banyak terdengar tajam dan mendesis.
+Desis dan ketajaman berkurang. Terlalu sedikit terdengar kusam.
+Kurva ini datar, atau hampir datar. Suara dibiarkan apa adanya.
+Penguat bass, titik presisi, dan koreksi headphone ditambahkan ke kurva ini. Garis tipis di atas bilah menunjukkan gabungan semuanya.
+Speaker ponsel tidak bisa memainkan nada sedalam ini. Bass sebanyak ini bisa membuat suaranya pecah. Headphone lebih cocok.
+%1$s diangkat %2$s. Itu sangat kuat dan bisa membuat suara pecah. Setengahnya sering terdengar lebih bagus.
+Dua pita yang bersebelahan sangat jauh bedanya, sehingga bisa terdengar tidak alami. "Haluskan" di alat kurva membantu.
+Pita ini terkunci. Anda bisa membuka kuncinya di alat kurva.
+Kurva muncul di sini setelah Anda mendengarkannya beberapa detik lalu mengubahnya.
+Pilih telinga di atas bilah, lalu ubah kurvanya. Preset dan alat kurva juga hanya mengubah telinga itu. Titik presisi dan koreksi headphone berlaku untuk keduanya. Agar telinga bisa dibedakan, musiknya harus stereo.
+Baris yang tidak bisa dipakai DownBooster dan dilewati: %1$d. Hasilnya bisa berbeda dari aslinya.
+Setiap headphone sedikit mengubah suara. Koreksi yang dibuat dari hasil pengukuran meratakannya. Koreksi bekerja di bawah ekualiser Anda, jadi kurva Anda tidak berubah. Koreksi juga tetap aktif saat ekualiser nonaktif.
+Disimpan hanya untuk %1$s, yang sedang tersambung.
+Disimpan untuk jenis sambungan ini. Ponsel tidak bisa mengenali headphone yang mana ini, jadi headphone lain yang tidak bisa dikenali mendapat koreksi yang sama.
+Suara sekarang keluar dari speaker ponsel sendiri. Sambungkan headphone dulu, atau koreksi akan disimpan untuk speaker.
+%1$s. Filter atau titik: %2$d. Semuanya diturunkan %3$.1f dB, agar koreksi tidak bisa membuat nada apa pun lebih keras.
+Ini tidak berisi setelan ParametricEQ atau GraphicEQ.
+Proyek gratis AutoEq punya koreksi untuk ribuan headphone. Cari model persis milik Anda di sana lalu salin teks ParametricEQ atau GraphicEQ-nya, atau simpan filenya. DownBooster sendiri tidak pernah online.
+Seret titik ke tempat Anda ingin mengubah suara. Ketuk dua kali untuk mengembalikannya ke 0. Titik-titik bekerja bersama pita ekualiser Anda.
+Ponsel sungguhan bekerja dalam langkah sekitar 94 Hz, sebagian 47 Hz. Jadi di bawah sekitar 300 Hz, bagian yang diarsir, detail kecil tidak bisa dipertahankan: bentuk sempit jadi lebih lebar dan lemah, dan yang berdekatan menyatu.
+Kurva dengan titik presisi: %1$d. Gunakan kontrol di bawah.
+Turunkan ini sebanyak kenaikan titik tertinggi Anda. Dengan begitu musik keras tetap bertenaga tanpa pecah.
+Ada yang terdengar aneh? Perbaiki langkah demi langkah
+Putar musik atau video yang Anda kenal baik. Pilih satu hal, dan perubahannya langsung terdengar. Tidak ada yang hilang: Anda selalu bisa kembali.
+Tidak ada yang diputar. Putar musik dulu, atau perubahannya tidak akan terdengar.
+Tidak ada yang bisa diubah di sini. Pita terkunci, atau sudah mentok.
+Anda mendengarnya dengan perubahan. Dengarkan sebelumnya
+Anda mendengarnya seperti sebelumnya. Dengarkan perubahannya
+Apakah lebih baik? Perhatikan hal yang tadi mengganggu. Suara yang lebih pelan bisa terasa lebih jelek pada awalnya.
+Aktifkan juga Suara jelas, yang mengangkat ucapan pelan
+Bass mendengung dan menutupi yang lain. Ini menurunkan nada yang berdentum.
+Semuanya menyatu, seperti di balik tirai. Ini memberi ruang antara bass dan vokal.
+Drum dan bass hilang. Speaker ponsel tidak bisa memainkan nada dalam, jadi di sana ini mengangkat nada terendah yang bisa dimainkannya.
+Musik atau bising menutupi kata-kata. Ini mengangkat bagian yang membuat kata jelas dan menurunkan yang menutupinya.
+Suaranya kecil dan tidak hangat. Ini mengisi rentang vokal dan instrumen.
+Vokal terdengar terjepit, seperti lewat hidung. Ini menurunkan bagian tengah suara.
+Bagian keras menyakitkan atau melelahkan. Ini melunakkan rentang tempat telinga paling peka.
+Setiap S dan setiap simbal menonjol. Ini hanya menurunkan rentang sempit itu.
+Suaranya seperti di balik selimut. Ini mengembalikan detail tinggi.
+Kontras, kontrol lebih besar, satu tangan, sedikit gerakan
+Untuk orang yang sulit membedakan sebagian warna. Bagian keras pada meter juga diberi garis-garis atau garis lebih tebal. Ini untuk gambar spektrum "Puncak dan rata-rata" dan "Jarum".
+Teks dan tombol di aplikasi ini. Di layar sempit, ukurannya hanya membesar selama semuanya masih muat.
+Lebih mudah dijangkau saat ponsel dipegang dengan satu tangan.
+Memanfaatkan ruang tablet, atau ponsel yang dimiringkan. Tidak ada yang berubah di layar sempit.
+Usap cepat ke samping, di mana saja kecuali pada penggeser atau putaran.
+Dengan keyboard: kiri dan kanan menggerakkan penggeser, Page up dan Page down menggerakkannya lebih jauh, dan Home mengaturnya ke paling rendah. Ctrl dengan 1, 2, 3, atau 4 membuka tab.
+Satu tema untuk mode terang, satu lagi untuk mode gelap
+Pilih gambar, dan tema Anda sendiri mendapat warnanya. Gambarnya sendiri tidak disimpan.
+Sebuah file memuat warna serta gambar untuk putaran dan spektrum. File dengan warna yang akan membuat sesuatu tidak terlihat tidak diterima.
+Ini mengganti tema yang Anda buat sendiri.
+Ikon aplikasi, kadal, hari istimewa, gambar pembuka
+Layar beranda mungkin perlu waktu sebentar. Jika Anda menaruh ikonnya sendiri di sana, mungkin Anda perlu menaruhnya lagi.
+Tinggal di bawah halaman Penguat dan berjalan ke posisi penguatan Anda. Ia tidur saat penguat mati, dan melindungi telinganya saat penguatan sangat tinggi. Ia juga menari sebagai gambar spektrum dan duduk di panel suara. Setiap tema punya kadalnya sendiri.
+Beberapa detik salju, kelelawar, hati, atau konfeti saat aplikasi dibuka: pada Desember dan awal Januari, akhir Oktober, 14 Februari, dan Tahun Baru.
+Semua gambar mengikuti musik sebagaimana sebelum dikuatkan. "Puncak dan rata-rata", "Jarum", "Gunung api", dan "Kadal menari" menunjukkan seberapa keras, yang lain menunjukkan nada rendah dan tingginya.
+Menampilkan penguatan sebagai 0 sampai 11, bukan persen. Suaranya tidak lebih keras dari sebelumnya.
+Suara tombol bawaan ponsel Anda, untuk setiap langkah. Diam saat ponsel diam.
+Dihitung sejak Anda mengaktifkan ini, dan hanya di ponsel ini. Waktunya perkiraan.
+Sesuatu mungkin terjadi saat Anda memutar tepat ke 100% atau sampai mentok. Suaranya tidak berubah sama sekali.
+Layar pemuatan dilewati. Tidak ada yang perlu dimuat.
+Saat efek tidak berfungsi, sebuah puisi pendek muncul dulu. Alasan sebenarnya selalu ada di bawahnya.
+Semua sudah beres. Tidak ada lagi yang perlu dilakukan di sini.\n\nTutup aplikasi ini, putar sesuatu yang Anda suka, dan jangan lihat penggeser selama satu lagu penuh.
+DownBooster\nDibuat di waktu luang, gratis untuk semua.\n\nDibintangi oleh\nTiga bilah merah\nSeekor kadal\n\nDengan bantuan\nAndroid, Kotlin, dan Shizuku\n\nDan yang terutama\nAnda, serta siapa pun pembuat musik yang akan Anda dengar.\n\nTidak ada iklan yang ditonton dalam pembuatan aplikasi ini.
+Untuk menonton acara TV, ucapan diutamakan
+Untuk gim: gemuruh dikurangi, rentang suara langkah diperbanyak
+Untuk hujan dan suara pengantar tidur lain, tanpa desis
+Santai, saat tidak ada yang perlu dikalahkan
+Mengurangi sebagian suara kopong dari gelas
+Mengembalikan kejernihan saat speaker tertutup
+Mengembalikan kejernihan yang hilang karena casing
+Naik ke atas, dengan speaker mungil di langit-langit
+Tidak ditemukan. Coba kata lain, seperti bass, hangat, jelas, atau lembut.
+Aktifkan penguat dulu. Lalu Anda bisa mendengar preset tanpa memilihnya.
+Juga atur bass, virtualizer, dan Suara jelas seperti sekarang
+Juga simpan bass, virtualizer, dan Suara jelas
+Tempel preset yang dibagikan, kurva GraphicEQ, atau daftar filter dari Equalizer APO atau AutoEq.
+Teks itu tidak berisi preset yang bisa dipakai.
+Mulai sekarang, preset yang akan lebih keras diturunkan. Seberapa besar itu perkiraan, karena tergantung musik dan speaker Anda. Tidak ada yang dibuat lebih keras.
+Pindai ini dengan kamera ponsel lain dan salin teksnya. Di DownBooster pada ponsel itu, buka Preset, ketuk menu di atas, lalu pilih Tambah dari teks. Catatan tidak ikut dibagikan.
+Preset ini terlalu panjang untuk kode QR. Anda bisa membagikannya sebagai teks.
+Impor membaca file dari DownBooster, kurva GraphicEQ, dan daftar filter dari Equalizer APO dan AutoEq.
+Ketuk preset untuk memakainya.\n\nTahan untuk mendengarnya. Lepaskan dan suara Anda sendiri kembali.\n\nTiga titik di samping preset berisi semua yang lain, seperti favorit, berbagi, dan folder.\n\nPencarian menemukan nama, catatan, dan folder, juga kata untuk suara: bass, dalam, hangat, jelas, cerah, lembut, tipis, atau pelan.\n\nPreset untuk tempat dan situasi adalah titik awal. Preset itu tidak diukur pada ponsel Anda.
+Skenario adalah suara yang diberi nama. Aturan bisa mengubah suara dengan sendirinya, tetapi hanya saat penguat aktif. Saat penguat mati, tidak ada apa pun di sini yang bekerja.
+Tidak ada yang mengubah suara dengan sendirinya sejak aplikasi dimulai.
+Anda mengubah suaranya sendiri, jadi tetap begitu
+Penguatan yang terakhir Anda pakai pada volume ini
+Simpan penguatan, ekualiser, dan volume bersama
+Ketuk skenario untuk memakai, mengubah, atau menghapusnya. Setiap skenario masuk bertahap selama dua detik.
+Hapus skenario ini? Aturan yang memakainya ikut dihapus.
+Penguatan lebih rendah daripada di skenario, karena batas penguatan tertinggi yang Anda izinkan sekarang.
+Android tidak mengizinkan salah satu volume diubah. Penyebabnya bisa mode Jangan Ganggu.
+Sedikit lebih keras, dengan bass dan vokal lebih jelas di atas bising jalan. Pilih sebelum mengemudi.
+Mengangkat ucapan pelan dan menurunkan gemuruh, untuk ceramah dan pelajaran yang direkam dari jauh.
+Meratakan suara pembaca dan melunakkan suara tajam, untuk didengar lama.
+Tanpa penguatan, sehingga bagian pelan dan keras tetap berbeda seperti saat direkam.
+Bass lebih banyak dan sedikit penguatan. Penguatan tidak bisa melewati +6 dB sampai Anda memilih skenario lain atau mematikan penguat. Seberapa keras itu tetap tergantung speaker Anda, jadi jaga jarak darinya.
+Membuat suara yang sangat pelan lebih mudah didengar. Suara keras mendadak ditahan, tetapi tidak sepenuhnya, jadi mulailah dengan volume rendah.
+Tanpa penguatan dan tanpa bass tambahan, karena alat bantu dengar Anda sudah menyesuaikan suara untuk Anda. Ini hanya meratakan ucapan pelan dan keras. Ini bukan setelan medis.
+Jika beberapa aturan cocok, yang paling atas di daftar yang berlaku. Pindahkan dengan panah. Saat aturan berakhir, suara Anda sendiri kembali. Jika Anda mengubah suaranya sendiri, perubahan Anda tetap.
+Aturan tidak pernah menguatkan di atas +12 dB, dan suara mengeras perlahan. Untuk menghemat baterai, DownBooster hanya melihat aplikasi mana yang terbuka saat suara mulai. Setiap aplikasi menyatakan sendiri jenis suara yang diputarnya, dan sebagian salah atau tidak menyatakannya.
+Untuk tahu aplikasi mana yang terbuka, DownBooster perlu “akses penggunaan”. Anda mengaktifkannya di setelan ponsel. Yang dilihatnya tetap di ponsel ini.
+Awal dan akhir tidak boleh sama.
+Sesudahnya semua kembali seperti semula. Jika Anda mengubah suara di tengah jalan, perubahan Anda tetap dan waktunya tidak lagi berlaku.
+Untuk meminjamkan ponsel Anda. Perubahan penguatan, ekualiser, dan efek tidak disimpan, dan suara Anda sendiri kembali saat ini dimatikan. Aturan menunggu. Volume dan setelan lain tidak dilindungi.
+Jeda saat panggilan, istirahatkan telinga, hemat baterai
+Juga untuk panggilan lewat internet. Di Android 11 dan lebih lama, hanya panggilan yang menyela sesuatu yang sedang diputar yang terdeteksi.
+Mengingat penguatan yang Anda pilih di tiap volume, dan mengembalikannya perlahan saat Anda kembali ke volume itu, sampai +12 dB. Mematikan ini akan melupakannya.
+Menghitung lamanya sesuatu diputar saat penguat aktif. Jeda 10 menit memulainya dari awal. Ini tidak mengukur seberapa keras suaranya.
+Notifikasi untuk DownBooster dimatikan, jadi pengingat tidak bisa ditampilkan.
+Anda sudah mendengarkan sekitar %1$d menit. Sedikit hening baik untuk telinga Anda.
+Tidak ada yang diputar selama sekitar %1$d menit.
+Setiap perangkat bisa punya penguatan tertinggi sendiri.
+Membatasi penguatan di semua perangkat. Ekualiser hanya bisa membuat suara lebih pelan, dan penguat bass tetap mati. Halaman ini, perangkat Anda, pengaturan ulang, dan pemulihan memerlukan PIN. Perubahan suara oleh anak dilupakan saat Anda mematikan kunci.\n\nIni tidak membatasi volume ponsel sendiri, dan orang yang bisa membuka setelan ponsel dapat menghapus aplikasi atau datanya.
+Minimal 4 angka. Jika Anda lupa, satu-satunya jalan adalah menghapus data aplikasi di setelan ponsel, yang menghapus semua yang Anda simpan di sini.
+Kedua PIN berbeda. Tidak ada yang dikunci.
+Kunci anak membolehkan paling banyak %1$s.
+Anda membatasi perangkat ini sampai %1$s di Perangkat saya.
+Setiap perangkat menyimpan suaranya sendiri. Ketuk salah satu untuk mengubah namanya, membatasi penguatannya, atau berbagi suara. Perangkat Bluetooth dan USB muncul setelah Anda mengubah suara saat perangkat itu memutar.
+Perangkat ini mulai sekarang memakai suara perangkat yang satunya, dan suaranya sendiri dihapus. Perubahan pada salah satu lalu berlaku untuk keduanya.
+Suara awal perangkat Bluetooth atau USB saat pertama kali Anda pakai.
+Membiarkan aplikasi otomasi mengendalikan penguat. Hanya aplikasi yang Anda beri kunci rahasia yang bisa, dan tidak pernah di atas +12 dB.
+Di aplikasi lain, kirim intent sebagai broadcast:\n\nAction: %1$s\nPackage: %2$s\nClass: %3$s\nExtra “key”: %4$s\nExtra “do”: salah satu kata ini\nExtra “value”: hanya jika disebutkan\n\non: aktifkan penguat\noff: matikan\npause, resume: berhenti dan lanjut\nboost: value adalah penguatan dalam dB, dari 0 sampai 12\nscene: value adalah nama skenario\ntimer: value adalah menit sampai mati, 0 berarti tidak pernah\n\nJangan berikan kunci kepada siapa pun. Perintah ditolak selama mode tamu dan kunci anak. Android sering melarang mengaktifkan penguat saat DownBooster di latar belakang; yang lain berfungsi setelah penguat aktif. Anda bisa melihat apa yang terjadi di “Mengapa suaranya berubah?”.
+Buat kunci baru (yang lama tidak berlaku lagi)
+Perintah dari aplikasi lain gagal: %1$s
+Aplikasi lain mengirim perintah dengan kunci yang salah. Perintah ditolak.
+Volume per aplikasi, skenario, aturan, kunci anak, pengubah suara
+• Alat suara baru: setel suara dengan teliti, bersihkan suara keruh atau mendesis langkah demi langkah, kurva terpisah untuk tiap telinga, titik presisi, dan koreksi headphone.\n\n• Daftar Preset punya lebih banyak preset, pencarian, folder, dan kode QR untuk membagikannya.\n\n• Skenario dan aturan mengubah suara menurut aplikasi, perangkat, atau waktu. Kunci anak membatasi penguatan.\n\n• “Mengapa tidak ada suara?” di Setelan mencari penyebabnya dan menuntun Anda ke perbaikannya.\n\n• Halaman Tes bisa mencari bunyi getar, mengukur penundaan Bluetooth, menyetel speaker, dan banyak lagi.\n\n• Timer tidur bisa menunggu lagu selesai. Notifikasi, widget, ubin, dan tombol mengambang bisa berbuat lebih banyak.\n\n• Setelan bisa dicari. Tahan salah satu untuk melihat fungsinya. Titik menandai yang Anda ubah.\n\n• Cadangan bisa diberi kata sandi, dan aplikasi menyimpan salinan setelan Anda sebelum tiap pembaruan.\n\n• Baru: mode sederhana, pengaturan mudah, lebih banyak tema, putaran dan gambar spektrum, serta seekor kadal.
+Tahan setelan untuk melihat fungsinya. Titik menandai yang Anda ubah.
+Simpan, pulihkan, lihat perubahan, atur ulang
+Ini berbeda dari pemasangan baru. Ketuk salah satu untuk membacanya atau mengembalikannya.
+Semua setelan di sini sama seperti pemasangan baru.
+Seberapa jauh jangkauan kontrol penguatan. Di atas +12 dB suara bisa pecah, serta bisa merusak pendengaran dan speaker Anda.
+Seberapa kuat penguat bass dan sub-bass saat kontrolnya di 100%.
+Menampilkan peringatan sebelum penguatan melewati +12 dB untuk pertama kali. Sampai Anda menyetujuinya, penguatan berhenti di situ.
+Seberapa kuat ponsel bergetar saat Anda memutar kontrol.
+Warna lebih tegas untuk teks, tepi, dan kontrol.
+Teks besar menampilkan persen dan teks kecil dB. Biasanya sebaliknya.
+Tombol putar, jeda, berikutnya, dan sebelumnya di bagian bawah halaman Penguat dan Ekualiser.
+Penggeser yang lebih tinggi lebih mudah diatur dengan tepat. Yang lebih pendek menyisakan ruang lebih untuk yang lain.
+Tampilan panel suara. Tidak berpengaruh pada suara.
+Hanya menampilkan kontrol penguatan dan sakelar aktif/nonaktif. Setelan Anda yang lain tidak berubah.
+Menghemat sedikit baterai: tanpa bilah spektrum, tanpa lampu berdenyut, dan tanpa halaman bergerak. Suaranya tetap sama.
+Biarkan halaman ini terbuka selagi Anda mencoba. Pemeriksaan terus berjalan.
+Tidak ditemukan apa pun yang membuat ponsel ini senyap. Volume di aplikasi pemutar, atau videonya sendiri, mungkin di nol.
+DownBooster membisukan volume media karena ponsel dalam mode senyap atau getar.
+Jangan Ganggu diatur ke senyap total. Musik juga diblokir.
+Ada panggilan, atau aplikasi yang memakai mikrofon seperti panggilan. Musik bisa diam atau sangat pelan sampai itu berakhir.
+Suara keluar ke %1$s, bukan ke speaker ponsel ini. Apakah perangkatnya menyala, dekat dengan Anda, dan volumenya cukup?
+Suara keluar ke perangkat kabel atau USB, bukan ke speaker ponsel ini. Cabut colokannya lalu pasang lagi. Jika tidak ada yang tercolok, mungkin ada debu di lubangnya.
+Anda mengatur volume %1$s ke nol di DownBooster.
+Keseimbangan penuh ke kiri. Sisi kanan diam atau hampir diam.
+Keseimbangan penuh ke kanan. Sisi kiri diam atau hampir diam.
+Android memutar hal yang sama di kedua sisi (audio mono), jadi surround dan kurva khusus telinga kanan tidak terdengar sebagaimana mestinya.
+Keseimbangan bawaan Android tidak di tengah. Itu menambah keseimbangan di aplikasi ini.
+Ekualiser membuat semuanya jauh lebih pelan.
+“%1$s” pernah berfungsi di ponsel ini. Sekarang metode penguatan lain yang dipakai.
+Penguatan dijeda. Anda mendengar suara asli.
+DownBooster mati, jadi saat ini tidak mengubah suara sama sekali.
+Menjeda aplikasi lain beberapa detik. Jika Anda mendengar dengung, ponsel ini berfungsi, dan penyebabnya ada di aplikasi yang seharusnya memutar.
+Dengung tidak bisa diputar sekarang. Mungkin sedang ada panggilan.
+Jika dengung juga tidak terdengar, mulai ulang ponsel. Setelah itu, coba tanpa headphone dan tanpa casing yang menutupi speaker.
+Melepas semua efek DownBooster lalu membuatnya lagi. Setelan Anda tetap. Suara kembali perlahan.
+DownBooster mati, jadi tidak ada efek yang bisa rusak. Aktifkan dulu jika penguatannya tidak terasa.
+Semua efek dihapus dan dibuat lagi. Ini membantu jika ponsel atau aplikasi lain mengacaukannya.
+Ponsel menerima semuanya. Jika masih tidak ada bedanya, gunakan halaman Tes.
+Ini masih bermasalah. Tutup aplikasi suara lain atau mulai ulang ponsel. Jika tidak membantu, silakan laporkan.
+Kerusakan terakhir, yang terbaru dulu. Ini tetap di ponsel Anda kecuali Anda membagikannya.
+DownBooster rusak dua kali tepat setelah dimulai. Salah satu setelan Anda mungkin penyebabnya, jadi sekarang aplikasi berjalan seperti baru. Setelan Anda masih tersimpan, tetapi tidak dipakai. Perubahan yang Anda buat sekarang hilang saat Anda mulai normal.\n\nAnda bisa mencoba setelan Anda lagi, atau kembali ke salinan yang lebih lama.
+DownBooster menyimpan salinan sendiri sebelum tiap pembaruan dan sebelum tiap pemulihan. Salinan itu tetap di ponsel ini.
+Belum ada salinan. Salinan pertama dibuat sebelum pembaruan aplikasi berikutnya.
+Salinan setelan Anda tidak bisa disimpan. Penyimpanan mungkin penuh. Setelan Anda tidak diubah.
+Dengan kata sandi, tidak ada yang bisa membaca file tanpanya. Jika Anda lupa, file tidak bisa dibuka lagi. Kosongkan kedua kolom untuk menyimpan tanpa kata sandi.
+Kedua kata sandi berbeda. Tidak ada yang disimpan.
+Tidak ada yang disimpan, karena kata sandinya terlupa di tengah jalan. Silakan coba lagi. Anda bisa menghapus file kosongnya.
+Penguatan dan suara (keluaran dan perangkat: %1$d)
+Ini isi file. Yang Anda pilih mengganti milik Anda sekarang, sisanya tetap. Aplikasi dimulai ulang dengan penguat mati. Salinan setelan Anda sampai saat ini disimpan di “Setelan sebelumnya”.
+Tidak ada yang dipilih, jadi tidak ada yang diubah.
+“%1$s” dibuat untuk %2$s. Suaranya bisa terdengar aneh di sini.
+Pembaruan bisa mengubah cara ponsel memperlakukan efek suara. Tes ini menunjukkan apakah penguatan masih sampai ke speaker Anda.
+Putar musik. Lalu putar kontrol besar perlahan sampai cukup keras. Sakelar di atas mengaktifkan dan mematikan semuanya.
+Pelan-pelan saja. Suara yang sangat keras bisa merusak pendengaran dan speaker. Jika berbunyi kresek, turunkan penguatan sedikit.
+Tidak ada suara, atau tidak ada bedanya? Ketuk roda gigi di atas, lalu “Mengapa tidak ada suara?”.\n\nAda yang sulit didengar, misalnya ucapan? Pengaturan mudah mengajukan beberapa pertanyaan dan menyetel suara untuk Anda.
+DownBooster dalam satu halaman\n\n1. Putar musik atau video.\n2. Buka DownBooster dan putar kontrol besar sampai cukup keras. 0 dB adalah suara normal.\n3. Sakelar di atas mengaktifkan dan mematikan penguatan. “Dengar suara asli” untuk membandingkan.\n4. Ekualiser: pilih preset, atau naik-turunkan sendiri suara rendah dan tinggi.\n5. Sulit mengikuti ucapan? Di halaman Ekualiser, ketuk “Pelan dan keras” lalu pilih “Suara jelas”.\n6. Penguat tetap bekerja saat Anda keluar dari aplikasi. Notifikasinya punya tombol lebih keras, lebih pelan, dan berhenti.\n7. Tidak ada suara? Ketuk roda gigi, lalu “Mengapa tidak ada suara?”.\n\nHati-hati: suara keras dalam waktu lama merusak pendengaran Anda. Jika berbunyi kresek, pelankan.\n\nDownBooster gratis, tanpa iklan, dan tidak bisa memakai internet.
+Menanyakan apa yang sulit Anda dengar dan menyetel ekualiser untuk itu. Ini bukan tes pendengaran.
+Ekualiser akan disetel untuk ini. Ini mengganti kurva Anda untuk keluaran yang sedang dipakai. Penguatan tidak berubah.
+Sisi kanan lebih pelan, agar yang kiri menonjol
+Sisi kiri lebih pelan, agar yang kanan menonjol
+Putar sesuatu yang Anda kenal dan dengarkan sebentar. Semuanya bisa diubah nanti di halaman Ekualiser.
+Musik dan film menaruh suara berbeda di kiri dan kanan. Dengan satu telinga, atau satu earphone, sebagian terlewat.\n\nAndroid bisa menggabungkan kedua sisi: buka setelan aksesibilitas dan aktifkan “Audio mono”. Biasanya ada di bagian Pendengaran atau Audio.\n\nJangan pakai keseimbangan untuk ini. Itu hanya memelankan satu sisi dan tidak memindahkan suaranya ke sisi lain.\n\nJika pendengaran Anda memburuk secara tiba-tiba, segera temui dokter.
+Setelah satu jam mendengarkan dengan penguat aktif, notifikasi menyarankan istirahat. Sepuluh menit hening memulai hitungan jam dari awal. Halaman Skenario menawarkan waktu lain.
+Ubah satu hal saja lalu dengarkan. Speaker dan tiap headphone mengingat setelannya sendiri. Hanya bass lebih penuh di volume rendah yang sama untuk semua.
+Ekualiser nonaktif, jadi sebagian besar ini tidak terdengar. Aktifkan di bagian atas halaman Ekualiser.
+Ponsel ini tidak punya efek yang dibutuhkan kontrol ini.
+Ponsel ini tidak bisa mengolah rentang suara tertentu secara terpisah. Jadi “Lunakkan suara tajam” dan “Bass padat” di sini, serta “Pelan dan keras” di halaman Ekualiser, tidak berpengaruh. Yang lain berfungsi.
+Ini mengurungkan pilihan Anda di sini untuk speaker atau headphone yang sedang dipakai. Bass lebih penuh di volume rendah tetap seperti adanya.
+Bagian pelan dan keras tetap seperti aslinya.
+Sedikit membantu ucapan pelan dan hampir tidak mengubah musik.
+Untuk tempat bising dan ucapan yang sulit diikuti. Musik terdengar datar dengan ini.
+Untuk podcast dan buku audio. Mengangkat ucapan serta menurunkan gemuruh dan desis di sekitarnya. Bukan untuk musik.
+Menahan ledakan dan mengangkat ucapan, sehingga Anda tidak perlu bolak-balik mengatur volume.
+Perlahan meratakan lagu yang pelan dan keras. Lagu berikutnya tidak bisa ditebak, jadi beberapa detik pertama masih bisa berbeda.
+Menaikkan bagian lembut, misalnya dalam musik klasik. Bising latar juga jadi lebih keras.
+Menahan bunyi S yang mendesis dan nada yang menusuk, tetapi hanya saat bunyinya keras.
+Hangat atau cerah, suara tajam, rekaman lama
+Menggeser seluruh suara ke arah nada rendah atau tinggi.
+Suara keruh atau kusam? Geser ke kiri. Suara tipis? Geser ke kanan.
+Mengangkat nada paling tinggi, agar suara lebih lapang.
+Gemuruh menurunkan dengung dan dentum terdalam, beserta sub-bass. Rekaman lama juga menurunkan nada paling tinggi, tempat sebagian besar desis. Desis dan kresek di dalam musik tetap ada.
+Bass padat, kresek berkurang, lebih penuh di volume rendah
+Mempertahankan pukulan drum dan memendekkan dentum sesudahnya.
+Lebih rendah hanya memengaruhi nada dalam. Lebih tinggi cocok untuk speaker kecil. Terdengar saat Penguat bass dinaikkan.
+Membantu saat speaker berbunyi kresek atau berdengung pada penguatan tinggi.
+Telinga kurang menangkap bass saat suara pelan. Ini menambahnya saat volume media rendah, dan menguranginya saat Anda menaikkan volume.
+Memilih di mana virtualizer bekerja. Naikkan dulu virtualizer di halaman Ekualiser. Nada terdalam selalu tetap di tengah.
+Penguatan naik selama beberapa detik, tidak melompat, juga saat musik mulai lagi setelah jeda. Menurunkannya selalu langsung berlaku.
+Setelah mendengarkan selama ini dengan penguatan, penguatan turun perlahan, setengah dB tiap menit. Sepuluh menit hening, atau menaikkan penguatan, mengembalikannya. Ini tidak mengukur seberapa keras suara di telinga Anda.
+Menahan momen paling keras. Lembut lebih pelan dan bersih. Keras sedikit lebih keras dan mungkin kresek.
+Menurunkan semuanya sebesar angkatan terkuat ekualiser atau penguat bass Anda. Lebih bersih, tetapi lebih pelan.
+Attack, release, dan nilai asli limiter
+Attack adalah seberapa cepat suara keras ditahan, dan release seberapa cepat penahanan itu berakhir. Rentang sebelum limiter mengikuti secara proporsional. Release pendek bisa terdengar kasar, dan attack panjang membuat puncak kresek.
+Aktifkan penguat untuk melihat nilai yang dipakai ponsel.
+Dibaca dari ponsel, untuk sisi kiri. Android tidak memberi tahu seberapa banyak yang sedang ditahan saat ini. Bekerja dalam langkah %1$.0f ms.
+%1$s: mulai %2$.1f dB, rasio %3$.1f banding 1, attack %4$.0f ms, release %5$.0f ms, angkat %6$.1f dB
+Alat ini membuat suaranya sendiri, satu per satu. Suaranya mulai pelan, memakai volume media Anda, dan berhenti saat Anda meninggalkan layar ini. Penguat dijeda selama diputar, kecuali jika penguat yang sedang dites.
+Suara tidak bisa diputar. Panggilan atau aplikasi lain mungkin sedang memakai keluaran.
+Tes terputus. Panggilan, aplikasi lain, atau perubahan keluaran atau volume mungkin penyebabnya. Coba lagi.
+Mendengarkan ruangan dulu. Harap tenang.
+Mendengarkan. Harap tenang dan jangan gerakkan ponsel.
+Suaranya kurang menonjol dari suara ruangan. Naikkan sedikit volume media atau cari tempat lebih tenang, lalu coba lagi.
+Ini terlalu keras untuk mikrofon, sehingga hasilnya akan salah. Turunkan volume media dan coba lagi.
+Periksa bahwa tiap sisi memutar suaranya sendiri
+Tiga nada diputar hanya di sisi yang Anda pilih.
+Apakah kedua sisi memutar hal yang sama, atau satu lebih pelan? Ponsel Anda mungkin diatur ke suara mono atau keseimbangan yang berbeda. Android tidak memberi tahu aplikasi ini, tetapi Anda bisa melihat di setelan aksesibilitas. Banyak speaker Bluetooth dan sebagian ponsel hanya punya satu speaker.
+Satu nada, sapuan, nada dalam, bunyi getar, dan air di speaker
+Satu nada murni. Pilih tingginya di bawah. Nada tinggi dibuat lebih pelan untuk melindungi telinga Anda. Jika nada yang sangat tinggi tidak terdengar, jangan naikkan volume.
+Meluncur dari 20 sampai 16000 Hz. Anda bisa mendengar di mana speaker atau telinga Anda mulai dan berakhir.
+Turun dari 160 ke 20 Hz. Ketuk "Tahan di sini" saat tidak terdengar lagi. Itu kira-kira nada terendah yang bisa Anda dengar di speaker ini. Bunyi berdengung, bukan nada, berasal dari speaker yang kewalahan.
+Naik perlahan dari 50 ke 1000 Hz. Saat ada yang bergetar, ketuk "Tahan di sini" dan sentuh benda di sekitar sampai berhenti. Tingginya bisa disetel dengan teliti di bawah.
+Nada dalam selama 30 detik, yang mungkin mengguncang keluar beberapa tetes dari lubang speaker. Hadapkan lubangnya ke bawah. Naikkan kenyaringan perlahan. Ini tidak bisa mengeringkan bagian dalam ponsel, dan tidak memperbaiki kerusakan. Jika ponsel benar-benar basah, matikan dan jangan isi daya.
+Temukan di mana speaker ini berhenti makin keras
+Memutar dengung sekuat musik dan menaikkan penguatan bertahap, sampai batas maksimum yang Anda izinkan sekarang. Mikrofon mendengar seberapa keras bertambahnya sebenarnya. Suaranya jadi keras, jadi jangan dekatkan ponsel ke telinga. Sesudahnya penguatan kembali seperti sebelumnya. Ini bekerja dengan speaker ponsel sendiri, pada volume media Anda sekarang.
+Di atas %1$s, speaker ini hampir tidak bertambah keras. Sampai di situ Anda benar-benar mendapat %2$s.
+Suaranya terus bertambah keras, total %1$s. Batasnya tidak tercapai pada volume media ini.
+Penguatan tidak membuat speaker ini lebih keras pada volume media ini. Speaker sudah di batasnya.
+Penguatan maksimum diubah. Ini juga berlaku untuk headphone. Anda bisa mengubahnya di Setelan.
+Mikrofon menyarankan kurva ekualiser
+Memutar nada yang semuanya sama kuat dan mendengarkan mana yang keluar terlalu keras atau terlalu pelan. Taruh ponsel di tempat Anda mendengarkan, di ruangan tenang. Mikrofon ponsel bukan alat ukur: ia punya warna suara sendiri, yang tidak bisa dikurangkan siapa pun di sini. Jadi anggap hasilnya titik awal dan percayai telinga Anda.
+Kurva ini meratakan sebagian dari yang didengar mikrofon. Nada yang terlalu dalam untuk speaker tidak dinaikkan.
+Yang didengar mikrofon hanya dipakai untuk hasil ini. Tidak disimpan, dan aplikasi ini tidak punya akses internet.
+Menyarankan kurva lembut untuk telinga Anda. Bukan tes medis.
+Ini bukan tes medis dan tidak bisa menemukan atau memastikan tidak adanya gangguan pendengaran. Jika Anda khawatir tentang pendengaran, temui dokter.\n\nGunakan headphone di ruangan tenang. Tiap nada mulai dari diam dan makin keras sedikit demi sedikit. Ketuk "Saya mendengarnya" segera setelah Anda menyadarinya. Ada 12 putaran pendek. Jika tidak terdengar apa-apa, tunggu saja. Hasilnya juga tergantung headphone Anda dan tidak disimpan.
+Belum ada yang bisa didengar. Nada yang sama mulai lagi.
+Kurva ini dengan lembut mengangkat nada yang Anda sadari lebih lambat dibanding nada lainnya.
+Sebagian jawaban Anda berbeda jauh, jadi hasilnya mungkin meleset. Ruangan yang lebih tenang membantu.
+Rekam speaker Anda tanpa dan dengan penguatan
+Memutar sedikit musik dua kali, pertama tanpa lalu dengan penguatan dan ekualiser Anda saat ini, dan merekam keduanya dengan mikrofon. Anda lalu bisa membandingkannya. Ini bekerja dengan speaker ponsel sendiri.
+Selama sekitar 13 detik, mikrofon merekam semua yang ada di ruangan, termasuk suara orang. Rekaman tidak disimpan: rekaman hilang saat Anda meninggalkan layar ini.
+Dengan penguat hasilnya %1$s dibanding sebelumnya. Kedua rekaman diputar dengan setelan yang sama, jadi bedanya nyata.
+Seberapa terlambat suara sampai di headphone Anda
+Speaker ponsel berbunyi bip dulu, lalu headphone atau speaker Bluetooth Anda. Mikrofon mendengar seberapa terlambat yang kedua. Tempelkan satu sisi headphone ke mikrofon di bagian bawah ponsel. Yang didengarnya hanya dipakai untuk hasil dan tidak disimpan.
+Sambungkan headphone Bluetooth atau kabel dulu.
+Mendengarkan headphone Anda. Tetap tempelkan satu sisinya ke mikrofon.
+Sekitar %1$d ms lebih lambat daripada speaker ponsel. Di bawah 40 ms hampir tak ada yang menyadari. Aplikasi video sering menutupi penundaan ini, tetapi gim tidak bisa.
+Bip dari keduanya tidak terdengar jelas, jadi tidak ada hasil. Keraskan keduanya sedikit dan coba lagi, atau pakai lampu di bawah.
+Tanpa mikrofon: lampu berkedip sekali tiap detik. Gerakkan penggeser sampai kedipan dan bip bersamaan. Penggeser lalu menunjukkan penundaannya, kurang lebih 50 ms.
+Coba preset, atau bandingkan suara dua perangkat
+Sepotong musik pendek buatan aplikasi ini diputar berulang-ulang. Semua versi kira-kira sama keras, sehingga Anda membandingkan nada suaranya, bukan volumenya. Setelan Anda tidak berubah.
+Tiap headphone atau speaker menyimpan suaranya sendiri. Bandingkan dua di sini. Anda mendengar ekualiser, bass, dan sub-bass mereka pada perangkat yang sedang tersambung, bukan headphone itu sendiri.
+Sejauh ini hanya satu perangkat yang punya suara sendiri. Sambungkan perangkat lain dan ubah suaranya.
+%1$s: bass %2$d%%, sub-bass %3$d%%, surround %4$d%%
+Bagian mana dari musik yang dibuat lebih keras?
+Bandingkan musik asli dengan yang diubah, lalu pilih bagian yang lebih menonjol. Bass dalam sulit didengar di speaker ponsel, jadi pakai headphone.
+Turunkan bass atau vokal untuk main bersama
+Menurunkan satu bagian dari semua musik dengan ekualiser, agar Anda bisa memainkan atau menyanyikannya sendiri. Bagian itu jadi lebih pelan tetapi tidak hilang, karena instrumen lain berbagi rentang yang sama. Ini tetap aktif saat Anda keluar, sampai Anda mengembalikannya.
+Nada stem memainkan satu nada. Kebanyakan musik memakai A 440 Hz.
+Tekan beberapa tuts sekaligus untuk akor. Bluetooth memutarnya terlambat.
+Suara tetap untuk bersantai, dengan timer
+Hanya untuk kenyamanan. Ini bukan pengobatan untuk masalah tidur, telinga berdenging, atau apa pun. Putar dengan pelan. Suara berhenti saat Anda meninggalkan layar ini, dan memudar saat waktunya habis.
+Keluaran yang dipakai dan keterangan Android tentangnya
+Sample rate biasa adalah milik keluaran utama ponsel. Android tidak memberi tahu aplikasi pada rate atau kualitas berapa Bluetooth sebenarnya mengirim.
+Pilih bagian yang dipertahankan. Bagian itu disimpan sebagai rekaman baru, dan yang asli tetap ada.
+Keduanya mengikuti spektrum di halaman Penguat, jadi memerlukannya dan hanya berfungsi saat halaman itu terbuka.
+Simpan sebagai preset, dan Anda bisa menemukannya lagi dengan satu ketukan.
+Kedua ponsel tidak memerlukan internet untuk ini. Tanpa kamera, Anda bisa mengirim teksnya dengan cara apa pun.
+Pindai ini dengan kamera ponsel yang lain dan salin teksnya. Di DownBooster pada ponsel itu, pilih “Setelan dari teks” lalu tempel.
+Simpanan Anda terlalu banyak untuk kode QR. Bagikan sebagai teks, atau gunakan “Simpan semua setelan” untuk membuat file.
+Teks itu tidak berisi setelan dari DownBooster.
+DownBooster genap setahun lebih tua hari ini. Terima kasih sudah ada di sini.
 Mengapa tidak lebih keras?
 Beberapa ponsel mengabaikan efek yang ditawarkan Android. Di Setelan, ubah metode penguatan ke Lanjutan, lalu ukur perbedaannya di halaman Tes.
 Mengapa di atas +12 dB hampir tidak berbeda?

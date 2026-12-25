@@ -71,7 +71,6 @@ Mức thay đổi mỗi lần nhấn + hoặc −. Bước âm lượng cũng á
 Tắt tiếng nội dung trên loa khi điện thoại ở chế độ im lặng hoặc rung. Hoạt động khi khuếch đại hoặc bảng phím âm lượng đang bật.
 Càng nhiều dải càng chỉnh tinh hơn. Phương thức Nâng cao phát tất cả; phương thức khác khớp chúng vào các dải của điện thoại. Trên một số điện thoại, các dải thấp nhất chồng lên nhau một phần.
 Không bắt buộc. Chỉ để kéo âm lượng chuông hoặc thông báo về im lặng.
-Không bắt buộc. Chỉ để biết ứng dụng nào đang mở khi bạn chọn ứng dụng để khuếch đại.
 Không bắt buộc, và chỉ máy tính mới cấp được. Tìm âm thanh của từng ứng dụng để khuếch đại riêng.
 Vẽ trên dòng thời gian: từ trái sang phải là 2 giây, càng cao càng mạnh. Hoặc tạo bằng các nút, mỗi lần một phần mười giây.
 Vẽ trên dòng thời gian: từ trái sang phải là 2 giây. Điện thoại này chỉ rung được một mức, nên yếu, vừa và mạnh đều như nhau.
@@ -92,7 +91,6 @@ Kết nối điện thoại với máy tính bằng gỡ lỗi USB và chạy l�
 Không bắt buộc. Chỉ khi bạn dùng ứng dụng Shizuku: cho DownBooster nhờ nó thực hiện những thay đổi bạn chọn.
 %1$s có thể không hoạt động: Android vẫn giữ hiệu ứng từ trước khi ứng dụng này bị dừng. Hãy khởi động lại điện thoại, hoặc khuếch đại từng ứng dụng.
 Thêm, bỏ hoặc di chuyển chúng. Nếu không có nút Đóng, chạm bên ngoài bảng để đóng.
-Nhiều ứng dụng cùng lúc, âm lượng từng ứng dụng, đổi giọng
 Nút nổi, bảng âm thanh, phím âm lượng
 Báo cáo sự cố, mẹo, câu hỏi, giấy phép
 Số dải, mẫu đã lưu, nhập, sao chép
@@ -111,6 +109,336 @@ Có thể có chỗ khó đọc với màu này.
 Đã ẩn nút nổi. Nút sẽ trở lại khi bạn mở DownBooster.
 Một bộ chỉnh âm khác cũng đang bật cho %1$s. Nó cộng thêm vào lựa chọn của bạn ở đây, nên cài đặt của bạn có thể nghe sai hoặc như không có tác dụng. Hãy tắt nó trong cài đặt của %1$s, thường ở mục Bộ chỉnh âm, rồi phát lại.
 Thao tác này xóa mọi cài đặt, mẫu đã lưu, mẫu rung và bản ghi âm giọng nói, rồi khởi động ứng dụng như mới cài đặt. Bạn không thể hoàn tác. Hãy xuất hoặc chia sẻ trước những gì bạn muốn giữ. Các quyền Android vẫn giữ nguyên.
+Chưa có thiết bị nào khác có âm thanh riêng. Thiết bị Bluetooth và USB được thêm khi bạn đổi âm thanh trong lúc chúng đang phát.
+Xóa âm thanh đã lưu cho thiết bị này? Lần sau nó sẽ bắt đầu với âm thanh chung theo loại.
+Việc này thay mọi cài đặt và mẫu của bạn bằng nội dung trong tệp. Các bản ghi giọng bị xóa và khuếch đại bị tắt.
+Giọng nói rõ đang bật, bộ chỉnh âm cũng vậy
+Hãy chọn vài mẫu trước, trong “Nút và cử chỉ”.
+“Mẫu tiếp theo” lần lượt chuyển qua các mẫu này. Bạn thấy nó ở ô, ở nút và khi giữ biểu tượng ứng dụng.
+Giữ để nghe âm gốc với độ to tương đương
+Âm to hơn thường có vẻ hay hơn, dù thực ra không phải. Nút này phát âm gốc với độ to gần như nhau để bạn so sánh chính âm thanh. Độ to là ước tính và có thể lệch. Khi không chắc, âm gốc được để nhỏ hơn một chút.
+Không làm được với phương thức khuếch đại và cài đặt này.
+Điện thoại này không có cảm biến chuyển động dùng được cho việc này.
+Đã tắt tiếng. Vặn to âm lượng để nghe lại.
+Đến 100 là âm lượng nội dung. Từ 101 đến 200 là âm lượng tối đa cộng khuếch đại tăng dần.
+Để chạm nhầm không làm dừng khuếch đại.
+Khi có chạm hai lần, chạm một lần sẽ mở bảng chậm hơn một chút.
+Vuốt nhanh từ cạnh vào giữa màn hình để sang mẫu tiếp theo, hoặc ngược lại để về mẫu trước. Kéo chậm để di chuyển nút.
+Nút nhớ vị trí bạn đặt trong mỗi ứng dụng. Cần quyền truy cập dữ liệu sử dụng.
+Để biết ứng dụng nào đang mở, DownBooster cần quyền truy cập dữ liệu sử dụng. Nó chỉ dùng để chọn chỗ đặt nút, và không có gì rời khỏi điện thoại. Ở trang tiếp theo, chọn DownBooster và cho phép.
+Không bắt buộc. Chỉ để biết ứng dụng nào đang mở khi bạn chọn ứng dụng để khuếch đại, hoặc khi nút nổi có vị trí riêng trong mỗi ứng dụng.
+“Ẩn chi tiết” chỉ có tác dụng nếu điện thoại ẩn thông báo riêng tư trên màn hình khóa. “Không hiện” luôn có tác dụng khi đã đặt khóa màn hình.
+Chọn tối đa ba nút. “Dừng” tắt DownBooster. Hẹn giờ tắt bắt đầu với 30 phút, mỗi lần chạm thêm 10 phút. “To quá” làm nhỏ ngay 6 dB. “Nghe không rõ” bật hoặc tắt Giọng nói rõ.
+Chỉ đủ chỗ cho ba nút. Hãy bỏ một nút trước.
+Nếu không, nó mở bảng âm thanh. Có hai ô: một ô bật và tắt khuếch đại, ô kia chuyển sang mẫu tiếp theo. Thêm chúng bằng cách chỉnh sửa cài đặt nhanh của điện thoại.
+Ở 0% tiện ích không có nền. Có ba kích thước.
+Lắc mạnh điện thoại vài lần. Để nghe lại, hãy vặn to âm lượng. Mục này và mục tiếp theo chỉ hoạt động khi khuếch đại đang bật, tốn một chút pin, và trên một số điện thoại sẽ dừng khi màn hình tắt.
+Úp điện thoại xuống trong một giây. Nhấc lên không làm âm thanh phát lại, để không có gì đột ngột to.
+Bấm cả hai phím cùng lúc một lát. Việc này thay cho phát hoặc tạm dừng của lối tắt ở trên. Giữ lâu hơn thì vẫn do Android xử lý.
+Vẽ lên đó để đổi âm thanh. Chạm tên bên dưới để sang mẫu tiếp theo.
+Giữ thanh trượt hoặc nút trong bảng không còn làm nó di chuyển.
+“Tự động” đóng bảng sau vài giây nếu phím âm lượng mở nó. Nếu không, bảng vẫn mở cho đến khi bạn chạm ra ngoài.
+Mỗi loại có cài đặt riêng. Không hiện khuếch đại vì nó bắt đầu từ 0, trừ khi DownBooster nhớ. Từng thiết bị có tên riêng có thể khác.
+“Chép sang đây” lấy âm thanh đang dùng, không kèm khuếch đại.
+Việc này thay bộ chỉnh âm, âm trầm và các cài đặt âm thanh khác của %1$s bằng những gì đang dùng.
+Thay vì dừng giữa chừng, nó chờ hết bài, tối đa 15 phút. Trình phát phải cho Android biết bài dài bao lâu; radio không có hồi kết. Khuếch đại vẫn giảm dần trước đó.
+Android chỉ cho ứng dụng được xem thông báo biết bài còn phát bao lâu. DownBooster không đọc thông báo nào: từ Android 12, nó còn bảo Android đừng gửi cho nó. Quyền này chỉ dùng để hỏi độ dài và vị trí của bài khi hẹn giờ sắp kết thúc.\n\nChọn DownBooster trong danh sách và cho phép.
+Bạn cảm nhận các nốt trầm nhất rõ hơn. Loa nhỏ không phát được và có thể bị méo.
+Bớt rung sâu, ví dụ từ tiếng nổ trong phim. Phần còn lại sạch hơn.
+Trống và đàn bass đánh mạnh hơn. Quá nhiều sẽ nghe ù.
+Trống và bass nhẹ hơn. Quá ít sẽ nghe mỏng.
+Giọng và nhạc cụ nghe đầy và gần hơn. Quá nhiều sẽ giống tiếng điện thoại.
+Giọng và nhạc cụ lùi ra sau. Quá ít sẽ nghe rỗng.
+Lời dễ nghe hiểu hơn. Quá nhiều sẽ mệt tai.
+Âm thanh êm và đỡ mệt hơn, nhưng lời khó nghe hiểu hơn.
+Chũm chọe và chi tiết nhỏ nổi bật. Quá nhiều sẽ chói và xì.
+Bớt xì và chói. Quá ít sẽ nghe tối.
+Đường cong này phẳng hoặc gần phẳng. Nó giữ nguyên âm thanh.
+Tăng âm trầm, điểm chính xác và hiệu chỉnh tai nghe được cộng vào đường cong này. Đường mảnh trên các thanh cho thấy tổng thể.
+Loa điện thoại không phát được nốt sâu thế này. Nhiều trầm như vậy có thể làm loa méo. Tai nghe phù hợp hơn.
+%1$s được nâng %2$s. Mức này rất mạnh và có thể gây méo. Một nửa thường nghe hay hơn.
+Hai dải liền kề cách nhau quá xa, nghe có thể thiếu tự nhiên. “Làm mượt” trong công cụ đường cong sẽ giúp.
+Dải này bị khóa. Bạn có thể mở khóa trong công cụ đường cong.
+Đường cong xuất hiện ở đây sau khi bạn nghe nó vài giây rồi thay đổi.
+Chọn một tai phía trên các thanh, rồi đổi đường cong của nó. Mẫu và công cụ đường cong cũng chỉ đổi tai đó. Điểm chính xác và hiệu chỉnh tai nghe dùng cho cả hai. Để phân biệt hai tai, nhạc phải là âm thanh nổi (stereo).
+Số dòng DownBooster không dùng được và đã bỏ qua: %1$d. Kết quả có thể khác bản gốc.
+Tai nghe nào cũng làm âm thanh đổi đôi chút. Hiệu chỉnh dựa trên số đo sẽ cân lại. Nó hoạt động bên dưới bộ chỉnh âm của bạn, nên đường cong của bạn giữ nguyên. Nó cũng vẫn bật khi bộ chỉnh âm tắt.
+Chỉ lưu cho %1$s, đang được kết nối.
+Lưu cho loại kết nối này. Điện thoại không biết đây là tai nghe nào, nên các tai nghe khác không rõ tên cũng nhận cùng hiệu chỉnh.
+Âm thanh hiện phát từ loa của điện thoại. Hãy kết nối tai nghe trước, nếu không hiệu chỉnh sẽ được lưu cho loa.
+%1$s. Số bộ lọc hoặc điểm: %2$d. Mọi thứ được hạ %3$.1f dB, để hiệu chỉnh không làm âm nào to lên.
+Nội dung này không có cài đặt ParametricEQ hoặc GraphicEQ.
+Dự án miễn phí AutoEq có hiệu chỉnh cho hàng nghìn loại tai nghe. Tìm đúng mẫu của bạn ở đó và sao chép văn bản ParametricEQ hoặc GraphicEQ, hoặc lưu tệp. Bản thân DownBooster không bao giờ lên mạng.
+Kéo một điểm đến chỗ bạn muốn đổi âm thanh. Chạm hai lần để đưa về 0. Các điểm hoạt động cùng các dải chỉnh âm của bạn.
+Điện thoại thực tế làm việc theo bước khoảng 94 Hz, một số là 47 Hz. Nên dưới khoảng 300 Hz, phần tô mờ, không giữ được chi tiết nhỏ: hình hẹp bị rộng ra và yếu đi, các điểm liền kề hòa vào nhau.
+Đường cong có điểm chính xác: %1$d. Dùng các điều khiển bên dưới.
+Hạ mục này xuống bằng mức điểm cao nhất của bạn đi lên. Khi đó nhạc to vẫn giữ được lực mà không méo.
+Nghe có gì sai? Sửa từng bước
+Phát nhạc hoặc video mà bạn biết rõ. Chọn một mục và bạn nghe ngay sự thay đổi. Không mất gì cả: bạn luôn quay lại được.
+Không có gì đang phát. Hãy mở nhạc trước, nếu không bạn sẽ không nghe được thay đổi.
+Không thể đổi gì ở đây. Các dải bị khóa, hoặc đã tới hết mức.
+Bạn đang nghe bản đã đổi. Nghe bản trước
+Bạn đang nghe như trước. Nghe bản đã đổi
+Có hay hơn không? Hãy chú ý điều từng làm bạn khó chịu. Âm nhỏ hơn lúc đầu có thể có vẻ tệ hơn.
+Bật cả Giọng nói rõ, giúp nâng lời nói nhỏ
+Âm trầm ù và che hết mọi thứ. Mục này hạ các nốt gây ù.
+Mọi thứ nhòe vào nhau như sau tấm rèm. Mục này tạo khoảng cách giữa trầm và giọng.
+Thiếu trống và bass. Loa điện thoại không phát được nốt sâu, nên mục này nâng các nốt thấp nhất mà loa phát được.
+Nhạc hoặc tiếng ồn che lời. Mục này nâng phần giúp lời rõ và hạ phần che lấp.
+Âm thanh nhỏ bé và thiếu ấm. Mục này bù đầy dải của giọng và nhạc cụ.
+Giọng nghe bị bóp, như nói qua mũi. Mục này hạ dải giữa.
+Đoạn to gây đau hoặc mệt. Mục này làm dịu dải mà tai nhạy nhất.
+Mọi âm S và tiếng chũm chọe đều chói lên. Mục này chỉ hạ dải hẹp đó.
+Âm thanh như bị trùm chăn. Mục này đem lại các chi tiết cao.
+Tương phản, điều khiển lớn hơn, một tay, ít chuyển động
+Dành cho người khó phân biệt một số màu. Phần to của vạch đo còn có sọc hoặc đường dày hơn. Áp dụng cho hình phổ “Đỉnh và trung bình” và “Kim”.
+Chữ và nút trong ứng dụng này. Trên màn hình hẹp, chúng chỉ to đến mức mọi thứ còn vừa.
+Dễ với tới hơn khi bạn cầm điện thoại bằng một tay.
+Tận dụng chỗ của máy tính bảng, hoặc điện thoại để ngang. Màn hình hẹp không thay đổi gì.
+Vuốt nhanh sang bên, ở bất cứ đâu trừ trên thanh trượt hoặc núm.
+Với bàn phím: trái và phải di chuyển thanh trượt, Page up và Page down di chuyển xa hơn, còn Home đặt về thấp nhất. Ctrl với 1, 2, 3 hoặc 4 mở một thẻ.
+Một giao diện cho chế độ sáng, một cho chế độ tối
+Chọn một bức ảnh, giao diện của bạn sẽ lấy màu của nó. Bản thân bức ảnh không được giữ lại.
+Tệp chứa màu và hình cho núm và phổ âm. Tệp có màu làm che mất thứ gì đó sẽ không được chấp nhận.
+Việc này thay giao diện bạn tự tạo.
+Biểu tượng, thằn lằn, ngày đặc biệt, hình mở đầu
+Màn hình chính có thể cần một lúc. Nếu bạn tự đặt biểu tượng ở đó, có thể phải đặt lại.
+Sống bên dưới trang Khuếch đại và đi đến chỗ mức khuếch đại của bạn. Nó ngủ khi khuếch đại tắt, và che tai khi khuếch đại rất cao. Nó còn nhảy múa làm hình phổ âm và ngồi trên bảng âm thanh. Mỗi giao diện có một chú thằn lằn riêng.
+Vài giây tuyết, dơi, tim hoặc hoa giấy khi mở ứng dụng: trong tháng 12 và đầu tháng 1, cuối tháng 10, ngày 14 tháng 2 và dịp Năm mới.
+Mọi hình đều theo nhạc như trước khi khuếch đại. “Đỉnh và trung bình”, “Kim”, “Núi lửa” và “Thằn lằn nhảy múa” cho thấy độ to, các hình khác cho thấy nốt trầm và cao.
+Hiện khuếch đại từ 0 đến 11 thay cho phần trăm. Không to hơn trước đâu.
+Tiếng phím của chính điện thoại, cho mỗi bước. Im lặng khi điện thoại im lặng.
+Tính từ lúc bạn bật mục này, và chỉ trên điện thoại này. Thời gian là gần đúng.
+Có thể có điều gì đó xảy ra khi bạn vặn núm đúng 100% hoặc hết cỡ. Nó không thay đổi gì về âm thanh.
+Đã bỏ qua màn hình tải. Chẳng có gì để tải.
+Khi một hiệu ứng không hoạt động, một bài thơ ngắn hiện trước. Lý do thật luôn ở bên dưới.
+Mọi thứ đã xong. Ở đây không còn gì phải làm nữa.\n\nĐóng ứng dụng này, mở thứ bạn yêu thích, và đừng nhìn thanh trượt suốt cả một bài.
+DownBooster\nLàm trong thời gian rảnh, miễn phí cho mọi người.\n\nDiễn viên\nBa vạch đỏ\nMột chú thằn lằn\n\nVới sự giúp đỡ của\nAndroid, Kotlin và Shizuku\n\nVà trên hết\nBạn, và những người làm ra bản nhạc bạn sắp nghe.\n\nKhông quảng cáo nào được xem trong quá trình làm ứng dụng này.
+Để xem chương trình TV, ưu tiên lời nói
+Cho game: bớt rền, rõ hơn dải có tiếng bước chân
+Cho tiếng mưa và âm thanh dễ ngủ, không bị xì
+Thư thái, khi không cần át đi thứ gì
+Bớt đi phần tiếng rỗng của cái cốc
+Lấy lại độ rõ khi loa bị che
+Lấy lại độ rõ mà ốp làm mất
+Đang đi lên, với chiếc loa tí hon trên trần
+Không tìm thấy gì. Thử từ khác, ví dụ trầm, ấm, rõ hoặc êm.
+Hãy bật khuếch đại trước. Sau đó bạn có thể nghe mẫu mà không cần chọn.
+Đặt cả âm trầm, âm vòm và Giọng nói rõ như hiện tại
+Lưu cả âm trầm, âm vòm và Giọng nói rõ
+Dán một mẫu được chia sẻ, đường cong GraphicEQ, hoặc danh sách bộ lọc từ Equalizer APO hay AutoEq.
+Văn bản đó không có mẫu nào dùng được.
+Từ giờ, mẫu nào to hơn sẽ được hạ xuống. Hạ bao nhiêu là ước tính, vì còn tùy nhạc và loa của bạn. Không có gì bị làm to lên.
+Quét mã này bằng camera của điện thoại khác và sao chép văn bản. Trong DownBooster ở máy đó, mở “Mẫu có sẵn”, chạm menu ở trên cùng và chọn “Thêm từ văn bản”. Ghi chú không được chia sẻ.
+Mẫu này quá dài cho mã QR. Bạn có thể chia sẻ dạng văn bản.
+Chức năng nhập đọc tệp từ DownBooster, đường cong GraphicEQ, và danh sách bộ lọc từ Equalizer APO và AutoEq.
+Chạm một mẫu để dùng.\n\nGiữ để nghe thử. Thả tay là âm thanh của bạn trở lại.\n\nBa chấm cạnh mỗi mẫu có mọi thứ còn lại, như yêu thích, chia sẻ và thư mục.\n\nTìm kiếm tìm theo tên, ghi chú và thư mục, cũng như từ mô tả âm thanh: trầm, sâu, ấm, rõ, sáng, êm, mỏng hoặc yên.\n\nMẫu cho nơi chốn và tình huống là điểm khởi đầu. Chúng không được đo trên điện thoại của bạn.
+Ngữ cảnh là một âm thanh có tên. Quy tắc có thể tự đổi âm thanh, nhưng chỉ khi khuếch đại đang bật. Khi tắt, không gì ở đây có tác dụng.
+Chưa có gì tự đổi âm thanh kể từ khi ứng dụng khởi động.
+Bạn đã tự đổi âm thanh, nên nó giữ nguyên như vậy
+Mức khuếch đại bạn dùng lần trước ở âm lượng này
+Lưu cùng nhau khuếch đại, bộ chỉnh âm và âm lượng
+Chạm một ngữ cảnh để dùng, sửa hoặc xóa. Mỗi ngữ cảnh chuyển vào dần trong hai giây.
+Xóa ngữ cảnh này? Các quy tắc dùng nó cũng bị xóa.
+Khuếch đại thấp hơn trong ngữ cảnh, do mức khuếch đại cao nhất bạn đang cho phép.
+Android không cho đổi một trong các âm lượng. Không làm phiền có thể là lý do.
+To hơn một chút, âm trầm và giọng rõ hơn giữa tiếng ồn đường. Hãy chọn trước khi lái xe.
+Nâng lời nói nhỏ và hạ tiếng rền, cho bài nói và bài học ghi âm từ xa.
+Làm đều giọng người đọc và dịu âm chói, để nghe lâu.
+Không khuếch đại, nên đoạn nhỏ và to vẫn khác nhau như khi ghi âm.
+Thêm trầm và khuếch đại một chút. Khuếch đại không thể vượt +6 dB cho đến khi bạn chọn ngữ cảnh khác hoặc tắt khuếch đại. To đến đâu vẫn tùy loa, nên hãy giữ khoảng cách với loa.
+Giúp nghe giọng rất nhỏ dễ hơn. Âm to đột ngột được kìm lại, nhưng không hoàn toàn, nên hãy bắt đầu ở âm lượng thấp.
+Không khuếch đại và không thêm trầm, vì máy trợ thính của bạn đã chỉnh âm cho bạn. Nó chỉ làm đều lời nói nhỏ và to. Đây không phải cài đặt y tế.
+Khi nhiều quy tắc cùng khớp, quy tắc cao nhất trong danh sách được áp dụng. Di chuyển bằng mũi tên. Khi quy tắc kết thúc, âm thanh của bạn trở lại. Nếu bạn tự đổi âm thanh, thay đổi của bạn được giữ.
+Quy tắc không bao giờ khuếch đại quá +12 dB, và âm thanh to lên từ từ. Để tiết kiệm pin, DownBooster chỉ xem ứng dụng nào đang mở khi có âm thanh bắt đầu. Mỗi ứng dụng tự cho biết loại âm thanh nó phát, và một số báo sai hoặc không báo.
+Để biết ứng dụng nào đang mở, DownBooster cần “quyền truy cập dữ liệu sử dụng”. Bạn bật nó trong cài đặt điện thoại. Những gì nó thấy chỉ ở trên điện thoại này.
+Giờ bắt đầu và kết thúc không thể trùng nhau.
+Sau đó mọi thứ như trước. Nếu bạn đổi âm thanh trong lúc đó, thay đổi của bạn được giữ và thời hạn không còn tính.
+Dùng khi cho mượn điện thoại. Thay đổi về khuếch đại, bộ chỉnh âm và hiệu ứng không được lưu, và âm thanh của bạn trở lại khi tắt mục này. Quy tắc tạm chờ. Âm lượng và cài đặt khác không được bảo vệ.
+Tạm dừng khi gọi, cho tai nghỉ, tiết kiệm pin
+Cả với cuộc gọi qua internet. Trên Android 11 trở xuống, chỉ nhận ra cuộc gọi làm gián đoạn thứ đang phát.
+Nhớ mức khuếch đại bạn chọn ở mỗi âm lượng, và từ từ đưa lại khi bạn về âm lượng đó, tối đa +12 dB. Tắt mục này sẽ quên hết.
+Đếm thời gian có âm thanh phát khi khuếch đại đang bật. Nghỉ 10 phút thì đếm lại. Nó không đo độ to.
+Thông báo của DownBooster đang tắt, nên không thể hiện lời nhắc.
+Bạn đã nghe khoảng %1$d phút. Chút yên tĩnh tốt cho đôi tai.
+Đã khoảng %1$d phút không có gì phát.
+Mỗi thiết bị có thể có mức khuếch đại cao nhất riêng.
+Giới hạn khuếch đại trên mọi thiết bị. Bộ chỉnh âm chỉ có thể làm âm nhỏ đi, và tăng âm trầm luôn tắt. Trang này, “Thiết bị của tôi”, đặt lại và khôi phục đều cần PIN. Những gì trẻ đổi về âm thanh sẽ bị quên khi bạn tắt khóa.\n\nNó không giới hạn âm lượng của chính điện thoại, và người mở được cài đặt điện thoại có thể xóa ứng dụng hoặc dữ liệu của nó.
+Ít nhất 4 chữ số. Nếu quên, cách duy nhất là xóa dữ liệu ứng dụng trong cài đặt điện thoại, việc đó sẽ xóa mọi thứ bạn đã lưu ở đây.
+Hai mã PIN khác nhau. Chưa khóa gì cả.
+Khóa trẻ em chỉ cho phép tối đa %1$s.
+Bạn đã giới hạn thiết bị này ở %1$s trong “Thiết bị của tôi”.
+Mỗi thiết bị giữ âm thanh riêng. Chạm một thiết bị để đổi tên, giới hạn khuếch đại, hoặc dùng chung âm thanh. Thiết bị Bluetooth và USB hiện ra khi bạn đổi âm thanh trong lúc chúng đang phát.
+Từ giờ thiết bị này dùng âm thanh của thiết bị kia, và âm thanh riêng của nó bị xóa. Thay đổi trên máy nào cũng áp dụng cho cả hai.
+Âm thanh mà thiết bị Bluetooth hoặc USB có khi bạn dùng lần đầu.
+Cho ứng dụng tự động hóa điều khiển khuếch đại. Chỉ ứng dụng được bạn đưa khóa bí mật mới làm được, và không bao giờ quá +12 dB.
+Trong ứng dụng kia, gửi một intent dạng broadcast:\n\nAction: %1$s\nPackage: %2$s\nClass: %3$s\nExtra “key”: %4$s\nExtra “do”: một trong các từ sau\nExtra “value”: chỉ khi có ghi\n\non: bật khuếch đại\noff: tắt\npause, resume: dừng và tiếp tục\nboost: value là mức khuếch đại theo dB, từ 0 đến 12\nscene: value là tên ngữ cảnh\ntimer: value là số phút đến khi tắt, 0 là không bao giờ\n\nĐừng đưa khóa cho ai khác. Lệnh bị từ chối trong chế độ khách và khóa trẻ em. Android thường cấm bật khuếch đại khi DownBooster chạy nền; mọi thứ khác hoạt động khi nó đã bật. Bạn xem chuyện gì đã xảy ra trong “Sao âm thanh thay đổi?”.
+Tạo khóa mới (khóa cũ ngừng dùng được)
+Một lệnh từ ứng dụng khác không thực hiện được: %1$s
+Một ứng dụng khác gửi lệnh với khóa sai. Lệnh đã bị từ chối.
+Âm lượng từng ứng dụng, ngữ cảnh, quy tắc, khóa trẻ em, đổi giọng
+• Công cụ âm thanh mới: tinh chỉnh âm thanh, dọn tiếng đục hoặc xì từng bước, đường cong riêng cho mỗi tai, điểm chính xác và hiệu chỉnh tai nghe.\n\n• Danh sách mẫu có nhiều mẫu hơn, tìm kiếm, thư mục và mã QR để chia sẻ.\n\n• Ngữ cảnh và quy tắc đổi âm thanh theo ứng dụng, thiết bị hoặc giờ. Khóa trẻ em giới hạn khuếch đại.\n\n• “Sao không có tiếng?” trong Cài đặt tìm nguyên nhân và chỉ cách sửa.\n\n• Trang Kiểm tra có thể tìm tiếng rè rung, đo độ trễ Bluetooth, chỉnh loa và nhiều hơn nữa.\n\n• Hẹn giờ tắt có thể chờ hết bài. Thông báo, tiện ích, ô và nút nổi làm được nhiều hơn.\n\n• Có thể tìm trong Cài đặt. Giữ một mục để xem nó làm gì. Dấu chấm đánh dấu mục bạn đã đổi.\n\n• Bản sao lưu có thể đặt mật khẩu, và ứng dụng giữ bản sao cài đặt trước mỗi lần cập nhật.\n\n• Mới: chế độ đơn giản, thiết lập dễ, thêm giao diện, núm và hình phổ âm, và một chú thằn lằn.
+Giữ một cài đặt để xem nó làm gì. Dấu chấm đánh dấu mục bạn đã đổi.
+Lưu, khôi phục, xem mục đã đổi, đặt lại
+Các mục này khác với khi mới cài. Chạm một mục để đọc hoặc trả lại.
+Mọi cài đặt ở đây giống như khi mới cài.
+Mức tối đa của điều khiển khuếch đại. Trên +12 dB âm thanh có thể méo, và có thể hại thính giác và loa của bạn.
+Độ mạnh của tăng âm trầm và âm siêu trầm khi điều khiển ở 100%.
+Hiện cảnh báo trước khi khuếch đại vượt +12 dB lần đầu. Cho đến khi bạn chấp nhận, khuếch đại dừng ở đó.
+Độ rung của điện thoại khi bạn xoay điều khiển.
+Màu đậm hơn cho chữ, viền và điều khiển.
+Chữ lớn hiện phần trăm, chữ nhỏ hiện dB. Bình thường thì ngược lại.
+Nút phát, tạm dừng, bài tiếp và bài trước ở cuối trang Khuếch đại và Bộ chỉnh âm.
+Thanh trượt cao dễ đặt chính xác hơn. Thanh thấp chừa nhiều chỗ hơn cho phần còn lại.
+Hình thức của bảng âm thanh. Không ảnh hưởng đến âm thanh.
+Chỉ hiện điều khiển khuếch đại và công tắc bật/tắt. Các cài đặt khác giữ nguyên.
+Tiết kiệm chút pin: không thanh phổ, không đèn thở và không trang chuyển động. Âm thanh giữ nguyên.
+Để trang này mở trong khi bạn thử. Nó vẫn tiếp tục kiểm tra.
+Không tìm thấy gì làm điện thoại này im. Âm lượng trong ứng dụng đang phát, hoặc của chính video, có thể đang ở 0.
+DownBooster đã tắt tiếng nội dung vì điện thoại đang im lặng hoặc rung.
+Không làm phiền đang đặt im lặng hoàn toàn. Nó chặn cả nhạc.
+Đang có cuộc gọi, hoặc một ứng dụng dùng micrô như cuộc gọi. Nhạc có thể im hoặc rất nhỏ cho đến khi nó kết thúc.
+Âm thanh đang đến %1$s, không phải loa điện thoại này. Nó đã bật, ở gần bạn và vặn to chưa?
+Âm thanh đang đến thiết bị cáp hoặc USB, không phải loa điện thoại này. Rút phích ra và cắm lại. Nếu không cắm gì, có thể có bụi trong cổng.
+Bạn đã đặt âm lượng của %1$s về 0 trong DownBooster.
+Cân bằng lệch hẳn sang trái. Bên phải im hoặc gần như im.
+Cân bằng lệch hẳn sang phải. Bên trái im hoặc gần như im.
+Android phát giống nhau ở hai bên (âm thanh đơn âm), nên không thể nghe âm vòm và đường cong riêng của tai phải như mong muốn.
+Cân bằng của chính Android không ở giữa. Nó cộng thêm vào cân bằng trong ứng dụng này.
+Bộ chỉnh âm làm mọi thứ nhỏ đi nhiều.
+“%1$s” từng hoạt động trên điện thoại này. Hiện đang dùng phương thức khuếch đại khác.
+Khuếch đại đang tạm dừng. Bạn nghe âm gốc.
+DownBooster đang tắt, nên lúc này nó không thay đổi gì về âm thanh.
+Tạm dừng ứng dụng khác vài giây. Nếu bạn nghe tiếng ù, điện thoại này vẫn ổn, và nguyên nhân ở ứng dụng lẽ ra phải phát.
+Lúc này không phát được tiếng ù. Có thể đang có cuộc gọi.
+Nếu tiếng ù cũng im, hãy khởi động lại điện thoại. Sau đó thử không dùng tai nghe và không dùng ốp che loa.
+Gỡ mọi hiệu ứng của DownBooster và tạo lại. Cài đặt của bạn giữ nguyên. Âm thanh trở lại từ từ.
+DownBooster đang tắt, nên không có hiệu ứng nào có thể bị hỏng. Nếu thiếu khuếch đại, hãy bật trước.
+Mọi hiệu ứng đã được gỡ và tạo lại. Việc này giúp khi điện thoại hoặc ứng dụng khác làm chúng rối.
+Điện thoại đã chấp nhận tất cả. Nếu vẫn không thấy khác biệt, hãy dùng trang Kiểm tra.
+Đây vẫn là sự cố. Đóng các ứng dụng âm thanh khác hoặc khởi động lại điện thoại. Nếu không được, vui lòng báo cáo.
+Các sự cố gần đây, mới nhất trước. Chúng ở trên điện thoại này trừ khi bạn chia sẻ.
+DownBooster bị sập hai lần ngay sau khi khởi động. Một cài đặt của bạn có thể là nguyên nhân, nên giờ nó chạy như mới. Cài đặt của bạn vẫn được lưu nhưng không dùng. Những thay đổi bạn làm bây giờ sẽ mất khi khởi động bình thường.\n\nBạn có thể thử lại cài đặt của mình, hoặc quay về một bản sao cũ hơn.
+DownBooster tự giữ bản sao trước mỗi lần cập nhật và mỗi lần khôi phục. Chúng ở trên điện thoại này.
+Chưa có bản sao nào. Bản đầu tiên được tạo trước lần cập nhật tiếp theo của ứng dụng.
+Không lưu được bản sao cài đặt. Bộ nhớ có thể đã đầy. Cài đặt của bạn không bị thay đổi.
+Khi có mật khẩu, không ai đọc được tệp nếu không có nó. Nếu bạn quên, không thể mở lại tệp. Để trống cả hai ô để lưu không mật khẩu.
+Hai mật khẩu khác nhau. Chưa lưu gì cả.
+Chưa lưu gì vì mật khẩu đã bị quên giữa chừng. Vui lòng thử lại. Bạn có thể xóa tệp trống.
+Khuếch đại và âm thanh (đầu ra và thiết bị: %1$d)
+Đây là nội dung trong tệp. Mục bạn chọn sẽ thay mục hiện có, phần còn lại giữ nguyên. Ứng dụng khởi động lại với khuếch đại tắt. Bản sao cài đặt đến lúc này được giữ trong “Cài đặt trước đây”.
+Không chọn gì nên không có gì thay đổi.
+“%1$s” được tạo cho %2$s. Ở đây có thể nghe không đúng.
+Bản cập nhật có thể đổi cách điện thoại xử lý hiệu ứng âm thanh. Bài kiểm tra cho biết khuếch đại còn tới loa của bạn không.
+Phát chút nhạc. Sau đó xoay từ từ núm lớn đến khi đủ to. Công tắc ở trên bật và tắt tất cả.
+Hãy nhẹ tay. Âm thanh rất to có thể hại thính giác và loa. Nếu bị rè, hãy hạ khuếch đại một chút.
+Không có tiếng, hoặc không thấy khác? Chạm bánh răng ở trên, rồi “Sao không có tiếng?”.\n\nCó gì khó nghe, như lời nói? Thiết lập dễ hỏi vài câu và chỉnh âm thanh cho bạn.
+DownBooster trong một trang\n\n1. Phát nhạc hoặc video.\n2. Mở DownBooster và xoay núm lớn đến khi đủ to. 0 dB là âm thanh bình thường.\n3. Công tắc ở trên bật và tắt khuếch đại. “Nghe âm gốc” để so sánh.\n4. Bộ chỉnh âm: chọn một mẫu, hoặc tự tăng giảm âm trầm và âm cao.\n5. Khó nghe lời nói? Ở trang Bộ chỉnh âm, chạm “Nhỏ và to” và chọn “Giọng nói rõ”.\n6. Khuếch đại vẫn chạy khi bạn rời ứng dụng. Thông báo có nút to hơn, nhỏ hơn và dừng.\n7. Không có tiếng? Chạm bánh răng, rồi “Sao không có tiếng?”.\n\nCẩn thận: nghe âm to trong thời gian dài gây hại thính giác. Nếu bị rè, hãy vặn nhỏ.\n\nDownBooster miễn phí, không quảng cáo và không thể dùng internet.
+Hỏi bạn thấy khó nghe gì rồi chỉnh bộ chỉnh âm theo đó. Đây không phải bài đo thính lực.
+Bộ chỉnh âm sẽ được chỉnh cho việc này. Nó thay đường cong của đầu ra đang dùng. Khuếch đại giữ nguyên.
+Bên phải nhỏ hơn, để bên trái nổi lên
+Bên trái nhỏ hơn, để bên phải nổi lên
+Phát bài bạn biết và nghe một lát. Sau này bạn có thể đổi mọi thứ ở trang Bộ chỉnh âm.
+Nhạc và phim đặt âm thanh khác nhau ở bên trái và bên phải. Với một tai, hoặc một bên tai nghe, bạn bỏ lỡ một phần.\n\nAndroid có thể gộp hai bên: mở cài đặt trợ năng và bật “Âm thanh đơn âm”. Thường nằm trong Thính giác hoặc Âm thanh.\n\nĐừng dùng cân bằng cho việc này. Nó chỉ làm một bên nhỏ đi và không đưa âm của bên đó sang bên kia.\n\nNếu thính lực của bạn đột ngột kém đi, hãy đi khám bác sĩ ngay.
+Sau một giờ nghe khi khuếch đại bật, một thông báo gợi ý nghỉ. Mười phút yên tĩnh sẽ tính lại giờ. Trang Ngữ cảnh có các mốc thời gian khác.
+Đổi từng thứ một và lắng nghe. Loa và mỗi cặp tai nghe nhớ cài đặt riêng. Chỉ “Trầm đầy hơn khi âm lượng nhỏ” là chung cho tất cả.
+Bộ chỉnh âm đang tắt nên phần lớn không nghe được. Bật nó ở đầu trang Bộ chỉnh âm.
+Điện thoại này không có hiệu ứng mà các điều khiển này cần.
+Điện thoại này không thể xử lý riêng từng dải âm. Nên “Làm dịu âm chói” và “Trầm gọn” ở đây, và “Nhỏ và to” ở trang Bộ chỉnh âm, không có tác dụng. Phần còn lại vẫn hoạt động.
+Hoàn tác những gì bạn chọn ở đây cho loa hoặc tai nghe đang dùng. “Trầm đầy hơn khi âm lượng nhỏ” giữ nguyên.
+Đoạn nhỏ và to giữ nguyên như khi làm ra.
+Giúp lời nói nhỏ một chút và gần như giữ nguyên nhạc.
+Cho nơi ồn và lời nói khó theo. Nhạc nghe sẽ bẹt.
+Cho podcast và sách nói. Nâng lời nói, hạ tiếng rền và xì xung quanh. Không dành cho nhạc.
+Kìm tiếng nổ và nâng lời thoại, để bạn khỏi phải với tay chỉnh âm lượng.
+Từ từ làm đều bài nhỏ và bài to. Nó không biết trước bài sau, nên vài giây đầu vẫn có thể khác.
+Nâng các đoạn nhẹ, như trong nhạc cổ điển. Tiếng ồn nền cũng to lên.
+Kìm âm S xì và nốt chói tai, nhưng chỉ khi chúng to.
+Ấm hoặc sáng, âm chói, bản ghi cũ
+Dịch toàn bộ âm thanh về nốt thấp hoặc nốt cao.
+Âm đục hoặc tối? Sang trái. Âm mỏng? Sang phải.
+Nâng các nốt cao nhất, cho âm thanh thoáng hơn.
+“Tiếng rền” hạ tiếng ù và thình thịch sâu nhất, cùng âm siêu trầm. “Bản ghi cũ” còn hạ các nốt cao nhất, nơi có nhiều tiếng xì nhất. Tiếng xì và rè lẫn trong nhạc vẫn còn.
+Trầm gọn, bớt rè, đầy hơn khi âm lượng nhỏ
+Giữ cú đánh của trống và rút ngắn tiếng ngân sau đó.
+Thấp thì chỉ tác động nốt sâu. Cao thì hợp loa nhỏ. Bạn nghe thấy khi vặn tăng âm trầm.
+Giúp khi loa bị rè hoặc ù ở mức khuếch đại cao.
+Tai dễ bỏ sót âm trầm khi âm nhỏ. Mục này thêm trầm khi âm lượng nội dung thấp, và giảm dần khi bạn vặn to.
+Chọn nơi bộ tạo âm vòm hoạt động. Hãy tăng bộ tạo âm vòm ở trang Bộ chỉnh âm trước. Các nốt sâu nhất luôn ở giữa.
+Khuếch đại tăng dần trong vài giây thay vì nhảy vọt, kể cả khi nhạc phát lại sau một lúc nghỉ. Giảm xuống thì luôn có tác dụng ngay.
+Sau chừng này thời gian nghe có khuếch đại, khuếch đại từ từ hạ, mỗi phút nửa dB. Mười phút yên tĩnh, hoặc tăng khuếch đại, sẽ đưa lại. Nó không đo độ to tại tai bạn.
+Kìm những khoảnh khắc to nhất. “Nhẹ” nhỏ hơn và sạch hơn. “To” to hơn một chút và có thể rè.
+Hạ mọi thứ đúng bằng mức mà bộ chỉnh âm hoặc tăng trầm mạnh nhất của bạn nâng lên. Sạch hơn nhưng nhỏ hơn.
+Attack, release và giá trị thật của bộ giới hạn
+Attack là âm to bị kìm nhanh thế nào, release là việc đó kết thúc nhanh thế nào. Các dải trước bộ giới hạn theo đó theo tỷ lệ. Release ngắn có thể nghe thô, attack dài để đỉnh bị rè.
+Bật khuếch đại để xem các giá trị điện thoại đang dùng.
+Đọc từ điện thoại, cho bên trái. Android không cho biết lúc này đang kìm bao nhiêu. Làm việc theo bước %1$.0f ms.
+%1$s: từ %2$.1f dB, tỷ lệ %3$.1f trên 1, attack %4$.0f ms, release %5$.0f ms, nâng %6$.1f dB
+Các công cụ này tự phát âm thanh, mỗi lần một cái. Chúng bắt đầu nhỏ, dùng âm lượng nội dung, và dừng khi bạn rời màn hình này. Khuếch đại tạm dừng khi chúng phát, trừ khi nó là thứ bạn đang thử.
+Không phát được âm thanh. Có thể một cuộc gọi hoặc ứng dụng khác đang dùng đầu ra.
+Bài kiểm tra bị gián đoạn. Có thể do cuộc gọi, ứng dụng khác, hoặc đầu ra hay âm lượng thay đổi. Hãy thử lại.
+Đang nghe phòng trước. Xin giữ yên lặng.
+Đang nghe. Xin giữ yên lặng và đừng di chuyển điện thoại.
+Âm thanh chưa nổi đủ rõ so với tiếng phòng. Vặn to âm lượng nội dung một chút hoặc tìm chỗ yên hơn, rồi thử lại.
+Quá to đối với micrô nên kết quả sẽ sai. Hạ âm lượng nội dung và thử lại.
+Kiểm tra mỗi bên phát đúng âm của mình
+Ba nốt chỉ phát ở bên bạn chọn.
+Hai bên phát như nhau, hay một bên nhỏ hơn? Điện thoại có thể đang đặt âm thanh đơn âm hoặc cân bằng khác. Android không cho ứng dụng này biết, nhưng bạn có thể xem trong cài đặt trợ năng. Nhiều loa Bluetooth và một số điện thoại chỉ có một loa.
+Một nốt, quét âm, nốt trầm, tiếng rè và nước trong loa
+Một âm thuần. Chọn độ cao bên dưới. Âm cao được giữ nhỏ hơn để bảo vệ tai. Nếu không nghe được âm rất cao, đừng vặn to âm lượng.
+Trượt từ 20 đến 16000 Hz. Bạn nghe được loa hoặc tai mình bắt đầu và kết thúc ở đâu.
+Đi xuống từ 160 đến 20 Hz. Chạm "Giữ ở đây" khi không còn nghe thấy. Đó là khoảng nốt thấp nhất bạn nghe được trên loa này. Tiếng rè thay cho nốt là do loa đang gắng sức.
+Đi lên chậm từ 50 đến 1000 Hz. Khi có gì rung, chạm "Giữ ở đây" và chạm vào đồ vật gần đó cho đến khi hết. Bạn có thể tinh chỉnh độ cao bên dưới.
+Âm trầm trong 30 giây, có thể làm văng vài giọt nước khỏi lỗ loa. Giữ lỗ loa hướng xuống. Vặn to từ từ. Nó không làm khô bên trong điện thoại và không sửa hư hỏng. Nếu điện thoại bị ướt nhiều, hãy tắt máy và đừng sạc.
+Tìm mức mà loa này không to thêm nữa
+Phát tiếng ù mạnh như nhạc và tăng khuếch đại từng bước, đến mức tối đa bạn đang cho phép. Micrô nghe xem thực sự to thêm bao nhiêu. Sẽ to, nên đừng để điện thoại gần tai. Sau đó khuếch đại trở lại như trước. Dùng với loa của điện thoại, ở âm lượng nội dung hiện tại.
+Trên %1$s, loa này hầu như không to thêm. Đến mức đó bạn thực sự được %2$s.
+Âm to dần suốt quá trình, tổng cộng %1$s. Ở âm lượng nội dung này chưa chạm giới hạn.
+Ở âm lượng nội dung này, khuếch đại không làm loa to thêm. Nó đã ở giới hạn.
+Đã đổi khuếch đại tối đa. Nó cũng áp dụng cho tai nghe. Bạn có thể đổi trong Cài đặt.
+Micrô gợi ý đường cong chỉnh âm
+Phát các nốt mạnh như nhau và nghe xem nốt nào ra quá to hoặc quá nhỏ. Đặt điện thoại ở chỗ bạn nghe, trong phòng yên tĩnh. Micrô điện thoại không phải thiết bị đo: nó có âm sắc riêng mà ở đây không ai trừ ra được. Vì vậy hãy coi kết quả là điểm khởi đầu và tin vào tai mình.
+Đường cong này cân lại một phần những gì micrô nghe được. Nốt quá sâu đối với loa không được nâng.
+Những gì micrô nghe chỉ dùng cho kết quả này. Không được lưu, và ứng dụng không có quyền truy cập internet.
+Gợi ý đường cong nhẹ nhàng cho tai bạn. Không phải xét nghiệm y khoa.
+Đây không phải xét nghiệm y khoa và không thể phát hiện hay loại trừ việc giảm thính lực. Nếu lo về thính giác, hãy đi khám bác sĩ.\n\nDùng tai nghe trong phòng yên tĩnh. Mỗi âm bắt đầu im lặng và to dần từng bước nhỏ. Chạm "Tôi nghe thấy" ngay khi nhận ra. Có 12 vòng ngắn. Nếu không nghe gì, cứ đợi. Kết quả còn tùy tai nghe của bạn và không được lưu.
+Chưa có gì để nghe cả. Âm đó bắt đầu lại.
+Đường cong này nâng nhẹ các âm bạn nhận ra muộn hơn so với âm khác.
+Một số câu trả lời cách xa nhau nên kết quả có thể lệch. Phòng yên tĩnh hơn sẽ giúp.
+Ghi loa của bạn khi không và khi có khuếch đại
+Phát một đoạn nhạc hai lần, lần đầu không, lần sau có khuếch đại và bộ chỉnh âm hiện tại, và ghi cả hai bằng micrô. Sau đó bạn so sánh. Dùng với loa của điện thoại.
+Trong khoảng 13 giây, micrô ghi mọi thứ trong phòng, gồm cả giọng nói. Bản ghi không được lưu: chúng mất khi bạn rời màn hình này.
+Khi có khuếch đại, mức thay đổi so với trước là %1$s. Cả hai bản ghi phát cùng cài đặt nên khác biệt là thật.
+Âm thanh đến tai nghe trễ bao lâu
+Loa điện thoại bíp trước, rồi đến tai nghe hoặc loa Bluetooth. Micrô nghe xem cái thứ hai trễ bao nhiêu. Giữ một bên tai nghe sát micrô ở đáy điện thoại. Những gì nghe được chỉ dùng cho kết quả và không được lưu.
+Hãy kết nối tai nghe Bluetooth hoặc có dây trước.
+Đang nghe tai nghe của bạn. Giữ một bên tai nghe áp vào micrô.
+Trễ hơn loa điện thoại khoảng %1$d ms. Dưới 40 ms hầu như không ai nhận ra. Ứng dụng video thường che độ trễ, nhưng game thì không.
+Không nghe rõ tiếng bíp từ cả hai nên không có kết quả. Vặn to cả hai một chút rồi thử lại, hoặc dùng đèn bên dưới.
+Không dùng micrô: đèn nháy mỗi giây một lần. Kéo thanh trượt đến khi ánh nháy và tiếng bíp trùng nhau. Thanh trượt khi đó cho biết độ trễ, sai số khoảng 50 ms.
+Thử mẫu, hoặc so âm của hai thiết bị
+Một đoạn nhạc ngắn do ứng dụng tạo phát lặp lại. Mọi phiên bản to gần như nhau để bạn so âm sắc chứ không phải âm lượng. Cài đặt của bạn giữ nguyên.
+Mỗi tai nghe hoặc loa giữ âm thanh riêng. So sánh hai cái ở đây. Bạn nghe bộ chỉnh âm, âm trầm và siêu trầm của chúng trên thiết bị đang kết nối, không phải chính tai nghe đó.
+Mới chỉ có một thiết bị có âm thanh riêng. Hãy kết nối thiết bị khác và đổi âm thanh của nó.
+%1$s: trầm %2$d%%, siêu trầm %3$d%%, âm vòm %4$d%%
+Phần nào của bản nhạc được làm to hơn?
+So bản gốc với bản đã đổi, rồi chọn phần nổi lên hơn. Trầm sâu khó nghe trên loa điện thoại, nên hãy dùng tai nghe.
+Giảm âm trầm hoặc giọng để chơi theo
+Dùng bộ chỉnh âm hạ một phần của mọi bản nhạc, để bạn tự chơi hoặc hát phần đó. Phần đó nhỏ đi nhưng không mất, vì nhạc cụ khác dùng chung dải. Nó vẫn bật khi bạn rời đi, cho đến khi bạn trả lại.
+Âm chuẩn phát một nốt. Đa số nhạc dùng A ở 440 Hz.
+Bấm nhiều phím cùng lúc để tạo hợp âm. Bluetooth phát bị trễ.
+Âm đều để thư giãn, có hẹn giờ
+Chỉ để dễ chịu. Đây không phải cách điều trị mất ngủ, ù tai hay bất cứ điều gì khác. Giữ âm nhỏ. Nó dừng khi bạn rời màn hình này, và nhỏ dần khi hết giờ.
+Đầu ra đang dùng và những gì Android cho biết về nó
+Tần số thường dùng thuộc đầu ra chính của điện thoại. Android không cho ứng dụng biết Bluetooth thực sự gửi ở tần số hay chất lượng nào.
+Chọn phần muốn giữ. Nó được lưu thành bản ghi mới, bản gốc vẫn còn.
+Cả hai đi theo phổ âm trên trang Khuếch đại, nên cần có nó và chỉ hoạt động khi trang đó đang mở.
+Lưu nó thành mẫu, và bạn tìm lại chỉ bằng một chạm.
+Cả hai điện thoại đều không cần internet cho việc này. Không có camera, bạn có thể gửi văn bản theo cách nào tùy thích.
+Quét mã này bằng camera của điện thoại kia và sao chép văn bản. Trong DownBooster ở máy đó, chọn “Cài đặt từ văn bản” và dán vào.
+Bạn đã lưu quá nhiều cho một mã QR. Hãy chia sẻ dạng văn bản, hoặc dùng “Lưu mọi cài đặt” để tạo tệp.
+Văn bản đó không có cài đặt nào của DownBooster.
+Hôm nay DownBooster thêm một tuổi. Cảm ơn bạn đã ở đây.
 Vì sao không to hơn?
 Một số điện thoại bỏ qua hiệu ứng của Android. Trong Cài đặt, đổi phương thức khuếch đại sang Nâng cao, rồi dùng trang Kiểm tra để đo sự khác biệt.
 Vì sao trên +12 dB ít khác biệt?

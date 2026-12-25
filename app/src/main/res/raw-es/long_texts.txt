@@ -71,7 +71,6 @@ Cuánto cambia cada pulsación de un botón + o −. El paso del volumen tambié
 Silencia el sonido multimedia del altavoz mientras el teléfono está en silencio o vibración. Funciona mientras el refuerzo o el panel de las teclas de volumen está activado.
 Más bandas dan un control más fino. El método Avanzado las usa todas; los otros métodos las ajustan a las bandas del teléfono. Las bandas más graves se solapan en parte en algunos teléfonos.
 Opcional. Solo para poner en silencio el tono o los avisos.
-Opcional. Solo para ver qué app está abierta cuando eliges qué apps reforzar.
 Opcional, y solo un ordenador puede concederlo. Encuentra el sonido de cada app, para reforzarlas por separado.
 Dibuja en la línea de tiempo: de izquierda a derecha son 2 segundos y más alto es más fuerte. O constrúyelo con los botones, una décima de segundo cada vez.
 Dibuja en la línea de tiempo: de izquierda a derecha son 2 segundos. Este teléfono solo puede vibrar con una fuerza, así que baja, media y alta se sienten igual.
@@ -92,7 +91,6 @@ Conecta el teléfono a un ordenador con depuración USB y ejecuta esto allí. Lu
 Opcional. Solo si usas la app Shizuku: permite a DownBooster pedirle los cambios que elijas.
 Es posible que %1$s no funcione: Android retiene efectos de antes de que se cerrara esta app. Reinicia el teléfono o refuerza apps por separado.
 Añádelos, quítalos o muévelos. Sin Cerrar, toca fuera del panel para cerrarlo.
-Varias apps a la vez, volumen por app, cambiador de voz
 Botón flotante, panel de sonido, teclas de volumen
 Informar de un problema, consejos, preguntas, licencia
 Número de bandas, preajustes guardados, importar, copiar
@@ -111,6 +109,336 @@ Botón flotante desactivado. Puedes volver a activarlo en Ajustes.
 Botón flotante oculto. Vuelve cuando abras DownBooster.
 Otro ecualizador también está activo en %1$s. Se suma a lo que eliges aquí, así que tus ajustes pueden sonar mal o parecer que no hacen nada. Desactívalo en los ajustes de %1$s, normalmente en Ecualizador, y vuelve a reproducir.
 Se borrarán todos los ajustes, preajustes guardados, patrones de vibración y grabaciones de voz, y la app se iniciará como recién instalada. No se puede deshacer. Exporta o comparte antes lo que quieras conservar. Los permisos de Android no cambian.
+Ningún otro dispositivo tiene sonido propio aún. Los dispositivos Bluetooth y USB se añaden cuando cambias el sonido mientras suenan.
+¿Eliminar el sonido guardado de este dispositivo? La próxima vez empezará con tu sonido general para su tipo.
+Esto sustituye todos tus ajustes y preajustes por los del archivo. Las grabaciones de voz se eliminan y el refuerzo se apaga.
+Voces claras está activado, y con él el ecualizador
+Elige primero algunos preajustes en «Botones y gestos».
+«Siguiente preajuste» los recorre uno tras otro. Lo encuentras como mosaico, como botón y al mantener pulsado el icono de la app.
+Mantén para oír el original, casi igual de alto
+Más alto suele parecer mejor, aunque no lo sea. Esto reproduce el sonido original casi a la misma sonoridad, para que puedas comparar el sonido en sí. La sonoridad es una estimación y puede diferir. En caso de duda, el original suena un poco más bajo.
+No es posible con este método de refuerzo y estos ajustes.
+Este teléfono no tiene un sensor de movimiento que sirva para esto.
+Silenciado. Sube el volumen para volver a oírlo.
+Hasta 100 es el volumen multimedia. De 101 a 200 es volumen máximo con cada vez más refuerzo.
+Para que un toque sin querer no detenga el refuerzo.
+Con doble toque, el panel se abre un momento más tarde tras un solo toque.
+Desliza rápido desde el lado hacia el centro de la pantalla para el siguiente preajuste, o al revés para el anterior. Arrastra despacio para mover el botón.
+El botón recuerda dónde lo pusiste en cada app. Necesita acceso de uso.
+Para saber qué app está abierta, DownBooster necesita acceso de uso. Solo lo usa para elegir el lugar del botón y nada sale de tu teléfono. En la página siguiente, elige DownBooster y permítelo.
+Opcional. Solo para ver qué app está abierta cuando eliges apps para reforzar, o cuando el botón flotante tiene un sitio propio en cada app.
+«Ocultar los detalles» solo funciona si tu teléfono oculta las notificaciones privadas en la pantalla de bloqueo. «No mostrarla» siempre funciona mientras haya un bloqueo de pantalla.
+Elige hasta tres botones. Detener apaga DownBooster. El apagado automático empieza con 30 minutos y cada toque más suma 10. «Muy alto» lo baja 6 dB al instante. «No se oye» activa o desactiva Voces claras.
+Solo caben tres. Quita uno primero.
+Si no, abre el panel de sonido. Hay dos mosaicos: uno activa y desactiva el refuerzo y el otro pasa al siguiente preajuste. Añádelos editando los ajustes rápidos de tu teléfono.
+Al 0% los widgets no tienen fondo. Hay tres tamaños.
+Agita el teléfono con fuerza unas veces. Para volver a oírlo, sube el volumen. Esta opción y la siguiente solo funcionan con el refuerzo activado, gastan un poco de batería y en algunos teléfonos se detienen con la pantalla apagada.
+Deja el teléfono sobre la pantalla un segundo. Al levantarlo el sonido no vuelve solo, para que nada suene fuerte de golpe.
+Pulsa ambas teclas a la vez un momento. Sustituye a reproducir o pausar de los atajos de arriba. Si las mantienes más tiempo, actúa Android.
+Dibuja encima para cambiar el sonido. Toca el nombre de abajo para el siguiente preajuste.
+Mantener pulsado un control o botón del panel ya no lo mueve.
+Automático cierra el panel tras unos segundos si lo abrieron las teclas de volumen. Si no, sigue abierto hasta que toques fuera.
+Cada uno tiene sus propios ajustes. El refuerzo no se muestra, porque empieza en 0 salvo que DownBooster lo recuerde. Los dispositivos con nombre propio pueden ser distintos.
+«Copiar aquí» toma el sonido que está en uso ahora, sin el refuerzo.
+Esto sustituye el ecualizador, los graves y demás ajustes de sonido de %1$s por los que están en uso ahora.
+En vez de parar a la mitad, espera al final de la canción, hasta 15 minutos. El reproductor debe decir a Android cuánto dura la canción; la radio no tiene final. El refuerzo se desvanece antes igualmente.
+Android solo dice cuánto queda de canción a las apps que pueden ver las notificaciones. DownBooster no lee ninguna: desde Android 12, además pide a Android que no le envíe ninguna. El acceso solo se usa para preguntar la duración y la posición de la canción cuando el temporizador está por acabar.\n\nElige DownBooster en la lista y permítelo.
+Sientes más las notas más graves. Los altavoces pequeños no pueden reproducirlas y pueden distorsionar.
+Menos temblor profundo, por ejemplo de explosiones en películas. El resto se oye más limpio.
+La batería y el bajo pegan más fuerte. Demasiado suena retumbante.
+La batería y el bajo pesan menos. Muy poco suena fino.
+Las voces y los instrumentos suenan más llenos y cercanos. Demasiado suena como un teléfono.
+Las voces y los instrumentos se alejan. Muy poco suena hueco.
+Las palabras se entienden mejor. Demasiado cansa.
+El sonido es más suave y cansa menos, pero cuesta más entender las palabras.
+Los platillos y los pequeños detalles destacan. Demasiado suena estridente y silba.
+Menos siseo y estridencia. Muy poco suena apagado.
+Esta curva es plana o casi plana. Deja el sonido como está.
+A esta curva se suman el refuerzo de graves, los puntos precisos y la corrección de auriculares. La línea fina sobre las barras muestra todo junto.
+Los altavoces de teléfono no pueden reproducir notas tan graves. Tantos graves pueden hacer que distorsionen. Con auriculares va mejor.
+%1$s está subido %2$s. Es muy fuerte y puede distorsionar. La mitad suele sonar mejor.
+Dos bandas vecinas están muy separadas, lo que puede sonar poco natural. «Suavizar», en las herramientas de curva, ayuda.
+Esta banda está bloqueada. Puedes desbloquearla en las herramientas de curva.
+Las curvas aparecen aquí después de escucharlas unos segundos y luego cambiarlas.
+Elige un oído sobre las barras y cambia su curva. Los preajustes y las herramientas de curva también cambian solo ese oído. Los puntos precisos y la corrección de auriculares son para ambos. Para distinguir los oídos, la música debe estar en estéreo.
+Líneas que DownBooster no puede usar y omitió: %1$d. El resultado puede diferir del original.
+Todos los auriculares cambian un poco el sonido. Una corrección hecha con mediciones lo compensa. Actúa por debajo de tu ecualizador, así que tu curva queda como está. También sigue activa con el ecualizador apagado.
+Guardado solo para %1$s, que está conectado ahora.
+Guardado para este tipo de conexión. El teléfono no puede saber qué auriculares son, así que otros que no sepa nombrar reciben la misma corrección.
+El sonido sale ahora del altavoz del teléfono. Conecta primero tus auriculares o la corrección se guardará para el altavoz.
+%1$s. Filtros o puntos: %2$d. Todo se baja %3$.1f dB para que la corrección no pueda subir ningún tono.
+Esto no tiene ajustes ParametricEQ ni GraphicEQ.
+El proyecto libre AutoEq tiene correcciones para miles de auriculares. Busca allí tu modelo exacto y copia su texto ParametricEQ o GraphicEQ, o guarda el archivo. DownBooster nunca se conecta a internet.
+Arrastra un punto adonde quieras cambiar el sonido. Tócalo dos veces para volver a 0. Los puntos funcionan junto con las bandas del ecualizador.
+Los teléfonos reales trabajan en pasos de unos 94 Hz, algunos de 47 Hz. Por eso, por debajo de unos 300 Hz (la zona sombreada) no se conservan los detalles finos: las formas estrechas se ensanchan y se debilitan, y las vecinas se funden.
+Curva con puntos precisos: %1$d. Usa los controles de abajo.
+Baja esto tanto como suba tu punto más alto. Así la música fuerte conserva su intensidad sin distorsión.
+¿Algo suena mal? Arréglalo paso a paso
+Pon música o un vídeo que conozcas bien. Elige una cosa y oirás el cambio al instante. No se pierde nada: siempre puedes volver.
+No suena nada. Pon música primero o no oirás el cambio.
+Aquí no se puede cambiar nada. Las bandas están bloqueadas o ya están al límite.
+Lo oyes con el cambio. Escuchar el anterior
+Lo oyes como antes. Escuchar el cambio
+¿Suena mejor? Escucha lo que te molestaba. Un sonido más bajo puede parecer peor al principio.
+Activar también Voces claras, que sube el habla suave
+El grave zumba y tapa todo lo demás. Esto baja las notas que retumban.
+Todo se mezcla, como tras una cortina. Esto deja espacio entre los graves y las voces.
+Faltan la batería y el bajo. Los altavoces de teléfono no reproducen notas graves, así que allí esto sube las notas más graves que sí pueden.
+La música o el ruido tapan las palabras. Esto sube lo que las aclara y baja lo que las tapa.
+El sonido es pequeño y sin calidez. Esto rellena la zona de las voces y los instrumentos.
+Las voces suenan apretadas, como por la nariz. Esto baja los medios del sonido.
+Las partes fuertes duelen o cansan. Esto suaviza la zona donde el oído es más sensible.
+Cada ese y cada platillo sobresale. Esto baja solo esa zona estrecha.
+El sonido es como bajo una manta. Esto recupera los detalles agudos.
+Contraste, controles grandes, una mano, menos movimiento
+Para quienes no distinguen algunos colores. La parte fuerte de un medidor lleva además rayas o una línea más gruesa. Es para las imágenes de espectro «Pico y media» y «Aguja».
+Textos y botones de esta app. En una pantalla estrecha solo crecen mientras todo quepa.
+Más fácil de alcanzar con el teléfono en una mano.
+Aprovecha el espacio de una tableta o de un teléfono en horizontal. En pantallas estrechas no cambia nada.
+Desliza rápido hacia un lado, en cualquier sitio salvo sobre un control o un dial.
+Con teclado: izquierda y derecha mueven un control, Re Pág y Av Pág lo mueven más, e Inicio lo pone al mínimo. Ctrl con 1, 2, 3 o 4 abre una pestaña.
+Un tema para el modo claro y otro para el oscuro
+Elige una foto y tu tema propio tomará sus colores. La foto no se guarda.
+Un archivo contiene los colores y las imágenes de diales y espectro. No se acepta un archivo con colores que ocultarían algo.
+Esto sustituye el tema que creaste.
+Icono, lagarto, días especiales, imagen de inicio
+La pantalla de inicio puede tardar un momento. Si colocaste el icono a mano, quizá tengas que colocarlo de nuevo.
+Vive bajo la página de refuerzo y camina hasta donde está tu refuerzo. Duerme con el refuerzo apagado y se protege los oídos cuando está muy alto. También baila como imagen del espectro y se sienta en el panel de sonido. Cada tema tiene su propio lagarto.
+Unos segundos de nieve, murciélagos, corazones o confeti al abrir la app: en diciembre y principios de enero, a finales de octubre, el 14 de febrero y en Año Nuevo.
+Todas las imágenes siguen la música tal como es antes del refuerzo. «Pico y media», «Aguja», «Volcán» y «Lagarto bailarín» muestran lo fuerte que suena; las demás, sus notas graves y agudas.
+Muestra el refuerzo de 0 a 11 en vez de porcentaje. No suena más fuerte que antes.
+Los sonidos de tecla de tu teléfono, en cada paso. Mudos cuando lo está el teléfono.
+Se cuenta desde que activas esto y solo en este teléfono. Los tiempos son aproximados.
+Puede que pase algo al girar el dial exactamente al 100% o hasta arriba. No cambia nada del sonido.
+Pantalla de carga omitida. No había nada que cargar.
+Cuando un efecto no funciona, primero sale un poema corto. La razón real siempre está debajo.
+Todo está listo. Aquí no queda nada más que hacer.\n\nCierra esta app, pon algo que te encante y no mires los controles durante toda una canción.
+DownBooster\nHecho en ratos libres, gratis para todos.\n\nProtagonistas\nTres barras rojas\nUn lagarto\n\nCon la ayuda de\nAndroid, Kotlin y Shizuku\n\nY sobre todo\nTú y quien haya creado la música que vas a oír.\n\nNo se vio ningún anuncio al hacer esta app.
+Para ver series, la voz va primero
+Para juegos: menos retumbo, más de la zona de los pasos
+Para lluvia y otros sonidos para dormir, sin siseo
+Relajado, cuando no hay que tapar nada
+Quita parte del sonido hueco del vaso
+Devuelve claridad cuando el altavoz está tapado
+Devuelve la claridad que quita una funda
+Subiendo, con un altavoz diminuto en el techo
+No se encontró nada. Prueba otra palabra, como graves, cálido, claro o suave.
+Activa primero el refuerzo. Luego podrás oír un preajuste sin elegirlo.
+Cambiar también graves, virtualizador y Voces claras como están ahora
+Guardar también graves, virtualizador y Voces claras
+Pega un preajuste compartido, una curva GraphicEQ o una lista de filtros de Equalizer APO o AutoEq.
+Ese texto no tiene ningún preajuste utilizable.
+A partir de ahora, los preajustes que sonarían más fuerte se bajan. Cuánto es una estimación, pues depende de tu música y tu altavoz. Nada suena más fuerte.
+Escanea esto con la cámara de otro teléfono y copia el texto. En DownBooster de ese teléfono, abre Preajustes, toca el menú de arriba y elige «Añadir desde texto». Las notas no se comparten.
+Este preajuste es demasiado largo para un código QR. Puedes compartirlo como texto.
+Importar lee archivos de DownBooster, curvas GraphicEQ y listas de filtros de Equalizer APO y AutoEq.
+Toca un preajuste para usarlo.\n\nMantenlo para oírlo. Suéltalo y vuelve tu sonido.\n\nLos tres puntos junto a un preajuste tienen todo lo demás, como favoritos, compartir y carpetas.\n\nLa búsqueda encuentra nombres, notas y carpetas, y también palabras para el sonido: graves, profundo, cálido, claro, brillante, suave, fino o bajito.\n\nLos preajustes de lugares y situaciones son puntos de partida. No están medidos en tu teléfono.
+Una escena es un sonido con nombre. Las reglas pueden cambiar el sonido solas, pero solo con el refuerzo activado. Con él apagado, nada de aquí hace nada.
+Nada ha cambiado el sonido por sí solo desde que se inició la app.
+Cambiaste el sonido tú, así que se queda así
+El refuerzo que usaste la última vez a este volumen
+Guardar juntos refuerzo, ecualizador y volúmenes
+Toca una escena para usarla, cambiarla o eliminarla. Cada escena entra gradualmente en dos segundos.
+¿Eliminar esta escena? Las reglas que la usan también se eliminan.
+El refuerzo es menor que en la escena por el refuerzo máximo que permites ahora.
+Android no dejó cambiar uno de los volúmenes. La causa puede ser No molestar.
+Un poco más fuerte, con graves y voces más claros sobre el ruido de la carretera. Elígela antes de conducir.
+Sube el habla suave y baja el retumbo, para charlas y clases grabadas desde lejos.
+Iguala la voz del lector y suaviza los sonidos agudos, para escuchar mucho rato.
+Sin refuerzo, para que las partes suaves y fuertes sigan tan distintas como se grabaron.
+Más graves y un poco de refuerzo. El refuerzo no puede pasar de +6 dB hasta que elijas otra escena o apagues el refuerzo. Lo fuerte que sea depende aún de tu altavoz, así que mantén cierta distancia.
+Hace más fáciles de oír las voces muy bajas. Los ruidos fuertes repentinos se frenan, pero no del todo, así que empieza con un volumen bajo.
+Sin refuerzo ni graves extra, porque tus audífonos ya adaptan el sonido a ti. Solo iguala el habla suave y fuerte. No es un ajuste médico.
+Cuando encajan varias reglas, cuenta la que está más arriba en la lista. Muévela con las flechas. Cuando una regla acaba, vuelve tu sonido. Si cambias el sonido tú, tu cambio se queda.
+Las reglas nunca refuerzan más de +12 dB y el sonido sube despacio. Para ahorrar batería, DownBooster solo mira qué app está abierta cuando empieza un sonido. Cada app dice qué tipo de sonido reproduce, y algunas se equivocan o no lo dicen.
+Para saber qué app está abierta, DownBooster necesita «acceso de uso». Lo activas en los ajustes del teléfono. Lo que ve se queda en este teléfono.
+El inicio y el final no pueden ser iguales.
+Después todo queda como antes. Si cambias el sonido entretanto, tu cambio se queda y el tiempo deja de contar.
+Para prestar tu teléfono. Los cambios de refuerzo, ecualizador y efectos no se guardan, y tu sonido vuelve al desactivarlo. Las reglas esperan. Los volúmenes y otros ajustes no están protegidos.
+Pausa en llamadas, descansar oídos, ahorrar batería
+También en llamadas por internet. En Android 11 y anteriores solo se detectan las llamadas que interrumpen algo que suena.
+Recuerda el refuerzo que eliges a cada volumen y lo recupera despacio al volver a ese volumen, hasta +12 dB. Al desactivarlo se olvidan.
+Cuenta el tiempo que suena algo con el refuerzo activado. Una pausa de 10 minutos lo reinicia. No mide lo fuerte que suena.
+Las notificaciones de DownBooster están desactivadas, así que no se pueden mostrar recordatorios.
+Llevas escuchando unos %1$d minutos. Un poco de silencio es bueno para tus oídos.
+No ha sonado nada en unos %1$d minutos.
+Cada dispositivo puede tener su propio refuerzo máximo.
+Limita el refuerzo en todos los dispositivos. El ecualizador solo puede bajar sonidos y el refuerzo de graves queda apagado. Esta página, tus dispositivos, restablecer y restaurar piden el PIN. Lo que el niño cambie en el sonido se olvida al quitar el bloqueo.\n\nNo limita el volumen del propio teléfono, y quien pueda abrir los ajustes del teléfono puede eliminar la app o sus datos.
+Al menos 4 dígitos. Si lo olvidas, la única salida es borrar los datos de la app en los ajustes del teléfono, lo que borra todo lo que guardaste aquí.
+Los dos PIN son distintos. No se bloqueó nada.
+El bloqueo infantil no permite más de %1$s.
+Limitaste este dispositivo a %1$s en «Mis dispositivos».
+Cada dispositivo guarda su propio sonido. Toca uno para cambiar su nombre, limitar su refuerzo o compartir un sonido. Los dispositivos Bluetooth y USB aparecen cuando cambias el sonido mientras suenan.
+Desde ahora este dispositivo usará el sonido del otro, y el suyo se elimina. Los cambios en cualquiera valdrán para ambos.
+Con qué empieza un dispositivo Bluetooth o USB al usarlo por primera vez.
+Permite que una app de automatización controle el refuerzo. Solo pueden las apps a las que des la clave secreta, y nunca por encima de +12 dB.
+En la otra app, envía un intent como broadcast:\n\nAction: %1$s\nPackage: %2$s\nClass: %3$s\nExtra “key”: %4$s\nExtra “do”: una de estas palabras\nExtra “value”: solo donde se indica\n\non: activar el refuerzo\noff: apagarlo\npause, resume: parar y seguir\nboost: value es el refuerzo en dB, de 0 a 12\nscene: value es el nombre de una escena\ntimer: value son los minutos hasta apagarse, 0 para nunca\n\nNo des la clave a nadie más. Las órdenes se rechazan en el modo invitado y con el bloqueo infantil. Android a menudo impide activar el refuerzo con DownBooster en segundo plano; todo lo demás funciona una vez activado. Puedes ver lo ocurrido en «¿Por qué cambió el sonido?».
+Crear clave nueva (la antigua deja de servir)
+Una orden de otra app no funcionó: %1$s
+Otra app envió una orden con una clave errónea. Se rechazó.
+Volumen por app, escenas, reglas, bloqueo infantil, voz
+• Nuevas herramientas de sonido: ajuste fino, limpieza paso a paso de sonido turbio o con siseo, curvas separadas para cada oído, puntos precisos y corrección de auriculares.\n\n• La lista de preajustes tiene más preajustes, búsqueda, carpetas y códigos QR para compartirlos.\n\n• Las escenas y reglas cambian el sonido según app, dispositivo u hora. Un bloqueo infantil limita el refuerzo.\n\n• «¿Por qué no hay sonido?», en Ajustes, busca la causa y te lleva a la solución.\n\n• La página de prueba puede buscar una vibración, medir el retardo de Bluetooth, ajustar el altavoz y mucho más.\n\n• El apagado automático puede esperar al final de la canción. La notificación, los widgets, los mosaicos y el botón flotante hacen más.\n\n• Se puede buscar en los ajustes. Mantén uno para ver qué hace. Un punto marca lo que cambiaste.\n\n• Las copias de seguridad pueden tener contraseña, y la app guarda una copia de tus ajustes antes de cada actualización.\n\n• Novedad: modo sencillo, configuración fácil, más temas, diales e imágenes del espectro, y un lagarto.
+Mantén un ajuste para ver qué hace. Un punto marca lo que cambiaste.
+Guardar, restaurar, ver cambios, restablecer
+Estos difieren de una instalación nueva. Toca uno para saber más o restaurarlo.
+Todos los ajustes están como en una instalación nueva.
+Hasta dónde llega el control de refuerzo. Por encima de +12 dB el sonido puede distorsionar y puede dañar tu oído y tu altavoz.
+La fuerza del refuerzo de graves y los subgraves con sus controles al 100%.
+Muestra un aviso antes de que el refuerzo pase de +12 dB por primera vez. Hasta que lo aceptes, el refuerzo se detiene ahí.
+Con qué fuerza vibra el teléfono al girar un control.
+Colores más marcados para texto, bordes y controles.
+El texto grande muestra el porcentaje y el pequeño los dB. Normalmente es al revés.
+Botones de reproducir, pausa, siguiente y anterior abajo en las páginas de refuerzo y ecualizador.
+Con controles más altos es más fácil ajustar con precisión. Los bajos dejan más sitio al resto.
+El aspecto del panel de sonido. No afecta al sonido.
+Muestra solo el control de refuerzo y el interruptor. Tus demás ajustes siguen igual.
+Ahorra algo de batería: sin barras de espectro, sin luz que late y sin páginas animadas. El sonido es el mismo.
+Deja esta página abierta mientras pruebas. Sigue comprobando.
+No se encontró nada que mantenga este teléfono en silencio. Puede que el volumen de la app que reproduce, o el propio vídeo, esté a cero.
+DownBooster silenció el volumen multimedia porque el teléfono está en silencio o vibración.
+No molestar está en silencio total. También bloquea la música.
+Hay una llamada o una app que usa el micrófono como en una llamada. La música puede estar muda o muy baja hasta que acabe.
+El sonido va a %1$s, no al altavoz de este teléfono. ¿Está encendido, cerca de ti y con volumen?
+El sonido va a un dispositivo por cable o USB, no al altavoz del teléfono. Desenchúfalo y vuelve a enchufarlo. Si no hay nada enchufado, puede haber polvo en el conector.
+Pusiste a cero el volumen de %1$s en DownBooster.
+El balance está del todo a la izquierda. El lado derecho no suena o casi no suena.
+El balance está del todo a la derecha. El lado izquierdo no suena o casi no suena.
+Android reproduce lo mismo en ambos lados (audio mono), así que el surround y la curva propia del oído derecho no se oyen como deberían.
+El balance de Android no está en el centro. Se suma al balance de esta app.
+El ecualizador lo baja todo mucho.
+«%1$s» funcionaba antes en este teléfono. Ahora se usa otro método de refuerzo.
+El refuerzo está en pausa. Oyes el sonido original.
+DownBooster está apagado, así que ahora no cambia nada del sonido.
+Pausa las demás apps unos segundos. Si oyes un zumbido, este teléfono funciona y la causa está en la app que debería sonar.
+El zumbido no puede sonar ahora. Quizá haya una llamada.
+Si el zumbido tampoco se oye, reinicia el teléfono. Después, prueba sin auriculares y sin funda que tape el altavoz.
+Quita todos los efectos de DownBooster y los crea de nuevo. Tus ajustes se conservan. El sonido vuelve poco a poco.
+DownBooster está apagado, así que no tiene efectos que puedan estar rotos. Actívalo primero si falta el refuerzo.
+Todos los efectos se quitaron y se crearon de nuevo. Esto ayuda cuando el teléfono u otra app los ha alterado.
+El teléfono los aceptó todos. Si sigues sin notar diferencia, usa la página de prueba.
+Sigue habiendo un problema. Cierra otras apps de sonido o reinicia el teléfono. Si no ayuda, informa de ello.
+Los últimos fallos, los más recientes primero. Se quedan en tu teléfono salvo que los compartas.
+DownBooster falló dos veces justo al iniciarse. Uno de tus ajustes puede ser la causa, así que ahora funciona como si fuera nuevo. Tus ajustes siguen guardados, pero sin usarse. Los cambios que hagas ahora se perderán al iniciar normalmente.\n\nPuedes probar tus ajustes otra vez o volver a una copia anterior.
+DownBooster guarda copias solo antes de cada actualización y de cada restauración. Se quedan en este teléfono.
+Todavía no hay copia. La primera se hace antes de la próxima actualización de esta app.
+No se pudo guardar una copia de tus ajustes. Puede que el almacenamiento esté lleno. Tus ajustes no cambiaron.
+Con contraseña, nadie puede leer el archivo sin ella. Si la olvidas, no podrás volver a abrirlo. Deja ambos campos vacíos para guardar sin ella.
+Las dos contraseñas son distintas. No se guardó nada.
+No se guardó nada porque la contraseña se olvidó entretanto. Inténtalo de nuevo. Puedes eliminar el archivo vacío.
+Refuerzo y sonido (salidas y dispositivos: %1$d)
+Esto hay en el archivo. Lo que elijas sustituye lo que tienes ahora; el resto se queda. La app se reinicia con el refuerzo apagado. Se guarda una copia de tus ajustes hasta ahora en «Ajustes anteriores».
+No se eligió nada, así que no se cambió nada.
+«%1$s» se hizo para %2$s. Aquí puede sonar mal.
+Una actualización puede cambiar cómo trata un teléfono los efectos de sonido. La prueba muestra si el refuerzo aún llega a tu altavoz.
+Pon música. Luego gira despacio el control grande hasta que suene lo bastante alto. El interruptor de arriba lo activa y apaga todo.
+Ve con cuidado. Un sonido muy alto puede dañar tu oído y el altavoz. Si chasquea, baja un poco el refuerzo.
+¿No hay sonido o no notas diferencia? Toca el engranaje de arriba y luego «¿Por qué no hay sonido?».\n\n¿Te cuesta oír algo, como el habla? La configuración fácil hace unas preguntas y ajusta el sonido por ti.
+DownBooster en una página\n\n1. Pon música o un vídeo.\n2. Abre DownBooster y gira el control grande hasta que suene lo bastante alto. 0 dB es el sonido normal.\n3. El interruptor de arriba activa y desactiva el refuerzo. «Oír original» te deja comparar.\n4. Ecualizador: elige un preajuste o sube y baja tú los graves y agudos.\n5. ¿Cuesta seguir el habla? En la página del ecualizador, toca «Suave y fuerte» y elige «Voces claras».\n6. El refuerzo sigue al salir de la app. Su notificación tiene botones para subir, bajar y detener.\n7. ¿No hay sonido? Toca el engranaje y luego «¿Por qué no hay sonido?».\n\nCuídate: el sonido alto durante mucho tiempo daña el oído. Si chasquea, bájalo.\n\nDownBooster es gratis, no tiene anuncios y no puede usar internet.
+Pregunta qué te cuesta oír y ajusta el ecualizador para ello. No es una prueba auditiva.
+El ecualizador se ajustará para esto. Sustituye tu curva para la salida en uso. El refuerzo queda igual.
+Lado derecho más bajo, para que destaque el izquierdo
+Lado izquierdo más bajo, para que destaque el derecho
+Pon algo que conozcas y escucha un momento. Puedes cambiarlo todo después en la página del ecualizador.
+La música y las películas ponen sonidos distintos a izquierda y derecha. Con un solo oído, o un solo auricular, te pierdes algunos.\n\nAndroid puede unir ambos lados: abre los ajustes de accesibilidad y activa «Audio mono». Suele estar en Audición o Audio.\n\nNo uses el balance para esto. Solo baja un lado y no lleva sus sonidos al otro.\n\nSi tu audición ha empeorado de repente, acude a un médico enseguida.
+Tras una hora escuchando con el refuerzo activado, una notificación sugiere una pausa. Diez minutos de silencio reinician la hora. La página de escenas ofrece otros tiempos.
+Cambia una cosa cada vez y escucha. El altavoz y cada par de auriculares recuerdan sus propios ajustes. Solo «Graves más llenos a bajo volumen» es igual para todos.
+El ecualizador está apagado, así que casi nada de esto se oye. Actívalo arriba en la página del ecualizador.
+Este teléfono no tiene el efecto que necesitan estos controles.
+Este teléfono no puede tratar zonas del sonido por separado. Por eso «Suavizar sonidos estridentes» y «Graves secos» aquí, y «Suave y fuerte» en la página del ecualizador, no hacen nada. Lo demás funciona.
+Deshace lo que elegiste aquí para el altavoz o los auriculares en uso. «Graves más llenos a bajo volumen» queda como está.
+Las partes suaves y fuertes quedan como se hicieron.
+Ayuda un poco al habla suave y deja la música casi igual.
+Para lugares ruidosos y habla difícil de seguir. La música suena plana así.
+Para pódcast y audiolibros. Sube el habla y baja el retumbo y el siseo alrededor. No es para música.
+Frena las explosiones y sube el habla, para que no tengas que tocar el volumen.
+Iguala poco a poco las canciones suaves y fuertes. No puede saber la siguiente canción, así que los primeros segundos aún pueden diferir.
+Saca a relucir los pasajes suaves, como en la música clásica. El ruido de fondo también sube.
+Frena las eses silbantes y las notas punzantes, pero solo cuando suenan fuerte.
+Cálido o brillante, sonidos estridentes, grabaciones antiguas
+Desplaza todo el sonido hacia las notas graves o agudas.
+¿Sonido turbio o apagado? Ve a la izquierda. ¿Sonido fino? Ve a la derecha.
+Sube las notas más agudas, para un sonido más abierto.
+«Retumbo» baja el zumbido y los golpes más graves, y los subgraves con ellos. «Grabación antigua» baja además las notas más agudas, donde está casi todo el siseo. El siseo y los chasquidos dentro de la música permanecen.
+Graves secos, menos chasquidos, más llenos a bajo volumen
+Mantiene el golpe de un tambor y acorta el retumbo que sigue.
+Más bajo afecta solo a las notas graves. Más alto va bien con altavoces pequeños. Se oye al subir el refuerzo de graves.
+Ayuda cuando un altavoz chasquea o zumba con mucho refuerzo.
+El oído pierde graves cuando el sonido es bajo. Esto añade algunos con poco volumen multimedia y los quita al subirlo.
+Elige dónde actúa el virtualizador. Sube antes el virtualizador en la página del ecualizador. Las notas más graves siempre quedan en el centro.
+El refuerzo sube en unos segundos en vez de saltar, también cuando la música vuelve tras una pausa. Bajarlo funciona siempre al instante.
+Tras este tiempo escuchando con refuerzo, el refuerzo baja despacio, medio dB por minuto. Diez minutos de silencio, o subir el refuerzo, lo recuperan. Esto no mide lo fuerte que suena en tus oídos.
+Frena los momentos más fuertes. «Suave» es más bajo y limpio. «Fuerte» es un poco más alto y puede chasquear.
+Baja todo tanto como suba tu mayor ajuste de ecualizador o graves. Más limpio, pero más bajo.
+Ataque, liberación y valores reales del limitador
+El ataque es la rapidez con que se frena el sonido fuerte, y la liberación, la rapidez con que eso termina. Las zonas antes del limitador van en proporción. Una liberación corta puede sonar áspera y un ataque largo deja chasquear los picos.
+Activa el refuerzo para ver los valores que usa el teléfono.
+Leído del teléfono, del lado izquierdo. Android no dice cuánto se está frenando en este momento. Trabaja en pasos de %1$.0f ms.
+%1$s: desde %2$.1f dB, relación %3$.1f a 1, ataque %4$.0f ms, liberación %5$.0f ms, subida %6$.1f dB
+Estas herramientas crean sus propios sonidos, uno cada vez. Empiezan bajo, usan tu volumen multimedia y paran al salir de esta pantalla. El refuerzo se pausa mientras suenan, salvo cuando es lo que pruebas.
+No se pudo reproducir el sonido. Quizá una llamada u otra app esté usando la salida.
+La prueba se interrumpió. La causa puede ser una llamada, otra app o un cambio de salida o volumen. Inténtalo de nuevo.
+Primero escucho la habitación. Silencio, por favor.
+Escuchando. Silencio, por favor, y no muevas el teléfono.
+El sonido no destacó lo suficiente sobre la habitación. Sube un poco el volumen multimedia o busca un sitio más tranquilo y prueba otra vez.
+Esto es demasiado fuerte para el micrófono, así que el resultado sería erróneo. Baja el volumen multimedia y prueba otra vez.
+Comprueba que cada lado reproduce su propio sonido
+Tres notas suenan solo en el lado que elijas.
+¿Suenan igual los dos lados o uno más bajo? Puede que tu teléfono esté en sonido mono o con otro balance. Android no se lo dice a esta app, pero puedes mirar en los ajustes de accesibilidad. Muchos altavoces Bluetooth y algunos teléfonos tienen un solo altavoz.
+Una nota, un barrido, graves, vibraciones y agua en el altavoz
+Un tono puro. Elige su altura abajo. Los tonos agudos se mantienen más bajos para proteger tus oídos. Si no oyes un tono muy agudo, no subas el volumen.
+Recorre de 20 a 16000 Hz. Puedes oír dónde empiezan y acaban tu altavoz o tus oídos.
+Baja de 160 a 20 Hz. Toca «Quedarme aquí» cuando dejes de oírlo. Esa es más o menos la nota más grave que puedes oír en este altavoz. Si oyes un zumbido en vez de una nota, es el altavoz forzándose.
+Sube despacio de 50 a 1000 Hz. Cuando algo vibre, toca «Quedarme aquí» y toca las cosas cercanas hasta que pare. Puedes ajustar la altura abajo.
+Un tono grave de 30 segundos, que puede sacudir unas gotas de la abertura del altavoz. Pon la abertura hacia abajo. Sube despacio la sonoridad. No puede secar el interior del teléfono ni repara daños. Si el teléfono se mojó mucho, apágalo y no lo cargues.
+Halla dónde este altavoz deja de sonar más fuerte
+Reproduce un zumbido tan fuerte como la música y sube el refuerzo paso a paso, hasta el máximo que permites ahora. El micrófono oye cuánto suena de más en realidad. Se pone fuerte, así que no acerques el teléfono a los oídos. Después tu refuerzo queda como antes. Funciona con el altavoz del teléfono, al volumen multimedia que tienes ahora.
+Por encima de %1$s este altavoz apenas suena más. Hasta ahí ganas de verdad %2$s.
+Sonó cada vez más fuerte, %1$s en total. No se alcanzó el límite con este volumen multimedia.
+El refuerzo no hace sonar más fuerte este altavoz a este volumen multimedia. Ya está al límite.
+Refuerzo máximo cambiado. También cuenta para auriculares. Puedes cambiarlo en Ajustes.
+El micrófono sugiere una curva de ecualizador
+Reproduce notas igual de fuertes y escucha cuáles salen demasiado altas o bajas. Pon el teléfono donde escuchas, en una habitación tranquila. Los micrófonos de teléfono no son instrumentos de medida: tienen su propio sonido, que aquí nadie puede restar. Toma el resultado como punto de partida y confía en tus oídos.
+Esta curva compensa parte de lo que oyó el micrófono. Las notas demasiado graves para el altavoz no se suben.
+Lo que oye el micrófono solo se usa para este resultado. No se guarda, y esta app no tiene acceso a internet.
+Sugiere una curva suave para tus oídos. No es una prueba médica.
+Esto no es una prueba médica y no puede detectar ni descartar pérdida auditiva. Si te preocupa tu audición, acude a un médico.\n\nUsa auriculares en una habitación tranquila. Cada tono empieza en silencio y sube en pasos pequeños. Toca «Lo oigo» en cuanto lo notes. Son 12 rondas cortas. Si no oyes nada, espera. El resultado depende también de tus auriculares y no se guarda.
+Aún no había nada que oír. El mismo tono empieza de nuevo.
+Esta curva sube suavemente los tonos que notaste tarde en comparación con los demás.
+Algunas respuestas fueron muy distintas, así que puede fallar. Una habitación más tranquila ayuda.
+Graba tu altavoz sin y con el refuerzo
+Reproduce un poco de música dos veces, primero sin y luego con tu refuerzo y ecualizador actuales, y graba ambas con el micrófono. Luego puedes compararlas. Funciona con el altavoz del teléfono.
+Durante unos 13 segundos, el micrófono graba todo lo de la habitación, incluidas las voces. Las grabaciones no se guardan: desaparecen al salir de esta pantalla.
+Con el refuerzo fue %1$s en comparación con antes. Ambas grabaciones suenan con el mismo ajuste, así que la diferencia es real.
+Cuánto tarda el sonido en llegar a tus auriculares
+Primero pita el altavoz del teléfono y luego tus auriculares o altavoz Bluetooth. El micrófono oye cuánto más tarde llega el segundo. Pega un auricular al micrófono de la parte inferior del teléfono. Lo que oye solo se usa para el resultado y no se guarda.
+Conecta primero auriculares Bluetooth o con cable.
+Escuchando tus auriculares. Mantén un auricular junto al micrófono.
+Unos %1$d ms más tarde que el altavoz del teléfono. Por debajo de 40 ms casi nadie lo nota. Las apps de vídeo suelen ocultar el retardo, pero los juegos no pueden.
+No se oyeron bien los pitidos de ambos, así que no hay resultado. Sube un poco ambos y prueba otra vez, o usa la luz de abajo.
+Sin micrófono: la luz parpadea una vez por segundo. Mueve el control hasta que el destello y el pitido coincidan. El control muestra entonces el retardo, con 50 ms de margen.
+Prueba preajustes o compara el sonido de dos dispositivos
+Una pieza corta creada por esta app suena una y otra vez. Todas las versiones son casi igual de fuertes, para que compares el tono y no el volumen. Tus ajustes siguen como están.
+Cada auricular o altavoz guarda su propio sonido. Compara dos aquí. Oyes su ecualizador, graves y subgraves en lo que está conectado ahora, no los auriculares en sí.
+Solo un dispositivo tiene sonido propio por ahora. Conecta otro y cambia su sonido.
+%1$s: graves %2$d%%, subgraves %3$d%%, surround %4$d%%
+¿Qué parte de la música sonó más fuerte?
+Compara el original con la música cambiada y elige la parte que destaca más. Los graves profundos cuestan de oír en el altavoz de un teléfono, así que usa auriculares.
+Baja los graves o las voces para tocar encima
+Baja una parte de toda la música con el ecualizador, para que tú puedas tocarla o cantarla. Suena más baja pero no desaparece, porque otros instrumentos comparten la misma zona. Sigue así al salir, hasta que lo recuperes.
+El tono de afinación toca una nota. Casi toda la música usa un la de 440 Hz.
+Pulsa varias teclas a la vez para hacer acordes. Por Bluetooth suenan tarde.
+Un sonido constante para relajarte, con temporizador
+Solo para estar a gusto. No es un tratamiento para problemas de sueño, pitidos en los oídos ni nada más. Mantenlo bajo. Para al salir de esta pantalla y se desvanece al acabar el tiempo.
+La salida en uso y lo que Android dice de ella
+La frecuencia habitual es la de la salida principal del teléfono. Android no dice a las apps con qué frecuencia o calidad envía realmente el Bluetooth.
+Elige la parte que conservar. Se guarda como grabación nueva y la original se queda.
+Ambos siguen el espectro de la página de refuerzo, así que lo necesitan y solo funcionan con esa página abierta.
+Guárdala como preajuste y la tendrás de nuevo con un toque.
+Ningún teléfono necesita internet para esto. Sin cámara, puedes enviar el texto como quieras.
+Escanea esto con la cámara del otro teléfono y copia el texto. En DownBooster de ese teléfono, elige «Ajustes desde texto» y pégalo.
+Has guardado demasiado para un código QR. Compártelo como texto, o usa «Guardar todos los ajustes» para un archivo.
+Ese texto no contiene ajustes de DownBooster.
+DownBooster cumple hoy un año más. Gracias por estar aquí.
 ¿Por qué no suena más fuerte?
 Algunos teléfonos ignoran el efecto que ofrece Android. En Ajustes, cambia el método a Avanzado y mide la diferencia en la página Prueba.
 ¿Por qué hay poca diferencia por encima de +12 dB?

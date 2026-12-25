@@ -156,6 +156,7 @@ abstract class BoostPage : PageActivity() {
         boost.lit = Booster.on && !Booster.bypassed
         boostDial.accent = Theme.exact(this, Part.BOOST)
         boostDial.max = boost.max
+        boostDial.heavyFrom = (Booster.WARN_ABOVE_DB * 2).toInt()
         boostDial.value = boost.value
         boostDial.text = boost.text
         boostDial.smallText = boost.smallText

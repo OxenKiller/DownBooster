@@ -71,7 +71,6 @@ Kiasi kinachobadilika kwa kubonyeza + au − mara moja. Hatua ya sauti hutumika 
 Hunyamazisha media kwenye spika simu ikiwa kimya au kwenye mtetemo. Hufanya kazi wakati kiongeza sauti au paneli ya vitufe vya sauti imewashwa.
 Bendi nyingi hutoa udhibiti bora zaidi. Njia Ya juu huzicheza zote; njia nyingine huzilinganisha na bendi za simu. Bendi za chini kabisa hupishana kidogo kwenye baadhi ya simu.
 Si lazima. Ni kwa kupunguza sauti ya mlio au arifa hadi kimya pekee.
-Si lazima. Ni kuona programu iliyo wazi tu unapochagua programu za kuongeza sauti.
 Si lazima, na ni kompyuta pekee inayoweza kuitoa. Hupata sauti ya kila programu, ili kuziongeza peke yake.
 Chora kwenye mstari wa muda: kushoto hadi kulia ni sekunde 2, juu zaidi ni nguvu zaidi. Au uunde kwa vitufe, sehemu ya kumi ya sekunde kwa wakati.
 Chora kwenye mstari wa muda: kushoto hadi kulia ni sekunde 2. Simu hii hutetema kwa nguvu moja tu, kwa hivyo chini, kati na juu huhisi sawa.
@@ -92,7 +91,6 @@ Unganisha simu na kompyuta yenye utatuzi wa USB na uendeshe hii huko. Kisha urud
 Si lazima. Ni kama unatumia programu ya Shizuku pekee: huiwezesha DownBooster kuiomba mabadiliko unayochagua.
 %1$s huenda haifanyi kazi: Android bado inashikilia madoido ya kabla programu hii haijasimamishwa. Washa upya simu, au ongeza sauti ya programu moja moja.
 Ziongeze, ziondoe au zisogeze. Bila Funga, gusa popote nje ya paneli kuifunga.
-Programu kadhaa pamoja, sauti kwa kila programu, kibadilisha sauti
 Kitufe kinachoelea, paneli ya sauti, vitufe vya sauti
 Ripoti tatizo, vidokezo, maswali, leseni
 Idadi ya bendi, mipangilio iliyohifadhiwa, kuingiza, kunakili
@@ -111,6 +109,336 @@ Kitufe kinachoelea kimezimwa. Unaweza kukiwasha tena katika Mipangilio.
 Kitufe kinachoelea kimefichwa. Kitarudi ukifungua DownBooster.
 Kisawazishi kingine pia kimewashwa kwa %1$s. Kinaongezwa kwenye unachochagua hapa, kwa hivyo mipangilio yako inaweza kusikika vibaya au kuonekana haifanyi kazi. Kizime katika mipangilio ya %1$s, kwa kawaida chini ya Kisawazishi, kisha ucheze tena.
 Hii hufuta mipangilio yote, mipangilio tayari uliyohifadhi, mifumo ya mtetemo na rekodi za sauti, kisha huanzisha programu kana kwamba imesakinishwa upya. Huwezi kutendua. Kwanza hamisha au shiriki unachotaka kuhifadhi. Ruhusa za Android hubaki zilivyo.
+Hakuna kifaa kingine chenye sauti yake bado. Vifaa vya Bluetooth na USB huongezwa unapobadilisha sauti vikiwa vinacheza.
+Ufute sauti iliyohifadhiwa ya kifaa hiki? Mara ijayo kitaanza na sauti yako ya jumla ya aina yake.
+Hii inabadilisha mipangilio yako yote kwa iliyo kwenye faili. Rekodi za sauti zinafutwa, na kiongeza sauti kinazimwa.
+Maneno wazi yamewashwa, pamoja na kisawazishi
+Chagua mipangilio kwanza, chini ya Vitufe na ishara.
+Mpangilio unaofuata hupitia hii, mmoja baada ya mwingine. Unaupata kama kigae, kama kitufe na unaposhikilia aikoni ya programu.
+Shikilia usikie ya asili, kwa ukubwa sawa hivi
+Sauti kubwa mara nyingi huonekana bora, hata isipokuwa hivyo. Hii inacheza sauti ya asili kwa ukubwa unaokaribiana, ili uweze kulinganisha sauti yenyewe. Ukubwa huo ni makadirio na unaweza kutofautiana. Ukiwa na shaka, ya asili ni ndogo kidogo.
+Haiwezekani kwa njia hii ya kuongeza sauti na mipangilio hii.
+Simu hii haina kihisi mwendo kinachofaa kwa hili.
+Imenyamazishwa. Ongeza sauti ili uisikie tena.
+Hadi 100 ni sauti ya media. Kuanzia 101 hadi 200 ni sauti kamili na ongezeko linalozidi.
+Ili mguso wa bahati mbaya usisimamishe ongezeko.
+Kwa mguso mara mbili, paneli hufunguka baadaye kidogo baada ya mguso mmoja.
+Telezesha haraka kutoka pembeni hadi katikati ya skrini kwa mpangilio unaofuata, au upande mwingine kwa uliotangulia. Buruta polepole kusogeza kitufe.
+Kitufe hukumbuka ulipokiweka katika kila programu. Kinahitaji ufikiaji wa matumizi.
+Ili kujua programu iliyo wazi, DownBooster inahitaji ufikiaji wa matumizi. Inautumia tu kuchagua mahali pa kitufe, na hakuna kinachotoka kwenye simu yako. Kwenye ukurasa unaofuata, chagua DownBooster na uiruhusu.
+Si lazima. Ni kwa kuona tu programu iliyo wazi unapochagua programu za kuongeza sauti, au wakati kitufe kinachoelea kina mahali pake katika kila programu.
+Ficha maelezo hufanya kazi tu ikiwa simu yako inaficha arifa za faragha kwenye skrini iliyofungwa. Usiionyeshe hufanya kazi daima mradi kuna kufuli ya skrini.
+Chagua hadi vitufe vitatu. Simamisha huzima DownBooster. Kipima muda cha kulala huanza na dakika 30, na kila mguso zaidi huongeza 10. Kubwa mno hupunguza dB 6 mara moja. Sisikii huwasha au kuzima Maneno wazi.
+Kuna nafasi ya vitatu tu. Ondoa kimoja kwanza.
+Vinginevyo hufungua paneli ya sauti. Kuna vigae viwili: kimoja huwasha na kuzima ongezeko, kingine huenda kwenye mpangilio unaofuata. Viongeze kwa kuhariri mipangilio ya haraka ya simu yako.
+Kwa 0% wijeti hazina mandharinyuma. Kuna ukubwa tatu.
+Tikisa simu kwa nguvu mara kadhaa. Ili uisikie tena, ongeza sauti. Hii na inayofuata hufanya kazi tu kiongeza sauti kikiwa kimewashwa, hutumia betri kidogo, na kwenye baadhi ya simu huacha skrini ikiwa imezimwa.
+Laza simu juu ya skrini yake kwa sekunde moja. Kuiinua hakuanzishi sauti tena, ili kusiwe na sauti kubwa ya ghafla.
+Bonyeza vitufe vyote viwili pamoja kwa muda mfupi. Hii inachukua nafasi ya cheza au sitisha ya njia za mkato zilizo juu. Kuvishikilia muda mrefu zaidi kunabaki kwa Android.
+Chora juu yake kubadilisha sauti. Gusa jina lililo chini kwa mpangilio unaofuata.
+Kushikilia kitelezi au kitufe kwenye paneli hakuisogezi tena.
+Otomatiki hufunga paneli baada ya sekunde chache ikiwa vitufe vya sauti viliifungua. Vinginevyo hubaki hadi uguse nje.
+Kila kimoja kina mipangilio yake. Ongezeko halionyeshwi, kwa sababu huanza 0 isipokuwa DownBooster ikilikumbuka. Vifaa mojamoja vyenye majina yake vinaweza kutofautiana.
+Nakili hapa huchukua sauti inayotumika sasa, bila ongezeko.
+Hii inabadilisha kisawazishi, besi na mipangilio mingine ya sauti ya %1$s kwa ile inayotumika sasa.
+Badala ya kusimama katikati, kinasubiri wimbo uishe, kwa hadi dakika 15. Ni lazima kicheza muziki kiiambie Android urefu wa wimbo; redio haina mwisho. Ongezeko bado hufifia kabla ya hapo.
+Android huambia muda uliobaki wa wimbo programu zinazoruhusiwa kuona arifa tu. DownBooster haisomi arifa yoyote: kuanzia Android 12, pia huiambia Android isiitumie yoyote. Ufikiaji huo hutumika tu kuuliza urefu na nafasi ya wimbo wakati kipima muda kinakaribia kuisha.\n\nChagua DownBooster kwenye orodha na uiruhusu.
+Unahisi noti nzito zaidi. Spika ndogo haziwezi kuzicheza na zinaweza kupotosha sauti.
+Mtikisiko mzito unapungua, kwa mfano wa milipuko ya filamu. Kinachobaki kinakuwa safi zaidi.
+Ngoma na gitaa la besi vinapiga kwa nguvu zaidi. Ikizidi inavuma.
+Ngoma na besi ni nyepesi zaidi. Ikipungua sana inasikika nyembamba.
+Sauti na ala zinasikika zimejaa na karibu zaidi. Ikizidi inasikika kama simu.
+Sauti na ala zinarudi nyuma. Ikipungua sana inasikika tupu.
+Maneno ni rahisi kuelewa. Ikizidi inachosha.
+Sauti ni laini zaidi na haichoshi sana, lakini maneno ni magumu zaidi kuelewa.
+Matoazi na maelezo madogo yanajitokeza. Ikizidi inasikika kali na inazomea.
+Mzomeo na ukali vinapungua. Ikipungua sana inasikika butu.
+Mchoro huu ni bapa, au karibu bapa. Unaiacha sauti ilivyo.
+Kuongeza besi, nukta sahihi na marekebisho ya vipokea sauti huongezwa kwenye mchoro huu. Mstari mwembamba juu ya pau unaonyesha kila kitu pamoja.
+Spika za simu haziwezi kucheza noti nzito kiasi hiki. Besi nyingi hivi inaweza kuzifanya zipotoshe sauti. Vipokea sauti vinafaa zaidi.
+%1$s imeinuliwa kwa %2$s. Hiyo ni nguvu sana na inaweza kupotosha sauti. Nusu yake mara nyingi inasikika vizuri zaidi.
+Bendi mbili jirani ziko mbali sana, jambo linaloweza kusikika si asilia. "Lainisha" katika zana za mchoro inasaidia.
+Bendi hii imefungwa. Unaweza kuifungua katika zana za mchoro.
+Michoro huonekana hapa baada ya kuisikiliza kwa sekunde chache kisha ukaibadilisha.
+Chagua sikio juu ya pau, kisha ubadilishe mchoro wake. Mipangilio tayari na zana za mchoro pia hubadilisha sikio hilo tu. Nukta sahihi na marekebisho ya vipokea sauti ni kwa yote mawili. Ili kutofautisha masikio, muziki lazima uwe stereo.
+Mistari ambayo DownBooster haiwezi kutumia na imeiacha: %1$d. Matokeo yanaweza kutofautiana na ya asili.
+Kila kipokea sauti hubadilisha sauti kidogo. Marekebisho yaliyotokana na vipimo husawazisha hilo. Yanafanya kazi chini ya kisawazishi chako, hivyo mchoro wako unabaki ulivyo. Pia yanabaki yamewashwa kisawazishi kikiwa kimezimwa.
+Imehifadhiwa kwa %1$s tu, iliyounganishwa sasa.
+Imehifadhiwa kwa aina hii ya muunganisho. Simu haiwezi kujua ni vipokea sauti vipi, hivyo vingine isivyoweza kuvitaja vinapata marekebisho hayohayo.
+Sauti sasa inatoka kwenye spika ya simu yenyewe. Unganisha vipokea sauti vyako kwanza, au marekebisho yatahifadhiwa kwa spika.
+%1$s. Vichujio au nukta: %2$d. Kila kitu kimepunguzwa kwa dB %3$.1f, ili marekebisho yasiweze kufanya mlio wowote uwe mkubwa zaidi.
+Hii haina mipangilio ya ParametricEQ au GraphicEQ.
+Mradi wa bure wa AutoEq una marekebisho ya maelfu ya vipokea sauti. Tafuta muundo wako kamili huko na unakili maandishi yake ya ParametricEQ au GraphicEQ, au hifadhi faili. DownBooster yenyewe haiingii mtandaoni kamwe.
+Buruta nukta hadi unapotaka kubadilisha sauti. Iguse mara mbili kuirudisha kwenye 0. Nukta hufanya kazi pamoja na bendi zako za kisawazishi.
+Simu halisi hufanya kazi kwa hatua za takriban Hz 94, baadhi Hz 47. Hivyo chini ya takriban Hz 300, sehemu yenye kivuli, maelezo madogo hayawezi kubaki: maumbo membamba yanakuwa mapana na dhaifu, na yaliyo jirani yanaungana.
+Mchoro wenye nukta sahihi: %1$d. Tumia vidhibiti vilivyo chini.
+Shusha hii kiasi ambacho nukta yako ya juu zaidi imepanda. Kisha muziki mkubwa unabaki na nguvu bila kupotoka.
+Kuna kitu hakisikiki vizuri? Rekebisha hatua kwa hatua
+Cheza muziki au video unayoijua vizuri. Chagua jambo moja, na utasikia badiliko mara moja. Hakuna kinachopotea: unaweza kurudi wakati wowote.
+Hakuna kinachocheza. Anzisha muziki kwanza, au hutaweza kusikia badiliko.
+Hakuna kinachoweza kubadilika hapa. Bendi zimefungwa, au tayari ziko mwisho.
+Unaisikia ikiwa na badiliko. Sikiliza ya kabla
+Unaisikia kama kabla. Sikiliza badiliko
+Je, ni bora zaidi? Sikiliza kile kilichokusumbua. Sauti ndogo zaidi inaweza kuonekana mbaya mwanzoni.
+Washa pia Maneno wazi, ambayo huinua maongezi ya sauti ndogo
+Besi inavuma na kufunika kila kitu kingine. Hii inapunguza noti zinazovuma.
+Kila kitu kinayeyuka pamoja, kama nyuma ya pazia. Hii inaacha nafasi kati ya besi na sauti.
+Ngoma na besi hazisikiki. Spika za simu haziwezi kucheza noti nzito, hivyo huko hii inainua noti za chini kabisa zinazoweza kuzicheza.
+Muziki au kelele vinafunika maneno. Hii inainua kinachofanya maneno yawe wazi na kupunguza kinachoyafunika.
+Sauti ni ndogo na haina joto. Hii inajaza masafa ya sauti na ala.
+Sauti zinasikika zimebanwa, kana kwamba kupitia pua. Hii inapunguza katikati ya sauti.
+Sehemu kubwa zinaumiza au zinachosha. Hii inalainisha masafa ambayo masikio huyahisi zaidi.
+Kila S na kila toazi linajitokeza. Hii inapunguza masafa hayo membamba tu.
+Sauti ni kama iko chini ya blanketi. Hii inarudisha maelezo ya juu.
+Utofautishaji, vidhibiti vikubwa, mkono mmoja, mwendo mdogo
+Kwa watu wasioweza kutofautisha baadhi ya rangi. Sehemu kubwa ya kipimo pia inapata mistari au mstari mnene. Hii ni kwa picha za masafa za "Kilele na wastani" na "Sindano".
+Maandishi na vitufe katika programu hii. Kwenye skrini nyembamba hukua tu kadiri kila kitu kinavyoendelea kutosha.
+Rahisi kufikia unaposhika simu kwa mkono mmoja.
+Hutumia nafasi ya tableti, au ya simu iliyolazwa upande. Hakuna kinachobadilika kwenye skrini nyembamba.
+Telezesha haraka kando, popote isipokuwa kwenye kitelezi au kidhibiti cha duara.
+Kwa kibodi: kushoto na kulia husogeza kitelezi, Page up na Page down husogeza mbali zaidi, na Home hukiweka chini kabisa. Ctrl pamoja na 1, 2, 3 au 4 hufungua kichupo.
+Mandhari moja kwa hali ya mwanga, nyingine kwa hali ya giza
+Chagua picha, na mandhari yako yanapata rangi zake. Picha yenyewe haihifadhiwi.
+Faili hubeba rangi na picha za vidhibiti na masafa. Faili yenye rangi zinazoweza kuficha kitu haikubaliwi.
+Hii inabadilisha mandhari uliyounda mwenyewe.
+Aikoni ya programu, mjusi, siku maalum, picha ya kuanzia
+Skrini ya mwanzo inaweza kuhitaji muda kidogo. Ikiwa uliweka aikoni hapo mwenyewe, huenda ukalazimika kuiweka tena.
+Anaishi chini ya ukurasa wa Kuongeza sauti na kutembea hadi ongezeko lako lilipo. Analala kiongeza sauti kikiwa kimezimwa, na analinda masikio yake ongezeko likiwa juu sana. Pia anacheza dansi kama picha ya masafa na anakaa kwenye paneli ya sauti. Kila mandhari yana mjusi wake.
+Sekunde chache za theluji, popo, mioyo au vikaratasi vya sherehe programu inapofunguka: mwezi Desemba na mapema Januari, mwishoni mwa Oktoba, tarehe 14 Februari na Mwaka Mpya.
+Picha zote hufuata muziki ulivyo kabla ya ongezeko. "Kilele na wastani", "Sindano", "Volkano" na "Mjusi anayecheza dansi" zinaonyesha ukubwa wa sauti, nyingine noti zake nzito na za juu.
+Inaonyesha ongezeko kama 0 hadi 11 badala ya asilimia. Sauti haiwi kubwa zaidi ya awali.
+Sauti za vibonye za simu yako, kwa kila hatua. Kimya simu inapokuwa kimya.
+Huhesabiwa tangu unapowasha hii, na kwenye simu hii tu. Nyakati ni za makadirio.
+Jambo linaweza kutokea ukizungusha kidhibiti hadi 100% kamili au hadi juu kabisa. Halibadilishi chochote kwenye sauti.
+Skrini ya kupakia imerukwa. Hakukuwa na cha kupakia.
+Madoido yasipofanya kazi, shairi fupi huja kwanza. Sababu halisi iko chini yake kila wakati.
+Kila kitu kiko tayari. Hakuna zaidi ya kufanya hapa.\n\nFunga programu hii, weka kitu unachokipenda, na usiangalie vitelezi kwa wimbo mzima.
+DownBooster\nImetengenezwa wakati wa ziada, bure kwa kila mtu.\n\nWaigizaji\nPau tatu nyekundu\nMjusi mmoja\n\nKwa msaada wa\nAndroid, Kotlin na Shizuku\n\nNa zaidi ya yote\nWewe, na yeyote aliyetunga muziki unaokaribia kuusikia.\n\nHakuna matangazo yaliyotazamwa katika kutengeneza programu hii.
+Kwa kutazama vipindi vya TV, maongezi kwanza
+Kwa michezo: ngurumo kidogo, masafa zaidi ya hatua za miguu
+Kwa mvua na sauti nyingine za kulalia, bila mzomeo
+Tulivu, pasipo na kitu cha kuzima
+Huondoa sehemu ya sauti tupu ya kikombe
+Hurudisha uwazi spika ikiwa imefunikwa
+Hurudisha uwazi unaoondolewa na kava
+Tunapanda juu, na spika ndogo kwenye dari
+Hakuna kilichopatikana. Jaribu neno lingine, kama besi, joto, wazi au laini.
+Washa kiongeza sauti kwanza. Kisha unaweza kusikia mpangilio bila kuuchagua.
+Weka pia besi, virtualizer na Maneno wazi kama yalivyo sasa
+Hifadhi pia besi, virtualizer na Maneno wazi
+Bandika mpangilio ulioshirikiwa, mchoro wa GraphicEQ, au orodha ya vichujio kutoka Equalizer APO au AutoEq.
+Maandishi hayo hayana mpangilio unaoweza kutumika.
+Kuanzia sasa, mipangilio ambayo ingekuwa na sauti kubwa zaidi inapunguzwa. Kiasi gani ni makadirio, kwa sababu kinategemea muziki na spika yako. Hakuna kinachofanywa kuwa kikubwa zaidi.
+Changanua hii kwa kamera ya simu nyingine na unakili maandishi. Katika DownBooster huko, fungua Mipangilio tayari, gusa menyu iliyo juu na uchague Ongeza kutoka maandishi. Maelezo hayashirikiwi.
+Mpangilio huu ni mrefu mno kwa msimbo wa QR. Unaweza kuushiriki kama maandishi.
+Kuingiza husoma faili za DownBooster, michoro ya GraphicEQ, na orodha za vichujio za Equalizer APO na AutoEq.
+Gusa mpangilio ili uutumie.\n\nUshikilie ili uusikie. Achilia na sauti yako mwenyewe inarudi.\n\nNukta tatu kando ya mpangilio zina kila kitu kingine, kama vipendwa, kushiriki na folda.\n\nUtafutaji hupata majina, maelezo na folda, na pia maneno ya sauti: besi, nzito, joto, wazi, angavu, laini, nyembamba au kimya.\n\nMipangilio ya mahali na hali ni pa kuanzia tu. Haikupimwa kwenye simu yako.
+Mazingira ni sauti yenye jina. Kanuni zinaweza kubadilisha sauti zenyewe, lakini tu kiongeza sauti kikiwa kimewashwa. Kikiwa kimezimwa, hakuna kitu hapa kinachofanya lolote.
+Hakuna kilichobadilisha sauti chenyewe tangu programu ilipoanza.
+Ulibadilisha sauti mwenyewe, hivyo inabaki hivyo
+Ongezeko ulilotumia mara ya mwisho kwa kiwango hiki cha sauti
+Hifadhi ongezeko, kisawazishi na sauti pamoja
+Gusa mazingira kuyatumia, kuyabadilisha au kuyafuta. Kila mazingira huingia polepole kwa sekunde mbili.
+Ufute mazingira haya? Kanuni zinazoyatumia zinafutwa pia.
+Ongezeko ni dogo kuliko lililo kwenye mazingira, kwa sababu ya ongezeko la juu unaloruhusu sasa.
+Android haikuruhusu kiwango kimoja cha sauti kubadilika. Usinisumbue inaweza kuwa sababu.
+Sauti kubwa kidogo, na besi na maneno wazi zaidi juu ya kelele za barabara. Yachague kabla ya kuendesha.
+Huinua maongezi ya sauti ndogo na kupunguza ngurumo, kwa mihadhara na masomo yaliyorekodiwa kwa mbali.
+Husawazisha sauti ya msomaji na kulainisha sauti kali, kwa kusikiliza muda mrefu.
+Bila ongezeko, hivyo sehemu ndogo na kubwa zinabaki tofauti kama zilivyorekodiwa.
+Besi zaidi na ongezeko kidogo. Ongezeko haliwezi kupita +6 dB hadi uchague mazingira mengine au uzime kiongeza sauti. Ukubwa wake bado unategemea spika yako, hivyo kaa mbali nayo kiasi.
+Hufanya sauti ndogo sana ziwe rahisi kusikia. Sauti kubwa za ghafla zinazuiwa, lakini si kabisa, hivyo anza na sauti ndogo.
+Bila ongezeko wala besi ya ziada, kwa sababu visaidizi vyako vya kusikia tayari vimekurekebishia sauti. Husawazisha tu maongezi ya sauti ndogo na kubwa. Huu si mpangilio wa kitabibu.
+Kanuni kadhaa zikilingana, iliyo juu zaidi kwenye orodha ndiyo inahesabika. Isogeze kwa mishale. Kanuni ikiisha, sauti yako mwenyewe inarudi. Ukibadilisha sauti mwenyewe, badiliko lako linabaki.
+Kanuni haziongezi kamwe juu ya +12 dB, na sauti hupanda polepole. Ili kuokoa betri, DownBooster huangalia programu iliyo wazi tu sauti inapoanza. Kila programu hujitaja yenyewe aina ya sauti inayocheza, na baadhi hukosea au hazisemi.
+Ili kujua programu iliyo wazi, DownBooster inahitaji “ufikiaji wa matumizi”. Unauwasha katika mipangilio ya simu. Inachokiona kinabaki kwenye simu hii.
+Mwanzo na mwisho haviwezi kuwa sawa.
+Baadaye kila kitu kinakuwa kama awali. Ukibadilisha sauti wakati huo, badiliko lako linabaki na muda hauhesabiki tena.
+Kwa kuazima simu yako. Mabadiliko ya ongezeko, kisawazishi na madoido hayahifadhiwi, na sauti yako mwenyewe inarudi unapozima hii. Kanuni zinasubiri. Viwango vya sauti na mipangilio mingine havilindwi.
+Sitisha wakati wa simu, pumzisha masikio, okoa betri
+Pia kwa simu za mtandaoni. Kwenye Android 11 na za zamani zaidi, ni simu tu zinazokatiza kitu kinachocheza ndizo hutambuliwa.
+Hukumbuka ongezeko unalochagua kwa kila kiwango cha sauti, na kulirudisha polepole unaporudi kwenye kiwango hicho, hadi +12 dB. Kuzima hii kunayasahau.
+Huhesabu muda ambao kitu kinacheza kiongeza sauti kikiwa kimewashwa. Mapumziko ya dakika 10 huanza upya. Haipimi ukubwa wa sauti.
+Arifa zimezimwa kwa DownBooster, hivyo vikumbusho haviwezi kuonyeshwa.
+Umekuwa ukisikiliza kwa takriban dakika %1$d. Utulivu kidogo ni mzuri kwa masikio yako.
+Hakuna kilichocheza kwa takriban dakika %1$d.
+Kila kifaa kinaweza kuwa na ongezeko lake la juu zaidi.
+Huweka kikomo cha ongezeko kwenye kila kifaa. Kisawazishi kinaweza kupunguza sauti tu, na kuongeza besi kunabaki kumezimwa. Ukurasa huu, vifaa vyako, kuweka upya na kurejesha vinahitaji PIN. Anachobadilisha mtoto kwenye sauti husahaulika unapozima kufuli.\n\nHaiwekei kikomo sauti ya simu yenyewe, na mtu anayeweza kufungua mipangilio ya simu anaweza kufuta programu au data yake.
+Angalau tarakimu 4. Ukiisahau, njia pekee ni kufuta data ya programu katika mipangilio ya simu, jambo linalofuta kila kitu ulichohifadhi hapa.
+PIN hizo mbili ni tofauti. Hakuna kilichofungwa.
+Kufuli ya watoto hairuhusu zaidi ya %1$s.
+Umekiwekea kifaa hiki kikomo cha %1$s chini ya Vifaa vyangu.
+Kila kifaa huhifadhi sauti yake. Gusa kimoja kubadilisha jina, kuweka kikomo cha ongezeko, au kushiriki sauti. Vifaa vya Bluetooth na USB huonekana ukibadilisha sauti vikiwa vinacheza.
+Kifaa hiki kitatumia sauti ya kile kingine kuanzia sasa, na yake yenyewe inafutwa. Mabadiliko kwenye chochote kati ya hivyo yanahesabika kwa vyote viwili.
+Kile ambacho kifaa cha Bluetooth au USB huanza nacho unapokitumia mara ya kwanza.
+Huruhusu programu ya otomatiki kudhibiti kiongeza sauti. Ni programu unazozipa ufunguo wa siri tu zinaweza kufanya hivyo, na kamwe si juu ya +12 dB.
+Katika programu nyingine, tuma intent kama broadcast:\n\nAction: %1$s\nPackage: %2$s\nClass: %3$s\nExtra “key”: %4$s\nExtra “do”: mojawapo ya maneno haya\nExtra “value”: pale tu inapotajwa\n\non: washa kiongeza sauti\noff: kizime\npause, resume: simamisha na uendelee\nboost: value ni ongezeko kwa dB, kuanzia 0 hadi 12\nscene: value ni jina la mazingira\ntimer: value ni dakika hadi kizimike, 0 kwa kutozimika\n\nUsimpe mtu mwingine yeyote ufunguo. Amri hukataliwa wakati wa hali ya mgeni na kufuli ya watoto. Android mara nyingi hukataza kuwasha kiongeza sauti DownBooster ikiwa chinichini; mengine yote hufanya kazi kikishawashwa. Unaweza kuona kilichotokea chini ya “Kwa nini sauti ilibadilika?”.
+Tengeneza ufunguo mpya (wa zamani unaacha kufanya kazi)
+Amri kutoka programu nyingine haikufanya kazi: %1$s
+Programu nyingine ilituma amri yenye ufunguo usio sahihi. Ilikataliwa.
+Sauti kwa kila programu, mazingira, kanuni, kufuli ya watoto, kibadilisha sauti
+• Zana mpya za sauti: rekebisha sauti kwa makini, safisha sauti yenye matope au mzomeo hatua kwa hatua, michoro tofauti kwa kila sikio, nukta sahihi na marekebisho ya vipokea sauti.\n\n• Orodha ya Mipangilio tayari ina mipangilio zaidi, utafutaji, folda na misimbo ya QR ya kuishiriki.\n\n• Mazingira na kanuni hubadilisha sauti kwa programu, kifaa au saa. Kufuli ya watoto huweka kikomo cha ongezeko.\n\n• “Kwa nini hakuna sauti?” katika Mipangilio hutafuta sababu na kukuongoza kwenye suluhisho.\n\n• Ukurasa wa Jaribio unaweza kutafuta mtetemeko, kupima ucheleweshaji wa Bluetooth, kurekebisha spika na mengine mengi.\n\n• Kipima muda cha kulala kinaweza kusubiri wimbo uishe. Arifa, wijeti, vigae na kitufe kinachoelea vinaweza kufanya zaidi.\n\n• Mipangilio inaweza kutafutwa. Shikilia mmoja kuona unachofanya. Nukta inaonyesha ulichobadilisha.\n\n• Nakala zinaweza kuwa na nenosiri, na programu huhifadhi nakala ya mipangilio yako kabla ya kila sasisho.\n\n• Mpya: hali rahisi, usanidi rahisi, mandhari zaidi, vidhibiti na picha za masafa, na mjusi.
+Shikilia mpangilio kuona unachofanya. Nukta inaonyesha ulichobadilisha.
+Hifadhi, rejesha, ona ulichobadilisha, weka upya
+Hii inatofautiana na usakinishaji mpya. Gusa mmoja kuusoma au kuurudisha.
+Mipangilio yote hapa ni kama katika usakinishaji mpya.
+Umbali ambao kidhibiti cha ongezeko kinafika. Juu ya +12 dB sauti inaweza kupotoka, na inaweza kuharibu usikivu wako na spika yako.
+Nguvu ya kuongeza besi na besi nzito vidhibiti vyake vikiwa 100%.
+Huonyesha onyo kabla ongezeko halijapita +12 dB kwa mara ya kwanza. Hadi ulikubali, ongezeko linaishia hapo.
+Nguvu ya mtetemo wa simu unapozungusha kidhibiti.
+Rangi kali zaidi za maandishi, mipaka na vidhibiti.
+Maandishi makubwa yanaonyesha asilimia na madogo dB. Kwa kawaida ni kinyume.
+Vitufe vya cheza, sitisha, unaofuata na uliotangulia chini ya kurasa za Kuongeza sauti na Kisawazishi.
+Vitelezi virefu ni rahisi kuweka kwa usahihi. Vifupi vinaacha nafasi zaidi kwa vingine.
+Jinsi paneli ya sauti inavyoonekana. Haina athari kwenye sauti.
+Inaonyesha kidhibiti cha ongezeko na swichi ya kuwasha/kuzima tu. Mipangilio yako mingine inabaki ilivyo.
+Inaokoa betri kidogo: bila pau za masafa, bila mwanga unaopumua na bila kurasa zinazosogea. Sauti inabaki ileile.
+Acha ukurasa huu wazi unapojaribu. Unaendelea kuangalia.
+Hakuna kilichopatikana kinachofanya simu hii iwe kimya. Sauti katika programu inayocheza, au video yenyewe, inaweza kuwa sifuri.
+DownBooster imenyamazisha sauti ya media kwa sababu simu iko kwenye kimya au mtetemo.
+Usinisumbue imewekwa kuwa kimya kabisa. Inazuia muziki pia.
+Kuna simu, au programu inayotumia maikrofoni kama simu, inayoendelea. Muziki unaweza kuwa kimya au mdogo sana hadi iishe.
+Sauti inaenda kwenye %1$s, si kwenye spika ya simu hii. Je, imewashwa, iko karibu nawe na imeongezwa sauti?
+Sauti inaenda kwenye kifaa cha waya au USB, si kwenye spika ya simu hii. Chomoa plagi na uichomeke tena. Ikiwa hakuna kilichochomekwa, huenda kuna vumbi kwenye tundu.
+Uliweka sauti ya %1$s kuwa sifuri katika DownBooster.
+Usawa uko kushoto kabisa. Upande wa kulia uko kimya au karibu kimya.
+Usawa uko kulia kabisa. Upande wa kushoto uko kimya au karibu kimya.
+Android inacheza kitu kilekile pande zote mbili (sauti ya mono), hivyo surround na mchoro wa sikio la kulia haviwezi kusikika inavyokusudiwa.
+Usawa wa Android yenyewe hauko katikati. Unaongezeka juu ya usawa wa programu hii.
+Kisawazishi kinapunguza sana sauti ya kila kitu.
+“%1$s” ilifanya kazi kwenye simu hii awali. Njia nyingine ya kuongeza sauti inatumika sasa.
+Ongezeko limesitishwa. Unasikia sauti ya asili.
+DownBooster imezimwa, hivyo haibadilishi chochote kwenye sauti sasa hivi.
+Husitisha programu nyingine kwa sekunde chache. Ukisikia mvumo, simu hii inafanya kazi, na sababu iko kwenye programu inayopaswa kucheza.
+Mvumo hauwezi kucheza sasa. Huenda kuna simu.
+Ikiwa mvumo nao uko kimya, washa simu upya. Baada ya hapo, jaribu bila vipokea sauti na bila kava inayofunika spika.
+Huondoa madoido yote ya DownBooster na kuyaunda tena. Mipangilio yako inabaki. Sauti inarudi polepole.
+DownBooster imezimwa, hivyo haina madoido ambayo yangeharibika. Iwashe kwanza ikiwa ongezeko halisikiki.
+Madoido yote yaliondolewa na kuundwa tena. Hii inasaidia wakati simu au programu nyingine imeyavuruga.
+Simu imeyakubali yote. Ikiwa bado husikii tofauti, tumia ukurasa wa Jaribio.
+Hili bado ni tatizo. Funga programu nyingine za sauti au washa simu upya. Hilo lisiposaidia, tafadhali liripoti.
+Hitilafu za mwisho, mpya kwanza. Hii inabaki kwenye simu yako isipokuwa ukiishiriki.
+DownBooster iliacha kufanya kazi mara mbili mara tu baada ya kuanza. Mmoja wa mipangilio yako unaweza kuwa sababu, hivyo sasa inafanya kazi kana kwamba ni mpya. Mipangilio yako bado imehifadhiwa, lakini haitumiki. Mabadiliko unayofanya sasa yanapotea unapoanza kawaida.\n\nUnaweza kujaribu mipangilio yako tena, au kurudi kwenye nakala yake ya awali.
+DownBooster huhifadhi nakala yenyewe kabla ya kila sasisho na kabla ya kila kurejesha. Zinabaki kwenye simu hii.
+Hakuna nakala bado. Ya kwanza hutengenezwa kabla ya sasisho lijalo la programu hii.
+Nakala ya mipangilio yako haikuweza kuhifadhiwa. Huenda hifadhi imejaa. Mipangilio yako haikubadilishwa.
+Kukiwa na nenosiri, hakuna anayeweza kusoma faili bila hilo. Ukilisahau, faili haiwezi kufunguliwa tena. Acha sehemu zote mbili tupu ili kuhifadhi bila nenosiri.
+Manenosiri hayo mawili ni tofauti. Hakuna kilichohifadhiwa.
+Hakuna kilichohifadhiwa, kwa sababu nenosiri lilisahaulika katikati. Tafadhali jaribu tena. Unaweza kufuta faili tupu.
+Ongezeko na sauti (njia za kutoa na vifaa: %1$d)
+Hiki ndicho kilicho kwenye faili. Unachochagua kinachukua nafasi ya ulicho nacho sasa, kilichobaki kinabaki. Programu inaanza upya kiongeza sauti kikiwa kimezimwa. Nakala ya mipangilio yako hadi sasa imehifadhiwa chini ya “Mipangilio ya awali”.
+Hakuna kilichochaguliwa, hivyo hakuna kilichobadilishwa.
+“%1$s” ilitengenezwa kwa %2$s. Inaweza kusikika vibaya hapa.
+Sasisho linaweza kubadilisha jinsi simu inavyoshughulikia madoido ya sauti. Jaribio linaonyesha ikiwa ongezeko bado linafika kwenye spika yako.
+Cheza muziki. Kisha zungusha kidhibiti kikubwa polepole hadi sauti itoshe. Swichi iliyo juu huwasha na kuzima kila kitu.
+Nenda taratibu. Sauti kubwa sana inaweza kuharibu usikivu na spika. Ikikwaruza, punguza ongezeko kidogo.
+Hakuna sauti, au hakuna tofauti? Gusa gia iliyo juu, kisha “Kwa nini hakuna sauti?”.\n\nKuna kitu kigumu kusikia, kama maongezi? Usanidi rahisi unauliza maswali machache na kukuwekea sauti.
+DownBooster katika ukurasa mmoja\n\n1. Cheza muziki au video.\n2. Fungua DownBooster na uzungushe kidhibiti kikubwa hadi sauti itoshe. 0 dB ni sauti ya kawaida.\n3. Swichi iliyo juu huwasha na kuzima ongezeko. “Sikia ya asili” inakuwezesha kulinganisha.\n4. Kisawazishi: chagua mpangilio, au pandisha na ushushe sauti nzito na nyembamba mwenyewe.\n5. Ni vigumu kufuata maongezi? Kwenye ukurasa wa Kisawazishi, gusa “Sauti ndogo na kubwa” na uchague “Maneno wazi”.\n6. Kiongeza sauti kinaendelea kufanya kazi ukiondoka kwenye programu. Arifa yake ina vitufe vya kuongeza, kupunguza na kusimamisha.\n7. Hakuna sauti? Gusa gia, kisha “Kwa nini hakuna sauti?”.\n\nJihadhari: sauti kubwa kwa muda mrefu huharibu usikivu wako. Ikikwaruza, ipunguze.\n\nDownBooster ni bure, haina matangazo na haiwezi kutumia intaneti.
+Inauliza unachopata ugumu kusikia na kuweka kisawazishi kwa hilo. Hili si jaribio la kusikia.
+Kisawazishi kitawekwa kwa hili. Kinabadilisha mchoro wako wa njia ya kutoa inayotumika. Ongezeko linabaki lilivyo.
+Upande wa kulia mdogo, ili wa kushoto usikike zaidi
+Upande wa kushoto mdogo, ili wa kulia usikike zaidi
+Cheza kitu unachokijua na usikilize kidogo. Unaweza kubadilisha kila kitu baadaye kwenye ukurasa wa Kisawazishi.
+Muziki na filamu huweka sauti tofauti kushoto na kulia. Kwa sikio moja, au kipokea sauti kimoja, unakosa baadhi yake.\n\nAndroid inaweza kuunganisha pande zote mbili: fungua mipangilio ya ufikivu na uwashe “Sauti ya mono”. Mara nyingi iko chini ya Kusikia au Sauti.\n\nUsitumie usawa kwa hili. Unapunguza upande mmoja tu na hauhamishi sauti zake kwenda upande mwingine.\n\nIkiwa usikivu wako umezorota ghafla, tafadhali muone daktari mara moja.
+Baada ya saa moja ya kusikiliza kiongeza sauti kikiwa kimewashwa, arifa inapendekeza mapumziko. Dakika kumi za utulivu huanzisha saa upya. Ukurasa wa Mazingira unatoa nyakati nyingine.
+Badilisha jambo moja kwa wakati na usikilize. Spika na kila jozi ya vipokea sauti hukumbuka mipangilio yake. Besi kamili zaidi sauti ikiwa chini tu ndiyo sawa kwa vyote.
+Kisawazishi kimezimwa, hivyo mengi ya haya hayawezi kusikika. Kiwashe juu ya ukurasa wa Kisawazishi.
+Simu hii haina madoido ambayo vidhibiti hivi vinahitaji.
+Simu hii haiwezi kushughulikia masafa mojamoja ya sauti kivyake. Hivyo “Lainisha sauti kali” na “Besi iliyobana” hapa, na “Sauti ndogo na kubwa” kwenye ukurasa wa Kisawazishi, havifanyi chochote. Vingine vinafanya kazi.
+Hii inatendua ulichochagua hapa kwa spika au vipokea sauti vinavyotumika sasa. Besi kamili zaidi sauti ikiwa chini inabaki ilivyo.
+Sehemu ndogo na kubwa zinabaki zilivyotengenezwa.
+Husaidia kidogo maongezi ya sauti ndogo na karibu haubadilishi muziki.
+Kwa mahali penye kelele na maongezi magumu kufuata. Muziki unasikika bapa ukiwa nao.
+Kwa podikasti na vitabu vya sauti. Huinua maongezi na kupunguza ngurumo na mzomeo unaoyazunguka. Haukutengenezwa kwa muziki.
+Huzuia milipuko na kuinua maongezi, ili usilazimike kugusa sauti kila mara.
+Husawazisha polepole nyimbo za sauti ndogo na kubwa. Haiwezi kujua wimbo unaofuata, hivyo sekunde za kwanza bado zinaweza kutofautiana.
+Hupandisha sehemu laini, kama katika muziki wa klasiki. Kelele za nyuma nazo zinakuwa kubwa.
+Huzuia S inayozomea na noti zinazochoma, lakini pale tu zinapokuwa kubwa.
+Joto au angavu, sauti kali, rekodi za zamani
+Huhamisha sauti nzima kuelekea noti za chini au za juu.
+Sauti yenye matope au butu? Nenda kushoto. Sauti nyembamba? Nenda kulia.
+Huinua noti za juu kabisa, kwa sauti iliyo wazi zaidi.
+Ngurumo hupunguza mvumo na vishindo vizito zaidi, pamoja na besi nzito. Rekodi ya zamani pia hupunguza noti za juu kabisa, penye mzomeo mwingi. Mzomeo na mikwaruzo ndani ya muziki vinabaki.
+Besi iliyobana, mikwaruzo kidogo, kamili zaidi sauti ikiwa chini
+Hubakisha pigo la ngoma na kufupisha mvumo unaofuata.
+Chini zaidi huathiri noti nzito tu. Juu zaidi inafaa spika ndogo. Unaisikia Kuongeza besi kunapopandishwa.
+Husaidia spika inapokwaruza au kuvuma kwenye ongezeko kubwa.
+Masikio hukosa besi sauti ikiwa ndogo. Hii inaongeza kidogo sauti ya media ikiwa chini, na kuiondoa unapoipandisha.
+Huchagua pale virtualizer inapofanya kazi. Kwanza pandisha virtualizer kwenye ukurasa wa Kisawazishi. Noti nzito zaidi daima hubaki katikati.
+Ongezeko hupanda kwa sekunde chache badala ya kuruka, hata muziki unapoanza tena baada ya mapumziko. Kulipunguza hufanya kazi mara moja kila wakati.
+Baada ya kusikiliza kwa muda huu kukiwa na ongezeko, ongezeko hupungua polepole, kwa nusu dB kila dakika. Dakika kumi za utulivu, au kuongeza ongezeko, hulirudisha. Hii haipimi ukubwa wa sauti masikioni mwako.
+Huzuia nyakati za sauti kubwa zaidi. Pole ni ndogo na safi zaidi. Kubwa ni kubwa kidogo na inaweza kukwaruza.
+Hupunguza kila kitu kwa kiasi ambacho kisawazishi au kuongeza besi kwako kwenye nguvu zaidi kinainua. Safi zaidi, lakini ndogo zaidi.
+Attack, release na thamani halisi za kidhibiti kikomo
+Attack ni kasi ya kuzuia sauti kubwa, na release ni kasi ya kuacha kuizuia. Masafa yaliyo kabla ya kidhibiti kikomo yanafuata kwa uwiano. Release fupi inaweza kusikika mbaya, na attack ndefu inaacha vilele vikwaruze.
+Washa kiongeza sauti kuona thamani ambazo simu inatumia.
+Imesomwa kutoka kwenye simu, kwa upande wa kushoto. Android haisemi ni kiasi gani kinazuiwa kwa wakati huu. Inafanya kazi kwa hatua za ms %1$.0f.
+%1$s: kuanzia %2$.1f dB, uwiano %3$.1f kwa 1, attack ms %4$.0f, release ms %5$.0f, inua %6$.1f dB
+Zana hizi hutoa sauti zake zenyewe, moja kwa wakati. Zinaanza kwa sauti ndogo, zinatumia sauti yako ya media, na zinasimama unapoondoka kwenye skrini hii. Kiongeza sauti kinasitishwa zinapocheza, isipokuwa pale ambapo ndicho unachojaribu.
+Sauti haikuweza kuchezwa. Huenda simu au programu nyingine inatumia njia ya kutoa.
+Jaribio lilikatizwa. Simu, programu nyingine, au badiliko la njia ya kutoa au sauti vinaweza kuwa sababu. Jaribu tena.
+Inasikiliza chumba kwanza. Tafadhali kaa kimya.
+Inasikiliza. Tafadhali kaa kimya na usisogeze simu.
+Sauti haikujitokeza vya kutosha juu ya sauti za chumba. Ongeza kidogo sauti ya media au tafuta mahali patulivu zaidi, kisha ujaribu tena.
+Hii ni kubwa mno kwa maikrofoni, hivyo matokeo yangekuwa si sahihi. Punguza sauti ya media na ujaribu tena.
+Hakikisha kila upande unacheza sauti yake
+Noti tatu hucheza upande unaochagua tu.
+Je, pande zote mbili zinacheza sawa, au mmoja ni mdogo? Huenda simu yako imewekwa kwenye sauti ya mono au usawa tofauti. Android haiiambii programu hii, lakini unaweza kuangalia katika mipangilio ya ufikivu. Spika nyingi za Bluetooth na baadhi ya simu zina spika moja tu.
+Noti moja, mpito, noti nzito, mitetemeko, na maji kwenye spika
+Mlio mmoja safi. Chagua urefu wake hapa chini. Milio ya juu inawekwa midogo ili kulinda masikio yako. Ikiwa husikii mlio wa juu sana, usiongeze sauti.
+Huteleza kutoka Hz 20 hadi 16000. Unaweza kusikia spika au masikio yako yanapoanzia na kuishia.
+Hushuka kutoka Hz 160 hadi 20. Gusa "Baki hapa" usipoisikia tena. Hiyo ni takriban noti ya chini kabisa unayoweza kusikia kwenye spika hii. Mkwaruzo badala ya noti unatokana na spika kulemewa.
+Hupanda polepole kutoka Hz 50 hadi 1000. Kitu kinapotetemeka, gusa "Baki hapa" na ushike vitu vya karibu hadi kikome. Unaweza kurekebisha urefu hapa chini.
+Mlio mzito wa sekunde 30, unaoweza kutikisa matone machache kutoka kwenye tundu la spika. Elekeza tundu chini. Ongeza ukubwa polepole. Haiwezi kukausha ndani ya simu, na hairekebishi uharibifu. Ikiwa simu imelowa kweli, izime na usiichaji.
+Tafuta pale spika hii inapoacha kuwa kubwa zaidi
+Inacheza mvumo wenye nguvu kama muziki na kupandisha ongezeko hatua kwa hatua, hadi kiwango cha juu unachoruhusu sasa. Maikrofoni inasikia ni kiasi gani sauti inaongezeka kweli. Inakuwa kubwa, hivyo usishike simu karibu na masikio. Baadaye ongezeko lako linakuwa kama awali. Hii inafanya kazi na spika ya simu yenyewe, kwa sauti ya media uliyo nayo sasa.
+Juu ya %1$s, spika hii karibu haiongezeki sauti. Hadi hapo unapata kweli %2$s.
+Iliendelea kuongezeka hadi mwisho, kwa %1$s kwa jumla. Kikomo hakikufikiwa kwa sauti hii ya media.
+Ongezeko haliifanyi spika hii iwe na sauti kubwa zaidi kwa sauti hii ya media. Tayari iko kwenye kikomo chake.
+Kiwango cha juu kimebadilishwa. Kinahusu pia vipokea sauti. Unaweza kukibadilisha katika Mipangilio.
+Maikrofoni inapendekeza mchoro wa kisawazishi
+Inacheza noti zote zenye nguvu sawa na kusikiliza zipi zinatoka kubwa mno au ndogo mno. Weka simu mahali unaposikilizia, katika chumba kimya. Maikrofoni za simu si vifaa vya kupimia: zina sauti yake zenyewe, ambayo hakuna anayeweza kuiondoa hapa. Hivyo chukua matokeo kama pa kuanzia na uamini masikio yako.
+Mchoro huu unasawazisha sehemu ya kile maikrofoni ilichosikia. Noti ambazo ni nzito mno kwa spika hazipandishwi.
+Kinachosikiwa na maikrofoni kinatumika kwa matokeo haya tu. Hakihifadhiwi, na programu hii haina ufikiaji wa intaneti.
+Inapendekeza mchoro mpole kwa masikio yako. Si kipimo cha kitabibu.
+Hiki si kipimo cha kitabibu na hakiwezi kugundua wala kuondoa uwezekano wa upotevu wa usikivu. Ikiwa una wasiwasi kuhusu usikivu wako, muone daktari.\n\nTumia vipokea sauti katika chumba kimya. Kila mlio unaanza kimya na kuongezeka kwa hatua ndogo. Gusa "Naisikia" mara tu unapoutambua. Kuna raundi 12 fupi. Usiposikia kitu, subiri tu. Matokeo yanategemea pia vipokea sauti vyako na hayahifadhiwi.
+Hakukuwa na cha kusikia bado. Mlio huohuo unaanza tena.
+Mchoro huu unainua kwa upole milio uliyoitambua kwa kuchelewa ukilinganisha na mingine.
+Baadhi ya majibu yako yalitofautiana sana, hivyo huenda si sahihi. Chumba tulivu zaidi kinasaidia.
+Rekodi spika yako bila na ikiwa na ongezeko
+Inacheza muziki kidogo mara mbili, kwanza bila kisha kwa ongezeko na kisawazishi chako cha sasa, na kurekodi zote mbili kwa maikrofoni. Kisha unaweza kuzilinganisha. Hii inafanya kazi na spika ya simu yenyewe.
+Kwa takriban sekunde 13, maikrofoni inarekodi kila kitu chumbani, pamoja na sauti za watu. Rekodi hazihifadhiwi: zinapotea unapoondoka kwenye skrini hii.
+Kwa kiongeza sauti ilikuwa %1$s ikilinganishwa na awali. Rekodi zote mbili zinacheza kwa mpangilio sawa, hivyo tofauti ni halisi.
+Sauti inafika kwa kuchelewa kiasi gani kwenye vipokea sauti vyako
+Spika ya simu inalia kwanza, kisha vipokea sauti au spika yako ya Bluetooth. Maikrofoni inasikia ya pili imechelewa kiasi gani. Shikilia kipokea sauti kimoja karibu kabisa na maikrofoni iliyo chini ya simu. Inachosikia kinatumika kwa matokeo tu na hakihifadhiwi.
+Unganisha vipokea sauti vya Bluetooth au vya waya kwanza.
+Inasikiliza vipokea sauti vyako. Endelea kushikilia kimoja kwenye maikrofoni.
+Takriban ms %1$d baada ya spika ya simu. Chini ya ms 40 ni vigumu mtu kutambua. Programu za video mara nyingi huficha ucheleweshaji, lakini michezo haiwezi.
+Milio haikusikika wazi kutoka kwa vyote viwili, hivyo hakuna matokeo. Ongeza sauti ya vyote kidogo na ujaribu tena, au tumia mwanga ulio chini.
+Bila maikrofoni: mwanga unawaka mara moja kwa sekunde. Sogeza kitelezi hadi mwako na mlio vije pamoja. Kisha kitelezi kinaonyesha ucheleweshaji, takriban ms 50 juu au chini.
+Jaribu mipangilio, au linganisha sauti ya vifaa viwili
+Kipande kifupi cha muziki kilichotengenezwa na programu hii kinacheza tena na tena. Matoleo yote yana ukubwa unaokaribiana, ili ulinganishe toni na si ukubwa wa sauti. Mipangilio yako inabaki ilivyo.
+Kila kipokea sauti au spika huhifadhi sauti yake. Linganisha viwili hapa. Unasikia kisawazishi, besi na besi nzito vyake kwenye kilichounganishwa sasa, si vipokea sauti vyenyewe.
+Hadi sasa ni kifaa kimoja tu chenye sauti yake. Unganisha kingine na ubadilishe sauti yake.
+%1$s: besi %2$d%%, besi nzito %3$d%%, surround %4$d%%
+Ni sehemu gani ya muziki iliongezwa sauti?
+Linganisha muziki wa asili na uliobadilishwa, kisha uchague sehemu inayojitokeza zaidi. Besi nzito ni ngumu kusikia kwenye spika ya simu, hivyo tumia vipokea sauti.
+Punguza besi au waimbaji ili ucheze pamoja
+Inapunguza sehemu moja ya muziki wote kwa kisawazishi, ili uweze kuipiga au kuiimba mwenyewe. Inakuwa ndogo lakini haitoweki, kwa sababu ala nyingine zinatumia masafa hayohayo. Hii inabaki imewashwa ukiondoka, hadi uirudishe.
+Mlio wa kurekebisha unacheza noti moja. Muziki mwingi hutumia A ya Hz 440.
+Bonyeza vibonye kadhaa pamoja kupata kodi. Bluetooth huvicheza kwa kuchelewa.
+Sauti thabiti ya kupumzikia, yenye kipima muda
+Ni kwa starehe tu. Si tiba ya matatizo ya usingizi, mlio masikioni au kitu kingine chochote. Iweke kwa sauti ndogo. Inasimama unapoondoka kwenye skrini hii, na kufifia muda unapoisha.
+Njia ya kutoa inayotumika na Android inasema nini kuihusu
+Kiwango cha kawaida ni cha njia kuu ya kutoa ya simu. Android haiambii programu ni kwa kiwango au ubora gani Bluetooth inatuma kweli.
+Chagua sehemu ya kubakisha. Inahifadhiwa kama rekodi mpya, na ya asili inabaki.
+Zote mbili hufuata masafa kwenye ukurasa wa Kuongeza sauti, hivyo zinayahitaji na hufanya kazi tu ukurasa huo ukiwa wazi.
+Ihifadhi kama mpangilio tayari, na utaipata tena kwa mguso mmoja.
+Hakuna simu kati ya hizo inayohitaji intaneti kwa hili. Bila kamera, unaweza kutuma maandishi kwa njia yoyote unayopenda.
+Changanua hii kwa kamera ya simu ile nyingine na unakili maandishi. Katika DownBooster huko, chagua “Mipangilio kutoka maandishi” na uyabandike.
+Umehifadhi mengi mno kwa msimbo wa QR. Yashiriki kama maandishi, au tumia “Hifadhi mipangilio yote” kupata faili.
+Maandishi hayo hayana mipangilio ya DownBooster ndani yake.
+DownBooster imetimiza mwaka mmoja zaidi leo. Asante kwa kuwa hapa.
 Kwa nini sauti haijaongezeka?
 Baadhi ya simu hupuuza madoido ya Android. Katika Mipangilio, badilisha njia ya kuongeza sauti iwe Ya juu, kisha tumia ukurasa wa Jaribio kupima tofauti.
 Kwa nini tofauti ni ndogo zaidi ya +12 dB?

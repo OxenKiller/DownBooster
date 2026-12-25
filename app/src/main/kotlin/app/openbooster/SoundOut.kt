@@ -73,6 +73,7 @@ class SoundOut(context: Context, private val rate: Int = RATE, content: Int = Au
      * [quick] answers faster, but Android may leave out effects. [device] is where to play instead of the usual output.
      */
     fun play(wave: Wave, quick: Boolean = false, device: AudioDeviceInfo? = null): Boolean {
+        Comfort.wake()
         if (!quietOthers()) return false
         val old = run
         if (old != null) synchronized(old) {

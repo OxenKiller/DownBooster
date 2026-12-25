@@ -449,7 +449,7 @@ class Panel(private val base: Context, private val type: Int, private val onHide
     }
 
     private fun action(label: Int, action: () -> Unit) = Button(context, null, 0, R.style.Quick).apply {
-        setText(label)
+        text = context.say(label)
         maxLines = 1
         setPadding(dp(6), 0, dp(6), 0)
         setAutoSizeTextTypeWithDefaults(TextView.AUTO_SIZE_TEXT_TYPE_NONE) // The panel grows with long words instead.

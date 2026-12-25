@@ -51,6 +51,7 @@ object Vibes {
     private val TURN_STRENGTH = intArrayOf(150, 205, 255)
     /** Shorter pauses would melt into one long buzz. */
     private const val TURN_EVERY_MS = 60L
+    private const val BEAT_MS = 35L
     private var turnedAt = 0L
 
     /** A control moved one step, to [level] from 0 to 1. The higher, the harder it is felt. */
@@ -67,6 +68,18 @@ object Vibes {
         // As a touch, so that the phone's own setting for touch vibration counts too.
         if (Build.VERSION.SDK_INT >= 33) vibrator.vibrate(effect, VibrationAttributes.createForUsage(VibrationAttributes.USAGE_TOUCH))
         else @Suppress("DEPRECATION") vibrator.vibrate(effect, AudioAttributes.Builder().setUsage(AudioAttributes.USAGE_ASSISTANCE_SONIFICATION).build())
+    }
+
+    /** A short push for a beat of the music, as strong as the vibration that the user chose. */
+    fun beat(c: Context, strength: Float) {
+        val chosen = Booster.vibration - 1
+        val vibrator = vibrator(c) ?: return
+        if (chosen !in TURN_MS.indices) return
+        val effect = VibrationEffect.createOneShot(
+            BEAT_MS, if (vibrator.hasAmplitudeControl()) (TURN_STRENGTH[chosen] * strength).toInt().coerceIn(1, 255) else VibrationEffect.DEFAULT_AMPLITUDE,
+        )
+        if (Build.VERSION.SDK_INT >= 33) vibrator.vibrate(effect, VibrationAttributes.createForUsage(VibrationAttributes.USAGE_MEDIA))
+        else @Suppress("DEPRECATION") vibrator.vibrate(effect, AudioAttributes.Builder().setUsage(AudioAttributes.USAGE_MEDIA).build())
     }
 
     fun available(c: Context) = vibrator(c)?.hasVibrator() == true

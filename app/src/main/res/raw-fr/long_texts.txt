@@ -71,7 +71,6 @@ Ce que change un appui sur + ou −. Le pas du volume s'applique aussi aux touch
 Coupe le son multimédia du haut-parleur quand le téléphone est en silencieux ou en vibreur. Fonctionne quand l'amplification ou le panneau des touches de volume est actif.
 Plus de bandes donnent un contrôle plus fin. La méthode Avancée les joue toutes ; les autres les adaptent aux bandes du téléphone. Les bandes les plus graves se chevauchent en partie sur certains téléphones.
 Facultatif. Uniquement pour baisser la sonnerie ou les notifications jusqu'au silence.
-Facultatif. Uniquement pour voir quelle appli est ouverte quand vous choisissez les applis à amplifier.
 Facultatif, et seul un ordinateur peut l'accorder. Trouve le son de chaque appli, pour les amplifier séparément.
 Dessinez sur la frise : de gauche à droite, 2 secondes ; plus haut, c'est plus fort. Ou composez avec les boutons, un dixième de seconde à la fois.
 Dessinez sur la frise : de gauche à droite, 2 secondes. Ce téléphone ne vibre qu'à une seule force : faible, moyenne et forte se ressentent pareil.
@@ -92,7 +91,6 @@ Connectez le téléphone à un ordinateur avec le débogage USB et lancez ceci l
 Facultatif. Uniquement si vous utilisez l'appli Shizuku : permet à DownBooster de lui demander les changements que vous choisissez.
 %1$s ne fonctionne peut-être pas : Android garde encore des effets d'avant l'arrêt de cette appli. Redémarrez le téléphone, ou amplifiez des applis séparément.
 Ajoutez-les, retirez-les ou déplacez-les. Sans Fermer, touchez n'importe où hors du panneau pour le fermer.
-Plusieurs applis à la fois, volume par appli, modificateur de voix
 Bouton flottant, panneau de son, touches de volume
 Signaler un problème, conseils, questions, licence
 Nombre de bandes, préréglages enregistrés, importer, copier
@@ -111,6 +109,336 @@ Bouton flottant désactivé. Vous pouvez le réactiver dans Paramètres.
 Bouton flottant masqué. Il revient quand vous ouvrez DownBooster.
 Un autre égaliseur est aussi actif pour %1$s. Il s'ajoute à vos choix ici : vos réglages peuvent sonner faux ou sembler sans effet. Désactivez-le dans les paramètres de %1$s, souvent sous Égaliseur, puis relancez la lecture.
 Tous les réglages, préréglages enregistrés, motifs de vibration et enregistrements vocaux seront supprimés, puis l'appli redémarrera comme si elle venait d'être installée. Cette action est irréversible. Exportez ou partagez d'abord ce que vous voulez garder. Les autorisations Android ne changent pas.
+Aucun autre appareil n'a encore son propre son. Les appareils Bluetooth et USB sont ajoutés quand vous changez le son pendant qu'ils jouent.
+Supprimer le son enregistré pour cet appareil ? La prochaine fois, il démarre avec votre son général pour son type.
+Ceci remplace tous vos paramètres et préréglages par ceux du fichier. Les enregistrements vocaux sont supprimés et l'amplification est désactivée.
+Voix claires est activé, et l'égaliseur avec
+Choisissez d'abord des préréglages, dans Boutons et gestes.
+Préréglage suivant passe de l'un à l'autre. On le trouve en tuile, en bouton et par un appui long sur l'icône de l'appli.
+Maintenez pour entendre l'original, à volume à peu près égal
+Plus fort paraît souvent meilleur, même quand ça ne l'est pas. Ceci joue le son original à peu près au même volume, pour comparer le son lui-même. Le volume est une estimation et peut différer. En cas de doute, l'original est un peu plus faible.
+Impossible avec cette méthode d'amplification et ces paramètres.
+Ce téléphone n'a pas de capteur de mouvement adapté.
+Son coupé. Montez le volume pour l'entendre à nouveau.
+Jusqu'à 100, c'est le volume multimédia. De 101 à 200, le volume est au maximum avec de plus en plus d'amplification.
+Pour qu'une touche par erreur n'arrête pas l'amplification.
+Avec la double touche, le panneau s'ouvre un instant plus tard après une simple touche.
+Glissez vite du bord vers le milieu de l'écran pour le préréglage suivant, ou dans l'autre sens pour le précédent. Faites glisser lentement pour déplacer le bouton.
+Le bouton mémorise sa place dans chaque appli. Nécessite l'accès aux données d'utilisation.
+Pour savoir quelle appli est ouverte, DownBooster a besoin de l'accès aux données d'utilisation. Il ne s'en sert que pour choisir la place du bouton, et rien ne quitte votre téléphone. Sur la page suivante, choisissez DownBooster et autorisez-le.
+Facultatif. Seulement pour voir quelle appli est ouverte quand vous choisissez les applis à amplifier, ou quand le bouton flottant a sa place dans chaque appli.
+Masquer les détails ne fonctionne que si votre téléphone cache les notifications privées sur l'écran verrouillé. Ne pas afficher fonctionne toujours tant qu'un verrouillage d'écran est défini.
+Choisissez jusqu'à trois boutons. Arrêter désactive DownBooster. La minuterie d'arrêt démarre à 30 minutes et chaque nouvelle touche en ajoute 10. Trop fort baisse aussitôt de 6 dB. J'entends mal active ou désactive Voix claires.
+Il n'y a de place que pour trois. Retirez-en un d'abord.
+Sinon, il ouvre le panneau de son. Il y a deux tuiles : l'une active et désactive l'amplification, l'autre passe au préréglage suivant. Ajoutez-les en modifiant les réglages rapides du téléphone.
+À 0% les widgets n'ont pas de fond. Il y a trois tailles.
+Secouez fermement le téléphone plusieurs fois. Pour réentendre, montez le volume. Ce geste et le suivant ne fonctionnent que si l'amplification est active, consomment un peu de batterie et, sur certains téléphones, s'arrêtent quand l'écran est éteint.
+Posez le téléphone une seconde sur son écran. Le reprendre ne relance pas le son, pour que rien ne soit soudain fort.
+Appuyez un instant sur les deux touches à la fois. Cela remplace lecture ou pause des raccourcis ci-dessus. Les maintenir plus longtemps reste réservé à Android.
+Dessinez dessus pour changer le son. Touchez le nom en dessous pour le préréglage suivant.
+Un appui long sur un curseur ou un bouton du panneau ne le déplace plus.
+Automatique ferme le panneau après quelques secondes si les touches de volume l'ont ouvert. Sinon, il reste jusqu'à une touche à l'extérieur.
+Chacun a ses propres paramètres. L'amplification n'est pas indiquée, car elle démarre à 0 sauf si DownBooster la mémorise. Les appareils avec leur propre nom peuvent différer.
+Copier ici reprend le son utilisé maintenant, sans l'amplification.
+Ceci remplace l'égaliseur, les basses et les autres réglages du son de %1$s par ceux utilisés maintenant.
+Au lieu de s'arrêter au milieu, elle attend la fin du morceau, 15 minutes au plus. Le lecteur doit indiquer à Android la durée du morceau ; la radio n'a pas de fin. L'amplification baisse quand même avant.
+Android n'indique la durée restante d'un morceau qu'aux applis qui peuvent voir les notifications. DownBooster n'en lit aucune : à partir d'Android 12, il demande même à Android de ne pas lui en envoyer. L'accès ne sert qu'à demander la durée et la position du morceau quand la minuterie va se terminer.\n\nChoisissez DownBooster dans la liste et autorisez-le.
+Vous sentez davantage les notes les plus graves. Les petits haut-parleurs ne peuvent pas les jouer et risquent de saturer.
+Moins de secousses graves, par exemple les explosions de films. Le reste devient plus propre.
+La batterie et la basse frappent plus fort. Trop, et ça résonne.
+La batterie et la basse sont plus légères. Trop peu, et le son est maigre.
+Les voix et instruments sonnent plus pleins et plus proches. Trop, et on dirait un téléphone.
+Les voix et instruments reculent. Trop peu, et le son est creux.
+Les mots sont plus faciles à comprendre. Trop, et c'est fatigant.
+Le son est plus doux et moins fatigant, mais les mots sont plus difficiles à comprendre.
+Les cymbales et les petits détails ressortent. Trop, et le son est agressif et siffle.
+Moins de sifflement et d'agressivité. Trop peu, et le son est terne.
+Cette courbe est plate, ou presque. Elle laisse le son tel quel.
+Basses +, les points précis et la correction du casque s'ajoutent à cette courbe. La fine ligne sur les barres montre le tout.
+Les haut-parleurs de téléphone ne peuvent pas jouer des notes aussi graves. Autant de basses peut les faire saturer. Un casque convient mieux.
+%1$s est relevé de %2$s. C'est très fort et peut saturer. La moitié sonne souvent mieux.
+Deux bandes voisines sont très éloignées, ce qui peut sonner peu naturel. « Lisser » dans les outils de courbe aide.
+Cette bande est verrouillée. Vous pouvez la déverrouiller dans les outils de courbe.
+Des courbes apparaissent ici quand vous les avez écoutées quelques secondes puis modifiées.
+Choisissez une oreille au-dessus des barres, puis modifiez sa courbe. Les préréglages et les outils de courbe ne changent alors que cette oreille. Les points précis et la correction du casque valent pour les deux. Pour distinguer les oreilles, la musique doit être en stéréo.
+Lignes inutilisables par DownBooster et ignorées : %1$d. Le résultat peut différer de l'original.
+Chaque casque modifie un peu le son. Une correction faite à partir de mesures compense cela. Elle agit sous votre propre égaliseur, votre courbe reste donc telle quelle. Elle reste aussi active quand l'égaliseur est désactivé.
+Enregistrée seulement pour %1$s, connecté maintenant.
+Enregistrée pour ce type de connexion. Le téléphone ne sait pas quel casque c'est, les autres qu'il ne peut pas nommer reçoivent donc la même correction.
+Le son sort maintenant du haut-parleur du téléphone. Connectez d'abord votre casque, sinon la correction est enregistrée pour le haut-parleur.
+%1$s. Filtres ou points : %2$d. Tout est baissé de %3$.1f dB, pour que la correction ne puisse rendre aucun son plus fort.
+Ceci ne contient aucun réglage ParametricEQ ni GraphicEQ.
+Le projet libre AutoEq propose des corrections pour des milliers de casques. Trouvez-y votre modèle exact et copiez son texte ParametricEQ ou GraphicEQ, ou enregistrez le fichier. DownBooster lui-même ne va jamais en ligne.
+Faites glisser un point là où vous voulez changer le son. Touchez-le deux fois pour le remettre à 0. Les points fonctionnent avec vos bandes d'égaliseur.
+Les vrais téléphones travaillent par pas d'environ 94 Hz, certains de 47 Hz. Sous environ 300 Hz, la zone ombrée, les petits détails ne peuvent donc pas être gardés : les formes étroites s'élargissent et faiblissent, et les voisines se fondent.
+Courbe avec points précis : %1$d. Utilisez les commandes ci-dessous.
+Baissez ceci d'autant que monte votre point le plus haut. La musique forte garde alors sa force sans saturation.
+Un problème de son ? Corrigez-le pas à pas
+Écoutez une musique ou une vidéo que vous connaissez bien. Choisissez une chose et vous entendez aussitôt le changement. Rien n'est perdu : vous pouvez toujours revenir en arrière.
+Rien ne joue. Lancez d'abord de la musique, sinon vous n'entendrez pas le changement.
+Rien ne peut changer ici. Les bandes sont verrouillées, ou déjà au maximum.
+Vous l'entendez avec le changement. Écouter avant
+Vous l'entendez comme avant. Écouter le changement
+Est-ce mieux ? Écoutez ce qui vous gênait. Un son moins fort peut sembler moins bon au début.
+Activer aussi Voix claires, qui relève les paroles faibles
+La basse bourdonne et couvre le reste. Ceci baisse les notes qui résonnent.
+Tout se mélange, comme derrière un rideau. Ceci crée de l'espace entre basses et voix.
+La batterie et la basse manquent. Les haut-parleurs de téléphone ne jouent pas les notes graves, donc ceci relève les plus graves qu'ils savent jouer.
+La musique ou le bruit couvre les mots. Ceci relève ce qui rend les mots clairs et baisse ce qui les couvre.
+Le son est petit et sans chaleur. Ceci remplit la zone des voix et des instruments.
+Les voix sonnent comprimées, comme nasales. Ceci baisse le milieu du son.
+Les passages forts font mal ou fatiguent. Ceci adoucit la zone où l'oreille est la plus sensible.
+Chaque « s » et chaque cymbale ressortent. Ceci ne baisse que cette zone étroite.
+Le son semble sous une couverture. Ceci ramène les détails aigus.
+Contraste, commandes plus grandes, une main, moins de mouvement
+Pour les personnes qui distinguent mal certaines couleurs. La partie forte d'un indicateur reçoit aussi des rayures ou une ligne plus épaisse. Cela concerne les images du spectre « Crête et moyenne » et « Aiguille ».
+Textes et boutons de cette appli. Sur un écran étroit, ils ne grandissent que tant que tout rentre encore.
+Plus facile à atteindre quand on tient le téléphone d'une main.
+Utilise la place d'une tablette, ou d'un téléphone sur le côté. Rien ne change sur un écran étroit.
+Glissez vite sur le côté, partout sauf sur un curseur ou un cadran.
+Avec un clavier : gauche et droite déplacent un curseur, Page haut et Page bas plus loin, et Origine le met au minimum. Ctrl avec 1, 2, 3 ou 4 ouvre un onglet.
+Un thème pour le mode clair, un autre pour le mode sombre
+Choisissez une image et votre thème prend ses couleurs. L'image elle-même n'est pas conservée.
+Un fichier contient les couleurs et les images des cadrans et du spectre. Un fichier dont les couleurs cacheraient quelque chose n'est pas accepté.
+Ceci remplace le thème que vous avez créé.
+Icône, lézard, jours spéciaux, image de démarrage
+L'écran d'accueil peut avoir besoin d'un moment. Si vous y aviez placé l'icône vous-même, il faudra peut-être la replacer.
+Vit sous la page Amplification et marche jusqu'à votre niveau d'amplification. Il dort quand l'amplification est désactivée et protège ses oreilles quand elle est très haute. Il danse aussi comme image du spectre et se pose sur le panneau de son. Chaque thème a son propre lézard.
+Quelques secondes de neige, chauves-souris, cœurs ou confettis à l'ouverture de l'appli : en décembre et début janvier, fin octobre, le 14 février et au Nouvel An.
+Toutes les images suivent la musique telle qu'elle est avant l'amplification. « Crête et moyenne », « Aiguille », « Volcan » et « Lézard danseur » montrent son volume, les autres ses graves et ses aigus.
+Affiche l'amplification de 0 à 11 au lieu du pourcentage. Ce n'est pas plus fort qu'avant.
+Les sons de touche de votre téléphone, à chaque cran. Muet quand le téléphone l'est.
+Compté à partir du moment où vous l'activez, et seulement sur ce téléphone. Les durées sont approximatives.
+Il peut se passer quelque chose quand vous tournez le cadran pile sur 100% ou tout en haut. Cela ne change rien au son.
+Écran de chargement ignoré. Il n'y avait rien à charger.
+Quand un effet ne marche pas, un petit poème vient d'abord. La vraie raison est toujours en dessous.
+Tout est réglé. Il n'y a plus rien à faire ici.\n\nFermez l'appli, mettez un morceau que vous aimez et ne regardez pas les curseurs pendant toute la chanson.
+DownBooster\nFait pendant le temps libre, gratuit pour tous.\n\nAvec\nTrois barres rouges\nUn lézard\n\nGrâce à\nAndroid, Kotlin et Shizuku\n\nEt surtout\nVous, et les créateurs de la musique que vous allez écouter.\n\nAucune pub n'a été regardée pour créer cette appli.
+Pour regarder des séries, la parole d'abord
+Pour les jeux : moins de grondement, plus de la zone des bruits de pas
+Pour la pluie et autres sons pour s'endormir, sans le sifflement
+Détendu, quand il n'y a rien à couvrir
+Retire un peu du son creux de la tasse
+Redonne de la clarté quand le haut-parleur est couvert
+Redonne la clarté qu'une coque enlève
+Ça monte, avec un minuscule haut-parleur au plafond
+Rien trouvé. Essayez un autre mot, comme basses, chaud, clair ou doux.
+Activez d'abord l'amplification. Vous pourrez alors écouter un préréglage sans le choisir.
+Régler aussi basses, virtualiseur et Voix claires comme maintenant
+Enregistrer aussi basses, virtualiseur et Voix claires
+Collez un préréglage partagé, une courbe GraphicEQ ou une liste de filtres d'Equalizer APO ou AutoEq.
+Ce texte ne contient aucun préréglage utilisable.
+Désormais, les préréglages qui seraient plus forts sont baissés. De combien est une estimation, car cela dépend de votre musique et de votre haut-parleur. Rien n'est rendu plus fort.
+Scannez ceci avec l'appareil photo d'un autre téléphone et copiez le texte. Dans son DownBooster, ouvrez Préréglages, touchez le menu en haut et choisissez Ajouter depuis un texte. Les notes ne sont pas partagées.
+Ce préréglage est trop long pour un code QR. Vous pouvez le partager en texte.
+L'import lit les fichiers de DownBooster, les courbes GraphicEQ et les listes de filtres d'Equalizer APO et AutoEq.
+Touchez un préréglage pour l'utiliser.\n\nMaintenez-le pour l'écouter. Relâchez et votre son revient.\n\nLes trois points à côté d'un préréglage donnent tout le reste, comme les favoris, le partage et les dossiers.\n\nLa recherche trouve les noms, notes et dossiers, et aussi des mots pour le son : basses, profond, chaud, clair, brillant, doux, léger ou calme.\n\nLes préréglages de lieux et situations sont des points de départ. Ils ne sont pas mesurés sur votre téléphone.
+Une scène est un son avec un nom. Les règles peuvent changer le son toutes seules, mais seulement quand l'amplification est active. Sinon, rien ici ne fait quoi que ce soit.
+Rien n'a changé le son tout seul depuis le démarrage de l'appli.
+Vous avez changé le son vous-même, il reste donc ainsi
+L'amplification utilisée la dernière fois à ce volume
+Enregistrer amplification, égaliseur et volumes ensemble
+Touchez une scène pour l'utiliser, la modifier ou la supprimer. Chaque scène arrive en fondu sur deux secondes.
+Supprimer cette scène ? Les règles qui l'utilisent sont aussi supprimées.
+L'amplification est plus basse que dans la scène, à cause du maximum que vous autorisez maintenant.
+Android n'a pas permis de changer l'un des volumes. Ne pas déranger peut en être la cause.
+Un peu plus fort, avec des basses et des voix plus nettes malgré le bruit de la route. Choisissez-la avant de conduire.
+Relève les paroles faibles et baisse le grondement, pour des conférences et cours enregistrés de loin.
+Égalise la voix du lecteur et adoucit les sons agressifs, pour écouter longtemps.
+Sans amplification, pour que les passages faibles et forts restent aussi différents qu'à l'enregistrement.
+Plus de basses et un peu d'amplification. L'amplification ne peut pas dépasser +6 dB tant que vous n'avez pas choisi une autre scène ou désactivé l'amplification. Le volume réel dépend encore de votre haut-parleur, gardez donc vos distances.
+Rend les voix très faibles plus audibles. Les sons forts soudains sont retenus, mais pas complètement, commencez donc à faible volume.
+Ni amplification ni basses en plus, car vos appareils auditifs adaptent déjà le son. Seuls les écarts entre paroles faibles et fortes sont réduits. Ce n'est pas un réglage médical.
+Quand plusieurs règles conviennent, la plus haute de la liste compte. Déplacez-la avec les flèches. Quand une règle se termine, votre son revient. Si vous changez le son vous-même, votre changement reste.
+Les règles n'amplifient jamais au-delà de +12 dB, et le son monte lentement. Pour économiser la batterie, DownBooster ne regarde quelle appli est ouverte que lorsqu'un son démarre. Chaque appli dit elle-même quel type de son elle joue, et certaines se trompent ou ne le disent pas.
+Pour savoir quelle appli est ouverte, DownBooster a besoin de l'« accès aux données d'utilisation ». Vous l'activez dans les paramètres du téléphone. Ce qu'il voit reste sur ce téléphone.
+Le début et la fin ne peuvent pas être identiques.
+Ensuite, tout redevient comme avant. Si vous changez le son entre-temps, votre changement reste et la durée ne compte plus.
+Pour prêter votre téléphone. Les changements d'amplification, d'égaliseur et d'effets ne sont pas enregistrés, et votre son revient quand vous désactivez ce mode. Les règles attendent. Les volumes et autres paramètres ne sont pas protégés.
+Pause pour les appels, repos des oreilles, batterie
+Aussi pour les appels par internet. Sur Android 11 et antérieur, seuls les appels qui interrompent une lecture sont détectés.
+Mémorise l'amplification choisie à chaque volume et la rétablit lentement quand vous revenez à ce volume, jusqu'à +12 dB. Désactiver cette option les oublie.
+Compte le temps pendant lequel quelque chose joue avec l'amplification active. Une pause de 10 minutes le remet à zéro. Cela ne mesure pas le volume.
+Les notifications de DownBooster sont désactivées, les rappels ne peuvent donc pas s'afficher.
+Vous écoutez depuis environ %1$d minutes. Un peu de calme fait du bien à vos oreilles.
+Rien n'a joué depuis environ %1$d minutes.
+Chaque appareil peut avoir sa propre amplification maximale.
+Limite l'amplification sur tous les appareils. L'égaliseur ne peut que baisser les sons, et Basses + reste désactivé. Cette page, vos appareils, la réinitialisation et la restauration exigent le PIN. Ce que l'enfant change au son est oublié quand vous désactivez le verrou.\n\nCela ne limite pas le volume du téléphone, et une personne qui peut ouvrir les paramètres du téléphone peut supprimer l'appli ou ses données.
+Au moins 4 chiffres. Si vous l'oubliez, la seule solution est de supprimer les données de l'appli dans les paramètres du téléphone, ce qui efface tout ce que vous avez enregistré ici.
+Les deux PIN sont différents. Rien n'a été verrouillé.
+Le verrou enfant n'autorise pas plus de %1$s.
+Vous avez limité cet appareil à %1$s dans Mes appareils.
+Chaque appareil garde son propre son. Touchez-en un pour changer son nom, limiter son amplification ou partager un son. Les appareils Bluetooth et USB apparaissent quand vous changez le son pendant qu'ils jouent.
+Cet appareil utilisera désormais le son de l'autre, et le sien est supprimé. Les changements sur l'un comptent pour les deux.
+Ce avec quoi un appareil Bluetooth ou USB démarre à sa première utilisation.
+Permet à une appli d'automatisation de contrôler l'amplification. Seules les applis à qui vous donnez la clé secrète le peuvent, et jamais au-delà de +12 dB.
+Dans l'autre appli, envoyez un intent en broadcast :\n\nAction : %1$s\nPackage : %2$s\nClass : %3$s\nExtra « key » : %4$s\nExtra « do » : un de ces mots\nExtra « value » : seulement si indiqué\n\non : activer l'amplification\noff : la désactiver\npause, resume : arrêter et reprendre\nboost : value est l'amplification en dB, de 0 à 12\nscene : value est le nom d'une scène\ntimer : value est le nombre de minutes avant l'arrêt, 0 pour jamais\n\nNe donnez la clé à personne d'autre. Les commandes sont refusées en mode invité et avec le verrou enfant. Android interdit souvent d'activer l'amplification quand DownBooster est en arrière-plan ; tout le reste marche une fois activée. Vous voyez ce qui s'est passé dans « Pourquoi le son a-t-il changé ? ».
+Créer une nouvelle clé (l'ancienne ne marche plus)
+Une commande d'une autre appli a échoué : %1$s
+Une autre appli a envoyé une commande avec une mauvaise clé. Elle a été refusée.
+Volume par appli, scènes, règles, verrou enfant, modificateur de voix
+• Nouveaux outils : affinez le son, corrigez pas à pas un son brouillé ou sifflant, courbes séparées par oreille, points précis et correction du casque.\n\n• La liste des préréglages en a plus, avec recherche, dossiers et codes QR pour les partager.\n\n• Scènes et règles changent le son selon l'appli, l'appareil ou l'heure. Un verrou enfant limite l'amplification.\n\n• « Pourquoi aucun son ? » dans les Paramètres cherche la cause et vous guide vers la solution.\n\n• La page Test trouve un bruit parasite, mesure la latence Bluetooth, règle le haut-parleur et bien plus.\n\n• La minuterie peut laisser finir le morceau. Notification, widgets, tuiles et bouton flottant en font plus.\n\n• On peut chercher dans les paramètres. Maintenez-en un pour voir son rôle. Un point marque vos changements.\n\n• Les sauvegardes peuvent avoir un mot de passe, et l'appli garde une copie de vos paramètres avant chaque mise à jour.\n\n• Nouveau : mode simple, réglage facile, plus de thèmes, de cadrans et d'images du spectre, et un lézard.
+Maintenez un paramètre pour voir son rôle. Un point marque vos changements.
+Sauvegarder, restaurer, voir vos changements, réinitialiser
+Ceux-ci diffèrent d'une nouvelle installation. Touchez-en un pour le découvrir ou le remettre.
+Tous les paramètres sont comme dans une nouvelle installation.
+Jusqu'où va le réglage de l'amplification. Au-delà de +12 dB le son peut saturer, et cela peut abîmer votre audition et votre haut-parleur.
+La force de Basses + et des infrabasses quand leurs réglages sont à 100%.
+Affiche un avertissement avant que l'amplification dépasse +12 dB pour la première fois. Tant que vous ne l'acceptez pas, elle s'arrête là.
+La force de vibration du téléphone quand vous tournez une commande.
+Couleurs plus marquées pour le texte, les bordures et les commandes.
+Le grand texte affiche le pourcentage et le petit les dB. Normalement c'est l'inverse.
+Boutons lecture, pause, suivant et précédent en bas des pages Amplification et Égaliseur.
+Des curseurs plus hauts sont plus faciles à régler précisément. Des plus petits laissent plus de place au reste.
+L'apparence du panneau de son. Aucun effet sur le son.
+N'affiche que le réglage de l'amplification et l'interrupteur marche/arrêt. Vos autres paramètres restent tels quels.
+Économise un peu de batterie : pas de barres de spectre, de lumière qui respire ni de pages animées. Le son reste le même.
+Laissez cette page ouverte pendant vos essais. Elle continue de chercher.
+Rien trouvé qui rende ce téléphone muet. Le volume dans l'appli qui joue, ou la vidéo elle-même, est peut-être à zéro.
+DownBooster a coupé le volume multimédia car le téléphone est en silencieux ou en vibreur.
+Ne pas déranger est réglé sur le silence total. Il bloque aussi la musique.
+Un appel, ou une appli qui utilise le micro comme un appel, est en cours. La musique peut être muette ou très faible jusqu'à la fin.
+Le son va vers %1$s, pas vers le haut-parleur du téléphone. Est-il allumé, près de vous et assez fort ?
+Le son va vers un câble ou un appareil USB, pas vers le haut-parleur du téléphone. Débranchez puis rebranchez la fiche. Si rien n'est branché, il y a peut-être de la poussière dans la prise.
+Vous avez mis le volume de %1$s à zéro dans DownBooster.
+La balance est tout à gauche. Le côté droit est muet ou presque.
+La balance est tout à droite. Le côté gauche est muet ou presque.
+Android joue la même chose des deux côtés (audio mono), le son surround et la courbe de l'oreille droite ne s'entendent donc pas comme prévu.
+La balance d'Android n'est pas au centre. Elle s'ajoute à la balance de cette appli.
+L'égaliseur rend tout beaucoup plus faible.
+« %1$s » fonctionnait sur ce téléphone. Une autre méthode d'amplification est utilisée maintenant.
+L'amplification est en pause. Vous entendez le son original.
+DownBooster est désactivé, il ne change donc rien au son pour l'instant.
+Met les autres applis en pause quelques secondes. Si vous entendez un bourdonnement, ce téléphone marche, et la cause est dans l'appli qui devrait jouer.
+Le son de test ne peut pas jouer maintenant. Il y a peut-être un appel.
+Si le son de test est aussi muet, redémarrez le téléphone. Ensuite, essayez sans casque et sans coque couvrant le haut-parleur.
+Retire tous les effets de DownBooster et les recrée. Vos paramètres restent. Le son revient lentement.
+DownBooster est désactivé, il n'a donc aucun effet qui pourrait être en panne. Activez-le d'abord si l'amplification manque.
+Tous les effets ont été retirés et recréés. Cela aide quand le téléphone ou une autre appli les a perturbés.
+Le téléphone les a tous acceptés. Si vous n'entendez toujours aucune différence, utilisez la page Test.
+Le problème persiste. Fermez les autres applis audio ou redémarrez le téléphone. Si cela n'aide pas, veuillez le signaler.
+Les derniers plantages, du plus récent au plus ancien. Cela reste sur votre téléphone sauf si vous le partagez.
+DownBooster a planté deux fois juste après le démarrage. Un de vos paramètres en est peut-être la cause, il fonctionne donc comme s'il était neuf. Vos paramètres sont toujours enregistrés, mais pas utilisés. Les changements faits maintenant sont perdus quand vous démarrez normalement.\n\nVous pouvez réessayer vos paramètres, ou revenir à une copie antérieure.
+DownBooster garde lui-même des copies avant chaque mise à jour et chaque restauration. Elles restent sur ce téléphone.
+Il n'y a pas encore de copie. La première est faite avant la prochaine mise à jour de l'appli.
+Une copie de vos paramètres n'a pas pu être enregistrée. Le stockage est peut-être plein. Vos paramètres n'ont pas été modifiés.
+Avec un mot de passe, personne ne peut lire le fichier sans lui. Si vous l'oubliez, le fichier ne pourra plus être ouvert. Laissez les deux champs vides pour enregistrer sans mot de passe.
+Les deux mots de passe sont différents. Rien n'a été enregistré.
+Rien n'a été enregistré, car le mot de passe a été oublié entre-temps. Veuillez réessayer. Vous pouvez supprimer le fichier vide.
+Amplification et son (sorties et appareils : %1$d)
+Voici le contenu du fichier. Ce que vous choisissez remplace ce que vous avez, le reste demeure. L'appli redémarre avec l'amplification désactivée. Une copie de vos paramètres actuels est gardée sous « Paramètres antérieurs ».
+Rien n'a été choisi, donc rien n'a changé.
+« %1$s » a été fait pour %2$s. Il peut mal sonner ici.
+Une mise à jour peut changer la façon dont un téléphone traite les effets sonores. Le test montre si l'amplification atteint toujours votre haut-parleur.
+Lancez de la musique. Puis tournez lentement la grande commande jusqu'à ce que ce soit assez fort. L'interrupteur en haut active et désactive tout.
+Allez-y doucement. Un son très fort peut abîmer votre audition et le haut-parleur. S'il grésille, baissez un peu l'amplification.
+Aucun son, ou aucune différence ? Touchez la roue dentée en haut, puis « Pourquoi aucun son ? ».\n\nQuelque chose est dur à entendre, comme la parole ? Le réglage facile pose quelques questions et règle le son pour vous.
+DownBooster en une page\n\n1. Lancez une musique ou une vidéo.\n2. Ouvrez DownBooster et tournez la grande commande jusqu'à ce que ce soit assez fort. 0 dB est le son normal.\n3. L'interrupteur en haut active et désactive l'amplification. « Écouter l'original » permet de comparer.\n4. Égaliseur : choisissez un préréglage, ou réglez vous-même les sons graves et aigus.\n5. Du mal à suivre les paroles ? Sur la page Égaliseur, touchez « Faible et fort » et choisissez « Voix claires ».\n6. L'amplification continue quand vous quittez l'appli. Sa notification a des boutons plus fort, moins fort et arrêter.\n7. Aucun son ? Touchez la roue dentée, puis « Pourquoi aucun son ? ».\n\nAttention : un son fort pendant longtemps abîme l'audition. S'il grésille, baissez.\n\nDownBooster est gratuit, sans publicité et ne peut pas utiliser internet.
+Demande ce que vous entendez mal et règle l'égaliseur pour cela. Ce n'est pas un test auditif.
+L'égaliseur sera réglé pour cela. Il remplace votre courbe pour la sortie utilisée. L'amplification reste telle quelle.
+Droite plus faible, pour que la gauche ressorte
+Gauche plus faible, pour que la droite ressorte
+Lancez quelque chose que vous connaissez et écoutez un moment. Vous pourrez tout changer plus tard sur la page Égaliseur.
+La musique et les films mettent des sons différents à gauche et à droite. Avec une seule oreille, ou un seul écouteur, vous en manquez certains.\n\nAndroid peut réunir les deux côtés : ouvrez les paramètres d'accessibilité et activez « Audio mono ». C'est souvent sous Audition ou Audio.\n\nN'utilisez pas la balance pour cela. Elle baisse seulement un côté et ne transfère pas ses sons vers l'autre.\n\nSi votre audition a soudainement baissé, consultez un médecin sans attendre.
+Après une heure d'écoute avec amplification, une notification propose une pause. Dix minutes de calme remettent l'heure à zéro. La page Scènes propose d'autres durées.
+Changez une chose à la fois et écoutez. Le haut-parleur et chaque casque mémorisent leurs propres réglages. Seules les basses plus pleines à faible volume valent pour tous.
+L'égaliseur est désactivé, donc la plupart de ceci ne s'entend pas. Activez-le en haut de la page Égaliseur.
+Ce téléphone n'a pas l'effet nécessaire à ces commandes.
+Ce téléphone ne peut pas traiter séparément des zones du son. « Adoucir les sons agressifs » et « Basses fermes » ici, et « Faible et fort » sur la page Égaliseur, ne font donc rien. Le reste marche.
+Ceci annule ce que vous avez choisi ici pour le haut-parleur ou casque utilisé. Les basses plus pleines à faible volume restent telles quelles.
+Les passages faibles et forts restent tels qu'ils ont été faits.
+Aide un peu les paroles faibles et laisse la musique presque telle quelle.
+Pour les lieux bruyants et les paroles difficiles à suivre. La musique paraît plate.
+Pour podcasts et livres audio. Relève la parole et baisse le grondement et le sifflement autour. Pas fait pour la musique.
+Retient les explosions et relève la parole, pour ne plus toucher au volume.
+Égalise lentement les morceaux faibles et forts. Il ne peut pas prévoir le suivant, les premières secondes peuvent donc différer.
+Relève les passages doux, comme en musique classique. Le bruit de fond devient aussi plus fort.
+Retient les « s » sifflants et les notes perçantes, mais seulement quand ils sont forts.
+Chaud ou brillant, sons agressifs, vieux enregistrements
+Décale tout le son vers les graves ou les aigus.
+Son brouillé ou terne ? Allez à gauche. Son maigre ? Allez à droite.
+Relève les notes les plus hautes, pour un son plus ouvert.
+Grondement baisse les bourdonnements et coups les plus graves, et les infrabasses avec. Vieil enregistrement baisse aussi les notes les plus hautes, où est la plupart du souffle. Le souffle et les craquements dans la musique restent.
+Basses fermes, moins de grésillements, plus plein à faible volume
+Garde la frappe de la grosse caisse et raccourcit la résonance qui suit.
+Plus bas n'agit que sur les notes graves. Plus haut convient aux petits haut-parleurs. On l'entend quand Basses + est monté.
+Aide quand un haut-parleur grésille ou bourdonne à forte amplification.
+L'oreille perçoit mal les basses quand le son est faible. Ceci en ajoute quand le volume multimédia est bas, et les retire quand vous montez.
+Choisit où agit le virtualiseur. Montez d'abord le virtualiseur sur la page Égaliseur. Les notes les plus graves restent toujours au milieu.
+L'amplification monte en quelques secondes au lieu de sauter, aussi quand la musique reprend après une pause. La baisser agit toujours aussitôt.
+Après ce temps d'écoute avec amplification, elle baisse lentement, d'un demi-dB par minute. Dix minutes de calme, ou remonter l'amplification, la rétablissent. Cela ne mesure pas le volume à vos oreilles.
+Retient les moments les plus forts. Doux est plus faible et plus propre. Fort est un peu plus fort et peut grésiller.
+Baisse tout d'autant que votre plus forte hausse d'égaliseur ou de basses. Plus propre, mais moins fort.
+Attaque, relâchement et valeurs réelles du limiteur
+L'attaque est la vitesse à laquelle un son fort est retenu, le relâchement celle à laquelle cela s'arrête. Les zones avant le limiteur suivent en proportion. Un relâchement court peut sonner rugueux, et une attaque longue laisse grésiller les crêtes.
+Activez l'amplification pour voir les valeurs utilisées par le téléphone.
+Lu depuis le téléphone, pour le côté gauche. Android ne dit pas combien est retenu en ce moment. Fonctionne par pas de %1$.0f ms.
+%1$s : à partir de %2$.1f dB, ratio %3$.1f pour 1, attaque %4$.0f ms, relâchement %5$.0f ms, gain %6$.1f dB
+Ces outils produisent leurs propres sons, un à la fois. Ils démarrent doucement, utilisent votre volume multimédia et s'arrêtent quand vous quittez cet écran. L'amplification est en pause pendant qu'ils jouent, sauf si c'est elle que vous testez.
+Le son n'a pas pu être joué. Un appel ou une autre appli utilise peut-être la sortie.
+Le test a été interrompu. Un appel, une autre appli ou un changement de sortie ou de volume peut en être la cause. Réessayez.
+Écoute de la pièce d'abord. Silence, s'il vous plaît.
+Écoute en cours. Silence, et ne bougez pas le téléphone.
+Le son ne ressortait pas assez du bruit de la pièce. Montez un peu le volume multimédia ou trouvez un endroit plus calme, puis réessayez.
+C'est trop fort pour le micro, le résultat serait donc faux. Baissez le volume multimédia et réessayez.
+Vérifier que chaque côté joue son propre son
+Trois notes jouent seulement du côté que vous choisissez.
+Les deux côtés jouent-ils pareil, ou l'un est-il plus faible ? Votre téléphone est peut-être en son mono ou avec une autre balance. Android ne le dit pas à cette appli, mais vous pouvez regarder dans les paramètres d'accessibilité. Beaucoup d'enceintes Bluetooth et certains téléphones n'ont qu'un haut-parleur.
+Une note, un balayage, des graves, des bruits parasites et l'eau dans le haut-parleur
+Un seul son pur. Choisissez sa hauteur ci-dessous. Les sons aigus sont plus faibles pour protéger vos oreilles. Si vous n'entendez pas un son très aigu, ne montez pas le volume.
+Glisse de 20 à 16000 Hz. Vous entendez où commencent et finissent votre haut-parleur ou vos oreilles.
+Descend de 160 à 20 Hz. Touchez « Rester ici » quand vous ne l'entendez plus. C'est à peu près la note la plus grave audible sur ce haut-parleur. Un bourdonnement au lieu d'une note vient d'un haut-parleur qui peine.
+Monte lentement de 50 à 1000 Hz. Quand quelque chose vibre, touchez « Rester ici » et touchez les objets proches jusqu'à ce que ça cesse. Vous pouvez affiner la hauteur ci-dessous.
+Un son grave de 30 secondes, qui peut chasser quelques gouttes de l'ouverture du haut-parleur. Tenez l'ouverture vers le bas. Montez lentement le volume. Cela ne peut pas sécher l'intérieur du téléphone et ne répare pas les dégâts. Si le téléphone a été très mouillé, éteignez-le et ne le chargez pas.
+Trouver où ce haut-parleur cesse de gagner en volume
+Joue un bourdonnement aussi fort que de la musique et monte l'amplification pas à pas, jusqu'au maximum autorisé maintenant. Le micro entend de combien le son monte réellement. Cela devient fort, n'approchez pas le téléphone de vos oreilles. Ensuite, votre amplification redevient comme avant. Fonctionne avec le haut-parleur du téléphone, au volume multimédia actuel.
+Au-delà de %1$s, ce haut-parleur ne gagne presque plus en volume. Jusque-là, vous gagnez réellement %2$s.
+Le son a monté jusqu'au bout, de %1$s au total. La limite n'a pas été atteinte à ce volume multimédia.
+L'amplification ne rend pas ce haut-parleur plus fort à ce volume multimédia. Il est déjà à sa limite.
+Amplification maximale modifiée. Elle vaut aussi pour le casque. Vous pouvez la changer dans les Paramètres.
+Le micro propose une courbe d'égaliseur
+Joue des notes toutes aussi fortes et écoute lesquelles ressortent trop ou pas assez. Placez le téléphone là où vous écoutez, dans une pièce calme. Les micros de téléphone ne sont pas des instruments de mesure : ils ont leur propre son, que personne ne peut soustraire ici. Prenez donc le résultat comme point de départ et fiez-vous à vos oreilles.
+Cette courbe compense une partie de ce que le micro a entendu. Les notes trop graves pour le haut-parleur ne sont pas relevées.
+Ce que le micro entend ne sert qu'à ce résultat. Ce n'est pas enregistré, et cette appli n'a pas accès à internet.
+Propose une courbe douce pour vos oreilles. Pas un test médical.
+Ceci n'est pas un test médical et ne peut ni détecter ni exclure une perte auditive. Si votre audition vous inquiète, consultez un médecin.\n\nUtilisez un casque dans une pièce calme. Chaque son commence muet et monte par petits pas. Touchez « Je l'entends » dès que vous le percevez. Il y a 12 courtes manches. Si vous n'entendez rien, attendez. Le résultat dépend aussi de votre casque et n'est pas enregistré.
+Il n'y avait encore rien à entendre. Le même son recommence.
+Cette courbe relève doucement les sons que vous avez perçus tard par rapport aux autres.
+Certaines réponses étaient très éloignées, le résultat peut donc être faux. Une pièce plus calme aide.
+Enregistrer votre haut-parleur sans et avec amplification
+Joue un peu de musique deux fois, d'abord sans puis avec votre amplification et égaliseur actuels, et enregistre les deux avec le micro. Vous pouvez ensuite les comparer. Fonctionne avec le haut-parleur du téléphone.
+Pendant environ 13 secondes, le micro enregistre tout dans la pièce, voix comprises. Les enregistrements ne sont pas conservés : ils disparaissent quand vous quittez cet écran.
+Avec l'amplification, c'était %1$s par rapport à avant. Les deux enregistrements sont joués avec le même réglage, la différence est donc réelle.
+Le retard du son dans votre casque
+Le haut-parleur du téléphone bipe d'abord, puis votre casque ou enceinte Bluetooth. Le micro entend de combien le second est en retard. Tenez un écouteur tout contre le micro en bas du téléphone. Ce qu'il entend ne sert qu'au résultat et n'est pas enregistré.
+Connectez d'abord un casque Bluetooth ou filaire.
+Écoute de votre casque. Gardez un écouteur contre le micro.
+Environ %1$d ms de plus que le haut-parleur du téléphone. Sous 40 ms, presque personne ne le remarque. Les applis vidéo masquent souvent le retard, pas les jeux.
+Les bips n'ont pas été entendus clairement des deux, il n'y a donc pas de résultat. Montez un peu les deux et réessayez, ou utilisez la lumière ci-dessous.
+Sans le micro : la lumière clignote une fois par seconde. Déplacez le curseur jusqu'à ce que l'éclair et le bip coïncident. Le curseur indique alors le retard, à 50 ms près.
+Essayer des préréglages ou comparer deux appareils
+Un court morceau créé par cette appli joue en boucle. Toutes les versions ont à peu près le même volume, pour comparer le timbre et non le volume. Vos paramètres restent tels quels.
+Chaque casque ou enceinte garde son propre son. Comparez-en deux ici. Vous entendez leur égaliseur, basses et infrabasses sur l'appareil connecté, pas les casques eux-mêmes.
+Un seul appareil a son propre son pour l'instant. Connectez-en un autre et changez son son.
+%1$s : basses %2$d%%, infrabasses %3$d%%, surround %4$d%%
+Quelle partie de la musique a été amplifiée ?
+Comparez l'original à la musique modifiée, puis choisissez la partie qui ressort plus. Les basses profondes sont dures à entendre sur un haut-parleur de téléphone, utilisez un casque.
+Baisser les basses ou les voix pour jouer dessus
+Baisse une partie de toute la musique avec l'égaliseur, pour la jouer ou la chanter vous-même. Elle devient plus faible sans disparaître, car d'autres instruments partagent la même zone. Cela reste actif quand vous partez, jusqu'à ce que vous le remettiez.
+Le diapason joue une note. La plupart de la musique utilise un la de 440 Hz.
+Appuyez sur plusieurs touches à la fois pour des accords. Le Bluetooth les joue en retard.
+Un son régulier pour se détendre, avec minuterie
+Seulement pour le confort. Ce n'est pas un traitement des troubles du sommeil, des acouphènes ni d'autre chose. Gardez un volume bas. Il s'arrête quand vous quittez cet écran et s'estompe à la fin du temps.
+La sortie utilisée et ce qu'Android en dit
+La fréquence habituelle est celle de la sortie principale du téléphone. Android n'indique pas aux applis à quelle fréquence ou qualité le Bluetooth transmet vraiment.
+Choisissez la partie à garder. Elle est enregistrée comme nouvel enregistrement, et l'original reste.
+Les deux suivent le spectre de la page Amplification : ils en ont besoin et ne fonctionnent que quand cette page est ouverte.
+Enregistrez-la comme préréglage et retrouvez-la d'une seule touche.
+Aucun des deux téléphones n'a besoin d'internet pour cela. Sans appareil photo, vous pouvez envoyer le texte comme vous voulez.
+Scannez ceci avec l'appareil photo de l'autre téléphone et copiez le texte. Dans son DownBooster, choisissez « Paramètres depuis un texte » et collez-le.
+Vous avez trop de choses enregistrées pour un code QR. Partagez-les en texte, ou utilisez « Sauvegarder tous les paramètres » pour un fichier.
+Ce texte ne contient aucun paramètre de DownBooster.
+DownBooster a un an de plus aujourd'hui. Merci d'être là.
 Pourquoi le son n'est-il pas plus fort ?
 Certains téléphones ignorent l'effet qu'offre Android. Dans Paramètres, passez la méthode d'amplification sur Avancée, puis mesurez la différence sur la page Test.
 Pourquoi si peu de différence au-dessus de +12 dB ?

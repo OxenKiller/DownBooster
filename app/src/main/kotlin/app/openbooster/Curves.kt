@@ -163,6 +163,24 @@ object EqOptions {
             emptyList()
         }
 
+    /** How often the same curve has to be made again before the app offers to save it. */
+    private const val OFTEN = 3
+
+    /** Whether [eq] was just listened to again so often that a name would help. Asked only once for each curve. */
+    fun often(eq: List<Float>): Boolean {
+        val counts = try {
+            JSONObject(Options.text("eqAgain") ?: "{}")
+        } catch (e: JSONException) {
+            JSONObject()
+        }
+        val old = counts.keys().asSequence().toList()
+        if (old.size > KEPT) old.take(old.size - KEPT).forEach(counts::remove)
+        val key = Eq.toJson(eq).toString()
+        val times = counts.optInt(key) + 1
+        Options.setText("eqAgain", counts.put(key, times).toString())
+        return times == OFTEN
+    }
+
     fun remember(eq: List<Float>, now: Long) {
         val all = JSONArray()
         (listOf(Used(now, eq)) + recent.filter { it.eq != eq }).take(KEPT).forEach { all.put(JSONObject().put("at", it.at).put("eq", Eq.toJson(it.eq))) }

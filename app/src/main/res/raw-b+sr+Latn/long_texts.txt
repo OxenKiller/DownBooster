@@ -71,7 +71,6 @@ Koliko menja jedan pritisak na + ili −. Korak jačine važi i za tastere za ja
 Utišava medije na zvučniku dok je telefon u nečujnom režimu ili na vibraciji. Radi dok je uključen pojačivač ili panel sa tasterima za jačinu.
 Više opsega daje finiju kontrolu. Napredni način ih pušta sve; drugi ih prilagođavaju opsezima telefona. Najniži opsezi se na nekim telefonima delimično preklapaju.
 Opciono. Samo da se zvono ili obaveštenja prevuku do nečujnog.
-Opciono. Samo da se vidi koja je aplikacija otvorena kada birate aplikacije za pojačanje.
 Opciono, a može da ga dodeli samo računar. Pronalazi zvuk svake aplikacije da bi se pojačavale posebno.
 Crtajte po vremenskoj liniji: sleva nadesno su 2 sekunde, više je jače. Ili ga složite dugmadima, po desetinku sekunde.
 Crtajte po vremenskoj liniji: sleva nadesno su 2 sekunde. Ovaj telefon vibrira samo jednom jačinom, pa su slabo, srednje i jako isti.
@@ -92,7 +91,6 @@ Povežite telefon sa računarom uz USB otklanjanje grešaka i tamo pokrenite ovo
 Opciono. Samo ako koristite aplikaciju Shizuku: omogućava DownBooster-u da od nje traži izmene koje izaberete.
 %1$s možda ne radi: Android još drži efekte od pre zaustavljanja aplikacije. Ponovo pokrenite telefon ili pojačavajte pojedinačne aplikacije.
 Dodajte ih, uklonite ili pomerite. Bez dugmeta Zatvori, dodirnite bilo gde van panela da ga zatvorite.
-Više aplikacija odjednom, jačina po aplikaciji, menjač glasa
 Plutajuće dugme, panel zvuka, tasteri za jačinu
 Prijava problema, saveti, pitanja, licenca
 Broj opsega, sačuvana podešavanja, uvoz, kopiranje
@@ -111,6 +109,336 @@ Plutajuće dugme je isključeno. Možete ponovo da ga uključite u Podešavanjim
 Plutajuće dugme je sakriveno. Vraća se kada otvorite DownBooster.
 I drugi ekvilajzer je uključen za %1$s. Dodaje se na ono što ovde izaberete, pa podešavanja mogu da zvuče loše ili kao da nemaju efekta. Isključite ga u podešavanjima aplikacije %1$s, obično pod Ekvilajzer, pa ponovo pustite.
 Ovo briše sva podešavanja, sačuvane krive, obrasce vibracije i snimke glasa, pa pokreće aplikaciju kao da je tek instalirana. Ne može da se opozove. Prvo izvezite ili podelite ono što želite da zadržite. Android dozvole ostaju iste.
+Još nijedan drugi uređaj nema svoj zvuk. Bluetooth i USB uređaji se dodaju kad promenite zvuk dok sviraju.
+Izbrisati zvuk sačuvan za ovaj uređaj? Sledeći put počinje sa vašim opštim zvukom za njegovu vrstu.
+Ovo zamenjuje sva vaša podešavanja i gotova podešavanja onima iz datoteke. Snimci glasa se brišu, a pojačivač se isključuje.
+Jasni glasovi su uključeni, a s njima i ekvilajzer
+Prvo izaberite neka podešavanja, pod „Dugmad i pokreti“.
+„Sledeće podešavanje“ ide redom kroz ova. Naći ćete ga kao pločicu, kao dugme i kad držite ikonu aplikacije.
+Držite da čujete original, otprilike jednako glasno
+Glasnije često deluje bolje, čak i kad nije. Ovo pušta originalni zvuk otprilike istom glasnošću, da biste poredili sam zvuk. Glasnost je procena i može se razlikovati. Kad niste sigurni, original je malo tiši.
+Nije moguće sa ovim načinom pojačanja i ovim podešavanjima.
+Ovaj telefon nema senzor pokreta koji radi za ovo.
+Bez zvuka. Pojačajte jačinu da biste ga opet čuli.
+Do 100 je jačina medija. Od 101 do 200 je puna jačina sa sve većim pojačanjem.
+Da slučajan dodir ne zaustavi pojačanje.
+Uz dvostruki dodir, posle jednog dodira panel se otvara tren kasnije.
+Brzo prevucite sa strane ka sredini ekrana za sledeće gotovo podešavanje, ili obrnuto za prethodno. Vucite polako da pomerite dugme.
+Dugme pamti gde ste ga stavili u svakoj aplikaciji. Potreban je pristup korišćenju.
+Da bi znao koja je aplikacija otvorena, DownBooster-u treba pristup korišćenju. Koristi ga samo za izbor mesta dugmeta i ništa ne napušta vaš telefon. Na sledećoj stranici izaberite DownBooster i dozvolite pristup.
+Nije obavezno. Samo da se vidi koja je aplikacija otvorena kad birate aplikacije za pojačanje ili kad plutajuće dugme ima posebno mesto u svakoj aplikaciji.
+„Sakrij detalje“ radi samo ako vaš telefon krije privatna obaveštenja na zaključanom ekranu. „Ne prikazuj“ radi uvek kad je postavljeno zaključavanje ekrana.
+Izaberite do tri dugmeta. „Zaustavi“ isključuje DownBooster. Tajmer za spavanje počinje sa 30 minuta i svaki sledeći dodir dodaje 10. „Preglasno“ odmah utišava za 6 dB. „Ne čujem“ uključuje ili isključuje „Jasni glasovi“.
+Ima mesta samo za tri. Prvo uklonite jedno.
+Inače otvara panel zvuka. Postoje dve pločice: jedna uključuje i isključuje pojačanje, druga prelazi na sledeće gotovo podešavanje. Dodajte ih uređivanjem brzih podešavanja telefona.
+Na 0% vidžeti nemaju pozadinu. Postoje tri veličine.
+Snažno protresite telefon nekoliko puta. Da biste opet čuli, pojačajte jačinu. Ovo i sledeće rade samo dok je pojačivač uključen, troše malo baterije i na nekim telefonima staju kad je ekran isključen.
+Položite telefon na ekran na sekundu. Podizanje ne vraća zvuk, da ništa ne bi iznenada zagrmelo.
+Pritisnite oba tastera zajedno na trenutak. Ovo zamenjuje puštanje ili pauzu iz prečica iznad. Duže držanje ostaje Android-u.
+Crtajte po njoj da menjate zvuk. Dodirnite ime ispod za sledeće gotovo podešavanje.
+Držanje klizača ili dugmeta u panelu ga više ne pomera.
+„Automatski“ zatvara panel posle nekoliko sekundi ako su ga otvorili tasteri za jačinu. Inače ostaje dok ne dodirnete van njega.
+Svaka ima svoja podešavanja. Pojačanje se ne prikazuje, jer počinje od 0 osim ako ga DownBooster pamti. Pojedinačni uređaji sa svojim imenom mogu se razlikovati.
+„Kopiraj ovde“ preuzima zvuk koji se sada koristi, bez pojačanja.
+Ovo zamenjuje ekvilajzer, bas i druga podešavanja zvuka za %1$s onima koji se sada koriste.
+Umesto da stane na sredini, čeka kraj pesme, najviše 15 minuta. Plejer mora da javi Android-u koliko pesma traje; radio nema kraj. Pojačanje i dalje pre toga slabi.
+Android kaže koliko pesma još traje samo aplikacijama koje smeju da vide obaveštenja. DownBooster ne čita nijedno: od Android-a 12 on i traži od Android-a da mu ih ne šalje. Pristup se koristi samo da se proveri dužina i položaj pesme kad tajmer treba da istekne.\n\nIzaberite DownBooster na listi i dozvolite pristup.
+Jače osećate najdublje note. Mali zvučnici ne mogu da ih puste i mogu krčati.
+Manje dubokog podrhtavanja, na primer od filmskih eksplozija. Ostatak postaje čistiji.
+Bubnjevi i bas gitare udaraju jače. Previše zvuči kao buba.
+Bubnjevi i bas su lakši. Premalo zvuči tanko.
+Glasovi i instrumenti zvuče punije i bliže. Previše zvuči kao telefon.
+Glasovi i instrumenti se povlače. Premalo zvuči šuplje.
+Reči se lakše razumeju. Previše zamara.
+Zvuk je mekši i manje zamara, ali se reči teže razumeju.
+Činele i sitni detalji se ističu. Previše zvuči oštro i šišti.
+Manje šištanja i oštrine. Premalo zvuči tupo.
+Ova kriva je ravna ili skoro ravna. Ostavlja zvuk kakav jeste.
+Pojačanje basa, precizne tačke i korekcija slušalica dodaju se ovoj krivoj. Tanka linija preko traka pokazuje sve zajedno.
+Zvučnici telefona ne mogu da puste tako duboke note. Ovoliko basa može da izazove krčanje. Slušalice su bolje za to.
+%1$s je podignuto za %2$s. To je veoma jako i može da krči. Upola manje često zvuči bolje.
+Dva susedna opsega su veoma udaljena, što može zvučati neprirodno. „Uglačaj“ u alatkama za krivu pomaže.
+Ovaj opseg je zaključan. Možete ga otključati u alatkama za krivu.
+Krive se pojavljuju ovde kad ih neko vreme slušate, a zatim promenite.
+Izaberite uvo iznad traka, pa promenite njegovu krivu. Gotova podešavanja i alatke za krivu takođe menjaju samo to uvo. Precizne tačke i korekcija slušalica važe za oba. Da bi se uši razlikovale, muzika mora biti stereo.
+Redovi koje DownBooster ne može da koristi i izostavio ih je: %1$d. Rezultat se može razlikovati od originala.
+Svaka slušalica pomalo menja zvuk. Korekcija napravljena na osnovu merenja to izravnava. Radi ispod vašeg ekvilajzera, pa vaša kriva ostaje kakva jeste. Ostaje uključena i kad je ekvilajzer isključen.
+Sačuvano samo za %1$s, što je sada povezano.
+Sačuvano za ovu vrstu veze. Telefon ne može da prepozna koje su ovo slušalice, pa će istu korekciju dobiti i druge koje ne ume da imenuje.
+Zvuk sada dolazi iz zvučnika samog telefona. Prvo povežite slušalice, ili će korekcija biti sačuvana za zvučnik.
+%1$s. Filtera ili tačaka: %2$d. Sve je utišano za %3$.1f dB, da korekcija nijedan ton ne bi učinila glasnijim.
+Ovo nema ParametricEQ ili GraphicEQ podešavanja.
+Besplatni projekat AutoEq ima korekcije za hiljade slušalica. Tamo nađite svoj tačan model i kopirajte njegov ParametricEQ ili GraphicEQ tekst, ili sačuvajte datoteku. Sam DownBooster nikad ne izlazi na internet.
+Prevucite tačku tamo gde želite da promenite zvuk. Dodirnite je dvaput da je vratite na 0. Tačke rade zajedno sa opsezima ekvilajzera.
+Pravi telefoni rade u koracima od oko 94 Hz, neki od 47 Hz. Zato ispod oko 300 Hz, u osenčenom delu, sitni detalji ne mogu da se sačuvaju: uski oblici postaju širi i slabiji, a susedni se stapaju.
+Kriva sa preciznim tačkama: %1$d. Koristite kontrole ispod.
+Spustite ovo onoliko koliko se podiže vaša najviša tačka. Tada glasna muzika zadržava snagu bez izobličenja.
+Nešto zvuči loše? Popravite korak po korak
+Pustite muziku ili video koji dobro poznajete. Izaberite jednu stvar i odmah čujete promenu. Ništa se ne gubi: uvek možete da se vratite.
+Ništa ne svira. Prvo pustite muziku, inače nećete čuti promenu.
+Ovde ništa ne može da se promeni. Opsezi su zaključani ili su već na kraju.
+Čujete sa promenom. Čuj kako je bilo
+Čujete kako je bilo. Čuj promenu
+Da li je bolje? Slušajte ono što vam je smetalo. Tiši zvuk u početku može delovati lošije.
+Uključi i „Jasni glasovi“, što ističe tih govor
+Bas bruji i pokriva sve ostalo. Ovo utišava note koje buče.
+Sve se stapa, kao iza zavese. Ovo pravi prostor između basa i glasova.
+Fale bubnjevi i bas. Zvučnici telefona ne mogu da puste duboke note, pa se tamo podižu najniže koje mogu.
+Muzika ili buka pokrivaju reči. Ovo ističe ono što reči čini jasnim i utišava ono što ih pokriva.
+Zvuk je mali i bez topline. Ovo popunjava opseg glasova i instrumenata.
+Glasovi zvuče stisnuto, kao kroz nos. Ovo utišava sredinu zvuka.
+Glasni delovi bole ili zamaraju. Ovo ublažava opseg u kome su uši najosetljivije.
+Svako S i svaka činela štrče. Ovo utišava samo taj uzak opseg.
+Zvuk je kao ispod ćebeta. Ovo vraća visoke detalje.
+Kontrast, veće kontrole, jedna ruka, manje kretanja
+Za osobe koje ne razlikuju neke boje. Glasni deo merača dobija i pruge ili deblju liniju. Ovo važi za slike spektra „Vrh i prosek“ i „Kazaljka“.
+Tekstovi i dugmad u ovoj aplikaciji. Na uskom ekranu rastu samo dok sve još staje.
+Lakše se dohvata kad telefon držite jednom rukom.
+Koristi prostor tableta ili položenog telefona. Na uskom ekranu ništa se ne menja.
+Brzo prevucite u stranu, bilo gde osim po klizaču ili točkiću.
+Sa tastaturom: levo i desno pomeraju klizač, Page up i Page down ga pomeraju dalje, a Home ga postavlja na najmanje. Ctrl sa 1, 2, 3 ili 4 otvara karticu.
+Jedna tema za svetli režim, druga za tamni
+Izaberite sliku i vaša tema dobija njene boje. Sama slika se ne čuva.
+Datoteka sadrži boje i slike za točkiće i spektar. Datoteka sa bojama koje bi nešto sakrile ne prihvata se.
+Ovo zamenjuje temu koju ste sami napravili.
+Ikona aplikacije, gušter, posebni dani, početna slika
+Početnom ekranu može trebati trenutak. Ako ste ikonu tamo sami postavili, možda ćete morati ponovo.
+Živi ispod stranice „Pojačanje“ i šeta do vašeg nivoa pojačanja. Spava dok je pojačivač isključen i čuva uši kad je pojačanje veoma veliko. Takođe pleše kao slika spektra i sedi na panelu zvuka. Svaka tema ima svog guštera.
+Nekoliko sekundi snega, slepih miševa, srca ili konfeta kad se aplikacija otvori: u decembru i početkom januara, krajem oktobra, 14. februara i za Novu godinu.
+Sve slike prate muziku kakva je pre pojačanja. „Vrh i prosek“, „Kazaljka“, „Vulkan“ i „Gušter plesač“ pokazuju koliko je glasna, a ostale njene duboke i visoke note.
+Prikazuje pojačanje od 0 do 11 umesto procenata. Nije ništa glasnije nego pre.
+Zvuci tastera vašeg telefona, za svaki korak. Tiho kad je i telefon tih.
+Broji se od trenutka kad ovo uključite, i samo na ovom telefonu. Vremena su približna.
+Nešto se može desiti kad okrenete točkić tačno na 100% ili do kraja. To ništa ne menja na zvuku.
+Ekran za učitavanje preskočen. Nije bilo šta da se učita.
+Kad efekat ne radi, prvo stiže kratka pesma. Pravi razlog je uvek ispod nje.
+Sve je podešeno. Ovde više nema šta da se radi.\n\nZatvorite aplikaciju, pustite nešto što volite i ne gledajte klizače celu jednu pesmu.
+DownBooster\nNapravljeno u slobodno vreme, besplatno za sve.\n\nUloge\nTri crvene trake\nJedan gušter\n\nUz pomoć\nAndroid, Kotlin i Shizuku\n\nA iznad svega\nVi i oni koji su napravili muziku koju ćete uskoro čuti.\n\nNijedna reklama nije gledana tokom izrade ove aplikacije.
+Za gledanje TV serija, govor je na prvom mestu
+Za igre: manje tutnjave, više opsega u kome su koraci
+Za kišu i druge zvuke za uspavljivanje, bez šištanja
+Opušteno, kad ništa ne treba nadjačati
+Uklanja deo šupljeg zvuka šolje
+Vraća jasnoću kad je zvučnik pokriven
+Vraća jasnoću koju maska oduzima
+Idemo gore, sa sićušnim zvučnikom na plafonu
+Ništa nije pronađeno. Probajte drugu reč, kao bas, toplo, jasno ili meko.
+Prvo uključite pojačivač. Tada možete čuti podešavanje, a da ga ne izaberete.
+Postavi i bas, virtuelizator i „Jasni glasovi“ kako su sada
+Sačuvaj i bas, virtuelizator i „Jasni glasovi“
+Nalepite podeljeno podešavanje, GraphicEQ krivu ili listu filtera iz Equalizer APO ili AutoEq.
+Taj tekst nema podešavanje koje može da se koristi.
+Od sada će podešavanja koja bi bila glasnija biti utišana. Koliko, to je procena, jer zavisi od vaše muzike i zvučnika. Ništa se ne čini glasnijim.
+Skenirajte ovo kamerom drugog telefona i kopirajte tekst. U tamošnjem DownBooster-u otvorite „Gotova podešavanja“, dodirnite meni na vrhu i izaberite „Dodaj iz teksta“. Beleške se ne dele.
+Ovo podešavanje je predugačko za QR kod. Možete ga podeliti kao tekst.
+Uvoz čita datoteke iz DownBooster-a, GraphicEQ krive i liste filtera iz Equalizer APO i AutoEq.
+Dodirnite podešavanje da ga koristite.\n\nDržite ga da ga čujete. Pustite i vaš zvuk se vraća.\n\nTri tačke pored podešavanja imaju sve ostalo, kao omiljene, deljenje i fascikle.\n\nPretraga nalazi imena, beleške i fascikle, a i reči za zvuk: bas, duboko, toplo, jasno, svetlo, meko, tanko ili tiho.\n\nPodešavanja za mesta i situacije su polazne tačke. Nisu izmerena na vašem telefonu.
+Scena je zvuk sa imenom. Pravila mogu sama da menjaju zvuk, ali samo dok je pojačivač uključen. Kad je isključen, ništa ovde ne radi ništa.
+Ništa nije samo promenilo zvuk od pokretanja aplikacije.
+Sami ste promenili zvuk, pa ostaje tako
+Pojačanje koje ste poslednji put koristili na ovoj jačini
+Sačuvaj pojačanje, ekvilajzer i jačine zajedno
+Dodirnite scenu da je koristite, izmenite ili izbrišete. Svaka scena se uvodi postepeno za dve sekunde.
+Izbrisati ovu scenu? Brišu se i pravila koja je koriste.
+Pojačanje je manje nego u sceni, zbog najvećeg pojačanja koje sada dozvoljavate.
+Android nije dozvolio da se promeni jedna od jačina. Razlog može biti režim Ne uznemiravaj.
+Malo glasnije, sa jasnijim basom i glasovima iznad buke puta. Izaberite pre vožnje.
+Ističe tih govor i utišava tutnjavu, za govore i časove snimljene izdaleka.
+Ujednačava glas čitača i ublažava oštre zvuke, za dugo slušanje.
+Bez pojačanja, da tihi i glasni delovi ostanu različiti koliko su i snimljeni.
+Više basa i malo pojačanja. Pojačanje ne može iznad +6 dB dok ne izaberete drugu scenu ili ne isključite pojačivač. Koliko je to glasno i dalje zavisi od vašeg zvučnika, zato budite na izvesnom rastojanju od njega.
+Veoma tihe glasove čini lakšim za slušanje. Iznenadni glasni zvuci se zadržavaju, ali ne potpuno, zato počnite sa malom jačinom.
+Bez pojačanja i dodatnog basa, jer vaši slušni aparati već prilagođavaju zvuk vama. Samo ujednačava tih i glasan govor. Ovo nije medicinsko podešavanje.
+Kad odgovara više pravila, važi ono najviše na listi. Pomerajte strelicama. Kad pravilo prestane, vraća se vaš zvuk. Ako sami promenite zvuk, vaša promena ostaje.
+Pravila nikad ne pojačavaju iznad +12 dB, a zvuk postaje glasniji polako. Radi štednje baterije, DownBooster gleda koja je aplikacija otvorena samo kad zvuk počne. Svaka aplikacija sama kaže kakvu vrstu zvuka pušta, a neke pogreše ili ne kažu.
+Da bi znao koja je aplikacija otvorena, DownBooster-u treba „Pristup korišćenju“. Uključujete ga u podešavanjima telefona. Ono što vidi ostaje na ovom telefonu.
+Početak i kraj ne mogu biti isti.
+Posle toga sve je kao pre. Ako u međuvremenu promenite zvuk, vaša promena ostaje i vreme više ne teče.
+Za pozajmljivanje telefona. Izmene pojačanja, ekvilajzera i efekata se ne čuvaju, a vaš zvuk se vraća kad ovo isključite. Pravila čekaju. Jačine i druga podešavanja nisu zaštićeni.
+Pauza za pozive, odmor za uši, štednja baterije
+Važi i za pozive preko interneta. Na Android-u 11 i starijim primećuju se samo pozivi koji prekinu nešto što svira.
+Pamti pojačanje koje izaberete na svakoj jačini i polako ga vraća kad se vratite na tu jačinu, do +12 dB. Isključivanjem se to zaboravlja.
+Broji vreme tokom kog nešto svira dok je pojačivač uključen. Pauza od 10 minuta počinje iznova. Ne meri koliko je glasno.
+Obaveštenja su isključena za DownBooster, pa podsetnici ne mogu da se prikažu.
+Slušate već oko %1$d minuta. Malo tišine prija vašim ušima.
+Ništa ne svira već oko %1$d minuta.
+Svaki uređaj može imati svoje najveće pojačanje.
+Ograničava pojačanje na svakom uređaju. Ekvilajzer može samo da utišava zvukove, a pojačanje basa ostaje isključeno. Za ovu stranicu, vaše uređaje, resetovanje i vraćanje potreban je PIN. Ono što dete promeni u zvuku zaboravlja se kad isključite bravu.\n\nNe ograničava jačinu samog telefona, a neko ko može da otvori podešavanja telefona može da izbriše aplikaciju ili njene podatke.
+Najmanje 4 cifre. Ako ga zaboravite, jedini izlaz je brisanje podataka aplikacije u podešavanjima telefona, što briše sve što ste ovde sačuvali.
+Dva PIN-a se razlikuju. Ništa nije zaključano.
+Dečja brava dozvoljava najviše %1$s.
+Ovaj uređaj ste ograničili na %1$s pod „Moji uređaji“.
+Svaki uređaj čuva svoj zvuk. Dodirnite uređaj da mu promenite ime, ograničite pojačanje ili delite zvuk. Bluetooth i USB uređaji se pojavljuju kad promenite zvuk dok sviraju.
+Ovaj uređaj će od sada koristiti zvuk drugog, a njegov se briše. Izmene na bilo kom tada važe za oba.
+Čime Bluetooth ili USB uređaj počinje kad ga prvi put koristite.
+Omogućava aplikaciji za automatizaciju da upravlja pojačivačem. To mogu samo aplikacije kojima date tajni ključ, i nikad iznad +12 dB.
+U drugoj aplikaciji pošaljite intent kao broadcast:\n\nAction: %1$s\nPackage: %2$s\nClass: %3$s\nExtra „key“: %4$s\nExtra „do“: jedna od ovih reči\nExtra „value“: samo gde tako piše\n\non: uključi pojačivač\noff: isključi ga\npause, resume: zaustavi i nastavi\nboost: value je pojačanje u dB, od 0 do 12\nscene: value je ime scene\ntimer: value su minuti do isključivanja, 0 za nikad\n\nKljuč ne dajte nikome drugom. Komande se odbijaju tokom režima za goste i dečje brave. Android često zabranjuje uključivanje pojačivača dok je DownBooster u pozadini; sve ostalo radi kad je jednom uključen. Šta se dogodilo vidite pod „Zašto se zvuk promenio?“.
+Napravi novi ključ (stari prestaje da radi)
+Komanda iz druge aplikacije nije uspela: %1$s
+Druga aplikacija je poslala komandu sa pogrešnim ključem. Odbijena je.
+Jačina po aplikaciji, scene, pravila, dečja brava, menjač glasa
+• Novi alati za zvuk: fino podešavanje, čišćenje mutnog ili šištavog zvuka korak po korak, odvojene krive za svako uvo, precizne tačke i korekcija slušalica.\n\n• Lista „Gotova podešavanja“ ima više podešavanja, pretragu, fascikle i QR kodove za deljenje.\n\n• Scene i pravila menjaju zvuk po aplikaciji, uređaju ili dobu dana. Dečja brava ograničava pojačanje.\n\n• „Zašto nema zvuka?“ u Podešavanjima traži razlog i vodi vas do rešenja.\n\n• Stranica „Test“ može da nađe zvrjanje, izmeri Bluetooth kašnjenje, podesi zvučnik i još mnogo toga.\n\n• Tajmer za spavanje može da sačeka kraj pesme. Obaveštenje, vidžeti, pločice i plutajuće dugme mogu više.\n\n• Podešavanja mogu da se pretražuju. Držite neko da vidite šta radi. Tačka označava ono što ste promenili.\n\n• Rezervne kopije mogu imati lozinku, a aplikacija čuva kopiju podešavanja pre svakog ažuriranja.\n\n• Novo: jednostavan režim, lako podešavanje, više tema, točkića i slika spektra, i gušter.
+Držite podešavanje da vidite šta radi. Tačka označava ono što ste promenili.
+Čuvanje, vraćanje, pregled izmena, resetovanje
+Ova se razlikuju od nove instalacije. Dodirnite neko da pročitate o njemu ili ga vratite.
+Sva podešavanja ovde su kao u novoj instalaciji.
+Dokle ide kontrola pojačanja. Iznad +12 dB zvuk može biti izobličen i može oštetiti vaš sluh i zvučnik.
+Koliko su jaki pojačanje basa i duboki bas kad su im kontrole na 100%.
+Prikazuje upozorenje pre nego što pojačanje prvi put pređe +12 dB. Dok ga ne prihvatite, pojačanje tu staje.
+Koliko jako telefon vibrira kad okrećete kontrolu.
+Jače boje za tekst, ivice i kontrole.
+Veliki tekst prikazuje procente, a mali dB. Obično je obrnuto.
+Dugmad za puštanje, pauzu, sledeću i prethodnu pesmu na dnu stranica „Pojačanje“ i „Ekvilajzer“.
+Više klizače je lakše tačno podesiti. Manji ostavljaju više mesta za ostalo.
+Kako izgleda panel zvuka. Ne utiče na zvuk.
+Prikazuje samo kontrolu pojačanja i prekidač. Vaša ostala podešavanja ostaju kakva jesu.
+Štedi malo baterije: bez traka spektra, bez svetla koje diše i bez pokretnih stranica. Zvuk ostaje isti.
+Ostavite ovu stranicu otvorenu dok probate. Ona stalno proverava.
+Nije nađeno ništa što utišava ovaj telefon. Jačina u aplikaciji koja svira, ili sam video, možda je na nuli.
+DownBooster je utišao medije jer je telefon na nečujnom ili vibraciji.
+Režim Ne uznemiravaj je na potpunoj tišini. Blokira i muziku.
+U toku je poziv ili aplikacija koja koristi mikrofon kao poziv. Muzika može biti nečujna ili veoma tiha dok se ne završi.
+Zvuk ide na %1$s, a ne na zvučnik ovog telefona. Da li je uključen, blizu vas i pojačan?
+Zvuk ide na kablovski ili USB uređaj, a ne na zvučnik ovog telefona. Izvucite utikač i vratite ga. Ako ništa nije priključeno, možda ima prašine u utičnici.
+Jačinu za %1$s ste u DownBooster-u stavili na nulu.
+Balans je skroz ulevo. Desna strana je nečujna ili skoro nečujna.
+Balans je skroz udesno. Leva strana je nečujna ili skoro nečujna.
+Android pušta isto na obe strane (mono zvuk), pa se saraund i posebna kriva desnog uva ne čuju kako treba.
+Balans samog Android-a nije na sredini. On se dodaje balansu u ovoj aplikaciji.
+Ekvilajzer sve znatno utišava.
+„%1$s“ je ranije radio na ovom telefonu. Sada se koristi drugi način pojačanja.
+Pojačanje je pauzirano. Čujete originalni zvuk.
+DownBooster je isključen, pa trenutno ništa ne menja na zvuku.
+Pauzira druge aplikacije na nekoliko sekundi. Ako čujete ton, ovaj telefon radi, a razlog je u aplikaciji koja treba da svira.
+Ton sada ne može da se pusti. Možda je u toku poziv.
+Ako se ni ton ne čuje, ponovo pokrenite telefon. Zatim probajte bez slušalica i bez maske koja pokriva zvučnik.
+Uklanja sve efekte DownBooster-a i pravi ih ponovo. Vaša podešavanja ostaju. Zvuk se vraća polako.
+DownBooster je isključen, pa nema efekata koji bi mogli biti pokvareni. Ako pojačanja nema, prvo ga uključite.
+Svi efekti su uklonjeni i ponovo napravljeni. Ovo pomaže kad ih telefon ili druga aplikacija poremeti.
+Telefon ih je sve prihvatio. Ako i dalje ne čujete razliku, koristite stranicu „Test“.
+Ovo je i dalje problem. Zatvorite druge aplikacije za zvuk ili ponovo pokrenite telefon. Ako ne pomogne, prijavite.
+Poslednji padovi, prvo najnoviji. Ovo ostaje na vašem telefonu osim ako ga ne podelite.
+DownBooster je dvaput pao odmah posle pokretanja. Razlog može biti neko vaše podešavanje, pa sada radi kao da je nov. Vaša podešavanja su i dalje sačuvana, ali se ne koriste. Izmene koje sada napravite gube se kad pokrenete normalno.\n\nMožete ponovo probati svoja podešavanja ili se vratiti na njihovu raniju kopiju.
+DownBooster sam čuva kopije pre svakog ažuriranja i pre svakog vraćanja. One ostaju na ovom telefonu.
+Još nema kopije. Prva se pravi pre sledećeg ažuriranja aplikacije.
+Kopija vaših podešavanja nije mogla da se sačuva. Možda je memorija puna. Vaša podešavanja nisu promenjena.
+Sa lozinkom, niko ne može da čita datoteku bez nje. Ako je zaboravite, datoteka se više ne može otvoriti. Ostavite oba polja prazna da sačuvate bez lozinke.
+Dve lozinke se razlikuju. Ništa nije sačuvano.
+Ništa nije sačuvano, jer je lozinka u međuvremenu zaboravljena. Pokušajte ponovo. Praznu datoteku možete izbrisati.
+Pojačanje i zvuk (izlazi i uređaji: %1$d)
+Ovo je u datoteci. Ono što izaberete zamenjuje ono što sada imate, ostalo ostaje. Aplikacija se ponovo pokreće sa isključenim pojačivačem. Kopija dosadašnjih podešavanja čuva se pod „Ranija podešavanja“.
+Ništa nije izabrano, pa ništa nije promenjeno.
+„%1$s“ je napravljeno za %2$s. Ovde može zvučati loše.
+Ažuriranje može da promeni kako telefon rukuje zvučnim efektima. Test pokazuje da li pojačanje još stiže do zvučnika.
+Pustite muziku. Zatim polako okrećite veliku kontrolu dok ne bude dovoljno glasno. Prekidač na vrhu sve uključuje i isključuje.
+Polako. Veoma glasan zvuk može oštetiti sluh i zvučnik. Ako krči, malo smanjite pojačanje.
+Nema zvuka ili nema razlike? Dodirnite zupčanik na vrhu, pa „Zašto nema zvuka?“.\n\nNešto se teško čuje, kao govor? Lako podešavanje postavlja nekoliko pitanja i podešava zvuk za vas.
+DownBooster na jednoj stranici\n\n1. Pustite muziku ili video.\n2. Otvorite DownBooster i okrećite veliku kontrolu dok ne bude dovoljno glasno. 0 dB je normalan zvuk.\n3. Prekidač na vrhu uključuje i isključuje pojačanje. „Čuj original“ omogućava poređenje.\n4. Ekvilajzer: izaberite gotovo podešavanje ili sami podižite i spuštajte duboke i visoke zvuke.\n5. Teško pratite govor? Na stranici „Ekvilajzer“ dodirnite „Tiho i glasno“ i izaberite „Jasni glasovi“.\n6. Pojačivač radi i kad izađete iz aplikacije. Njegovo obaveštenje ima dugmad za glasnije, tiše i zaustavljanje.\n7. Nema zvuka? Dodirnite zupčanik, pa „Zašto nema zvuka?“.\n\nČuvajte se: glasan zvuk dugo vremena oštećuje sluh. Ako krči, smanjite.\n\nDownBooster je besplatan, nema reklame i ne može da koristi internet.
+Pita šta vam je teško da čujete i podešava ekvilajzer za to. Ovo nije test sluha.
+Ekvilajzer će biti podešen za ovo. Zamenjuje vašu krivu za izlaz koji se koristi. Pojačanje ostaje kakvo jeste.
+Desna strana tiša, da se leva ističe
+Leva strana tiša, da se desna ističe
+Pustite nešto što poznajete i slušajte trenutak. Sve možete kasnije promeniti na stranici „Ekvilajzer“.
+Muzika i filmovi puštaju različite zvuke levo i desno. Sa jednim uvom ili jednom slušalicom neke od njih propuštate.\n\nAndroid može da spoji obe strane: otvorite podešavanja pristupačnosti i uključite „Mono zvuk“. Često je pod Sluh ili Zvuk.\n\nNe koristite balans za ovo. On samo utišava jednu stranu i ne prenosi njene zvuke na drugu.\n\nAko vam se sluh naglo pogoršao, odmah se obratite lekaru.
+Posle sat vremena slušanja sa uključenim pojačivačem, obaveštenje predlaže pauzu. Deset tihih minuta počinje sat iznova. Stranica „Scene“ nudi druga vremena.
+Menjajte jedno po jedno i slušajte. Zvučnik i svake slušalice pamte svoja podešavanja. Samo puniji bas na maloj jačini je isti za sve.
+Ekvilajzer je isključen, pa većina ovoga ne može da se čuje. Uključite ga na vrhu stranice „Ekvilajzer“.
+Ovaj telefon nema efekat koji je potreban ovim kontrolama.
+Ovaj telefon ne može odvojeno da obrađuje pojedine opsege zvuka. Zato „Ublaži oštre zvuke“ i „Čvrst bas“ ovde, i „Tiho i glasno“ na stranici „Ekvilajzer“, ne rade ništa. Ostalo radi.
+Ovo opoziva ono što ste ovde izabrali za zvučnik ili slušalice koje se sada koriste. Puniji bas na maloj jačini ostaje kakav jeste.
+Tihi i glasni delovi ostaju onakvi kakvi su napravljeni.
+Malo pomaže tihom govoru, a muziku ostavlja skoro kakva jeste.
+Za bučna mesta i govor koji se teško prati. Muzika s tim zvuči ravno.
+Za podkaste i audio-knjige. Ističe govor i smanjuje tutnjavu i šištanje oko njega. Nije za muziku.
+Zadržava eksplozije i ističe govor, da ne morate da posežete za jačinom.
+Polako ujednačava tihe i glasne pesme. Ne može znati sledeću pesmu, pa se prvih sekundi još mogu razlikovati.
+Podiže tihe delove, kao u klasičnoj muzici. I pozadinska buka postaje glasnija.
+Zadržava šištavo S i prodorne note, ali samo u trenucima kad su glasne.
+Toplo ili svetlo, oštri zvuci, stari snimci
+Pomera ceo zvuk ka niskim ili visokim notama.
+Mutan ili tup zvuk? Idite ulevo. Tanak zvuk? Idite udesno.
+Podiže sasvim najviše note, za otvoreniji zvuk.
+„Tutnjava“ smanjuje najdublje brujanje i udarce, a s njima i duboki bas. „Stari snimak“ smanjuje i najviše note, gde je najviše šuma. Šum i krckanje unutar muzike ostaju.
+Čvrst bas, manje krčanja, punije na maloj jačini
+Čuva udar bubnja i skraćuje tutnjavu posle njega.
+Niže deluje samo na duboke note. Više odgovara malim zvučnicima. Čuje se kad je „Pojačanje basa“ pojačano.
+Pomaže kad zvučnik krči ili zuji pri velikom pojačanju.
+Uvo ne čuje dobro bas kad je zvuk tih. Ovo ga dodaje kad je jačina medija mala i uklanja ga kako je pojačavate.
+Bira gde radi virtuelizator. Prvo pojačajte virtuelizator na stranici „Ekvilajzer“. Najdublje note uvek ostaju u sredini.
+Pojačanje raste nekoliko sekundi umesto da skoči, i kad muzika krene ponovo posle pauze. Smanjivanje uvek deluje odmah.
+Posle ovoliko slušanja sa pojačanjem, ono polako opada, za pola dB svakog minuta. Deset tihih minuta ili pojačavanje ga vraćaju. Ovo ne meri koliko je glasno u vašim ušima.
+Zadržava najglasnije trenutke. „Nežno“ je tiše i čistije. „Glasno“ je malo glasnije i može krčati.
+Spušta sve za onoliko koliko podiže vaše najjače pojačanje ekvilajzera ili basa. Čistije, ali tiše.
+Napad, otpuštanje i stvarne vrednosti limitera
+Napad je koliko brzo se glasan zvuk zadržava, a otpuštanje koliko brzo to prestaje. Opsezi pre limitera prate srazmerno. Kratko otpuštanje može zvučati grubo, a dug napad pušta vrhove da krče.
+Uključite pojačivač da vidite vrednosti koje telefon koristi.
+Očitano iz telefona, za levu stranu. Android ne kaže koliko se u ovom trenutku zadržava. Radi u koracima od %1$.0f ms.
+%1$s: od %2$.1f dB, odnos %3$.1f prema 1, napad %4$.0f ms, otpuštanje %5$.0f ms, podizanje %6$.1f dB
+Ovi alati prave svoje zvuke, jedan po jedan. Počinju tiho, koriste vašu jačinu medija i staju kad napustite ovaj ekran. Pojačivač je pauziran dok sviraju, osim kad je on to što testirate.
+Zvuk nije mogao da se pusti. Možda poziv ili druga aplikacija koristi izlaz.
+Test je prekinut. Razlog može biti poziv, druga aplikacija ili promena izlaza ili jačine. Pokušajte ponovo.
+Prvo se sluša soba. Budite tihi.
+Slušanje. Budite tihi i ne pomerajte telefon.
+Zvuk se nije dovoljno jasno istakao iznad sobe. Malo pojačajte jačinu medija ili nađite tiše mesto, pa pokušajte ponovo.
+Ovo je preglasno za mikrofon, pa bi rezultat bio pogrešan. Smanjite jačinu medija i pokušajte ponovo.
+Proverite da svaka strana pušta svoj zvuk
+Tri note sviraju samo na strani koju izaberete.
+Da li obe strane sviraju isto, ili je jedna tiša? Telefon možda ima mono zvuk ili drugačiji balans. Android to ne kaže ovoj aplikaciji, ali možete pogledati u podešavanjima pristupačnosti. Mnogi Bluetooth zvučnici i neki telefoni imaju samo jedan zvučnik.
+Jedna nota, prelaz, duboke note, zvrjanje i voda u zvučniku
+Jedan čist ton. Izaberite visinu ispod. Visoki tonovi su tiši radi zaštite ušiju. Ako ne čujete veoma visok ton, ne pojačavajte jačinu.
+Klizi od 20 do 16000 Hz. Čućete gde vaš zvučnik ili vaše uši počinju i prestaju.
+Pada od 160 do 20 Hz. Dodirnite „Ostani ovde“ kad ga više ne čujete. To je otprilike najniža nota koju čujete na ovom zvučniku. Zujanje umesto note dolazi od naprezanja zvučnika.
+Polako raste od 50 do 1000 Hz. Kad nešto zazvrji, dodirnite „Ostani ovde“ i pipajte stvari u blizini dok ne prestane. Visinu možete fino podesiti ispod.
+Dubok ton od 30 sekundi, koji može istresti nekoliko kapi iz otvora zvučnika. Držite otvor nadole. Polako pojačavajte glasnost. Ne može osušiti unutrašnjost telefona i ne popravlja štetu. Ako se telefon baš nakvasio, isključite ga i ne punite.
+Nađite gde ovaj zvučnik prestaje da bude glasniji
+Pušta ton jak kao muzika i podiže pojačanje korak po korak, do najvećeg koje sada dozvoljavate. Mikrofon čuje koliko zaista postaje glasnije. Postaje glasno, zato ne držite telefon blizu ušiju. Posle toga je pojačanje kao pre. Radi sa zvučnikom telefona, na jačini medija koju sada imate.
+Iznad %1$s ovaj zvučnik jedva postaje glasniji. Do tada stvarno dobijate %2$s.
+Postajalo je glasnije do kraja, ukupno za %1$s. Granica nije dostignuta na ovoj jačini medija.
+Pojačanje ne čini ovaj zvučnik glasnijim na ovoj jačini medija. Već je na svojoj granici.
+Najveće pojačanje je promenjeno. Važi i za slušalice. Možete ga promeniti u Podešavanjima.
+Mikrofon predlaže krivu ekvilajzera
+Pušta note jednake jačine i sluša koje izlaze preglasne ili pretihe. Stavite telefon tamo gde slušate, u tihoj sobi. Mikrofoni telefona nisu merni instrumenti: imaju svoj zvuk, koji ovde niko ne može oduzeti. Zato rezultat uzmite kao početak i verujte svojim ušima.
+Ova kriva izravnava deo onoga što je mikrofon čuo. Note preduboke za zvučnik se ne podižu.
+Ono što mikrofon čuje koristi se samo za ovaj rezultat. Ne čuva se, a ova aplikacija nema pristup internetu.
+Predlaže blagu krivu za vaše uši. Nije medicinski test.
+Ovo nije medicinski test i ne može otkriti niti isključiti gubitak sluha. Ako ste zabrinuti za sluh, idite kod lekara.\n\nKoristite slušalice u tihoj sobi. Svaki ton počinje nečujno i postaje glasniji u malim koracima. Dodirnite „Čujem“ čim ga primetite. Ima 12 kratkih krugova. Ako ništa ne čujete, samo sačekajte. Rezultat zavisi i od vaših slušalica i ne čuva se.
+Još nije bilo šta da se čuje. Isti ton počinje ponovo.
+Ova kriva blago podiže tonove koje ste kasno primetili u odnosu na ostale.
+Neki vaši odgovori su se mnogo razlikovali, pa kriva možda nije tačna. Tiša soba pomaže.
+Snimite svoj zvučnik bez pojačanja i sa njim
+Pušta malo muzike dvaput, prvo bez, a zatim sa vašim trenutnim pojačanjem i ekvilajzerom, i snima oba mikrofonom. Zatim ih možete uporediti. Radi sa zvučnikom telefona.
+Oko 13 sekundi mikrofon snima sve u sobi, uključujući glasove. Snimci se ne čuvaju: nestaju kad napustite ovaj ekran.
+Sa pojačivačem je bilo %1$s u odnosu na pre. Oba snimka sviraju sa istim podešavanjem, pa je razlika stvarna.
+Koliko kasno zvuk stiže u vaše slušalice
+Prvo pišti zvučnik telefona, zatim vaše slušalice ili Bluetooth zvučnik. Mikrofon čuje koliko kasnije stiže drugi. Držite jednu slušalicu uz sam mikrofon na dnu telefona. Ono što čuje koristi se samo za rezultat i ne čuva se.
+Prvo povežite Bluetooth ili žične slušalice.
+Slušaju se vaše slušalice. Držite jednu slušalicu uz mikrofon.
+Oko %1$d ms kasnije od zvučnika telefona. Ispod 40 ms jedva ko primećuje. Video aplikacije često sakriju kašnjenje, ali igre ne mogu.
+Pištanje se nije jasno čulo sa oba, pa nema rezultata. Pojačajte oba malo i pokušajte ponovo, ili koristite svetlo ispod.
+Bez mikrofona: svetlo trepne jednom u sekundi. Pomerajte klizač dok se blesak i pištanje ne poklope. Klizač tada pokazuje kašnjenje, plus-minus 50 ms.
+Isprobajte podešavanja ili uporedite zvuk dva uređaja
+Kratko muzičko delo koje je napravila ova aplikacija svira iznova i iznova. Sve verzije su otprilike jednako glasne, da biste poredili ton, a ne jačinu. Vaša podešavanja ostaju kakva jesu.
+Svaka slušalica ili zvučnik čuva svoj zvuk. Ovde uporedite dva. Čujete njihov ekvilajzer, bas i duboki bas na onome što je sada povezano, a ne same slušalice.
+Zasad samo jedan uređaj ima svoj zvuk. Povežite drugi i promenite mu zvuk.
+%1$s: bas %2$d%%, duboki bas %3$d%%, saraund %4$d%%
+Koji deo muzike je pojačan?
+Uporedite original sa izmenjenom muzikom, pa izaberite deo koji se više ističe. Duboki bas se teško čuje na zvučniku telefona, zato koristite slušalice.
+Utišajte bas ili glasove i svirajte uz muziku
+Ekvilajzerom utišava jedan deo svake muzike, da biste ga sami svirali ili pevali. Postaje tiši, ali ne nestaje, jer drugi instrumenti dele isti opseg. Ostaje uključeno kad izađete, dok ne vratite.
+Ton za štimovanje svira jednu notu. Većina muzike koristi A od 440 Hz.
+Pritisnite više dirki odjednom za akorde. Bluetooth ih pušta kasno.
+Ujednačen zvuk za opuštanje, sa tajmerom
+Samo za ugodnost. Nije lek za probleme sa spavanjem, zujanje u ušima ili bilo šta drugo. Neka bude tiho. Staje kad napustite ovaj ekran i utihne kad vreme istekne.
+Izlaz koji se koristi i šta Android kaže o njemu
+Uobičajena frekvencija pripada glavnom izlazu telefona. Android ne govori aplikacijama kojom frekvencijom ili kvalitetom Bluetooth stvarno šalje.
+Izaberite deo koji ostaje. Čuva se kao novi snimak, a original ostaje.
+Oba prate spektar na stranici „Pojačanje“, pa im on treba i rade samo dok je ta stranica otvorena.
+Sačuvajte kao podešavanje i naći ćete ga jednim dodirom.
+Nijednom telefonu za ovo ne treba internet. Bez kamere možete poslati tekst kako god želite.
+Skenirajte ovo kamerom drugog telefona i kopirajte tekst. U tamošnjem DownBooster-u izaberite „Podešavanja iz teksta“ i nalepite ga.
+Sačuvali ste previše za QR kod. Podelite kao tekst ili koristite „Sačuvaj sva podešavanja“ za datoteku.
+U tom tekstu nema podešavanja iz DownBooster-a.
+DownBooster je danas godinu dana stariji. Hvala što ste tu.
 Zašto nije glasnije?
 Neki telefoni zanemaruju efekat koji Android nudi. U Podešavanjima promenite način pojačanja u Napredni, pa na stranici Test izmerite razliku.
 Zašto je razlika preko +12 dB mala?

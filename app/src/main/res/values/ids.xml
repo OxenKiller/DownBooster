@@ -4,4 +4,8 @@
     <item name="quieter" type="id" />
     <item name="remove" type="id" />
     <item name="hide" type="id" />
+    <item name="section_timer" type="id" />
+    <item name="section_balance" type="id" />
+    <item name="section_voices" type="id" />
+    <item name="section_memory" type="id" />
 </resources>
