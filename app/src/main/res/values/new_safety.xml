@@ -11,9 +11,9 @@
     <string name="search_nothing">No setting found. Try another word.</string>
     <string name="hold_hint">Hold a setting to see what it does. A dot marks what you changed.</string>
     <string name="group_hearing">Hearing help</string>
-    <string name="group_hearing_about">Easy setup, one-sided hearing, rest reminder</string>
+    <string name="group_hearing_about">Easy setup, one ear, rest for the ears</string>
     <string name="group_safe">Backup and changes</string>
-    <string name="group_safe_about">Save, restore, see what you changed</string>
+    <string name="group_safe_about">Save, restore, see what you changed, reset</string>
     <string name="changed_title">Changed settings</string>
     <string name="changed_hint">These differ from a new installation. Tap one to read about it or put it back.</string>
     <string name="changed_none">All settings here are as in a new installation.</string>
@@ -31,6 +31,9 @@
     <string name="help_language">The language of this app only.</string>
     <string name="help_theme">The colors of the app.</string>
     <string name="help_vibration">How strongly the phone vibrates when you turn a control.</string>
+    <string name="help_high_contrast">Stronger colors for text, borders and controls.</string>
+    <string name="help_percent_first">The large text shows percent and the small one dB. Normally it is the other way round.</string>
+    <string name="help_decimals">On: +6.0 dB. Off: +6 dB.</string>
     <string name="help_player">Buttons for play, pause, next and previous at the bottom of the Boost and Equalizer pages.</string>
     <string name="help_eq_size">Taller sliders are easier to set exactly. Smaller ones leave more room for the rest.</string>
     <string name="help_panel_look">How the sound panel looks. It has no effect on the sound.</string>
@@ -76,8 +79,8 @@
     <string name="phone_sound_settings">Open the phone\'s sound settings</string>
     <string name="no_sound_restart">If the hum is silent too, restart the phone. After that, try without headphones and without a case that covers the speaker.</string>
 
-    <!-- Fix my sound -->
-    <string name="fix_sound">Fix my sound</string>
+    <!-- Restart the effects -->
+    <string name="fix_sound">Restart the effects</string>
     <string name="fix_hint">Takes all of DownBooster\'s effects away and makes them again. Your settings stay. The sound comes back slowly.</string>
     <string name="fix_running">Making the effects again…</string>
     <string name="fix_off">DownBooster is off, so it has no effects that could be broken. Turn it on first if the boost is missing.</string>
@@ -132,7 +135,7 @@
     <string name="first_2">Go gently. Very loud sound can harm your hearing and the speaker. If it crackles, turn the boost down a little.</string>
     <string name="first_3">No sound, or no difference? Tap the gear at the top, then “Why is there no sound?”.\n\nIs something hard to hear, such as speech? The easy setup asks a few questions and sets the sound for you.</string>
     <string name="guide">Short guide to share</string>
-    <string name="guide_text">DownBooster in one page\n\n1. Play music or a video.\n2. Open DownBooster and turn the big control until it is loud enough. 0 dB is the normal sound.\n3. The switch at the top turns the boost on and off. “Hear original” lets you compare.\n4. Equalizer: choose a preset, or raise and lower deep and high sounds yourself.\n5. Hard to follow speech? Turn on “Clear voices” on the Equalizer page.\n6. The booster keeps working when you leave the app. Its notification has buttons for louder, quieter and stop.\n7. No sound? Tap the gear, then “Why is there no sound?”.\n\nTake care: loud sound for a long time harms your hearing. If it crackles, turn it down.\n\nDownBooster is free, has no ads and can\'t use the internet.</string>
+    <string name="guide_text">DownBooster in one page\n\n1. Play music or a video.\n2. Open DownBooster and turn the big control until it is loud enough. 0 dB is the normal sound.\n3. The switch at the top turns the boost on and off. “Hear original” lets you compare.\n4. Equalizer: choose a preset, or raise and lower deep and high sounds yourself.\n5. Hard to follow speech? On the Equalizer page, tap “Quiet and loud” and choose “Clear voices”.\n6. The booster keeps working when you leave the app. Its notification has buttons for louder, quieter and stop.\n7. No sound? Tap the gear, then “Why is there no sound?”.\n\nTake care: loud sound for a long time harms your hearing. If it crackles, turn it down.\n\nDownBooster is free, has no ads and can\'t use the internet.</string>
 
     <!-- Hearing -->
     <string name="easy_setup">Easy setup</string>

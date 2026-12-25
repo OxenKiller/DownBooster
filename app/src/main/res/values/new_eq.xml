@@ -30,7 +30,7 @@
     <string name="little_less">a little less</string>
     <string name="explain_line">%1$s, %2$s: %3$s</string>
     <string name="explain_flat">This curve is flat, or nearly flat. It leaves the sound as it is.</string>
-    <string name="explain_more">Bass boost, virtualizer, precise points and headphone correction are added to this curve. The thin line over the bars shows everything together.</string>
+    <string name="explain_more">Bass boost, precise points and headphone correction are added to this curve. The thin line over the bars shows everything together.</string>
     <string name="curve_flat">Flat</string>
     <string name="graph_shows">Equalizer curve: %1$s</string>
 
@@ -44,7 +44,7 @@
     <string name="right_ear">Right ear</string>
     <string name="band_locked">This band is locked. You can unlock it in the curve tools.</string>
 
-    <string name="curve_tools">More curve tools</string>
+    <string name="curve_tools">Curve tools</string>
     <string name="tool_explain">Explain this curve</string>
     <string name="tool_compare">Compare with another curve</string>
     <string name="tool_recent">Last 20 curves</string>
@@ -86,7 +86,6 @@
     <string name="correction_none">none</string>
     <string name="correction_off">off</string>
     <string name="correction_use">Use the correction</string>
-    <string name="correction_first">Paste a correction or choose a file first.</string>
     <string name="correction_about">Every headphone changes the sound a little. A correction made from measurements evens that out. It works beneath your own equalizer, so your curve stays as it is. It also stays on while the equalizer is off.</string>
     <string name="correction_device">Saved only for %1$s, which is connected now.</string>
     <string name="correction_socket">Saved for this type of connection. The phone can\'t tell which headphones these are, so others that it can\'t name get the same correction.</string>
@@ -124,7 +123,7 @@
     <string name="points_level_about">Turn this down as far as your highest point goes up. Then loud music keeps its strength without distortion.</string>
 
     <string name="guided_open">Something sounds wrong? Fix it step by step</string>
-    <string name="guided_title">Fix my sound</string>
+    <string name="guided_title">Improve the sound step by step</string>
     <string name="guided_question">What bothers you most?</string>
     <string name="guided_question_again">Is there anything else?</string>
     <string name="guided_hint">Play music or a video that you know well. Choose one thing, and you hear the change at once. Nothing is lost: you can always go back.</string>

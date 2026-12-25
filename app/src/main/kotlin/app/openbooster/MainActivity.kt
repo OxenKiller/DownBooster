@@ -57,7 +57,9 @@ open class MainActivity : ExtrasPage() {
         }
         Tab.entries.forEach { click(it.button) { openTab(it.button) } }
         addBoost()
-        openTab(savedInstanceState?.getInt("tab") ?: (Looks.firstTab?.takeIf { it in wantedTabs } ?: wantedTabs.first()).button)
+        val before = savedInstanceState?.getString("tab")?.let { name -> Tab.entries.find { it.name == name } }
+        if (savedInstanceState?.getBoolean("visiting") == true) visited = before
+        openTab((before ?: Looks.firstTab?.takeIf { it in wantedTabs } ?: wantedTabs.first()).button)
     }
 
     /** Fill the pages other than the first one. Each waits until it is opened, so that the app starts faster. */
@@ -77,7 +79,9 @@ open class MainActivity : ExtrasPage() {
 
     override fun onSaveInstanceState(out: Bundle) {
         super.onSaveInstanceState(out)
-        out.putInt("tab", tab)
+        val open = Tab.entries.find { it.button == tab }
+        out.putString("tab", open?.name) // Not its id, which another version of the app can give to something else.
+        out.putBoolean("visiting", open == visited)
     }
 
     override fun onStart() {
@@ -86,8 +90,15 @@ open class MainActivity : ExtrasPage() {
             waitingForOverlay = false
             if (FloatingButton.allowed(this)) Booster.changeSettings(floating = true)
         }
-        if (KeptAlive.shouldTell() || KeptAlive.shouldWarn(this)) phoneTips(R.string.tip_battery, makerTip(Build.MANUFACTURER, Build.BRAND))
-        else tellNews()
+        handler.postDelayed(tellLater, 300) // Looking for something to tell is slow, so the page comes first.
+    }
+
+    private val tellLater = Runnable {
+        when {
+            asking -> Unit
+            KeptAlive.shouldTell() || KeptAlive.shouldWarn(this) -> phoneTips(R.string.tip_battery, makerTip(Build.MANUFACTURER, Build.BRAND))
+            else -> tellNews()
+        }
     }
 
     override fun onResume() {
@@ -97,6 +108,7 @@ open class MainActivity : ExtrasPage() {
 
     override fun onStop() {
         handler.removeCallbacks(askLater)
+        handler.removeCallbacks(tellLater)
         meter.stop()
         if (comparing) Booster.compare(false) // Don't leave the boost silently bypassed.
         comparing = false
@@ -107,7 +119,6 @@ open class MainActivity : ExtrasPage() {
     override fun onDestroy() {
         presetSheet?.dismiss()
         presetDialogs.close()
-        warning?.dismiss()
         super.onDestroy()
     }
 
@@ -129,14 +140,21 @@ open class MainActivity : ExtrasPage() {
         }
     }
 
-    override val playerFits get() = (tab == R.id.tab_boost || tab == R.id.tab_eq) && resources.configuration.screenHeightDp >= 480
+    override val playerFits get() = !simple && (tab == R.id.tab_boost || tab == R.id.tab_eq) && resources.configuration.screenHeightDp >= 480
 
-    override fun openTest() = openTab(R.id.tab_check)
+    /** A page that is hidden from the row of tabs, or missing in simple mode, but was asked for in another way. */
+    private var visited: Tab? = null
+
+    override fun openTest() {
+        visited = Tab.CHECK
+        openTab(R.id.tab_check)
+    }
 
     override fun openTab(id: Int) {
         if (id != R.id.tab_check && meter.running) meter.stop()
         if (id != tab) findViewById<View>(R.id.scroll).scrollTo(0, 0)
         tab = id
+        if (visited?.button != id) visited = null
         Tab.entries.find { it.button == id }?.let(::fill)
         Tab.entries.forEach {
             val open = it.button == id
@@ -144,7 +162,7 @@ open class MainActivity : ExtrasPage() {
             findViewById<View>(it.button).isSelected = open
         }
         showSpectrum()
-        findViewById<View>(R.id.player).visibility = if (Options.playerBar && playerFits && !simple) View.VISIBLE else View.GONE
+        findViewById<View>(R.id.player).visibility = if (Options.playerBar && playerFits) View.VISIBLE else View.GONE
         if (started) show() // What changed while the page was closed.
     }
 
@@ -212,7 +230,7 @@ open class MainActivity : ExtrasPage() {
                 if (!dragging) set(Booster.sound.copy(boost = db)) // Otherwise drag again to choose.
             }
             .setNegativeButton(R.string.loud_decline, null)
-            .show()
+            .showHere()
     }
 
     /**
@@ -235,7 +253,7 @@ open class MainActivity : ExtrasPage() {
             .setNegativeButton(R.string.audible_no) { _, _ ->
                 if (!again && Booster.activeEngine == Engine.DYNAMICS) switchMethod() else offerReport()
             }
-            .show()
+            .showHere()
     }
 
     private fun switchMethod() {
@@ -250,7 +268,7 @@ open class MainActivity : ExtrasPage() {
                 handler.postDelayed(askLater, 3000) // Time to listen first.
             }
             .setNegativeButton(R.string.do_it_myself, null)
-            .show()
+            .showHere()
     }
 
     private fun secondTry() = minOf(9f, Booster.maxBoost.toFloat())
@@ -262,7 +280,7 @@ open class MainActivity : ExtrasPage() {
             .setMessage(say(R.string.sorry_message))
             .setPositiveButton(R.string.report) { _, _ -> report() }
             .setNegativeButton(R.string.not_now, null)
-            .show()
+            .showHere()
     }
 
     /** Shows exactly what would be shared before anything leaves the app. */
@@ -284,7 +302,7 @@ open class MainActivity : ExtrasPage() {
                     }
                 }
             }
-            .show()
+            .showHere()
     }
 
     private fun copy(text: String) {
@@ -308,32 +326,37 @@ open class MainActivity : ExtrasPage() {
         click(R.id.eq_save) { savePreset() }
 
         val more = group(R.id.eq_more, "eqMore", R.string.group_eq_more, R.drawable.ic_saved) { say(R.string.group_eq_more_about) }
-        bandCount(more)
-        note(more, R.string.eq_bands_hint)
+        whenOpen(more) { addMore(more) }
+    }
+
+    private fun addMore(more: Int) {
+        val some = Booster.eqBands != null
+        if (some) correctionButton(more)
         balance(more)
         Matched.attach(button(more, { say(R.string.matched) }) {})
         note(more, R.string.matched_hint)
-        if (Booster.eqBands != null) {
-            button(more, { say(R.string.manage) }) { if (Booster.savedCurves.isEmpty()) toast(R.string.no_saved) else choosePreset(ownOnly = true) }
-            button(more, { say(R.string.import_file) }) { pickFile(Intent.ACTION_OPEN_DOCUMENT, "*/*", IMPORT) }
-            button(more, { say(R.string.export_file) }) {
-                if (Booster.savedCurves.isEmpty()) toast(R.string.no_saved)
-                else {
-                    Presets.toExport = emptySet()
-                    exportPresets()
-                }
+        bandCount(more)
+        note(more, R.string.eq_bands_hint)
+        if (!some) return
+        button(more, { say(R.string.manage) }) { if (Booster.savedCurves.isEmpty()) toast(R.string.no_saved) else choosePreset(ownOnly = true) }
+        button(more, { say(R.string.import_file) }) { pickFile(Intent.ACTION_OPEN_DOCUMENT, "*/*", IMPORT) }
+        note(more, R.string.preset_import_hint)
+        button(more, { say(R.string.export_file) }) {
+            if (Booster.savedCurves.isEmpty()) toast(R.string.no_saved)
+            else {
+                Presets.toExport = emptySet()
+                exportPresets()
             }
-            note(more, R.string.preset_import_hint)
-            button(more, { say(R.string.copy) }) {
-                clipboard().setPrimaryClip(ClipData.newPlainText("GraphicEQ", Eq.format(shownEq(), eqView.bands)))
-                toast(R.string.copied)
-            }
-            button(more, { say(R.string.paste) }) {
-                val text = clipboard().primaryClip?.takeIf { it.itemCount > 0 }?.getItemAt(0)?.text // Never opens a copied file or link.
-                if (!pasteFilters(text?.toString().orEmpty())) Eq.parse(text?.toString().orEmpty(), eqView.bands)?.let(::setEq) ?: toast(R.string.paste_failed)
-            }
-            note(more, R.string.paste_hint)
         }
+        button(more, { say(R.string.copy) }) {
+            clipboard().setPrimaryClip(ClipData.newPlainText("GraphicEQ", Eq.format(shownEq(), eqView.bands)))
+            toast(R.string.copied)
+        }
+        button(more, { say(R.string.paste) }) {
+            val text = clipboard().primaryClip?.takeIf { it.itemCount > 0 }?.getItemAt(0)?.text // Never opens a copied file or link.
+            if (!pasteFilters(text?.toString().orEmpty())) Eq.parse(text?.toString().orEmpty(), eqView.bands)?.let(::setEq) ?: toast(R.string.paste_failed)
+        }
+        note(more, R.string.paste_hint)
     }
 
     private fun openCustomize(tab: Tab) =
@@ -406,12 +429,16 @@ open class MainActivity : ExtrasPage() {
     private fun addSettings() {
         fun card(key: String, title: Int, icon: Int, about: Int) = group(R.id.page_settings, key, title, icon) { say(about) }
 
+        // What people look for most comes first.
         addSafetyTop(R.id.page_settings)
         val boosting = card("boost", R.string.group_boost, R.drawable.ic_boost, R.string.group_boost_about)
         whenOpen(boosting) {
             choice(boosting, R.string.max_boost, MAX_BOOSTS, { Booster.maxBoost }, { Booster.changeSettings(maxBoost = it) }, format = ::db)
             choice(boosting, R.string.bass_intensity, BASS_LEVELS, { Booster.bassDb }, { Booster.changeSettings(bassDb = it) }, format = ::db)
             toggle(boosting, R.string.loud_ask, { !Booster.loudAllowed }) { Booster.allowLoud(!it) }
+            button(boosting, { say(R.string.devices) }) { RuleGuard.ask(this) { open(RuleDevicesActivity::class.java) } }
+            button(boosting, { say(R.string.side_title) }) { open(SideBySideActivity::class.java) }
+            note(boosting, R.string.outputs_hint)
             choice(
                 boosting, R.string.engine, Engine.entries.indices.toList(),
                 { Booster.engine.ordinal }, { Booster.changeSettings(engine = Engine.entries[it]) },
@@ -423,9 +450,17 @@ open class MainActivity : ExtrasPage() {
                     hint + " " + say(R.string.engine_now, say(it.label))
                 } ?: hint)
             }
-            note(boosting, R.string.outputs_hint)
-            button(boosting, { say(R.string.devices) }) { RuleGuard.ask(this) { open(RuleDevicesActivity::class.java) } }
-            button(boosting, { say(R.string.side_title) }) { open(SideBySideActivity::class.java) }
+        }
+
+        val volume = card("volume", R.string.group_volume, R.drawable.ic_volume, R.string.group_volume_about)
+        whenOpen(volume) {
+            toggle(volume, R.string.manner, { Options.manner }) { Options.manner = it }
+            note(volume, R.string.manner_hint)
+            choice(volume, R.string.boost_step, BOOST_STEPS, { Options.boostStep }, { Options.boostStep = it }) {
+                say(R.string.db, it / 10f)
+            }
+            choice(volume, R.string.volume_step, VOLUME_STEPS, { Options.volumeStep }, { Options.volumeStep = it }) { it.toString() }
+            note(volume, R.string.step_hint)
         }
 
         // Its heading shows both settings, so they can be found and read without opening it.
@@ -439,15 +474,17 @@ open class MainActivity : ExtrasPage() {
             note(saving, R.string.memory_hint)
         }
 
-        val volume = card("volume", R.string.group_volume, R.drawable.ic_volume, R.string.group_volume_about)
-        whenOpen(volume) {
-            toggle(volume, R.string.manner, { Options.manner }) { Options.manner = it }
-            note(volume, R.string.manner_hint)
-            choice(volume, R.string.boost_step, BOOST_STEPS, { Options.boostStep }, { Options.boostStep = it }) {
-                say(R.string.db, it / 10f)
-            }
-            choice(volume, R.string.volume_step, VOLUME_STEPS, { Options.volumeStep }, { Options.volumeStep = it }) { it.toString() }
-            note(volume, R.string.step_hint)
+        addHearing(R.id.page_settings)
+
+        val tools = card("tools", R.string.group_tools, R.drawable.ic_apps, R.string.group_tools_about)
+        whenOpen(tools) {
+            button(tools, { say(R.string.apps_title) }) { open(AppsActivity::class.java) }
+            button(tools, { say(R.string.together_title) }) { open(TogetherActivity::class.java) }
+            button(tools, { say(R.string.rules_title) }) { RuleGuard.ask(this) { open(ScenesActivity::class.java) } }
+            button(tools, { say(R.string.voice_title) }) { open(VoiceActivity::class.java) }
+            // Usually they are on the Test page.
+            val sounds = button(tools, { say(R.string.tools_title) }) { open(ToolsActivity::class.java) }
+            update(tools) { sounds.visibility = if (Tab.CHECK in wantedTabs) View.GONE else View.VISIBLE }
         }
 
         val panel = card("panel", R.string.group_panel, R.drawable.ic_panel, R.string.group_panel_about)
@@ -469,35 +506,27 @@ open class MainActivity : ExtrasPage() {
             }
             update(look) { phoneLanguage.visibility = if (Language.chosen(this) == Language.SYSTEM) View.GONE else View.VISIBLE }
             button(look, { setting(R.string.theme, say(Theme.chosen(this).label)) }) { open(ThemeActivity::class.java) }
-            button(look, { say(R.string.customize_eq) }) { openCustomize(Tab.EQUALIZER) }
             button(look, { say(R.string.customize_boost) }) { openCustomize(Tab.BOOST) }
+            button(look, { say(R.string.customize_eq) }) { openCustomize(Tab.EQUALIZER) }
+            addNumbers(look)
             val strengths = resources.getStringArray(R.array.vibration_levels)
             choice(look, R.string.vibration, strengths.indices.toList(), { Booster.vibration }, {
                 Booster.changeSettings(vibration = it)
                 Vibes.turned(this, 1f) // To try it.
             }) { strengths[it] }
             button(look, { say(R.string.vibe_title) }) { open(VibrationActivity::class.java) }
-            addSafetyLook(look)
         }
 
         addEasier()
-
-        val tools = card("tools", R.string.group_tools, R.drawable.ic_apps, R.string.group_tools_about)
-        whenOpen(tools) {
-            button(tools, { say(R.string.rules_title) }) { RuleGuard.ask(this) { open(ScenesActivity::class.java) } }
-            button(tools, { say(R.string.together_title) }) { open(TogetherActivity::class.java) }
-            button(tools, { say(R.string.apps_title) }) { open(AppsActivity::class.java) }
-            button(tools, { say(R.string.voice_title) }) { open(VoiceActivity::class.java) }
-        }
-
-        addSafetyCards(R.id.page_settings)
+        addBackup(R.id.page_settings, ::askReset)
 
         val help = card("help", R.string.group_help, R.drawable.ic_help, R.string.group_help_about)
         whenOpen(help) {
             addSafetyHelp(help)
-            button(help, { say(R.string.report) }) { report() }
             button(help, { say(R.string.tips) }) { phoneTips() }
             button(help, { say(R.string.faq) }) { message(R.string.faq, pairs(questions())) }
+            button(help, { say(R.string.report) }) { report() }
+            addSafetyAbout(help)
             button(help, { say(R.string.permissions) }) { message(R.string.permissions, permissionList()) }
             button(help, { say(R.string.source) }) { openSource() }
             button(help, { say(R.string.license) }) {
@@ -507,14 +536,15 @@ open class MainActivity : ExtrasPage() {
 
         addFun()
         addOpenAll()
-        button(R.id.page_settings, { say(R.string.reset_app) }) { RuleGuard.ask(this) {
-            AlertDialog.Builder(this)
-                .setTitle(R.string.reset_app)
-                .setMessage(say(R.string.reset_message))
-                .setPositiveButton(R.string.reset_now) { _, _ -> Reset.now(this) }
-                .setNegativeButton(android.R.string.cancel, null)
-                .show()
-        } }
+    }
+
+    private fun askReset() = RuleGuard.ask(this) {
+        AlertDialog.Builder(this)
+            .setTitle(R.string.reset_app)
+            .setMessage(say(R.string.reset_message))
+            .setPositiveButton(R.string.reset_now) { _, _ -> Reset.now(this) }
+            .setNegativeButton(android.R.string.cancel, null)
+            .showHere()
     }
 
     /** Phone makers add sound processing and battery limits that apps can neither see nor change. */
@@ -529,7 +559,7 @@ open class MainActivity : ExtrasPage() {
             .setPositiveButton(android.R.string.ok, null)
             .setNeutralButton(R.string.app_settings) { _, _ -> KeptAlive.open(this, null) }
             .apply { if (page != null) setNegativeButton(R.string.background_start) { _, _ -> KeptAlive.open(this@MainActivity, page) } }
-            .show()
+            .showHere()
     }
 
     private fun openSource() {
@@ -664,7 +694,7 @@ open class MainActivity : ExtrasPage() {
     // Display
 
     override fun show() {
-        if (wantedTabs.none { it.button == tab }) openTab(wantedTabs.first().button) // Hidden just now.
+        if (wantedTabs.none { it.button == tab } && visited?.button != tab) openTab(wantedTabs.first().button) // Hidden just now.
         findViewById<TextView>(R.id.problems).apply {
             put(BoosterService.problemText(this@MainActivity))
             visibility = if (Booster.problems.isEmpty()) View.GONE else View.VISIBLE

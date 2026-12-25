@@ -1,7 +1,6 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 package app.openbooster
 
-
 /** Turns what somebody finds hard to hear into sound settings. Not a hearing test, and it never turns up the boost. */
 object EasySetup {
     /** What can be hard to hear, in the order of R.array.hard_to_hear. */
@@ -26,9 +25,11 @@ object EasySetup {
             val each = hard.mapNotNull(CURVES::get).map { Eq.interpolate(it, b.hz) }
             b.hz.indices.map { i -> (Math.round(each.sumOf { it[i].toDouble() } * 2) / 2f).coerceIn(b.minDb, b.maxDb) }
         }
-        return now.copy(
-            eq = eq.takeIf { hard.isNotEmpty() } ?: now.eq, eqOn = now.eqOn || hard.isNotEmpty(),
-            voices = now.voices || (SPEECH in hard && Effects.canClearVoices), balance = if (weaker == 0) now.balance else weaker * LEAN,
+        val new = if (hard.isEmpty()) now else now.copy(
+            eq = eq ?: now.eq, eqOn = true,
+            layers = if (eq == null) now.layers else now.layers.copy(rightExtra = emptyList()), // The curve is for both ears.
         )
+        return new.clearVoices(now.clearVoices || (SPEECH in hard && Effects.canClearVoices))
+            .copy(balance = if (weaker == 0) now.balance else weaker * LEAN)
     }
 }

@@ -20,10 +20,16 @@ class SideBySideActivity : PageActivity() {
         super.onCreate(savedInstanceState)
         val page = openPage(R.string.side_title)
         note(page, R.string.side_hint)
-        row = LinearLayout(this).apply { isBaselineAligned = false }
+        row = LinearLayout(this).apply {
+            isBaselineAligned = false
+            if (stacked) orientation = LinearLayout.VERTICAL
+        }
         findViewById<ViewGroup>(page).addView(row)
         note(page, R.string.side_copy_hint)
     }
+
+    /** Below each other where large text has no room beside each other. */
+    private val stacked get() = resources.configuration.run { screenWidthDp / fontScale < LEAST_WIDTH }
 
     /** The saved sound of an output. The one in use can be newer than what is saved. */
     private fun soundOf(output: Output) =
@@ -35,7 +41,11 @@ class SideBySideActivity : PageActivity() {
         if (new != shown) {
             shown = new
             row.removeAllViews()
-            for ((output, sound) in sounds) row.addView(column(output, sound), LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f))
+            for ((output, sound) in sounds) row.addView(
+                column(output, sound),
+                if (stacked) LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT)
+                else LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f),
+            )
         }
         super.show()
     }
@@ -61,7 +71,7 @@ class SideBySideActivity : PageActivity() {
         }
         val name = (Booster.device.takeIf { now } ?: say(output.label)).replaceFirstChar { it.titlecase(resources.configuration.locales[0]) }
         line(name, 16f, if (now) R.attr.obAccent else R.attr.obText)
-        line(if (now) say(R.string.side_now) else "", 12f, R.attr.obAccent)
+        if (now || !stacked) line(if (now) say(R.string.side_now) else "", 12f, R.attr.obAccent)
         fun onOff(on: Boolean) = say(if (on) R.string.yes_on else R.string.off)
         value(R.string.equalizer, onOff(sound.eqOn))
         Booster.eqBands?.let { bands ->
@@ -89,17 +99,26 @@ class SideBySideActivity : PageActivity() {
         return column
     }
 
-    /** The boost isn't copied: what is right for the speaker can be far too loud in the ears. */
+    /**
+     * The boost isn't copied: what is right for the speaker can be far too loud in the ears. Headphone correction
+     * isn't either, as it fits only the headphones that it was made for.
+     */
     private fun copyTo(output: Output, name: String) {
         AlertDialog.Builder(this)
             .setTitle(R.string.side_copy)
             .setMessage(say(R.string.side_copy_sure, name))
             .setPositiveButton(R.string.side_copy) { _, _ ->
                 if (output == Booster.output) return@setPositiveButton // Connected in the meantime.
-                Booster.sound.save(prefs, output.name)
+                val its = soundOf(output).layers.correction
+                Booster.sound.run { copy(layers = layers.copy(correction = its)) }.save(prefs, output.name)
                 show()
             }
             .setNegativeButton(android.R.string.cancel, null)
-            .show()
+            .showHere()
+    }
+
+    private companion object {
+        /** For three columns, in dp at the normal size of text. */
+        const val LEAST_WIDTH = 300
     }
 }

@@ -2,12 +2,12 @@
 package app.openbooster
 
 import android.app.AlertDialog
+import android.os.Bundle
 import android.os.SystemClock
 import android.view.View
 import android.view.ViewGroup
 import android.widget.Button
 import android.widget.LinearLayout
-import android.widget.TextView
 import java.text.DateFormat
 import java.util.Date
 
@@ -20,6 +20,25 @@ abstract class EqPage : BoostPage() {
     /** A curve drawn over the bars, by name. */
     private var compared: Pair<String, List<Float>>? = null
     private val spectrumBehind by lazy { EqSpectrum(eqView) }
+
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        savedInstanceState?.run {
+            rightEar = getBoolean("rightEar")
+            bandBefore = getInt("band", -1)
+            compared = getString("compared")?.let { it to getFloatArray("comparedEq")?.toList().orEmpty() }
+        }
+    }
+
+    override fun onSaveInstanceState(out: Bundle) {
+        super.onSaveInstanceState(out)
+        out.putBoolean("rightEar", rightEar)
+        out.putInt("band", if (findViewById<View?>(R.id.eq) != null) eqView.selected else bandBefore)
+        compared?.let { (name, eq) ->
+            out.putString("compared", name)
+            out.putFloatArray("comparedEq", eq.toFloatArray())
+        }
+    }
 
     /** The curve of the ear that is being edited. */
     override fun shownEq(): List<Float> = super.shownEq().let { if (editsRight) Booster.sound.layers.right(it) else it }
@@ -74,14 +93,15 @@ abstract class EqPage : BoostPage() {
         val undo = small(tools, R.string.undo) { restore(EqHistory.undo()) }
         val redo = small(tools, R.string.redo) { restore(EqHistory.redo()) }
         small(tools, R.string.curve_tools) { openTools() }.apply { (layoutParams as LinearLayout.LayoutParams).weight = 1.8f }
-        val comparing = button(part.id, { compared?.let { say(R.string.compared_with, it.first) }.orEmpty() }) { comparedMenu() }
+        val comparing = button(part.id, { compared?.let { say(R.string.compared_with, it.first) }.orEmpty() }, { Booster.sound.eqOn }) { comparedMenu() }
         val warning = note(part.id, R.string.warn_jump)
         warning.accessibilityLiveRegion = View.ACCESSIBILITY_LIVE_REGION_POLITE
-        button(part.id, { say(R.string.guided_open) }) { open(GuidedActivity::class.java) }
-        button(R.id.eq_more, {
-            val fix = Booster.sound.layers.correction
-            setting(R.string.correction, if (fix == null) say(R.string.correction_none) else if (fix.on) fix.name else say(R.string.correction_off))
-        }) { open(CorrectionActivity::class.java) }
+        // Right below the curve and its buttons, and usable while the equalizer is off, which it can turn on.
+        val page = findViewById<ViewGroup>(R.id.page_eq)
+        val guided = button(page.id, { say(R.string.guided_open) }) { open(GuidedActivity::class.java) }
+        page.removeView(guided)
+        page.addView(guided, page.indexOfChild(findViewById(R.id.eq_voices)))
+        guided.visibility = if (Booster.eqBands == null) View.GONE else View.VISIBLE
 
         updates += update@{
             val bands = Booster.eqBands ?: return@update
@@ -116,6 +136,11 @@ abstract class EqPage : BoostPage() {
             for (ms in PLAYED_AFTER_MS) handler.postDelayed(showPlayed, ms)
         }
     }
+
+    protected fun correctionButton(parent: Int) = button(parent, {
+        val fix = Booster.sound.layers.correction
+        setting(R.string.correction, if (fix == null) say(R.string.correction_none) else if (fix.on) fix.name else say(R.string.correction_off))
+    }) { open(CorrectionActivity::class.java) }
 
     override fun onStop() {
         super.onStop()
@@ -161,7 +186,7 @@ abstract class EqPage : BoostPage() {
             .setTitle(title)
             .setItems(items.map { say(it.first) }.toTypedArray()) { _, i -> items[i].second() }
             .setNegativeButton(android.R.string.cancel, null)
-            .show()
+            .showHere()
     }
 
     private fun openTools() = menu(R.string.curve_tools, listOfNotNull(
@@ -198,7 +223,7 @@ abstract class EqPage : BoostPage() {
             .setTitle(title)
             .setItems(all.map { it.first }.toTypedArray()) { _, i -> action(all[i].first, all[i].second) }
             .setNegativeButton(android.R.string.cancel, null)
-            .show()
+            .showHere()
     }
 
     private fun comparedMenu() {
@@ -226,7 +251,7 @@ abstract class EqPage : BoostPage() {
             .setTitle(R.string.tool_recent)
             .setItems(all.map { (at, eq) -> time.format(Date(at)) + "\n" + Curves.short(this, eq, bands.hz) }.toTypedArray()) { _, i -> setEq(all[i].second) }
             .setNegativeButton(android.R.string.cancel, null)
-            .show()
+            .showHere()
     }
 
     private fun changeAll() = menu(R.string.tool_change, listOf(
@@ -252,7 +277,7 @@ abstract class EqPage : BoostPage() {
             .setPositiveButton(android.R.string.ok) { _, _ -> done(chosen.indices.filter { chosen[it] }.toSet()) }
             .setNeutralButton(R.string.bands_none) { _, _ -> done(emptySet()) }
             .setNegativeButton(android.R.string.cancel, null)
-            .show()
+            .showHere()
     }
 
     private fun switchEars() {
@@ -283,7 +308,7 @@ abstract class EqPage : BoostPage() {
                 options[i].second.set(on)
             }
             .setPositiveButton(android.R.string.ok, null)
-            .show()
+            .showHere()
     }
 
     /** Offers what can be done with [text] if it is a ParametricEQ, and returns false if it isn't. */
@@ -300,7 +325,7 @@ abstract class EqPage : BoostPage() {
             .setTitle(say(R.string.filters_found, filters.list.size) + if (read.unread > 0) "\n" + say(R.string.filters_unread, read.unread) else "")
             .setItems(choices.map { say(it.first) }.toTypedArray()) { _, i -> choices[i].second() }
             .setNegativeButton(android.R.string.cancel, null)
-            .show()
+            .showHere()
         return true
     }
 

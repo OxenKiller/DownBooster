@@ -25,25 +25,18 @@ abstract class SafetyPage : EqPage() {
     protected abstract fun read(file: Uri): String
     protected abstract fun write(file: Uri, text: String)
 
-    /** The dialog that is open now, to close it together with the screen. */
+    /** Only one of these at a time. */
     private var notice: AlertDialog? = null
 
     private fun notice(title: Int, build: AlertDialog.Builder.() -> Unit) {
-        if (isFinishing || isDestroyed) return
         notice?.dismiss()
-        notice = AlertDialog.Builder(this).setTitle(title).apply(build).show()
-    }
-
-    override fun onDestroy() {
-        notice?.dismiss()
-        super.onDestroy()
+        notice = AlertDialog.Builder(this).setTitle(title).apply(build).showHere()
     }
 
     // Things to tell once
 
     /** Tells at most one thing each time that the app is opened. */
     protected fun tellNews() {
-        if (notice?.isShowing == true) return
         if (SafeStart.shouldTell()) return safeStart()
         if (SafeStart.active) return
         when (Safety.next()) {
@@ -88,6 +81,7 @@ abstract class SafetyPage : EqPage() {
     protected fun addSafetyTop(page: Int) {
         val holder = findViewById<ViewGroup>(page)
         holder.isFocusableInTouchMode = true // Or the search field would take the focus, and open the keyboard.
+        holder.importantForAccessibility = View.IMPORTANT_FOR_ACCESSIBILITY_NO // Not a control itself. What is on it still is.
         val field = EditText(this).apply {
             hint = say(R.string.search_settings)
             inputType = InputType.TYPE_CLASS_TEXT
@@ -106,23 +100,38 @@ abstract class SafetyPage : EqPage() {
         button(page, { say(R.string.no_sound) }) { open(NoSoundActivity::class.java) }
     }
 
-    protected fun addSafetyCards(page: Int) {
+    /** Everything about ears in one place. It is the same for the speaker and all headphones. */
+    protected fun addHearing(page: Int) {
         val hearing = group(page, "hearing", R.string.group_hearing, R.drawable.ic_ear) { say(R.string.group_hearing_about) }
         whenOpen(hearing) {
             button(hearing, { say(R.string.easy_setup) }) { easySetup() }
             note(hearing, R.string.easy_setup_hint)
             button(hearing, { say(R.string.one_side) }) { oneSide() }
+            toggle(hearing, R.string.shape_slow_rise, { Comfort.slowRise }) { Comfort.slowRise = it }
+            note(hearing, R.string.shape_slow_rise_about)
             toggle(hearing, R.string.rest_reminder, { Options.restReminder }) { Options.restReminder = it }
             note(hearing, R.string.rest_hint)
+            choice(hearing, R.string.shape_rest_after, REST_AFTER, { Comfort.restAfter }, { Comfort.restAfter = it }) {
+                if (it > 0) say(R.string.shape_rest_minutes, it) else say(R.string.off)
+            }
+            val rest = note(hearing, R.string.shape_rest_about)
+            update(hearing) {
+                val now = Comfort.resting()?.let { " " + say(R.string.shape_rest_now, say(R.string.db, it)) }.orEmpty()
+                rest.put(say(R.string.shape_rest_about) + now)
+            }
         }
+    }
+
+    protected fun addBackup(page: Int, reset: () -> Unit) {
         val safe = group(page, "safe", R.string.group_safe, R.drawable.ic_shield) { say(R.string.group_safe_about) }
         whenOpen(safe) {
-            button(safe, { say(R.string.changed_title) }) { open(ChangedActivity::class.java) }
-            button(safe, { say(R.string.settings_text) }) { readSettings() }
             button(safe, { say(R.string.backup_save) }) { askPassword() }
             button(safe, { say(R.string.backup_restore) }) { RuleGuard.ask(this) { pickFile(Intent.ACTION_OPEN_DOCUMENT, "*/*", RESTORE) } }
             button(safe, { say(R.string.copies) }) { RuleGuard.ask(this) { chooseCopy() } }
             note(safe, R.string.copies_hint)
+            button(safe, { say(R.string.changed_title) }) { open(ChangedActivity::class.java) }
+            button(safe, { say(R.string.settings_text) }) { readSettings() }
+            button(safe, { say(R.string.reset_app) }, action = reset)
         }
     }
 
@@ -132,19 +141,23 @@ abstract class SafetyPage : EqPage() {
         note(help, R.string.fix_hint)
         button(help, { say(R.string.first_steps) }) { firstSteps() }
         button(help, { say(R.string.guide) }) { readText(R.string.guide, say(R.string.guide_text)) }
-        button(help, { say(R.string.whats_new) }) { message(R.string.whats_new, say(R.string.whats_new_text)) }
-        button(help, { say(R.string.crash_log) }) { showCrashes() }
     }
 
-    /** Simple mode and fewer pictures, for the card about the look. */
-    protected fun addSafetyLook(look: Int) {
-        toggle(look, R.string.simple_mode, { Options.simple }) { Options.simple = it }
-        note(look, R.string.simple_hint)
-        toggle(look, R.string.calm, { Options.calm }) {
+    /** What is about the app itself, further down on the help card. */
+    protected fun addSafetyAbout(help: Int) {
+        button(help, { say(R.string.crash_log) }) { showCrashes() }
+        button(help, { say(R.string.whats_new) }) { message(R.string.whats_new, say(R.string.whats_new_text)) }
+    }
+
+    /** What makes the app calmer and simpler, for the card about using it easily. */
+    protected fun addCalmer(card: Int) {
+        toggle(card, R.string.simple_mode, { Options.simple }) { Options.simple = it }
+        note(card, R.string.simple_hint)
+        toggle(card, R.string.calm, { Options.calm }) {
             Options.calm = it
             recreate()
         }
-        note(look, R.string.calm_hint)
+        note(card, R.string.calm_hint)
     }
 
     private fun showCrashes() {
@@ -244,7 +257,7 @@ abstract class SafetyPage : EqPage() {
         }
         val notes = rows.drop(rows.indexOf(row) + 1).takeWhile(::isNote).joinToString("\n\n", transform = ::words)
         if (notes.isEmpty()) return false
-        AlertDialog.Builder(this).setTitle(row.text).setMessage(notes).setPositiveButton(android.R.string.ok, null).show()
+        AlertDialog.Builder(this).setTitle(row.text).setMessage(notes).setPositiveButton(android.R.string.ok, null).showHere()
         return true
     }
 
@@ -257,8 +270,8 @@ abstract class SafetyPage : EqPage() {
     /** Call after everything else was shown. [onBoost] is whether the Boost page is open. */
     protected fun showSimple(onBoost: Boolean) {
         if (simple) {
-            findViewById<View>(R.id.compare).visibility = View.INVISIBLE
-            findViewById<View>(R.id.player).visibility = View.GONE
+            // Except while the boost is paused, as there would be no way to go on.
+            if (!Booster.bypassed) findViewById<View>(R.id.compare).visibility = View.INVISIBLE
         }
         // On the Settings page it is the way back.
         (findViewById<View>(R.id.tab_boost).parent as View).visibility = if (simple && onBoost) View.GONE else View.VISIBLE
@@ -429,5 +442,7 @@ abstract class SafetyPage : EqPage() {
         const val RESTORE = 6
         /** In R.array.hearing_sides. */
         const val ONE_SIDE_ONLY = 3
+        /** In minutes. */
+        val REST_AFTER = listOf(0, 30, 45, 60, 90, 120)
     }
 }

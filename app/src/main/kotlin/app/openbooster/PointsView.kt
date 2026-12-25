@@ -31,7 +31,8 @@ class PointsView(context: Context, attrs: AttributeSet? = null) : View(context, 
     var onReset: () -> Unit = {}
 
     private val density = resources.displayMetrics.density
-    private val labelSpace = 20 * density
+    private val textScale = density * resources.configuration.fontScale.coerceIn(1f, 1.5f)
+    private val labelSpace = 20 * textScale
     private val accent = Theme.exact(context, Part.EQ) ?: context.themeColor(R.attr.obAccent)
     private val plain = context.themeColor(R.attr.obText)
     private val track = context.themeColor(R.attr.obTrack)
@@ -40,7 +41,7 @@ class PointsView(context: Context, attrs: AttributeSet? = null) : View(context, 
     private val thin = Paint().apply { color = context.themeColor(R.attr.obTextDim); strokeWidth = density; alpha = 90 }
     private val label = Paint(Paint.ANTI_ALIAS_FLAG).apply {
         color = context.themeColor(R.attr.obTextDim)
-        textSize = 12 * density
+        textSize = 12 * textScale
         textAlign = Paint.Align.CENTER
     }
     private val path = Path()
@@ -62,7 +63,7 @@ class PointsView(context: Context, attrs: AttributeSet? = null) : View(context, 
         fill.alpha = 22
         canvas.drawRect(0f, 0f, x(COARSE_HZ), bottom, fill)
         for (db in listOf(-12f, 0f, 12f)) canvas.drawLine(0f, y(db), width.toFloat(), y(db), thin)
-        for ((hz, name) in LABELS) canvas.drawText(name, x(hz), height - 5 * density, label)
+        for ((hz, name) in LABELS) canvas.drawText(name, x(hz), height - 5 * textScale, label)
 
         path.rewind()
         for (i in 0..STEPS) {

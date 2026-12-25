@@ -18,6 +18,7 @@ class PointsActivity : PageActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        selected = savedInstanceState?.getInt("point") ?: 0
         val page = openPage(R.string.tool_points)
         note(page, R.string.points_about)
         toggle(page, R.string.eq_switch, { Booster.sound.eqOn }) { set(Booster.sound.copy(eqOn = it)) }
@@ -61,6 +62,11 @@ class PointsActivity : PageActivity() {
         }
     }
 
+    override fun onSaveInstanceState(out: Bundle) {
+        super.onSaveInstanceState(out)
+        out.putInt("point", selected)
+    }
+
     private fun name(i: Int, point: Filter) = say(R.string.point_name, i + 1, frequency(point.hz), say(R.string.db, point.gain))
 
     private fun choosePoint() {
@@ -68,7 +74,7 @@ class PointsActivity : PageActivity() {
             .setTitle(R.string.point)
             .setItems(filters.list.mapIndexed(::name).toTypedArray()) { _, i -> selected = i; show() }
             .setNegativeButton(android.R.string.cancel, null)
-            .show()
+            .showHere()
     }
 
     /** At 0 dB, so that nothing is heard before it is moved. In the widest free space, where it can be grabbed. */
