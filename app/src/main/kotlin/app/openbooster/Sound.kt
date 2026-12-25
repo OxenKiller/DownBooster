@@ -21,7 +21,7 @@ data class Sound(
     val boost: Float = 0f,
     /** One gain in dB per equalizer band of this phone; empty means flat. */
     val eq: List<Float> = emptyList(),
-    /** Turns [eq], [bass], [subBass], [surround] and [voices] on or off together. */
+    /** Turns [eq], [bass], [subBass], [surround], [voices] and [shape] on or off together. */
     val eqOn: Boolean = true,
     /** In percent, like [subBass] and [surround]. */
     val bass: Int = 0,
@@ -31,6 +31,7 @@ data class Sound(
     val voices: Boolean = false,
     /** From -100 (only left) to 100 (only right). Works without the equalizer too. */
     val balance: Int = 0,
+    val shape: Shape = Shape(),
 ) {
     /** How much quieter the left and the right side get, in dB. Neither ever gets louder. */
     val sidesDb: List<Float>
@@ -43,6 +44,7 @@ data class Sound(
     fun save(prefs: SharedPreferences, place: String) {
         val json = JSONObject().put("eq", Eq.toJson(eq)).put("bass", bass).put("surround", surround)
             .put("subBass", subBass).put("eqOn", eqOn).put("voices", voices).put("balance", balance)
+            .put("shape", shape.toJson())
         prefs.edit().putString("sound.$place", json.toString()).apply()
     }
 
@@ -56,7 +58,7 @@ data class Sound(
                 val j = JSONObject(text)
                 Sound(eq = Eq.fromJson(j.getJSONArray("eq")), bass = j.getInt("bass"), surround = j.getInt("surround"),
                     subBass = j.optInt("subBass"), eqOn = j.optBoolean("eqOn", true), voices = j.optBoolean("voices"),
-                    balance = j.optInt("balance").coerceIn(-100, 100))
+                    balance = j.optInt("balance").coerceIn(-100, 100), shape = Shape.fromJson(j.optJSONObject("shape")))
             } catch (e: JSONException) {
                 Sound()
             }

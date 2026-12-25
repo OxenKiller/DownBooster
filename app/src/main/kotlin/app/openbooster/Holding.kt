@@ -1,0 +1,120 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+package app.openbooster
+
+import android.media.audiofx.DynamicsProcessing
+
+/**
+ * A range of the sound that is held back when it gets too loud, up to [end] Hz. The limiter works on
+ * everything at once, so without this a strong bass would press down the voices and make them muffled.
+ */
+data class Range(
+    val end: Float, val attack: Float, val release: Float, val threshold: Float, val ratio: Float = 6f, val lift: Float = 0f,
+) {
+    fun band(on: Boolean) = DynamicsProcessing.MbcBand(
+        on, end, attack, release, ratio, threshold, 6f, if (lift > 0) SILENCE_DB else -90f, if (lift > 0) 2f else 1f, 0f, lift,
+    )
+
+    private companion object {
+        /** Below this it is only noise, which shouldn't be lifted. */
+        const val SILENCE_DB = -65f
+    }
+}
+
+/** What reacts to loudness: the [ranges] and the limiter after them. */
+data class Holding(
+    val on: Boolean, val ranges: List<Range>, val attack: Float, val release: Float, val ratio: Float, private val shiftDb: Float,
+) {
+    fun limiter(frameMs: Float) =
+        DynamicsProcessing.Limiter(true, on, 0, attack, release, ratio, (if (frameMs > 10) -7f else -6f) + shiftDb, 0f)
+
+    companion object {
+        /** Together they stay just below the limiter. Slow changes keep the sound clean. */
+        private val RANGES = listOf(
+            Range(160f, 8f, 300f, -10.5f), Range(800f, 6f, 250f, -14f), Range(3200f, 4f, 200f, -14f), Range(20000f, 2f, 150f, -12.5f),
+        )
+        /** The same for clear voices: quiet speech is lifted, and what is loud already is held back early. */
+        private val VOICE_RANGES = listOf(
+            Range(160f, 8f, 300f, -30f, 3f), Range(800f, 6f, 250f, -36f, 3f, 10f), Range(3200f, 5f, 250f, -40f, 3f, 14f), Range(20000f, 3f, 200f, -42f, 3f, 11f),
+        )
+        private val LIGHT_RANGES = listOf(
+            Range(160f, 8f, 300f, -20f, 2.5f), Range(800f, 6f, 250f, -28f, 2.5f, 5f), Range(3200f, 5f, 250f, -30f, 2.5f, 7f), Range(20000f, 3f, 200f, -32f, 2.5f, 5.5f),
+        )
+        /** Stronger by holding back more, not by lifting more. */
+        private val STRONG_RANGES = listOf(
+            Range(160f, 8f, 300f, -38f, 4f), Range(800f, 6f, 250f, -40f, 4f, 11f), Range(3200f, 5f, 250f, -44f, 4f, 14f), Range(20000f, 3f, 200f, -44f, 4f, 10f),
+        )
+        /** Explosions are mostly bass. Slower to let go, so that the background doesn't rise between two of them. */
+        private val MOVIE_RANGES = listOf(
+            Range(160f, 4f, 500f, -34f, 5f), Range(800f, 4f, 400f, -36f, 3.5f, 8f), Range(3200f, 4f, 350f, -40f, 3f, 14f), Range(20000f, 2f, 300f, -40f, 3.5f, 9f),
+        )
+        /** Letting go this slowly evens out whole songs but leaves the beat alone. Alike everywhere, to keep the tone. */
+        private val STEADY_RANGES = listOf(160f, 800f, 3200f, 20000f).map { Range(it, 40f, 4000f, -32f, 3f, 7f) }
+        private val QUIET_RANGES = listOf(160f, 800f, 3200f, 20000f).map { Range(it, 15f, 700f, -34f, 2f, 9f) }
+
+        /** Where the highest range is divided to hold back sharp sounds: piercing notes, the letter S, and all above. */
+        private val SHARP_ENDS = listOf(5000f, 9500f, 20000f)
+        private val SHARP_DB = listOf(-17f, -21f, -23f)
+        private const val SHARPER_DB = 5f
+
+        fun of(sound: Sound): Holding {
+            // It reacts to average loudness, so it needs this much room to keep short peaks from
+            // crackling. Untouched sound skips it.
+            val on = sound.copy(boost = maxOf(0f, sound.boost), shape = sound.shape.audible) != Sound(eqOn = sound.eqOn)
+            val shape = sound.shape
+            val limiting = shape.limiting
+            val attack = if (shape.attack > 0) shape.attack.toFloat() else limiting.attack
+            val release = if (shape.release > 0) shape.release.toFloat() else limiting.release
+            val normal = Limiting.NORMAL
+            val ranges = ranges(sound.leveling, shape).map {
+                // The limiter would hardly be heard, as these act before it.
+                val near = it.threshold > NEAR_LIMITER_DB
+                it.copy(
+                    attack = it.attack * attack / normal.attack,
+                    release = if (release == normal.release) it.release else (it.release * release / normal.release).coerceAtMost(SLOWEST_MS),
+                    threshold = if (near) it.threshold + limiting.shiftDb else it.threshold,
+                )
+            }
+            return Holding(on, ranges, attack, release, limiting.ratio, limiting.shiftDb)
+        }
+
+        private const val NEAR_LIMITER_DB = -16f
+        private const val SLOWEST_MS = 5000f
+
+        private fun ranges(leveling: Leveling, shape: Shape): List<Range> {
+            val all = when (leveling) {
+                Leveling.OFF -> RANGES
+                Leveling.VOICES, Leveling.SPEECH -> VOICE_RANGES
+                Leveling.VOICES_LIGHT -> LIGHT_RANGES
+                Leveling.VOICES_STRONG -> STRONG_RANGES
+                Leveling.MOVIE -> MOVIE_RANGES
+                Leveling.STEADY -> STEADY_RANGES
+                Leveling.QUIET -> QUIET_RANGES
+            }
+            val bass = tighter(all[0].copy(end = shape.bassHz * 4 / 3f), shape.tight / 100f)
+            return listOf(bass) + all.subList(1, 3) + softer(all[3], shape.soften)
+        }
+
+        /** Lets the hit through and then holds back the tail, which is what sounds boomy. */
+        private fun tighter(bass: Range, much: Float): Range {
+            if (much == 0f) return bass
+            fun towards(from: Float, to: Float) = from + (to - from) * much
+            val lower = if (bass.threshold > NEAR_LIMITER_DB) 14f else 6f
+            return bass.copy(
+                attack = towards(bass.attack, maxOf(bass.attack, 35f)), release = towards(bass.release, minOf(bass.release, 110f)),
+                threshold = bass.threshold - lower * much, ratio = towards(bass.ratio, 3f),
+            )
+        }
+
+        private fun softer(high: Range, much: Int): List<Range> {
+            if (much == 0) return listOf(high)
+            return SHARP_ENDS.zip(SHARP_DB) { end, db ->
+                high.copy(
+                    end = end, attack = minOf(high.attack, 1.5f), release = minOf(high.release, 100f),
+                    threshold = minOf(high.threshold, db - SHARPER_DB * much),
+                    ratio = if (high.lift > 0) high.ratio + much else 2f + much,
+                    lift = maxOf(0f, high.lift - 1.5f * much),
+                )
+            }
+        }
+    }
+}

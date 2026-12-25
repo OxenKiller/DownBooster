@@ -293,6 +293,14 @@ abstract class PageActivity : Activity() {
         }
     }
 
+    /** What to do about quiet and loud, with an explanation of what is chosen. */
+    protected fun levelingChoice(parent: Int) {
+        choice(parent, R.string.shape_level_title, Leveling.entries.indices.toList(), { Booster.sound.leveling.ordinal },
+            { set(Booster.sound.leveled(Leveling.entries[it])) }) { say(Leveling.entries[it].label) }
+        val about = note(parent, Booster.sound.leveling.about)
+        update(parent) { about.put(say(Booster.sound.leveling.about)) }
+    }
+
     protected fun note(parent: Int, text: Int) = (add(parent, R.layout.note) as TextView).apply { setText(say(text)) }
 
     protected fun add(parent: Int, layout: Int): View {

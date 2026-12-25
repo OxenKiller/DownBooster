@@ -47,11 +47,15 @@ class Effects(private val session: Int = 0, private val onProblem: () -> Unit) {
     private var fineGains: List<List<Float>>? = null
     /** Everything that [fineGains] were made from, to skip the work when only the boost changes. */
     private var shapedFrom: List<Any>? = null
-    /** Whether the limiter is on, and whether the ranges lift voices. */
-    private var holding: Pair<Boolean, Boolean>? = null
-    private var hasRanges = false
+    private var holding: Holding? = null
+    /** How many ranges we asked for, and how many the phone gave us: all or none. */
+    private var askedRanges = 0
+    private var gotRanges = 0
     /** How much we widen the sound ourselves, in percent. */
     private var wide = 0
+    private var shape = Shape()
+    /** See [Shape.easedDb]. */
+    private var eased = 0f
     /** DynamicsProcessing doesn't work beside LoudnessEnhancer here. */
     private var toneRefused = false
     /** The phone can't boost with DynamicsProcessing, so automatic mode uses LoudnessEnhancer. */
@@ -78,10 +82,12 @@ class Effects(private val session: Int = 0, private val onProblem: () -> Unit) {
 
     /** [bassDb] is how strong bass and sub-bass are at 100%. [hz] are the frequencies of the equalizer curve. */
     fun apply(wanted: Sound, engine: Engine, bassDb: Int, hz: List<Float>) {
-        val sound = if (wanted.eqOn) wanted else Sound(boost = wanted.boost, balance = wanted.balance)
+        val sound = if (wanted.eqOn) wanted else Sound(boost = wanted.boost, balance = wanted.balance, shape = wanted.shape.limiterOnly)
         this.bassDb = bassDb
         this.hz = hz
         wide = sound.surround
+        shape = sound.shape
+        eased = shape.easedDb(sound.boost)
 
         // Always on, even at 0 dB, so an unsupported phone is noticed straight away.
         use(Kind.BOOST, true) { boost(sound, engine) }
@@ -89,7 +95,8 @@ class Effects(private val session: Int = 0, private val onProblem: () -> Unit) {
         // own. That matters because Android silently suspends global Equalizer, BassBoost and
         // LoudnessEnhancer effects while a music player has effects of its own.
         val separate = active[Kind.BOOST] !is DynamicsProcessing
-        val shaped = sound.eq.any { it != 0f } || sound.bass > 0 || sound.subBass > 0 || wide > 0 || sound.voices || sound.balance != 0
+        val shaped = sound.eq.any { it != 0f } || sound.bass > 0 || sound.subBass > 0 || wide > 0 || sound.voices || sound.balance != 0 ||
+            shape.audible != Shape() || eased > 0
         if (!toneRefused) use(Kind.EQUALIZER, separate && shaped) { useDynamics(sound.copy(boost = 0f), Kind.EQUALIZER) }
         if (problems[Kind.EQUALIZER] == Problem.FAILED) toneRefused = true
         // Android's own virtualizer adds an echo, which makes voices quiet and far away, and goes
@@ -203,15 +210,15 @@ class Effects(private val session: Int = 0, private val onProblem: () -> Unit) {
 
     /** Boost, equalizer, bass and limiter in one effect. */
     private fun useDynamics(sound: Sound, kind: Kind) {
-        // It reacts to average loudness, so it needs this much room to keep short peaks from
-        // crackling. Untouched sound skips it.
-        val limits = sound.copy(boost = maxOf(0f, sound.boost)) != Sound(eqOn = sound.eqOn)
+        val hold = Holding.of(sound)
+        // The number of ranges is fixed for as long as the effect exists.
+        if (active[kind] is DynamicsProcessing && hold.ranges.size != askedRanges) drop(kind)
         // There is never more than one, so its state isn't kept per kind.
-        val fx = active[kind] as DynamicsProcessing? ?: newDynamics(sound, limits to sound.voices).also { keep(kind, it) }
-        val hold = limits to sound.voices
+        val fx = active[kind] as DynamicsProcessing? ?: newDynamics(sound, hold).also { keep(kind, it) }
         if (hold != holding) {
-            if (hasRanges) ranges(hold).forEachIndexed(fx::setMbcBandAllChannelsTo)
-            fx.setLimiterAllChannelsTo(limiter(limits))
+            if (gotRanges > 0) hold.ranges.forEachIndexed { i, range -> fx.setMbcBandAllChannelsTo(i, range.band(hold.on)) }
+            fx.setLimiterAllChannelsTo(hold.limiter(frameMs))
+            read = null
         }
         holding = hold
         fx.setInputGainAllChannelsTo(sound.boost)
@@ -232,11 +239,23 @@ class Effects(private val session: Int = 0, private val onProblem: () -> Unit) {
         shapedFrom = from
     }
 
-    private fun shapedFrom(sound: Sound) = listOf(sound.copy(boost = 0f), wide, bassDb, hz)
+    private fun shapedFrom(sound: Sound) = listOf(sound.copy(boost = 0f), wide, eased, bassDb, hz)
 
-    private fun ranges(hold: Pair<Boolean, Boolean>) = (if (hold.second) VOICE_RANGES else RANGES).map { it.held(hold.first) }
+    /** What the running effect says about itself. */
+    class Real(val frameMs: Float, val limiter: DynamicsProcessing.Limiter, val ranges: List<DynamicsProcessing.MbcBand>)
 
-    private fun limiter(on: Boolean) = DynamicsProcessing.Limiter(true, on, 0, 10f, 120f, 20f, if (frameMs > 10) -7f else -6f, 0f)
+    private var read: Real? = null
+
+    /** Null when it isn't running or the phone doesn't answer. */
+    val real: Real?
+        get() = read ?: try {
+            active.values.firstNotNullOfOrNull { it as? DynamicsProcessing }?.let { fx ->
+                Real(frameMs, fx.getLimiterByChannelIndex(0), List(gotRanges) { fx.getMbcBandByChannelIndex(0, it) }).also { read = it }
+            }
+        } catch (e: RuntimeException) {
+            Log.w(TAG, "Can't read the limiter", e)
+            null
+        }
 
     /** The gains of the fine bands on the left and on the right. */
     private fun sides(sound: Sound): List<List<Float>> {
@@ -259,21 +278,22 @@ class Effects(private val session: Int = 0, private val onProblem: () -> Unit) {
      *
      * It starts with everything set for [sound], as setting it again afterwards would take twice as long.
      */
-    private fun newDynamics(sound: Sound, hold: Pair<Boolean, Boolean>): DynamicsProcessing {
+    private fun newDynamics(sound: Sound, hold: Holding): DynamicsProcessing {
+        val count = hold.ranges.size
         var failure: RuntimeException? = null
         val setups = FRAMES_MS.map { it to true } + FRAMES_MS.map { it to false }
         // What this phone gave us last time comes first.
-        for ((frameMs, ranges) in (listOfNotNull(givenSetup) + setups).distinct()) {
+        for ((frameMs, ranges) in (listOfNotNull(givenSetups[count]) + setups).distinct()) {
             useFrames(frameMs)
             val gains = sides(sound)
             val config = DynamicsProcessing.Config.Builder(
                 DynamicsProcessing.VARIANT_FAVOR_FREQUENCY_RESOLUTION, 2, // the only one Android itself provides
                 true, FINE_BANDS, // equalizer
-                ranges, if (ranges) RANGES.size else 0, // holds back each range by itself
+                ranges, if (ranges) count else 0, // holds back each range by itself
                 false, 0, // second equalizer unused
                 true, // limiter
-            ).setPreferredFrameDuration(frameMs).setInputGainAllChannelsTo(sound.boost).setLimiterAllChannelsTo(limiter(hold.first)).build()
-            if (ranges) ranges(hold).forEachIndexed(config::setMbcBandAllChannelsTo)
+            ).setPreferredFrameDuration(frameMs).setInputGainAllChannelsTo(sound.boost).setLimiterAllChannelsTo(hold.limiter(frameMs)).build()
+            if (ranges) hold.ranges.forEachIndexed { i, range -> config.setMbcBandAllChannelsTo(i, range.band(hold.on)) }
             gains.forEachIndexed { channel, its ->
                 its.forEachIndexed { i, gain -> config.setPreEqBandByChannelIndex(channel, i, DynamicsProcessing.EqBand(true, fineBands[i].cutoff, gain)) }
             }
@@ -284,10 +304,12 @@ class Effects(private val session: Int = 0, private val onProblem: () -> Unit) {
                     "bands ${real.preEqBandCount}/${real.mbcBandCount}/${real.postEqBandCount}, " +
                     "in use ${real.isPreEqInUse}/${real.isMbcInUse}/${real.isPostEqInUse}, limiter ${real.isLimiterInUse}")
                 if (real.isPreEqInUse && real.preEqBandCount == FINE_BANDS && real.isLimiterInUse &&
-                    real.isMbcInUse == ranges && (!ranges || real.mbcBandCount == RANGES.size) && !real.isPostEqInUse
+                    real.isMbcInUse == ranges && (!ranges || real.mbcBandCount == count) && !real.isPostEqInUse
                 ) {
-                    hasRanges = ranges
-                    givenSetup = real.preferredFrameDuration to ranges
+                    askedRanges = count
+                    gotRanges = if (ranges) count else 0
+                    read = null
+                    givenSetups += count to (real.preferredFrameDuration to ranges)
                     val survived = real.preferredFrameDuration == frameMs && gains.withIndex().all { (channel, its) ->
                         its.withIndex().all { (i, gain) ->
                             val band = real.getPreEqBandByChannelIndex(channel, i)
@@ -315,21 +337,17 @@ class Effects(private val session: Int = 0, private val onProblem: () -> Unit) {
      */
     private fun widening(band: Int) =
         fineBands[band].run { WIDE_EDGES_HZ.count { it < sqrt(low * high) } }.let { range ->
-            if (range == 0) 0f else WIDE_DB[range - 1] * wide / 100f * if (range % 2 == 0) 1 else -1
+            when {
+                range > 0 -> WIDE_DB[range - 1] * wide / 100f * ((if (range <= VOICE_EDGES) shape.wideVoices else shape.wideHigh) / 100f) *
+                    if (range % 2 == 0) 1 else -1
+                // Only the upper part of the low notes, or drums would seem to stand on one side.
+                fineBands[band].run { sqrt(low * high) } > WIDE_LOW_HZ -> WIDE_LOW_DB * wide / 100f * shape.wideLow / 100f
+                else -> 0f
+            }
         }
 
     /** The gain of one side that leans by [db]. Both sides together stay as loud as before, or treble would drown voices. */
     private fun leaning(db: Float) = db - 10 * log10((10f.pow(db / 10) + 10f.pow(-db / 10)) / 2)
-
-    /**
-     * A range of the sound that is held back when it gets too loud, up to [end] Hz. The limiter works on
-     * everything at once, so without this a strong bass would press down the voices and make them muffled.
-     */
-    private class Range(
-        val end: Float, val attack: Float, val release: Float, val threshold: Float, val ratio: Float = 6f, val lift: Float = 0f,
-    ) {
-        fun held(on: Boolean) = DynamicsProcessing.MbcBand(on, end, attack, release, ratio, threshold, 6f, if (lift > 0) SILENCE_DB else -90f, if (lift > 0) 2f else 1f, 0f, lift)
-    }
 
     private class FineBand(val low: Float, val high: Float, val cutoff: Float) {
         /** Places within it where curves are read. */
@@ -393,12 +411,19 @@ class Effects(private val session: Int = 0, private val onProblem: () -> Unit) {
 
     /** The equalizer curve and the bass boosts together, averaged over each fine band. */
     private fun fineGains(sound: Sound): List<Float> {
+        val gains = shapedGains(sound)
+        // Makes room for the strongest lift, so that the limiter has less to do.
+        val most = if (sound.shape.headroom) maxOf(0f, gains.max()) else 0f
+        return if (most > 0) gains.map { it - most } else gains
+    }
+
+    private fun shapedGains(sound: Sound): List<Float> {
         val curve = hz.zip(sound.eq).takeIf { hz.isNotEmpty() && hz.size == sound.eq.size } ?: listOf(1000f to 0f)
         return fineBands.map { band ->
             val at = band.points()
             val eq = Eq.interpolate(curve, at)
             at.indices.sumOf { i ->
-                eq[i].toDouble() + bassDb * sound.bass / 100f / (1 + (at[i] / BASS_HZ).pow(4)) +
+                eq[i].toDouble() + sound.shape.gainAt(at[i], eased) + bassDb * sound.bass / 100f / (1 + (at[i] / sound.shape.bassHz).pow(4)) +
                     minOf(MAX_CLEARED_DB, bassDb * (sound.bass + sound.subBass) / 100f) * clearing(at[i])
             }.toFloat() / POINTS + bassDb * sound.subBass / 100f * subScale * subShape(band)
         }
@@ -428,7 +453,6 @@ class Effects(private val session: Int = 0, private val onProblem: () -> Unit) {
     companion object {
         private const val TAG = "OpenBooster"
         const val MAX_BASS_DB = 24
-        private const val BASS_HZ = 120f
         /** Bass beyond this doesn't lift voices any further, or they would turn sharp. */
         private const val MAX_CLEARED_DB = 24f
         private const val SUB_BASS_HZ = 55f
@@ -441,6 +465,10 @@ class Effects(private val session: Int = 0, private val onProblem: () -> Unit) {
         private val WIDE_EDGES_HZ = listOf(300f, 560f, 900f, 1500f, 2400f, 3700f, 5600f, 8500f, 12500f)
         /** How far each range from there on leans at 100%. */
         private val WIDE_DB = listOf(5f, 3f, 2.5f, 2.5f, 3f, 6f, 7.5f, 7.5f, 7.5f)
+        /** How many of them carry voices. */
+        private const val VOICE_EDGES = 5
+        private const val WIDE_LOW_HZ = 150f
+        private const val WIDE_LOW_DB = 4f
 
         private val types by lazy {
             try {
@@ -467,18 +495,10 @@ class Effects(private val session: Int = 0, private val onProblem: () -> Unit) {
         /** Longer frames separate low notes better but delay the sound more. */
         private val FRAMES_MS = listOf(20f, 10f, 5f)
         private const val FINE_BANDS = 31
-        /** The frame length this phone really uses, and whether it has the separate ranges. */
-        @Volatile private var givenSetup: Pair<Float, Boolean>? = null
-        /** Together they stay just below the limiter. Slow changes keep the sound clean. */
-        private val RANGES = listOf(
-            Range(160f, 8f, 300f, -10.5f), Range(800f, 6f, 250f, -14f), Range(3200f, 4f, 200f, -14f), Range(20000f, 2f, 150f, -12.5f),
-        )
-        /** The same for clear voices: quiet speech is lifted, and what is loud already is held back early. */
-        private val VOICE_RANGES = listOf(
-            Range(160f, 8f, 300f, -30f, 3f), Range(800f, 6f, 250f, -36f, 3f, 10f), Range(3200f, 5f, 250f, -40f, 3f, 14f), Range(20000f, 3f, 200f, -42f, 3f, 11f),
-        )
-        /** Below this it is only noise, which shouldn't be lifted. */
-        private const val SILENCE_DB = -65f
+        /** The frame length this phone really uses, and whether it has the separate ranges, for each number of them. */
+        @Volatile private var givenSetups = emptyMap<Int, Pair<Float, Boolean>>()
+        /** The phone boosts, but can't react to the loudness of each range. */
+        val refusesRanges get() = givenSetups.values.any { !it.second }
         private const val LEFTOVER_TRIES = 3
         /** Places within a fine band where the curve is read. */
         private const val POINTS = 5

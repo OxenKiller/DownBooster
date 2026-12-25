@@ -247,8 +247,8 @@ abstract class BoostPage : PageActivity() {
 
         val voices = findViewById<ViewGroup>(R.id.eq_voices)
         if (Effects.canClearVoices) {
-            toggle(voices.id, R.string.clear_voices, { Booster.sound.voices }) { set(Booster.sound.copy(voices = it)) }
-            note(voices.id, R.string.clear_voices_about)
+            levelingChoice(voices.id)
+            button(voices.id, { say(R.string.shape_open) }) { open(ShapeActivity::class.java) }
         }
 
         val name = findViewById<TextView>(R.id.eq_presets)

@@ -51,6 +51,7 @@ object Report {
             |- Boost: ${sound.boost} dB of ${Booster.maxBoost} dB
             |- Equalizer: ${sound.eq.ifEmpty { "flat" }}, bands (Hz): ${Booster.eqBands?.hz ?: "none"}
             |- Equalizer page on: ${sound.eqOn}, bass: ${sound.bass}%, sub-bass: ${sound.subBass}%, virtualizer: ${sound.surround}%, clear voices: ${sound.voices}
+            |- Shaping: ${sound.shape}, rests after: ${Comfort.restAfter} min, slow rise: ${Comfort.slowRise}, fuller: ${Comfort.fuller}
             |- Reported problems: $problems
             |- Loudness check: ${checkResult.ifEmpty { "not run" }}
             |

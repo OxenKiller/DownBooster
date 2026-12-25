@@ -146,6 +146,7 @@ object Booster {
         context = c.applicationContext
         prefs = context.getSharedPreferences("booster", Context.MODE_PRIVATE)
         Options.init(context)
+        Comfort.init(context)
         audio = context.getSystemService(AudioManager::class.java)
         maxBoost = prefs.getInt("maxBoost", maxBoost)
         engine = Engine.entries.find { it.name == prefs.getString("engine", null) } ?: engine
@@ -332,9 +333,10 @@ object Booster {
     /** [sound] as it is heard now: the boost fades away before the timer ends, so that nobody is woken by a sudden change. */
     private val heard: Sound
         get() {
-            if (timerEnd == 0L) return sound
+            val now = Comfort.adjust(sound)
+            if (timerEnd == 0L) return now
             val left = (timerEnd - SystemClock.elapsedRealtime()).toFloat() / FADE_MS
-            return sound.copy(boost = sound.boost * left.coerceIn(0f, 1f))
+            return now.copy(boost = now.boost * left.coerceIn(0f, 1f))
         }
 
     /** Whole minutes until the booster turns itself off, or 0 without a timer. */
@@ -515,6 +517,14 @@ object Booster {
         applyPending = true
         handler.postDelayed(applyNow, (appliedAt + APPLY_EVERY_MS - SystemClock.uptimeMillis()).coerceIn(0, APPLY_EVERY_MS))
     }
+
+    /** After something besides [sound] changed what should be heard. */
+    fun reapply() {
+        if (on && !bypassed) applySoon()
+    }
+
+    /** What the phone says that it does with loud sound, or null while that isn't running. */
+    val holding get() = (listOf(effects) + appEffects.values).firstNotNullOfOrNull { it.real }
 
     private fun apply(stayPaused: Boolean = false) {
         val paused = stayPaused && bypassed
