@@ -106,7 +106,8 @@ class AppsActivity : PageActivity() {
     }
 
     private fun addApp() = thread {
-        val apps = Apps.all(this) - Booster.apps.keys
+        val work = if (AppSessions.seesAll(this)) WorkApps.read(this).sortedBy { Apps.name(this, it).lowercase() } else emptyList()
+        val apps = Apps.all(this) + work - Booster.apps.keys
         runOnUiThread {
             if (isFinishing) return@runOnUiThread
             AlertDialog.Builder(this)

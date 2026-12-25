@@ -178,6 +178,8 @@ class AppSessions(private val context: Context, private val onChange: () -> Unit
     private fun appOf(uid: Int): String? {
         if (uid == Process.myUid()) return null // Our test sound tells us itself.
         if (uid % USER_RANGE < Process.FIRST_APPLICATION_UID) return null
+        // Asking about another profile isn't allowed, and would lose the whole report.
+        if (uid / USER_RANGE != Process.myUid() / USER_RANGE) return WorkApps.of(context, uid) ?: "$NO_ICON$uid"
         val packages = context.packageManager.getPackagesForUid(uid).orEmpty()
         // Without an icon it can't be chosen, but it is still one of "all other apps".
         return packages.firstOrNull { context.packageManager.getLaunchIntentForPackage(it) != null } ?: "$NO_ICON$uid"

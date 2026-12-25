@@ -2,9 +2,6 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
 """Measures boost, equalizer and balance on an emulator.
 
-UNTESTED: this script was written without an emulator and has never been run on one. Until somebody has
-run it, a PASS or FAIL proves nothing. Expect to correct it first, then remove this note.
-
 It plays three quiet notes through Android's own music app and reads what the emulator would have sent to
 the loudspeaker, so nothing is heard and no microphone is involved. Each result is compared with the
 same notes while the booster is off.
@@ -33,7 +30,7 @@ from xml.sax.saxutils import escape, quoteattr
 
 APP = "app.openbooster"
 PLAYER = "com.android.music"
-TONES = "/sdcard/Download/downbooster-tones.wav"
+TONES = "/sdcard/Music/downbooster-tones.wav"
 RATE = 48_000
 NOTES = (125, 1000, 8000)  # Hz. Each lies in the middle of a flat part of CURVE.
 LEVEL_DB = -40  # Per note. With +12 dB still too quiet for the limiter, which would change the result.
@@ -234,8 +231,8 @@ def main(recording, serial):
     with tempfile.TemporaryDirectory() as folder:
         make_tones(Path(folder) / "tones.wav")
         phone.adb("push", str(Path(folder) / "tones.wav"), TONES)
-    if int(phone.shell("getprop ro.build.version.sdk")) >= 30:
-        phone.shell(f"appops set {PLAYER} MANAGE_EXTERNAL_STORAGE allow")
+    if int(phone.shell("getprop ro.build.version.sdk")) >= 30:  # Players may only open what Android has indexed.
+        phone.shell("content call --uri content://media --method scan_volume --arg external_primary")
     if int(phone.shell("getprop ro.build.version.sdk")) >= 33:
         phone.shell(f"pm grant {APP} android.permission.POST_NOTIFICATIONS")
 
@@ -264,7 +261,6 @@ def main(recording, serial):
             phone.write_settings(name, text)
         phone.shell(f"rm -f {TONES} /sdcard/window.xml")
     print(f"Changes in dB at {', '.join(map(str, NOTES))} Hz. {failed} of {len(CASES)} failed.")
-    print("This script is untested. See the note at its top.")
     return failed > 0
 
 

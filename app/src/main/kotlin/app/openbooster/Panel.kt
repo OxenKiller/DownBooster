@@ -158,7 +158,7 @@ class Panel(private val base: Context, private val type: Int, private val onHide
             frame.background = PanelLook(context)
         }
         val wanted = listOf(Options.slots, Options.buttons, apps, dual ?: "", Booster.perApp, Options.panelColor, Options.panelSize, focus ?: "",
-            Controls.panelLocked, Controls.panelEq && Booster.eqBands != null, look)
+            Controls.panelLocked, Controls.panelEq && Booster.eqBands != null, look, Looks.lizard)
         // Rebuilding would take the slider away from under the finger.
         if (wanted != built && !moving && bars.none { it.held } && !frame.touched) {
             built = wanted
@@ -199,6 +199,7 @@ class Panel(private val base: Context, private val type: Int, private val onHide
             isHorizontalScrollBarEnabled = false
             addView(row)
         }, LinearLayout.LayoutParams(LinearLayout.LayoutParams.WRAP_CONTENT, LinearLayout.LayoutParams.WRAP_CONTENT).apply { gravity = Gravity.CENTER_HORIZONTAL })
+        if (Looks.lizard) addLizard(all)
         if (Controls.panelEq && Booster.eqBands != null) addEqualizer(all)
         val buttons = LinearLayout(context).apply { isBaselineAligned = false }
         val choices = Options.buttons.map { button ->
@@ -235,6 +236,13 @@ class Panel(private val base: Context, private val type: Int, private val onHide
             gravity = Gravity.CENTER_HORIZONTAL
         })
         return all
+    }
+
+    /** With headphones on, as it runs the desk here. */
+    private fun addLizard(all: LinearLayout) {
+        val lizard = LizardView(context, 34, music = true)
+        all.addView(lizard, 0, LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT))
+        updates += { lizard.show(Booster.on && !Booster.bypassed, Booster.sound.boost / Booster.maxBoost, false) }
     }
 
     /** The curve to draw on, with a button for the next preset. */

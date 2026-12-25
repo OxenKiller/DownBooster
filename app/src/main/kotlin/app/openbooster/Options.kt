@@ -74,6 +74,8 @@ object Options {
     /** Bands of the equalizer; 0 for the phone's own. */
     var bands by number(10)
     var manner by switch(false)
+    /** The sleep timer waits for the end of the song. */
+    var timerSong by switch(false)
     /** Manner mode muted the media volume, so it has to undo that. */
     var mannerMuted by switch(false)
     /** Open our panel with the volume keys. */

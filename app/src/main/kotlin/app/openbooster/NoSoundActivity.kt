@@ -147,7 +147,7 @@ class NoSoundActivity : PageActivity() {
             this += Cause(say(R.string.ns_eq), say(R.string.ns_eq_fix)) { set(Booster.sound.copy(eq = emptyList())) }
         }
         // From here on, these make the boost do nothing, but don't silence anything.
-        if (Booster.problems.isNotEmpty()) this += Cause(BoosterService.problemText(this@NoSoundActivity), say(R.string.fix_sound)) { fixSound() }
+        if (Booster.problems.isNotEmpty()) this += Cause(problemInWords(), say(R.string.fix_sound)) { fixSound() }
         Safety.betterMethod?.let { method ->
             this += Cause(say(R.string.ns_method, say(method.label)), say(R.string.ns_method_fix, say(method.label))) { Booster.changeSettings(engine = method) }
         }
@@ -181,6 +181,14 @@ class NoSoundActivity : PageActivity() {
     }
 }
 
+/** What is wrong with the effects, after a poem for those who want one. */
+fun PageActivity.problemInWords(): String {
+    val reason = BoosterService.problemText(this)
+    if (!Looks.haiku) return reason
+    val poems = resources.getStringArray(R.array.haikus)
+    return poems[Math.floorMod(reason.hashCode(), poems.size)] + "\n\n" + reason // The same problem keeps its poem.
+}
+
 /** Makes all effects anew, then says what came of it. */
 fun PageActivity.fixSound() {
     if (!Booster.on) return message(R.string.fix_sound, say(R.string.fix_off))
@@ -195,6 +203,6 @@ private fun PageActivity.tellFixed() {
     val method = Booster.activeEngine?.let { say(it.label) }
     message(R.string.fix_sound, listOfNotNull(
         say(R.string.fix_done), method?.let { say(R.string.engine_now, it) },
-        if (Booster.problems.isEmpty()) say(R.string.fix_good) else BoosterService.problemText(this) + "\n\n" + say(R.string.fix_bad),
+        if (Booster.problems.isEmpty()) say(R.string.fix_good) else problemInWords() + "\n\n" + say(R.string.fix_bad),
     ).joinToString("\n\n"))
 }

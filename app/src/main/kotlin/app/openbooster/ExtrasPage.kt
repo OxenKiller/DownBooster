@@ -17,6 +17,7 @@ import android.view.animation.LinearInterpolator
 import android.widget.LinearLayout
 import android.widget.TextView
 import android.widget.Toast
+import kotlin.random.Random
 
 /** What the main screen has for easier use, for looks and for fun. None of it exists until it is turned on or its card is opened. */
 abstract class ExtrasPage : SafetyPage() {
@@ -31,6 +32,7 @@ abstract class ExtrasPage : SafetyPage() {
         if (savedInstanceState != null) return
         if (Looks.intro) Overlay.intro(this)
         if (Looks.seasons) Overlay.season(this)
+        if (Looks.surprises && Random.nextInt(8) == 0) toast(R.string.loading_joke)
     }
 
     override fun onStart() {
@@ -169,6 +171,8 @@ abstract class ExtrasPage : SafetyPage() {
             }
             toggle(card, R.string.surprises, { Looks.surprises }) { Looks.surprises = it }
             note(card, R.string.surprises_hint)
+            toggle(card, R.string.haiku, { Looks.haiku }) { Looks.haiku = it }
+            note(card, R.string.haiku_hint)
             button(card, { say(R.string.cookie) }) { openCookie() }
             button(card, { say(R.string.go_listen) }) { goListen() }
             button(card, { say(R.string.credits) }) { rollCredits() }

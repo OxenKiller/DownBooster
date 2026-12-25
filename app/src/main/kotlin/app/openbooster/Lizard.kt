@@ -14,7 +14,7 @@ import kotlin.math.abs
 import kotlin.math.sin
 
 /** The app's own lizard, drawn from a few curves in the accent color. */
-class Lizard(context: Context) {
+class Lizard(context: Context, skin: Int? = null) {
     /** [step] moves the legs and the tail, [tongue] and [bow] go from 0 to 1. */
     class Mood(
         var asleep: Boolean = false, var muffs: Boolean = false, val headphones: Boolean = false, val hat: Boolean = false,
@@ -22,7 +22,7 @@ class Lizard(context: Context) {
     )
 
     /** Golden for those who have every award. */
-    private val accent = if (Stats.complete) 0xFFD4A017.toInt() else context.themeColor(R.attr.obAccent)
+    val accent = skin ?: if (Stats.complete) 0xFFD4A017.toInt() else context.themeColor(R.attr.obAccent)
     private val plain = context.themeColor(R.attr.obText)
     private val back = context.themeColor(R.attr.obBackground)
     private val paint = Paint(Paint.ANTI_ALIAS_FLAG).apply { strokeCap = Paint.Cap.ROUND; strokeJoin = Paint.Join.ROUND }
@@ -46,6 +46,38 @@ class Lizard(context: Context) {
         }
     }
     private val tail = Path()
+    /** Each theme has a lizard of its own. */
+    private val pattern = Pattern.entries[Theme.chosen(context).ordinal % Pattern.entries.size]
+
+    private enum class Pattern { NONE, SPOTS, STRIPES, ZIGZAG, SADDLE, RINGS }
+
+    private fun drawPattern(canvas: Canvas) {
+        if (pattern == Pattern.NONE) return
+        canvas.save()
+        canvas.clipPath(body)
+        fill(back)
+        paint.alpha = 110
+        when (pattern) {
+            Pattern.NONE -> Unit
+            Pattern.SPOTS -> for (i in 0..5) canvas.drawCircle(46f + i * 8, if (i % 2 == 0) 36f else 42f, 2.4f, paint)
+            Pattern.STRIPES -> for (i in 0..4) canvas.drawRect(46f + i * 9, 20f, 49f + i * 9, 52f, paint)
+            Pattern.ZIGZAG -> {
+                stroke(2.2f, back)
+                paint.alpha = 110
+                for (i in 0..5) {
+                    val (from, to) = if (i % 2 == 0) 36f to 42f else 42f to 36f
+                    canvas.drawLine(42f + i * 8, from, 50f + i * 8, to, paint)
+                }
+            }
+            Pattern.SADDLE -> canvas.drawRect(40f, 20f, 90f, 36f, paint)
+            Pattern.RINGS -> for (i in 0..2) {
+                stroke(1.8f, back)
+                paint.alpha = 110
+                canvas.drawCircle(52f + i * 14, 39f, 4f, paint)
+            }
+        }
+        canvas.restore()
+    }
 
     /** With its feet at [ground] and its tail at [left]. */
     fun draw(canvas: Canvas, left: Float, ground: Float, width: Float, mood: Mood) {
@@ -70,6 +102,7 @@ class Lizard(context: Context) {
         canvas.drawPath(tail, paint)
         canvas.drawPath(crest, paint)
         canvas.drawPath(body, paint)
+        drawPattern(canvas)
 
         if (mood.tongue > 0) {
             val end = 116f + 14 * mood.tongue
@@ -137,9 +170,14 @@ class Lizard(context: Context) {
  * ear protection above the warning level, and likes to be tapped.
  */
 @SuppressLint("ViewConstructor") // Made in code only.
-class LizardView(context: Context) : View(context) {
+class LizardView(context: Context, private val high: Int = 64, private val music: Boolean = false) : View(context) {
     private val lizard = Lizard(context)
-    private val mood = Lizard.Mood(asleep = true, hat = Looks.seasons && Season.now() == Season.WINTER)
+    private val mood = Lizard.Mood(asleep = true, headphones = music, hat = Looks.seasons && Season.now() == Season.WINTER)
+    /** What it leaves behind after the theme was changed. */
+    private val oldSkin = shownIn?.takeIf { !music && it != lizard.accent && !Stillness.wanted() }?.let { Lizard(context, it) }
+    private val oldMood = Lizard.Mood(asleep = true)
+    private var shed = 0f
+    private var shedding: ValueAnimator? = null
     private val density = resources.displayMetrics.density
     private var place = 0f
     private var lick: ValueAnimator? = null
@@ -149,6 +187,7 @@ class LizardView(context: Context) : View(context) {
 
     init {
         contentDescription = context.say(R.string.lizard)
+        if (!music) shownIn = lizard.accent // The panel can have colors of its own.
         isFocusable = true
         setOnClickListener {
             Stats.add(Stats.Count.PATS)
@@ -189,17 +228,32 @@ class LizardView(context: Context) : View(context) {
 
     override fun onDetachedFromWindow() {
         bow?.end()
+        shedding?.end()
         walk?.cancel()
         lick?.end()
         super.onDetachedFromWindow()
     }
 
-    override fun onMeasure(widthSpec: Int, heightSpec: Int) = setMeasuredDimension(MeasureSpec.getSize(widthSpec), (64 * density).toInt())
+    override fun onAttachedToWindow() {
+        super.onAttachedToWindow()
+        if (oldSkin == null || shedding != null) return
+        shedding = ValueAnimator.ofFloat(1f, 0f).setDuration(1800).apply {
+            addUpdateListener { shed = it.animatedValue as Float; invalidate() }
+            start()
+        }
+    }
+
+    override fun onMeasure(widthSpec: Int, heightSpec: Int) = setMeasuredDimension(MeasureSpec.getSize(widthSpec), (high * density).toInt())
 
     override fun onDraw(canvas: Canvas) {
         val size = height * 0.9f / Lizard.HIGH * Lizard.WIDE
         val left = (width - size).coerceAtLeast(0f) * place
         mood.step = place * 12
+        if (oldSkin != null && shed > 0) { // It walks out of it.
+            canvas.saveLayerAlpha(0f, 0f, width.toFloat(), height.toFloat(), (150 * shed).toInt())
+            oldSkin.draw(canvas, left - (1 - shed) * size * 0.8f, height - density, size, oldMood)
+            canvas.restore()
+        }
         lizard.draw(canvas, left, height - density, size, mood)
         if (isFocused && !isInTouchMode) drawFocus(canvas)
     }
@@ -213,4 +267,9 @@ class LizardView(context: Context) : View(context) {
     private fun drawFocus(canvas: Canvas) = canvas.drawRoundRect(edge.strokeWidth, edge.strokeWidth, width - edge.strokeWidth, height - edge.strokeWidth, 12 * density, 12 * density, edge)
 
     override fun getAccessibilityClassName(): CharSequence = Button::class.java.name
+
+    private companion object {
+        /** The color of the lizard that was shown last. */
+        var shownIn: Int? = null
+    }
 }

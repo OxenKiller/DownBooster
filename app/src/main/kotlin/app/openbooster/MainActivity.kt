@@ -475,6 +475,8 @@ open class MainActivity : ExtrasPage() {
         }
         whenOpen(saving) {
             choice(saving, R.string.timer, TIMERS, { Booster.timerMinutes }, Booster::setTimer, { Booster.on }, ::timer)
+            toggle(saving, R.string.timer_song, { Options.timerSong && SongEnd.allowed(this) }, ::letSongFinish)
+            note(saving, R.string.timer_song_hint)
             toggle(saving, R.string.memory, { Booster.memory }) { Booster.changeSettings(memory = it) }
             note(saving, R.string.memory_hint)
         }
@@ -575,6 +577,18 @@ open class MainActivity : ExtrasPage() {
         } catch (e: ActivityNotFoundException) {
             message(R.string.source, "https://github.com/$project")
         }
+    }
+
+    private fun letSongFinish(on: Boolean) {
+        Options.timerSong = on
+        if (!on || SongEnd.allowed(this)) return
+        AlertDialog.Builder(this)
+            .setTitle(R.string.timer_song)
+            .setMessage(say(R.string.song_access_why))
+            .setPositiveButton(R.string.go_on) { _, _ -> openSetting(Settings.ACTION_NOTIFICATION_LISTENER_SETTINGS) }
+            .setNegativeButton(R.string.not_now) { _, _ -> Options.timerSong = false }
+            .setOnDismissListener { show() } // Puts the switch back.
+            .showHere()
     }
 
     /** Read from the installed app, so nothing it can ask for is ever left out. */
@@ -701,7 +715,7 @@ open class MainActivity : ExtrasPage() {
     override fun show() {
         if (wantedTabs.none { it.button == tab } && visited?.button != tab) openTab(wantedTabs.first().button) // Hidden just now.
         findViewById<TextView>(R.id.problems).apply {
-            put(BoosterService.problemText(this@MainActivity))
+            put(problemInWords())
             visibility = if (Booster.problems.isEmpty()) View.GONE else View.VISIBLE
         }
         val other = Booster.otherEqualizer

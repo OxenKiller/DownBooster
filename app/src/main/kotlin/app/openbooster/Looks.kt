@@ -45,6 +45,8 @@ object Looks {
     var stats by switch(false)
     var confetti by switch(false)
     var surprises by switch(false)
+    /** Problems are told in a poem first. */
+    var haiku by switch(false)
     /** 0 is none, then one of [KnobSound]. */
     var knobSound by number(0)
 

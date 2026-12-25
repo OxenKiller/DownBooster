@@ -80,7 +80,7 @@
     <string name="icon_light">Bars on white</string>
     <string name="icon_record">Record</string>
     <string name="lizard">Lizard</string>
-    <string name="lizard_hint">Lives below the Boost page and walks to where your boost is. It sleeps while the booster is off, and protects its ears when the boost is very high. It can also dance as a picture of the spectrum.</string>
+    <string name="lizard_hint">Lives below the Boost page and walks to where your boost is. It sleeps while the booster is off, and protects its ears when the boost is very high. It also dances as a picture of the spectrum and sits on the sound panel. Each theme has a lizard of its own.</string>
     <string name="lizard_asleep">Asleep</string>
     <string name="lizard_awake">Awake</string>
     <string name="lizard_muffs">Protecting its ears</string>
@@ -95,6 +95,7 @@
     <string name="knob_neon">Neon</string>
     <string name="knob_record">Record</string>
     <string name="knob_cheese">Cheese</string>
+    <string name="knob_lizard">Curled lizard</string>
     <string name="knob_tube">Glowing tube</string>
     <string name="spectrum_style">Picture of the spectrum</string>
     <string name="spectrum_style_hint">All pictures follow the music as it is before the boost. \"Peak and average\", \"Needle\", \"Volcano\" and \"Dancing lizard\" show how loud it is, the others its deep and high notes.</string>
@@ -155,6 +156,15 @@
     <string name="surprises">Small surprises</string>
     <string name="surprises_hint">Something may happen when you turn the dial to exactly 100% or all the way up. It changes nothing about the sound.</string>
     <string name="neighbors">The neighbors have been informed.</string>
+    <string name="loading_joke">Loading screen skipped. There was nothing to load.</string>
+    <string name="haiku">Problems as haiku</string>
+    <string name="haiku_hint">When an effect doesn\'t work, a short poem comes first. The real reason is always below it.</string>
+    <string-array name="haikus">
+        <item>The effect was called.\nOnly silence made reply.\nTry another way.</item>
+        <item>A song without wings:\nthe phone holds the door tightly\nand will not say why.</item>
+        <item>Bass was meant to bloom.\nAnother app came by first\nand picked the flower.</item>
+        <item>Still water, no wave.\nThe slider moves, the sound rests.\nOne line below: why.</item>
+    </string-array>
     <string name="cookie">Open a fortune cookie</string>
     <string name="cookie_title">Your fortune</string>
     <string-array name="cookies">

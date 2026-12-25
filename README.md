@@ -14,6 +14,11 @@ accounts, no paywalls, and no internet permission.
 </p>
 <img src="docs/images/themes.png" alt="The Boost page in seven of the ready-made themes">
 
+<details>
+<summary>See it move (9 seconds, no sound)</summary>
+<p align="center"><img src="docs/images/demo.gif" width="270" alt="The boost is turned up to +6 dB, three equalizer presets are tried, and the sound panel opens"></p>
+</details>
+
 > **Start low.** High boost can damage your hearing and small speakers.
 
 ## Contents
@@ -28,6 +33,7 @@ accounts, no paywalls, and no internet permission.
 - Boost by up to +30 dB. It starts at 0 dB and asks before the first time above +12 dB
 - Boost only the apps you choose, and give each app a volume of its own
 - A test that measures your speaker with and without the boost, so you can see whether it works
+- [Measured before and after](docs/MEASUREMENTS.md): +6 dB really is +6 dB, from the lowest note to the highest
 
 **Equalizer**
 - 5, 10, 15 or 31 bands, or your phone's own
@@ -143,6 +149,7 @@ permissions are asked for only when you turn on the feature that needs them.
 | `PACKAGE_USAGE_STATS` | See which app is in front, to boost single apps (optional) |
 | `DUMP` | Find the sound of every app, to boost single apps (optional, see below) |
 | `moe.shizuku.manager.permission.API_V23` | Talk to Shizuku if you use it (optional) |
+| Notification access | How long a song still plays, for a sleep timer that lets it finish. Reads no notifications (optional) |
 | Accessibility service | Receives the volume keys only. It cannot read the screen (optional) |
 
 - **Recordings** stay in the app until you share or delete them. The microphone is on only while you

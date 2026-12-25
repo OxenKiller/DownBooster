@@ -31,6 +31,11 @@ object Booster {
     private const val APPLY_EVERY_MS = 40L
     /** How long the boost takes to fade before the sleep timer ends. */
     private const val FADE_MS = 120_000L
+    private const val SHORTEST_FADE_MS = 30_000L
+    /** Longer than most songs, but an hour of a podcast is too much. */
+    private const val LONGEST_WAIT_MS = 15 * 60_000L
+    /** By then the next song has begun and says how long it is. */
+    private const val NEXT_SONG_MS = 5000L
     private const val FADE_STEP_MS = 1000L
     private const val APP_EFFECTS = "appEffectsSinceBoot"
     /** Not "methodConfirmed": that was about the other method, which automatic mode used until 4.4.3. */
@@ -460,6 +465,27 @@ object Booster {
     // Sleep timer
 
     private var timerEnd = 0L
+    /** Shorter when a song ends sooner. */
+    private var fadeMs = FADE_MS
+    private var songAsked = false
+    /** How many more songs may begin before the timer ends in the middle of one. */
+    private var songsLeft = 0
+
+    /** When the timer is about to fade: moves its end to that of the song. */
+    private fun waitForSong() {
+        songAsked = true
+        if (!Options.timerSong) return
+        val left = SongEnd.left(context) ?: return
+        val now = SystemClock.elapsedRealtime()
+        if (left >= SHORTEST_FADE_MS) {
+            if (left > LONGEST_WAIT_MS) return
+            fadeMs = minOf(FADE_MS, left)
+            timerEnd = now + left
+        } else if (songsLeft-- > 0) { // Too close to fade gently, so the next one is the last.
+            timerEnd = now + left + NEXT_SONG_MS + fadeMs
+            songAsked = false
+        }
+    }
 
     /** [sound] as it is heard now: the boost fades away before the timer ends, so that nobody is woken by a sudden change. */
     private val heard: Sound
@@ -479,7 +505,7 @@ object Booster {
 
     /** How much of the boost the sleep timer leaves, from 1 to 0. */
     private val timerLeft
-        get() = if (timerEnd == 0L) 1f else ((timerEnd - SystemClock.elapsedRealtime()).toFloat() / FADE_MS).coerceIn(0f, 1f)
+        get() = if (timerEnd == 0L) 1f else ((timerEnd - SystemClock.elapsedRealtime()).toFloat() / fadeMs).coerceIn(0f, 1f)
 
     /** Whole minutes until the booster turns itself off, or 0 without a timer. */
     val timerMinutes: Int
@@ -491,7 +517,8 @@ object Booster {
         private var shown = 0
         override fun run() {
             if (SystemClock.elapsedRealtime() >= timerEnd) return turnOff()
-            val untilFade = timerEnd - FADE_MS - SystemClock.elapsedRealtime()
+            if (!songAsked && SystemClock.elapsedRealtime() >= timerEnd - fadeMs) waitForSong()
+            val untilFade = timerEnd - fadeMs - SystemClock.elapsedRealtime()
             handler.postDelayed(this, if (untilFade > 0) minOf(untilFade, 10_000) else FADE_STEP_MS)
             if (untilFade <= 0 && !bypassed && sound.boost > 0) applySoon()
             if (timerMinutes == shown) return
@@ -500,13 +527,20 @@ object Booster {
         }
     }
 
+    private fun startTimer(end: Long) {
+        timerEnd = end
+        fadeMs = FADE_MS
+        songAsked = false
+        songsLeft = 3
+    }
+
     fun setTimer(minutes: Int) {
         handler.removeCallbacks(timerTick)
         val new = if (on && minutes > 0) SystemClock.elapsedRealtime() + minutes * 60_000L else 0
         if (on && timerLeft < 1) {
-            blend { timerEnd = new } // Back to the full boost, but slowly: somebody may be nearly asleep.
+            blend { startTimer(new) } // Back to the full boost, but slowly: somebody may be nearly asleep.
             apply(stayPaused = true)
-        } else timerEnd = new
+        } else startTimer(new)
         if (new > 0) timerTick.run()
         changed()
     }

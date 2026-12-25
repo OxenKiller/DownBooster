@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 480" width="960" height="480" font-family="Noto Sans, Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t"><title id="t">Measured change in loudness from 31 Hz to 16 kHz for three settings. Boost adds 6.0 dB everywhere.</title>
+<rect width="960" height="480" rx="12" fill="#191919"/>
+<text x="28" y="38" font-size="19" font-weight="600" fill="#efefef">What the booster changes, measured</text>
+<text x="28" y="61" font-size="13" fill="#9c9c9c">Change in dB compared with the booster off. 0 is the original sound.</text>
+<line x1="28" y1="84" x2="46" y2="84" stroke="#338ced" stroke-width="2"/><circle cx="37" cy="84" r="4" fill="#338ced"/>
+<text x="54" y="88.5" font-size="13" fill="#efefef">Boost at +6 dB</text>
+<line x1="180.8" y1="84" x2="198.8" y2="84" stroke="#e76624" stroke-width="2"/><circle cx="189.8" cy="84" r="4" fill="#e76624"/>
+<text x="206.8" y="88.5" font-size="13" fill="#efefef">Bass boost at 50%</text>
+<line x1="355.20000000000005" y1="84" x2="373.20000000000005" y2="84" stroke="#00a888" stroke-width="2"/><circle cx="364.20000000000005" cy="84" r="4" fill="#00a888"/>
+<text x="381.20000000000005" y="88.5" font-size="13" fill="#efefef">Equalizer: more bass and treble</text>
+<line x1="64" x2="932" y1="388.5" y2="388.5" stroke="#5a5a5a" stroke-width="1"/>
+<text x="54" y="393.0" font-size="12" text-anchor="end" fill="#9c9c9c">0</text>
+<line x1="64" x2="932" y1="309.5" y2="309.5" stroke="#303030" stroke-width="1"/>
+<text x="54" y="314.0" font-size="12" text-anchor="end" fill="#9c9c9c">+2</text>
+<line x1="64" x2="932" y1="230.5" y2="230.5" stroke="#303030" stroke-width="1"/>
+<text x="54" y="235.0" font-size="12" text-anchor="end" fill="#9c9c9c">+4</text>
+<line x1="64" x2="932" y1="151.5" y2="151.5" stroke="#303030" stroke-width="1"/>
+<text x="54" y="156.0" font-size="12" text-anchor="end" fill="#9c9c9c">+6</text>
+<text x="64.0" y="458" font-size="12" text-anchor="start" fill="#9c9c9c">31 Hz</text>
+<text x="256.9" y="458" font-size="12" text-anchor="middle" fill="#9c9c9c">125</text>
+<text x="449.8" y="458" font-size="12" text-anchor="middle" fill="#9c9c9c">500</text>
+<text x="546.2" y="458" font-size="12" text-anchor="middle" fill="#9c9c9c">1 kHz</text>
+<text x="739.1" y="458" font-size="12" text-anchor="middle" fill="#9c9c9c">4 kHz</text>
+<text x="932.0" y="458" font-size="12" text-anchor="end" fill="#9c9c9c">16 kHz</text>
+<polyline fill="none" stroke="#338ced" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" points="64.0,151.5 111.6,151.5 160.4,151.5 208.1,151.5 256.9,151.5 305.3,151.5 353.3,151.5 401.7,151.5 449.8,151.5 498.0,151.5 546.2,151.5 594.4,151.5 642.7,151.5 690.9,151.5 739.1,151.5 787.3,151.5 835.6,151.5 883.8,151.5 932.0,151.5"/>
+<circle cx="64.0" cy="151.5" r="4" fill="#338ced" stroke="#191919" stroke-width="2"/>
+<circle cx="111.6" cy="151.5" r="4" fill="#338ced" stroke="#191919" stroke-width="2"/>
+<circle cx="160.4" cy="151.5" r="4" fill="#338ced" stroke="#191919" stroke-width="2"/>
+<circle cx="208.1" cy="151.5" r="4" fill="#338ced" stroke="#191919" stroke-width="2"/>
+<circle cx="256.9" cy="151.5" r="4" fill="#338ced" stroke="#191919" stroke-width="2"/>
+<circle cx="305.3" cy="151.5" r="4" fill="#338ced" stroke="#191919" stroke-width="2"/>
+<circle cx="353.3" cy="151.5" r="4" fill="#338ced" stroke="#191919" stroke-width="2"/>
+<circle cx="401.7" cy="151.5" r="4" fill="#338ced" stroke="#191919" stroke-width="2"/>
+<circle cx="449.8" cy="151.5" r="4" fill="#338ced" stroke="#191919" stroke-width="2"/>
+<circle cx="498.0" cy="151.5" r="4" fill="#338ced" stroke="#191919" stroke-width="2"/>
+<circle cx="546.2" cy="151.5" r="4" fill="#338ced" stroke="#191919" stroke-width="2"/>
+<circle cx="594.4" cy="151.5" r="4" fill="#338ced" stroke="#191919" stroke-width="2"/>
+<circle cx="642.7" cy="151.5" r="4" fill="#338ced" stroke="#191919" stroke-width="2"/>
+<circle cx="690.9" cy="151.5" r="4" fill="#338ced" stroke="#191919" stroke-width="2"/>
+<circle cx="739.1" cy="151.5" r="4" fill="#338ced" stroke="#191919" stroke-width="2"/>
+<circle cx="787.3" cy="151.5" r="4" fill="#338ced" stroke="#191919" stroke-width="2"/>
+<circle cx="835.6" cy="151.5" r="4" fill="#338ced" stroke="#191919" stroke-width="2"/>
+<circle cx="883.8" cy="151.5" r="4" fill="#338ced" stroke="#191919" stroke-width="2"/>
+<circle cx="932.0" cy="151.5" r="4" fill="#338ced" stroke="#191919" stroke-width="2"/>
+<polyline fill="none" stroke="#e76624" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" points="64.0,155.4 111.6,159.4 160.4,175.2 208.1,206.8 256.9,273.9 305.3,352.9 353.3,400.3 401.7,408.2 449.8,396.4 498.0,388.5 546.2,380.6 594.4,372.7 642.7,364.8 690.9,360.9 739.1,360.9 787.3,364.8 835.6,372.7 883.8,376.7 932.0,384.6"/>
+<circle cx="64.0" cy="155.4" r="4" fill="#e76624" stroke="#191919" stroke-width="2"/>
+<circle cx="111.6" cy="159.4" r="4" fill="#e76624" stroke="#191919" stroke-width="2"/>
+<circle cx="160.4" cy="175.2" r="4" fill="#e76624" stroke="#191919" stroke-width="2"/>
+<circle cx="208.1" cy="206.8" r="4" fill="#e76624" stroke="#191919" stroke-width="2"/>
+<circle cx="256.9" cy="273.9" r="4" fill="#e76624" stroke="#191919" stroke-width="2"/>
+<circle cx="305.3" cy="352.9" r="4" fill="#e76624" stroke="#191919" stroke-width="2"/>
+<circle cx="353.3" cy="400.3" r="4" fill="#e76624" stroke="#191919" stroke-width="2"/>
+<circle cx="401.7" cy="408.2" r="4" fill="#e76624" stroke="#191919" stroke-width="2"/>
+<circle cx="449.8" cy="396.4" r="4" fill="#e76624" stroke="#191919" stroke-width="2"/>
+<circle cx="498.0" cy="388.5" r="4" fill="#e76624" stroke="#191919" stroke-width="2"/>
+<circle cx="546.2" cy="380.6" r="4" fill="#e76624" stroke="#191919" stroke-width="2"/>
+<circle cx="594.4" cy="372.7" r="4" fill="#e76624" stroke="#191919" stroke-width="2"/>
+<circle cx="642.7" cy="364.8" r="4" fill="#e76624" stroke="#191919" stroke-width="2"/>
+<circle cx="690.9" cy="360.9" r="4" fill="#e76624" stroke="#191919" stroke-width="2"/>
+<circle cx="739.1" cy="360.9" r="4" fill="#e76624" stroke="#191919" stroke-width="2"/>
+<circle cx="787.3" cy="364.8" r="4" fill="#e76624" stroke="#191919" stroke-width="2"/>
+<circle cx="835.6" cy="372.7" r="4" fill="#e76624" stroke="#191919" stroke-width="2"/>
+<circle cx="883.8" cy="376.7" r="4" fill="#e76624" stroke="#191919" stroke-width="2"/>
+<circle cx="932.0" cy="384.6" r="4" fill="#e76624" stroke="#191919" stroke-width="2"/>
+<polyline fill="none" stroke="#00a888" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" points="64.0,163.3 111.6,171.2 160.4,191.0 208.1,226.6 256.9,266.0 305.3,305.6 353.3,345.1 401.7,368.8 449.8,388.5 498.0,388.5 546.2,388.5 594.4,368.8 642.7,345.1 690.9,313.4 739.1,277.9 787.3,230.5 835.6,187.1 883.8,175.2 932.0,155.4"/>
+<circle cx="64.0" cy="163.3" r="4" fill="#00a888" stroke="#191919" stroke-width="2"/>
+<circle cx="111.6" cy="171.2" r="4" fill="#00a888" stroke="#191919" stroke-width="2"/>
+<circle cx="160.4" cy="191.0" r="4" fill="#00a888" stroke="#191919" stroke-width="2"/>
+<circle cx="208.1" cy="226.6" r="4" fill="#00a888" stroke="#191919" stroke-width="2"/>
+<circle cx="256.9" cy="266.0" r="4" fill="#00a888" stroke="#191919" stroke-width="2"/>
+<circle cx="305.3" cy="305.6" r="4" fill="#00a888" stroke="#191919" stroke-width="2"/>
+<circle cx="353.3" cy="345.1" r="4" fill="#00a888" stroke="#191919" stroke-width="2"/>
+<circle cx="401.7" cy="368.8" r="4" fill="#00a888" stroke="#191919" stroke-width="2"/>
+<circle cx="449.8" cy="388.5" r="4" fill="#00a888" stroke="#191919" stroke-width="2"/>
+<circle cx="498.0" cy="388.5" r="4" fill="#00a888" stroke="#191919" stroke-width="2"/>
+<circle cx="546.2" cy="388.5" r="4" fill="#00a888" stroke="#191919" stroke-width="2"/>
+<circle cx="594.4" cy="368.8" r="4" fill="#00a888" stroke="#191919" stroke-width="2"/>
+<circle cx="642.7" cy="345.1" r="4" fill="#00a888" stroke="#191919" stroke-width="2"/>
+<circle cx="690.9" cy="313.4" r="4" fill="#00a888" stroke="#191919" stroke-width="2"/>
+<circle cx="739.1" cy="277.9" r="4" fill="#00a888" stroke="#191919" stroke-width="2"/>
+<circle cx="787.3" cy="230.5" r="4" fill="#00a888" stroke="#191919" stroke-width="2"/>
+<circle cx="835.6" cy="187.1" r="4" fill="#00a888" stroke="#191919" stroke-width="2"/>
+<circle cx="883.8" cy="175.2" r="4" fill="#00a888" stroke="#191919" stroke-width="2"/>
+<circle cx="932.0" cy="155.4" r="4" fill="#00a888" stroke="#191919" stroke-width="2"/>
+<text x="496.6" y="139.5" font-size="13" text-anchor="middle" fill="#efefef">+6.0 dB at every point</text></svg>

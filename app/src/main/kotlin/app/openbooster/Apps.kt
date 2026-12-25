@@ -10,7 +10,7 @@ import android.graphics.drawable.Drawable
 object Apps {
     private val names = mutableMapOf<String, String>()
 
-    fun name(c: Context, app: String): String = synchronized(names) {
+    fun name(c: Context, app: String): String = if (WorkApps.isWork(app)) WorkApps.name(c, app) ?: app else synchronized(names) {
         names.getOrPut(app) {
             try {
                 c.packageManager.getApplicationLabel(c.packageManager.getApplicationInfo(app, 0)).toString()
@@ -21,7 +21,7 @@ object Apps {
     }
 
     fun icon(c: Context, app: String): Drawable? = try {
-        c.packageManager.getApplicationIcon(app)
+        if (WorkApps.isWork(app)) WorkApps.icon(app) ?: c.getDrawable(R.drawable.ic_apps) else c.packageManager.getApplicationIcon(app)
     } catch (e: PackageManager.NameNotFoundException) {
         c.getDrawable(R.drawable.ic_apps)
     }

@@ -16,11 +16,13 @@ import java.util.Locale
  */
 object Language {
     const val SYSTEM = ""
+    /** English in a region that exists nowhere, so that no phone picks it by itself. */
+    private const val PIRATE = "en-XP"
 
     private val TAGS = listOf(
         "en", "es", "pt-BR", "fr", "de", "it", "ru", "uk", "pl", "nl", "tr", "id", "vi", "ar", "fa", "he", "hi",
         "zh-Hans", "zh-Hant", "ja", "ko", "ro", "cs", "sv", "el", "th", "bn", "ur",
-        "ms", "sw", "hu", "bg", "sr", "sr-Latn", "da", "nb", "uz", "ne",
+        "ms", "sw", "hu", "bg", "sr", "sr-Latn", "da", "nb", "uz", "ne", PIRATE,
     )
 
     /** How many entries [ALL] has, known without the slow part. */
@@ -39,6 +41,7 @@ object Language {
     /** Android may give back a longer or older form of the tag, such as zh-Hant-TW or iw. */
     private fun known(locale: Locale): String {
         val matches = TAGS.filter { Locale.forLanguageTag(it).language == locale.language }
+        if (locale.toLanguageTag().startsWith(PIRATE)) return PIRATE
         return matches.find { Locale.forLanguageTag(it).script == locale.script } ?: matches.firstOrNull() ?: SYSTEM
     }
 
@@ -79,7 +82,7 @@ object Language {
     }
 
     /** Each language in its own words. */
-    fun name(tag: String): String = Locale.forLanguageTag(tag).let { l ->
+    fun name(tag: String): String = if (tag == PIRATE) "Pirate English" else Locale.forLanguageTag(tag).let { l ->
         val name = if (l.script.isEmpty() && l.country.isEmpty()) l.getDisplayLanguage(l) else l.getDisplayName(l)
         name.replaceFirstChar { it.titlecase(l) }
     }

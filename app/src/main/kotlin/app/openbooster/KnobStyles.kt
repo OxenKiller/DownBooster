@@ -15,7 +15,7 @@ import kotlin.math.sin
 /** How a dial is drawn. The names are saved, so keep them. */
 enum class KnobStyle(val label: Int) {
     PLAIN(R.string.knob_plain), VINTAGE(R.string.preset_old_radio), MINIMAL(R.string.knob_minimal),
-    NEON(R.string.knob_neon), RECORD(R.string.knob_record), CHEESE(R.string.knob_cheese), TUBE(R.string.knob_tube),
+    NEON(R.string.knob_neon), RECORD(R.string.knob_record), CHEESE(R.string.knob_cheese), TUBE(R.string.knob_tube), LIZARD(R.string.knob_lizard),
 }
 
 /** Draws every [KnobStyle] but the plain one, which [KnobView] does itself. */
@@ -66,6 +66,7 @@ class KnobPainter(context: Context, private val style: KnobStyle) {
             KnobStyle.RECORD -> record(angle, part, color)
             KnobStyle.CHEESE -> cheese(part, on)
             KnobStyle.TUBE -> tube(angle, part, on)
+            KnobStyle.LIZARD -> curled(angle, part, color, on)
         }
     }
 
@@ -98,6 +99,25 @@ class KnobPainter(context: Context, private val style: KnobStyle) {
         ray(angle, 0.42f, 0.47f, 0.05f, 0xFF101010.toInt())
         ink = Colors.strongest(color)
         smallInk = ink
+    }
+
+    /** A lizard curled up around the number. Its tail points at the boost. */
+    private fun curled(angle: Float, part: Float, color: Int, on: Boolean) {
+        arc(1f, 0.03f, KnobView.SWEEP, track)
+        arc(1f, 0.03f, KnobView.SWEEP * part, color)
+        val skin = if (on) color else dim
+        // The body gets thinner towards the tail, which bends outward at the end.
+        for (i in 0..CURLS) {
+            val along = i / CURLS.toFloat()
+            val out = 0.71f + if (along > 0.8f) (along - 0.8f) * 0.9f else 0f
+            dot(angle - 250 * (1 - along), out, 0.1f * (1 - along) + 0.025f, skin)
+        }
+        val head = angle - 250
+        dot(head - 7, 0.71f, 0.125f, skin)
+        dot(head - 15, 0.7f, 0.09f, skin)
+        dot(head - 10, 0.77f, 0.035f, 0xFFFFFFFF.toInt())
+        dot(head - 11, 0.77f, 0.018f, 0xFF000000.toInt())
+        for (foot in FEET) for (side in SIDES) dot(head + foot, 0.71f + side * 0.13f, 0.035f, skin)
     }
 
     /** An amplifier tube. It glows warmer the further it is turned. */
@@ -177,6 +197,10 @@ class KnobPainter(context: Context, private val style: KnobStyle) {
     private fun faded(color: Int, strength: Int) = Color.argb(strength, Color.red(color), Color.green(color), Color.blue(color))
 
     private companion object {
+        const val CURLS = 120
+        /** In degrees behind the head. */
+        val FEET = listOf(25f, 95f)
+        val SIDES = listOf(-1, 1)
         /** Width and strength of each layer of light. */
         val GLOW = listOf(0.2f to 28, 0.14f to 46, 0.09f to 80)
         /** Angle, distance from the middle and size. */

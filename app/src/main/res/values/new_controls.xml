@@ -103,4 +103,10 @@
     <string name="widget_small_about">Turns the boost on and off</string>
     <string name="widget_large">DownBooster, large</string>
     <string name="widget_large_about">Boost, presets and quick help</string>
+
+    <!-- Sleep timer -->
+    <string name="timer_song">Sleep timer lets the song finish</string>
+    <string name="timer_song_hint">Instead of stopping in the middle, it waits for the end of the song, for up to 15 minutes. The player must tell Android how long the song is; radio has no end. The boost still fades before.</string>
+    <string name="song_access">DownBooster: when does the song end?</string>
+    <string name="song_access_why">Android tells how long a song still plays only to apps that may see notifications. DownBooster reads none: from Android 12 on, it also tells Android not to send it any. The access is used only to ask for the length and position of the song when the timer is about to end.\n\nChoose DownBooster in the list and allow it.</string>
 </resources>

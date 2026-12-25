@@ -115,6 +115,18 @@
                 android:resource="@xml/keys" />
         </service>
 
+        <!-- Only for the sleep timer that lets the song finish. Receives no notifications; see SongEnd.kt. -->
+        <service
+            android:name=".SongAccess"
+            android:exported="true"
+            android:label="@string/song_access"
+            android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE">
+            <intent-filter>
+                <action android:name="android.service.notification.NotificationListenerService" />
+            </intent-filter>
+            <meta-data android:name="android.service.notification.disabled_filter_types" android:value="conversations|alerting|silent|ongoing" />
+        </service>
+
         <activity android:name=".ThemeActivity" android:exported="false" android:label="@string/theme" />
         <!-- Turning the phone must not start the questions again. -->
         <activity android:name=".GuidedActivity" android:exported="false" android:label="@string/guided_title" android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboardHidden" />
