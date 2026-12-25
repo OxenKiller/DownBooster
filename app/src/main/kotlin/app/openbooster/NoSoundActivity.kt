@@ -16,7 +16,8 @@ class NoSoundActivity : PageActivity() {
 
     private lateinit var list: LinearLayout
     private var listed: List<String>? = null
-    private val hum by lazy { TestSound(this) }
+    /** Also ends by itself, for example when headphones are pulled out. */
+    private val hum by lazy { SoundOut(this) { stopHum() } }
     private var humming = false
     private val endHum = Runnable { stopHum() }
     /** Android doesn't tell when calls or music start. */
@@ -60,9 +61,8 @@ class NoSoundActivity : PageActivity() {
     }
 
     private fun playHum() {
-        if (!hum.quietOthers()) return toast(R.string.hum_failed)
+        if (!hum.play(TestSound(TestSound.QUIET_DB))) return toast(R.string.hum_failed)
         humming = true
-        hum.play()
         handler.postDelayed(endHum, HUM_MS)
         show()
     }

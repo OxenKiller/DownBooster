@@ -57,12 +57,12 @@ abstract class PageActivity : Activity() {
     override fun attachBaseContext(base: Context) = super.attachBaseContext(Theme.base(Layouts.wrap(Language.wrap(base))))
 
     override fun onCreate(savedInstanceState: Bundle?) {
+        Booster.init(this) // The theme depends on the settings.
         Theme.apply(this)
         look = Theme.key(this)
         super.onCreate(savedInstanceState)
         // Android 9 ignores a plain color as the window background of a theme.
         window.setBackgroundDrawable(ColorDrawable(themeColor(R.attr.obBackground)))
-        Booster.init(this)
         if (Options.calm) window.setWindowAnimations(R.style.StillMotion)
         volumeControlStream = AudioManager.STREAM_MUSIC
     }

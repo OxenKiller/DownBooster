@@ -71,7 +71,7 @@ abstract class ExtrasPage : SafetyPage() {
 
     /** Settings come after the last tab, at the side where their button is. */
     private fun nextTab(moved: Int): Boolean {
-        val tabs = Options.tabs
+        val tabs = wantedTabs
         val leftToRight = window.decorView.layoutDirection == View.LAYOUT_DIRECTION_LTR
         val at = tabs.indexOfFirst { it.button == tab } + if (leftToRight) -moved else moved
         openTab((tabs.getOrNull(at) ?: return false).button)

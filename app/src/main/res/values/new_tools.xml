@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: AGPL-3.0-or-later -->
+<resources>
+    <string name="tools_title">Sound tools</string>
+    <string name="tools_hint">These tools make their own sounds, one at a time. They start quietly, use your media volume, and stop when you leave this screen. The booster pauses while they play, except where it is what you test.</string>
+    <string name="tools_stop">Stop all sounds</string>
+    <string name="tools_start">Start</string>
+    <string name="tools_loudness">Loudness</string>
+    <string name="tools_nothing_yet">Nothing yet.</string>
+    <string name="tools_failed">The sound couldn\'t be played. A call or another app may be using the output.</string>
+    <string name="tools_test_failed">The test was interrupted. A call, another app, or a change of the output or volume may be the reason. Try again.</string>
+    <string name="tools_needs_booster">Turn on the booster first.</string>
+    <string name="tools_room">Listening to the room first. Please be quiet.</string>
+    <string name="tools_listening">Listening. Please be quiet and don\'t move the phone.</string>
+    <string name="tools_unclear">The sound didn\'t stand out clearly enough from the room. Turn the media volume up a little or find a quieter place, then try again.</string>
+    <string name="tools_too_loud">This is too loud for the microphone, so the result would be wrong. Lower the media volume and try again.</string>
+    <string name="tools_unknown">unknown</string>
+    <string name="tools_ms">%1$d ms</string>
+
+    <string name="tools_sides">Left and right</string>
+    <string name="tools_sides_about">Check that each side plays its own sound</string>
+    <string name="tools_sides_hint">Three notes play only on the side that you choose.</string>
+    <string name="tools_left">Left</string>
+    <string name="tools_right">Right</string>
+    <string name="tools_both">Both sides</string>
+    <string name="tools_mono_hint">Do both sides play the same, or is one quieter? Your phone may be set to mono sound or to a different balance. Android doesn\'t tell this app, but you can look in the accessibility settings. Many Bluetooth speakers and some phones have only one speaker.</string>
+    <string name="tools_accessibility">Open accessibility settings</string>
+
+    <string name="tools_tone">Tones</string>
+    <string name="tools_tone_about">One note, a sweep, deep notes, rattles, and water in the speaker</string>
+    <string name="tools_tone_kind">What to play</string>
+    <string name="tools_tone_steady">Steady tone</string>
+    <string name="tools_tone_steady_about">One pure tone. Choose its height below. High tones are kept quieter to protect your ears. If you can\'t hear a very high tone, don\'t turn up the volume.</string>
+    <string name="tools_tone_sweep">Sweep from low to high</string>
+    <string name="tools_tone_sweep_about">Slides from 20 to 16000 Hz. You can hear where your speaker or your ears begin and end.</string>
+    <string name="tools_tone_deep">Falling bass</string>
+    <string name="tools_tone_deep_about">Falls from 160 down to 20 Hz. Tap \"Stay here\" when you no longer hear it. That is about the lowest note you can hear on this speaker. A buzz instead of a note comes from the speaker struggling.</string>
+    <string name="tools_tone_rattle">Find a rattle</string>
+    <string name="tools_tone_rattle_about">Rises slowly from 50 to 1000 Hz. When something rattles, tap \"Stay here\" and touch the things nearby until it stops. You can fine-tune the height below.</string>
+    <string name="tools_tone_water">Water in the speaker</string>
+    <string name="tools_tone_water_about">A deep tone for 30 seconds, which may shake a few drops out of the speaker opening. Hold the opening down. Slowly turn up the loudness. It can\'t dry the inside of the phone, and it doesn\'t repair damage. If the phone got really wet, turn it off and don\'t charge it.</string>
+    <string name="tools_tone_stay">Stay here</string>
+    <string name="tools_pitch">Height</string>
+
+    <string name="tools_limit">Highest useful boost</string>
+    <string name="tools_limit_about">Find where this speaker stops getting louder</string>
+    <string name="tools_limit_hint">Plays a hum as strong as music and raises the boost step by step, up to the maximum you allow now. The microphone hears how much louder it really gets. It gets loud, so don\'t hold the phone near your ears. Afterwards your boost is as before. This works with the phone\'s own speaker, at the media volume you have now.</string>
+    <string name="tools_limit_trying">Trying %1$s.</string>
+    <string name="tools_limit_step">Boost %1$s: really %2$s</string>
+    <string name="tools_limit_found">Above %1$s, this speaker hardly gets louder. Up to there you really gain %2$s.</string>
+    <string name="tools_limit_above">It got louder all the way, by %1$s in total. The limit wasn\'t reached at this media volume.</string>
+    <string name="tools_limit_none">Boost doesn\'t make this speaker louder at this media volume. It is at its limit already.</string>
+    <string name="tools_limit_use">Make %1$s the maximum boost</string>
+    <string name="tools_limit_used">Maximum boost changed. It also counts for headphones. You can change it in Settings.</string>
+
+    <string name="tools_use_curve">Use this curve</string>
+    <string name="tools_curve_used">The equalizer was changed.</string>
+    <string name="tools_undo">Undo</string>
+
+    <string name="tools_speaker">Tune the speaker</string>
+    <string name="tools_speaker_about">The microphone suggests an equalizer curve</string>
+    <string name="tools_speaker_hint">Plays notes that are all equally strong and listens to which come out too loud or too quiet. Put the phone where you listen, in a quiet room. Phone microphones aren\'t measuring instruments: they have a sound of their own, which nobody can subtract here. So take the result as a starting point and trust your ears.</string>
+    <string name="tools_speaker_done">This curve evens out part of what the microphone heard. Notes that are too deep for the speaker aren\'t raised.</string>
+
+    <string name="tools_hearing">Compare your hearing</string>
+    <string name="tools_hearing_about">Suggests a gentle curve for your ears. Not a medical test.</string>
+    <string name="tools_hearing_hint">This is not a medical test and can\'t find or rule out hearing loss. If you are worried about your hearing, see a doctor.\n\nUse headphones in a quiet room. Each tone starts silent and gets louder in small steps. Tap \"I hear it\" as soon as you notice it. There are 12 short rounds. If you hear nothing, just wait. The result also depends on your headphones and is not saved.</string>
+    <string name="tools_hearing_heard">I hear it</string>
+    <string name="tools_hearing_early">There was nothing to hear yet. The same tone starts again.</string>
+    <string name="tools_hearing_progress">Round %1$d of %2$d</string>
+    <string name="tools_hearing_done">This curve gently lifts what you noticed later than most people would.</string>
+    <string name="tools_hearing_unsure">Some of your answers were far apart, so it may be off. A quieter room helps.</string>
+
+    <string name="tools_clips">Before and after</string>
+    <string name="tools_clips_about">Record your speaker without and with the boost</string>
+    <string name="tools_clips_hint">Plays a little music twice, first without and then with your current boost and equalizer, and records both with the microphone. You can then compare them. This works with the phone\'s own speaker.</string>
+    <string name="tools_clips_record">Record both</string>
+    <string name="tools_clips_ask">Record with the microphone?</string>
+    <string name="tools_clips_ask_about">For about 13 seconds, the microphone records everything in the room, including voices. The recordings are not saved: they are gone when you leave this screen.</string>
+    <string name="tools_clips_recording">Recording. Please be quiet.</string>
+    <string name="tools_clips_done">With the booster it was %1$s compared to before. Both recordings play with the same setting, so the difference is real.</string>
+    <string name="tools_clips_before">Play without booster</string>
+    <string name="tools_clips_after">Play with booster</string>
+
+    <string name="tools_delay">Bluetooth delay</string>
+    <string name="tools_delay_about">How late sound arrives in your headphones</string>
+    <string name="tools_delay_hint">The phone\'s speaker beeps first, then your headphones or Bluetooth speaker. The microphone hears how much later the second one is. Hold one earpiece right against the microphone at the bottom of the phone. Only the times of the beeps are kept, no sound.</string>
+    <string name="tools_delay_start">Measure with the microphone</string>
+    <string name="tools_delay_needs">Connect Bluetooth or wired headphones first.</string>
+    <string name="tools_delay_first">Listening to the phone\'s speaker.</string>
+    <string name="tools_delay_second">Listening to your headphones. Keep one earpiece against the microphone.</string>
+    <string name="tools_delay_result">About %1$d ms later than the phone\'s speaker. Below 40 ms hardly anyone notices. Video apps often hide the delay, but games can\'t.</string>
+    <string name="tools_delay_unclear">The beeps couldn\'t be heard clearly from both, so there is no result. Turn both a little louder and try again, or use the light below.</string>
+    <string name="tools_eye_hint">Without the microphone: the light flashes once a second. Move the slider until the flash and the beep come together. The slider then shows the delay, give or take 50 ms.</string>
+    <string name="tools_eye_light">Light</string>
+    <string name="tools_eye_start">Start light and beep</string>
+    <string name="tools_eye_delay">Delay</string>
+
+    <string name="tools_listen">Listen to presets</string>
+    <string name="tools_listen_about">Try presets, or compare the sound of two devices</string>
+    <string name="tools_listen_hint">A short piece of music made by this app plays again and again. All versions are about equally loud, so that you compare the tone and not the volume. Your own settings stay as they are.</string>
+    <string name="tools_preset">Preset</string>
+    <string name="tools_play_plain">Play the original</string>
+    <string name="tools_play_preset">Play with the preset</string>
+    <string name="tools_preset_use">Use this preset</string>
+    <string name="tools_compare_hint">Each headphone or speaker keeps its own sound. Compare two of them here. You hear their equalizer, bass and sub-bass on what is connected now, not the headphones themselves.</string>
+    <string name="tools_compare_first">First</string>
+    <string name="tools_compare_second">Second</string>
+    <string name="tools_compare_play_first">Play the first</string>
+    <string name="tools_compare_play_second">Play the second</string>
+    <string name="tools_compare_none">Only one device has a sound of its own so far. Connect another one and change its sound.</string>
+    <string name="tools_compare_line">%1$s: bass %2$d%%, sub-bass %3$d%%, surround %4$d%%</string>
+    <string name="tools_compare_off">%1$s: equalizer off</string>
+
+    <string name="tools_quiz">Ear training</string>
+    <string name="tools_quiz_about">Which part of the music was made louder?</string>
+    <string name="tools_quiz_hint">Compare the original with the changed music, then choose the part that stands out more. Deep bass is hard to hear on a phone\'s speaker, so use headphones.</string>
+    <string name="tools_quiz_changed">Play the changed one</string>
+    <string name="tools_quiz_1">Deep bass (%1$s)</string>
+    <string name="tools_quiz_2">Upper bass (%1$s)</string>
+    <string name="tools_quiz_3">Middle (%1$s)</string>
+    <string name="tools_quiz_4">Presence (%1$s)</string>
+    <string name="tools_quiz_5">Treble (%1$s)</string>
+    <string name="tools_quiz_score">%1$d of %2$d right.</string>
+    <string name="tools_quiz_right">Right!</string>
+    <string name="tools_quiz_wrong">It was %1$s.</string>
+    <string name="tools_quiz_next">Next question</string>
+
+    <string name="tools_practice">Play along</string>
+    <string name="tools_practice_about">Turn down the bass or the voices to practise</string>
+    <string name="tools_practice_hint">Turns down one part of all music with the equalizer, so that you can play or sing it yourself. It gets quieter but doesn\'t disappear, because other instruments share the same range. This stays on when you leave, until you put it back.</string>
+    <string name="tools_practice_bass">Less bass</string>
+    <string name="tools_practice_voices">Less voices</string>
+    <string name="tools_practice_on">Ready. Play your music now.</string>
+    <string name="tools_practice_back">Put my equalizer back</string>
+
+    <string name="tools_metronome">Metronome and tuning tone</string>
+    <string name="tools_metronome_about">Keep time and tune instruments</string>
+    <string name="tools_metronome_start">Start the metronome</string>
+    <string name="tools_tempo">Beats per minute</string>
+    <string name="tools_beats">Beats per bar</string>
+    <string name="tools_tuning_hint">The tuning tone plays one note. Most music uses an A of 440 Hz.</string>
+    <string name="tools_tuning_start">Start the tuning tone</string>
+    <string name="tools_note">Note</string>
+    <string name="tools_concert">A is tuned to</string>
+
+    <string name="tools_synth">Small keyboard</string>
+    <string name="tools_synth_about">Play a few notes</string>
+    <string name="tools_synth_hint">Press several keys at once for chords. Bluetooth plays them late.</string>
+    <string name="tools_synth_sound">Sound</string>
+    <string name="tools_synth_octave">Octave</string>
+    <string name="tools_synth_soft">Soft</string>
+    <string name="tools_synth_organ">Organ</string>
+    <string name="tools_synth_pluck">Plucked</string>
+
+    <string name="tools_noise">Soft noise</string>
+    <string name="tools_noise_about">A steady sound to relax to, with a timer</string>
+    <string name="tools_noise_hint">Only for comfort. It is not a treatment for sleep problems, ringing in the ears or anything else. Keep it quiet. It stops when you leave this screen, and fades out when the time is up.</string>
+    <string name="tools_noise_kind">Kind</string>
+    <string name="tools_noise_soft">Deep, like distant wind</string>
+    <string name="tools_noise_rain">Even, like rain</string>
+    <string name="tools_noise_hiss">Bright, like a waterfall</string>
+    <string name="tools_noise_timer">Stop after</string>
+
+    <string name="tools_output">Where sound goes</string>
+    <string name="tools_output_about">The output in use and what Android tells about it</string>
+    <string name="tools_output_now">Playing on: %1$s</string>
+    <string name="tools_output_rate">Android\'s usual sample rate: %1$s</string>
+    <string name="tools_output_can">Rates that this output reports: %1$s</string>
+    <string name="tools_output_channels">Numbers of channels: %1$s</string>
+    <string name="tools_output_hint">The usual rate belongs to the phone\'s main output. Android doesn\'t tell apps at which rate or quality Bluetooth really sends.</string>
+
+    <string name="voice_backwards">Backwards</string>
+    <string name="voice_second">Second effect</string>
+    <string name="voice_sort">Sort by</string>
+    <string name="voice_sort_newest">Newest first</string>
+    <string name="voice_sort_oldest">Oldest first</string>
+    <string name="voice_sort_name">Name</string>
+    <string name="voice_sort_longest">Longest first</string>
+    <string name="voice_own">Make your own effect</string>
+    <string name="voice_own_about">Listen to it while you change it</string>
+    <string name="voice_own_listen">Listen to the top recording</string>
+    <string name="voice_own_pitch">Height of the voice</string>
+    <string name="voice_own_robot">Robot</string>
+    <string name="voice_own_echo">Echo</string>
+    <string name="voice_own_rough">Old telephone</string>
+    <string name="voice_own_save">Save as my effect</string>
+    <string name="voice_own_change">Change a saved effect</string>
+    <string name="voice_own_delete">Delete a saved effect</string>
+    <string name="voice_more">Rename or trim</string>
+    <string name="voice_rename">Rename</string>
+    <string name="voice_trim">Trim</string>
+    <string name="voice_trim_hint">Choose the part to keep. It is saved as a new recording, and the original stays.</string>
+    <string name="voice_trim_from">From</string>
+    <string name="voice_trim_to">To</string>
+    <string name="voice_trim_short">This recording is too short to trim.</string>
+    <string name="voice_trimmed">%1$s (trimmed)</string>
+    <string name="voice_seconds">%1$.1f s</string>
+</resources>

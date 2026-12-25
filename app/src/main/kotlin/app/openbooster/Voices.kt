@@ -10,9 +10,10 @@ import android.database.MatrixCursor
 import android.media.AudioAttributes
 import android.media.AudioFormat
 import android.media.AudioRecord
-import android.media.AudioTrack
 import android.media.MediaRecorder
 import android.net.Uri
+import android.os.Handler
+import android.os.Looper
 import android.os.ParcelFileDescriptor
 import android.provider.OpenableColumns
 import android.util.Log
@@ -32,7 +33,9 @@ class Voices(private val context: Context) {
     val all get() = folder.listFiles { f -> f.extension == "wav" }.orEmpty().sortedByDescending { it.name }
 
     @Volatile private var recording = 0
-    @Volatile private var playing = 0
+    private var playing = 0
+    /** The last one that really started. */
+    private var heard = 0
 
     val isRecording get() = recording > 0
 
@@ -84,73 +87,122 @@ class Voices(private val context: Context) {
         recording = 0
     }
 
-    /** Plays through the normal media path. [done] runs at the end, not on the main thread. */
-    fun play(file: File, fx: VoiceFx, done: () -> Unit) {
+    private val handler = Handler(Looper.getMainLooper())
+    private var onDone: (Boolean) -> Unit = {}
+    private val out = SoundOut(context, RATE, AudioAttributes.CONTENT_TYPE_SPEECH) { failed ->
+        if (heard == playing) { // Otherwise it was the one before, while the next is still being prepared.
+            val done = onDone
+            onDone = {}
+            done(failed)
+        }
+    }
+
+    /** Main thread only, like all about playing. [done] gets whether it failed. It doesn't run after [stopPlaying]. */
+    fun play(file: File, effects: List<VoiceEffect>, done: (Boolean) -> Unit) = prepare({ ClipWave(changed(file, effects), loop = false) }, done)
+
+    /** Plays it again and again, with [fx] free to change meanwhile. */
+    fun listen(file: File, fx: LiveFx, done: (Boolean) -> Unit) = prepare({
+        // The pause tells the end from the start.
+        val sound = samples(file).soften() + FloatArray(RATE / 2)
+        var at = 0
+        Wave { block ->
+            for (i in block.indices step 2) {
+                val sample = fx.next(sound[at])
+                block[i] = sample
+                block[i + 1] = sample
+                at = (at + 1) % sound.size
+            }
+            true
+        }
+    }, done)
+
+    private fun prepare(make: () -> Wave, done: (Boolean) -> Unit) {
+        stopPlaying()
         val id = nextId()
         playing = id
-        thread(name = "voice player") {
-            var track: AudioTrack? = null
-            try {
-                val sound = changed(file, fx)
-                track = AudioTrack.Builder()
-                    .setAudioAttributes(AudioAttributes.Builder().setUsage(AudioAttributes.USAGE_MEDIA).setContentType(AudioAttributes.CONTENT_TYPE_SPEECH).build())
-                    .setAudioFormat(AudioFormat.Builder().setSampleRate(RATE).setEncoding(AudioFormat.ENCODING_PCM_16BIT).setChannelMask(AudioFormat.CHANNEL_OUT_MONO).build())
-                    .setBufferSizeInBytes(RATE / 5 * 2).build()
-                track.play()
-                var at = 0
-                while (playing == id && at < sound.size) {
-                    val count = track.write(sound, at, minOf(RATE / 10, sound.size - at))
-                    check(count > 0) { "Playback error $count" }
-                    at += count
-                }
-                if (playing == id) {
-                    track.stop() // Lets the rest play out.
-                    Thread.sleep(250)
-                }
-            } catch (e: RuntimeException) {
-                Log.w(TAG, "Playback failed", e)
+        onDone = done
+        thread(name = "voice effect") {
+            val wave = try {
+                make()
             } catch (e: IOException) {
                 Log.w(TAG, "Recording not readable", e)
-            } finally {
-                track?.release()
+                null
             }
-            if (playing == id) {
-                playing = 0
-                done()
+            handler.post {
+                if (playing != id) return@post
+                heard = id
+                if (wave == null || !out.play(wave)) {
+                    stopPlaying()
+                    done(true)
+                }
             }
         }
     }
 
     fun stopPlaying() {
         playing = 0
+        onDone = {}
+        out.stop()
     }
 
     /** A complete WAV file with the effect applied. Slow for long recordings. */
-    fun export(file: File, fx: VoiceFx): ByteArray {
-        val sound = changed(file, fx)
+    fun export(file: File, effects: List<VoiceEffect>): ByteArray = wav(changed(file, effects))
+
+    private fun wav(samples: FloatArray): ByteArray {
+        val sound = ShortArray(samples.size) { (samples[it] * 32767).toInt().coerceIn(-32768, 32767).toShort() }
         val data = ByteBuffer.allocate(sound.size * 2).order(ByteOrder.LITTLE_ENDIAN)
         data.asShortBuffer().put(sound)
         return header(sound.size * 2) + data.array()
     }
 
-    private fun changed(file: File, fx: VoiceFx): ShortArray {
+    /** Soft at both ends, as a recording can start in the middle of a sound. */
+    private fun changed(file: File, effects: List<VoiceEffect>) =
+        effects.fold(samples(file)) { sound, fx -> fx.apply(sound, RATE) }.copyOf().soften()
+
+    private fun samples(file: File): FloatArray {
         val bytes = file.readBytes()
         if (bytes.size <= HEADER) throw IOException("Empty recording")
         val samples = ShortArray((bytes.size - HEADER) / 2)
         ByteBuffer.wrap(bytes, HEADER, samples.size * 2).order(ByteOrder.LITTLE_ENDIAN).asShortBuffer().get(samples)
-        val out = fx.apply(FloatArray(samples.size) { samples[it] / 32768f }, RATE)
-        return ShortArray(out.size) { (out[it] * 32767).toInt().coerceIn(-32768, 32767).toShort() }
+        return FloatArray(samples.size) { samples[it] / 32768f }
     }
+
+    /** Changes and returns itself. */
+    private fun FloatArray.soften(): FloatArray {
+        val edge = minOf(RATE / 200, size / 2)
+        for (i in 0 until edge) {
+            this[i] *= i / edge.toFloat()
+            this[size - 1 - i] *= i / edge.toFloat()
+        }
+        return this
+    }
+
+    /** Keeps the part between two tenths of a second as a new recording. Not on the main thread. */
+    fun cut(file: File, from: Int, to: Int): File {
+        val all = samples(file)
+        val part = all.copyOfRange((from * RATE / 10).coerceIn(0, all.size), (to * RATE / 10).coerceIn(0, all.size)).soften()
+        if (part.isEmpty()) throw IOException("Nothing left")
+        return File(folder, "${System.currentTimeMillis()}.wav").also { it.writeBytes(wav(part)) }
+    }
+
+    /** Plays only a part, to choose it with. */
+    fun playPart(file: File, from: Int, to: Int, done: (Boolean) -> Unit) = prepare({
+        val all = samples(file)
+        ClipWave(all.copyOfRange((from * RATE / 10).coerceIn(0, all.size), (to * RATE / 10).coerceIn(0, all.size)).soften(), loop = false)
+    }, done)
+
+    /** Its length in tenths of a second. */
+    fun tenths(file: File) = ((file.length() - HEADER) * 5 / RATE).toInt().coerceAtLeast(0)
 
     fun seconds(file: File) = ((file.length() - HEADER) / 2 / RATE).toInt().coerceAtLeast(0)
 
     private fun nextId() = ++lastId
 
     /** For sharing: [ShareProvider] hands out only what is in here. */
-    fun shareable(file: File, fx: VoiceFx, name: String): Uri {
+    fun shareable(file: File, effects: List<VoiceEffect>, name: String): Uri {
         val out = File(shareFolder(context).apply { mkdirs() }, name)
         deleteShared()
-        out.writeBytes(export(file, fx))
+        out.writeBytes(export(file, effects))
         return Uri.Builder().scheme("content").authority(context.packageName + ".share").appendPath(name).build()
     }
 
@@ -165,7 +217,7 @@ class Voices(private val context: Context) {
 
     companion object {
         private const val TAG = "OpenBooster"
-        private const val RATE = 44_100
+        const val RATE = 44_100
         private const val HEADER = 44
         private const val LONGEST_S = 180
         private var lastId = 0
