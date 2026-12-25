@@ -9,8 +9,6 @@ import org.json.JSONObject
 object CurveOrigin {
     const val KEY = "curvesMadeFor"
 
-    private val here get() = Booster.device ?: Booster.output.name
-
     private var all: Map<String, String>
         get() = try {
             JSONObject(Options.text(KEY) ?: "{}").let { j -> j.keys().asSequence().associateWith { j.getString(it) } }
@@ -21,7 +19,7 @@ object CurveOrigin {
 
     /** The curve [name] was saved just now. Also forgets curves that are gone. */
     fun saved(name: String) {
-        all = all.filterKeys { it in Booster.savedCurves } + (name to here)
+        all = all.filterKeys { it in Booster.savedCurves } + (name to Booster.place)
     }
 
     fun renamed(old: String, new: String) {
@@ -30,8 +28,8 @@ object CurveOrigin {
 
     /** What to tell when the curve [name] is used on another device than it was made for, or null. */
     fun warning(c: Context, name: String): String? {
-        val made = all[name]?.takeIf { it != here && name in Booster.savedCurves } ?: return null
-        val place = Output.entries.find { it.name == made }?.let { c.say(it.label) } ?: made
-        return c.say(R.string.curve_other_device, name, place)
+        // The device may share the sound of another one since then.
+        val made = all[name]?.let(RuleDevices::placeOf)?.takeIf { it != Booster.place && name in Booster.savedCurves } ?: return null
+        return c.say(R.string.curve_other_device, name, RuleDevices.label(c, made))
     }
 }

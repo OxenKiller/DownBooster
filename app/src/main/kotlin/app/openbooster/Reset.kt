@@ -18,6 +18,7 @@ object Reset {
     @SuppressLint("ApplySharedPref") // Must be on the storage before the process ends.
     fun now(screen: Activity) {
         val c = stop(screen)
+        RuleCommands.allow(c, false) // Android remembers by itself that other apps may send commands.
         for (name in savedFiles(c)) c.saved(name).run {
             val keep = if (name == "options") Options.KEPT_BY_RESET else emptyList()
             edit().apply { all.keys.filter { it !in keep }.forEach(::remove) }.commit()

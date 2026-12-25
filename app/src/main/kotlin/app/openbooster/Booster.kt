@@ -202,7 +202,7 @@ object Booster {
     fun correct(new: Sound) {
         if (on) return
         sound = limited(new.copy(boost = sound.boost))
-        unsaved = true
+        if (!forNow) unsaved = true
         saveSound()
         changed()
     }
@@ -253,6 +253,8 @@ object Booster {
 
     /** What was heard before a slow change, until that is complete. */
     private var blendFrom: Sound? = null
+    /** See [leapFrom]. Null until it is known. */
+    private var blendLeap: Float? = null
     private var blendAt = 0L
     private val blendTick = object : Runnable {
         override fun run() {
@@ -283,6 +285,7 @@ object Booster {
     fun giveBack() {
         saveSound()
         borrowed = false
+        unsaved = false
         blend { loadSound() }
         if (on) apply(stayPaused = true)
         changed()
@@ -294,6 +297,7 @@ object Booster {
         bypassed = false
         blend { }
         blendFrom = Sound(balance = sound.balance)
+        blendLeap = null
         apply()
         changed()
     }
@@ -302,6 +306,7 @@ object Booster {
         val before = if (on) heard else Sound(balance = sound.balance)
         change()
         blendFrom = if (bypassed) null else before
+        blendLeap = null
         blendAt = SystemClock.elapsedRealtime()
         handler.removeCallbacks(blendTick)
         handler.postDelayed(blendTick, BLEND_STEP_MS)
@@ -313,7 +318,7 @@ object Booster {
     /** Gives the device [to] the sound of [from], but not its boost. */
     fun copySound(from: String, to: String) {
         saveSound()
-        Sound.load(prefs, from, Output.valueOf(from.substringBefore(':'))).save(prefs, to)
+        Sound.load(prefs, from, Output.entries.find { it.name == from.substringBefore(':') } ?: Output.SPEAKER).save(prefs, to)
         if (to == place) giveBack() else changed()
     }
 
@@ -376,9 +381,12 @@ object Booster {
     }
 
     fun compare(original: Boolean) {
-        if (!on) return
-        bypassed = original
-        bypassAll(original)
+        if (!on || (original == bypassed && !applyPending)) return
+        if (original) {
+            if (applyPending) apply(stayPaused = true) // Later it would end the pause.
+            bypassed = true
+            bypassAll(true)
+        } else apply() // Time went on during the pause: the sleep timer may be fading by now.
         changed()
     }
 
@@ -454,12 +462,22 @@ object Booster {
     /** [sound] as it is heard now: the boost fades away before the timer ends, so that nobody is woken by a sudden change. */
     private val heard: Sound
         get() {
-            val blended = blendFrom?.let { sound.mixed(it, (SystemClock.elapsedRealtime() - blendAt).toFloat() / BLEND_MS) } ?: sound
-            val now = Comfort.adjust(blended)
-            val left = if (timerEnd == 0L) 1f else (timerEnd - SystemClock.elapsedRealtime()).toFloat() / FADE_MS
-            val faded = now.copy(boost = now.boost * left.coerceIn(0f, 1f))
-            return unplug.soften(if (matched) Matched.original(faded) else faded)
+            val now = Comfort.adjust(sound).run { copy(boost = boost * timerLeft) }
+            // Last, as [blendFrom] was heard with all of the above already.
+            val blended = blendFrom?.let { from ->
+                val part = (SystemClock.elapsedRealtime() - blendAt).toFloat() / BLEND_MS
+                if (part >= 1) return@let now
+                val leap = blendLeap ?: now.leapFrom(from).also { blendLeap = it }
+                now.mixed(from, part).run { copy(boost = boost - leap * (1 - part)) }
+            } ?: now
+            val soft = unplug.soften(if (matched) Matched.original(blended) else blended)
+            // LoudnessEnhancer can only make sound louder.
+            return if (soft.boost < 0 && effects.engine == Engine.LOUDNESS) soft.copy(boost = 0f) else soft
         }
+
+    /** How much of the boost the sleep timer leaves, from 1 to 0. */
+    private val timerLeft
+        get() = if (timerEnd == 0L) 1f else ((timerEnd - SystemClock.elapsedRealtime()).toFloat() / FADE_MS).coerceIn(0f, 1f)
 
     /** Whole minutes until the booster turns itself off, or 0 without a timer. */
     val timerMinutes: Int
@@ -482,13 +500,12 @@ object Booster {
 
     fun setTimer(minutes: Int) {
         handler.removeCallbacks(timerTick)
-        val faded = heard != sound
-        timerEnd = 0
-        if (on && faded && !bypassed) applySoon() // Back to the full boost.
-        if (on && minutes > 0) {
-            timerEnd = SystemClock.elapsedRealtime() + minutes * 60_000L
-            timerTick.run()
-        }
+        val new = if (on && minutes > 0) SystemClock.elapsedRealtime() + minutes * 60_000L else 0
+        if (on && timerLeft < 1) {
+            blend { timerEnd = new } // Back to the full boost, but slowly: somebody may be nearly asleep.
+            apply(stayPaused = true)
+        } else timerEnd = new
+        if (new > 0) timerTick.run()
         changed()
     }
 
@@ -640,7 +657,8 @@ object Booster {
 
     private fun limited(s: Sound): Sound {
         val limit = if (loudAllowed) maxBoost.toFloat() else minOf(maxBoost.toFloat(), WARN_ABOVE_DB)
-        return RuleGuard.calmed(s.copy(boost = s.boost.coerceIn(0f, minOf(limit, RuleGuard.limit))))
+        val calm = RuleGuard.calmed(s.copy(boost = s.boost.coerceIn(0f, minOf(limit, RuleGuard.limit))))
+        return if (RuleGuard.child) calm.copy(shape = calm.shape.withoutLifts, layers = calm.layers.withoutLifts(calm.eq)) else calm
     }
 
     /** Tells every screen, notification and widget to show the current state. */

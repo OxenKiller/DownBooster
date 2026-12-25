@@ -85,8 +85,7 @@ class Effects(private val session: Int = 0, private val onProblem: () -> Unit) {
 
     /** [bassDb] is how strong bass and sub-bass are at 100%. [hz] are the frequencies of the equalizer curve. */
     fun apply(wanted: Sound, engine: Engine, bassDb: Int, hz: List<Float>) {
-        val sound = if (wanted.eqOn) wanted
-            else Sound(boost = wanted.boost, balance = wanted.balance, shape = wanted.shape.limiterOnly, layers = wanted.layers.beneath)
+        val sound = wanted.inUse
         this.bassDb = bassDb
         this.hz = hz
         wide = sound.surround

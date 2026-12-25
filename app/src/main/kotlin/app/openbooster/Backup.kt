@@ -44,8 +44,12 @@ object Backup {
     private val LIMITS = mapOf(
         "maxBoost" to 5..30, "bassDb" to 6..24, "vibration" to 0..3, "boostStep" to 5..50, "volumeStep" to 1..5, "bands" to 0..31,
         "panelColor" to 0..7, "panelLight" to 0..2, "panelTexture" to 0..3, "panelSize" to 0..2, "panelSide" to 0..2, "eqSize" to 0..2,
-        "ownAccent" to Accent.PLAIN..Accent.of(Accent.HUES, Accent.SHADES - 1), "x" to 0..20_000, "y" to 0..20_000,
+        "ownAccent" to Accent.PLAIN..Accent.of(Accent.HUES, Accent.SHADES - 1), "size" to 0..2,
+        "panelSeconds" to 0..60, "floatIdle" to 20..100, "widgetSolid" to 0..100,
     )
+
+    /** Where the floating button is: "x" and "y", also for single apps. */
+    private val PLACES = 0..20_000
 
     /** What can be restored by itself. */
     enum class Part(val label: Int) {
@@ -53,14 +57,19 @@ object Backup {
     }
 
     private val PRESET_KEYS = setOf("curves", CurveOrigin.KEY)
-    private val SOUND_KEYS = setOf("maxBoost", "engine", "memory", "bassDb", "bands", "loudAllowed")
+    private val SOUND_KEYS = setOf(
+        "maxBoost", "engine", "memory", "bassDb", "bands", "slowRise", "fuller", "restAfter", "devices", "soundForNew", "boostByVolume",
+    )
     private val APP_KEYS = setOf("perApp", "boostOthers", "apps", "together")
     private val LOOK_KEYS = setOf(
         "slots", "buttons", "tabs", "sections", "eqParts", "boostBar", "playerBar", "eqBars", "eqSize", "openGroups", "dualSlider",
-        "vibration", "vibes", "vibeEvents", "spectrum", "simple", "calm",
+        "vibration", "vibes", "vibeEvents", "spectrum", "simple", "calm", "floating",
     )
 
     private fun part(file: String, key: String) = when {
+        file == "scenes" -> Part.OTHER // Each has a sound saved like that of a device, which must stay with its name.
+        file == "presets" -> Part.PRESETS
+        file == "tools" -> Part.SOUND // The equalizer from before practising, for each device.
         key.startsWith("sound.") || key.startsWith("boost.") || key in SOUND_KEYS -> Part.SOUND
         key in PRESET_KEYS -> Part.PRESETS
         key in APP_KEYS -> Part.APPS
@@ -81,7 +90,7 @@ object Backup {
 
         /** What the user would recognize [part] by, as a number. */
         fun count(part: Part) = when (part) {
-            Part.SOUND -> all.count { it.second.startsWith("sound.") }
+            Part.SOUND -> all.count { (file, key) -> part(file, key) == part && key.startsWith("sound.") && key != "sound.${RuleDevices.NEW}" }
             Part.PRESETS -> entries("curves")
             Part.APPS -> entries("apps")
             else -> all.count { (file, key) -> part(file, key) == part }
@@ -173,7 +182,7 @@ object Backup {
             val good = mutableMapOf<String, Any>()
             for (key in saved.keys()) {
                 if (key in LEFT_OUT) continue
-                val value = if (key.length <= LONGEST_KEY && plain(key)) usable(key, saved.getString(key)) else null
+                val value = if (key.length <= LONGEST_KEY && plain(key)) usable(name, key, saved.getString(key)) else null
                 if (value == null) dropped++ else good[key] = value
             }
             good.toMap()
@@ -182,7 +191,7 @@ object Backup {
     }
 
     /** The value of a setting, or null when it can't be one. */
-    private fun usable(key: String, text: String): Any? {
+    private fun usable(file: String, key: String, text: String): Any? {
         val rest = text.drop(1)
         val value: Any? = when (text.firstOrNull()) {
             'b' -> rest.toBooleanStrictOrNull()
@@ -194,6 +203,7 @@ object Backup {
         }
         return when {
             key in LIMITS -> (value as? Int)?.coerceIn(LIMITS.getValue(key))
+            file == "floating" -> (value as? Int)?.coerceIn(PLACES)
             key.startsWith("boost.") -> (value as? Float)?.coerceIn(0f, Booster.WARN_ABOVE_DB)
             // These names become part of a command for the user to run.
             key == "together" -> (value as? String)?.split(",")?.filter(APP::matches)?.joinToString(",")

@@ -31,6 +31,29 @@ val Sound.clearVoices get() = leveling in setOf(Leveling.VOICES_LIGHT, Leveling.
 /** Leaves another way of evening out alone when voices should not be lifted. */
 fun Sound.clearVoices(on: Boolean) = if (on == clearVoices) this else leveled(if (on) Leveling.VOICES else Leveling.OFF)
 
+private val LEAP_HZ = List(24) { 25f * 640f.pow(it / 23f) }
+
+/**
+ * By how much the parts of this sound that can't change step by step lift some tone above what it was in [before],
+ * in dB. Whoever goes from one to the other takes this off the boost at first, so that nothing gets louder at once.
+ */
+fun Sound.leapFrom(before: Sound): Float {
+    val bands = Booster.eqBands?.hz.orEmpty()
+    fun lifts(s: Sound): List<Double> {
+        val shape = s.shape
+        val eased = shape.easedDb(s.boost)
+        fun with(eq: List<Float>) = listOf(false, true).map { ear ->
+            s.layers.curve(eq, bands, LEAP_HZ, ear).zip(LEAP_HZ) { db, hz -> db + shape.gainAt(hz, eased) }
+        }
+        // What Effects takes away for the headroom depends on everything together.
+        val room = if (!shape.headroom) 0.0 else maxOf(0.0, with(s.eq).maxOf { ear ->
+            ear.zip(LEAP_HZ) { db, hz -> db + Booster.bassDb / 100.0 * (s.bass / (1 + (hz / shape.bassHz).pow(4)) + s.subBass / (1 + (hz / 55).pow(6))) }.max()
+        })
+        return with(emptyList()).flatten().map { it - room }
+    }
+    return maxOf(0.0, lifts(inUse).zip(lifts(before.inUse)) { new, old -> new - old }.max()).toFloat()
+}
+
 enum class Cleanup(val label: Int) { OFF(R.string.off), RUMBLE(R.string.shape_cleanup_rumble), OLD(R.string.shape_cleanup_old) }
 
 /** How hard the limiter works, which keeps loud moments from crackling. [shiftDb] moves where it starts. */
@@ -77,6 +100,9 @@ data class Shape(
 
     /** What stays while the equalizer is off, as the boost needs it too. */
     val limiterOnly get() = Shape(limiting = limiting, attack = attack, release = release)
+
+    /** For the child lock: nothing here makes any tone louder. */
+    val withoutLifts get() = copy(tilt = 0, body = minOf(body, 0), air = 0)
 
     /** How much bass to take away at this [boost], in dB. In steps, as each change is sent to the effect. */
     fun easedDb(boost: Float) = if (easeBass) Math.round(((boost - EASE_FROM_DB) * 0.4f).coerceIn(0f, 8f) * 2) / 2f else 0f

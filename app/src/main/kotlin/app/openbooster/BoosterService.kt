@@ -72,10 +72,14 @@ class BoosterService : Service() {
         Booster.listeners += listener
         // Must always follow startForegroundService(), even when about to stop.
         val n = notification()
-        if (Build.VERSION.SDK_INT >= 34) {
-            startForeground(ID, n, ServiceInfo.FOREGROUND_SERVICE_TYPE_SPECIAL_USE)
-        } else {
-            startForeground(ID, n)
+        try {
+            if (Build.VERSION.SDK_INT >= 34) startForeground(ID, n, ServiceInfo.FOREGROUND_SERVICE_TYPE_SPECIAL_USE)
+            else startForeground(ID, n)
+        } catch (e: IllegalStateException) { // Android 12 and newer can refuse it after closing and restarting us in the background.
+            Log.w("OpenBooster", "Not allowed in the background", e)
+            Booster.turnOff(atOnce = true)
+            stopSelf()
+            return START_NOT_STICKY
         }
         alive = true
         if (Booster.on) refresh() else {
