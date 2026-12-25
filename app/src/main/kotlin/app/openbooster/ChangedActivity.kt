@@ -32,7 +32,6 @@ class ChangedActivity : PageActivity() {
                 }
             }
         }
-        button(page, { say(R.string.settings_text) }) { readSettings() }
     }
 }
 
@@ -44,13 +43,14 @@ fun PageActivity.explain(setting: Setting<*>) {
         .setPositiveButton(android.R.string.ok, null)
         .apply {
             if (setting.changed(this@explain)) setNeutralButton(R.string.put_back) { _, _ ->
-                val look = Theme.key(this@explain)
+                fun look() = Theme.key(this@explain) to Options.calm
+                val look = look()
                 setting.reset(this@explain)
                 Booster.refresh()
-                if (Theme.key(this@explain) != look) recreate()
+                if (look() != look) recreate()
             }
         }
-        .show()
+        .showHere()
 }
 
 /** Shows [text] with a way to share it. */
@@ -60,7 +60,7 @@ fun PageActivity.readText(title: Int, text: String) {
         .setMessage(text)
         .setPositiveButton(R.string.voice_share) { _, _ -> if (!shareText(text)) message(R.string.voice_share, say(R.string.no_share)) }
         .setNegativeButton(R.string.close, null)
-        .show()
+        .showHere()
 }
 
 fun PageActivity.readSettings() = readText(R.string.settings_text, Catalog.text(this))

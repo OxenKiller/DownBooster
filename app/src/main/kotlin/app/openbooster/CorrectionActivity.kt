@@ -21,15 +21,6 @@ class CorrectionActivity : PageActivity() {
         val page = openPage(R.string.correction)
         note(page, R.string.correction_about)
         val device = note(page, R.string.correction_about)
-        toggle(page, R.string.correction_use, { now?.on == true }) { on ->
-            now?.let { put(it.copy(on = on)) } ?: toast(R.string.correction_first).also { show() }
-        }
-        val graph = PointsView(this).apply {
-            isEnabled = false
-            importantForAccessibility = View.IMPORTANT_FOR_ACCESSIBILITY_NO // The text below says what matters.
-            layoutParams = LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, (180 * resources.displayMetrics.density).toInt())
-        }
-        findViewById<ViewGroup>(page).addView(graph)
         val state = note(page, R.string.correction_about)
         button(page, { say(R.string.correction_paste) }) {
             val text = clipboard().primaryClip?.takeIf { it.itemCount > 0 }?.getItemAt(0)?.text // Never opens a copied file or link.
@@ -43,12 +34,26 @@ class CorrectionActivity : PageActivity() {
                 toast(R.string.file_failed)
             }
         }
-        button(page, { say(R.string.rename) }, { now != null }) {
+        note(page, R.string.correction_where)
+
+        // Only once there is one.
+        val its = LinearLayout(this).apply {
+            id = View.generateViewId()
+            orientation = LinearLayout.VERTICAL
+        }
+        findViewById<ViewGroup>(page).addView(its)
+        toggle(its.id, R.string.correction_use, { now?.on == true }) { on -> now?.let { put(it.copy(on = on)) } }
+        val graph = PointsView(this).apply {
+            isEnabled = false
+            importantForAccessibility = View.IMPORTANT_FOR_ACCESSIBILITY_NO // The text above says what matters.
+            layoutParams = LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, (180 * resources.displayMetrics.density).toInt())
+        }
+        its.addView(graph)
+        note(its.id, R.string.points_bass)
+        button(its.id, { say(R.string.rename) }) {
             askName(R.string.rename, null, now?.name.orEmpty()) { name -> now?.let { put(it.copy(name = name.take(MAX_NAME))) } }
         }
-        button(page, { say(R.string.correction_remove) }, { now != null }) { put(null) }
-        note(page, R.string.correction_where)
-        note(page, R.string.points_bass)
+        button(its.id, { say(R.string.correction_remove) }) { put(null) }
 
         updates += {
             val fix = now
@@ -57,7 +62,7 @@ class CorrectionActivity : PageActivity() {
                 Booster.device == null -> say(R.string.correction_socket)
                 else -> say(R.string.correction_device, Booster.device)
             })
-            graph.visibility = if (fix == null) View.GONE else View.VISIBLE
+            its.visibility = if (fix == null) View.GONE else View.VISIBLE
             graph.curve = if (fix == null) { _ -> 0.0 } else fix::db
             state.put(if (fix == null) say(R.string.correction_none_yet) else say(R.string.correction_state, fix.name, fix.points.size.coerceAtLeast(fix.filters.list.size), fix.lower))
         }

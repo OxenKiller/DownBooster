@@ -28,7 +28,8 @@ class EqSpectrum(private val view: EqView) {
     fun start() {
         if (visualizer != null || refused) return
         try {
-            visualizer = Visualizer(0).apply {
+            visualizer = Visualizer(0)
+            visualizer?.apply { // Kept first, so that it is released if this fails.
                 captureSize = Visualizer.getCaptureSizeRange()[1]
                 scalingMode = Visualizer.SCALING_MODE_NORMALIZED
                 fft = ByteArray(captureSize)

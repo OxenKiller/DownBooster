@@ -54,6 +54,18 @@ object Catalog {
         switch(R.string.simple_mode, R.string.simple_hint, false, { Options.simple }) { Options.simple = it },
         switch(R.string.calm, R.string.calm_hint, false, { Options.calm }) { Options.calm = it },
         switch(R.string.rest_reminder, R.string.rest_hint, false, { Options.restReminder }) { Options.restReminder = it },
+        level(R.string.shape_rest_after, R.string.shape_rest_about, 0, { Comfort.restAfter }, { Comfort.restAfter = it }) {
+            if (it > 0) say(R.string.shape_rest_minutes, it) else say(R.string.off)
+        },
+        switch(R.string.shape_slow_rise, R.string.shape_slow_rise_about, false, { Comfort.slowRise }) { Comfort.slowRise = it },
+        switch(R.string.high_contrast, R.string.help_high_contrast, false, { Looks.sharp }) { Looks.sharp = it },
+        level(R.string.control_size, R.string.control_size_hint, 0, { Looks.size }, { Looks.size = it }, oneOf(R.array.control_sizes)),
+        switch(R.string.one_handed, R.string.one_handed_hint, false, { Looks.oneHanded }) { Looks.oneHanded = it },
+        switch(R.string.swipe_tabs, R.string.swipe_tabs_hint, false, { Looks.swipe }) { Looks.swipe = it },
+        switch(R.string.columns, R.string.columns_hint, false, { Looks.columns }) { Looks.columns = it },
+        switch(R.string.safe_meters, R.string.safe_meters_hint, false, { Looks.safeMeters }) { Looks.safeMeters = it },
+        switch(R.string.percent_first, R.string.help_percent_first, false, { Looks.percentFirst }) { Looks.percentFirst = it },
+        switch(R.string.decimals, R.string.help_decimals, true, { Looks.decimals }) { Looks.decimals = it },
         switch(R.string.spectrum, R.string.spectrum_hint, false, { Booster.spectrum }) { Booster.changeSettings(spectrum = it) },
         switch(R.string.section_player, R.string.help_player, true, { Options.playerBar }) { Options.playerBar = it },
         level(R.string.eq_bands, R.string.eq_bands_hint, 10, { Options.bands }, Booster::chooseBands) {

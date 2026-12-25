@@ -23,16 +23,15 @@ class ShapeActivity : PageActivity() {
                 else -> R.string.shape_hint
             }))
         }
-        addLevels(page)
         addTone(page)
         addBass(page)
         addWidth(page)
-        addEars(page)
         addLimiter(page)
         button(page, { say(R.string.shape_reset) }) {
             AlertDialog.Builder(this).setTitle(R.string.shape_reset).setMessage(say(R.string.shape_reset_sure))
-                .setPositiveButton(R.string.shape_reset_yes) { _, _ -> set(Booster.sound.copy(voices = false, shape = Shape())) }
-                .setNegativeButton(android.R.string.cancel, null).show()
+                // "Quiet and loud" is on the Equalizer page, not here.
+                .setPositiveButton(R.string.shape_reset_yes) { _, _ -> change(Shape(leveling = shape.leveling)) }
+                .setNegativeButton(android.R.string.cancel, null).showHere()
         }
     }
 
@@ -45,16 +44,12 @@ class ShapeActivity : PageActivity() {
 
     private val showLater = Runnable { if (started) show() }
 
-    private fun percent(value: Int) = say(R.string.percent, value)
-
-    private fun addLevels(page: Int) {
-        val card = group(page, "shapeLevels", R.string.shape_level_title, R.drawable.ic_volume) { say(Booster.sound.leveling.label) }
-        whenOpen(card) {
-            levelingChoice(card)
-            choice(card, R.string.shape_soften, SOFTEN.indices.toList(), { shape.soften }, { change(shape.copy(soften = it)) }) { say(SOFTEN[it]) }
-            note(card, R.string.shape_soften_about)
-        }
+    override fun onStop() {
+        handler.removeCallbacks(showLater)
+        super.onStop()
     }
+
+    private fun percent(value: Int) = say(R.string.percent, value)
 
     private fun addTone(page: Int) {
         val card = group(page, "shapeTone", R.string.shape_tone_title, R.drawable.ic_look) { say(R.string.shape_tone_about) }
@@ -77,6 +72,8 @@ class ShapeActivity : PageActivity() {
             note(card, R.string.shape_body_about)
             slider(card, R.string.shape_air, 0..100, 10, { shape.air }, { change(shape.copy(air = it)) }, format = ::percent)
             note(card, R.string.shape_air_about)
+            choice(card, R.string.shape_soften, SOFTEN.indices.toList(), { shape.soften }, { change(shape.copy(soften = it)) }) { say(SOFTEN[it]) }
+            note(card, R.string.shape_soften_about)
             choice(card, R.string.shape_cleanup, Cleanup.entries.indices.toList(), { shape.cleanup.ordinal }, {
                 change(shape.copy(cleanup = Cleanup.entries[it]))
             }) { say(Cleanup.entries[it].label) }
@@ -107,22 +104,6 @@ class ShapeActivity : PageActivity() {
             slider(card, R.string.shape_wide_low, Shape.WIDE_RANGE, 10, { shape.wideLow }, { change(shape.copy(wideLow = it)) }, format = ::percent)
             slider(card, R.string.shape_wide_voices, Shape.WIDE_RANGE, 10, { shape.wideVoices }, { change(shape.copy(wideVoices = it)) }, format = ::percent)
             slider(card, R.string.shape_wide_high, Shape.WIDE_RANGE, 10, { shape.wideHigh }, { change(shape.copy(wideHigh = it)) }, format = ::percent)
-        }
-    }
-
-    private fun addEars(page: Int) {
-        val card = group(page, "shapeEars", R.string.shape_ears_title, R.drawable.ic_timer) { say(R.string.shape_ears_about) }
-        whenOpen(card) {
-            toggle(card, R.string.shape_slow_rise, { Comfort.slowRise }) { Comfort.slowRise = it }
-            note(card, R.string.shape_slow_rise_about)
-            choice(card, R.string.shape_rest_after, REST_AFTER, { Comfort.restAfter }, { Comfort.restAfter = it }) {
-                if (it > 0) say(R.string.shape_rest_minutes, it) else say(R.string.off)
-            }
-            val rest = note(card, R.string.shape_rest_about)
-            update(card) {
-                val now = Comfort.resting()?.let { " " + say(R.string.shape_rest_now, say(R.string.db, it)) }.orEmpty()
-                rest.put(say(R.string.shape_rest_about) + now)
-            }
         }
     }
 
@@ -168,6 +149,5 @@ class ShapeActivity : PageActivity() {
 
     private companion object {
         val SOFTEN = listOf(R.string.off, R.string.shape_light, R.string.shape_medium, R.string.shape_strong)
-        val REST_AFTER = listOf(0, 30, 45, 60, 90, 120)
     }
 }

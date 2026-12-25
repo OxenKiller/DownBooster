@@ -109,6 +109,27 @@ abstract class PageActivity : Activity() {
         super.onStop()
     }
 
+    private val dialogs = mutableListOf<AlertDialog>()
+
+    /** Whether a dialog of this screen is open. */
+    protected val asking get() = dialogs.any { it.isShowing }
+
+    /** Shows this dialog unless the screen is gone, and closes it together with the screen. */
+    fun AlertDialog.Builder.showHere(prepare: AlertDialog.() -> Unit = {}): AlertDialog? {
+        if (isFinishing || isDestroyed) return null
+        dialogs.removeAll { !it.isShowing }
+        return create().apply(prepare).also {
+            dialogs += it
+            it.show()
+        }
+    }
+
+    override fun onDestroy() {
+        handler.removeCallbacks(askForNotifications)
+        dialogs.toList().forEach { it.dismiss() }
+        super.onDestroy()
+    }
+
     /** Called whenever anything may have changed. */
     protected open fun show() {
         var i = 0
@@ -127,7 +148,7 @@ abstract class PageActivity : Activity() {
      */
     private fun opened(card: View) = generateSequence(card) { it.parent as? View }.none { it.visibility == View.GONE }
 
-    /** The keys of all cards on this screen. */
+    /** The keys of all cards on the Settings page. */
     protected val cards = mutableSetOf<String>()
 
     /** What to put in each card once it is opened. */
@@ -254,7 +275,7 @@ abstract class PageActivity : Activity() {
      * [key] is how its state is saved.
      */
     protected fun group(parent: Int, key: String, title: Int, icon: Int, summary: () -> String): Int {
-        cards += key
+        if (parent == R.id.page_settings) cards += key
         val card = add(parent, R.layout.group)
         val head = card.findViewById<View>(R.id.group_head)
         val about = card.findViewById<TextView>(R.id.group_summary)
@@ -341,7 +362,7 @@ abstract class PageActivity : Activity() {
     }
 
     fun message(title: Int, text: CharSequence) {
-        AlertDialog.Builder(this).setTitle(title).setMessage(text).setPositiveButton(android.R.string.ok, null).show()
+        AlertDialog.Builder(this).setTitle(title).setMessage(text).setPositiveButton(android.R.string.ok, null).showHere()
     }
 
     protected fun askName(title: Int, hint: Int?, current: String = "", action: (String) -> Unit) {
@@ -370,9 +391,7 @@ abstract class PageActivity : Activity() {
             .setPositiveButton(R.string.save) { _, _ -> action() }
             .setNegativeButton(android.R.string.cancel, null)
             .apply { if (hint != null) setMessage(say(hint)) }
-            .create()
-            .apply { window?.setSoftInputMode(WindowManager.LayoutParams.SOFT_INPUT_STATE_ALWAYS_VISIBLE) }
-            .show()
+            .showHere { window?.setSoftInputMode(WindowManager.LayoutParams.SOFT_INPUT_STATE_ALWAYS_VISIBLE) }
         field.requestFocus()
     }
 

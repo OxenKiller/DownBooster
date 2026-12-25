@@ -79,7 +79,7 @@ abstract class ExtrasPage : SafetyPage() {
     }
 
     override fun onKeyShortcut(code: Int, event: KeyEvent): Boolean {
-        val tab = Options.tabs.getOrNull(code - KeyEvent.KEYCODE_1)
+        val tab = wantedTabs.getOrNull(code - KeyEvent.KEYCODE_1)
         if (tab == null || !event.hasModifiers(KeyEvent.META_CTRL_ON)) return super.onKeyShortcut(code, event)
         openTab(tab.button)
         return true
@@ -87,7 +87,7 @@ abstract class ExtrasPage : SafetyPage() {
 
     override fun onProvideKeyboardShortcuts(data: MutableList<KeyboardShortcutGroup>, menu: Menu?, deviceId: Int) {
         super.onProvideKeyboardShortcuts(data, menu, deviceId)
-        data += KeyboardShortcutGroup(say(R.string.tabs), Options.tabs.mapIndexed { i, tab ->
+        data += KeyboardShortcutGroup(say(R.string.tabs), wantedTabs.mapIndexed { i, tab ->
             KeyboardShortcutInfo(say(tab.label), KeyEvent.KEYCODE_1 + i, KeyEvent.META_CTRL_ON)
         })
     }
@@ -101,9 +101,8 @@ abstract class ExtrasPage : SafetyPage() {
             recreate()
         }
         whenOpen(card) {
+            addCalmer(card)
             rebuilding(R.string.high_contrast, { Looks.sharp }) { Looks.sharp = it }
-            rebuilding(R.string.safe_meters, { Looks.safeMeters }) { Looks.safeMeters = it }
-            note(card, R.string.safe_meters_hint)
             val sizes = resources.getStringArray(R.array.control_sizes)
             choice(card, R.string.control_size, sizes.indices.toList(), { Looks.size }, {
                 Looks.size = it
@@ -112,20 +111,25 @@ abstract class ExtrasPage : SafetyPage() {
             note(card, R.string.control_size_hint)
             rebuilding(R.string.one_handed, { Looks.oneHanded }) { Looks.oneHanded = it }
             note(card, R.string.one_handed_hint)
-            rebuilding(R.string.columns, { Looks.columns }) { Looks.columns = it }
-            note(card, R.string.columns_hint)
-            note(card, R.string.still_hint)
             toggle(card, R.string.swipe_tabs, { Looks.swipe }) { Looks.swipe = it }
             note(card, R.string.swipe_tabs_hint)
-            toggle(card, R.string.percent_first, { Looks.percentFirst }) {
-                Looks.percentFirst = it
-                BoosterWidget.refresh(this)
-            }
-            toggle(card, R.string.decimals, { Looks.decimals }) {
-                Looks.decimals = it
-                BoosterWidget.refresh(this)
-            }
+            rebuilding(R.string.columns, { Looks.columns }) { Looks.columns = it }
+            note(card, R.string.columns_hint)
+            rebuilding(R.string.safe_meters, { Looks.safeMeters }) { Looks.safeMeters = it }
+            note(card, R.string.safe_meters_hint)
             note(card, R.string.keyboard_hint)
+        }
+    }
+
+    /** How the boost is written, for the card about the look. */
+    protected fun addNumbers(look: Int) {
+        toggle(look, R.string.percent_first, { Looks.percentFirst }) {
+            Looks.percentFirst = it
+            BoosterWidget.refresh(this)
+        }
+        toggle(look, R.string.decimals, { Looks.decimals }) {
+            Looks.decimals = it
+            BoosterWidget.refresh(this)
         }
     }
 
@@ -184,7 +188,7 @@ abstract class ExtrasPage : SafetyPage() {
             .setMessage(lines.joinToString("\n") + "\n\n" + awards.joinToString("\n"))
             .setPositiveButton(android.R.string.ok, null)
             .setNeutralButton(R.string.stats_forget) { _, _ -> Stats.forget() }
-            .show()
+            .showHere()
     }
 
     private fun tellAwards() {
@@ -212,6 +216,6 @@ abstract class ExtrasPage : SafetyPage() {
                 }
             }
             .setNegativeButton(android.R.string.ok, null)
-            .show()
+            .showHere()
     }
 }

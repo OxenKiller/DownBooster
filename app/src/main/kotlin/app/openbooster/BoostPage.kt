@@ -324,8 +324,13 @@ abstract class BoostPage : PageActivity() {
         return Booster.sound.eq.takeIf { it.size == count } ?: List(count) { 0f }
     }
 
+    /** The band to select once the page is made, as before the phone was turned. */
+    protected var bandBefore = -1
+
     private fun showEqualizer(bands: EqBands) {
         if (eqView.bands.hz != bands.hz) eqView.bands = bands
+        if (bandBefore in bands.hz.indices) eqView.selected = bandBefore
+        bandBefore = -1
         val eq = shownEq()
         if (eqView.gains != eq) eqView.gains = eq
         val hz = eqView.bands.hz[eqView.selected]

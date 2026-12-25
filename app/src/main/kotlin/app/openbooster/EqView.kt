@@ -13,6 +13,7 @@ import android.view.MotionEvent
 import android.view.View
 import android.view.ViewConfiguration
 import kotlin.math.abs
+import kotlin.math.ceil
 import kotlin.math.ln
 import kotlin.math.roundToInt
 
@@ -22,6 +23,7 @@ class EqView(context: Context, attrs: AttributeSet?) : View(context, attrs) {
     var bands = EqBands(listOf(1000f), -15f, 15f)
         set(value) {
             field = value
+            widest = 0f
             gains = List(value.hz.size) { 0f }
             selected = 0
         }
@@ -56,14 +58,16 @@ class EqView(context: Context, attrs: AttributeSet?) : View(context, attrs) {
     var onHidden: (() -> Unit)? = null
 
     private val density = resources.displayMetrics.density
-    private val labelSpace = 38 * density
+    /** The labels grow with the text of the phone, as far as there is room for them. */
+    private val textScale = density * resources.configuration.fontScale.coerceIn(1f, 1.5f)
+    private val labelSpace = 38 * textScale
     private val bar = Paint(Paint.ANTI_ALIAS_FLAG)
     private val shape = Path()
     /** Marks 0 dB, over full and empty bars alike. */
     private val zero = Paint().apply { color = context.themeColor(R.attr.obBackground); strokeWidth = 2 * density }
     private val label = Paint(Paint.ANTI_ALIAS_FLAG).apply {
         color = context.themeColor(R.attr.obTextDim)
-        textSize = 12 * density
+        textSize = 12 * textScale
         textAlign = Paint.Align.CENTER
     }
     private val track = context.themeColor(R.attr.obTrack)
@@ -74,6 +78,8 @@ class EqView(context: Context, attrs: AttributeSet?) : View(context, attrs) {
     private val zoneNames = Zone.entries.associateWith { context.say(it.label) }
     private val regionColors = Region.entries.associateWith { shade(accent, it) }
 
+    /** The room that the longest label needs, or 0 until it is measured. */
+    private var widest = 0f
     private var tapAt = 0L
     private var tapBand = -1
     private var tapStart = 0
@@ -121,8 +127,9 @@ class EqView(context: Context, attrs: AttributeSet?) : View(context, attrs) {
         }
         canvas.drawLine(0f, y(0f), width.toFloat(), y(0f), zero)
         drawLines(canvas)
-        val every = (gains.size + 9) / 10 // At most ten labels fit.
-        for (i in gains.indices step every) canvas.drawText(name(bands.hz[i]), x(i), height - 22 * density, label)
+        if (widest == 0f) widest = bands.hz.maxOf { label.measureText(name(it)) } + 3 * density
+        val every = maxOf((gains.size + 9) / 10, ceil(widest / each).toInt()) // At most ten labels, and only as many as fit.
+        for (i in gains.indices step every) canvas.drawText(name(bands.hz[i]), x(i), height - 22 * textScale, label)
         drawNames(canvas)
     }
 
@@ -154,14 +161,14 @@ class EqView(context: Context, attrs: AttributeSet?) : View(context, attrs) {
         canvas.drawPath(shape, line)
     }
 
-    /** A plain name under each range that has bands, as large as fits. */
+    /** A plain name under each range that has bands, as large as fits. None where it would be too small to read. */
     private fun drawNames(canvas: Canvas) {
         val size = label.textSize
         bands.hz.indices.groupBy { Zone.of(bands.hz[it]) }.forEach { (zone, its) ->
             val name = zoneNames.getValue(zone)
             val space = width.toFloat() * its.size / gains.size - 4 * density
-            label.textSize = minOf(size, size * space / label.measureText(name))
-            canvas.drawText(name, (x(its.first()) + x(its.last())) / 2, height - 5 * density, label)
+            label.textSize = minOf(size, size * space / label.measureText(name)).coerceAtLeast(1f)
+            if (label.textSize >= LEAST_TEXT * density) canvas.drawText(name, (x(its.first()) + x(its.last())) / 2, height - 5 * textScale, label)
             label.textSize = size
         }
     }
@@ -267,6 +274,8 @@ class EqView(context: Context, attrs: AttributeSet?) : View(context, attrs) {
     private companion object {
         /** How near a finger must be to 0 dB to end up exactly there, in dp. */
         const val CATCH = 5
+        /** In dp. */
+        const val LEAST_TEXT = 7
 
         /** Neighbours of the accent color, or lighter and darker ones when it is gray. */
         fun shade(accent: Int, region: Region): Int {

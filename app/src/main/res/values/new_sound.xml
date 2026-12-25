@@ -2,12 +2,12 @@
 <resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
     <string name="shape_open">Fine-tune the sound</string>
     <string name="shape_title">Fine-tune the sound</string>
-    <string name="shape_hint">Change one thing at a time and listen. The speaker and each pair of headphones remember their own settings, except for Gentle on the ears and fuller bass at low volume.</string>
+    <string name="shape_hint">Change one thing at a time and listen. The speaker and each pair of headphones remember their own settings. Only fuller bass at low volume is the same for all.</string>
     <string name="shape_eq_off">The equalizer is switched off, so most of this can\'t be heard. Switch it on at the top of the Equalizer page.</string>
     <string name="shape_missing">This phone doesn\'t have the effect that these controls need.</string>
-    <string name="shape_refused">This phone can\'t treat quiet and loud, sharp sounds or tight bass separately. Those controls do nothing here. The others work.</string>
+    <string name="shape_refused">This phone can\'t treat single ranges of the sound separately. So “Soften sharp sounds” and “Tight bass” here, and “Quiet and loud” on the Equalizer page, do nothing. The rest works.</string>
     <string name="shape_reset">Back to normal</string>
-    <string name="shape_reset_sure">This undoes what you chose here for the speaker or headphones in use now. Gentle on the ears and fuller bass at low volume stay as they are.</string>
+    <string name="shape_reset_sure">This undoes what you chose here for the speaker or headphones in use now. Fuller bass at low volume stays as it is.</string>
     <string name="shape_reset_yes">Undo it all</string>
 
     <string name="shape_light">Light</string>
@@ -33,7 +33,7 @@
     <string name="shape_soften_about">Holds back a hissing S and piercing notes, but only at moments when they are loud.</string>
 
     <string name="shape_tone_title">Tone</string>
-    <string name="shape_tone_about">Warm or bright, air, old recordings</string>
+    <string name="shape_tone_about">Warm or bright, sharp sounds, old recordings</string>
     <string name="shape_tone_neutral">Neutral</string>
     <string name="shape_tilt">Warm or bright</string>
     <string name="shape_tilt_warm">Warm %1$d%%</string>
@@ -68,11 +68,9 @@
     <string name="shape_wide_voices">Voices</string>
     <string name="shape_wide_high">High notes</string>
 
-    <string name="shape_ears_title">Gentle on the ears</string>
-    <string name="shape_ears_about">Slow start, rest after long listening</string>
     <string name="shape_slow_rise">Raise the boost slowly</string>
     <string name="shape_slow_rise_about">The boost climbs over a few seconds instead of jumping. Turning it down always works at once.</string>
-    <string name="shape_rest_after">Rest for the ears</string>
+    <string name="shape_rest_after">Lower the boost after long listening</string>
     <string name="shape_rest_minutes">After %1$d min</string>
     <string name="shape_rest_about">After this much listening with boost, the boost slowly gets lower, by half a dB each minute. Ten quiet minutes, or turning the boost up, bring it back. This doesn\'t measure how loud it is at your ears.</string>
     <string name="shape_rest_now">The boost is now %1$s.</string>

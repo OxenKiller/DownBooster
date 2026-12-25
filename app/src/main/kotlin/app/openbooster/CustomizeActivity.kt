@@ -85,7 +85,6 @@ class CustomizeActivity : BoostPage() {
         choice(page, R.string.section_bass, listOf(0, 1), { if (Options.eqBars) 1 else 0 }, { Options.eqBars = it == 1 }) { styles[it] }
         val sizes = resources.getStringArray(R.array.panel_sizes)
         choice(page, R.string.eq_size, sizes.indices.toList(), { Options.eqSize }, { Options.eqSize = it }) { sizes[it] }
-        bandCount(page)
         button(page, { say(R.string.customize_reset) }, { Options.eqParts != EqPart.entries || Options.eqBars || Options.eqSize != 1 }) {
             Options.eqParts = EqPart.entries
             Options.eqBars = false
@@ -134,6 +133,7 @@ class CustomizeActivity : BoostPage() {
     }
 
     override fun onRequestPermissionsResult(code: Int, permissions: Array<out String>, results: IntArray) {
+        if (permissions.firstOrNull() != Manifest.permission.RECORD_AUDIO) return
         if (results.firstOrNull() == PackageManager.PERMISSION_GRANTED) return useSpectrum(true)
         toast(R.string.spectrum_no_permission)
         show()
@@ -149,7 +149,7 @@ class CustomizeActivity : BoostPage() {
             }
             .setNegativeButton(R.string.not_now, null)
             .setOnDismissListener { show() } // Puts the switch back.
-            .show()
+            .showHere()
     }
 
     /** Brings the part that changed into view and flashes it. */

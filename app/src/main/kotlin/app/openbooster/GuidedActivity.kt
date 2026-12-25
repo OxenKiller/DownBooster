@@ -19,12 +19,27 @@ class GuidedActivity : PageActivity() {
     /** Each device has its own sound, so changing it ends the attempt. */
     private var place = ""
     private var kept = 0
+    /** What "Quiet and loud" was before the attempt, as Clear voices can be a part of it. */
+    private var leveling = Leveling.OFF
+
+    /** For when the phone is turned in the middle of an attempt. */
+    private class Before(val attempt: Attempt?, val hearsBefore: Boolean, val start: Sound?, val place: String, val kept: Int, val leveling: Leveling)
+
+    override fun onRetainNonConfigurationInstance(): Any = Before(attempt, hearsBefore, start, place, kept, leveling)
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         val page = openPage(R.string.guided_title)
         place = placeNow()
         start = Booster.sound
+        (lastNonConfigurationInstance as? Before)?.let {
+            attempt = it.attempt
+            hearsBefore = it.hearsBefore
+            start = it.start
+            place = it.place
+            kept = it.kept
+            leveling = it.leveling
+        }
 
         val status = note(page, R.string.guided_no_music)
         val turnOn = button(page, { say(R.string.guided_turn_on) }) { set(Booster.sound.copy(eqOn = true)) }
@@ -113,6 +128,7 @@ class GuidedActivity : PageActivity() {
         val sound = Booster.sound
         val eq = sound.eq.takeIf { it.size == bands.hz.size } ?: bands.hz.map { 0f }
         attempt = Attempt(complaint, eq, sound.bass, sound.subBass, Booster.output == Output.SPEAKER)
+        leveling = sound.leveling
         hearsBefore = false
         play()
         moved(say(complaint.label))
@@ -134,6 +150,7 @@ class GuidedActivity : PageActivity() {
     private fun end(keep: Boolean) {
         hearsBefore = !keep
         play()
+        if (!keep) set(Booster.sound.leveled(leveling))
         attempt = null
         if (keep) kept++
         show()
@@ -142,7 +159,7 @@ class GuidedActivity : PageActivity() {
 
     private fun undoAll() {
         val before = start ?: return
-        set(Booster.sound.copy(eq = before.eq, bass = before.bass, subBass = before.subBass, voices = before.voices))
+        set(before.copy(boost = Booster.sound.boost))
         kept = 0
         show()
         moved(say(R.string.guided_put_back))
