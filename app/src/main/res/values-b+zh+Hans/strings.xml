@@ -547,7 +547,7 @@
     <string name="shape_low">以下全部</string>
     <string name="shape_high">以上全部</string>
     <string name="point_hz">位置</string>
-    <string name="point_gain">饱和度</string>
+    <string name="point_gain">强度</string>
     <string name="point_width">宽度</string>
     <string name="width_narrow">窄 (Q %1$.1f)</string>
     <string name="width_medium">中 (Q %1$.1f)</string>

@@ -547,7 +547,7 @@
     <string name="shape_low">Minden ez alatt</string>
     <string name="shape_high">Minden e fölött</string>
     <string name="point_hz">Hely</string>
-    <string name="point_gain">Telítettség</string>
+    <string name="point_gain">Erősség</string>
     <string name="point_width">Szélesség</string>
     <string name="width_narrow">Keskeny (Q %1$.1f)</string>
     <string name="width_medium">Közepes (Q %1$.1f)</string>

@@ -4,7 +4,9 @@ package app.openbooster
 import android.app.AlertDialog
 import android.content.Context
 import android.os.Bundle
+import android.text.Layout
 import android.view.Gravity
+import android.view.View
 import android.view.ViewGroup
 import android.widget.Button
 import android.widget.LinearLayout
@@ -28,6 +30,8 @@ class SideBySideActivity : PageActivity() {
         note(page, R.string.side_copy_hint)
     }
 
+    private val names = mutableListOf<TextView>()
+
     /** Below each other where large text has no room beside each other. */
     private val stacked get() = resources.configuration.run { screenWidthDp / fontScale < LEAST_WIDTH }
 
@@ -41,11 +45,17 @@ class SideBySideActivity : PageActivity() {
         if (new != shown) {
             shown = new
             row.removeAllViews()
+            names.clear()
             for ((output, sound) in sounds) row.addView(
                 column(output, sound),
                 if (stacked) LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT)
                 else LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f),
             )
+            // A name of two lines must not move its column away from the others.
+            if (!stacked) row.post {
+                val lines = names.maxOf { it.lineCount }
+                names.forEach { it.minLines = lines }
+            }
         }
         super.show()
     }
@@ -58,20 +68,22 @@ class SideBySideActivity : PageActivity() {
             orientation = LinearLayout.VERTICAL
             setPadding(space, space, space, space)
         }
-        fun line(text: String, size: Float, color: Int) = column.addView(TextView(this).apply {
+        fun line(text: String, size: Float, color: Int) = TextView(this).apply {
             this.text = text
             textSize = size
             gravity = Gravity.CENTER
+            hyphenationFrequency = Layout.HYPHENATION_FREQUENCY_FULL // The columns are narrow.
             setPadding(0, space, 0, 0)
             setTextColor(themeColor(color))
-        })
+            column.addView(this)
+        }
         fun value(name: Int, value: String) {
             line(say(name), 12f, R.attr.obTextDim)
             line(value, 16f, R.attr.obText)
         }
         val name = (Booster.device.takeIf { now } ?: say(output.label)).replaceFirstChar { it.titlecase(resources.configuration.locales[0]) }
-        line(name, 16f, if (now) R.attr.obAccent else R.attr.obText)
-        if (now || !stacked) line(if (now) say(R.string.side_now) else "", 12f, R.attr.obAccent)
+        names += line(name, 16f, if (now) R.attr.obAccent else R.attr.obText)
+        if (now || !stacked) line(say(R.string.side_now), 12f, R.attr.obAccent).visibility = if (now) View.VISIBLE else View.INVISIBLE
         fun onOff(on: Boolean) = say(if (on) R.string.yes_on else R.string.off)
         value(R.string.equalizer, onOff(sound.eqOn))
         Booster.eqBands?.let { bands ->

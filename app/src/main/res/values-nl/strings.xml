@@ -547,7 +547,7 @@
     <string name="shape_low">Alles eronder</string>
     <string name="shape_high">Alles erboven</string>
     <string name="point_hz">Plaats</string>
-    <string name="point_gain">Verzadiging</string>
+    <string name="point_gain">Sterkte</string>
     <string name="point_width">Breedte</string>
     <string name="width_narrow">Smal (Q %1$.1f)</string>
     <string name="width_medium">Middel (Q %1$.1f)</string>

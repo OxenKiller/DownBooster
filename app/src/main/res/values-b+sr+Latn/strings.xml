@@ -547,7 +547,7 @@
     <string name="shape_low">Sve ispod</string>
     <string name="shape_high">Sve iznad</string>
     <string name="point_hz">Položaj</string>
-    <string name="point_gain">Zasićenost</string>
+    <string name="point_gain">Jačina</string>
     <string name="point_width">Širina</string>
     <string name="width_narrow">Usko (Q %1$.1f)</string>
     <string name="width_medium">Srednje (Q %1$.1f)</string>

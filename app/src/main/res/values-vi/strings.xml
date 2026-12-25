@@ -547,7 +547,7 @@
     <string name="shape_low">Mọi thứ bên dưới</string>
     <string name="shape_high">Mọi thứ bên trên</string>
     <string name="point_hz">Vị trí</string>
-    <string name="point_gain">Độ đậm</string>
+    <string name="point_gain">Cường độ</string>
     <string name="point_width">Độ rộng</string>
     <string name="width_narrow">Hẹp (Q %1$.1f)</string>
     <string name="width_medium">Vừa (Q %1$.1f)</string>

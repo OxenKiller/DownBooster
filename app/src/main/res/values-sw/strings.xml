@@ -547,7 +547,7 @@
     <string name="shape_low">Kila kitu chini</string>
     <string name="shape_high">Kila kitu juu</string>
     <string name="point_hz">Mahali</string>
-    <string name="point_gain">Ukolezi</string>
+    <string name="point_gain">Nguvu</string>
     <string name="point_width">Upana</string>
     <string name="width_narrow">Nyembamba (Q %1$.1f)</string>
     <string name="width_medium">Wastani (Q %1$.1f)</string>

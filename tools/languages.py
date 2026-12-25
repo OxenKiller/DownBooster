@@ -14,8 +14,8 @@ import xml.etree.ElementTree as ET
 from pathlib import Path
 
 RES = Path(__file__).parent.parent / "app/src/main/res"
-FOLDERS = {"zh-Hans": "b+zh+Hans", "zh-Hant": "b+zh+Hant", "pt-BR": "pt-rBR", "id": "in", "he": "iw", "sr-Latn": "b+sr+Latn", "en-XP": "en-rXP"}
-PARTLY = {"values-en-rXP"}  # Pirate English. The rest is plain English on purpose.
+FOLDERS = {"zh-Hans": "b+zh+Hans", "zh-Hant": "b+zh+Hant", "pt-BR": "pt-rBR", "id": "in", "he": "iw", "sr-Latn": "b+sr+Latn"}
+PARTLY = {"values-qaa"}  # Pirate English. The rest is plain English on purpose.
 PLACE = re.compile(r"%(?:\d+\$)?[-+0-9.]*[a-zA-Z]|%%")
 RIGHT_TO_LEFT = {"ar", "fa", "he", "ur"}
 LEVEL = re.compile(r"[-+\u2212]?(?:\d+|%1\$[+]?[.]1f) dB")  # Would be scrambled between their words.
@@ -93,8 +93,18 @@ def add(tag, file):
     write(tag, texts)
 
 
+def rightward(text):
+    """Android reads a text in the direction of its first letter, which can be a name in Latin letters."""
+    text = text.lstrip("\u200f")
+    first = re.search(r"%1\$s|%s|[A-Za-z\u0590-\u08ff]", re.sub(r"%\d\$[^s]*?[df]", "", text))
+    mixed = re.search("[\u0590-\u08ff]", text) and first and not re.match("[\u0590-\u08ff]", first[0])
+    return "\u200f" + text if mixed else text
+
+
 def write(tag, texts):
     """Writes every text of a language, given by name and without escapes."""
+    if tag in RIGHT_TO_LEFT:
+        texts = {name: rightward(text) for name, text in texts.items()}
     plain = read("values")[1]
     long = long_names()
     out, arrays = [], {}
@@ -141,7 +151,7 @@ def check():
             print(f"{folder}: {problem}")
         bad += len(problems)
     tags = {"en"} | {{v: k for k, v in FOLDERS.items()}.get(f[7:], f[7:]) for f in folders}
-    picker = (RES.parent / "kotlin/app/openbooster/Look.kt").read_text().split("val TAGS")[1].split("\n    )")[0].replace('PIRATE', '"en-XP"')
+    picker = (RES.parent / "kotlin/app/openbooster/Look.kt").read_text().split("val TAGS")[1].split("\n    )")[0].replace('PIRATE', '"qaa"')
     system = re.findall('locale android:name="(.*?)"', (RES / "xml/locales.xml").read_text())
     for place, listed in (("Look.kt", set(re.findall('"(.*?)"', picker))), ("locales.xml", set(system))):
         for tag in sorted(tags ^ listed):

@@ -547,7 +547,7 @@
     <string name="shape_low">नीचे का सब कुछ</string>
     <string name="shape_high">ऊपर का सब कुछ</string>
     <string name="point_hz">स्थान</string>
-    <string name="point_gain">गाढ़ापन</string>
+    <string name="point_gain">तीव्रता</string>
     <string name="point_width">चौड़ाई</string>
     <string name="width_narrow">संकरा (Q %1$.1f)</string>
     <string name="width_medium">मध्यम (Q %1$.1f)</string>

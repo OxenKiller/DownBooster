@@ -547,7 +547,7 @@
     <string name="shape_low">Vše pod</string>
     <string name="shape_high">Vše nad</string>
     <string name="point_hz">Poloha</string>
-    <string name="point_gain">Sytost</string>
+    <string name="point_gain">Síla</string>
     <string name="point_width">Šířka</string>
     <string name="width_narrow">Úzký (Q %1$.1f)</string>
     <string name="width_medium">Střední (Q %1$.1f)</string>

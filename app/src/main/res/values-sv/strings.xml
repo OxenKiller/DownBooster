@@ -547,7 +547,7 @@
     <string name="shape_low">Allt under</string>
     <string name="shape_high">Allt över</string>
     <string name="point_hz">Plats</string>
-    <string name="point_gain">Mättnad</string>
+    <string name="point_gain">Styrka</string>
     <string name="point_width">Bredd</string>
     <string name="width_narrow">Smal (Q %1$.1f)</string>
     <string name="width_medium">Medel (Q %1$.1f)</string>

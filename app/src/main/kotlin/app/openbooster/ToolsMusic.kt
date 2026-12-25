@@ -100,7 +100,7 @@ abstract class ToolsMusic : ToolsMeasure() {
     private fun places() = (listOf(Booster.place) + Booster.savedDevices + Output.entries.map { it.name }.filter { saved.contains("sound.$it") }).distinct()
 
     protected fun placeName(place: String) =
-        RuleDevices.label(this, place).let { if (':' in place) it else it.replaceFirstChar { c -> c.titlecase(resources.configuration.locales[0]) } }
+        RuleDevices.title(this, place)
 
     private fun soundOf(place: String) =
         if (place == Booster.place) Booster.sound else Sound.load(saved, place, Output.valueOf(place.substringBefore(':')))

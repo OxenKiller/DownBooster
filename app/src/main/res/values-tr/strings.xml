@@ -547,7 +547,7 @@
     <string name="shape_low">Altındaki her şey</string>
     <string name="shape_high">Üstündeki her şey</string>
     <string name="point_hz">Yer</string>
-    <string name="point_gain">Yoğunluk</string>
+    <string name="point_gain">Güç</string>
     <string name="point_width">Genişlik</string>
     <string name="width_narrow">Dar (Q %1$.1f)</string>
     <string name="width_medium">Orta (Q %1$.1f)</string>

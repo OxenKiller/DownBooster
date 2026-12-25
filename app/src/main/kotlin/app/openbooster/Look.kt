@@ -16,8 +16,8 @@ import java.util.Locale
  */
 object Language {
     const val SYSTEM = ""
-    /** English in a region that exists nowhere, so that no phone picks it by itself. */
-    private const val PIRATE = "en-XP"
+    /** A code that no language has. As a kind of English, it would be shown on every phone that isn't set to American English. */
+    private const val PIRATE = "qaa"
 
     private val TAGS = listOf(
         "en", "es", "pt-BR", "fr", "de", "it", "ru", "uk", "pl", "nl", "tr", "id", "vi", "ar", "fa", "he", "hi",
@@ -41,7 +41,6 @@ object Language {
     /** Android may give back a longer or older form of the tag, such as zh-Hant-TW or iw. */
     private fun known(locale: Locale): String {
         val matches = TAGS.filter { Locale.forLanguageTag(it).language == locale.language }
-        if (locale.toLanguageTag().startsWith(PIRATE)) return PIRATE
         return matches.find { Locale.forLanguageTag(it).script == locale.script } ?: matches.firstOrNull() ?: SYSTEM
     }
 

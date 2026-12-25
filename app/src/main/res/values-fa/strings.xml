@@ -14,8 +14,8 @@
     <string name="hear_boosted">شنیدن صدای تقویت‌شده</string>
     <string name="db">%1$+.1f dB</string>
     <string name="percent">%1$d%%</string>
-    <string name="hz">%1$s هرتز</string>
-    <string name="khz">%1$s کیلوهرتز</string>
+    <string name="hz">‏%1$s هرتز</string>
+    <string name="khz">‏%1$s کیلوهرتز</string>
     <string name="media_volume">صدای رسانه</string>
     <string name="previous">آهنگ قبلی</string>
     <string name="play">پخش یا مکث</string>
@@ -41,7 +41,7 @@
     <string name="setting">%1$s: %2$s</string>
     <string name="boost_off">تقویت خاموش است</string>
     <string name="boost_level">تقویت ⁦%1$+.1f dB⁩</string>
-    <string name="output_timer">%1$s، خاموش تا %2$d دقیقهٔ دیگر</string>
+    <string name="output_timer">‏%1$s، خاموش تا %2$d دقیقهٔ دیگر</string>
     <string name="quieter">آرام‌تر</string>
     <string name="louder">بلندتر</string>
     <string name="turn_off">خاموش کردن</string>
@@ -147,7 +147,7 @@
     <string name="source">کد منبع</string>
     <string name="license">مجوز: AGPL-3.0-or-later</string>
     <string name="why_overlay">اختیاری. فقط برای دکمهٔ شناور.</string>
-    <string name="why_unknown">Android آن را افزوده است و این برنامه از آن استفاده نمی‌کند.</string>
+    <string name="why_unknown">‏Android آن را افزوده است و این برنامه از آن استفاده نمی‌کند.</string>
     <string-array name="vibration_levels">
         <item>خاموش</item>
         <item>ملایم</item>
@@ -422,12 +422,12 @@
     <string name="lock_all">نمایش همه چیز</string>
     <string name="lock_less">پنهان کردن جزئیات</string>
     <string name="lock_nothing">نشان داده نشود</string>
-    <string name="lock_on">DownBooster روشن است</string>
+    <string name="lock_on">‏DownBooster روشن است</string>
     <string name="face_music">مکث موسیقی</string>
     <string name="cant_hear_missing">این گوشی نمی‌تواند صدای گفتار را واضح‌تر کند.</string>
     <string name="voices_on">صدای واضح گفتار روشن است</string>
     <string name="voices_off">صدای واضح گفتار خاموش است</string>
-    <string name="confirm_off_title">DownBooster خاموش شود؟</string>
+    <string name="confirm_off_title">‏DownBooster خاموش شود؟</string>
     <string name="confirm_off_message">تقویت و اکولایزر متوقف می‌شوند.</string>
     <string name="preset_cycle">پیش‌تنظیم‌هایی که بینشان جابه‌جا می‌شود</string>
     <string name="preset_tile">پیش‌تنظیم اکولایزر</string>
@@ -467,12 +467,12 @@
     <string name="side_now">در حال استفاده</string>
     <string name="side_copy">کپی به اینجا</string>
     <string name="shortcut_toggle">روشن یا خاموش</string>
-    <string name="widget_small">DownBooster، کوچک</string>
+    <string name="widget_small">‏DownBooster، کوچک</string>
     <string name="widget_small_about">تقویت را روشن و خاموش می‌کند</string>
-    <string name="widget_large">DownBooster، بزرگ</string>
+    <string name="widget_large">‏DownBooster، بزرگ</string>
     <string name="widget_large_about">تقویت، پیش‌تنظیم‌ها و کمک سریع</string>
     <string name="timer_song">زمان‌سنج خواب تا پایان آهنگ صبر کند</string>
-    <string name="song_access">DownBooster: آهنگ کی تمام می‌شود؟</string>
+    <string name="song_access">‏DownBooster: آهنگ کی تمام می‌شود؟</string>
     <string name="region_bass">بم</string>
     <string name="region_voices">صدای گفتار و سازها</string>
     <string name="region_treble">زیر</string>
@@ -539,7 +539,7 @@
     <string name="point">نقطه</string>
     <string name="point_none">هیچ</string>
     <string name="point_name">%1$d، در %2$s، %3$s</string>
-    <string name="point_note">%1$s، نت %2$s</string>
+    <string name="point_note">‏%1$s، نت %2$s</string>
     <string name="point_add">افزودن نقطه</string>
     <string name="point_remove">برداشتن این نقطه</string>
     <string name="point_shape">شکل</string>
@@ -559,7 +559,7 @@
     <string name="guided_question_again">چیز دیگری هم هست؟</string>
     <string name="guided_turn_on">اکولایزر خاموش است. روشنش کنید</string>
     <string name="guided_changes">این تغییر می‌کند:</string>
-    <string name="guided_bass">%1$s: از %2$d%% به %3$d%%</string>
+    <string name="guided_bass">‏%1$s: از %2$d%% به %3$d%%</string>
     <string name="guided_keep">بله، نگهش دار</string>
     <string name="guided_more">کمی بیشتر</string>
     <string name="guided_less">زیادی است</string>
@@ -831,10 +831,10 @@
     <string name="preset_folder_new">پوشهٔ تازه</string>
     <string name="preset_blend">ترکیب با پیش‌تنظیم دیگر</string>
     <string name="preset_blend_with">ترکیب %1$s با</string>
-    <string name="preset_blend_title">%1$s و %2$s</string>
+    <string name="preset_blend_title">‏%1$s و %2$s</string>
     <string name="preset_extras_off">فقط منحنی اکولایزر را تنظیم کند</string>
     <string name="preset_has_extras">بم و گفتار را هم تنظیم می‌کند</string>
-    <string name="preset_idea_two">%1$s و %2$s</string>
+    <string name="preset_idea_two">‏%1$s و %2$s</string>
     <string name="preset_up">بالا بردن</string>
     <string name="preset_down">پایین بردن</string>
     <string name="preset_surprise">غافلگیرم کن</string>
@@ -956,10 +956,10 @@
     <string name="child_locked">قفل کودک روشن است. قانون‌ها منتظر می‌مانند.</string>
     <string name="pin">PIN</string>
     <string name="pin_new">یک PIN انتخاب کنید</string>
-    <string name="pin_again">PIN را دوباره وارد کنید</string>
+    <string name="pin_again">‏PIN را دوباره وارد کنید</string>
     <string name="pin_enter">قفل کودک روشن است</string>
     <string name="pin_enter_about">برای ادامه PIN را وارد کنید.</string>
-    <string name="pin_short">PIN دست‌کم 4 رقم دارد.</string>
+    <string name="pin_short">‏PIN دست‌کم 4 رقم دارد.</string>
     <string name="pin_wrong">این PIN درست نیست.</string>
     <string name="pin_wait">تلاش‌ها بیش از حد شد. %1$d ثانیه صبر کنید.</string>
     <string name="stopped_scene">این صحنه بیشتر از %1$s را اجازه نمی‌دهد.</string>
@@ -1023,8 +1023,8 @@
     <string name="safe_start_leave">شروع عادی</string>
     <string name="safe_start_stay">ماندن در شروع امن</string>
     <string name="copies">تنظیمات قبلی</string>
-    <string name="copy_update">%1$s، پیش از به‌روزرسانی</string>
-    <string name="copy_restore">%1$s، پیش از بازیابی</string>
+    <string name="copy_update">‏%1$s، پیش از به‌روزرسانی</string>
+    <string name="copy_restore">‏%1$s، پیش از بازیابی</string>
     <string name="password">گذرواژه</string>
     <string name="password_optional">گذرواژه (اختیاری)</string>
     <string name="password_again">تکرار گذرواژه</string>
@@ -1113,7 +1113,7 @@
     <string name="shape_release">رهایی</string>
     <string name="shape_ms">%1$.0f ms</string>
     <string name="shape_values_range">%1$.0f تا %2$.0f Hz</string>
-    <string name="shape_values_idle">%1$s: در حال استراحت، چون چیزی تقویت نمی‌شود</string>
+    <string name="shape_values_idle">‏%1$s: در حال استراحت، چون چیزی تقویت نمی‌شود</string>
     <string name="tools_title">ابزارهای صدا</string>
     <string name="tools_stop">توقف همهٔ صداها</string>
     <string name="tools_start">شروع</string>
@@ -1139,7 +1139,7 @@
     <string name="tools_limit">بیشترین تقویت مفید</string>
     <string name="tools_limit_trying">در حال امتحان %1$s.</string>
     <string name="tools_limit_step">تقویت %1$s: در عمل %2$s</string>
-    <string name="tools_limit_use">%1$s حداکثر تقویت شود</string>
+    <string name="tools_limit_use">‏%1$s حداکثر تقویت شود</string>
     <string name="tools_use_curve">استفاده از این منحنی</string>
     <string name="tools_curve_used">اکولایزر تغییر کرد.</string>
     <string name="tools_speaker">تنظیم بلندگو</string>
@@ -1167,7 +1167,7 @@
     <string name="tools_compare_second">دومی</string>
     <string name="tools_compare_play_first">پخش اولی</string>
     <string name="tools_compare_play_second">پخش دومی</string>
-    <string name="tools_compare_off">%1$s: اکولایزر خاموش</string>
+    <string name="tools_compare_off">‏%1$s: اکولایزر خاموش</string>
     <string name="tools_quiz">تمرین گوش</string>
     <string name="tools_quiz_changed">پخش نسخهٔ تغییرکرده</string>
     <string name="tools_quiz_1">بم عمیق (%1$s)</string>
@@ -1177,7 +1177,7 @@
     <string name="tools_quiz_5">زیر (%1$s)</string>
     <string name="tools_quiz_score">%1$d از %2$d درست.</string>
     <string name="tools_quiz_right">درست!</string>
-    <string name="tools_quiz_wrong">%1$s بود.</string>
+    <string name="tools_quiz_wrong">‏%1$s بود.</string>
     <string name="tools_quiz_next">پرسش بعدی</string>
     <string name="tools_practice">همنوازی</string>
     <string name="tools_practice_bass">بم کمتر</string>
@@ -1229,7 +1229,7 @@
     <string name="voice_trim_from">از</string>
     <string name="voice_trim_to">تا</string>
     <string name="voice_trim_short">این ضبط کوتاه‌تر از آن است که بریده شود.</string>
-    <string name="voice_trimmed">%1$s (بریده‌شده)</string>
+    <string name="voice_trimmed">‏%1$s (بریده‌شده)</string>
     <string name="voice_seconds">%1$.1f s</string>
     <string name="pulse">پیچ با موسیقی می‌تپد</string>
     <string name="bass_vibration">لرزش همراه با بم</string>

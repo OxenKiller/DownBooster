@@ -547,7 +547,7 @@
     <string name="shape_low">ทุกอย่างด้านล่าง</string>
     <string name="shape_high">ทุกอย่างด้านบน</string>
     <string name="point_hz">ตำแหน่ง</string>
-    <string name="point_gain">ความเข้ม</string>
+    <string name="point_gain">ความแรง</string>
     <string name="point_width">ความกว้าง</string>
     <string name="width_narrow">แคบ (Q %1$.1f)</string>
     <string name="width_medium">กลาง (Q %1$.1f)</string>

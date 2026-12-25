@@ -53,6 +53,10 @@ object RuleDevices {
     fun label(c: Context, place: String) =
         if (':' in place) name(place) else c.say(Output.entries.find { it.name == place }?.label ?: R.string.speaker)
 
+    /** [label] where it stands alone, not within a sentence. */
+    fun title(c: Context, place: String) =
+        if (':' in place) name(place) else label(c, place).replaceFirstChar { it.titlecase(c.resources.configuration.locales[0]) }
+
     fun limit(place: String): Int? {
         read()
         return limits[place]

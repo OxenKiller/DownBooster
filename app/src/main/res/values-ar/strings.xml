@@ -14,8 +14,8 @@
     <string name="hear_boosted">سماع المعزَّز</string>
     <string name="db">%1$+.1f dB</string>
     <string name="percent">%1$d%%</string>
-    <string name="hz">%1$s هرتز</string>
-    <string name="khz">%1$s كيلوهرتز</string>
+    <string name="hz">‏%1$s هرتز</string>
+    <string name="khz">‏%1$s كيلوهرتز</string>
     <string name="media_volume">مستوى صوت الوسائط</string>
     <string name="previous">المقطع السابق</string>
     <string name="play">تشغيل أو إيقاف مؤقت</string>
@@ -41,7 +41,7 @@
     <string name="setting">%1$s: %2$s</string>
     <string name="boost_off">التعزيز متوقف</string>
     <string name="boost_level">التعزيز ⁦%1$+.1f dB⁩</string>
-    <string name="output_timer">%1$s، يتوقف بعد %2$d د</string>
+    <string name="output_timer">‏%1$s، يتوقف بعد %2$d د</string>
     <string name="quieter">أهدأ</string>
     <string name="louder">أعلى</string>
     <string name="turn_off">إيقاف</string>
@@ -422,7 +422,7 @@
     <string name="lock_all">إظهار كل شيء</string>
     <string name="lock_less">إخفاء التفاصيل</string>
     <string name="lock_nothing">عدم إظهاره</string>
-    <string name="lock_on">DownBooster قيد التشغيل</string>
+    <string name="lock_on">‏DownBooster قيد التشغيل</string>
     <string name="face_music">إيقاف الموسيقى مؤقتًا</string>
     <string name="cant_hear_missing">لا يستطيع هذا الهاتف جعل الأصوات أوضح.</string>
     <string name="voices_on">أصوات واضحة: قيد التشغيل</string>
@@ -467,12 +467,12 @@
     <string name="side_now">قيد الاستخدام</string>
     <string name="side_copy">نسخ إلى هنا</string>
     <string name="shortcut_toggle">تشغيل أو إيقاف</string>
-    <string name="widget_small">DownBooster، صغير</string>
+    <string name="widget_small">‏DownBooster، صغير</string>
     <string name="widget_small_about">يشغّل التعزيز ويوقفه</string>
-    <string name="widget_large">DownBooster، كبير</string>
+    <string name="widget_large">‏DownBooster، كبير</string>
     <string name="widget_large_about">التعزيز والإعدادات المسبقة ومساعدة سريعة</string>
     <string name="timer_song">مؤقت النوم ينتظر نهاية الأغنية</string>
-    <string name="song_access">DownBooster: متى تنتهي الأغنية؟</string>
+    <string name="song_access">‏DownBooster: متى تنتهي الأغنية؟</string>
     <string name="region_bass">جهير</string>
     <string name="region_voices">الأصوات البشرية والآلات</string>
     <string name="region_treble">حاد</string>
@@ -539,7 +539,7 @@
     <string name="point">نقطة</string>
     <string name="point_none">لا يوجد</string>
     <string name="point_name">%1$d، عند %2$s، %3$s</string>
-    <string name="point_note">%1$s، النغمة %2$s</string>
+    <string name="point_note">‏%1$s، النغمة %2$s</string>
     <string name="point_add">إضافة نقطة</string>
     <string name="point_remove">إزالة هذه النقطة</string>
     <string name="point_shape">الشكل</string>
@@ -559,7 +559,7 @@
     <string name="guided_question_again">هل هناك شيء آخر؟</string>
     <string name="guided_turn_on">المعادل متوقف. شغّله</string>
     <string name="guided_changes">سيتغير:</string>
-    <string name="guided_bass">%1$s: من %2$d%% إلى %3$d%%</string>
+    <string name="guided_bass">‏%1$s: من %2$d%% إلى %3$d%%</string>
     <string name="guided_keep">نعم، أبقِه</string>
     <string name="guided_more">أكثر قليلًا</string>
     <string name="guided_less">هذا كثير</string>
@@ -831,10 +831,10 @@
     <string name="preset_folder_new">مجلد جديد</string>
     <string name="preset_blend">مزج مع إعداد آخر</string>
     <string name="preset_blend_with">مزج %1$s مع</string>
-    <string name="preset_blend_title">%1$s و%2$s</string>
+    <string name="preset_blend_title">‏%1$s و%2$s</string>
     <string name="preset_extras_off">ضبط منحنى المعادل فقط</string>
     <string name="preset_has_extras">يضبط الجهير والأصوات أيضًا</string>
-    <string name="preset_idea_two">%1$s و%2$s</string>
+    <string name="preset_idea_two">‏%1$s و%2$s</string>
     <string name="preset_up">نقل لأعلى</string>
     <string name="preset_down">نقل لأسفل</string>
     <string name="preset_surprise">فاجئني</string>
@@ -1023,8 +1023,8 @@
     <string name="safe_start_leave">بدء عادي</string>
     <string name="safe_start_stay">البقاء في البدء الآمن</string>
     <string name="copies">الإعدادات السابقة</string>
-    <string name="copy_update">%1$s، قبل تحديث</string>
-    <string name="copy_restore">%1$s، قبل استعادة</string>
+    <string name="copy_update">‏%1$s، قبل تحديث</string>
+    <string name="copy_restore">‏%1$s، قبل استعادة</string>
     <string name="password">كلمة المرور</string>
     <string name="password_optional">كلمة المرور (اختيارية)</string>
     <string name="password_again">كلمة المرور مرة أخرى</string>
@@ -1113,7 +1113,7 @@
     <string name="shape_release">التحرير</string>
     <string name="shape_ms">%1$.0f ms</string>
     <string name="shape_values_range">من %1$.0f إلى %2$.0f Hz</string>
-    <string name="shape_values_idle">%1$s: في راحة لأنه لا يوجد تعزيز</string>
+    <string name="shape_values_idle">‏%1$s: في راحة لأنه لا يوجد تعزيز</string>
     <string name="tools_title">أدوات الصوت</string>
     <string name="tools_stop">إيقاف كل الأصوات</string>
     <string name="tools_start">بدء</string>
@@ -1167,7 +1167,7 @@
     <string name="tools_compare_second">الثاني</string>
     <string name="tools_compare_play_first">تشغيل الأول</string>
     <string name="tools_compare_play_second">تشغيل الثاني</string>
-    <string name="tools_compare_off">%1$s: المعادل متوقف</string>
+    <string name="tools_compare_off">‏%1$s: المعادل متوقف</string>
     <string name="tools_quiz">تدريب الأذن</string>
     <string name="tools_quiz_changed">تشغيل المعدَّل</string>
     <string name="tools_quiz_1">الجهير العميق (%1$s)</string>
@@ -1229,7 +1229,7 @@
     <string name="voice_trim_from">من</string>
     <string name="voice_trim_to">إلى</string>
     <string name="voice_trim_short">هذا التسجيل أقصر من أن يُقص.</string>
-    <string name="voice_trimmed">%1$s (مقصوص)</string>
+    <string name="voice_trimmed">‏%1$s (مقصوص)</string>
     <string name="voice_seconds">%1$.1f s</string>
     <string name="pulse">القرص ينبض مع الموسيقى</string>
     <string name="bass_vibration">الاهتزاز مع الجهير</string>

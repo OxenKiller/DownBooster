@@ -547,7 +547,7 @@
     <string name="shape_low">Всё ниже</string>
     <string name="shape_high">Всё выше</string>
     <string name="point_hz">Место</string>
-    <string name="point_gain">Насыщенность</string>
+    <string name="point_gain">Сила</string>
     <string name="point_width">Ширина</string>
     <string name="width_narrow">Узкая (Q %1$.1f)</string>
     <string name="width_medium">Средняя (Q %1$.1f)</string>

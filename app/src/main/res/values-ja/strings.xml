@@ -547,7 +547,7 @@
     <string name="shape_low">下をすべて</string>
     <string name="shape_high">上をすべて</string>
     <string name="point_hz">位置</string>
-    <string name="point_gain">鮮やかさ</string>
+    <string name="point_gain">強さ</string>
     <string name="point_width">幅</string>
     <string name="width_narrow">狭い (Q %1$.1f)</string>
     <string name="width_medium">中 (Q %1$.1f)</string>

@@ -547,7 +547,7 @@
     <string name="shape_low">Όλα από κάτω</string>
     <string name="shape_high">Όλα από πάνω</string>
     <string name="point_hz">Θέση</string>
-    <string name="point_gain">Κορεσμός</string>
+    <string name="point_gain">Ένταση</string>
     <string name="point_width">Πλάτος</string>
     <string name="width_narrow">Στενό (Q %1$.1f)</string>
     <string name="width_medium">Μεσαίο (Q %1$.1f)</string>

@@ -214,7 +214,7 @@ class ScenesActivity : PageActivity() {
                 Trigger.DEVICE -> {
                     val places = RuleDevices.all
                     AlertDialog.Builder(this).setTitle(trigger.label)
-                        .setItems(places.map { RuleDevices.label(this, it) }.toTypedArray()) { _, i -> chooseAct(Rule(trigger, places[i]), ::add) }
+                        .setItems(places.map { RuleDevices.title(this, it) }.toTypedArray()) { _, i -> chooseAct(Rule(trigger, places[i]), ::add) }
                         .setNegativeButton(android.R.string.cancel, null).showHere()
                 }
                 Trigger.TIME -> chooseTime()

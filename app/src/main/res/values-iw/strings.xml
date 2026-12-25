@@ -14,8 +14,8 @@
     <string name="hear_boosted">להשמיע מוגבר</string>
     <string name="db">%1$+.1f dB</string>
     <string name="percent">%1$d%%</string>
-    <string name="hz">%1$s הרץ</string>
-    <string name="khz">%1$s קילו־הרץ</string>
+    <string name="hz">‏%1$s הרץ</string>
+    <string name="khz">‏%1$s קילו־הרץ</string>
     <string name="media_volume">עוצמת מדיה</string>
     <string name="previous">הרצועה הקודמת</string>
     <string name="play">הפעלה או השהיה</string>
@@ -41,7 +41,7 @@
     <string name="setting">%1$s: %2$s</string>
     <string name="boost_off">ההגברה כבויה</string>
     <string name="boost_level">הגברה ⁦%1$+.1f dB⁩</string>
-    <string name="output_timer">%1$s, כיבוי בעוד %2$d דק׳</string>
+    <string name="output_timer">‏%1$s, כיבוי בעוד %2$d דק׳</string>
     <string name="quieter">חלש יותר</string>
     <string name="louder">חזק יותר</string>
     <string name="turn_off">כיבוי</string>
@@ -422,7 +422,7 @@
     <string name="lock_all">להציג הכול</string>
     <string name="lock_less">להסתיר את הפרטים</string>
     <string name="lock_nothing">לא להציג</string>
-    <string name="lock_on">DownBooster פועל</string>
+    <string name="lock_on">‏DownBooster פועל</string>
     <string name="face_music">השהיית המוזיקה</string>
     <string name="cant_hear_missing">הטלפון הזה לא יכול להבהיר קולות.</string>
     <string name="voices_on">קולות ברורים פועל</string>
@@ -467,12 +467,12 @@
     <string name="side_now">בשימוש</string>
     <string name="side_copy">להעתיק לכאן</string>
     <string name="shortcut_toggle">הפעלה או כיבוי</string>
-    <string name="widget_small">DownBooster, קטן</string>
+    <string name="widget_small">‏DownBooster, קטן</string>
     <string name="widget_small_about">מפעיל ומכבה את ההגברה</string>
-    <string name="widget_large">DownBooster, גדול</string>
+    <string name="widget_large">‏DownBooster, גדול</string>
     <string name="widget_large_about">הגברה, הגדרות מוכנות ועזרה מהירה</string>
     <string name="timer_song">טיימר השינה מחכה לסוף השיר</string>
-    <string name="song_access">DownBooster: מתי השיר נגמר?</string>
+    <string name="song_access">‏DownBooster: מתי השיר נגמר?</string>
     <string name="region_bass">בס</string>
     <string name="region_voices">קולות וכלים</string>
     <string name="region_treble">צלילים גבוהים</string>
@@ -539,7 +539,7 @@
     <string name="point">נקודה</string>
     <string name="point_none">אין</string>
     <string name="point_name">%1$d, ב־%2$s, %3$s</string>
-    <string name="point_note">%1$s, תו %2$s</string>
+    <string name="point_note">‏%1$s, תו %2$s</string>
     <string name="point_add">הוספת נקודה</string>
     <string name="point_remove">הסרת הנקודה</string>
     <string name="point_shape">צורה</string>
@@ -547,7 +547,7 @@
     <string name="shape_low">כל מה שמתחת</string>
     <string name="shape_high">כל מה שמעל</string>
     <string name="point_hz">מיקום</string>
-    <string name="point_gain">עוצמת צבע</string>
+    <string name="point_gain">עוצמה</string>
     <string name="point_width">רוחב</string>
     <string name="width_narrow">צר (Q %1$.1f)</string>
     <string name="width_medium">בינוני (Q %1$.1f)</string>
@@ -559,7 +559,7 @@
     <string name="guided_question_again">יש עוד משהו?</string>
     <string name="guided_turn_on">האקולייזר כבוי. להפעיל אותו</string>
     <string name="guided_changes">מה משתנה:</string>
-    <string name="guided_bass">%1$s: מ־%2$d%% ל־%3$d%%</string>
+    <string name="guided_bass">‏%1$s: מ־%2$d%% ל־%3$d%%</string>
     <string name="guided_keep">כן, להשאיר</string>
     <string name="guided_more">עוד קצת</string>
     <string name="guided_less">זה יותר מדי</string>
@@ -831,10 +831,10 @@
     <string name="preset_folder_new">תיקייה חדשה</string>
     <string name="preset_blend">מיזוג עם הגדרה אחרת</string>
     <string name="preset_blend_with">מיזוג %1$s עם</string>
-    <string name="preset_blend_title">%1$s ו־%2$s</string>
+    <string name="preset_blend_title">‏%1$s ו־%2$s</string>
     <string name="preset_extras_off">להגדיר רק את עקומת האקולייזר</string>
     <string name="preset_has_extras">מגדיר גם בס וקולות</string>
-    <string name="preset_idea_two">%1$s ו־%2$s</string>
+    <string name="preset_idea_two">‏%1$s ו־%2$s</string>
     <string name="preset_up">הזזה למעלה</string>
     <string name="preset_down">הזזה למטה</string>
     <string name="preset_surprise">להפתיע אותי</string>
@@ -1023,8 +1023,8 @@
     <string name="safe_start_leave">הפעלה רגילה</string>
     <string name="safe_start_stay">להישאר בהפעלה בטוחה</string>
     <string name="copies">הגדרות קודמות</string>
-    <string name="copy_update">%1$s, לפני עדכון</string>
-    <string name="copy_restore">%1$s, לפני שחזור</string>
+    <string name="copy_update">‏%1$s, לפני עדכון</string>
+    <string name="copy_restore">‏%1$s, לפני שחזור</string>
     <string name="password">סיסמה</string>
     <string name="password_optional">סיסמה (לא חובה)</string>
     <string name="password_again">הסיסמה שוב</string>
@@ -1113,7 +1113,7 @@
     <string name="shape_release">שחרור</string>
     <string name="shape_ms">%1$.0f ms</string>
     <string name="shape_values_range">%1$.0f עד %2$.0f Hz</string>
-    <string name="shape_values_idle">%1$s: במנוחה, כי שום דבר לא מוגבר</string>
+    <string name="shape_values_idle">‏%1$s: במנוחה, כי שום דבר לא מוגבר</string>
     <string name="tools_title">כלי צליל</string>
     <string name="tools_stop">עצירת כל הצלילים</string>
     <string name="tools_start">התחלה</string>
@@ -1167,7 +1167,7 @@
     <string name="tools_compare_second">שני</string>
     <string name="tools_compare_play_first">להשמיע את הראשון</string>
     <string name="tools_compare_play_second">להשמיע את השני</string>
-    <string name="tools_compare_off">%1$s: האקולייזר כבוי</string>
+    <string name="tools_compare_off">‏%1$s: האקולייזר כבוי</string>
     <string name="tools_quiz">אימון אוזן</string>
     <string name="tools_quiz_changed">להשמיע את הגרסה ששונתה</string>
     <string name="tools_quiz_1">בס עמוק (%1$s)</string>
@@ -1229,7 +1229,7 @@
     <string name="voice_trim_from">מ־</string>
     <string name="voice_trim_to">עד</string>
     <string name="voice_trim_short">ההקלטה הזו קצרה מדי לחיתוך.</string>
-    <string name="voice_trimmed">%1$s (חתוך)</string>
+    <string name="voice_trimmed">‏%1$s (חתוך)</string>
     <string name="voice_seconds">%1$.1f s</string>
     <string name="pulse">החוגה פועמת עם המוזיקה</string>
     <string name="bass_vibration">רטט עם הבס</string>

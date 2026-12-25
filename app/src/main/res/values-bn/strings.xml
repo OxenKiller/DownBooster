@@ -547,7 +547,7 @@
     <string name="shape_low">নিচের সবকিছু</string>
     <string name="shape_high">উপরের সবকিছু</string>
     <string name="point_hz">অবস্থান</string>
-    <string name="point_gain">গাঢ়ত্ব</string>
+    <string name="point_gain">তীব্রতা</string>
     <string name="point_width">প্রস্থ</string>
     <string name="width_narrow">সরু (Q %1$.1f)</string>
     <string name="width_medium">মাঝারি (Q %1$.1f)</string>

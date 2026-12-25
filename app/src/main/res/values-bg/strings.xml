@@ -547,7 +547,7 @@
     <string name="shape_low">Всичко отдолу</string>
     <string name="shape_high">Всичко отгоре</string>
     <string name="point_hz">Място</string>
-    <string name="point_gain">Наситеност</string>
+    <string name="point_gain">Сила</string>
     <string name="point_width">Ширина</string>
     <string name="width_narrow">Тесен (Q %1$.1f)</string>
     <string name="width_medium">Среден (Q %1$.1f)</string>

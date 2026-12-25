@@ -547,7 +547,7 @@
     <string name="shape_low">Wszystko poniżej</string>
     <string name="shape_high">Wszystko powyżej</string>
     <string name="point_hz">Miejsce</string>
-    <string name="point_gain">Nasycenie</string>
+    <string name="point_gain">Siła</string>
     <string name="point_width">Szerokość</string>
     <string name="width_narrow">Wąski (Q %1$.1f)</string>
     <string name="width_medium">Średni (Q %1$.1f)</string>

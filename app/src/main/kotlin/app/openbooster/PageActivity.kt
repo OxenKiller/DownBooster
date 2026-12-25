@@ -19,6 +19,7 @@ import android.os.Handler
 import android.os.Looper
 import android.provider.Settings
 import android.text.InputType
+import android.text.BidiFormatter
 import android.text.SpannableString
 import android.text.style.ForegroundColorSpan
 import android.util.Log
@@ -231,7 +232,10 @@ abstract class PageActivity : Activity() {
     }
 
     /** "Name: value", with the value in color. */
-    protected fun setting(title: Int, value: String) = SpannableString(say(R.string.setting, say(title), value)).apply {
+    protected fun setting(title: Int, value: String) = SpannableString(
+        // Or "+12 dB" would be scrambled between Arabic words.
+        say(R.string.setting, say(title), BidiFormatter.getInstance(resources.configuration.locales[0]).unicodeWrap(value)),
+    ).apply {
         val at = lastIndexOf(value)
         if (at >= 0) setSpan(ForegroundColorSpan(themeColor(R.attr.obAccent)), at, at + value.length, 0)
     }

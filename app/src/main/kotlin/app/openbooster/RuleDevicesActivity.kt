@@ -43,7 +43,7 @@ class RuleDevicesActivity : PageActivity() {
     }
 
     private fun describe(place: String): String {
-        val name = RuleDevices.label(this, place)
+        val name = RuleDevices.title(this, place)
         val limit = RuleDevices.limit(place)?.let { say(R.string.device_limited, say(R.string.db, it.toFloat())) }
         val now = if (place == Booster.place) say(R.string.side_now) else null
         val others = RuleDevices.sharing(place).size.takeIf { it > 0 }?.let { say(R.string.device_shared, it) }
@@ -71,20 +71,20 @@ class RuleDevicesActivity : PageActivity() {
                 add(R.string.delete to { sure(place, R.string.device_forget, R.string.delete) { RuleDevices.forget(place) } })
             }
         }
-        AlertDialog.Builder(this).setTitle(RuleDevices.label(this, place))
+        AlertDialog.Builder(this).setTitle(RuleDevices.title(this, place))
             .setItems(actions.map { say(it.first) }.toTypedArray()) { _, i -> actions[i].second() }
             .setNegativeButton(android.R.string.cancel, null).showHere()
     }
 
     private fun sure(place: String, text: Int, button: Int, action: () -> Unit) {
-        AlertDialog.Builder(this).setTitle(RuleDevices.label(this, place)).setMessage(say(text))
+        AlertDialog.Builder(this).setTitle(RuleDevices.title(this, place)).setMessage(say(text))
             .setPositiveButton(button) { _, _ -> action() }
             .setNegativeButton(android.R.string.cancel, null).showHere()
     }
 
     private fun choose(title: Int, places: List<String>, action: (String) -> Unit) {
         AlertDialog.Builder(this).setTitle(title)
-            .setItems(places.map { RuleDevices.label(this, it) }.toTypedArray()) { _, i -> action(places[i]) }
+            .setItems(places.map { RuleDevices.title(this, it) }.toTypedArray()) { _, i -> action(places[i]) }
             .setNegativeButton(android.R.string.cancel, null).showHere()
     }
 
