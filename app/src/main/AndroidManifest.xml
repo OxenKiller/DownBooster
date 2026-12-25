@@ -57,9 +57,7 @@
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
-            <intent-filter>
-                <action android:name="android.service.quicksettings.action.QS_TILE_PREFERENCES" />
-            </intent-filter>
+            <meta-data android:name="android.app.shortcuts" android:resource="@xml/shortcuts" />
         </activity>
 
         <service
@@ -111,11 +109,54 @@
 
         <activity android:name=".PanelActivity" android:exported="false" android:label="@string/panel_title" />
 
+        <activity android:name=".ControlsActivity" android:exported="false" android:label="@string/controls_title" />
+        <activity android:name=".SideBySideActivity" android:exported="false" android:label="@string/side_title" />
+
+        <!-- Opened by Android when one of our tiles is held. It only shows the panel and reads nothing from who opens it. -->
+        <activity
+            android:name=".PanelNowActivity"
+            android:excludeFromRecents="true"
+            android:exported="true"
+            android:label="@string/panel_title"
+            android:launchMode="singleInstance"
+            android:theme="@style/SeeThrough">
+            <intent-filter>
+                <action android:name="android.service.quicksettings.action.QS_TILE_PREFERENCES" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".ConfirmOffActivity"
+            android:excludeFromRecents="true"
+            android:exported="false"
+            android:label="@string/confirm_off_title"
+            android:launchMode="singleInstance"
+            android:theme="@style/SeeThrough" />
+
+        <!-- Android starts it in our name for the shortcuts of the app's icon, so it stays closed to other apps. -->
+        <activity
+            android:name=".ShortcutActivity"
+            android:excludeFromRecents="true"
+            android:exported="false"
+            android:launchMode="singleInstance"
+            android:theme="@android:style/Theme.NoDisplay" />
+
         <service
             android:name=".BoosterTile"
             android:exported="true"
             android:icon="@drawable/ic_boost"
             android:label="@string/app_name"
+            android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
+            <intent-filter>
+                <action android:name="android.service.quicksettings.action.QS_TILE" />
+            </intent-filter>
+        </service>
+
+        <service
+            android:name=".PresetTile"
+            android:exported="true"
+            android:icon="@drawable/ic_preset"
+            android:label="@string/preset_tile"
             android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
             <intent-filter>
                 <action android:name="android.service.quicksettings.action.QS_TILE" />
@@ -131,6 +172,30 @@
             <meta-data
                 android:name="android.appwidget.provider"
                 android:resource="@xml/widget_info" />
+        </receiver>
+
+        <receiver
+            android:name=".SmallWidget"
+            android:exported="false"
+            android:label="@string/widget_small">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_small" />
+        </receiver>
+
+        <receiver
+            android:name=".LargeWidget"
+            android:exported="false"
+            android:label="@string/widget_large">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_large" />
         </receiver>
     </application>
 </manifest>

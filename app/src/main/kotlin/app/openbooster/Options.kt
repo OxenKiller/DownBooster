@@ -21,7 +21,8 @@ enum class Slot(val label: Int, val icon: Int, val stream: Int? = null) {
 
 /** A button at the bottom of the panel. */
 enum class PanelButton(val label: Int) {
-    APPS(R.string.apps_short), OPEN(R.string.open_short), CLOSE(R.string.close), OFF(R.string.turn_off)
+    APPS(R.string.apps_short), OPEN(R.string.open_short), CLOSE(R.string.close), OFF(R.string.turn_off),
+    PRESET(R.string.next_preset), TOO_LOUD(R.string.too_loud), CANT_HEAR(R.string.cant_hear), COMPARE(R.string.matched_short), THEME(R.string.theme),
 }
 
 /** The pages of the main screen. */

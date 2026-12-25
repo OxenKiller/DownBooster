@@ -60,6 +60,10 @@ class BoosterService : Service() {
             TOGGLE -> if (Booster.on) Booster.turnOff() else Booster.turnOn()
             KEEP_ALIVE -> Unit
             PAUSE -> Booster.compare(true)
+            PRESET -> QuickPresets.step(this)
+            TIMER -> Booster.setTimer(Booster.timerMinutes.let { if (it == 0) TIMER_MINUTES else it + MORE_MINUTES })
+            TOO_LOUD -> QuickAction.tooLoud(this)
+            CANT_HEAR -> QuickAction.cantHear(this)
             RESUME -> if (Booster.on) Booster.compare(false) else Booster.turnOn()
             else -> Booster.turnOn() // Restarted by the system.
         }
@@ -86,6 +90,7 @@ class BoosterService : Service() {
         handler.removeCallbacks(refreshLater)
         Booster.listeners -= listener
         floating.remove()
+        Motion.stop(this)
         Manner.stop()
         if (!stopping) Booster.turnOff(atOnce = true) // Stopped from outside: never leave effects behind.
         KeptAlive.running(this, false)
@@ -104,10 +109,12 @@ class BoosterService : Service() {
     private fun refresh() {
         val manager = getSystemService(NotificationManager::class.java)
         floating.refresh()
+        Motion.follow(this)
         KeptAlive.running(this, Booster.on)
         val new = listOf(
             Booster.on, Booster.sound.boost, levelText(words), statusText(), Booster.bypassed, Theme.key(this),
             resources.configuration.uiMode, manager.areNotificationsEnabled(),
+            Controls.changes, Booster.sound.copy(boost = 0f),
         )
         if (Booster.on && new == shown) return
         shown = new
@@ -129,44 +136,66 @@ class BoosterService : Service() {
         val words = words
         val output = Booster.device ?: words.say(Booster.output.label)
         val minutes = Booster.timerMinutes
+        val detailed = Controls.noteStyle == NoteStyle.DETAILED
         return when {
             Booster.problems.isNotEmpty() -> problemText(words)
-            minutes > 0 -> words.say(R.string.output_timer, output, minutes)
-            else -> output
+            else -> listOfNotNull(
+                if (minutes > 0) words.say(R.string.output_timer, output, minutes) else output,
+                QuickPresets.current(words).takeIf { detailed },
+                words.say(R.string.clear_voices).takeIf { detailed && Booster.sound.voices && Booster.sound.eqOn },
+            ).joinToString(" · ")
         }
     }
 
     private fun notification(): Notification {
         val words = words
-        val open = PendingIntent.getActivity(
-            this, 0, Intent(this, MainActivity::class.java), PendingIntent.FLAG_IMMUTABLE
-        )
-        fun action(label: Int, action: String) = Notification.Action.Builder(
-            null as Icon?, words.say(label), pending(this, action)
-        ).build()
-        val text = statusText()
-        val views = RemoteViews(packageName, R.layout.notification).apply {
-            setTextViewText(R.id.note_title, levelText(words))
-            setTextViewText(R.id.note_text, text)
-            setOnClickPendingIntent(R.id.note_down, pending(this@BoosterService, DOWN))
-            setOnClickPendingIntent(R.id.note_up, pending(this@BoosterService, UP))
+        fun screen(screen: Intent) = PendingIntent.getActivity(this, 0, screen, PendingIntent.FLAG_IMMUTABLE)
+        val pause = pending(this, if (Booster.bypassed) RESUME else PAUSE)
+        val tap = when (Controls.noteTap) {
+            NoteTap.APP -> screen(Intent(this, MainActivity::class.java))
+            NoteTap.PANEL -> screen(PanelNowActivity.intent(this))
+            NoteTap.PAUSE -> pause
         }
-        return Notification.Builder(this, CHANNEL)
+        val text = statusText()
+        val builder = Notification.Builder(this, CHANNEL)
             .setSmallIcon(R.drawable.ic_boost)
             .setContentTitle(levelText(words))
             .setContentText(text)
-            .setCustomContentView(views)
-            .setCustomBigContentView(views)
-            .setStyle(Notification.DecoratedCustomViewStyle())
-            .setContentIntent(open)
+            .setContentIntent(tap)
             .setColor(getColor(R.color.accent))
             .setOngoing(true)
             .setOnlyAlertOnce(true)
             .setShowWhen(false)
-            .setVisibility(Notification.VISIBILITY_PUBLIC)
-            .addAction(if (Booster.bypassed) action(R.string.turn_on, RESUME) else action(R.string.turn_off, PAUSE))
-            .addAction(action(R.string.stop, OFF))
-            .build()
+        if (Controls.noteStyle != NoteStyle.COMPACT) {
+            val views = RemoteViews(packageName, R.layout.notification).apply {
+                setTextViewText(R.id.note_title, levelText(words))
+                setTextViewText(R.id.note_text, text)
+                setInt(R.id.note_text, "setMaxLines", if (Controls.noteStyle == NoteStyle.DETAILED) 2 else 1)
+                setOnClickPendingIntent(R.id.note_down, pending(this@BoosterService, DOWN))
+                setOnClickPendingIntent(R.id.note_up, pending(this@BoosterService, UP))
+            }
+            builder.setCustomContentView(views).setCustomBigContentView(views).setStyle(Notification.DecoratedCustomViewStyle())
+        }
+        when (Controls.lockScreen) {
+            LockScreen.ALL -> builder.setVisibility(Notification.VISIBILITY_PUBLIC)
+            LockScreen.LESS -> builder.setVisibility(Notification.VISIBILITY_PRIVATE).setPublicVersion(
+                Notification.Builder(this, CHANNEL).setSmallIcon(R.drawable.ic_boost)
+                    .setContentTitle(words.say(R.string.lock_on)).setShowWhen(false).build()
+            )
+            LockScreen.NOTHING -> builder.setVisibility(Notification.VISIBILITY_SECRET)
+        }
+        for (button in Controls.noteButtons) {
+            val (label, action) = when (button) {
+                NoteButton.PAUSE -> (if (Booster.bypassed) R.string.turn_on else R.string.turn_off) to pause
+                NoteButton.STOP -> R.string.stop to TurnOff.pending(this, OFF)
+                NoteButton.PRESET -> button.label to pending(this, PRESET)
+                NoteButton.TIMER -> (if (Booster.timerMinutes == 0) R.string.timer_start else R.string.timer_more) to pending(this, TIMER)
+                NoteButton.TOO_LOUD -> button.label to pending(this, TOO_LOUD)
+                NoteButton.CANT_HEAR -> button.label to pending(this, CANT_HEAR)
+            }
+            builder.addAction(Notification.Action.Builder(null as Icon?, words.say(label), action).build())
+        }
+        return builder.build()
     }
 
     companion object {
@@ -177,6 +206,13 @@ class BoosterService : Service() {
         const val KEEP_ALIVE = "app.openbooster.KEEP_ALIVE"
         const val PAUSE = "app.openbooster.PAUSE"
         const val RESUME = "app.openbooster.RESUME"
+        const val PRESET = "app.openbooster.PRESET"
+        const val TIMER = "app.openbooster.TIMER"
+        const val TOO_LOUD = "app.openbooster.TOO_LOUD"
+        const val CANT_HEAR = "app.openbooster.CANT_HEAR"
+        /** What the timer button starts with, and what it adds after that. The texts say the same. */
+        private const val TIMER_MINUTES = 30
+        private const val MORE_MINUTES = 10
         private const val CHANNEL = "boost"
         private const val ID = 1
 

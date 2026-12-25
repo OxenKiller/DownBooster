@@ -22,6 +22,7 @@ class PanelActivity : PageActivity() {
         val page = openPage(R.string.panel_title)
         note(page, R.string.panel_hint)
         button(page, { say(R.string.preview) }) { preview.show(left = false) }
+        button(page, { say(R.string.controls_title) }) { open(ControlsActivity::class.java) }
 
         val keys = group(page, "keys", R.string.volume_keys, R.drawable.ic_volume) { say(R.string.group_keys_about) }
         toggle(keys, R.string.key_panel, { Options.keyPanel && KeyService.running != null }) { on ->
@@ -35,12 +36,22 @@ class PanelActivity : PageActivity() {
         }
         note(keys, R.string.key_shortcuts_hint)
 
+        val actions = QuickAction.entries
+        choice(keys, R.string.key_both, actions.indices.toList(), { if (KeyService.running == null) 0 else Controls.keyBoth.ordinal }, {
+            withKeys(it > 0) { Controls.keyBoth = actions[it] }
+        }) { say(actions[it].label) }
+        note(keys, R.string.key_both_hint)
+
         val sliders = group(page, "sliders", R.string.sliders, R.drawable.ic_panel) { say(R.string.group_sliders_about) }
         note(sliders, R.string.sliders_hint)
         list = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
         findViewById<ViewGroup>(sliders).addView(list)
         toggle(sliders, R.string.dual, { Options.dualSlider }) { Options.dualSlider = it }
         note(sliders, R.string.dual_hint)
+        toggle(sliders, R.string.panel_eq, { Controls.panelEq }) { Controls.panelEq = it }
+        note(sliders, R.string.panel_eq_hint)
+        toggle(sliders, R.string.panel_lock, { Controls.panelLocked }) { Controls.panelLocked = it }
+        note(sliders, R.string.panel_lock_hint)
         button(sliders, { say(R.string.dnd_access) }, {
             !getSystemService(NotificationManager::class.java).isNotificationPolicyAccessGranted
         }) { openSetting(Settings.ACTION_NOTIFICATION_POLICY_ACCESS_SETTINGS) }
@@ -65,6 +76,10 @@ class PanelActivity : PageActivity() {
         look(R.string.look_texture, R.array.panel_textures, { Options.panelTexture }) { Options.panelTexture = it }
         look(R.string.look_size, R.array.panel_sizes, { Options.panelSize }) { Options.panelSize = it }
         look(R.string.look_side, R.array.panel_sides, { Options.panelSide }) { Options.panelSide = it }
+        choice(looks, R.string.panel_time, listOf(0, 2, 4, 8, 15, 30), { Controls.panelSeconds }, { Controls.panelSeconds = it }) {
+            if (it == 0) say(R.string.panel_time_auto) else say(R.string.seconds, it)
+        }
+        note(looks, R.string.panel_time_hint)
         val exact = group(page, "panelColors", R.string.exact_colors, R.drawable.ic_look) { say(R.string.exact_panel_about) }
         for (part in Part.entries) if (part.place == Part.Place.PANEL || part.place == Part.Place.FLOAT) colorRow(exact, part)
         pinPreview(example.embed(), 0.6f, fullWidth = false)
@@ -94,7 +109,7 @@ class PanelActivity : PageActivity() {
     private fun withKeys(on: Boolean, change: () -> Unit) {
         if (!on) {
             change()
-            if (!Options.keyPanel && !Options.keyShortcuts) KeyService.running?.disableSelf()
+            if (!Options.keyPanel && !Options.keyShortcuts && Controls.keyBoth == QuickAction.NONE) KeyService.running?.disableSelf()
             return
         }
         if (KeyService.running != null) return change()
