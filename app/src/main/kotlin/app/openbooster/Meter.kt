@@ -48,6 +48,8 @@ class Meter(context: Context, private val onUpdate: () -> Unit) {
     private var flipsLeft = 0
     private var playing = false
     private var wasBypassed = false
+    /** Whether the user had paused the booster. */
+    private var wasPaused = false
     private var settledAt = 0L
 
     private val flip = object : Runnable {
@@ -73,6 +75,7 @@ class Meter(context: Context, private val onUpdate: () -> Unit) {
             failed = true
             return onUpdate()
         }
+        wasPaused = Booster.bypassed
         Booster.compare(false)
         rooms.clear()
         originals.clear()
@@ -103,7 +106,7 @@ class Meter(context: Context, private val onUpdate: () -> Unit) {
 
     private fun endComparison() {
         if (!comparing) return
-        Booster.compare(false)
+        Booster.compare(wasPaused)
         comparing = false
         playing = false
         sound.stop()

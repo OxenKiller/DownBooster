@@ -62,13 +62,15 @@
     <string name="tools_speaker_hint">Plays notes that are all equally strong and listens to which come out too loud or too quiet. Put the phone where you listen, in a quiet room. Phone microphones aren\'t measuring instruments: they have a sound of their own, which nobody can subtract here. So take the result as a starting point and trust your ears.</string>
     <string name="tools_speaker_done">This curve evens out part of what the microphone heard. Notes that are too deep for the speaker aren\'t raised.</string>
 
+    <string name="tools_privacy">What the microphone hears is only used for this result. It is not saved, and this app has no internet access.</string>
+
     <string name="tools_hearing">Compare your hearing</string>
     <string name="tools_hearing_about">Suggests a gentle curve for your ears. Not a medical test.</string>
     <string name="tools_hearing_hint">This is not a medical test and can\'t find or rule out hearing loss. If you are worried about your hearing, see a doctor.\n\nUse headphones in a quiet room. Each tone starts silent and gets louder in small steps. Tap \"I hear it\" as soon as you notice it. There are 12 short rounds. If you hear nothing, just wait. The result also depends on your headphones and is not saved.</string>
     <string name="tools_hearing_heard">I hear it</string>
     <string name="tools_hearing_early">There was nothing to hear yet. The same tone starts again.</string>
     <string name="tools_hearing_progress">Round %1$d of %2$d</string>
-    <string name="tools_hearing_done">This curve gently lifts what you noticed later than most people would.</string>
+    <string name="tools_hearing_done">This curve gently lifts the tones that you noticed late compared with your others.</string>
     <string name="tools_hearing_unsure">Some of your answers were far apart, so it may be off. A quieter room helps.</string>
 
     <string name="tools_clips">Before and after</string>
@@ -84,7 +86,7 @@
 
     <string name="tools_delay">Bluetooth delay</string>
     <string name="tools_delay_about">How late sound arrives in your headphones</string>
-    <string name="tools_delay_hint">The phone\'s speaker beeps first, then your headphones or Bluetooth speaker. The microphone hears how much later the second one is. Hold one earpiece right against the microphone at the bottom of the phone. Only the times of the beeps are kept, no sound.</string>
+    <string name="tools_delay_hint">The phone\'s speaker beeps first, then your headphones or Bluetooth speaker. The microphone hears how much later the second one is. Hold one earpiece right against the microphone at the bottom of the phone. What it hears is only used for the result and is not saved.</string>
     <string name="tools_delay_start">Measure with the microphone</string>
     <string name="tools_delay_needs">Connect Bluetooth or wired headphones first.</string>
     <string name="tools_delay_first">Listening to the phone\'s speaker.</string>

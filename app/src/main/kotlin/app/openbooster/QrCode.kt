@@ -5,11 +5,10 @@ import kotlin.math.abs
 
 /**
  * Turns text into a QR code (ISO/IEC 18004), as rows of dark and light squares. Only what a preset
- * needs: bytes, the lowest error correction, and at most [MOST_BYTES], so that a phone can still read it from a screen.
+ * needs: bytes, the lowest error correction, and at most 858 of them, so that a phone can still read it from a screen.
  */
 object QrCode {
     private const val MAX_VERSION = 20
-    const val MOST_BYTES = 858
 
     /** Error correction bytes for each block, and the number of blocks, for versions 1 to 20. */
     private val CHECKS = intArrayOf(7, 10, 15, 20, 26, 18, 20, 24, 30, 18, 20, 24, 26, 30, 22, 24, 28, 30, 28, 28)

@@ -149,22 +149,20 @@ class Voices(private val context: Context) {
     fun export(file: File, effects: List<VoiceEffect>): ByteArray = wav(changed(file, effects))
 
     private fun wav(samples: FloatArray): ByteArray {
-        val sound = ShortArray(samples.size) { (samples[it] * 32767).toInt().coerceIn(-32768, 32767).toShort() }
-        val data = ByteBuffer.allocate(sound.size * 2).order(ByteOrder.LITTLE_ENDIAN)
-        data.asShortBuffer().put(sound)
-        return header(sound.size * 2) + data.array()
+        val file = ByteBuffer.allocate(HEADER + samples.size * 2).order(ByteOrder.LITTLE_ENDIAN).put(header(samples.size * 2))
+        for (sample in samples) file.putShort((sample * 32767).toInt().coerceIn(-32768, 32767).toShort())
+        return file.array()
     }
 
     /** Soft at both ends, as a recording can start in the middle of a sound. */
     private fun changed(file: File, effects: List<VoiceEffect>) =
-        effects.fold(samples(file)) { sound, fx -> fx.apply(sound, RATE) }.copyOf().soften()
+        effects.fold(samples(file)) { sound, fx -> fx.apply(sound, RATE) }.soften()
 
     private fun samples(file: File): FloatArray {
         val bytes = file.readBytes()
         if (bytes.size <= HEADER) throw IOException("Empty recording")
-        val samples = ShortArray((bytes.size - HEADER) / 2)
-        ByteBuffer.wrap(bytes, HEADER, samples.size * 2).order(ByteOrder.LITTLE_ENDIAN).asShortBuffer().get(samples)
-        return FloatArray(samples.size) { samples[it] / 32768f }
+        val sound = ByteBuffer.wrap(bytes).order(ByteOrder.LITTLE_ENDIAN)
+        return FloatArray((bytes.size - HEADER) / 2) { sound.getShort(HEADER + 2 * it) / 32768f }
     }
 
     /** Changes and returns itself. */

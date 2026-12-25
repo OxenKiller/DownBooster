@@ -165,14 +165,15 @@ class VoiceActivity : PageActivity() {
     }
 
     override fun onRequestPermissionsResult(code: Int, permissions: Array<out String>, results: IntArray) {
-        if (results.firstOrNull() == PackageManager.PERMISSION_GRANTED) toggleRecording() else toast(R.string.voice_no_microphone)
+        if (code != ASK_MICROPHONE || results.isEmpty()) return // Empty when the question was interrupted.
+        if (results[0] == PackageManager.PERMISSION_GRANTED) toggleRecording() else toast(R.string.voice_no_microphone)
     }
 
     private fun toggleRecording() {
         if (voices.isRecording) {
             voices.stopRecording()
         } else if (checkSelfPermission(Manifest.permission.RECORD_AUDIO) != PackageManager.PERMISSION_GRANTED) {
-            return requestPermissions(arrayOf(Manifest.permission.RECORD_AUDIO), 0)
+            return requestPermissions(arrayOf(Manifest.permission.RECORD_AUDIO), ASK_MICROPHONE)
         } else {
             stopPlaying()
             window.addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON)
@@ -361,5 +362,10 @@ class VoiceActivity : PageActivity() {
             send.clipData = ClipData.newRawUri(name, uri) // Carries the permission to the chosen app.
             startActivity(Intent.createChooser(send, say(R.string.voice_share)))
         }
+    }
+
+    private companion object {
+        /** Not 0, which the question about notifications uses. */
+        const val ASK_MICROPHONE = 1
     }
 }

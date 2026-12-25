@@ -203,8 +203,9 @@ object Rules {
     private val audio by lazy { context.getSystemService(AudioManager::class.java) }
     private val front by lazy { FrontApp(context) {} }
     private val holdEnd by lazy { Later(context, handler, ::endHold) }
-    private val nextTime by lazy { Later(context, handler) { scheduled = -1; look() } }
-    private var scheduled = -1
+    private val nextTime by lazy { Later(context, handler) { scheduled = 0; look() } }
+    /** When the next rule for a time starts or ends, as in [System.currentTimeMillis], or 0. */
+    private var scheduled = 0L
 
     /** Something the user started for a while. Rules wait for it. */
     private class Hold(val end: Long, val turnOffAfter: Boolean, val why: (Context) -> String)
@@ -252,7 +253,7 @@ object Rules {
 
     private val clock = object : BroadcastReceiver() {
         override fun onReceive(c: Context, intent: Intent) {
-            scheduled = -1
+            scheduled = 0
             look()
         }
     }
@@ -260,6 +261,7 @@ object Rules {
     private fun prepare(c: Context) {
         if (!::context.isInitialized) context = c.applicationContext
         Scenes.init(context)
+        SceneVolumes.prepare(context)
     }
 
     fun start(c: Context) {
@@ -268,10 +270,9 @@ object Rules {
         started = true
         if (hold == null) place = null
         context.registerReceiver(clock, IntentFilter(Intent.ACTION_TIME_CHANGED).apply { addAction(Intent.ACTION_TIMEZONE_CHANGED) })
-        audio.registerAudioPlaybackCallback(players, handler)
         RuleHabits.start(context)
         Booster.listeners += listener
-        listen()
+        look()
     }
 
     fun stop() {
@@ -279,27 +280,45 @@ object Rules {
         started = false
         Booster.listeners -= listener
         context.unregisterReceiver(clock)
-        audio.unregisterAudioPlaybackCallback(players)
-        handler.removeCallbacks(settle)
-        handler.removeCallbacks(lookAgain)
         nextTime.cancel()
-        scheduled = -1
+        scheduled = 0
         RuleHabits.stop()
         forget()
-        playing = false
-        app = null
-        kind = null
+        watch(false)
     }
 
-    /** Reads what plays now. Android tells its kind, but not which app it is. */
+    private var watching = false
+
+    /** Android only has to tell about players while something here depends on them. */
+    private fun watch(wanted: Boolean) {
+        if (wanted == watching) return
+        watching = wanted
+        if (wanted) {
+            audio.registerAudioPlaybackCallback(players, handler)
+            readPlayers()
+        } else {
+            audio.unregisterAudioPlaybackCallback(players)
+            handler.removeCallbacks(settle)
+            handler.removeCallbacks(lookAgain)
+            playing = false
+            app = null
+            kind = null
+        }
+    }
+
     private fun listen() {
+        readPlayers()
+        look()
+        RuleHabits.heard(playing)
+    }
+
+    /** Android tells the kind of what plays now, but not which app it is. */
+    private fun readPlayers() {
         val kinds = audio.activePlaybackConfigurations.map { it.audioAttributes }.filter { it.usage in HEARD }.map(::kindOf)
         playing = kinds.isNotEmpty()
         // In silence the last one still counts, or every pause between two songs would change the sound.
         if (playing && kind !in kinds) kind = kinds.firstNotNullOfOrNull { it }
         if (playing) lookAtApp()
-        look()
-        RuleHabits.heard(playing)
     }
 
     private fun kindOf(its: AudioAttributes) = when {
@@ -340,6 +359,7 @@ object Rules {
         busy = true
         try {
             if (!Booster.on) return forget()
+            if (started) watch(RuleHabits.needsPlayers || !rulesPaused && all.any { it.on && (it.trigger == Trigger.APP || it.trigger == Trigger.KIND) })
             notice()
             choose()
             RuleHabits.look()
@@ -380,6 +400,8 @@ object Rules {
             if (active == null) overruled = best
         }
         if (best != overruled) overruled = null
+        // Another output, or a change by the user, can have ended the last rule without this.
+        if (best == null && active == null) SceneVolumes.giveBack()
         if (best == active || (best != null && best == overruled)) return
         active = best
         if (best == null) {
@@ -402,7 +424,8 @@ object Rules {
             }
             else -> null
         }
-        SceneVolumes.lend(context, if (rule.act == Act.VOLUME) mapOf(AudioManager.STREAM_MUSIC to rule.volume) else scene?.volumes.orEmpty())
+        val volumes = if (rule.act == Act.VOLUME) mapOf(AudioManager.STREAM_MUSIC to rule.volume) else scene?.volumes.orEmpty()
+        if (!SceneVolumes.lend(context, volumes)) note { it.say(R.string.volume_refused) }
         lent = new != null
         if (new != null) Booster.blendTo(new, borrow = true) else if (Booster.borrowed) Booster.giveBack()
     }
@@ -423,24 +446,39 @@ object Rules {
         place = null
         SceneVolumes.giveBack()
         nextTime.cancel()
-        scheduled = -1
+        scheduled = 0
         RuleHabits.look()
     }
 
     private fun scheduleTime() {
         val times = if (rulesPaused) emptyList() else all.filter { it.on && it.trigger == Trigger.TIME }.flatMap { listOf(it.from, it.to) }
         if (times.isEmpty()) {
-            if (scheduled >= 0) nextTime.cancel()
-            scheduled = -1
+            if (scheduled > 0) nextTime.cancel()
+            scheduled = 0
             return
         }
-        val now = Calendar.getInstance()
-        val minute = now[Calendar.HOUR_OF_DAY] * 60 + now[Calendar.MINUTE]
-        val next = times.minBy { (it - minute + 1439) % 1440 }
+        val now = System.currentTimeMillis()
+        val next = times.distinct().minOf { next(it, now) }
         if (next == scheduled) return
         scheduled = next
-        val wait = ((next - minute + 1439) % 1440 + 1) * 60_000L - now[Calendar.SECOND] * 1000L
-        nextTime.start(wait + 500)
+        nextTime.start(next - now + 500)
+    }
+
+    /** When it is [minute] of the day again. Not a sum of minutes, as days with a clock change are longer or shorter. */
+    private fun next(minute: Int, now: Long): Long = Calendar.getInstance().run {
+        fun setTime() {
+            set(Calendar.HOUR_OF_DAY, minute / 60)
+            set(Calendar.MINUTE, minute % 60)
+            set(Calendar.SECOND, 0)
+            set(Calendar.MILLISECOND, 0)
+        }
+        timeInMillis = now
+        setTime()
+        if (timeInMillis <= now) {
+            add(Calendar.DAY_OF_MONTH, 1)
+            setTime()
+        }
+        timeInMillis
     }
 
     // For a while
@@ -460,7 +498,13 @@ object Rules {
     }
 
     /** Lets the user hear [rule] for ten seconds. */
-    fun tryOut(c: Context, rule: Rule) = holdFor(c, TRY_MS, { it.say(R.string.why_try, rule.does(it)) }) { apply(rule) }
+    fun tryOut(c: Context, rule: Rule) = holdFor(c, TRY_MS, { it.say(R.string.why_try, rule.does(it)) }) {
+        apply(rule)
+        if (!Booster.on) { // It only changes a volume, but rules need the booster.
+            lent = true
+            Booster.blendTo(Booster.own, borrow = true)
+        }
+    }
 
     private fun holdFor(c: Context, ms: Long, why: (Context) -> String, change: () -> Unit) {
         prepare(c)
@@ -474,7 +518,10 @@ object Rules {
         note(why)
         holdEnd.start(ms)
         BoosterService.keepAlive(c)
-        if (!Booster.on) endedBy(null)
+        if (!Booster.on) { // Android didn't allow it.
+            endedBy(null)
+            SceneVolumes.giveBack()
+        }
         Booster.refresh()
     }
 
@@ -495,6 +542,15 @@ object Rules {
 
     fun giveWay() {
         yielding = true
+    }
+
+    /** Does [change] to the user's own sound, which isn't a choice by the user: the rule that fits goes on from there. */
+    fun goOn(change: () -> Unit) {
+        busy = true
+        endedBy(null)
+        change()
+        busy = false
+        look()
     }
 
     /** Before the child lock or guest mode starts: everything back to the user's own. */

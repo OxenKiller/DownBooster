@@ -71,17 +71,20 @@ object RuleDevices {
         write(names = names + (place to name.take(80)))
     }
 
+    /** Reads the user's sound again. A rule that changed it goes on afterwards, as nobody chose another sound. */
+    private fun reload() = if (Booster.borrowed) Rules.goOn(Booster::giveBack) else Booster.giveBack()
+
     /** Null for no limit. */
     fun setLimit(place: String, db: Int?) {
         read()
         write(limits = if (db == null) limits - place else limits + (place to db))
-        if (place == Booster.place) Booster.giveBack()
+        if (place == Booster.place) reload()
     }
 
     /** From now on [place] uses the sound of [other], and the lower limit of the two. */
     fun merge(place: String, other: String) {
         read()
-        Booster.giveBack() // Saves the sound first.
+        reload() // Saves the sound first.
         val lower = listOfNotNull(limits[place], limits[other]).minOrNull()
         write(
             names - place, if (lower == null) limits else limits - place + (other to lower),
@@ -89,7 +92,7 @@ object RuleDevices {
         )
         Rules.all = Rules.all.map { if (it.trigger == Trigger.DEVICE && it.value == place) it.copy(value = other) else it }
         Booster.forgetDevice(place)
-        Booster.giveBack()
+        reload()
     }
 
     /** Gives the devices that share the sound of [place] their own again. They start with a copy of it. */
@@ -97,13 +100,13 @@ object RuleDevices {
         val its = sharing(place)
         write(limits = limits + its.mapNotNull { other -> limits[place]?.let { other to it } }, shared = shared - its.toSet())
         its.forEach { Booster.copySound(place, it) }
-        Booster.giveBack()
+        reload()
     }
 
     fun forget(place: String) {
         read()
         write(names - place, limits - place, shared.filterValues { it != place })
         Booster.forgetDevice(place)
-        if (place == Booster.place) Booster.giveBack()
+        if (place == Booster.place) reload()
     }
 }

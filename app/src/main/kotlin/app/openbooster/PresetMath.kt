@@ -1,14 +1,9 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 package app.openbooster
 
-import kotlin.math.PI
-import kotlin.math.abs
 import kotlin.math.ceil
-import kotlin.math.cos
 import kotlin.math.log10
 import kotlin.math.pow
-import kotlin.math.sin
-import kotlin.math.sqrt
 import kotlin.random.Random
 
 /** How a curve sounds, in one word. The order is that of R.array.preset_feels. */
@@ -80,48 +75,7 @@ object PresetMath {
         return found.ifEmpty { listOf(Feel.EVEN) }
     }
 
-    /** One filter of a parametric equalizer. */
-    class Filter(val kind: Kind, val hz: Float, val db: Float, val q: Float) {
-        enum class Kind { PEAK, LOW_SHELF, HIGH_SHELF }
-
-        private val a = 10.0.pow(db / 40.0)
-        private val w = 2 * PI * hz / RATE
-        private val alpha = sin(w) / (2 * q)
-        private val c = cos(w)
-        private val slope = 2 * sqrt(a) * alpha
-        /** The formulas from Robert Bristow-Johnson's Audio EQ Cookbook. */
-        private val above = when (kind) {
-            Kind.PEAK -> listOf(1 + alpha * a, -2 * c, 1 - alpha * a)
-            Kind.LOW_SHELF -> listOf(a * (a + 1 - (a - 1) * c + slope), 2 * a * (a - 1 - (a + 1) * c), a * (a + 1 - (a - 1) * c - slope))
-            Kind.HIGH_SHELF -> listOf(a * (a + 1 + (a - 1) * c + slope), -2 * a * (a - 1 + (a + 1) * c), a * (a + 1 + (a - 1) * c - slope))
-        }
-        private val below = when (kind) {
-            Kind.PEAK -> listOf(1 + alpha / a, -2 * c, 1 - alpha / a)
-            Kind.LOW_SHELF -> listOf(a + 1 + (a - 1) * c + slope, -2 * (a - 1 + (a + 1) * c), a + 1 + (a - 1) * c - slope)
-            Kind.HIGH_SHELF -> listOf(a + 1 - (a - 1) * c + slope, 2 * (a - 1 - (a + 1) * c), a + 1 - (a - 1) * c - slope)
-        }
-
-        /** What it adds at [hz], in dB. */
-        fun at(hz: Float): Double {
-            val turn = 2 * PI * hz / RATE
-            fun power(k: List<Double>): Double {
-                val real = k[0] + k[1] * cos(turn) + k[2] * cos(2 * turn)
-                val other = k[1] * sin(turn) + k[2] * sin(2 * turn)
-                return real * real + other * other
-            }
-            return 10 * log10(power(above) / power(below))
-        }
-    }
-
-    private const val RATE = 48000.0
-
     /** The curve of several filters together. */
-    fun curve(filters: List<Filter>, preamp: Float, bands: EqBands): List<Float> =
-        bands.hz.map { hz ->
-            val db = preamp + filters.sumOf { it.at(minOf(hz, 20000f)) }.toFloat()
-            (Math.round(db * 2) / 2f).coerceIn(bands.minDb, bands.maxDb)
-        }
-
-    /** Whether two curves can't be told apart. */
-    fun same(a: List<Float>, b: List<Float>) = a.size == b.size && a.indices.all { abs(a[it] - b[it]) < 0.01f }
+    fun curve(filters: Filters, bands: EqBands): List<Float> =
+        bands.hz.map { hz -> (Math.round(filters.db(hz) * 2) / 2f).coerceIn(bands.minDb, bands.maxDb) }
 }
