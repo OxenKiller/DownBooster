@@ -34,7 +34,7 @@ import android.widget.TextView
 import android.widget.Toast
 import java.io.IOException
 
-class MainActivity : BoostPage() {
+open class MainActivity : ExtrasPage() {
 
     private val spectrum by lazy { findViewById<SpectrumView>(R.id.spectrum) }
     /** Percent for each button: up to 100 is media volume, above that is boost. */
@@ -42,8 +42,6 @@ class MainActivity : BoostPage() {
         R.id.q0 to 0, R.id.q30 to 30, R.id.q60 to 60, R.id.q100 to 100,
         R.id.q125 to 125, R.id.q150 to 150, R.id.q175 to 175, R.id.q200 to 200,
     )
-    /** Its button's id. */
-    private var tab = 0
     private var warning: AlertDialog? = null
     private val askLater = Runnable { askIfAudible() }
     private var waitingForOverlay = false
@@ -71,7 +69,7 @@ class MainActivity : BoostPage() {
         }
         Tab.entries.forEach { click(it.button) { openTab(it.button) } }
         addBoost()
-        openTab(savedInstanceState?.getInt("tab") ?: Options.tabs.first().button)
+        openTab(savedInstanceState?.getInt("tab") ?: (Looks.firstTab ?: Options.tabs.first()).button)
     }
 
     /** Fill the pages other than the first one. Each waits until it is opened, so that the app starts faster. */
@@ -146,7 +144,7 @@ class MainActivity : BoostPage() {
 
     override val playerFits get() = (tab == R.id.tab_boost || tab == R.id.tab_eq) && resources.configuration.screenHeightDp >= 480
 
-    private fun openTab(id: Int) {
+    override fun openTab(id: Int) {
         if (id != R.id.tab_check && meter.running) meter.stop()
         if (id != tab) findViewById<View>(R.id.scroll).scrollTo(0, 0)
         tab = id
@@ -318,13 +316,7 @@ class MainActivity : BoostPage() {
         val more = group(R.id.eq_more, "eqMore", R.string.group_eq_more, R.drawable.ic_saved) { say(R.string.group_eq_more_about) }
         bandCount(more)
         note(more, R.string.eq_bands_hint)
-        slider(more, R.string.balance, -100..100, 5, { Booster.sound.balance }, { set(Booster.sound.copy(balance = it)) }) {
-            when {
-                it < 0 -> say(R.string.balance_left, -it)
-                it > 0 -> say(R.string.balance_right, it)
-                else -> say(R.string.balance_center)
-            }
-        }
+        balance(more)
         if (Booster.eqBands != null) {
             button(more, { say(R.string.manage) }) { Booster.eqBands?.let(::manageCurves) }
             button(more, { say(R.string.import_file) }) { pickFile(Intent.ACTION_OPEN_DOCUMENT, "*/*", IMPORT) }
@@ -479,6 +471,8 @@ class MainActivity : BoostPage() {
             button(look, { say(R.string.vibe_title) }) { open(VibrationActivity::class.java) }
         }
 
+        addEasier()
+
         val tools = card("tools", R.string.group_tools, R.drawable.ic_apps, R.string.group_tools_about)
         whenOpen(tools) {
             button(tools, { say(R.string.together_title) }) { open(TogetherActivity::class.java) }
@@ -500,6 +494,8 @@ class MainActivity : BoostPage() {
             }
         }
 
+        addFun()
+        addOpenAll()
         button(R.id.page_settings, { say(R.string.reset_app) }) {
             AlertDialog.Builder(this)
                 .setTitle(R.string.reset_app)
@@ -655,7 +651,7 @@ class MainActivity : BoostPage() {
         sheet.window?.apply {
             setBackgroundDrawable(ColorDrawable(Color.TRANSPARENT))
             setGravity(Gravity.BOTTOM)
-            setWindowAnimations(R.style.SheetMotion)
+            setWindowAnimations(if (Motion.less(context)) 0 else R.style.SheetMotion)
             val screen = resources.displayMetrics
             setLayout(ViewGroup.LayoutParams.MATCH_PARENT, screen.heightPixels * 3 / 4)
         }
@@ -804,7 +800,6 @@ class MainActivity : BoostPage() {
         private const val MAX_FILE = 1_000_000
         private val BOOST_STEPS = listOf(5, 10, 20, 30, 50)
         private val VOLUME_STEPS = listOf(1, 2, 3, 5)
-        private val TIMERS = listOf(0, 15, 30, 45, 60, 90)
         private val BASS_LEVELS = listOf(6, 12, 18, 24)
     }
 }

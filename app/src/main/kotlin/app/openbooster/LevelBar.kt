@@ -19,6 +19,7 @@ import android.view.ViewConfiguration
 import android.view.accessibility.AccessibilityEvent
 import android.view.accessibility.AccessibilityNodeInfo
 import android.view.accessibility.AccessibilityNodeInfo.AccessibilityAction
+import android.widget.ProgressBar
 import android.widget.SeekBar
 import kotlin.math.abs
 import kotlin.math.roundToInt
@@ -57,11 +58,14 @@ class LevelBar(context: Context, attrs: AttributeSet?, accent: Int?) : View(cont
         set(new) {
             if (field == new) return
             field = new
-            if (Build.VERSION.SDK_INT >= 30) stateDescription = new
+            tell()
             invalidate()
         }
     var smallText = ""
-        set(new) { if (field != new) { field = new; invalidate() } }
+        set(new) { if (field != new) { field = new; tell(); invalidate() } }
+    /** Read aloud instead of the texts, where those say little without seeing the bar. */
+    var spoken: String? = null
+        set(new) { if (field != new) { field = new; tell() } }
     var name = ""
         set(new) { if (field != new) { field = new; invalidate() } }
     var lit = true
@@ -93,6 +97,12 @@ class LevelBar(context: Context, attrs: AttributeSet?, accent: Int?) : View(cont
 
     init {
         isFocusable = true
+    }
+
+    private val state get() = spoken ?: if (smallText.isEmpty()) text else "$text, $smallText"
+
+    private fun tell() {
+        if (Build.VERSION.SDK_INT >= 30) stateDescription = state
     }
 
     private val part get() = if (max <= min) 0f else ((value - min).toFloat() / (max - min)).coerceIn(0f, 1f)
@@ -256,7 +266,10 @@ class LevelBar(context: Context, attrs: AttributeSet?, accent: Int?) : View(cont
         if (target == value) return
         if (palette != null) value = target // Nobody else keeps it up to date while sliding.
         onSlide(target)
-        if (target != felt) Vibes.turned(context, (target - min) / (max - min).toFloat())
+        if (target != felt) {
+            Vibes.turned(context, (target - min) / (max - min).toFloat())
+            KnobSound.turned(context)
+        }
         felt = target
     }
 
@@ -265,31 +278,41 @@ class LevelBar(context: Context, attrs: AttributeSet?, accent: Int?) : View(cont
         when (code) {
             KeyEvent.KEYCODE_DPAD_RIGHT, KeyEvent.KEYCODE_PLUS -> slideTo(value + 1)
             KeyEvent.KEYCODE_DPAD_LEFT, KeyEvent.KEYCODE_MINUS -> slideTo(value - 1)
+            KeyEvent.KEYCODE_PAGE_UP -> slideTo(value + bigStep)
+            KeyEvent.KEYCODE_PAGE_DOWN -> slideTo(value - bigStep)
+            KeyEvent.KEYCODE_MOVE_HOME -> slideTo(min) // But no key for the loudest.
             else -> return super.onKeyDown(code, event)
         }
         onRelease()
         return true
     }
 
-    override fun getAccessibilityClassName(): CharSequence = SeekBar::class.java.name
+    private val bigStep get() = maxOf(1, (max - min) / 20)
+
+    override fun getAccessibilityClassName(): CharSequence = (if (readOnly) ProgressBar::class.java else SeekBar::class.java).name
 
     override fun onInitializeAccessibilityNodeInfo(info: AccessibilityNodeInfo) {
         super.onInitializeAccessibilityNodeInfo(info)
-        if (Build.VERSION.SDK_INT < 30) info.contentDescription = "$contentDescription, $text"
-        if (!isEnabled || readOnly) return
+        if (Build.VERSION.SDK_INT < 30) info.contentDescription = "$contentDescription, $state"
         info.rangeInfo = AccessibilityNodeInfo.RangeInfo.obtain(
             AccessibilityNodeInfo.RangeInfo.RANGE_TYPE_INT, min.toFloat(), max.toFloat(), value.toFloat()
         )
+        if (!isEnabled || readOnly) return
         if (value < max) info.addAction(AccessibilityAction.ACTION_SCROLL_FORWARD)
         if (value > min) info.addAction(AccessibilityAction.ACTION_SCROLL_BACKWARD)
         info.addAction(AccessibilityAction.ACTION_SET_PROGRESS)
     }
 
+    override fun onInitializeAccessibilityEvent(event: AccessibilityEvent) {
+        super.onInitializeAccessibilityEvent(event)
+        event.itemCount = max - min
+        event.currentItemIndex = value - min
+    }
+
     override fun performAccessibilityAction(action: Int, arguments: Bundle?): Boolean {
-        val step = maxOf(1, (max - min) / 20)
         val new = if (!isEnabled || readOnly) null else when (action) {
-            AccessibilityNodeInfo.ACTION_SCROLL_FORWARD -> value + step
-            AccessibilityNodeInfo.ACTION_SCROLL_BACKWARD -> value - step
+            AccessibilityNodeInfo.ACTION_SCROLL_FORWARD -> value + bigStep
+            AccessibilityNodeInfo.ACTION_SCROLL_BACKWARD -> value - bigStep
             AccessibilityAction.ACTION_SET_PROGRESS.id ->
                 arguments?.getFloat(AccessibilityNodeInfo.ACTION_ARGUMENT_PROGRESS_VALUE)?.roundToInt()
             else -> null

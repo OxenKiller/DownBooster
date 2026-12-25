@@ -39,12 +39,12 @@ class KnobView(context: Context, attrs: AttributeSet?) : View(context, attrs) {
         set(new) {
             if (field == new) return
             field = new
-            if (Build.VERSION.SDK_INT >= 30) stateDescription = new
+            tell()
             invalidate()
         }
     /** Small, below [text]. */
     var smallText = ""
-        set(new) { if (field != new) { field = new; invalidate() } }
+        set(new) { if (field != new) { field = new; tell(); invalidate() } }
     /** Instead of the color of the bass dials. */
     var accent: Int? = Theme.exact(context, Part.DIALS)
         set(new) { if (field != new) { field = new; invalidate() } }
@@ -68,6 +68,14 @@ class KnobView(context: Context, attrs: AttributeSet?) : View(context, attrs) {
         isClickable = true
     }
 
+    private val spoken get() = if (smallText.isEmpty()) text else "$text, $smallText"
+
+    private fun tell() {
+        if (Build.VERSION.SDK_INT >= 30) stateDescription = spoken
+    }
+
+    private val painter = Looks.knob.takeIf { it != KnobStyle.PLAIN }?.let { KnobPainter(context, it) }
+
     private val radius get() = min(width - paddingLeft - paddingRight, height - paddingTop - paddingBottom) / 2f * 0.95f
 
     override fun onDraw(canvas: Canvas) {
@@ -78,22 +86,24 @@ class KnobView(context: Context, attrs: AttributeSet?) : View(context, attrs) {
         val color = if (on) accent ?: context.themeColor(R.attr.obAccent) else context.themeColor(R.attr.obTextDim)
         val part = if (max == 0) 0f else value.toFloat() / max
         val track = context.themeColor(R.attr.obTrack)
-        ring.strokeWidth = r * 0.055f
-        for (i in 0..MARKS) {
-            ring.color = if (on && i > 0 && i <= part * MARKS + 0.01f) color else track
-            line(canvas, START + SWEEP * i / MARKS, r * 0.9f, r * 1.02f)
+        if (painter != null) painter.draw(canvas, x, y, r, part, color, on) else {
+            ring.strokeWidth = r * 0.055f
+            for (i in 0..MARKS) {
+                ring.color = if (on && i > 0 && i <= part * MARKS + 0.01f) color else track
+                line(canvas, START + SWEEP * i / MARKS, r * 0.9f, r * 1.02f)
+            }
+            body.color = track
+            canvas.drawCircle(x, y, r * 0.74f, body)
+            ring.color = color
+            ring.strokeWidth = r * 0.09f
+            line(canvas, START + SWEEP * part, r * 0.5f, r * 0.63f)
         }
-        body.color = track
-        canvas.drawCircle(x, y, r * 0.74f, body)
-        ring.color = color
-        ring.strokeWidth = r * 0.09f
-        line(canvas, START + SWEEP * part, r * 0.5f, r * 0.63f)
-        letters.color = context.themeColor(if (on) R.attr.obText else R.attr.obTextDim)
+        letters.color = painter?.ink ?: context.themeColor(if (on) R.attr.obText else R.attr.obTextDim)
         letters.textSize = r * 0.3f
         letters.textSize *= min(1f, r * 0.85f / letters.measureText(text).coerceAtLeast(1f))
         canvas.drawText(text, x, y - (letters.ascent() + letters.descent()) / 2, letters)
         if (smallText.isNotEmpty()) {
-            letters.color = context.themeColor(R.attr.obTextDim)
+            letters.color = painter?.smallInk ?: context.themeColor(R.attr.obTextDim)
             letters.textSize = r * 0.13f
             canvas.drawText(smallText, x, y + r * 0.34f, letters)
         }
@@ -171,6 +181,7 @@ class KnobView(context: Context, attrs: AttributeSet?) : View(context, attrs) {
         value = target
         onTurn(target)
         Vibes.turned(context, target / max.toFloat())
+        KnobSound.turned(context)
     }
 
     private val bigStep get() = maxOf(1, max / 20)
@@ -180,6 +191,9 @@ class KnobView(context: Context, attrs: AttributeSet?) : View(context, attrs) {
         when (code) {
             KeyEvent.KEYCODE_DPAD_RIGHT, KeyEvent.KEYCODE_PLUS -> turnTo(value + 1)
             KeyEvent.KEYCODE_DPAD_LEFT, KeyEvent.KEYCODE_MINUS -> turnTo(value - 1)
+            KeyEvent.KEYCODE_PAGE_UP -> turnTo(value + bigStep)
+            KeyEvent.KEYCODE_PAGE_DOWN -> turnTo(value - bigStep)
+            KeyEvent.KEYCODE_MOVE_HOME -> turnTo(0) // But no key for the loudest.
             else -> return super.onKeyDown(code, event)
         }
         onRelease()
@@ -190,7 +204,7 @@ class KnobView(context: Context, attrs: AttributeSet?) : View(context, attrs) {
 
     override fun onInitializeAccessibilityNodeInfo(info: AccessibilityNodeInfo) {
         super.onInitializeAccessibilityNodeInfo(info)
-        if (Build.VERSION.SDK_INT < 30) info.contentDescription = "$contentDescription, $text"
+        if (Build.VERSION.SDK_INT < 30) info.contentDescription = "$contentDescription, $spoken"
         info.isClickable = false
         info.removeAction(AccessibilityAction.ACTION_CLICK)
         if (!isEnabled) return
@@ -200,6 +214,12 @@ class KnobView(context: Context, attrs: AttributeSet?) : View(context, attrs) {
         if (value < max) info.addAction(AccessibilityAction.ACTION_SCROLL_FORWARD)
         if (value > 0) info.addAction(AccessibilityAction.ACTION_SCROLL_BACKWARD)
         info.addAction(AccessibilityAction.ACTION_SET_PROGRESS)
+    }
+
+    override fun onInitializeAccessibilityEvent(event: AccessibilityEvent) {
+        super.onInitializeAccessibilityEvent(event)
+        event.itemCount = max
+        event.currentItemIndex = value
     }
 
     override fun performAccessibilityAction(action: Int, arguments: Bundle?): Boolean {
@@ -221,9 +241,9 @@ class KnobView(context: Context, attrs: AttributeSet?) : View(context, attrs) {
         return super.performAccessibilityAction(action, arguments)
     }
 
-    private companion object {
+    companion object {
         const val START = 135f
         const val SWEEP = 270f
-        const val MARKS = 24
+        private const val MARKS = 24
     }
 }

@@ -34,12 +34,13 @@ object Reset {
             keep.forEach { (key, value) -> if (value != null) putString(key, value) }
         }.commit()
         listOf(c.filesDir, c.cacheDir, c.codeCacheDir).forEach { folder -> folder.listFiles().orEmpty().forEach { it.deleteRecursively() } }
+        if (AppIcon.chosen(c) != AppIcon.BARS) AppIcon.choose(c, AppIcon.BARS)
         then(c)
         BoosterWidget.refresh(c)
         if (Build.VERSION.SDK_INT >= 33) c.getSystemService(LocaleManager::class.java).applicationLocales = LocaleList.getEmptyLocaleList()
 
         // Nothing may run in between, as it could save something again.
-        screen.startActivity(Intent.makeRestartActivityTask(ComponentName(c, MainActivity::class.java)))
+        screen.startActivity(Intent.makeRestartActivityTask(ComponentName(c, HomeActivity::class.java)))
         exitProcess(0)
     }
 }

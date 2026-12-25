@@ -15,22 +15,33 @@ import kotlin.math.hypot
 import kotlin.math.pow
 import kotlin.math.sqrt
 
-/** Optional bars that follow the music. Android measures them before the boost is added. */
+/** Optional bars, or another picture, that follow the music. Android measures them before the boost is added. */
 class SpectrumView(context: Context, attrs: AttributeSet?) : View(context, attrs) {
     private val paint = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = Theme.exact(context, Part.SPECTRUM) ?: context.themeColor(R.attr.obAccent) }
+    private val style = Looks.spectrum
+    private val painter = if (style == SpectrumStyle.BARS) null else SpectrumPainter(context, style, paint.color)
+    private val calm = Motion.less(context)
     private val bars = FloatArray(BARS)
     /** What is on screen: glides to [bars] on every frame, as those change only 20 times a second. */
     private val drawn = FloatArray(BARS)
     private var drawnAt = 0L
     private var visualizer: Visualizer? = null
     private var fft = ByteArray(0)
+    private val loudness = Visualizer.MeasurementPeakRms()
+    /** In dB below the loudest that is possible, like what is on screen. */
+    private var peak = SpectrumPainter.SILENT
+    private var average = SpectrumPainter.SILENT
+    private var drawnPeak = peak
+    private var drawnAverage = average
 
     private val tick = object : Runnable {
         override fun run() {
             val source = visualizer ?: return
-            if (source.getFft(fft) == Visualizer.SUCCESS) measure(source.samplingRate / 1000)
-            if (!bars.contentEquals(drawn)) invalidate() // Nothing to draw in silence.
-            postDelayed(this, 50)
+            if (style.levels) {
+                if (source.getMeasurementPeakRms(loudness) == Visualizer.SUCCESS) measureLoudness()
+            } else if (source.getFft(fft) == Visualizer.SUCCESS) measure(source.samplingRate / 1000)
+            if (!bars.contentEquals(drawn) || peak != drawnPeak || average != drawnAverage) invalidate() // Nothing to draw in silence.
+            postDelayed(this, if (calm) 300 else 50)
         }
     }
 
@@ -42,6 +53,7 @@ class SpectrumView(context: Context, attrs: AttributeSet?) : View(context, attrs
                 captureSize = Visualizer.getCaptureSizeRange()[1]
                 scalingMode = Visualizer.SCALING_MODE_NORMALIZED
                 fft = ByteArray(captureSize)
+                if (style.levels) measurementMode = Visualizer.MEASUREMENT_MODE_PEAK_RMS
                 enabled = true
             }
         } catch (e: RuntimeException) {
@@ -59,14 +71,37 @@ class SpectrumView(context: Context, attrs: AttributeSet?) : View(context, attrs
         visualizer = null
         bars.fill(0f)
         drawn.fill(0f)
+        peak = SpectrumPainter.SILENT
+        average = peak
+        drawnPeak = peak
+        drawnAverage = peak
         invalidate()
     }
+
+    override fun onMeasure(widthSpec: Int, heightSpec: Int) =
+        if (painter == null) super.onMeasure(widthSpec, heightSpec)
+        else setMeasuredDimension(MeasureSpec.getSize(widthSpec), (style.height * resources.displayMetrics.density).toInt())
 
     /** Made-up bars, for a preview without listening. */
     fun showExample() {
         for (i in bars.indices) bars[i] = 0.35f + 0.3f * kotlin.math.sin(i * 0.9f)
         bars.copyInto(drawn)
+        example = true
+        peak = -8f
+        average = -20f
+        drawnPeak = peak
+        drawnAverage = average
         invalidate()
+    }
+
+    private var example = false
+
+    /** The peak jumps up and sinks slowly, so that it can be read. The average is Android's own for each moment, evened out. */
+    private fun measureLoudness() {
+        val top = (loudness.mPeak / 100f).coerceIn(SpectrumPainter.SILENT, 0f)
+        val now = (loudness.mRms / 100f).coerceIn(SpectrumPainter.SILENT, 0f)
+        peak = maxOf(top, peak - 0.6f, SpectrumPainter.SILENT)
+        average = if (now <= SpectrumPainter.SILENT && average < SpectrumPainter.SILENT + 1) now else average + (now - average) * 0.3f
     }
 
     private fun measure(rate: Int) {
@@ -83,7 +118,11 @@ class SpectrumView(context: Context, attrs: AttributeSet?) : View(context, attrs
 
     override fun onDraw(canvas: Canvas) {
         val slot = width / BARS.toFloat()
-        if (glide()) postInvalidateOnAnimation()
+        val moving = glide()
+        // Some pictures move by themselves, but only while there is something to hear.
+        val alive = style.alive && !calm && !example && (average > SpectrumPainter.SILENT || drawn.any { it > 0 })
+        if (moving || alive) postInvalidateOnAnimation()
+        if (painter != null) return painter.draw(canvas, width.toFloat(), height.toFloat(), drawn, drawnPeak, drawnAverage, SystemClock.uptimeMillis())
         drawn.forEachIndexed { i, h ->
             canvas.drawRect(i * slot + slot * 0.15f, height * (1 - h) - 2, (i + 1) * slot - slot * 0.15f, height.toFloat(), paint)
         }
@@ -92,7 +131,7 @@ class SpectrumView(context: Context, attrs: AttributeSet?) : View(context, attrs
     /** Moves the bars on by the time since the last frame. Returns true while they are still moving. */
     private fun glide(): Boolean {
         val now = SystemClock.uptimeMillis()
-        val part = 1 - exp(-(now - drawnAt).coerceIn(0, 50) / 30f)
+        val part = if (calm) 1f else 1 - exp(-(now - drawnAt).coerceIn(0, 50) / 30f)
         drawnAt = now
         var moving = false
         for (i in drawn.indices) {
@@ -102,7 +141,9 @@ class SpectrumView(context: Context, attrs: AttributeSet?) : View(context, attrs
                 moving = true
             }
         }
-        return moving
+        drawnPeak = if (abs(peak - drawnPeak) > 0.05f) drawnPeak + (peak - drawnPeak) * part else peak
+        drawnAverage = if (abs(average - drawnAverage) > 0.05f) drawnAverage + (average - drawnAverage) * part else average
+        return moving || peak != drawnPeak || average != drawnAverage
     }
 
     private companion object {

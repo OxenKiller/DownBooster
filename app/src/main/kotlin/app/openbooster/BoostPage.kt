@@ -47,7 +47,32 @@ abstract class BoostPage : PageActivity() {
         }
         Section.BASS -> bassKnobs(R.id.section_bass)
         Section.MAX -> choice(R.id.section_max, R.string.max_boost, MAX_BOOSTS, { Booster.maxBoost }, { Booster.changeSettings(maxBoost = it) }) { db(it) }
+        Section.TIMER -> {
+            choice(section.view, R.string.timer, TIMERS, { Booster.timerMinutes }, Booster::setTimer, { Booster.on }) {
+                if (it > 0) say(R.string.minutes, it) else say(R.string.off)
+            }
+        }
+        Section.BALANCE -> balance(section.view)
+        Section.VOICES -> if (Effects.canClearVoices) toggle(section.view, R.string.clear_voices, { Booster.sound.voices }) { set(Booster.sound.copy(voices = it)) } else {
+            note(section.view, R.string.voices_missing)
+            Unit
+        }
+        Section.MEMORY -> toggle(section.view, R.string.memory, { Booster.memory }) { Booster.changeSettings(memory = it) }
         Section.KNOB, Section.SPECTRUM, Section.QUICK -> Unit
+    }
+
+    /** The place for a setting that is also on another page. Made here, as few people want one. */
+    private fun pinned(section: Section): View = LinearLayout(this).apply {
+        id = section.view
+        orientation = LinearLayout.VERTICAL
+    }
+
+    protected fun balance(parent: Int) = slider(parent, R.string.balance, -100..100, 5, { Booster.sound.balance }, { set(Booster.sound.copy(balance = it)) }) {
+        when {
+            it < 0 -> say(R.string.balance_left, -it)
+            it > 0 -> say(R.string.balance_right, it)
+            else -> say(R.string.balance_center)
+        }
     }
 
     /** False on pages that don't need the player buttons. */
@@ -78,9 +103,9 @@ abstract class BoostPage : PageActivity() {
         if (wanted == arranged) return
         arranged = wanted
         val page = findViewById<ViewGroup>(R.id.page_boost)
-        val views = Section.entries.associateWith { sectionViews.getOrPut(it) { page.findViewById(it.view) } }
-        views.values.forEach(page::removeView)
-        wanted.forEachIndexed { i, section -> page.addView(views.getValue(section), i) }
+        val views = Section.entries.associateWith { sectionViews.getOrPut(it) { page.findViewById(it.view) ?: pinned(it) } }
+        views.values.forEach { (it.parent as? ViewGroup)?.removeView(it) }
+        Layouts.place(page, wanted.map(views::getValue))
         // Only now, because they are looked up on the page.
         for (section in wanted) if (filled.add(section)) fill?.invoke(section)
     }
@@ -122,8 +147,9 @@ abstract class BoostPage : PageActivity() {
         boost.accent = Theme.exact(this, Part.BOOST)
         boost.max = Booster.maxBoost * 2
         boost.value = Math.round(sound.boost * 2)
-        boost.text = say(R.string.db, sound.boost)
-        boost.smallText = say(R.string.percent, 100 + Math.round(sound.boost * 100 / Booster.maxBoost))
+        val (level, small) = boostTexts(sound.boost)
+        boost.text = level
+        boost.smallText = small
         boost.lit = Booster.on && !Booster.bypassed
         boostDial.accent = Theme.exact(this, Part.BOOST)
         boostDial.max = boost.max
@@ -326,6 +352,7 @@ abstract class BoostPage : PageActivity() {
     fun db(value: Int) = say(R.string.db, value.toFloat())
 
     companion object {
+        val TIMERS = listOf(0, 15, 30, 45, 60, 90)
         val MAX_BOOSTS = listOf(5, 10, 12, 15, 20, 25, 30)
         /** In dp. */
         private val EQ_HEIGHTS = listOf(160, 230, 310)

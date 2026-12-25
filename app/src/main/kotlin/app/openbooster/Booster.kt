@@ -146,6 +146,7 @@ object Booster {
         context = c.applicationContext
         prefs = context.getSharedPreferences("booster", Context.MODE_PRIVATE)
         Options.init(context)
+        Looks.init(context)
         audio = context.getSystemService(AudioManager::class.java)
         maxBoost = prefs.getInt("maxBoost", maxBoost)
         engine = Engine.entries.find { it.name == prefs.getString("engine", null) } ?: engine

@@ -139,7 +139,7 @@ class BoosterService : Service() {
     private fun notification(): Notification {
         val words = words
         val open = PendingIntent.getActivity(
-            this, 0, Intent(this, MainActivity::class.java), PendingIntent.FLAG_IMMUTABLE
+            this, 0, Intent(this, HomeActivity::class.java), PendingIntent.FLAG_IMMUTABLE
         )
         fun action(label: Int, action: String) = Notification.Action.Builder(
             null as Icon?, words.say(label), pending(this, action)

@@ -28,19 +28,39 @@ class CustomizeActivity : BoostPage() {
         note(tabs, R.string.tabs_hint)
         tabList = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
         findViewById<ViewGroup>(tabs).addView(tabList)
+        val first = listOf<Tab?>(null) + Tab.entries
+        choice(tabs, R.string.first_tab, first.indices.toList(), { first.indexOf(Looks.firstTab) }, { Looks.firstTab = first[it] }) {
+            first.getOrNull(it)?.let { tab -> say(tab.label) } ?: say(R.string.first_in_row)
+        }
         val parts = group(page, "parts", R.string.parts, R.drawable.ic_boost) { say(R.string.parts_about) }
         val shapes = resources.getStringArray(R.array.boost_shapes)
         choice(parts, R.string.section_knob, listOf(0, 1), { if (Options.boostBar) 1 else 0 }, { Options.boostBar = it == 1 }) { shapes[it] }
+        choice(parts, R.string.knob_style, KnobStyle.entries.indices.toList(), { Looks.knob.ordinal }, {
+            Looks.knob = KnobStyle.entries[it]
+            recreate()
+        }) { say(KnobStyle.entries[it].label) }
         toggle(parts, R.string.section_player, { Options.playerBar }) { Options.playerBar = it }
         toggle(parts, R.string.spectrum, ::spectrumOn, ::setSpectrum)
         note(parts, R.string.spectrum_hint)
+        val pictures = SpectrumStyle.entries.filter { it.available }
+        choice(parts, R.string.spectrum_style, pictures.indices.toList(), { pictures.indexOf(Looks.spectrum) }, {
+            Looks.spectrum = pictures[it]
+            recreate()
+        }, ::spectrumOn) { say((pictures.getOrNull(it) ?: SpectrumStyle.BARS).label) }
+        note(parts, R.string.spectrum_style_hint)
         list = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
         findViewById<ViewGroup>(parts).addView(list)
-        button(page, { say(R.string.customize_reset) }, { shown(Options.sections) != shown(Options.DEFAULT_SECTIONS) || Options.tabs != Tab.entries || Options.boostBar || !Options.playerBar }) {
+        button(page, { say(R.string.customize_reset) }, { shown(Options.sections) != shown(Options.DEFAULT_SECTIONS) || Options.tabs != Tab.entries || Options.boostBar || !Options.playerBar || restyled() || Looks.firstTab != null }) {
             Options.sections = Options.DEFAULT_SECTIONS
             Options.tabs = Tab.entries
             Options.boostBar = false
             Options.playerBar = true
+            Looks.firstTab = null
+            if (restyled()) {
+                Looks.knob = KnobStyle.PLAIN
+                Looks.spectrum = SpectrumStyle.BARS
+                recreate()
+            }
         }
 
         pinCopy(spectrum = ::spectrumOn).let { (scroller, picture) ->
@@ -49,6 +69,8 @@ class CustomizeActivity : BoostPage() {
         }
         addSections {}
     }
+
+    private fun restyled() = Looks.knob != KnobStyle.PLAIN || Looks.spectrum != SpectrumStyle.BARS
 
     private var eqList: LinearLayout? = null
     private var listedEq: List<EqPart>? = null

@@ -44,6 +44,10 @@ enum class Section(val label: Int, val view: Int) {
     RING(R.string.slot_ring, R.id.section_ring),
     NOTIFICATION(R.string.slot_notification, R.id.section_notification),
     ALARM(R.string.slot_alarm, R.id.section_alarm),
+    TIMER(R.string.timer, R.id.section_timer),
+    BALANCE(R.string.balance, R.id.section_balance),
+    VOICES(R.string.clear_voices, R.id.section_voices),
+    MEMORY(R.string.memory, R.id.section_memory),
 }
 
 /** A part of the Equalizer page, below its presets and switch. */

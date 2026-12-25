@@ -42,6 +42,14 @@ data class Colors(
         listOf(back, card).minOf { contrast(accent, it) }, contrast(onAccent, accent),
     )
 
+    /** The same in black and white, with lines around everything and an accent that stands out as strongly as text. */
+    fun sharp(): Colors {
+        val back = if (dark) Color.BLACK else Color.WHITE
+        val text = strongest(back)
+        val strong = (0..10).map { mix(accent, text, it / 10f) }.first { contrast(it, back) >= 7 }
+        return Colors(back, back, mix(back, text, 0.2f), text, text, mix(text, back, 0.12f), strong, strongest(strong))
+    }
+
     /** Puts [own] in, and fits what the user left open to them. */
     fun with(own: Map<Part, Int>, parts: List<Part?> = Part.entries.take(8)): Colors {
         fun of(i: Int) = parts.getOrNull(i)?.let(own::get)
@@ -84,6 +92,8 @@ enum class Background(val label: Int, val style: Int) {
     FOREST(R.string.back_forest, R.style.ForestTheme), PLUM(R.string.back_plum, R.style.PlumTheme),
     COFFEE(R.string.back_coffee, R.style.CoffeeTheme), LIGHT(R.string.back_light, R.style.LightTheme),
     CREAM(R.string.back_cream, R.style.CreamTheme),
+    LIZARD(R.string.back_lizard, R.style.LizardTheme), TERMINAL(R.string.back_terminal, R.style.TerminalTheme),
+    AMBER(R.string.back_amber, R.style.AmberTheme), POCKET(R.string.back_pocket, R.style.PocketTheme), SYNTH(R.string.back_synth, R.style.SynthTheme),
     PHONE_DARK(R.string.back_phone_dark, R.style.PhoneDarkTheme), PHONE_LIGHT(R.string.back_phone_light, R.style.PhoneLightTheme);
 
     val available get() = this < PHONE_DARK || Build.VERSION.SDK_INT >= 31
@@ -102,13 +112,18 @@ enum class Theme(val label: Int, private val dark: Background, private val light
     PLUM(R.string.theme_plum, Background.PLUM, accent = Accent.of(27)),
     SUNSET(R.string.theme_sunset, Background.COFFEE, accent = Accent.of(3)),
     CREAM(R.string.theme_cream, Background.CREAM, accent = Accent.of(2, 4)),
+    RED_LIZARD(R.string.theme_red_lizard, Background.LIZARD, accent = Accent.of(0)),
+    TERMINAL(R.string.theme_terminal, Background.TERMINAL, accent = Accent.of(12)),
+    AMBER(R.string.theme_amber, Background.AMBER, accent = Accent.of(4)),
+    POCKET(R.string.theme_pocket, Background.POCKET),
+    SYNTH(R.string.theme_synth, Background.SYNTH, accent = Accent.of(31)),
     OWN(R.string.theme_own, Background.BLACK);
 
     val available get() = this != PHONE || Build.VERSION.SDK_INT >= 31
 
     fun background(c: Context) = when {
         this == OWN -> Background.entries.find { it.name == lookPrefs(c).getString("ownBackground", null) && it.available } ?: dark
-        c.resources.configuration.uiMode and Configuration.UI_MODE_NIGHT_MASK == Configuration.UI_MODE_NIGHT_YES -> dark
+        night(c) -> dark
         else -> light
     }
 
@@ -116,7 +131,22 @@ enum class Theme(val label: Int, private val dark: Background, private val light
     fun accent(c: Context) = Accent.readable(c, if (this == OWN) lookPrefs(c).getInt("ownAccent", Accent.of(0)) else accent, background(c))
 
     companion object {
-        fun chosen(c: Context) = entries.find { it.name == lookPrefs(c).getString("theme", null) && it.available } ?: BLACK_RED
+        private fun night(c: Context) = c.resources.configuration.uiMode and Configuration.UI_MODE_NIGHT_MASK == Configuration.UI_MODE_NIGHT_YES
+
+        fun chosen(c: Context) = if (paired(c)) half(c, night(c)) else named(c, "theme") ?: BLACK_RED
+
+        private fun named(c: Context, key: String) = entries.find { it.name == lookPrefs(c).getString(key, null) && it.available }
+
+        /** Whether one theme is for the light and another for the dark mode of the phone. */
+        fun paired(c: Context) = lookPrefs(c).getBoolean("pair", false)
+
+        fun pair(c: Context, on: Boolean) = lookPrefs(c).edit().putBoolean("pair", on).apply()
+
+        fun half(c: Context, dark: Boolean) = named(c, half(dark)) ?: if (dark) BLACK_RED else LIGHT
+
+        fun chooseHalf(c: Context, dark: Boolean, theme: Theme) = lookPrefs(c).edit().putString(half(dark), theme.name).apply()
+
+        private fun half(dark: Boolean) = if (dark) "pairDark" else "pairLight"
 
         /** The exact color that the user gave [part], or null. Those of whole pages belong to the user's own theme. */
         fun exact(c: Context, part: Part): Int? = lookPrefs(c).run {
@@ -139,11 +169,10 @@ enum class Theme(val label: Int, private val dark: Background, private val light
 
         fun hasOwn(c: Context) = lookPrefs(c).contains("ownBackground")
 
-        private fun stock(c: Context): Colors {
-            val theme = chosen(c)
+        private fun stock(c: Context, background: Background = chosen(c).background(c), accent: Int = chosen(c).accent(c)): Colors {
             val look = c.resources.newTheme().apply {
-                applyStyle(theme.background(c).style, true)
-                Accent.style(c, theme.accent(c))?.let { applyStyle(it, true) }
+                applyStyle(background.style, true)
+                Accent.style(c, accent)?.let { applyStyle(it, true) }
             }
             val (back, card, bar, line, text) = listOf(R.attr.obBackground, R.attr.obSurface, R.attr.obTrack, R.attr.obLine, R.attr.obText).map(look::color)
             return Colors(back, card, bar, line, text, look.color(R.attr.obTextDim), look.color(R.attr.obAccent), look.color(R.attr.obOnAccent))
@@ -160,28 +189,58 @@ enum class Theme(val label: Int, private val dark: Background, private val light
             }
         }
 
+        /** Makes a whole theme the user's own, in place of all exact colors there were. */
+        fun adopt(c: Context, background: Background, accent: Int, own: Map<Part, Int>) {
+            chooseOwn(c, background, accent)
+            lookPrefs(c).edit().apply {
+                Part.entries.forEach { remove("color.${it.name}") }
+                own.forEach { (part, color) -> putInt("color.${part.name}", color) }
+            }.apply()
+        }
+
+        /** Whether nothing would vanish in what is behind it. */
+        fun canBeRead(c: Context, background: Background, accent: Int, own: Map<Part, Int>): Boolean {
+            val page = stock(c, background, accent).with(own)
+            val panel = page.with(own, PANEL)
+            val float = page.with(own, FLOAT)
+            val widget = own[Part.WIDGET_BACK] ?: c.getColor(R.color.surface)
+            return minOf(page.worst, panel.worst) >= SEEN &&
+                Colors.contrast(own[Part.FLOAT_TEXT] ?: float.accent, float.back) >= SEEN &&
+                own.filterKeys { it.place == Part.Place.PIECE }.values.all { Colors.contrast(it, page.bar) >= SEEN } &&
+                Colors.contrast(own[Part.WIDGET_TEXT] ?: c.getColor(R.color.text), widget) >= SEEN &&
+                Colors.contrast(own[Part.WIDGET_LEVEL] ?: c.getColor(R.color.accent), widget) >= SEEN
+        }
+
+        private const val SEEN = 1.4
+
         private val PANEL = listOf(Part.PANEL_BACK, Part.CARD, Part.PANEL_BAR, Part.LINE, Part.PANEL_TEXT, null, Part.PANEL_ACCENT)
         private val FLOAT = listOf(Part.FLOAT_BACK, null, null, null, Part.FLOAT_TEXT, null, Part.FLOAT_EDGE)
 
         /** The colors of [place] when they differ from a ready-made theme, else null. */
         private fun special(c: Context, place: Part.Place): Colors? {
             val own = exact(c).keys.any { it.place == Part.Place.PAGE || it.place == place }
-            return if (own) colors(c, place) else null
+            val sharp = lookPrefs(c).getBoolean("sharp", false)
+            return if (sharp) colors(c, place).sharp() else if (own) colors(c, place) else null
         }
 
         /** To attach a screen to, so that it finds the user's exact colors. */
         fun base(c: Context): Context = special(c, Part.Place.PAGE)?.let { ExactColors.apply(c, it.list, Part.Place.PAGE) } ?: c
 
-        fun choose(c: Context, theme: Theme) = lookPrefs(c).edit().putString("theme", theme.name).apply()
+        fun choose(c: Context, theme: Theme) = lookPrefs(c).edit().putString("theme", theme.name).remove("pair").apply()
 
         /** Switches to the user's own theme, which starts as a copy of the one before. */
         fun chooseOwn(c: Context, background: Background = chosen(c).background(c), accent: Int = chosen(c).accent(c)) =
-            lookPrefs(c).edit().putString("theme", OWN.name).putString("ownBackground", background.name).putInt("ownAccent", accent).apply()
+            lookPrefs(c).edit().putString("theme", OWN.name).putString("ownBackground", background.name).putInt("ownAccent", accent).remove("pair").apply()
 
         /** Everything that decides the look, to notice when it changes. */
-        fun key(c: Context) = chosen(c).run { "${background(c)} ${accent(c)} ${exact(c)} ${Language.key(c)}" }
+        fun key(c: Context) = chosen(c).run { "${background(c)} ${accent(c)} ${exact(c)} ${Language.key(c)} ${Looks.key(c)}" }
 
         fun apply(c: Context) {
+            applyColors(c)
+            if (Motion.less(c)) c.theme.applyStyle(R.style.Still, true)
+        }
+
+        private fun applyColors(c: Context) {
             special(c, Part.Place.PAGE)?.let { return c.setTheme(it.style) }
             val theme = chosen(c)
             c.setTheme(theme.background(c).style)

@@ -1,0 +1,201 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+package app.openbooster
+
+import android.animation.ValueAnimator
+import android.annotation.SuppressLint
+import android.content.Context
+import android.graphics.Canvas
+import android.graphics.Paint
+import android.graphics.Path
+import android.os.Build
+import android.view.View
+import android.widget.Button
+import kotlin.math.abs
+import kotlin.math.sin
+
+/** The app's own lizard, drawn from a few curves in the accent color. */
+class Lizard(context: Context) {
+    /** [step] moves the legs and the tail, [tongue] goes from 0 to 1. */
+    class Mood(
+        val asleep: Boolean = false, val muffs: Boolean = false, val headphones: Boolean = false, val hat: Boolean = false,
+        val step: Float = 0f, val tongue: Float = 0f,
+    )
+
+    private val accent = context.themeColor(R.attr.obAccent)
+    private val plain = context.themeColor(R.attr.obText)
+    private val back = context.themeColor(R.attr.obBackground)
+    private val paint = Paint(Paint.ANTI_ALIAS_FLAG).apply { strokeCap = Paint.Cap.ROUND; strokeJoin = Paint.Join.ROUND }
+
+    /** In a box of [WIDE] by [HIGH], facing right. */
+    private val body = Path().apply {
+        moveTo(40f, 38f)
+        cubicTo(52f, 28f, 72f, 28f, 84f, 30f)
+        cubicTo(90f, 19f, 108f, 19f, 114f, 27f)
+        cubicTo(119f, 32f, 117f, 38f, 108f, 39f)
+        cubicTo(98f, 43f, 92f, 42f, 86f, 44f)
+        cubicTo(72f, 50f, 52f, 50f, 40f, 46f)
+        close()
+    }
+    private val crest = Path().apply {
+        for (i in 0..5) {
+            moveTo(46f + i * 6, 35f - i * 0.8f)
+            lineTo(50f + i * 6, 27f - i * 0.5f)
+            lineTo(53f + i * 6, 34f - i * 0.8f)
+            close()
+        }
+    }
+    private val tail = Path()
+
+    /** With its feet at [ground] and its tail at [left]. */
+    fun draw(canvas: Canvas, left: Float, ground: Float, width: Float, mood: Mood) {
+        val scale = width / WIDE
+        canvas.save()
+        canvas.translate(left, ground - HIGH * scale)
+        canvas.scale(scale, scale)
+        val swing = sin(mood.step * 6.28f)
+        stroke(5f, accent)
+        for ((i, x) in FEET.withIndex()) {
+            val reach = swing * if (i % 2 == 0) 4 else -4
+            canvas.drawLine(x, 43f, x + 4 + reach, 50f, paint)
+            canvas.drawLine(x + 4 + reach, 50f, x + 2 + reach, 56f, paint)
+        }
+        fill(accent)
+        tail.rewind()
+        tail.moveTo(44f, 37f)
+        tail.cubicTo(30f, 42f, 22f, 52f + swing * 2, 4f, 46f - swing * 5)
+        tail.cubicTo(20f, 60f + swing * 2, 32f, 52f, 46f, 47f)
+        tail.close()
+        canvas.drawPath(tail, paint)
+        canvas.drawPath(crest, paint)
+        canvas.drawPath(body, paint)
+
+        if (mood.tongue > 0) {
+            val end = 116f + 14 * mood.tongue
+            stroke(1.8f, plain)
+            canvas.drawLine(116f, 34f, end, 34f, paint)
+            canvas.drawLine(end, 34f, end + 3, 31.5f, paint)
+            canvas.drawLine(end, 34f, end + 3, 36.5f, paint)
+        }
+        if (mood.asleep) {
+            stroke(1.8f, back)
+            canvas.drawLine(101f, 28f, 108f, 28f, paint)
+            stroke(1.8f, plain)
+            for ((x, y, size) in SNORES) {
+                canvas.drawLine(x, y, x + size, y, paint)
+                canvas.drawLine(x + size, y, x, y + size, paint)
+                canvas.drawLine(x, y + size, x + size, y + size, paint)
+            }
+        } else {
+            fill(0xFFFFFFFF.toInt())
+            canvas.drawCircle(104.5f, 27f, 3.8f, paint)
+            fill(0xFF000000.toInt())
+            canvas.drawCircle(105.5f, 27f, 1.9f, paint)
+        }
+        if (mood.muffs || mood.headphones) {
+            stroke(if (mood.muffs) 3.5f else 2.2f, plain)
+            canvas.drawArc(87f, 13f, 105f, 41f, 180f, 180f, false, paint)
+            fill(plain)
+            if (mood.muffs) canvas.drawRoundRect(82f, 23f, 93f, 38f, 4f, 4f, paint) else canvas.drawCircle(88f, 30f, 5f, paint)
+        } else if (mood.hat) {
+            fill(0xFFD32F2F.toInt())
+            tail.rewind()
+            tail.moveTo(90f, 21f)
+            tail.lineTo(110f, 21f)
+            tail.lineTo(88f, 5f)
+            tail.close()
+            canvas.drawPath(tail, paint)
+            fill(0xFFFFFFFF.toInt())
+            canvas.drawRoundRect(88f, 19f, 112f, 23.5f, 2f, 2f, paint)
+            canvas.drawCircle(88f, 5f, 3.5f, paint)
+        }
+        canvas.restore()
+    }
+
+    private fun fill(color: Int) {
+        paint.style = Paint.Style.FILL
+        paint.color = color
+    }
+
+    private fun stroke(width: Float, color: Int) {
+        paint.style = Paint.Style.STROKE
+        paint.strokeWidth = width
+        paint.color = color
+    }
+
+    companion object {
+        const val WIDE = 135f
+        const val HIGH = 58f
+        private val FEET = listOf(48f, 56f, 76f, 84f)
+        private val SNORES = listOf(Triple(112f, 14f, 5f), Triple(121f, 5f, 7f))
+    }
+}
+
+/**
+ * The lizard below the Boost page. It walks to where the boost is, sleeps while the booster is off, wears
+ * ear protection above the warning level, and likes to be tapped.
+ */
+@SuppressLint("ViewConstructor") // Made in code only.
+class LizardView(context: Context) : View(context) {
+    private val lizard = Lizard(context)
+    private val still = Motion.less(context)
+    private val hat = Looks.seasons && Season.now() == Season.WINTER
+    private val density = resources.displayMetrics.density
+    private var place = 0f
+    private var tongue = 0f
+    private var walk: ValueAnimator? = null
+    private var goal = 0f
+    private var asleep = true
+    private var muffs = false
+
+    init {
+        contentDescription = context.say(R.string.lizard)
+        isFocusable = true
+        setOnClickListener {
+            Stats.add(Stats.Count.PATS)
+            if (still) return@setOnClickListener
+            ValueAnimator.ofFloat(0f, 1f, 0f, 1f, 0f).setDuration(500).apply {
+                addUpdateListener { tongue = it.animatedValue as Float; invalidate() }
+            }.start()
+        }
+    }
+
+    fun show(on: Boolean, part: Float, loud: Boolean) {
+        val target = if (on) part.coerceIn(0f, 1f) else goal
+        if (target == goal && asleep == !on && muffs == loud) return
+        asleep = !on
+        muffs = loud
+        goal = target
+        if (Build.VERSION.SDK_INT >= 30) stateDescription = context.say(if (!on) R.string.lizard_asleep else if (loud) R.string.lizard_muffs else R.string.lizard_awake)
+        walk?.cancel()
+        if (still || !isLaidOut) place = goal
+        else walk = ValueAnimator.ofFloat(place, goal).setDuration((200 + 900 * abs(goal - place)).toLong()).apply {
+            addUpdateListener { place = it.animatedValue as Float; invalidate() }
+            start()
+        }
+        invalidate()
+    }
+
+    override fun onDetachedFromWindow() {
+        walk?.cancel()
+        super.onDetachedFromWindow()
+    }
+
+    override fun onMeasure(widthSpec: Int, heightSpec: Int) = setMeasuredDimension(MeasureSpec.getSize(widthSpec), (64 * density).toInt())
+
+    override fun onDraw(canvas: Canvas) {
+        val size = height * 0.9f / Lizard.HIGH * Lizard.WIDE
+        val left = (width - size).coerceAtLeast(0f) * place
+        lizard.draw(canvas, left, height - density, size, Lizard.Mood(asleep, muffs, false, hat, place * 12, tongue))
+        if (isFocused && !isInTouchMode) drawFocus(canvas)
+    }
+
+    private val edge = Paint(Paint.ANTI_ALIAS_FLAG).apply {
+        style = Paint.Style.STROKE
+        strokeWidth = 3 * density
+        color = context.themeColor(R.attr.obText)
+    }
+
+    private fun drawFocus(canvas: Canvas) = canvas.drawRoundRect(edge.strokeWidth, edge.strokeWidth, width - edge.strokeWidth, height - edge.strokeWidth, 12 * density, 12 * density, edge)
+
+    override fun getAccessibilityClassName(): CharSequence = Button::class.java.name
+}
