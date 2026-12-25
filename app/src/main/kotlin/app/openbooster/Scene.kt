@@ -17,7 +17,8 @@ import kotlin.math.abs
 fun Sound.mixed(from: Sound, part: Float): Sound {
     if (part >= 1) return this
     val done = part.coerceAtLeast(0f)
-    fun Sound.plain() = if (eqOn) this else copy(eq = emptyList(), bass = 0, subBass = 0, surround = 0)
+    fun Sound.plain() = if (eqOn) this
+    else copy(eq = emptyList(), bass = 0, subBass = 0, surround = 0, shape = shape.limiterOnly, layers = layers.beneath)
     val (a, b) = from.plain() to plain()
     fun mix(x: Float, y: Float) = x + (y - x) * done
     fun mix(x: Int, y: Int) = Math.round(mix(x.toFloat(), y.toFloat()))
@@ -27,7 +28,26 @@ fun Sound.mixed(from: Sound, part: Float): Sound {
         surround = mix(a.surround, b.surround), balance = mix(a.balance, b.balance),
         // Otherwise what is being faded out would end at once.
         eqOn = eqOn || from.eqOn, voices = voices && eqOn,
-        shape = if (eqOn) shape else shape.limiterOnly, layers = if (eqOn) layers else layers.beneath,
+        shape = b.shape.mixed(a.shape, ::mix), layers = b.layers.mixed(a.layers, done),
+    )
+}
+
+/** What raises or lowers whole ranges changes slowly too. The rest is about how the sound is held back. */
+private fun Shape.mixed(from: Shape, mix: (Int, Int) -> Int) = copy(
+    tilt = mix(from.tilt, tilt), body = mix(from.body, body), air = mix(from.air, air),
+    wideLow = mix(from.wideLow, wideLow), wideVoices = mix(from.wideVoices, wideVoices), wideHigh = mix(from.wideHigh, wideHigh),
+)
+
+private fun Layers.mixed(from: Layers, part: Float): Layers {
+    fun Filters.weaker(part: Float) = list.map { it.copy(gain = it.gain * part) }
+    return copy(
+        rightExtra = List(maxOf(rightExtra.size, from.rightExtra.size)) {
+            val old = from.rightExtra.getOrElse(it) { 0f }
+            old + (rightExtra.getOrElse(it) { 0f } - old) * part
+        },
+        filters = if (filters == from.filters) filters else Filters(
+            from.filters.preamp + (filters.preamp - from.filters.preamp) * part, from.filters.weaker(1 - part) + filters.weaker(part),
+        ),
     )
 }
 
@@ -69,7 +89,11 @@ enum class ReadyScene(
         val eq = Booster.eqBands?.let { bands ->
             Eq.interpolate(curve, bands.hz).map { (Math.round(it * 2) / 2f).coerceIn(bands.minDb, bands.maxDb) }
         }.orEmpty()
-        base.copy(eq = eq, eqOn = true, bass = 0, subBass = 0, surround = 0, voices = voices && Effects.canClearVoices)
+        // How the limiter works and what each ear needs belong to the user, and not to a scene.
+        base.copy(
+            eq = eq, eqOn = true, bass = 0, subBass = 0, surround = 0, shape = base.shape.limiterOnly.copy(headroom = base.shape.headroom),
+            layers = if (base.eqOn) base.layers.copy(filters = Filters()) else base.layers.beneath,
+        ).leveled(if (voices && Effects.canClearVoices) Leveling.VOICES else Leveling.OFF)
     }
 
     companion object {
@@ -127,12 +151,13 @@ object Scenes {
     /** Because the user or an allowed app asked for it. False if a volume could not be changed. */
     fun use(c: Context, scene: Scene, most: Float = Float.MAX_VALUE): Boolean {
         cap = scene.cap
-        SceneVolumes.keep()
+        SceneVolumes.prepare(c)
+        SceneVolumes.keep(scene.volumes.keys)
         val worked = SceneVolumes.set(c, scene.volumes)
-        val sound = scene.on(Booster.own).let { if (scene.boost == null) it else it.copy(boost = minOf(it.boost, most)) }
         if (scene.hasSound) {
+            val sound = scene.on(Booster.own)
             Rules.giveWay()
-            Booster.blendTo(sound, borrow = false)
+            Booster.blendTo(sound.copy(boost = minOf(sound.boost, most)), borrow = false)
         }
         prefs.edit().putString(RECENT, (listOf(scene.id) + recent.map { it.id }).distinct().take(MOST_RECENT).joinToString(",")).apply()
         val id = scene.id
@@ -147,7 +172,11 @@ object Scenes {
 
     private fun make(id: String, name: String, boost: Float?, shape: Boolean, volumes: Map<Int, Int>) = Scene(
         id, { name }, boost, volumes, null,
-        if (shape) { base -> Sound.load(prefs, id, Output.SPEAKER).copy(boost = base.boost) } else null,
+        if (shape) { base ->
+            val its = Sound.load(prefs, id, Output.SPEAKER)
+            // Balance and headphone correction belong to the ears and to the device, and a scene can be used on any.
+            its.copy(boost = base.boost, balance = base.balance, layers = its.layers.copy(correction = base.layers.correction))
+        } else null,
     )
 
     private fun write(new: List<Scene>, c: Context) {
@@ -167,16 +196,23 @@ object Scenes {
     private fun load(): List<Scene> = try {
         val json = JSONArray(prefs.getString(LIST, null) ?: "[]")
         List(json.length()) { i ->
-            val s = json.getJSONObject(i)
-            val volumes = s.getJSONObject("volumes")
-            make(
-                s.getString("id"), s.getString("name"),
-                if (s.has("boost")) s.getDouble("boost").toFloat().takeIf { it.isFinite() } else null, s.getBoolean("shape"),
-                SceneVolumes.STREAMS.filter { volumes.has(it.toString()) }.associateWith { volumes.getInt(it.toString()).coerceIn(0, 100) },
-            )
-        }
+            try {
+                read(json.getJSONObject(i))
+            } catch (e: JSONException) { // The others can still be used.
+                null
+            }
+        }.filterNotNull()
     } catch (e: JSONException) {
         emptyList()
+    }
+
+    private fun read(s: JSONObject): Scene {
+        val volumes = s.getJSONObject("volumes")
+        return make(
+            s.getString("id"), s.getString("name"),
+            if (s.has("boost")) s.getDouble("boost").toFloat().takeIf { it.isFinite() } else null, s.getBoolean("shape"),
+            SceneVolumes.STREAMS.filter { volumes.has(it.toString()) }.associateWith { volumes.getInt(it.toString()).coerceIn(0, 100) },
+        )
     }
 }
 
@@ -191,8 +227,12 @@ object SceneVolumes {
     private lateinit var audio: AudioManager
     private val handler = Handler(Looper.getMainLooper())
 
-    /** What a rule changed: the user's volume, and the rule's. */
+    /** What a rule changed: the user's volume, and the rule's. Also saved, or it would stay changed if the phone closes the app. */
     private val lent = mutableMapOf<Int, Pair<Int, Int>>()
+    private lateinit var prefs: SharedPreferences
+    private const val LENT = "lent"
+    /** After this long, or in an old backup, it says nothing about the volumes of now. */
+    private const val LENT_FOR_MS = 2 * 86_400_000L
 
     private var target = 0
     private var last = 0
@@ -212,8 +252,25 @@ object SceneVolumes {
         }
     }
 
-    private fun prepare(c: Context) {
-        if (!::audio.isInitialized) audio = c.applicationContext.getSystemService(AudioManager::class.java)
+    /** Reads what rules had changed before the app was closed. */
+    fun prepare(c: Context) {
+        if (::audio.isInitialized) return
+        audio = c.applicationContext.getSystemService(AudioManager::class.java)
+        prefs = c.applicationContext.getSharedPreferences("scenes", Context.MODE_PRIVATE)
+        try {
+            val json = JSONObject(prefs.getString(LENT, null) ?: return)
+            if (System.currentTimeMillis() - json.getLong("at") !in 0..LENT_FOR_MS) return
+            val here = json.getString("place") == Booster.place
+            for (stream in STREAMS) if (stream != MUSIC || here) json.optJSONArray(stream.toString())?.let { lent[stream] = it.getInt(0) to it.getInt(1) }
+        } catch (e: JSONException) {
+            lent.clear()
+        }
+    }
+
+    private fun remember() {
+        val json = JSONObject().put("at", System.currentTimeMillis()).put("place", Booster.place)
+        for ((stream, its) in lent) json.put(stream.toString(), JSONArray().put(its.first).put(its.second))
+        prefs.edit().putString(LENT, if (lent.isEmpty()) null else json.toString()).apply()
     }
 
     fun percent(c: Context, stream: Int): Int {
@@ -227,25 +284,33 @@ object SceneVolumes {
         return wanted.map { (stream, percent) -> move(stream, steps(stream, percent)) }.all { it }
     }
 
-    /** Sets what a rule wants for now, and gives back what the rule before it had changed. */
-    fun lend(c: Context, wanted: Map<Int, Int>) {
+    /** Sets what a rule wants for now, and gives back what the rule before it had changed. False if Android refused something. */
+    fun lend(c: Context, wanted: Map<Int, Int>): Boolean {
         prepare(c)
         for (stream in lent.keys - wanted.keys) giveBack(stream)
-        for ((stream, percent) in wanted) {
+        val worked = wanted.map { (stream, percent) ->
             val before = lent[stream]?.takeIf { untouched(stream, it.second) }?.first ?: audio.getStreamVolume(stream)
             val new = steps(stream, percent)
-            if (move(stream, new)) lent[stream] = before to new
-        }
+            move(stream, new).also { if (it) lent[stream] = before to new }
+        }.all { it }
+        if (wanted.isNotEmpty()) remember()
+        return worked
     }
 
-    fun giveBack() = lent.keys.toList().forEach(::giveBack)
+    fun giveBack() {
+        if (lent.isEmpty()) return
+        lent.keys.toList().forEach(::giveBack)
+        remember()
+    }
 
-    /** What rules changed is the user's own from now on. */
-    fun keep() = lent.clear()
+    /** What rules changed of these is the user's own from now on. */
+    fun keep(streams: Set<Int>) {
+        if (lent.keys.removeAll(streams)) remember()
+    }
 
     /** Android has a media volume for each output. */
     fun outputChanged() {
-        lent.remove(MUSIC)
+        if (lent.remove(MUSIC) != null) remember()
         handler.removeCallbacks(rise)
         rising = false
     }

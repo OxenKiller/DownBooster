@@ -6,6 +6,7 @@ import android.content.ComponentName
 import android.content.Context
 import android.content.Intent
 import android.content.pm.PackageManager
+import android.os.SystemClock
 import android.util.Base64
 import java.security.MessageDigest
 import java.security.SecureRandom
@@ -26,10 +27,18 @@ class RuleCommands : BroadcastReceiver() {
         } catch (e: RuntimeException) { // Made to be unreadable.
             return
         }
-        if (!MessageDigest.isEqual(given.toByteArray(), key.toByteArray())) return Rules.note { it.say(R.string.command_key_wrong) }
+        if (!MessageDigest.isEqual(given.toByteArray(), key.toByteArray())) return refuse()
         val done = !RuleGuard.on && obey(c.applicationContext, what, value)
         Rules.note { it.say(if (done) R.string.command_done else R.string.command_failed, "$what $value".trim().take(60)) }
         Booster.refresh()
+    }
+
+    /** Rarely, or an app that keeps trying would push everything else out of the list. */
+    private fun refuse() {
+        val now = SystemClock.elapsedRealtime()
+        if (refusedAt > 0 && now - refusedAt < TELL_EVERY_MS) return
+        refusedAt = now
+        Rules.note { it.say(R.string.command_key_wrong) }
     }
 
     /** Tasker sends numbers as such. */
@@ -66,6 +75,8 @@ class RuleCommands : BroadcastReceiver() {
 
     companion object {
         const val ACTION = "app.openbooster.COMMAND"
+        private const val TELL_EVERY_MS = 10 * 60_000L
+        private var refusedAt = 0L
         private var commandKey by Saved { it }
 
         /** What the user has to copy, or null while commands are off. */

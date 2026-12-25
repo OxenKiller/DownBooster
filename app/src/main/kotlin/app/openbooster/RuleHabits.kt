@@ -48,9 +48,6 @@ object RuleHabits {
     fun start(c: Context) {
         context = c.applicationContext
         started = true
-        if (Build.VERSION.SDK_INT >= 31) audio.addOnModeChangedListener(context.mainExecutor, modes as AudioManager.OnModeChangedListener)
-        context.contentResolver.registerContentObserver(Settings.System.CONTENT_URI, true, volumes)
-        volume = mediaVolume
         boost = null
         quietSince = SystemClock.elapsedRealtime()
         settings = null
@@ -58,16 +55,41 @@ object RuleHabits {
 
     fun stop() {
         started = false
-        if (Build.VERSION.SDK_INT >= 31) audio.removeOnModeChangedListener(modes as AudioManager.OnModeChangedListener)
-        context.contentResolver.unregisterContentObserver(volumes)
-        volumes.cancel()
+        watchCalls(false)
+        watchVolume(false)
         handler.removeCallbacks(store)
         handler.removeCallbacks(recall)
         endListening()
         listened = 0
         idle.cancel()
         pausedForCall = false
+        calling = false
     }
+
+    private var watchingCalls = false
+    private var watchingVolume = false
+
+    private fun watchCalls(on: Boolean) {
+        if (Build.VERSION.SDK_INT < 31 || on == watchingCalls) return
+        watchingCalls = on
+        val listener = modes as AudioManager.OnModeChangedListener
+        if (on) audio.addOnModeChangedListener(context.mainExecutor, listener) else audio.removeOnModeChangedListener(listener)
+    }
+
+    private fun watchVolume(on: Boolean) {
+        if (on == watchingVolume) return
+        watchingVolume = on
+        if (on) {
+            context.contentResolver.registerContentObserver(Settings.System.CONTENT_URI, true, volumes)
+            volume = mediaVolume
+        } else {
+            context.contentResolver.unregisterContentObserver(volumes)
+            volumes.cancel()
+        }
+    }
+
+    /** Whether anything here depends on what is playing. */
+    val needsPlayers get() = listenMinutes > 0 || idleAction > 0 || pauseInCalls && Build.VERSION.SDK_INT < 31
 
     private var settings: List<Any>? = null
 
@@ -82,10 +104,12 @@ object RuleHabits {
             return
         }
         noteBoost()
-        val now = listOf(pauseInCalls, listenMinutes, idleAction, idleMinutes)
+        val now = listOf(pauseInCalls, boostPerVolume, listenMinutes, idleAction, idleMinutes)
         if (now == settings) return
         if (settings == null) quietSince = SystemClock.elapsedRealtime() // Just turned on.
         settings = now
+        watchCalls(pauseInCalls)
+        watchVolume(boostPerVolume)
         checkCall()
         heard(Rules.playing)
     }
@@ -123,10 +147,10 @@ object RuleHabits {
     private val modes: Any? = if (Build.VERSION.SDK_INT >= 31) AudioManager.OnModeChangedListener { checkCall() } else null
 
     private fun checkCall() {
-        val now = audio.mode == AudioManager.MODE_IN_CALL || audio.mode == AudioManager.MODE_IN_COMMUNICATION
+        val now = pauseInCalls && audio.mode.let { it == AudioManager.MODE_IN_CALL || it == AudioManager.MODE_IN_COMMUNICATION }
         val began = now && !calling
         calling = now
-        if (began && pauseInCalls && Booster.on && !Booster.bypassed) {
+        if (began && Booster.on && !Booster.bypassed) {
             pausedForCall = true
             Booster.compare(true)
             Rules.note { it.say(R.string.why_call) }

@@ -48,9 +48,22 @@ object RuleGuard {
             Rules.cap ?: Float.MAX_VALUE, Scenes.cap ?: Float.MAX_VALUE,
         )
 
-    /** The equalizer can raise loudness just like the boost can, so a child can only lower it. */
-    fun calmed(sound: Sound) = if (!child) sound
-    else sound.copy(eq = sound.eq.map { minOf(it, 0f) }, bass = 0, subBass = 0)
+    /**
+     * Whatever changes the tone can raise loudness just like the boost can, so a child can only lower it. Evening
+     * out quiet and loud stays, because it holds back what is loud.
+     */
+    fun calmed(sound: Sound): Sound {
+        if (!child) return sound
+        fun List<Float>.lowered() = map { minOf(it, 0f) }
+        val its = sound.layers
+        val right = its.right(sound.eq).lowered()
+        val left = if (sound.eq.isEmpty()) right.map { 0f } else sound.eq.lowered()
+        return sound.copy(
+            eq = left, bass = 0, subBass = 0,
+            shape = sound.shape.run { copy(tilt = 0, body = minOf(body, 0), air = 0, limiting = if (limiting == Limiting.LOUD) Limiting.NORMAL else limiting) },
+            layers = its.withEars(left, right).copy(filters = its.filters.copy(list = its.filters.list.map { it.copy(gain = minOf(it.gain, 0f)) })),
+        )
+    }
 
     private var told = 0L
 

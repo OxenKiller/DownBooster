@@ -2,7 +2,6 @@
 <resources>
     <string name="rules_title">Scenes, rules and child lock</string>
     <string name="rules_hint">A scene is a sound with a name. Rules can change the sound by themselves, but only while the booster is on. When it is off, nothing here does anything.</string>
-    <string name="rules_output_why">%1$s · %2$s</string>
 
     <!-- Why the sound changed -->
     <string name="why_title">Why did the sound change?</string>

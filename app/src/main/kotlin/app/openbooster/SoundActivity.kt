@@ -16,6 +16,9 @@ abstract class SoundActivity : PageActivity() {
     /** Which control started what is playing, or null. */
     protected var sounding: Any? = null
         private set
+    /** What plays, as long as [sounding] says so. */
+    protected var wave: Wave? = null
+        private set
     private var test: SoundTest? = null
     private val busy get() = sounding != null || test?.running == true
     /** We switched the booster off, so we have to switch it on again. */
@@ -34,6 +37,7 @@ abstract class SoundActivity : PageActivity() {
         sounding = null
         test?.stop()
         bypass()
+        this.wave = wave
         if (out.play(wave, quick)) sounding = what else {
             toast(R.string.tools_failed)
             settle()
@@ -102,6 +106,7 @@ abstract class SoundActivity : PageActivity() {
             if (what != null) ended(what)
             show()
         }
+        if (!busy && !out.active) out.stop() // Lets other apps go on, as nothing follows.
     }
 
     /** The sound of [what] has ended without [stopSound]. */
@@ -119,7 +124,7 @@ abstract class SoundActivity : PageActivity() {
     private fun settle() {
         if (!bypassing || out.active || test?.running == true) return
         bypassing = false
-        if (Booster.bypassed) Booster.compare(false)
+        Booster.resumeSlowly()
     }
 
     override fun show() {
@@ -138,6 +143,7 @@ abstract class SoundActivity : PageActivity() {
         if (code != ASK_MICROPHONE) return
         val test = waiting ?: return
         waiting = null
+        if (results.isEmpty()) return // The question was interrupted, not answered.
         if (results.firstOrNull() == PackageManager.PERMISSION_GRANTED) start(test) else toast(R.string.check_no_permission)
     }
 

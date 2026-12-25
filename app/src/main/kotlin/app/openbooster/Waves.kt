@@ -4,17 +4,23 @@ package app.openbooster
 import java.util.Random
 import java.util.concurrent.ConcurrentHashMap
 import java.util.concurrent.CopyOnWriteArrayList
-import kotlin.math.PI
 import kotlin.math.abs
 import kotlin.math.exp
 import kotlin.math.ln
 import kotlin.math.log10
+import kotlin.math.PI
 import kotlin.math.pow
 import kotlin.math.sin
 
 private const val RATE = SoundOut.RATE
 
 fun amplitude(db: Float) = 10f.pow(db / 20)
+
+/** A sound that can become louder or quieter while it plays. */
+interface Leveled : Wave {
+    /** In dB below the loudest possible. */
+    var levelDb: Float
+}
 
 /** Follows a value that the user changes, so gradually that it doesn't click. */
 private class Smooth(private var now: Float = 0f) {
@@ -25,7 +31,7 @@ private class Smooth(private var now: Float = 0f) {
 }
 
 /** A pure tone that stands still or moves, always starting silent. */
-class ToneWave(hz: Float, @Volatile var levelDb: Float) : Wave {
+class ToneWave(hz: Float, @Volatile override var levelDb: Float) : Leveled {
     /** Where the tone moves to, where it stops, and how many octaves it moves per second. */
     class Move(val to: Float, val octaves: Float)
 
@@ -104,7 +110,7 @@ class SideWave(private val left: Boolean, private val right: Boolean) : Wave {
 }
 
 /** A note with overtones, so that small speakers can play it too. */
-class TuningWave(@Volatile var hz: Float, @Volatile var levelDb: Float) : Wave {
+class TuningWave(@Volatile var hz: Float, @Volatile override var levelDb: Float) : Leveled {
     override val fadeInMs get() = 300
     private val level = Smooth()
     private var phase = 0.0
@@ -130,7 +136,7 @@ enum class Noise(val label: Int) {
 }
 
 /** Steady noise that is different on both sides. */
-class NoiseWave(@Volatile var kind: Noise, @Volatile var levelDb: Float) : Wave {
+class NoiseWave(@Volatile var kind: Noise, @Volatile override var levelDb: Float) : Leveled {
     /** Counts down to silence, or null to go on. In samples. */
     @Volatile var left: Long? = null
     override val fadeInMs get() = 2000
@@ -172,7 +178,7 @@ class NoiseWave(@Volatile var kind: Noise, @Volatile var levelDb: Float) : Wave 
 }
 
 /** Clicks that count a beat. */
-class MetronomeWave(@Volatile var tempo: Int, @Volatile var beats: Int, @Volatile var levelDb: Float) : Wave {
+class MetronomeWave(@Volatile var tempo: Int, @Volatile var beats: Int, @Volatile override var levelDb: Float) : Leveled {
     private var beat = -1
     private var since = 0
     /** Samples until the next click. The first comes after the fade-in. */

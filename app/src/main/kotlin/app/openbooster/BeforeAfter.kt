@@ -19,6 +19,8 @@ class BeforeAfter(context: Context, out: SoundOut, private val sample: () -> Flo
 
     private val clips = List(2) { mutableListOf<ShortArray>() }
     private var into: MutableList<ShortArray>? = null
+    /** Whether the user had paused the booster, or null while this hasn't touched it. */
+    private var wasPaused: Boolean? = null
 
     fun forget() {
         before = null
@@ -30,6 +32,7 @@ class BeforeAfter(context: Context, out: SoundOut, private val sample: () -> Flo
         clips.forEach { it.clear() }
         into = null
         val sound = sample()
+        wasPaused = Booster.bypassed
         Booster.compare(true)
         if (!play(ClipWave(sound, loop = true))) return
         after(SETTLE_MS) { into = clips[0] }
@@ -75,7 +78,8 @@ class BeforeAfter(context: Context, out: SoundOut, private val sample: () -> Flo
 
     override fun clean() {
         clips.forEach { it.clear() }
-        Booster.compare(false)
+        wasPaused?.let(Booster::compare)
+        wasPaused = null
     }
 
     private companion object {

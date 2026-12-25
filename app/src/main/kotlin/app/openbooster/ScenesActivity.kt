@@ -5,8 +5,8 @@ import android.app.AlertDialog
 import android.app.NotificationManager
 import android.app.TimePickerDialog
 import android.content.ClipData
-import android.media.AudioManager
 import android.os.Bundle
+import android.os.PersistableBundle
 import android.provider.Settings
 import android.text.format.DateFormat
 import android.view.View
@@ -385,7 +385,10 @@ class ScenesActivity : PageActivity() {
                 help.put(if (key == null) say(R.string.commands_hint) else say(R.string.commands_help, RuleCommands.ACTION, packageName, RuleCommands::class.java.name, key))
             }
             button(card, { say(R.string.commands_copy) }, { RuleCommands.key != null }) {
-                clipboard().setPrimaryClip(ClipData.newPlainText("key", RuleCommands.key))
+                val clip = ClipData.newPlainText("key", RuleCommands.key)
+                // So that Android 13 and newer don't show it on the screen.
+                clip.description.extras = PersistableBundle().apply { putBoolean("android.content.extra.IS_SENSITIVE", true) }
+                clipboard().setPrimaryClip(clip)
                 toast(R.string.key_copied)
             }
             button(card, { say(R.string.commands_new_key) }, { RuleCommands.key != null }) { RuleCommands.newKey() }

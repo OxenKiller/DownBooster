@@ -35,6 +35,7 @@ object PresetPlayer {
         val from = now.eq.takeIf { it.size == new.eq.size } ?: List(new.eq.size) { 0f }
         fade = Fade(from, new.eq, Place())
         set(new.copy(eq = from))
+        fade?.last = Booster.sound.eq
         handler.removeCallbacks(next)
         next.run()
     }
@@ -42,16 +43,18 @@ object PresetPlayer {
     private val next = object : Runnable {
         override fun run() {
             val f = fade ?: return
-            if (!f.place.isHere) { // Other headphones just now. These would otherwise keep a half finished curve.
+            // Other headphones, or a rule, just now. The user's own sound would otherwise keep a half finished curve.
+            if (!f.place.isHere || f.step > 0 && Booster.borrowed) {
                 fade = null
                 return f.place.save { it.copy(eq = f.to) }
             }
             // The user or another part of the app chose something else.
             if (!Booster.on || Booster.sound.eq != f.last) { fade = null; return }
             f.step++
-            f.last = if (f.step >= STEPS) f.to else f.from.zip(f.to) { a, b -> a + (b - a) * f.step / STEPS }
+            val eq = if (f.step >= STEPS) f.to else f.from.zip(f.to) { a, b -> a + (b - a) * f.step / STEPS }
             if (f.step >= STEPS) fade = null else handler.postDelayed(this, STEP_MS)
-            Booster.change(Booster.sound.copy(eq = f.last))
+            Booster.change(Booster.sound.copy(eq = eq))
+            f.last = Booster.sound.eq // The child lock can allow less.
         }
     }
 
@@ -63,7 +66,8 @@ object PresetPlayer {
 
     // Only while held
 
-    private class Held(val before: Sound, val paused: Boolean, val place: Place)
+    /** [own] is the user's sound if a rule had changed it, as trying a preset must not make the rule's sound the user's. */
+    private class Held(val before: Sound, val own: Sound?, val paused: Boolean, val place: Place)
 
     private var held: Held? = null
     private val end = Runnable { letGo() }
@@ -73,7 +77,7 @@ object PresetPlayer {
         if (!Booster.on) return false
         letGo()
         finish()
-        held = Held(Booster.sound, Booster.bypassed, Place())
+        held = Held(Booster.sound, Booster.own.takeIf { Booster.borrowed }, Booster.bypassed, Place())
         Booster.change(new(Booster.sound))
         if (ms > 0) handler.postDelayed(end, ms)
         return true
@@ -89,9 +93,11 @@ object PresetPlayer {
         val h = held ?: return
         held = null
         handler.removeCallbacks(end)
-        if (!h.place.isHere) return h.place.save { h.before }
-        if (!Booster.on) return Booster.correct(h.before) // The sleep timer ended, for example.
-        Booster.change(h.before.copy(boost = Booster.sound.boost))
+        val own = h.own ?: h.before
+        if (!h.place.isHere) return h.place.save { own }
+        if (!Booster.on) return Booster.correct(own) // The sleep timer ended, for example.
+        if (h.own != null || Booster.borrowed) Rules.goOn { Booster.blendTo(own, borrow = false) }
+        else Booster.change(h.before.copy(boost = Booster.sound.boost))
         // Changing the sound ends a pause, but only once it is applied.
         if (h.paused) handler.postDelayed({ if (Booster.on && held == null && fade == null) Booster.compare(true) }, PAUSE_AGAIN_MS)
     }
@@ -102,12 +108,12 @@ object PresetPlayer {
     /** Where the sound went when something started. */
     private class Place {
         private val output = Booster.output
-        private val device = Booster.device
-        val isHere get() = output == Booster.output && device == Booster.device
+        private val name = Booster.place
+        val isHere get() = name == Booster.place
 
         /** Corrects what is saved for it, now that it isn't in use any more. */
         fun save(change: (Sound) -> Sound) {
-            val name = if (device == null) output.name else "$output:$device"
+            if (RuleGuard.on) return // Then nothing is saved, so there is nothing to correct.
             change(Sound.load(sounds, name, output)).save(sounds, name)
         }
     }

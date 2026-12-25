@@ -2,8 +2,7 @@
 package app.openbooster
 
 import android.content.Context
-import org.json.JSONException
-import org.json.JSONObject
+import android.content.SharedPreferences
 
 /** Turns the bass or the voices of all music down to practise an instrument or singing, and back again. Main thread only. */
 object Practice {
@@ -13,56 +12,56 @@ object Practice {
     }
 
     private const val CUT_DB = -15f
-    private const val KEY = "practiceBefore"
 
-    private fun prefs(c: Context) = c.getSharedPreferences("tools", Context.MODE_PRIVATE)
-    private val place get() = Booster.device?.let { "${Booster.output}:$it" } ?: Booster.output.name
+    /** During guest mode or the child lock the sound isn't the user's own, so it is only kept until that ends. */
+    private var lent: Pair<String, Sound>? = null
 
-    /** The equalizer from before, by output or device. */
-    private fun saved(c: Context) = try {
-        JSONObject(prefs(c).getString(KEY, null) ?: "{}")
-    } catch (e: JSONException) {
-        JSONObject()
+    private fun prefs(c: Context): SharedPreferences = c.getSharedPreferences("tools", Context.MODE_PRIVATE)
+    /** The same key as [Sound.save] uses. */
+    private fun key(place: String) = "sound.$place"
+
+    private fun saved(c: Context): Sound? {
+        val place = Booster.place
+        if (RuleGuard.on) return lent?.takeIf { it.first == place }?.second
+        lent = null
+        return if (prefs(c).contains(key(place))) Sound.load(prefs(c), place, Booster.output) else null
     }
 
     /** Whether the equalizer of what is playing now waits to be put back. */
-    fun active(c: Context) = saved(c).has(place)
+    fun active(c: Context) = saved(c) != null
 
     /** The sound to use for [cut], or null without an equalizer. */
     fun start(c: Context, cut: Cut): Sound? {
         val bands = Booster.eqBands ?: return null
-        val now = Booster.sound
-        val all = saved(c)
-        if (!all.has(place)) {
-            all.put(place, JSONObject().put("eq", Eq.toJson(now.eq)).put("on", now.eqOn).put("bass", now.bass).put("sub", now.subBass).put("surround", now.surround)
-                .put("voices", now.voices))
-            prefs(c).edit().putString(KEY, all.toString()).apply()
-        }
+        val now = Booster.own.copy(boost = Booster.sound.boost)
+        if (!active(c)) if (RuleGuard.on) lent = Booster.place to now else now.save(prefs(c), Booster.place)
         val before = before(c) ?: now
+        // Nothing that was off may start to be heard, now that the equalizer is on.
+        val heard = if (before.eqOn) before
+        else before.copy(eq = emptyList(), bass = 0, subBass = 0, surround = 0, voices = false, shape = before.shape.limiterOnly, layers = before.layers.beneath)
+        fun List<Float>.without() = bands.hz.mapIndexed { i, hz -> if (hz in cut.hz) maxOf(CUT_DB, bands.minDb) else getOrElse(i) { 0f } }
         // Everything else stays as it is, because louder parts would only distort.
-        val eq = bands.hz.mapIndexed { i, hz ->
-            if (hz in cut.hz) maxOf(CUT_DB, bands.minDb) else if (before.eqOn) before.eq.getOrElse(i) { 0f } else 0f
+        val eq = heard.eq.without()
+        val new = heard.copy(eq = eq, eqOn = true, layers = heard.layers.withEars(eq, heard.layers.right(heard.eq).without()))
+        return when (cut) {
+            Cut.BASS -> new.copy(bass = 0, subBass = 0)
+            Cut.VOICES -> new.clearVoices(false)
         }
-        return before.copy(eq = eq, eqOn = true, bass = if (cut == Cut.BASS || !before.eqOn) 0 else before.bass,
-            subBass = if (cut == Cut.BASS || !before.eqOn) 0 else before.subBass, surround = if (before.eqOn) before.surround else 0,
-            voices = cut != Cut.VOICES && before.voices && before.eqOn)
     }
 
-    /** The sound as it was, with the boost and everything else as they are now. */
+    /** The sound as it was, with the boost, balance and headphone correction as they are now. */
     fun before(c: Context): Sound? {
         val bands = Booster.eqBands ?: return null
-        return try {
-            val j = saved(c).getJSONObject(place)
-            Booster.sound.copy(eq = Eq.adapt(Eq.fromJson(j.getJSONArray("eq")), bands), eqOn = j.getBoolean("on"), bass = j.getInt("bass"),
-                subBass = j.getInt("sub"), surround = j.getInt("surround"), voices = j.getBoolean("voices"))
-        } catch (e: JSONException) {
-            null
-        }
+        val old = saved(c) ?: return null
+        val now = Booster.sound
+        return old.copy(
+            boost = now.boost, balance = now.balance, eq = Eq.adapt(old.eq, bands),
+            layers = old.layers.adapt(old.eq, bands).copy(correction = now.layers.correction),
+        )
     }
 
     fun forget(c: Context) {
-        val all = saved(c)
-        all.remove(place)
-        prefs(c).edit().putString(KEY, all.toString()).apply()
+        lent = null
+        if (!RuleGuard.on) prefs(c).edit().remove(key(Booster.place)).apply()
     }
 }
