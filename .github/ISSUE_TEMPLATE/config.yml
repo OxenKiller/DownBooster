@@ -1,0 +1,6 @@
+# Must stay on: "Report a problem" in the app opens an empty issue to paste the report into.
+blank_issues_enabled: true
+contact_links:
+  - name: Common problems and limits
+    url: https://github.com/OxenKiller/DownBooster#problems-and-limits
+    about: No difference, odd sound, or the app stops by itself? Look here first.

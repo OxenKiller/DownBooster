@@ -1,0 +1,29 @@
+# DRAFT. Not submitted to F-Droid and never tested with its tools. See README.md in this folder.
+Categories:
+  - Multimedia
+License: AGPL-3.0-or-later
+AuthorName: DownBooster
+SourceCode: https://github.com/OxenKiller/DownBooster
+IssueTracker: https://github.com/OxenKiller/DownBooster/issues
+Changelog: https://github.com/OxenKiller/DownBooster/releases
+
+AutoName: DownBooster
+
+RepoType: git
+Repo: https://github.com/OxenKiller/DownBooster.git
+Binaries: https://github.com/OxenKiller/DownBooster/releases/download/v%v/DownBooster-%v.apk
+
+Builds:
+  - versionName: 4.6.1
+    versionCode: 32
+    commit: v4.6.1
+    subdir: app
+    gradle:
+      - yes
+
+AllowedAPKSigningKeys: afcb0ddd2d5cf0d191d74621af8f915ef5473a70b6a4feddc69992ab2c408d96
+
+AutoUpdateMode: Version
+UpdateCheckMode: Tags ^v[0-9.]+$
+CurrentVersion: 4.6.1
+CurrentVersionCode: 32
