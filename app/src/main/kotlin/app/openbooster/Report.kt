@@ -70,8 +70,8 @@ object Report {
     }
 
     /** People name headphones after themselves, and such a name could be part of the text of an error. */
-    fun withoutNames(text: String) = (Booster.savedDevices.map { it.substringAfter(':') } + listOfNotNull(Booster.device))
-        .filter { it.length > 2 }.sortedByDescending { it.length }.fold(text) { all, name -> all.replace(name, "(device)") }
+    fun withoutNames(text: String) = RuleDevices.all.filter { ':' in it }
+        .flatMap { listOf(it.substringAfter(':'), RuleDevices.name(it)) }.distinct().filter { it.length > 2 }.sortedByDescending { it.length }.fold(text) { all, name -> all.replace(name, "(device)") }
 
     /**
      * An empty new issue, or null while the project has no GitHub page. The report is not part of the

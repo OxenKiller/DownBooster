@@ -35,6 +35,9 @@ data class Sound(
     /** What works together with [eq]: a curve of its own for the right ear, precise filters, and headphone correction. */
     val layers: Layers = Layers(),
 ) {
+    /** Without what [eqOn] has turned off. */
+    val inUse get() = if (eqOn) this else Sound(boost = boost, balance = balance, shape = shape.limiterOnly, layers = layers.beneath)
+
     /** How much quieter the left and the right side get, in dB. Neither ever gets louder. */
     val sidesDb: List<Float>
         get() {

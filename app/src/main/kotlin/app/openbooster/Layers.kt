@@ -23,7 +23,7 @@ data class Correction(
 
     companion object {
         private const val STEPS = 200
-        private const val MAX_POINTS = 1000
+        const val MAX_POINTS = 1000
 
         /** Reads ParametricEQ or GraphicEQ text, and how many lines couldn't be used. Null when it is neither. */
         fun read(text: String, name: String): Pair<Correction, Int>? {
@@ -57,6 +57,10 @@ data class Layers(
     /** With the ears' curves changed. */
     fun withEars(left: List<Float>, right: List<Float>) =
         copy(rightExtra = right.zip(left) { r, l -> Eq.tenth(r - l) }.takeIf { extra -> extra.any { it != 0f } }.orEmpty())
+
+    /** For the child lock: nothing here makes any tone louder. A [correction] never does. */
+    fun withoutLifts(eq: List<Float>) =
+        withEars(eq.ifEmpty { rightExtra.map { 0f } }, right(eq).map { minOf(it, 0f) }).copy(filters = filters.copy(list = filters.list.filter { it.gain <= 0 }))
 
     /** Like [Eq.adapt], when the number of bands changes. */
     fun adapt(eq: List<Float>, bands: EqBands): Layers {
@@ -105,7 +109,7 @@ data class Layers(
         /** [own] is false when these come from another device, whose headphone correction would be wrong here. */
         fun load(json: JSONObject?, own: Boolean): Layers = try {
             if (json == null) Layers() else Layers(
-                json.optJSONArray("rightExtra")?.let(Eq::fromJson).orEmpty(),
+                json.optJSONArray("rightExtra")?.let(Eq::fromJson).orEmpty().map { it.coerceIn(-Filter.MAX_DB, Filter.MAX_DB) },
                 json.optJSONObject("filters")?.let(::filters) ?: Filters(),
                 json.optJSONObject("correction")?.takeIf { own }?.let(::correction),
             )
@@ -124,9 +128,13 @@ data class Layers(
 
         private fun correction(json: JSONObject): Correction {
             val points = json.getJSONArray("points")
-            return Correction(json.getString("name"), json.getBoolean("on"), filters(json.getJSONObject("filters")), List(points.length() / 2) {
-                points.getDouble(it * 2).toFloat() to points.getDouble(it * 2 + 1).toFloat()
-            })
+            val all = List(points.length() / 2) { points.getDouble(it * 2).toFloat() to points.getDouble(it * 2 + 1).toFloat() }
+            // A restored file can hold anything.
+            val good = all.filter { (hz, db) -> hz > 0 && hz.isFinite() && db.isFinite() }.sortedBy { it.first }.distinctBy { it.first }.take(Correction.MAX_POINTS)
+            return Correction(
+                json.getString("name"), json.getBoolean("on"), filters(json.getJSONObject("filters")),
+                good.map { (hz, db) -> hz to db.coerceIn(-Filter.MAX_DB, Filter.MAX_DB) },
+            )
         }
     }
 }

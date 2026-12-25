@@ -55,7 +55,7 @@ class Unplug(private val handler: Handler, private val apply: () -> Unit) {
         if (part >= 1f) return s
         fun some(value: Int) = (value * part).roundToInt()
         return s.copy(
-            boost = s.boost * part, eq = s.eq.map { it * part }, bass = some(s.bass), subBass = some(s.subBass),
+            boost = s.boost * part - (if (part > 0) s.leapFrom(Sound()) * (1 - part) else 0f), eq = s.eq.map { it * part }, bass = some(s.bass), subBass = some(s.subBass),
             surround = some(s.surround), voices = s.voices && part > 0,
             shape = if (part > 0) s.shape else s.shape.limiterOnly, layers = if (part > 0) s.layers else Layers(),
         )

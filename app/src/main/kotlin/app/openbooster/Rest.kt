@@ -63,7 +63,8 @@ object Rest {
     }
 
     private fun check() {
-        val wanted = context != null && Options.restReminder
+        // Whoever chose a time of their own gets that reminder, and not two of them.
+        val wanted = context != null && Options.restReminder && RuleHabits.listenMinutes == 0
         if (wanted == running) return
         running = wanted
         handler.removeCallbacks(look)

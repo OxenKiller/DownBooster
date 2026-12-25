@@ -83,9 +83,14 @@ object SafeStart {
     fun look(c: Context) {
         if (!counter(c).exists()) return
         active = count(c) >= CRASHES
-        if (active) File(c.dataDir, "shared_prefs").list().orEmpty().filter { it.startsWith(PREFIX) }
-            .forEach { c.deleteSharedPreferences(it.removeSuffix(".xml")) }
-        else Handler(Looper.getMainLooper()).postDelayed({ counter(c).delete() }, SOON_MS)
+        if (active) {
+            File(c.dataDir, "shared_prefs").list().orEmpty().filter { it.startsWith(PREFIX) }
+                .forEach { c.deleteSharedPreferences(it.removeSuffix(".xml")) }
+            // Two crashes must not open the child lock.
+            val own = c.saved("options")
+            c.getSharedPreferences("options", Context.MODE_PRIVATE).edit()
+                .apply { RuleGuard.KEYS.forEach { key -> own.getString(key, null)?.let { putString(key, it) } } }.apply()
+        } else Handler(Looper.getMainLooper()).postDelayed({ counter(c).delete() }, SOON_MS)
     }
 
     fun crashed(c: Context) {

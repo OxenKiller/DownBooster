@@ -48,7 +48,7 @@ object Comfort {
 
     /** Minutes of listening with boost until the ears get a rest, or 0 for never. */
     var restAfter: Int
-        get() = Options.text("restAfter")?.toIntOrNull() ?: 0
+        get() = Options.text("restAfter")?.toIntOrNull()?.coerceAtLeast(0) ?: 0
         set(minutes) = Options.setText("restAfter", if (minutes > 0) minutes.toString() else null)
 
     /** The boost that is really heard, before the sleep timer. */
@@ -62,7 +62,7 @@ object Comfort {
     private var silent = 0
     private var minuteAt = 0L
     private var chosen = 0f
-    private var place: Pair<Output, String?>? = null
+    private var place: String? = null
     private var fill = 0
 
     fun init(c: Context) {
@@ -85,7 +85,7 @@ object Comfort {
     /** [sound] as it should be heard at this moment. */
     fun adjust(sound: Sound): Sound {
         val now = SystemClock.elapsedRealtime()
-        val here = Booster.output to Booster.device
+        val here = Booster.place
         if (here != place) {
             place = here
             level = 0f // Another device can be much louder.
@@ -121,7 +121,7 @@ object Comfort {
     }
 
     private fun filled(): Int {
-        if (!fuller) return 0
+        if (!fuller || RuleGuard.child) return 0
         val part = audio.getStreamVolume(AudioManager.STREAM_MUSIC) / audio.getStreamMaxVolume(AudioManager.STREAM_MUSIC).toFloat()
         return Math.round((LOW_FROM - part) / (LOW_FROM - LOW_TO) * 10).coerceIn(0, 10)
     }
