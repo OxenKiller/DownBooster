@@ -92,8 +92,8 @@ enum class Background(val label: Int, val style: Int) {
     FOREST(R.string.back_forest, R.style.ForestTheme), PLUM(R.string.back_plum, R.style.PlumTheme),
     COFFEE(R.string.back_coffee, R.style.CoffeeTheme), LIGHT(R.string.back_light, R.style.LightTheme),
     CREAM(R.string.back_cream, R.style.CreamTheme),
-    LIZARD(R.string.back_lizard, R.style.LizardTheme), TERMINAL(R.string.back_terminal, R.style.TerminalTheme),
-    AMBER(R.string.back_amber, R.style.AmberTheme), POCKET(R.string.back_pocket, R.style.PocketTheme), SYNTH(R.string.back_synth, R.style.SynthTheme),
+    LIZARD(R.string.back_lizard, R.style.LizardTheme), TERMINAL(R.string.theme_terminal, R.style.TerminalTheme),
+    AMBER(R.string.theme_amber, R.style.AmberTheme), POCKET(R.string.theme_pocket, R.style.PocketTheme), SYNTH(R.string.theme_synth, R.style.SynthTheme),
     PHONE_DARK(R.string.back_phone_dark, R.style.PhoneDarkTheme), PHONE_LIGHT(R.string.back_phone_light, R.style.PhoneLightTheme);
 
     val available get() = this < PHONE_DARK || Build.VERSION.SDK_INT >= 31

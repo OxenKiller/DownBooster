@@ -76,9 +76,9 @@ enum class ReadyScene(
     val label: Int, val about: Int, private val boost: Float, private val voices: Boolean,
     private val cap: Float?, private vararg val points: Pair<Int, Float>,
 ) {
-    CAR(R.string.scene_car, R.string.scene_car_about, 4f, false, null, 40 to 0f, 80 to 3f, 200 to 1f, 1000 to 1f, 3000 to 3f, 8000 to 2f),
+    CAR(R.string.preset_car, R.string.scene_car_about, 4f, false, null, 40 to 0f, 80 to 3f, 200 to 1f, 1000 to 1f, 3000 to 3f, 8000 to 2f),
     LECTURE(R.string.scene_lecture, R.string.scene_lecture_about, 6f, true, null, 60 to -8f, 150 to -4f, 500 to 0f, 2000 to 4f, 4000 to 3f, 9000 to -2f),
-    AUDIOBOOK(R.string.scene_audiobook, R.string.scene_audiobook_about, 2f, true, null, 60 to -4f, 200 to 0f, 1000 to 1f, 3000 to 2f, 6000 to -1f, 10000 to -3f),
+    AUDIOBOOK(R.string.preset_audiobook, R.string.scene_audiobook_about, 2f, true, null, 60 to -4f, 200 to 0f, 1000 to 1f, 3000 to 2f, 6000 to -1f, 10000 to -3f),
     CLASSICAL(R.string.scene_classical, R.string.scene_classical_about, 0f, false, null, 40 to 1f, 200 to 0f, 2000 to 0f, 8000 to 1f, 14000 to 2f),
     PARTY(R.string.scene_party, R.string.scene_party_about, 4f, false, 6f, 40 to 3f, 90 to 4f, 250 to 1f, 700 to -1f, 3000 to 1f, 9000 to 3f),
     WHISPER(R.string.scene_whisper, R.string.scene_whisper_about, 8f, true, null, 60 to -8f, 200 to -3f, 1000 to 1f, 3000 to 4f, 7000 to 3f, 12000 to 0f),

@@ -63,7 +63,7 @@ abstract class ToolsPage : SoundActivity() {
             set(Booster.sound.copy(eq = gains(bands), eqOn = true))
             toast(R.string.tools_curve_used)
         }
-        val undo = button(card, { say(R.string.tools_undo) }) {
+        val undo = button(card, { say(R.string.undo) }) {
             before?.let { (_, its) -> set(Booster.sound.copy(eq = its.eq, eqOn = its.eqOn)) }
             before = null
             show()

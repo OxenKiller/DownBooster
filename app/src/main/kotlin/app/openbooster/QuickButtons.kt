@@ -82,7 +82,7 @@ object QuickButtons {
             .setPositiveButton(R.string.save) { _, _ ->
                 save(id, (percent.text.toString().toIntOrNull() ?: now).coerceIn(0, 200) to name.text.toString().trim())
             }
-            .setNeutralButton(R.string.quick_original) { _, _ -> save(id, null) }
+            .setNeutralButton(R.string.check_original) { _, _ -> save(id, null) }
             .setNegativeButton(android.R.string.cancel, null)
             .show()
     }

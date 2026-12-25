@@ -45,7 +45,7 @@ class RuleDevicesActivity : PageActivity() {
     private fun describe(place: String): String {
         val name = RuleDevices.label(this, place)
         val limit = RuleDevices.limit(place)?.let { say(R.string.device_limited, say(R.string.db, it.toFloat())) }
-        val now = if (place == Booster.place) say(R.string.device_now) else null
+        val now = if (place == Booster.place) say(R.string.side_now) else null
         val others = RuleDevices.sharing(place).size.takeIf { it > 0 }?.let { say(R.string.device_shared, it) }
         return (listOf(name) + listOfNotNull(now, limit, others)).joinToString(" · ")
     }
@@ -57,7 +57,7 @@ class RuleDevicesActivity : PageActivity() {
             add(R.string.device_copy to {
                 choose(R.string.device_copy, RuleDevices.all - place) { from ->
                     Booster.copySound(from, place)
-                    toast(R.string.device_copied)
+                    toast(R.string.together_done)
                 }
             })
             if (named) {
@@ -73,19 +73,19 @@ class RuleDevicesActivity : PageActivity() {
         }
         AlertDialog.Builder(this).setTitle(RuleDevices.label(this, place))
             .setItems(actions.map { say(it.first) }.toTypedArray()) { _, i -> actions[i].second() }
-            .setNegativeButton(android.R.string.cancel, null).show()
+            .setNegativeButton(android.R.string.cancel, null).showHere()
     }
 
     private fun sure(place: String, text: Int, button: Int, action: () -> Unit) {
         AlertDialog.Builder(this).setTitle(RuleDevices.label(this, place)).setMessage(say(text))
             .setPositiveButton(button) { _, _ -> action() }
-            .setNegativeButton(android.R.string.cancel, null).show()
+            .setNegativeButton(android.R.string.cancel, null).showHere()
     }
 
     private fun choose(title: Int, places: List<String>, action: (String) -> Unit) {
         AlertDialog.Builder(this).setTitle(title)
             .setItems(places.map { RuleDevices.label(this, it) }.toTypedArray()) { _, i -> action(places[i]) }
-            .setNegativeButton(android.R.string.cancel, null).show()
+            .setNegativeButton(android.R.string.cancel, null).showHere()
     }
 
     private fun chooseLimit(place: String) {
@@ -94,7 +94,7 @@ class RuleDevicesActivity : PageActivity() {
             .setItems(limits.map { if (it == null) say(R.string.device_no_limit) else say(R.string.db, it.toFloat()) }.toTypedArray()) { _, i ->
                 RuleDevices.setLimit(place, limits[i])
             }
-            .setNegativeButton(android.R.string.cancel, null).show()
+            .setNegativeButton(android.R.string.cancel, null).showHere()
     }
 
     private fun chooseForNew() {
@@ -102,9 +102,9 @@ class RuleDevicesActivity : PageActivity() {
         AlertDialog.Builder(this).setTitle(R.string.new_devices)
             .setSingleChoiceItems(options.map { say(it) }.toTypedArray(), Booster.soundForNew) { dialog, i ->
                 Booster.soundForNew = i
-                toast(R.string.device_copied)
+                toast(R.string.together_done)
                 dialog.dismiss()
             }
-            .setNegativeButton(android.R.string.cancel, null).show()
+            .setNegativeButton(android.R.string.cancel, null).showHere()
     }
 }

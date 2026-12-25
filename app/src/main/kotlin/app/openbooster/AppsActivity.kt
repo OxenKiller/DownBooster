@@ -116,7 +116,7 @@ class AppsActivity : PageActivity() {
                     Booster.choose(apps[i], AppChoice(!Booster.boostOthers))
                 }
                 .setNegativeButton(android.R.string.cancel, null)
-                .show()
+                .showHere()
         }
     }
 
@@ -132,7 +132,7 @@ class AppsActivity : PageActivity() {
                 toast(R.string.command_copied)
             }
             .setNegativeButton(R.string.not_now, null)
-            .show()
+            .showHere()
     }
 
     /** With Shizuku no computer is needed. */

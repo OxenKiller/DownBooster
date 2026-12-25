@@ -86,7 +86,6 @@ object Options {
     var simple by switch(false)
     /** No moving pictures, to save battery. */
     var calm by switch(false)
-    var restReminder by switch(false)
 
     // Panel looks
     var panelColor by number(0)

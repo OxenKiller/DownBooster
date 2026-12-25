@@ -13,7 +13,7 @@
     <shortcut
         android:icon="@drawable/shortcut_panel"
         android:shortcutId="panel"
-        android:shortcutShortLabel="@string/shortcut_panel">
+        android:shortcutShortLabel="@string/panel">
         <intent
             android:action="app.openbooster.PANEL"
             android:targetClass="app.openbooster.ShortcutActivity"

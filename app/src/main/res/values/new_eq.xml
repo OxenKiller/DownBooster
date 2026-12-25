@@ -142,7 +142,6 @@
     <string name="guided_kept">Kept</string>
     <string name="guided_put_back">Put back as before</string>
     <string name="guided_undo_all">Undo everything I changed here</string>
-    <string name="guided_done">Done</string>
     <string name="guided_clear_voices">Also turn on Clear voices, which lifts quiet speech</string>
 
     <string name="boomy">Too boomy</string>

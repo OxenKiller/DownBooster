@@ -277,7 +277,7 @@ class PresetDialogs(private val screen: Activity, private val set: (Sound) -> Un
                 val send = Intent(Intent.ACTION_SEND).setType("text/plain").putExtra(Intent.EXTRA_TEXT, text)
                 screen.startActivity(Intent.createChooser(send, preset.name))
             }
-            setNeutralButton(R.string.preset_copy) { _, _ ->
+            setNeutralButton(R.string.copy_report) { _, _ ->
                 screen.getSystemService(ClipboardManager::class.java).setPrimaryClip(ClipData.newPlainText("DownBooster preset", text))
                 toast(R.string.preset_text_copied)
             }
@@ -286,7 +286,7 @@ class PresetDialogs(private val screen: Activity, private val set: (Sound) -> Un
     }
 
     fun fromText(bands: EqBands) {
-        val text = field("", R.string.preset_text_field, MAX_TEXT, lines = 8)
+        val text = field("", R.string.part_text, MAX_TEXT, lines = 8)
         type(R.string.preset_from_text, column(text), text, R.string.preset_from_text_hint, R.string.preset_add) {
             val found = try {
                 PresetText.read(text.text.toString(), "", bands)

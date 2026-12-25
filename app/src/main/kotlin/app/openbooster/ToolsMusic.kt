@@ -56,7 +56,7 @@ abstract class ToolsMusic : ToolsMeasure() {
                     preset = i
                     if (sounding == Play.PRESET) playPreset()
                     show()
-                }.show()
+                }.showHere()
         }
         playButton(card, Play.PLAIN, R.string.tools_play_plain) { music(Play.PLAIN) { 0f } }
         playButton(card, Play.PRESET, R.string.tools_play_preset) { playPreset() }
@@ -73,7 +73,7 @@ abstract class ToolsMusic : ToolsMeasure() {
                 set(i)
                 if (sounding == Play.FIRST || sounding == Play.SECOND) stopSound()
                 show()
-            }.show()
+            }.showHere()
         }
         pick(R.string.tools_compare_first, { first }) { first = it }
         pick(R.string.tools_compare_second, { second }) { second = it }

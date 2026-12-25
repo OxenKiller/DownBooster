@@ -115,7 +115,7 @@ class LiveFx(private val rate: Int, @Volatile var wanted: OwnFx) {
 }
 
 enum class VoiceSort(val label: Int) {
-    NEWEST(R.string.voice_sort_newest), OLDEST(R.string.voice_sort_oldest), NAME(R.string.voice_sort_name), LONGEST(R.string.voice_sort_longest)
+    NEWEST(R.string.voice_sort_newest), OLDEST(R.string.voice_sort_oldest), NAME(R.string.name), LONGEST(R.string.voice_sort_longest)
 }
 
 /** The user's own effects, and names of recordings. */

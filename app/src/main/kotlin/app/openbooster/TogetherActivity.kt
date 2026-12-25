@@ -74,7 +74,7 @@ class TogetherActivity : PageActivity() {
                     if (on) chosen += apps[i] else chosen -= apps[i]
                 }
                 .setPositiveButton(android.R.string.ok) { _, _ -> Together.apps += chosen }
-                .setNegativeButton(android.R.string.cancel, null).show()
+                .setNegativeButton(android.R.string.cancel, null).showHere()
         }
     }
 
@@ -84,7 +84,7 @@ class TogetherActivity : PageActivity() {
             if (isFinishing) return@runOnUiThread
             AlertDialog.Builder(this).setTitle(R.string.together_all).setMessage(say(R.string.together_all_sure, apps.size))
                 .setPositiveButton(android.R.string.ok) { _, _ -> Together.apps = apps }
-                .setNegativeButton(android.R.string.cancel, null).show()
+                .setNegativeButton(android.R.string.cancel, null).showHere()
         }
     }
 
@@ -125,6 +125,6 @@ class TogetherActivity : PageActivity() {
                 if (!on && done.size == changes.size) Together.apps = emptySet()
                 toast(if (done.size == changes.size) R.string.together_done else R.string.together_failed)
             }
-            .setNegativeButton(android.R.string.cancel, null).show()
+            .setNegativeButton(android.R.string.cancel, null).showHere()
     }
 }

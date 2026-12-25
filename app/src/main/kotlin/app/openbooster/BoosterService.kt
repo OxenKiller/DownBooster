@@ -48,7 +48,6 @@ class BoosterService : Service() {
         )
         Manner.start(this)
         Rules.start(this)
-        Rest.start(this)
     }
 
     override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int {
@@ -99,7 +98,6 @@ class BoosterService : Service() {
         Motion.stop(this)
         Manner.stop()
         Rules.stop()
-        Rest.stop()
         if (!stopping) Booster.turnOff(atOnce = true) // Stopped from outside: never leave effects behind.
         KeptAlive.running(this, false)
         super.onDestroy()

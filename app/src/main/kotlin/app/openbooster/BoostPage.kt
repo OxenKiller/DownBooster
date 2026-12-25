@@ -54,7 +54,7 @@ abstract class BoostPage : PageActivity() {
         }
         Section.BALANCE -> balance(section.view)
         Section.VOICES -> if (Effects.canClearVoices) toggle(section.view, R.string.clear_voices, { Booster.sound.clearVoices }) { set(Booster.sound.clearVoices(it)) } else {
-            note(section.view, R.string.voices_missing)
+            note(section.view, R.string.cant_hear_missing)
             Unit
         }
         Section.MEMORY -> toggle(section.view, R.string.memory, { Booster.memory }) { Booster.changeSettings(memory = it) }
@@ -218,14 +218,20 @@ abstract class BoostPage : PageActivity() {
             contentDescription = say(R.string.help_for, say(label))
             setOnClickListener { message(label, say(help)) }
         }
-        updates += {
-            knob.isEnabled = missing() == null && Booster.sound.eqOn
-            knob.alpha = if (knob.isEnabled) 1f else 0.4f
+        follow(knob, missing) {
             knob.lit = get() > 0
             knob.value = get() / 5
             knob.text = say(R.string.percent, get())
         }
         return missing
+    }
+
+    private fun follow(knob: View, missing: () -> Int?, show: () -> Unit) {
+        updates += {
+            knob.isEnabled = missing() == null && Booster.sound.eqOn
+            knob.alpha = if (knob.isEnabled) 1f else 0.4f
+            show()
+        }
     }
 
     /** The same as a round dial. Its name below opens the explanation. */
@@ -244,9 +250,7 @@ abstract class BoostPage : PageActivity() {
             contentDescription = say(R.string.help_for, say(label))
             setOnClickListener { message(label, say(help)) }
         }
-        updates += {
-            knob.isEnabled = missing() == null && Booster.sound.eqOn
-            knob.alpha = if (knob.isEnabled) 1f else 0.4f
+        follow(knob, missing) {
             knob.lit = get() > 0
             knob.value = get() / 5
             knob.text = say(R.string.percent, get())
@@ -278,7 +282,7 @@ abstract class BoostPage : PageActivity() {
         val voices = findViewById<ViewGroup>(R.id.eq_voices)
         if (Effects.canClearVoices) {
             levelingChoice(voices.id)
-            button(voices.id, { say(R.string.shape_open) }) { open(ShapeActivity::class.java) }
+            button(voices.id, { say(R.string.shape_title) }) { open(ShapeActivity::class.java) }
         }
 
         val name = findViewById<TextView>(R.id.eq_presets)

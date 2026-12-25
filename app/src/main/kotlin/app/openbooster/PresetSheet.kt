@@ -142,7 +142,7 @@ class PresetSheet(
         val its = preset ?: return@with
         val on = mode == Mode.USE && its.id == now
         box.isSelected = on
-        row.contentDescription = listOfNotNull(its.name, about.text.toString().ifEmpty { null }, if (on) screen.say(R.string.preset_in_use) else null).joinToString(", ")
+        row.contentDescription = listOfNotNull(its.name, about.text.toString().ifEmpty { null }, if (on) screen.say(R.string.side_now) else null).joinToString(", ")
     }
 
     /** Shows which preset is in use. Only touches the few rows on the screen. */
@@ -173,7 +173,7 @@ class PresetSheet(
             Mode.ARRANGE -> screen.say(R.string.preset_arrange)
             Mode.SELECT -> screen.say(R.string.preset_selected, selected.size)
         }
-        page.findViewById<Button>(R.id.preset_close).setText(if (mode == Mode.USE) R.string.close else R.string.preset_done)
+        page.findViewById<Button>(R.id.preset_close).setText(if (mode == Mode.USE) R.string.close else R.string.together_done)
         for (id in listOf(R.id.preset_move, R.id.preset_export, R.id.preset_delete)) page.findViewById<View>(id).run {
             isEnabled = selected.isNotEmpty()
             alpha = if (isEnabled) 1f else 0.4f
@@ -306,7 +306,7 @@ class PresetSheet(
             Presets.order = Presets.Order.MINE
             enter(Mode.ARRANGE)
         }
-        menu.addSubMenu(screen.say(R.string.preset_sort)).run {
+        menu.addSubMenu(screen.say(R.string.voice_sort)).run {
             for (order in Presets.Order.entries) add(1, order.ordinal, order.ordinal, screen.say(order.label)).run {
                 isChecked = order == Presets.order
                 setOnMenuItemClickListener { Presets.order = order; refresh(); true }

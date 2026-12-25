@@ -19,7 +19,7 @@ import android.widget.Toast
 
 /** Something done with one gesture: a double tap on the floating button or both volume keys. */
 enum class QuickAction(val label: Int) {
-    NONE(R.string.quick_none), PAUSE(R.string.quick_pause), PLAY(R.string.play), MUTE(R.string.quick_mute),
+    NONE(R.string.quick_none), PAUSE(R.string.pause_boost), PLAY(R.string.play), MUTE(R.string.quick_mute),
     PRESET(R.string.next_preset), TOO_LOUD(R.string.too_loud), CANT_HEAR(R.string.cant_hear);
 
     fun run(c: Context) {

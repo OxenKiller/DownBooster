@@ -63,7 +63,7 @@ enum class PresetIcon(val image: Int, val label: Int) {
     FILM(R.drawable.ic_p_film, R.string.preset_icon_film),
     BOOK(R.drawable.ic_p_book, R.string.preset_icon_book),
     GAME(R.drawable.ic_p_game, R.string.preset_icon_game),
-    CAR(R.drawable.ic_p_car, R.string.preset_icon_car),
+    CAR(R.drawable.ic_p_car, R.string.preset_car),
     HOME(R.drawable.ic_p_home, R.string.preset_icon_home),
     MOON(R.drawable.ic_p_moon, R.string.preset_icon_moon),
     HEART(R.drawable.ic_p_heart, R.string.preset_icon_heart),

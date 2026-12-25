@@ -64,7 +64,6 @@
     <string name="preset_icon_film">Film</string>
     <string name="preset_icon_book">Book</string>
     <string name="preset_icon_game">Game controller</string>
-    <string name="preset_icon_car">Car</string>
     <string name="preset_icon_home">House</string>
     <string name="preset_icon_moon">Moon</string>
     <string name="preset_icon_heart">Heart</string>
@@ -80,9 +79,7 @@
     <string name="preset_for_any">Anything</string>
     <string name="preset_for_speaker">For speakers</string>
     <string name="preset_for_headphones">For headphones</string>
-    <string name="preset_sort">Sort by</string>
     <string name="preset_sort_mine">My order</string>
-    <string name="preset_sort_name">Name</string>
     <string name="preset_sort_used">Last used</string>
     <string name="preset_favorites">Favorites</string>
     <string name="preset_daily">Preset of the day</string>
@@ -90,7 +87,6 @@
     <string name="preset_archive">Archive</string>
     <string name="preset_search">Search a name or a sound, like warm</string>
     <string name="preset_nothing_found">Nothing found. Try another word, such as bass, warm, clear or soft.</string>
-    <string name="preset_in_use">in use</string>
     <string name="preset_more">More</string>
     <string name="preset_more_for">More for %1$s</string>
     <string name="preset_favorite">Add to favorites</string>
@@ -119,7 +115,6 @@
     <string name="preset_surprise">Surprise me</string>
     <string name="preset_from_text">Add from text</string>
     <string name="preset_from_text_hint">Paste a shared preset, a GraphicEQ curve, or a filter list from Equalizer APO or AutoEq.</string>
-    <string name="preset_text_field">Text</string>
     <string name="preset_text_failed">That text has no preset that can be used.</string>
     <string name="preset_text_copied">Preset copied</string>
     <string name="preset_add">Add</string>
@@ -128,18 +123,15 @@
     <string name="preset_select">Select several</string>
     <string name="preset_selected">Selected: %1$d</string>
     <string name="preset_arrange">Change the order</string>
-    <string name="preset_done">Done</string>
     <string name="preset_all">All</string>
     <string name="preset_move">Move</string>
     <string name="preset_export">Export</string>
     <string name="preset_match">Similar loudness (estimate)</string>
     <string name="preset_match_hint">From now on, presets that would be louder are turned down. How much is an estimate, because it depends on your music and speaker. Nothing is made louder.</string>
     <string name="preset_fade">Change gradually</string>
-    <string name="preset_undo">Undo</string>
     <string name="preset_deleted">Deleted: %1$s</string>
     <string name="preset_deleted_several">Presets deleted: %1$d</string>
     <string name="preset_share_text">Share text</string>
-    <string name="preset_copy">Copy</string>
     <string name="preset_qr">QR code of %1$s</string>
     <string name="preset_share_hint">Scan this with the camera of another phone and copy the text. In DownBooster there, open Presets, tap the menu at the top and choose Add from text. Notes aren\'t shared.</string>
     <string name="preset_share_long">This preset is too long for a QR code. You can share it as text.</string>

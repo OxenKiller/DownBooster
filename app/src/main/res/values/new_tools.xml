@@ -55,7 +55,6 @@
 
     <string name="tools_use_curve">Use this curve</string>
     <string name="tools_curve_used">The equalizer was changed.</string>
-    <string name="tools_undo">Undo</string>
 
     <string name="tools_speaker">Tune the speaker</string>
     <string name="tools_speaker_about">The microphone suggests an equalizer curve</string>
@@ -177,20 +176,16 @@
     <string name="voice_sort">Sort by</string>
     <string name="voice_sort_newest">Newest first</string>
     <string name="voice_sort_oldest">Oldest first</string>
-    <string name="voice_sort_name">Name</string>
     <string name="voice_sort_longest">Longest first</string>
     <string name="voice_own">Make your own effect</string>
     <string name="voice_own_about">Listen to it while you change it</string>
     <string name="voice_own_listen">Listen to the top recording</string>
     <string name="voice_own_pitch">Height of the voice</string>
-    <string name="voice_own_robot">Robot</string>
-    <string name="voice_own_echo">Echo</string>
     <string name="voice_own_rough">Old telephone</string>
     <string name="voice_own_save">Save as my effect</string>
     <string name="voice_own_change">Change a saved effect</string>
     <string name="voice_own_delete">Delete a saved effect</string>
     <string name="voice_more">Rename or trim</string>
-    <string name="voice_rename">Rename</string>
     <string name="voice_trim">Trim</string>
     <string name="voice_trim_hint">Choose the part to keep. It is saved as a new recording, and the original stays.</string>
     <string name="voice_trim_from">From</string>

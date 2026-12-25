@@ -318,7 +318,9 @@ object Booster {
     /** Gives the device [to] the sound of [from], but not its boost. */
     fun copySound(from: String, to: String) {
         saveSound()
-        Sound.load(prefs, from, Output.entries.find { it.name == from.substringBefore(':') } ?: Output.SPEAKER).save(prefs, to)
+        fun of(place: String) = Sound.load(prefs, place, Output.entries.find { it.name == place.substringBefore(':') } ?: Output.SPEAKER)
+        // The headphone correction belongs to the headphones and not to the sound.
+        of(from).run { copy(layers = layers.copy(correction = of(to).layers.correction)) }.save(prefs, to)
         if (to == place) giveBack() else changed()
     }
 

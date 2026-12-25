@@ -104,7 +104,7 @@ class CustomizeActivity : BoostPage() {
             return super.show()
         }
         if (Options.tabs != listedTabs) {
-            if (listedTabs != null) preview.smoothScrollTo(0, 0)
+            if (listedTabs != null) scrollPreview(0, 0)
             listedTabs = Options.tabs
             order(tabList, Tab.entries - Tab.SETTINGS, Options.tabs - Tab.SETTINGS, { say(it.label) }, { null }, canRemove = Tab::canHide) { Options.tabs = it }
         }
@@ -156,11 +156,14 @@ class CustomizeActivity : BoostPage() {
     private fun reveal(section: Section) {
         val part = sectionView(section) ?: return
         handler.post { // Its new place is known after the next layout.
-            preview.smoothScrollTo(0, ((part.top + (part.parent as View).top) * small.scale).toInt())
+            scrollPreview(0, ((part.top + (part.parent as View).top) * small.scale).toInt())
+            if (Stillness.wanted()) return@post
             part.alpha = 0.2f
             part.animate().alpha(1f).setDuration(150).start()
         }
     }
+
+    private fun scrollPreview(x: Int, y: Int) = if (Stillness.wanted()) preview.scrollTo(x, y) else preview.smoothScrollTo(x, y)
 
     companion object {
         /** Extra: name of the [Tab] to arrange. */

@@ -101,7 +101,7 @@ object Presets {
     /** More than anybody can use, but a bad file can't fill the phone. */
     private const val MOST = 1000
 
-    enum class Order(val label: Int) { MINE(R.string.preset_sort_mine), NAME(R.string.preset_sort_name), USED(R.string.preset_sort_used) }
+    enum class Order(val label: Int) { MINE(R.string.preset_sort_mine), NAME(R.string.name), USED(R.string.preset_sort_used) }
 
     private var prefs: SharedPreferences? = null
     private val details = mutableMapOf<String, Details>()

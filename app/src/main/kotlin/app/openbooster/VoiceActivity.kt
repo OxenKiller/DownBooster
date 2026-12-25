@@ -89,7 +89,7 @@ class VoiceActivity : PageActivity() {
                     stopPlaying()
                     show()
                     dialog.dismiss()
-                }.show()
+                }.showHere()
         }
     }
 
@@ -101,8 +101,8 @@ class VoiceActivity : PageActivity() {
                 if (live != null) stopPlaying() else listen()
             }
             slider(card, R.string.voice_own_pitch, -12..12, 1, { draft.pitch }, { draft = draft.copy(pitch = it) }) { if (it > 0) "+$it" else "$it" }
-            slider(card, R.string.voice_own_robot, 0..100, 5, { draft.robot }, { draft = draft.copy(robot = it) }) { "$it%" }
-            slider(card, R.string.voice_own_echo, 0..100, 5, { draft.echo }, { draft = draft.copy(echo = it) }) { "$it%" }
+            slider(card, R.string.voice_robot, 0..100, 5, { draft.robot }, { draft = draft.copy(robot = it) }) { "$it%" }
+            slider(card, R.string.voice_echo, 0..100, 5, { draft.echo }, { draft = draft.copy(echo = it) }) { "$it%" }
             slider(card, R.string.voice_own_rough, 0..100, 5, { draft.rough }, { draft = draft.copy(rough = it) }) { "$it%" }
             button(card, { say(R.string.voice_own_save) }) {
                 askName(R.string.voice_own_save, R.string.save_hint, draft.name) { name ->
@@ -130,7 +130,7 @@ class VoiceActivity : PageActivity() {
     private fun pickOwn(title: Int, action: (OwnFx) -> Unit) {
         val all = notes.effects
         AlertDialog.Builder(this).setTitle(title).setItems(all.map { it.name }.toTypedArray()) { _, i -> action(all[i]) }
-            .setNegativeButton(android.R.string.cancel, null).show()
+            .setNegativeButton(android.R.string.cancel, null).showHere()
     }
 
     /** Plays the recording at the top of the list with the effect of the sliders. */
@@ -234,13 +234,13 @@ class VoiceActivity : PageActivity() {
     }
 
     private fun more(file: File) {
-        val names = arrayOf(say(R.string.voice_rename), say(R.string.voice_trim))
+        val names = arrayOf(say(R.string.rename), say(R.string.voice_trim))
         AlertDialog.Builder(this).setTitle(nameOf(file)).setItems(names) { _, i ->
-            if (i == 1) trim(file) else askName(R.string.voice_rename, null, nameOf(file)) {
+            if (i == 1) trim(file) else askName(R.string.rename, null, nameOf(file)) {
                 notes.rename(file, it)
                 listVoices()
             }
-        }.setNegativeButton(android.R.string.cancel, null).show()
+        }.setNegativeButton(android.R.string.cancel, null).showHere()
     }
 
     /** Asks for the part to keep. The original stays. */
@@ -294,7 +294,7 @@ class VoiceActivity : PageActivity() {
             .setNeutralButton(R.string.voice_play, null)
             .setNegativeButton(android.R.string.cancel, null)
             .setOnDismissListener { stopPlaying() }
-            .show()
+            .showHere() ?: return
         // Set here, as it would close the dialog otherwise.
         dialog.getButton(AlertDialog.BUTTON_NEUTRAL).setOnClickListener { voices.playPart(file, from, to, ::ended) }
     }
@@ -306,7 +306,7 @@ class VoiceActivity : PageActivity() {
                 listVoices()
                 show()
             }
-            .setNegativeButton(android.R.string.cancel, null).show()
+            .setNegativeButton(android.R.string.cancel, null).showHere()
     }
 
     private fun play(file: File) {

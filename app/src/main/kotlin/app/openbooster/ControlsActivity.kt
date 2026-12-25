@@ -21,7 +21,7 @@ class ControlsActivity : PageActivity() {
         toggle(page, R.string.confirm_off, { Controls.confirmOff }) { Controls.confirmOff = it }
         note(page, R.string.confirm_off_hint)
 
-        val floating = group(page, "floatMore", R.string.controls_floating, R.drawable.ic_panel) { say(R.string.controls_floating_about) }
+        val floating = group(page, "floatMore", R.string.floating, R.drawable.ic_panel) { say(R.string.controls_floating_about) }
         whenOpen(floating) {
             pick(floating, R.string.float_shape, FloatShape.entries, { Controls.floatShape }, { Controls.floatShape = it }) { it.label }
             choice(floating, R.string.float_idle, listOf(100, 60, 40, 20), { Controls.floatIdle }, { Controls.floatIdle = it }) {
@@ -51,7 +51,7 @@ class ControlsActivity : PageActivity() {
         whenOpen(tiles) {
             toggle(tiles, R.string.tile_app, { Controls.tileOpensApp }) { Controls.tileOpensApp = it }
             note(tiles, R.string.tile_hint)
-            slider(tiles, R.string.widget_solid, 0..100, 10, { Controls.widgetSolid }, {
+            slider(tiles, R.string.part_widget_back, 0..100, 10, { Controls.widgetSolid }, {
                 Controls.widgetSolid = it
                 BoosterWidget.refresh(this)
             }) { say(R.string.percent, it) }
@@ -93,7 +93,7 @@ class ControlsActivity : PageActivity() {
             }
             .setNegativeButton(R.string.not_now, null)
             .setOnDismissListener { show() } // Puts the switch back.
-            .show()
+            .showHere()
     }
 
     private fun listButtons() {

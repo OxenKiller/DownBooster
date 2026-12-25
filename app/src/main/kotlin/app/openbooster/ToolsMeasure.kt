@@ -107,7 +107,7 @@ abstract class ToolsMeasure : ToolsPage() {
         testButton(card, clips, R.string.tools_clips_record) {
             AlertDialog.Builder(this).setTitle(R.string.tools_clips_ask).setMessage(say(R.string.tools_clips_ask_about))
                 .setPositiveButton(R.string.voice_record) { _, _ -> prepare({ sample.plain }) { start(clips) } }
-                .setNegativeButton(android.R.string.cancel, null).show()
+                .setNegativeButton(android.R.string.cancel, null).showHere()
         }
         report(card) {
             when {

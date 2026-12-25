@@ -158,15 +158,11 @@
     <string name="easy_proposal">The equalizer will be set for this. It replaces your curve for the output in use. The boost stays as it is.</string>
     <string name="easy_right_quieter">Right side quieter, so that the left one stands out</string>
     <string name="easy_left_quieter">Left side quieter, so that the right one stands out</string>
-    <string name="easy_try">Try it</string>
     <string name="easy_better">Is it better?</string>
     <string name="easy_better_text">Play something you know and listen for a moment. You can change everything later on the Equalizer page.</string>
     <string name="easy_keep">Keep it</string>
     <string name="one_side">Hearing with one ear</string>
     <string name="one_side_text">Music and films put different sounds on the left and on the right. With one ear, or one earphone, you miss some of them.\n\nAndroid can put both sides together: open the accessibility settings and turn on “Mono audio”. It is often under Hearing or Audio.\n\nDon\'t use the balance for this. It only makes one side quieter and doesn\'t bring its sounds over to the other.\n\nIf your hearing got worse suddenly, please see a doctor right away.</string>
-    <string name="one_side_open">Open accessibility settings</string>
     <string name="rest_reminder">Remind me to rest my ears</string>
-    <string name="rest_hint">After an hour of listening with the booster on, a silent notification suggests a break. Ten quiet minutes start the hour again.</string>
-    <string name="rest_title">Time to rest your ears?</string>
-    <string name="rest_text">You have been listening for about an hour. Ears recover best in quiet. A short break or a lower volume helps.</string>
+    <string name="rest_hint">After an hour of listening with the booster on, a notification suggests a break. Ten quiet minutes start the hour again. The Scenes page offers other times.</string>
 </resources>

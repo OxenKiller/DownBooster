@@ -583,7 +583,7 @@ open class MainActivity : ExtrasPage() {
             Manifest.permission.SYSTEM_ALERT_WINDOW to R.string.why_overlay,
             Manifest.permission.RECORD_AUDIO to R.string.why_microphone,
             Manifest.permission.ACCESS_NOTIFICATION_POLICY to R.string.why_dnd,
-            Manifest.permission.PACKAGE_USAGE_STATS to R.string.why_usage,
+            Manifest.permission.PACKAGE_USAGE_STATS to R.string.why_usage_places,
             Manifest.permission.VIBRATE to R.string.why_vibrate,
             "moe.shizuku.manager.permission.API_V23" to R.string.why_shizuku,
             Manifest.permission.DUMP to R.string.why_dump,

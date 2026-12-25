@@ -57,7 +57,7 @@ abstract class SafetyPage : EqPage() {
     private fun safeStart() = notice(R.string.safe_start) {
         setMessage(say(R.string.safe_start_text))
         setPositiveButton(R.string.safe_start_leave) { _, _ -> SafeStart.leave(this@SafetyPage) }
-        setNeutralButton(R.string.copies) { _, _ -> chooseCopy() }
+        setNeutralButton(R.string.copies) { _, _ -> RuleGuard.ask(this@SafetyPage) { chooseCopy() } }
         setNegativeButton(R.string.safe_start_stay, null)
     }
 
@@ -109,7 +109,7 @@ abstract class SafetyPage : EqPage() {
             button(hearing, { say(R.string.one_side) }) { oneSide() }
             toggle(hearing, R.string.shape_slow_rise, { Comfort.slowRise }) { Comfort.slowRise = it }
             note(hearing, R.string.shape_slow_rise_about)
-            toggle(hearing, R.string.rest_reminder, { Options.restReminder }) { Options.restReminder = it }
+            toggle(hearing, R.string.rest_reminder, { RuleHabits.listenMinutes > 0 }) { RuleHabits.listenMinutes = if (it) 60 else 0 }
             note(hearing, R.string.rest_hint)
             choice(hearing, R.string.shape_rest_after, REST_AFTER, { Comfort.restAfter }, { Comfort.restAfter = it }) {
                 if (it > 0) say(R.string.shape_rest_minutes, it) else say(R.string.off)
@@ -308,7 +308,7 @@ abstract class SafetyPage : EqPage() {
         }
         notice(R.string.easy_setup) {
             setMessage(say(R.string.easy_proposal) + "\n\n" + changes.joinToString("\n") { "• $it" })
-            setPositiveButton(R.string.easy_try) { _, _ ->
+            setPositiveButton(R.string.vibe_try) { _, _ ->
                 set(new)
                 askIfBetter(before)
             }
@@ -325,7 +325,7 @@ abstract class SafetyPage : EqPage() {
 
     private fun oneSide() = notice(R.string.one_side) {
         setMessage(say(R.string.one_side_text))
-        setPositiveButton(R.string.one_side_open) { _, _ -> openSetting(Settings.ACTION_ACCESSIBILITY_SETTINGS) }
+        setPositiveButton(R.string.tools_accessibility) { _, _ -> openSetting(Settings.ACTION_ACCESSIBILITY_SETTINGS) }
         setNegativeButton(R.string.close, null)
     }
 

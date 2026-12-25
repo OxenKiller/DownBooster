@@ -6,7 +6,6 @@
     <!-- Why the sound changed -->
     <string name="why_title">Why did the sound change?</string>
     <string name="why_nothing">Nothing changed the sound by itself since the app started.</string>
-    <string name="why_now">Now: %1$s</string>
     <string name="why_scene">You chose the scene “%1$s”</string>
     <string name="why_rule">%1$s, %2$s</string>
     <string name="why_yourself">You changed the sound yourself, so it stays that way</string>
@@ -15,7 +14,6 @@
     <string name="why_try">Trying: %1$s</string>
     <string name="why_call">Paused during a call</string>
     <string name="why_child">Child lock is on</string>
-    <string name="why_guest">Guest mode is on</string>
     <string name="why_volume">The boost you used last time at this volume</string>
     <string name="why_idle">Turned off because nothing played</string>
     <string name="because_app">because of %1$s</string>
@@ -33,22 +31,18 @@
     <string name="scene_taken">Another scene already has that name.</string>
     <string name="scene_hint">Tap a scene to use, change or delete it. Every scene fades in over two seconds.</string>
     <string name="scene_again">Used recently: %1$s</string>
-    <string name="scene_use">Use</string>
     <string name="scene_replace">Replace with the sound of now</string>
     <string name="scene_delete">Delete this scene? Rules that use it are deleted too.</string>
     <string name="scene_gone">A deleted scene</string>
     <string name="scene_parts">What should it remember?</string>
-    <string name="scene_part_boost">Boost</string>
     <string name="scene_part_shape">Equalizer, bass and effects</string>
     <string name="scene_part_others">Ring, notification and alarm volumes</string>
     <string name="scene_empty">Choose at least one thing.</string>
     <string name="scene_less">The boost is lower than in the scene, because of the highest boost you allow now.</string>
     <string name="volume_refused">Android did not allow one of the volumes to change. Do Not Disturb can be the reason.</string>
-    <string name="scene_car">Car</string>
     <string name="scene_car_about">A little louder, with clearer bass and voices above the noise of the road. Choose it before you drive.</string>
     <string name="scene_lecture">Lecture</string>
     <string name="scene_lecture_about">Lifts quiet speech and turns down rumble, for talks and lessons recorded from far away.</string>
-    <string name="scene_audiobook">Audiobook</string>
     <string name="scene_audiobook_about">Evens out the reader\'s voice and softens sharp sounds, for long listening.</string>
     <string name="scene_classical">Classical music</string>
     <string name="scene_classical_about">No boost, so quiet and loud parts stay as different as they were recorded.</string>
@@ -151,13 +145,11 @@
 
     <!-- Devices -->
     <string name="devices_hint">Each device keeps its own sound. Tap one to change its name, limit its boost, or share a sound. Bluetooth and USB devices appear once you change the sound while they play.</string>
-    <string name="device_now">in use</string>
     <string name="device_limited">up to %1$s</string>
     <string name="device_shared">shared by others: %1$d</string>
     <string name="device_limit">Highest boost</string>
     <string name="device_no_limit">No limit of its own</string>
     <string name="device_copy">Copy the sound from another device</string>
-    <string name="device_copied">Done</string>
     <string name="device_merge">Share one sound with another device</string>
     <string name="device_merge_sure">This device will use the sound of the other one from now on, and its own is deleted. Changes on either then count for both.</string>
     <string name="device_no_other">There is no other device yet.</string>

@@ -17,7 +17,6 @@
     <string name="one_handed_hint">Easier to reach when you hold the phone in one hand.</string>
     <string name="columns">Two columns on wide screens</string>
     <string name="columns_hint">Uses the room of a tablet, or of a phone on its side. Nothing changes on a narrow screen.</string>
-    <string name="still_hint">Nothing slides or moves by itself. This is always so when animations are off in the phone\'s settings.</string>
     <string name="swipe_tabs">Swipe between tabs</string>
     <string name="swipe_tabs_hint">Swipe quickly to the side, anywhere except on a slider or dial.</string>
     <string name="percent_first">Show the boost in percent first</string>
@@ -27,7 +26,6 @@
     <string name="close_all">Close all cards</string>
     <string name="first_tab">Opens first</string>
     <string name="first_in_row">The first tab</string>
-    <string name="voices_missing">This phone can\'t make voices clearer.</string>
     <string name="gray">Gray</string>
     <string-array name="hue_names">
         <item>Red</item>
@@ -58,10 +56,6 @@
     <string name="theme_pocket">Pocket game</string>
     <string name="theme_synth">Neon night</string>
     <string name="back_lizard">Black with red lines</string>
-    <string name="back_terminal">Green screen</string>
-    <string name="back_amber">Amber screen</string>
-    <string name="back_pocket">Pocket game</string>
-    <string name="back_synth">Neon night</string>
     <string name="pair">Day and night</string>
     <string name="pair_about">One theme for light mode, another for dark mode</string>
     <string name="pair_use">Change with the phone</string>
@@ -82,10 +76,8 @@
     <string name="app_icon">App icon</string>
     <string name="app_icon_hint">The home screen may need a moment. If you placed the icon there yourself, you may have to place it again.</string>
     <string name="app_icon_refused">Your phone didn\'t allow another icon.</string>
-    <string name="icon_bars">Bars</string>
     <string name="icon_red">Bars on red</string>
     <string name="icon_light">Bars on white</string>
-    <string name="icon_lizard">Lizard</string>
     <string name="icon_record">Record</string>
     <string name="lizard">Lizard</string>
     <string name="lizard_hint">Lives below the Boost page and walks to where your boost is. It sleeps while the booster is off, and protects its ears when the boost is very high. It can also dance as a picture of the spectrum.</string>
@@ -99,7 +91,6 @@
     <!-- Dials and spectrum -->
     <string name="knob_style">Style of the dials</string>
     <string name="knob_plain">Standard</string>
-    <string name="knob_vintage">Old radio</string>
     <string name="knob_minimal">Thin ring</string>
     <string name="knob_neon">Neon</string>
     <string name="knob_record">Record</string>
@@ -108,7 +99,6 @@
     <string name="spectrum_style_hint">All pictures follow the music as it is before the boost. \"Peak and average\", \"Needle\", \"Volcano\" and \"Dancing lizard\" show how loud it is, the others its deep and high notes.</string>
     <string name="spectrum_bars">Bars</string>
     <string name="spectrum_wave">Wave</string>
-    <string name="spectrum_circle">Circle</string>
     <string name="spectrum_dots">Dots</string>
     <string name="spectrum_lava">Lava lamp</string>
     <string name="spectrum_skyline">City at night</string>

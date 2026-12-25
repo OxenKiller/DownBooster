@@ -77,7 +77,7 @@ class PanelActivity : PageActivity() {
         look(R.string.look_size, R.array.panel_sizes, { Options.panelSize }) { Options.panelSize = it }
         look(R.string.look_side, R.array.panel_sides, { Options.panelSide }) { Options.panelSide = it }
         choice(looks, R.string.panel_time, listOf(0, 2, 4, 8, 15, 30), { Controls.panelSeconds }, { Controls.panelSeconds = it }) {
-            if (it == 0) say(R.string.panel_time_auto) else say(R.string.seconds, it)
+            if (it == 0) say(R.string.automatic) else say(R.string.seconds, it)
         }
         note(looks, R.string.panel_time_hint)
         val exact = group(page, "panelColors", R.string.exact_colors, R.drawable.ic_look) { say(R.string.exact_panel_about) }
@@ -122,6 +122,6 @@ class PanelActivity : PageActivity() {
             }
             .setNegativeButton(R.string.not_now, null)
             .setOnDismissListener { show() } // Puts the switch back.
-            .show()
+            .showHere()
     }
 }

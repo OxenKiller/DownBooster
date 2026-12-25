@@ -14,8 +14,8 @@ class HomeActivity : MainActivity()
 
 /** The icon in the launcher. Each has an entry of its own in the manifest, of which exactly one is on. */
 enum class AppIcon(val label: Int, private val entry: String) {
-    BARS(R.string.icon_bars, ".MainActivity"), RED(R.string.icon_red, ".IconRed"), LIGHT(R.string.icon_light, ".IconLight"),
-    LIZARD(R.string.icon_lizard, ".IconLizard"), RECORD(R.string.icon_record, ".IconRecord");
+    BARS(R.string.spectrum_bars, ".MainActivity"), RED(R.string.icon_red, ".IconRed"), LIGHT(R.string.icon_light, ".IconLight"),
+    LIZARD(R.string.lizard, ".IconLizard"), RECORD(R.string.icon_record, ".IconRecord");
 
     private fun name(c: Context) = ComponentName(c.packageName, "app.openbooster$entry")
 

@@ -92,9 +92,11 @@ object Curves {
 
     /** What is unusually strong about the sound, or null. */
     fun warning(c: Context, sound: Sound, bands: EqBands, bassDb: Int, speaker: Boolean): String? {
+        val left = ends(sound, bands, false)
+        val right = ends(sound, bands, true)
         val lifted = CHECKED_HZ.mapIndexed { i, hz ->
             val bass = if (hz <= 100) bassDb * (sound.bass + if (hz <= 50) sound.subBass else 0) / 100f else 0f
-            hz to bass + maxOf(ends(sound, bands, false)[i], ends(sound, bands, true)[i])
+            hz to bass + maxOf(left[i], right[i])
         }
         val (hz, most) = lifted.maxBy { it.second }
         val deep = lifted.filter { it.first <= 50 }.maxOf { it.second }

@@ -56,7 +56,7 @@ class GuidedActivity : PageActivity() {
             }
         }
         button(ask.id, { say(R.string.guided_undo_all) }, { kept > 0 }) { undoAll() }
-        button(ask.id, { say(R.string.guided_done) }) { finish() }
+        button(ask.id, { say(R.string.together_done) }) { finish() }
 
         // Then: is it better?
         val title = heading(help.id)

@@ -191,7 +191,7 @@ object Rules {
     fun why(c: Context): String? = when {
         RuleHabits.pausedForCall -> c.say(R.string.why_call)
         RuleGuard.child -> c.say(R.string.why_child)
-        RuleGuard.guest -> c.say(R.string.why_guest)
+        RuleGuard.guest -> c.say(R.string.guest_on)
         hold != null -> hold?.why?.invoke(c)
         else -> active?.let { c.say(R.string.why_rule, it.does(c), it.because(c)) }
     }

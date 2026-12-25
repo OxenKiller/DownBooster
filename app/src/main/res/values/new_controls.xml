@@ -21,14 +21,12 @@
     <string name="opens_app">Opens the app</string>
     <string name="opens_panel">Opens the sound panel</string>
     <string name="quick_none">Nothing</string>
-    <string name="quick_pause">Pause or continue the boost</string>
     <string name="quick_mute">Mute or unmute media</string>
     <string name="lock_all">Show everything</string>
     <string name="lock_less">Hide the details</string>
     <string name="lock_nothing">Don\'t show it</string>
     <string name="lock_on">DownBooster is on</string>
     <string name="face_music">Pause the music</string>
-    <string name="face_boost">Pause the boost</string>
     <string name="cant_hear_missing">This phone can\'t make voices clearer.</string>
     <string name="voices_on">Clear voices is on</string>
     <string name="voices_on_eq">Clear voices is on, and the equalizer with it</string>
@@ -49,11 +47,9 @@
     <string name="quick_edit">Change this button</string>
     <string name="quick_edit_hint">Up to 100 is the media volume. From 101 to 200 is full volume with more and more boost.</string>
     <string name="quick_percent">Value from 0 to 200</string>
-    <string name="quick_original">Original</string>
     <string name="controls_title">Buttons and gestures</string>
     <string name="confirm_off">Ask before turning off</string>
     <string name="confirm_off_hint">So that a wrong tap doesn\'t stop the boost.</string>
-    <string name="controls_floating">Floating button</string>
     <string name="controls_floating_about">Shape, taps, swipes, place</string>
     <string name="float_shape">Shape</string>
     <string name="float_idle">Visible when not used</string>
@@ -80,7 +76,6 @@
     <string name="controls_tiles_about">Holding a tile, see-through widgets</string>
     <string name="tile_app">Holding a tile opens the app</string>
     <string name="tile_hint">Otherwise it opens the sound panel. There are two tiles: one turns the boost on and off, the other goes to the next preset. Add them by editing your phone\'s quick settings.</string>
-    <string name="widget_solid">Widget background</string>
     <string name="widget_hint">At 0% the widgets have no background. There are three sizes.</string>
     <string name="controls_gestures">Gestures</string>
     <string name="controls_gestures_about">Shake, lay face down</string>
@@ -95,7 +90,6 @@
     <string name="panel_lock">Lock the layout</string>
     <string name="panel_lock_hint">Holding a slider or button in the panel no longer moves it.</string>
     <string name="panel_time">Stays open</string>
-    <string name="panel_time_auto">Automatic</string>
     <string name="panel_time_hint">Automatic closes the panel after a few seconds if the volume keys opened it. Otherwise it stays until you tap outside.</string>
     <string name="seconds">%1$d s</string>
     <string name="side_title">Speaker and headphones compared</string>
@@ -105,7 +99,6 @@
     <string name="side_copy_hint">Copy here takes the sound that is in use now, without the boost.</string>
     <string name="side_copy_sure">This replaces the equalizer, bass and other sound settings of %1$s with those in use now.</string>
     <string name="shortcut_toggle">On or off</string>
-    <string name="shortcut_panel">Sound panel</string>
     <string name="widget_small">DownBooster, small</string>
     <string name="widget_small_about">Turns the boost on and off</string>
     <string name="widget_large">DownBooster, large</string>

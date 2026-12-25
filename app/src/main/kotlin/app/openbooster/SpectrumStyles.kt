@@ -18,7 +18,7 @@ import kotlin.math.sin
  * the boost: [levels] are for how loud it is, the others for its deep to high notes.
  */
 enum class SpectrumStyle(val label: Int, val height: Int = 64, val levels: Boolean = false, val alive: Boolean = false) {
-    BARS(R.string.spectrum_bars), WAVE(R.string.spectrum_wave), CIRCLE(R.string.spectrum_circle, 160),
+    BARS(R.string.spectrum_bars), WAVE(R.string.spectrum_wave), CIRCLE(R.string.shape_circle, 160),
     DOTS(R.string.spectrum_dots), LAVA(R.string.spectrum_lava, 96, alive = true), SKYLINE(R.string.spectrum_skyline, 96),
     SONAR(R.string.spectrum_sonar, 160, alive = true),
     LEVELS(R.string.spectrum_levels, levels = true), NEEDLE(R.string.spectrum_needle, 150, levels = true),

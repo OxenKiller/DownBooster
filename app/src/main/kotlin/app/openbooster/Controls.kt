@@ -22,11 +22,11 @@ enum class NoteButton(val label: Int) {
 
 enum class NoteStyle(val label: Int) { COMPACT(R.string.note_compact), NORMAL(R.string.note_normal), DETAILED(R.string.note_detailed) }
 
-enum class NoteTap(val label: Int) { APP(R.string.opens_app), PANEL(R.string.opens_panel), PAUSE(R.string.quick_pause) }
+enum class NoteTap(val label: Int) { APP(R.string.opens_app), PANEL(R.string.opens_panel), PAUSE(R.string.pause_boost) }
 
 enum class LockScreen(val label: Int) { ALL(R.string.lock_all), LESS(R.string.lock_less), NOTHING(R.string.lock_nothing) }
 
-enum class FaceDown(val label: Int) { NOTHING(R.string.quick_none), MUSIC(R.string.face_music), BOOST(R.string.face_boost) }
+enum class FaceDown(val label: Int) { NOTHING(R.string.quick_none), MUSIC(R.string.face_music), BOOST(R.string.note_pause) }
 
 /** Settings of the panel, floating button, notification, tiles, widgets and gestures. Main thread only. */
 @SuppressLint("StaticFieldLeak")

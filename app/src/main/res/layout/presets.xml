@@ -24,7 +24,7 @@
 
         <TextView android:id="@+id/preset_undo_text" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:ellipsize="end" android:maxLines="2" android:paddingStart="8dp" android:textColor="?attr/obText" android:textSize="15sp" />
 
-        <Button android:id="@+id/preset_undo" style="@style/Quick" android:layout_width="wrap_content" android:layout_weight="0" android:autoSizeTextType="none" android:background="?android:selectableItemBackgroundBorderless" android:paddingHorizontal="12dp" android:text="@string/preset_undo" android:textColor="?attr/obAccent" />
+        <Button android:id="@+id/preset_undo" style="@style/Quick" android:layout_width="wrap_content" android:layout_weight="0" android:autoSizeTextType="none" android:background="?android:selectableItemBackgroundBorderless" android:paddingHorizontal="12dp" android:text="@string/undo" android:textColor="?attr/obAccent" />
     </LinearLayout>
 
     <LinearLayout android:id="@+id/preset_actions" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:baselineAligned="false" android:orientation="horizontal" android:visibility="gone">

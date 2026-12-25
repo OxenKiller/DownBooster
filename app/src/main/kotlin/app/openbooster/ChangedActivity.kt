@@ -39,15 +39,14 @@ class ChangedActivity : PageActivity() {
 fun PageActivity.explain(setting: Setting<*>) {
     AlertDialog.Builder(this)
         .setTitle(setting.title)
-        .setMessage(setting.help(this) + "\n\n" + say(R.string.standard_is, setting.standard(this), setting.value(this)))
+        .setMessage(listOf(setting.help(this), say(R.string.standard_is, setting.standard(this), setting.value(this))).filter { it.isNotEmpty() }.joinToString("\n\n"))
         .setPositiveButton(android.R.string.ok, null)
         .apply {
             if (setting.changed(this@explain)) setNeutralButton(R.string.put_back) { _, _ ->
-                fun look() = Theme.key(this@explain) to Options.calm
-                val look = look()
+                val look = Theme.key(this@explain)
                 setting.reset(this@explain)
                 Booster.refresh()
-                if (look() != look) recreate()
+                if (Theme.key(this@explain) != look) recreate()
             }
         }
         .showHere()

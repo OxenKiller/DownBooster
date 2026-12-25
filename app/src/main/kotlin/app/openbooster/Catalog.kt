@@ -8,14 +8,14 @@ import android.content.Intent
 
 /** One setting with its explanation and the value it has in a new installation. */
 class Setting<T>(
-    val title: Int, private val help: Int, private val standard: T,
+    val title: Int, private val help: Int?, private val standard: T,
     private val get: (Context) -> T, private val set: (Context, T) -> Unit, private val format: Context.(T) -> String,
 ) {
     fun changed(c: Context) = get(c) != standard
     fun value(c: Context) = c.format(get(c))
     fun standard(c: Context) = c.format(standard)
     fun reset(c: Context) = set(c, standard)
-    fun help(c: Context) = c.say(help)
+    fun help(c: Context) = help?.let { c.say(it) }.orEmpty()
 }
 
 /** The settings that can be explained, compared with a new installation and put back one by one. */
@@ -25,10 +25,10 @@ object Catalog {
     private val number: Context.(Int) -> String = { it.toString() }
     private fun oneOf(names: Int): Context.(Int) -> String = { resources.getStringArray(names).getOrNull(it) ?: it.toString() }
 
-    private fun switch(title: Int, help: Int, standard: Boolean, get: () -> Boolean, set: (Boolean) -> Unit) =
+    private fun switch(title: Int, help: Int?, standard: Boolean, get: () -> Boolean, set: (Boolean) -> Unit) =
         Setting(title, help, standard, { get() }, { _, on -> set(on) }, onOff)
 
-    private fun level(title: Int, help: Int, standard: Int, get: () -> Int, set: (Int) -> Unit, format: Context.(Int) -> String) =
+    private fun level(title: Int, help: Int?, standard: Int, get: () -> Int, set: (Int) -> Unit, format: Context.(Int) -> String) =
         Setting(title, help, standard, { get() }, { _, value -> set(value) }, format)
 
     val ALL: List<Setting<*>> = listOf(
@@ -53,7 +53,6 @@ object Catalog {
         level(R.string.vibration, R.string.help_vibration, 2, { Booster.vibration }, { Booster.changeSettings(vibration = it) }, oneOf(R.array.vibration_levels)),
         switch(R.string.simple_mode, R.string.simple_hint, false, { Options.simple }) { Options.simple = it },
         switch(R.string.calm, R.string.calm_hint, false, { Options.calm }) { Options.calm = it },
-        switch(R.string.rest_reminder, R.string.rest_hint, false, { Options.restReminder }) { Options.restReminder = it },
         level(R.string.shape_rest_after, R.string.shape_rest_about, 0, { Comfort.restAfter }, { Comfort.restAfter = it }) {
             if (it > 0) say(R.string.shape_rest_minutes, it) else say(R.string.off)
         },
@@ -80,6 +79,41 @@ object Catalog {
         level(R.string.look_texture, R.string.help_panel_look, 0, { Options.panelTexture }, { Options.panelTexture = it }, oneOf(R.array.panel_textures)),
         level(R.string.look_size, R.string.help_panel_look, 1, { Options.panelSize }, { Options.panelSize = it }, oneOf(R.array.panel_sizes)),
         level(R.string.look_side, R.string.help_panel_look, 0, { Options.panelSide }, { Options.panelSide = it }, oneOf(R.array.panel_sides)),
+        level(R.string.listen, R.string.listen_hint, 0, { RuleHabits.listenMinutes }, { RuleHabits.listenMinutes = it }) { if (it > 0) say(R.string.minutes, it) else say(R.string.off) },
+        switch(R.string.shape_fuller, R.string.shape_fuller_about, false, { Comfort.fuller }) { Comfort.fuller = it },
+        switch(R.string.call_pause, R.string.call_pause_hint, false, { RuleHabits.pauseInCalls }) { RuleHabits.pauseInCalls = it },
+        switch(R.string.volume_boost, R.string.volume_boost_hint, false, { RuleHabits.boostPerVolume }) { RuleHabits.boostPerVolume = it },
+        level(R.string.idle, null, 0, { RuleHabits.idleAction }, { RuleHabits.idleAction = it }) { say(listOf(R.string.off, R.string.idle_remind, R.string.idle_off).getOrElse(it) { R.string.off }) },
+        level(R.string.idle_after, null, 30, { RuleHabits.idleMinutes }, { RuleHabits.idleMinutes = it }) { say(R.string.minutes, it) },
+        Setting(R.string.knob_style, null, KnobStyle.PLAIN, { Looks.knob }, { _, value -> Looks.knob = value }) { say(it.label) },
+        Setting(R.string.spectrum_style, R.string.spectrum_style_hint, SpectrumStyle.BARS, { Looks.spectrum }, { _, value -> Looks.spectrum = value }) { say(it.label) },
+        switch(R.string.lizard, R.string.lizard_hint, false, { Looks.lizard }) { Looks.lizard = it },
+        switch(R.string.seasons, R.string.seasons_hint, false, { Looks.seasons }) { Looks.seasons = it },
+        switch(R.string.intro, null, false, { Looks.intro }) { Looks.intro = it },
+        Setting(R.string.eleven, R.string.eleven_hint, false, { Looks.eleven }, { c, on -> Looks.eleven = on; BoosterWidget.refresh(c) }, onOff),
+        level(R.string.knob_sound, R.string.knob_sound_hint, 0, { Looks.knobSound }, { Looks.knobSound = it }) { say(KnobSound.LABELS.getOrElse(it) { R.string.off }) },
+        switch(R.string.confetti, null, false, { Looks.confetti }) { Looks.confetti = it },
+        switch(R.string.stats, R.string.stats_hint, false, { Looks.stats }) {
+            if (it) Stats.start() else Stats.stop()
+            Looks.stats = it
+        },
+        switch(R.string.confirm_off, R.string.confirm_off_hint, false, { Controls.confirmOff }) { Controls.confirmOff = it },
+        Setting(R.string.float_shape, null, FloatShape.CIRCLE, { Controls.floatShape }, { _, value -> Controls.floatShape = value }) { say(it.label) },
+        level(R.string.float_idle, null, 60, { Controls.floatIdle }, { Controls.floatIdle = it }) { if (it == 100) say(R.string.float_no_fade) else say(R.string.percent, it) },
+        Setting(R.string.float_double, R.string.float_double_hint, QuickAction.NONE, { Controls.floatDouble }, { _, value -> Controls.floatDouble = value }) { say(it.label) },
+        switch(R.string.float_swipe, R.string.float_swipe_hint, false, { Controls.floatSwipe }) { Controls.floatSwipe = it },
+        switch(R.string.float_per_app, R.string.float_per_app_hint, false, { Controls.floatPerApp }) { Controls.floatPerApp = it },
+        Setting(R.string.note_style, null, NoteStyle.NORMAL, { Controls.noteStyle }, { _, value -> Controls.noteStyle = value }) { say(it.label) },
+        Setting(R.string.note_tap, null, NoteTap.APP, { Controls.noteTap }, { _, value -> Controls.noteTap = value }) { say(it.label) },
+        Setting(R.string.note_lock, R.string.note_lock_hint, LockScreen.ALL, { Controls.lockScreen }, { _, value -> Controls.lockScreen = value }) { say(it.label) },
+        switch(R.string.tile_app, R.string.tile_hint, false, { Controls.tileOpensApp }) { Controls.tileOpensApp = it },
+        Setting(R.string.part_widget_back, R.string.widget_hint, 100, { Controls.widgetSolid }, { c, value -> Controls.widgetSolid = value; BoosterWidget.refresh(c) }) { say(R.string.percent, it) },
+        switch(R.string.shake, R.string.shake_hint, false, { Controls.shakeMutes }) { Controls.shakeMutes = it },
+        Setting(R.string.face_down, R.string.face_hint, FaceDown.NOTHING, { Controls.faceDown }, { _, value -> Controls.faceDown = value }) { say(it.label) },
+        Setting(R.string.key_both, R.string.key_both_hint, QuickAction.NONE, { Controls.keyBoth }, { _, value -> Controls.keyBoth = value }) { say(it.label) },
+        switch(R.string.panel_eq, R.string.panel_eq_hint, false, { Controls.panelEq }) { Controls.panelEq = it },
+        switch(R.string.panel_lock, R.string.panel_lock_hint, false, { Controls.panelLocked }) { Controls.panelLocked = it },
+        level(R.string.panel_time, R.string.panel_time_hint, 0, { Controls.panelSeconds }, { Controls.panelSeconds = it }) { if (it > 0) say(R.string.seconds, it) else say(R.string.automatic) },
     )
 
     /** The setting that a row with this [text] is for: "Name" or "Name: value". */

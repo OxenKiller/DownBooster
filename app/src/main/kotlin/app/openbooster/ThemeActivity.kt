@@ -152,7 +152,7 @@ class ThemeActivity : BoostPage() {
             .setMessage(say(R.string.theme_replace))
             .setPositiveButton(R.string.theme_replace_yes) { _, _ -> apply(theme) }
             .setNegativeButton(android.R.string.cancel, null)
-            .show()
+            .showHere()
     }
 
     private fun apply(theme: ThemeFile) {
