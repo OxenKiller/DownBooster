@@ -22,6 +22,10 @@ class DropTarget(context: Context, val kind: Kind, private val size: Int, privat
             if (field == new) return
             field = new
             grow.cancel()
+            if (Stillness.wanted()) {
+                grown = if (new) GROWN else 1f
+                return invalidate()
+            }
             grow.setFloatValues(grown, if (new) GROWN else 1f)
             grow.start()
         }

@@ -1,11 +1,11 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 package app.openbooster
 
+import android.annotation.SuppressLint
 import android.app.Activity
 import android.app.AlertDialog
 import android.graphics.Color
 import android.text.Editable
-import android.text.InputType
 import android.text.TextWatcher
 import android.view.LayoutInflater
 import android.view.inputmethod.EditorInfo
@@ -15,6 +15,7 @@ import kotlin.math.roundToInt
 
 /** Asks for the exact color of [part], typed as hex or mixed with three bars. [done] gets null for automatic. */
 class ColorDialog(private val screen: Activity, private val part: Part, private val done: (Int?) -> Unit) {
+    @SuppressLint("InflateParams") // A dialog has no parent for it yet.
     private val body = LayoutInflater.from(screen).inflate(R.layout.color, null)
     private val field = body.findViewById<EditText>(R.id.color_hex)
     private val sample = body.findViewById<TextView>(R.id.color_sample)
@@ -37,7 +38,6 @@ class ColorDialog(private val screen: Activity, private val part: Part, private 
                 typing = true
             }
         }
-        field.inputType = InputType.TYPE_CLASS_TEXT or InputType.TYPE_TEXT_FLAG_CAP_CHARACTERS or InputType.TYPE_TEXT_FLAG_NO_SUGGESTIONS
         field.imeOptions = EditorInfo.IME_ACTION_DONE or EditorInfo.IME_FLAG_NO_EXTRACT_UI
         dialog = AlertDialog.Builder(screen)
             .setTitle(part.label)

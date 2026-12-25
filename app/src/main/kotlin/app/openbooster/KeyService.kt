@@ -39,11 +39,7 @@ class KeyService : AccessibilityService() {
     private var app: String? = null
     private val first = Runnable {
         done = true
-        try {
-            step(direction)
-        } catch (e: SecurityException) { // Do Not Disturb can forbid it.
-            Log.w("OpenBooster", "Volume change refused", e)
-        }
+        stepLater()
     }
     private val later = object : Runnable {
         override fun run() {
@@ -51,7 +47,8 @@ class KeyService : AccessibilityService() {
                 done = true
                 press(if (direction > 0) KeyEvent.KEYCODE_MEDIA_NEXT else KeyEvent.KEYCODE_MEDIA_PREVIOUS)
             } else {
-                step(direction)
+                done = true
+                stepLater()
                 handler.postDelayed(this, REPEAT_MS)
             }
         }
@@ -158,10 +155,14 @@ class KeyService : AccessibilityService() {
         if (!panel.showing) audio.adjustStreamVolume(stream, AudioManager.ADJUST_SAME, AudioManager.FLAG_SHOW_UI)
     }
 
-    private fun press(key: Int) {
-        audio.dispatchMediaKeyEvent(KeyEvent(KeyEvent.ACTION_DOWN, key))
-        audio.dispatchMediaKeyEvent(KeyEvent(KeyEvent.ACTION_UP, key))
+    /** A step outside of [onKeyEvent], where nothing else would catch what goes wrong. */
+    private fun stepLater() = try {
+        step(direction)
+    } catch (e: SecurityException) { // Do Not Disturb can forbid it.
+        Log.w("OpenBooster", "Volume change refused", e)
     }
+
+    private fun press(key: Int) = QuickAction.press(this, key)
 
     companion object {
         private const val LONG_MS = 450L

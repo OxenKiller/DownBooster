@@ -65,6 +65,7 @@
     <string name="float_per_app">Own place for each app</string>
     <string name="float_per_app_hint">The button remembers where you put it in each app. Needs usage access.</string>
     <string name="float_per_app_access">To know which app is open, DownBooster needs usage access. It only uses it to choose the place of the button, and nothing leaves your phone. On the next page, choose DownBooster and allow it.</string>
+    <string name="why_usage_places">Optional. Only to see which app is open when you choose apps to boost, or when the floating button has its own place in each app.</string>
     <string name="controls_note">Notification</string>
     <string name="controls_note_about">Size, buttons, lock screen</string>
     <string name="note_style">Size</string>

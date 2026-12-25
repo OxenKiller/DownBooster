@@ -20,12 +20,14 @@ class SpectrumView(context: Context, attrs: AttributeSet?) : View(context, attrs
     private val paint = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = Theme.exact(context, Part.SPECTRUM) ?: context.themeColor(R.attr.obAccent) }
     private val style = Looks.spectrum
     private val painter = if (style == SpectrumStyle.BARS) null else SpectrumPainter(context, style, paint.color)
-    private val calm = Stillness.wanted()
+    private val calm get() = Stillness.wanted()
     private val bars = FloatArray(BARS)
     /** What is on screen: glides to [bars] on every frame, as those change only 20 times a second. */
     private val drawn = FloatArray(BARS)
     private var drawnAt = 0L
     private var visualizer: Visualizer? = null
+    /** Between [start] and [stop]. It listens only while the view is also part of a screen. */
+    private var wanted = false
     private var fft = ByteArray(0)
     private val loudness = Visualizer.MeasurementPeakRms()
     /** In dB below the loudest that is possible, like what is on screen. */
@@ -47,6 +49,11 @@ class SpectrumView(context: Context, attrs: AttributeSet?) : View(context, attrs
 
     /** Returns false when the phone refuses. Needs the microphone permission. */
     fun start(): Boolean {
+        wanted = true
+        return !isAttachedToWindow || listen()
+    }
+
+    private fun listen(): Boolean {
         if (visualizer != null) return true
         try {
             visualizer = Visualizer(0).apply {
@@ -58,7 +65,7 @@ class SpectrumView(context: Context, attrs: AttributeSet?) : View(context, attrs
             }
         } catch (e: RuntimeException) {
             Log.w("OpenBooster", "Spectrum unavailable", e)
-            stop()
+            silence()
             return false
         }
         post(tick)
@@ -66,6 +73,22 @@ class SpectrumView(context: Context, attrs: AttributeSet?) : View(context, attrs
     }
 
     fun stop() {
+        wanted = false
+        silence()
+    }
+
+    override fun onAttachedToWindow() {
+        super.onAttachedToWindow()
+        if (wanted) listen()
+    }
+
+    /** The part can be taken off the page while it is on, such as by simple mode. */
+    override fun onDetachedFromWindow() {
+        if (visualizer != null) silence()
+        super.onDetachedFromWindow()
+    }
+
+    private fun silence() {
         removeCallbacks(tick)
         visualizer?.release()
         visualizer = null

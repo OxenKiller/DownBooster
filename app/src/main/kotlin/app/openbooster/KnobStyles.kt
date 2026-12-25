@@ -86,12 +86,12 @@ class KnobPainter(context: Context, private val style: KnobStyle) {
         disc(0.91f, 0xFF101010.toInt())
         for (i in 0 until 7) ring(0.55f + i * 0.05f, 0.008f, 0xFF3A3A3A.toInt())
         // Two gleams that turn with it.
-        for (side in listOf(0f, 180f)) for (i in 0 until 3) {
+        for (side in 0..1) for (i in 0 until 3) {
             paint.style = Paint.Style.STROKE
             paint.strokeWidth = r * 0.03f
             paint.color = 0x40FFFFFF
             around(0.62f + i * 0.1f)
-            canvas.drawArc(box, angle + side - 12, 24f, false, paint)
+            canvas.drawArc(box, angle + side * 180 - 12, 24f, false, paint)
         }
         disc(0.48f, color)
         ray(angle, 0.42f, 0.47f, 0.05f, 0xFF101010.toInt())

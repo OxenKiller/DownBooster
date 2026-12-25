@@ -5,5 +5,10 @@
     <item android:width="48dp" android:height="48dp">
         <shape android:shape="oval"><solid android:color="@color/surface" /></shape>
     </item>
-    <item android:width="24dp" android:height="24dp" android:drawable="@drawable/ic_boost" android:gravity="center" android:tint="@color/accent" />
+    <item android:width="24dp" android:height="24dp" android:gravity="center">
+        <vector android:width="24dp" android:height="24dp"
+            android:viewportWidth="24" android:viewportHeight="24">
+            <path android:fillColor="@color/accent" android:pathData="M4,14h3v6h-3zM10.5,9h3v11h-3zM17,4h3v16h-3z" />
+        </vector>
+    </item>
 </layer-list>

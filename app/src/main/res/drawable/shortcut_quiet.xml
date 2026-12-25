@@ -5,5 +5,11 @@
     <item android:width="48dp" android:height="48dp">
         <shape android:shape="oval"><solid android:color="@color/surface" /></shape>
     </item>
-    <item android:width="24dp" android:height="24dp" android:drawable="@drawable/ic_quiet" android:gravity="center" android:tint="@color/accent" />
+    <item android:width="24dp" android:height="24dp" android:gravity="center">
+        <vector android:width="24dp" android:height="24dp"
+            android:viewportWidth="24" android:viewportHeight="24">
+            <path android:pathData="M4,9.5v5h3.5l4.5,4v-13l-4.5,4z" android:strokeColor="@color/accent" android:strokeWidth="2" android:strokeLineCap="round" android:strokeLineJoin="round" />
+            <path android:pathData="M16,12h5" android:strokeColor="@color/accent" android:strokeWidth="2" android:strokeLineCap="round" android:strokeLineJoin="round" />
+        </vector>
+    </item>
 </layer-list>
