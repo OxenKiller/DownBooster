@@ -193,7 +193,7 @@ abstract class EqPage : BoostPage() {
 
     /** Lets the user pick one of the presets, their own first. */
     private fun chooseCurve(title: Int, action: (String, List<Float>) -> Unit) {
-        val all = presets()
+        val all = Presets.all(this).map { it.name to it.curve }
         AlertDialog.Builder(this)
             .setTitle(title)
             .setItems(all.map { it.first }.toTypedArray()) { _, i -> action(all[i].first, all[i].second) }
@@ -206,7 +206,7 @@ abstract class EqPage : BoostPage() {
         menu(R.string.compare_title, listOf(
             R.string.compare_swap to {
                 val mine = shownEq()
-                val name = presets().firstOrNull { it.second == mine }?.first ?: say(R.string.compare_yours)
+                val name = Presets.all(this).firstOrNull { it.curve == mine }?.name ?: say(R.string.compare_yours)
                 Eq.adapt(other, eqView.bands).takeIf { it.isNotEmpty() }?.let {
                     compared = name to mine
                     setEq(it)

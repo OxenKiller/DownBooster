@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<app.openbooster.PresetRow xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingHorizontal="4dp"
+    android:paddingVertical="3dp">
+
+    <LinearLayout android:id="@+id/preset_row" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@drawable/pill" android:gravity="center_vertical" android:minHeight="56dp" android:orientation="horizontal" android:paddingStart="12dp">
+
+        <app.openbooster.CurveView android:id="@+id/preset_curve" android:layout_width="44dp" android:layout_height="28dp" android:layout_marginEnd="12dp" android:importantForAccessibility="no" />
+
+        <ImageView android:id="@+id/preset_icon" android:layout_width="22dp" android:layout_height="22dp" android:layout_marginEnd="8dp" android:importantForAccessibility="no" />
+
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:importantForAccessibility="noHideDescendants" android:orientation="vertical">
+
+            <TextView android:id="@+id/preset_name" android:layout_width="match_parent" android:layout_height="wrap_content" android:ellipsize="end" android:maxLines="1" android:textColor="@color/on_pill" android:textSize="16sp" />
+
+            <TextView android:id="@+id/preset_about" android:layout_width="match_parent" android:layout_height="wrap_content" android:alpha="0.75" android:ellipsize="end" android:maxLines="1" android:textColor="@color/on_pill" android:textSize="13sp" />
+        </LinearLayout>
+
+        <!-- None of these may take the focus, or the list would ignore taps on the row. -->
+        <CheckBox android:id="@+id/preset_check" android:layout_width="48dp" android:layout_height="48dp" android:clickable="false" android:focusable="false" />
+
+        <ImageView android:id="@+id/preset_handle" android:layout_width="48dp" android:layout_height="48dp" android:importantForAccessibility="no" android:scaleType="center" android:src="@drawable/ic_p_handle" android:tint="?attr/obTextDim" />
+
+        <ImageButton android:id="@+id/preset_more" android:layout_width="48dp" android:layout_height="48dp" android:background="?android:selectableItemBackgroundBorderless" android:focusable="false" android:src="@drawable/ic_p_more" android:tint="@color/on_pill" />
+    </LinearLayout>
+</app.openbooster.PresetRow>

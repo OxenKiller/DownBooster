@@ -192,6 +192,15 @@ object Booster {
         changed()
     }
 
+    /** Changes what is remembered while the booster is off, without turning it on. */
+    fun correct(new: Sound) {
+        if (on) return
+        sound = limited(new.copy(boost = sound.boost))
+        unsaved = true
+        saveSound()
+        changed()
+    }
+
     private var switchedAt = 0L
     private val settle = Runnable {
         Vibes.happened(context, if (on) Vibes.Event.ON else Vibes.Event.OFF)

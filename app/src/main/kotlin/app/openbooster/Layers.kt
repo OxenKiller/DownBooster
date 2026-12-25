@@ -117,7 +117,7 @@ data class Layers(
             val list = json.getJSONArray("list")
             return Filters(json.getDouble("preamp").toFloat().coerceIn(-Filter.MAX_DB, 0f), List(minOf(list.length(), Filters.MAX)) { i ->
                 val f = list.getJSONArray(i)
-                val shape = Shape.entries.find { it.code == f.getString(0) }
+                val shape = FilterShape.entries.find { it.code == f.getString(0) }
                 Filter.of(shape, f.getDouble(1).toFloat(), f.getDouble(2).toFloat(), f.getDouble(3).toFloat()) ?: throw JSONException("Bad filter")
             })
         }

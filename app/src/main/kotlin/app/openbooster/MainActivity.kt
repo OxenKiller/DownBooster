@@ -3,14 +3,11 @@ package app.openbooster
 
 import android.Manifest
 import android.app.AlertDialog
-import android.app.Dialog
 import android.content.ActivityNotFoundException
 import android.content.ClipData
 import android.content.Intent
 import android.content.pm.PackageManager
-import android.graphics.Color
 import android.graphics.Typeface
-import android.graphics.drawable.ColorDrawable
 import android.media.AudioManager
 import android.net.Uri
 import android.os.Build
@@ -19,16 +16,12 @@ import android.provider.Settings
 import android.text.SpannableStringBuilder
 import android.text.Spanned
 import android.text.style.StyleSpan
-import android.view.Gravity
 import android.view.KeyEvent
 import android.view.View
-import android.view.ViewGroup
 import android.view.ViewStub
-import android.view.Window
 import android.text.InputType
 import android.widget.Button
 import android.widget.EditText
-import android.widget.LinearLayout
 import android.widget.Switch
 import android.widget.TextView
 import android.widget.Toast
@@ -114,6 +107,7 @@ class MainActivity : EqPage() {
 
     override fun onDestroy() {
         presetSheet?.dismiss()
+        presetDialogs.close()
         warning?.dismiss()
         super.onDestroy()
     }
@@ -178,7 +172,7 @@ class MainActivity : EqPage() {
             R.id.next to KeyEvent.KEYCODE_MEDIA_NEXT,
         ).forEach { (id, key) -> click(id) { pressMediaKey(key) } }
 
-        addSections(::choosePreset)
+        addSections { choosePreset() }
         updates += {
             val volume = audio.getStreamVolume(AudioManager.STREAM_MUSIC)
             val full = audio.getStreamMaxVolume(AudioManager.STREAM_MUSIC)
@@ -326,12 +320,16 @@ class MainActivity : EqPage() {
         Matched.attach(button(more, { say(R.string.matched) }) {})
         note(more, R.string.matched_hint)
         if (Booster.eqBands != null) {
-            button(more, { say(R.string.manage) }) { Booster.eqBands?.let(::manageCurves) }
+            button(more, { say(R.string.manage) }) { if (Booster.savedCurves.isEmpty()) toast(R.string.no_saved) else choosePreset(ownOnly = true) }
             button(more, { say(R.string.import_file) }) { pickFile(Intent.ACTION_OPEN_DOCUMENT, "*/*", IMPORT) }
             button(more, { say(R.string.export_file) }) {
                 if (Booster.savedCurves.isEmpty()) toast(R.string.no_saved)
-                else pickFile(Intent.ACTION_CREATE_DOCUMENT, "application/json", EXPORT)
+                else {
+                    Presets.toExport = emptySet()
+                    exportPresets()
+                }
             }
+            note(more, R.string.preset_import_hint)
             button(more, { say(R.string.copy) }) {
                 clipboard().setPrimaryClip(ClipData.newPlainText("GraphicEQ", Eq.format(shownEq(), eqView.bands)))
                 toast(R.string.copied)
@@ -347,7 +345,9 @@ class MainActivity : EqPage() {
     private fun openCustomize(tab: Tab) =
         startActivity(Intent(this, CustomizeActivity::class.java).putExtra(CustomizeActivity.TAB, tab.name))
 
-    private fun savePreset() = askName(R.string.save, R.string.save_hint) { Booster.savedCurves += it to shownEq() }
+    private fun savePreset() {
+        Booster.eqBands?.let { presetDialogs.save(shownEq(), it) }
+    }
 
     private fun addCheck() {
         val page = R.id.page_check
@@ -604,87 +604,16 @@ class MainActivity : EqPage() {
         }
     }
 
-    /** Stays open, so that presets can be tried one after another. */
-    private fun choosePreset() {
-        val sheet = Dialog(this)
-        val list = layoutInflater.inflate(R.layout.presets, null)
-        val rows = list.findViewById<LinearLayout>(R.id.preset_list)
-        val buttons = mutableListOf<Pair<Button, List<Float>>>()
-        for (pair in presets().chunked(2)) {
-            val row = LinearLayout(this).apply { isBaselineAligned = false }
-            rows.addView(row, LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT).apply {
-                topMargin = (8 * resources.displayMetrics.density).toInt()
-            })
-            for ((name, curve) in pair) row.addView((layoutInflater.inflate(R.layout.theme_button, row, false) as Button).apply {
-                text = name
-                buttons += this to curve
-                setOnClickListener { set(edited(curve).copy(eqOn = true)) }
-            })
-            if (pair.size == 1) row.addView(View(this), LinearLayout.LayoutParams(0, 1, 1f))
-        }
-        val mark = {
-            val now = shownEq()
-            var found = false // Two presets can have the same curve.
-            for ((button, curve) in buttons) {
-                button.isSelected = !found && curve == now
-                found = found || button.isSelected
-            }
-        }
-        mark()
-        Booster.listeners += mark
-        list.findViewById<View>(R.id.preset_save).setOnClickListener {
-            sheet.dismiss()
-            savePreset()
-        }
-        list.findViewById<View>(R.id.preset_close).setOnClickListener { sheet.dismiss() }
-        sheet.requestWindowFeature(Window.FEATURE_NO_TITLE)
-        sheet.setContentView(list)
-        sheet.setOnDismissListener { Booster.listeners -= mark }
-        presetSheet = sheet
-        sheet.window?.apply {
-            setBackgroundDrawable(ColorDrawable(Color.TRANSPARENT))
-            setGravity(Gravity.BOTTOM)
-            setWindowAnimations(R.style.SheetMotion)
-            val screen = resources.displayMetrics
-            setLayout(ViewGroup.LayoutParams.MATCH_PARENT, screen.heightPixels * 3 / 4)
-        }
-        sheet.show()
-        buttons.firstOrNull { it.first.isSelected }?.let { (button, _) ->
-            button.post { list.findViewById<View>(R.id.preset_scroll).scrollTo(0, (button.parent as View).top) }
-        }
+    private fun choosePreset(ownOnly: Boolean = false) {
+        val bands = Booster.eqBands ?: return toast(R.string.eq_missing)
+        presetSheet?.dismiss()
+        presetSheet = PresetSheet(this, bands, ::shownEq, ::set, ::exportPresets, ownOnly).also { it.show() }
     }
 
-    private var presetSheet: Dialog? = null
+    private var presetSheet: PresetSheet? = null
+    private val presetDialogs by lazy { PresetDialogs(this, ::set) }
 
-    private fun manageCurves(bands: EqBands) {
-        val names = Booster.savedCurves.keys.toList()
-        if (names.isEmpty()) return toast(R.string.no_saved)
-        AlertDialog.Builder(this)
-            .setTitle(R.string.manage)
-            .setItems(names.toTypedArray()) { _, i -> manageCurve(names[i], bands) }
-            .setNegativeButton(android.R.string.cancel, null)
-            .show()
-    }
-
-    private fun manageCurve(name: String, bands: EqBands) {
-        val curve = Booster.savedCurves[name] ?: return
-        val actions = mapOf(
-            R.string.use_preset to { Eq.adapt(curve, bands).let { if (it.isEmpty()) toast(R.string.wrong_bands) else setEq(it) } },
-            R.string.replace_preset to { Booster.savedCurves += name to shownEq() },
-            R.string.rename to { renameCurve(name, curve) },
-            R.string.delete to { Booster.savedCurves -= name },
-        )
-        AlertDialog.Builder(this)
-            .setTitle(name)
-            .setItems(actions.keys.map { say(it) }.toTypedArray()) { _, i -> actions.values.elementAt(i)() }
-            .setNegativeButton(android.R.string.cancel, null)
-            .show()
-    }
-
-    private fun renameCurve(old: String, curve: List<Float>) = askName(R.string.rename, null, old) { new ->
-        if (new != old && new in Booster.savedCurves) toast(R.string.name_taken)
-        else Booster.savedCurves = Booster.savedCurves - old + (new to curve)
-    }
+    private fun exportPresets() = pickFile(Intent.ACTION_CREATE_DOCUMENT, "application/json", EXPORT)
 
     // Preset files
 
@@ -700,7 +629,7 @@ class MainActivity : EqPage() {
     }
 
     private fun exportTo(file: Uri, bands: EqBands) {
-        val text = Eq.toFile(Booster.savedCurves.mapValues { Eq.adapt(it.value, bands) }.filterValues { it.isNotEmpty() }, bands)
+        val text = PresetText.toFile(Presets.exported(this), bands)
         withFile({ write(file, text) }) { toast(R.string.exported) }
     }
 
@@ -753,17 +682,10 @@ class MainActivity : EqPage() {
             .show()
     }
 
-    private fun importFrom(file: Uri, bands: EqBands) = withFile({ Eq.fromFile(read(file), bands) }) { curves ->
-        val all = Booster.savedCurves.toMutableMap()
-        for ((name, curve) in curves) {
-            // Never overwrite a different preset of the same name.
-            val free = generateSequence(1) { it + 1 }.map { if (it == 1) name else "$name ($it)" }
-                .first { it !in all || all[it] == curve }
-            all[free] = curve
+    private fun importFrom(file: Uri, bands: EqBands) =
+        withFile({ PresetText.read(read(file), PresetDialogs.fileName(applicationContext, file), bands) }) { found ->
+            Toast.makeText(this, say(R.string.imported, Presets.add(found).size), Toast.LENGTH_LONG).show()
         }
-        Booster.savedCurves = all
-        Toast.makeText(this, say(R.string.imported, curves.size), Toast.LENGTH_LONG).show()
-    }
 
     // Display
 

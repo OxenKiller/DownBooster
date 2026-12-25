@@ -9,10 +9,10 @@ import kotlin.math.sin
 import kotlin.math.sqrt
 
 /** The shapes of a filter. [code] is what they are called in ParametricEQ files. */
-enum class Shape(val code: String) { BELL("PK"), LOW_SHELF("LSC"), HIGH_SHELF("HSC") }
+enum class FilterShape(val code: String) { BELL("PK"), LOW_SHELF("LSC"), HIGH_SHELF("HSC") }
 
 /** One filter of a parametric equalizer: a hill, or a step at the low or the high end. */
-data class Filter(val shape: Shape, val hz: Float, val gain: Float, val q: Float) {
+data class Filter(val shape: FilterShape, val hz: Float, val gain: Float, val q: Float) {
 
     /** b0, b1, b2, a0, a1, a2 of the digital filter, by the formulas of Robert Bristow-Johnson that everybody uses. */
     private val parts by lazy {
@@ -22,12 +22,12 @@ data class Filter(val shape: Shape, val hz: Float, val gain: Float, val q: Float
         val alpha = sin(w) / (2 * q)
         val s = 2 * sqrt(a) * alpha
         when (shape) {
-            Shape.BELL -> doubleArrayOf(1 + alpha * a, -2 * c, 1 - alpha * a, 1 + alpha / a, -2 * c, 1 - alpha / a)
-            Shape.LOW_SHELF -> doubleArrayOf(
+            FilterShape.BELL -> doubleArrayOf(1 + alpha * a, -2 * c, 1 - alpha * a, 1 + alpha / a, -2 * c, 1 - alpha / a)
+            FilterShape.LOW_SHELF -> doubleArrayOf(
                 a * (a + 1 - (a - 1) * c + s), 2 * a * (a - 1 - (a + 1) * c), a * (a + 1 - (a - 1) * c - s),
                 a + 1 + (a - 1) * c + s, -2 * (a - 1 + (a + 1) * c), a + 1 + (a - 1) * c - s,
             )
-            Shape.HIGH_SHELF -> doubleArrayOf(
+            FilterShape.HIGH_SHELF -> doubleArrayOf(
                 a * (a + 1 + (a - 1) * c + s), -2 * a * (a - 1 + (a + 1) * c), a * (a + 1 + (a - 1) * c - s),
                 a + 1 - (a - 1) * c + s, 2 * (a - 1 - (a + 1) * c), a + 1 - (a - 1) * c - s,
             )
@@ -54,7 +54,7 @@ data class Filter(val shape: Shape, val hz: Float, val gain: Float, val q: Float
         const val SHELF_Q = 0.707f
 
         /** Null when a number is missing or impossible. */
-        fun of(shape: Shape?, hz: Float?, gain: Float?, q: Float?): Filter? {
+        fun of(shape: FilterShape?, hz: Float?, gain: Float?, q: Float?): Filter? {
             if (shape == null || hz == null || gain == null || q == null) return null
             if (!hz.isFinite() || !gain.isFinite() || !q.isFinite() || hz <= 0 || q <= 0) return null
             return Filter(shape, hz.coerceIn(HZ), gain.coerceIn(-MAX_DB, MAX_DB), q.coerceIn(Q))
@@ -88,10 +88,10 @@ data class Filters(val preamp: Float = 0f, val list: List<Filter> = emptyList())
                 val rest = LINE.matchEntire(line)?.groupValues?.get(1)?.trim() ?: continue
                 if (rest.startsWith("OFF", ignoreCase = true) || rest.startsWith("ON None", ignoreCase = true)) continue
                 val filter = FILTER.matchEntire(rest)?.destructured?.let { (type, hz, gain, q) ->
-                    val shape = Shape.entries.find { it.code.equals(type, ignoreCase = true) } ?: Shape.BELL
+                    val shape = FilterShape.entries.find { it.code.equals(type, ignoreCase = true) } ?: FilterShape.BELL
                     // Thousands may be written as 1,000.
                     val at = number(hz.replace(Regex(""",(?=\d{3}(\D|$))"""), ""))
-                    Filter.of(shape, at, number(gain), number(q) ?: Filter.SHELF_Q.takeIf { shape != Shape.BELL && q.isEmpty() })
+                    Filter.of(shape, at, number(gain), number(q) ?: Filter.SHELF_Q.takeIf { shape != FilterShape.BELL && q.isEmpty() })
                 }
                 if (filter == null || list.size == MAX) unread++ else list += filter
             }

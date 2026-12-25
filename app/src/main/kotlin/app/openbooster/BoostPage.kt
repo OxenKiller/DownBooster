@@ -276,7 +276,7 @@ abstract class BoostPage : PageActivity() {
             }
             Booster.eqBands?.let { showEqualizer(it) }
             val eq = shownEq()
-            name.put(presets().firstOrNull { it.second == eq }?.first ?: say(R.string.preset_custom))
+            name.put(Presets.now(this, PresetPlayer.coming ?: eq)?.name ?: say(R.string.preset_custom))
         }
     }
 
@@ -293,21 +293,6 @@ abstract class BoostPage : PageActivity() {
     protected open fun shownEq(): List<Float> {
         val count = Booster.eqBands?.hz?.size ?: 0
         return Booster.sound.eq.takeIf { it.size == count } ?: List(count) { 0f }
-    }
-
-    private var presets = emptyList<Pair<String, List<Float>>>()
-    private var presetsFrom: Pair<EqBands, Map<String, List<Float>>>? = null
-
-    /** Names and curves: the user's own first, then ours. */
-    protected fun presets(): List<Pair<String, List<Float>>> {
-        val bands = Booster.eqBands ?: return emptyList()
-        val from = bands to Booster.savedCurves
-        if (from != presetsFrom) {
-            presetsFrom = from
-            presets = from.second.mapValues { Eq.adapt(it.value, bands) }.filterValues { it.isNotEmpty() }.toList() +
-                resources.getStringArray(R.array.eq_presets).mapIndexed { i, name -> name to Eq.preset(i, bands) }
-        }
-        return presets
     }
 
     private fun showEqualizer(bands: EqBands) {

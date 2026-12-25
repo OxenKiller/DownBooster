@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: AGPL-3.0-or-later -->
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="preset_shelf_music">Music</string>
+    <string name="preset_shelf_listening">Speech, films and games</string>
+    <string name="preset_shelf_places">Places and situations</string>
+    <string name="preset_shelf_effects">Sound effects</string>
+    <string name="preset_shelf_fun">Just for fun</string>
+    <string name="preset_podcast">Podcast</string>
+    <string name="preset_podcast_about">Clearer speech, less rumble</string>
+    <string name="preset_audiobook">Audiobook</string>
+    <string name="preset_audiobook_about">Soft voice for long listening</string>
+    <string name="preset_movie">Movie</string>
+    <string name="preset_movie_about">Clear dialogue with some depth</string>
+    <string name="preset_tv">TV</string>
+    <string name="preset_tv_about">For watching TV shows, speech comes first</string>
+    <string name="preset_game">Game</string>
+    <string name="preset_game_about">Impact and small details</string>
+    <string name="preset_footsteps">Footsteps</string>
+    <string name="preset_footsteps_about">For games: less rumble, more of the range where steps are</string>
+    <string name="preset_rain">Rain</string>
+    <string name="preset_rain_about">For rain and other sounds to fall asleep to, without the hiss</string>
+    <string name="preset_car">Car</string>
+    <string name="preset_car_about">Stands out from the noise of the road</string>
+    <string name="preset_outdoor">Outdoor</string>
+    <string name="preset_outdoor_about">Stands out from wind and traffic</string>
+    <string name="preset_shower">Shower</string>
+    <string name="preset_shower_about">Stands out from the sound of water</string>
+    <string name="preset_quiet_room">Quiet room</string>
+    <string name="preset_quiet_room_about">Relaxed, when nothing has to be drowned out</string>
+    <string name="preset_cup">Phone in a cup</string>
+    <string name="preset_cup_about">Takes away some of the hollow sound of the cup</string>
+    <string name="preset_face_down">Phone face down</string>
+    <string name="preset_face_down_about">Brings back clarity when the speaker is covered</string>
+    <string name="preset_thick_case">Thick case</string>
+    <string name="preset_thick_case_about">Brings back clarity that a case takes away</string>
+    <string name="preset_small_speaker">Small Bluetooth speaker</string>
+    <string name="preset_small_speaker_about">Leaves out bass that it can\'t play</string>
+    <string name="preset_old_radio">Old radio</string>
+    <string name="preset_old_radio_about">Only the middle, like an old radio</string>
+    <string name="preset_next_room">Next room</string>
+    <string name="preset_next_room_about">As if the music played behind a wall</string>
+    <string name="preset_underwater">Underwater</string>
+    <string name="preset_underwater_about">As if you were under water</string>
+    <string name="preset_dad">Dad volume</string>
+    <string name="preset_dad_about">\"Turn that down!\"</string>
+    <string name="preset_librarian">Librarian</string>
+    <string name="preset_librarian_about">Shhh.</string>
+    <string name="preset_elevator">Elevator</string>
+    <string name="preset_elevator_about">Going up, with a tiny speaker in the ceiling</string>
+    <string name="preset_mercury">Mercury</string>
+    <string name="preset_venus">Venus</string>
+    <string name="preset_earth">Earth</string>
+    <string name="preset_mars">Mars</string>
+    <string name="preset_jupiter">Jupiter</string>
+    <string name="preset_saturn">Saturn</string>
+    <string name="preset_uranus">Uranus</string>
+    <string name="preset_neptune">Neptune</string>
+    <string name="preset_planet_about">Made up. Nobody has heard music there.</string>
+    <string name="preset_icon_none">No icon</string>
+    <string name="preset_icon_headphones">Headphones</string>
+    <string name="preset_icon_speaker">Speaker</string>
+    <string name="preset_icon_music">Music note</string>
+    <string name="preset_icon_film">Film</string>
+    <string name="preset_icon_book">Book</string>
+    <string name="preset_icon_game">Game controller</string>
+    <string name="preset_icon_car">Car</string>
+    <string name="preset_icon_home">House</string>
+    <string name="preset_icon_moon">Moon</string>
+    <string name="preset_icon_heart">Heart</string>
+    <string name="preset_color_theme">Main color of the app</string>
+    <string name="preset_color_red">Red</string>
+    <string name="preset_color_orange">Orange</string>
+    <string name="preset_color_yellow">Yellow</string>
+    <string name="preset_color_green">Green</string>
+    <string name="preset_color_blue">Blue</string>
+    <string name="preset_color_purple">Purple</string>
+    <string name="preset_color_pink">Pink</string>
+    <string name="preset_for">Best for</string>
+    <string name="preset_for_any">Anything</string>
+    <string name="preset_for_speaker">For speakers</string>
+    <string name="preset_for_headphones">For headphones</string>
+    <string name="preset_sort">Sort by</string>
+    <string name="preset_sort_mine">My order</string>
+    <string name="preset_sort_name">Name</string>
+    <string name="preset_sort_used">Last used</string>
+    <string name="preset_favorites">Favorites</string>
+    <string name="preset_daily">Preset of the day</string>
+    <string name="preset_mine">My presets</string>
+    <string name="preset_archive">Archive</string>
+    <string name="preset_search">Search a name or a sound, like warm</string>
+    <string name="preset_nothing_found">Nothing found. Try another word, such as bass, warm, clear or soft.</string>
+    <string name="preset_in_use">in use</string>
+    <string name="preset_more">More</string>
+    <string name="preset_more_for">More for %1$s</string>
+    <string name="preset_favorite">Add to favorites</string>
+    <string name="preset_unfavorite">Remove from favorites</string>
+    <string name="preset_hear">Hear it for 5 seconds</string>
+    <string name="preset_hold_off">Turn the booster on first. Then you can hear a preset without choosing it.</string>
+    <string name="preset_share">Share as text or QR code</string>
+    <string name="preset_archive_it">Move to the archive</string>
+    <string name="preset_unarchive">Take out of the archive</string>
+    <string name="preset_note">Note</string>
+    <string name="preset_note_hint">For example, where you use it</string>
+    <string name="preset_look">Icon and color</string>
+    <string name="preset_folder">Folder</string>
+    <string name="preset_folder_none">No folder</string>
+    <string name="preset_folder_new">New folder</string>
+    <string name="preset_blend">Blend with another preset</string>
+    <string name="preset_blend_with">Blend %1$s with</string>
+    <string name="preset_blend_title">%1$s and %2$s</string>
+    <string name="preset_extras_on">Also set bass, virtualizer and Clear voices as they are now</string>
+    <string name="preset_extras_off">Set only the equalizer curve</string>
+    <string name="preset_has_extras">Also sets bass and voices</string>
+    <string name="preset_save_extras">Also save bass, virtualizer and Clear voices</string>
+    <string name="preset_idea_two">%1$s and %2$s</string>
+    <string name="preset_up">Move up</string>
+    <string name="preset_down">Move down</string>
+    <string name="preset_surprise">Surprise me</string>
+    <string name="preset_from_text">Add from text</string>
+    <string name="preset_from_text_hint">Paste a shared preset, a GraphicEQ curve, or a filter list from Equalizer APO or AutoEq.</string>
+    <string name="preset_text_field">Text</string>
+    <string name="preset_text_failed">That text has no preset that can be used.</string>
+    <string name="preset_text_copied">Preset copied</string>
+    <string name="preset_add">Add</string>
+    <string name="preset_added">Added: %1$s</string>
+    <string name="preset_imported">Added preset</string>
+    <string name="preset_select">Select several</string>
+    <string name="preset_selected">Selected: %1$d</string>
+    <string name="preset_arrange">Change the order</string>
+    <string name="preset_done">Done</string>
+    <string name="preset_all">All</string>
+    <string name="preset_move">Move</string>
+    <string name="preset_export">Export</string>
+    <string name="preset_match">Similar loudness (estimate)</string>
+    <string name="preset_match_hint">From now on, presets that would be louder are turned down. How much is an estimate, because it depends on your music and speaker. Nothing is made louder.</string>
+    <string name="preset_fade">Change gradually</string>
+    <string name="preset_undo">Undo</string>
+    <string name="preset_deleted">Deleted: %1$s</string>
+    <string name="preset_deleted_several">Presets deleted: %1$d</string>
+    <string name="preset_share_text">Share text</string>
+    <string name="preset_copy">Copy</string>
+    <string name="preset_qr">QR code of %1$s</string>
+    <string name="preset_share_hint">Scan this with the camera of another phone and copy the text. In DownBooster there, open Presets, tap the menu at the top and choose Add from text. Notes aren\'t shared.</string>
+    <string name="preset_share_long">This preset is too long for a QR code. You can share it as text.</string>
+    <string name="preset_import_hint">Import reads files from DownBooster, GraphicEQ curves, and filter lists from Equalizer APO and AutoEq.</string>
+    <string name="preset_help">How presets work</string>
+    <string name="preset_help_text">Tap a preset to use it.\n\nHold it to hear it. Let go and your own sound is back.\n\nThe three dots beside a preset have everything else, such as favorites, sharing and folders.\n\nSearch finds names, notes and folders, and also words for the sound: bass, deep, warm, clear, bright, soft, thin or quiet.\n\nPresets for places and situations are starting points. They aren\'t measured on your phone.</string>
+    <!-- For Feel in PresetMath.kt, in its order: the word for a name first, then others to find it by. -->
+    <string-array name="preset_feels">
+        <item>Bassy|bass|boomy|punchy|drums</item>
+        <item>Deep|sub|low|rumble</item>
+        <item>Warm|cozy|full</item>
+        <item>Clear|voice|speech|vocal|detail|present</item>
+        <item>Bright|treble|sharp|crisp|airy|sparkle</item>
+        <item>Soft|mellow|dark|gentle|smooth|relaxed|sleep</item>
+        <item>Light|thin|lean|tinny</item>
+        <item>Quiet|calm|low volume</item>
+        <item>Even|flat|neutral|plain|natural</item>
+    </string-array>
+</resources>

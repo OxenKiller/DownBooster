@@ -36,7 +36,7 @@ class PointsActivity : PageActivity() {
             selected = selected.coerceIn(0, maxOf(0, filters.list.lastIndex))
             show()
         }
-        choice(page, R.string.point_shape, Shape.entries.indices.toList(), { point?.shape?.ordinal ?: 0 }, { i -> change { it.copy(shape = Shape.entries[i]) } }, { point != null }) {
+        choice(page, R.string.point_shape, FilterShape.entries.indices.toList(), { point?.shape?.ordinal ?: 0 }, { i -> change { it.copy(shape = FilterShape.entries[i]) } }, { point != null }) {
             say(SHAPES[it])
         }
         slider(page, R.string.point_hz, 62..540, 1, { point?.let { quarters(it.hz) } ?: 276 }, { q -> change { it.copy(hz = if (EqOptions.notes) note(hz(q)) else hz(q)) } },
@@ -75,7 +75,7 @@ class PointsActivity : PageActivity() {
     private fun add() {
         val taken = (filters.list.map { log2(it.hz) } + log2(60f) + log2(12000f)).sorted()
         val (from, to) = taken.zipWithNext().maxBy { (a, b) -> b - a }
-        put(filters.list + Filter(Shape.BELL, 2f.pow((from + to) / 2), 0f, 1f))
+        put(filters.list + Filter(FilterShape.BELL, 2f.pow((from + to) / 2), 0f, 1f))
         selected = filters.list.lastIndex
         show()
     }
