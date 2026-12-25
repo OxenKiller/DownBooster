@@ -136,7 +136,7 @@ object Eq {
 
     fun preset(index: Int, bands: EqBands) = fit(PRESET_HZ.zip(PRESETS[index].map { it.toFloat() }), bands)
 
-    private fun fit(points: List<Pair<Float, Float>>, bands: EqBands) = interpolate(points, bands.hz).map { db ->
+    fun fit(points: List<Pair<Float, Float>>, bands: EqBands) = interpolate(points, bands.hz).map { db ->
         (Math.round(db * 2) / 2f).coerceIn(bands.minDb, bands.maxDb)
     }
 
