@@ -100,6 +100,8 @@ object Booster {
             return if (silenced(effects.engine)) mapOf(Kind.BOOST to Problem.BLOCKED) + found else found
         }
     val activeEngine get() = effects.engine ?: Engine.DYNAMICS.takeIf { on && perApp }
+    /** See [Effects.finalCurve]. Null while nothing is changed. */
+    val finalCurve get() = if (!on || bypassed) null else (appEffects.values + effects).firstNotNullOfOrNull { it.finalCurve }
     /** The equalizer's bands: as many as the user chose, or the phone's own. */
     val eqBands: EqBands?
         get() = Eq.bands(Options.bands)
@@ -496,7 +498,7 @@ object Booster {
     }
 
     /** With the equalizer curve changed to the current bands. */
-    private fun fitted(s: Sound) = eqBands?.let { s.copy(eq = Eq.adapt(s.eq, it)) } ?: s
+    private fun fitted(s: Sound) = eqBands?.let { s.copy(eq = Eq.adapt(s.eq, it), layers = s.layers.adapt(s.eq, it)) } ?: s
 
     fun chooseBands(count: Int) {
         Options.bands = count
