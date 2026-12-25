@@ -1,24 +1,36 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 package app.openbooster
 
+import java.util.Locale
 import kotlin.math.PI
 import kotlin.math.abs
 import kotlin.math.exp
 import kotlin.math.sin
 import kotlin.math.tanh
 
-/** Voice effects for recordings, computed here without any library. Samples go from -1 to 1. */
-enum class VoiceFx(val label: Int) {
-    NONE(R.string.voice_none), ROBOT(R.string.voice_robot), DEEP(R.string.voice_deep),
-    HIGH(R.string.voice_high), ECHO(R.string.voice_echo), LOFI(R.string.voice_lofi);
+/** Changes a voice. Samples go from -1 to 1. */
+interface VoiceEffect {
+    /** Identifies it, also in file names. */
+    val key: String
+    fun apply(voice: FloatArray, rate: Int): FloatArray
+}
 
-    fun apply(voice: FloatArray, rate: Int): FloatArray = when (this) {
+/** Voice effects for recordings, computed here without any library. */
+enum class VoiceFx(val label: Int) : VoiceEffect {
+    NONE(R.string.voice_none), ROBOT(R.string.voice_robot), DEEP(R.string.voice_deep),
+    HIGH(R.string.voice_high), ECHO(R.string.voice_echo), LOFI(R.string.voice_lofi),
+    BACKWARDS(R.string.voice_backwards);
+
+    override val key get() = name.lowercase(Locale.ROOT)
+
+    override fun apply(voice: FloatArray, rate: Int): FloatArray = when (this) {
         NONE -> voice
         ROBOT -> robot(voice, rate)
         DEEP -> shift(voice, rate, 0.72f)
         HIGH -> shift(voice, rate, 1.5f)
         ECHO -> echo(voice, rate)
         LOFI -> lofi(voice, rate)
+        BACKWARDS -> voice.reversedArray()
     }
 
     /** Multiplying with a low buzz removes the natural melody; a very short echo adds metal. */

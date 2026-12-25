@@ -5,7 +5,12 @@
     android:layout_marginTop="16dp"
     android:orientation="vertical">
 
-    <TextView android:id="@+id/voice_name" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="12dp" android:textColor="?attr/obText" android:textSize="16sp" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal">
+
+        <TextView android:id="@+id/voice_name" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:paddingHorizontal="12dp" android:textColor="?attr/obText" android:textSize="16sp" />
+
+        <Button android:id="@+id/voice_more" style="@style/Nudge" android:text="⋮" />
+    </LinearLayout>
 
     <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:baselineAligned="false" android:orientation="horizontal">
 

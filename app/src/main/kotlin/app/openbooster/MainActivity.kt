@@ -361,11 +361,13 @@ class MainActivity : BoostPage() {
         verdict.setTextColor(themeColor(R.attr.obText))
         verdict.accessibilityLiveRegion = View.ACCESSIBILITY_LIVE_REGION_POLITE
         note(page, R.string.check_privacy)
+        button(page, { say(R.string.tools_title) }) { open(ToolsActivity::class.java) }
         showMeter = {
             if (!Booster.on && meter.running) meter.stop()
             now(meter.now)
             original(meter.original)
             boosted(meter.boosted)
+            findViewById<View>(page).keepScreenOn = meter.running
             val text = verdict()
             if (verdict.text.toString() != text) verdict.text = text // Announced only when it changes.
         }
