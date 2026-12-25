@@ -41,6 +41,9 @@ private object LongTexts {
         R.string.exact_panel_about, R.string.exact_page, R.string.color_format, R.string.color_unseen,
         R.string.color_hard, R.string.floating_removed, R.string.floating_hidden, R.string.other_eq,
         R.string.reset_message,
+        R.string.devices_none,
+        R.string.device_forget,
+        R.string.backup_warning,
     )
 
     private class Lines(val of: LocaleList, val texts: List<String>)

@@ -131,4 +131,7 @@
         <item>Why does the boost start at 0 dB?</item>
         <item>So a loud setting never surprises you. You can turn on Remember my boost in Settings.</item>
     </string-array>
+    <string name="devices_none">No other device has its own sound yet. Bluetooth and USB devices are added when you change the sound while they play.</string>
+    <string name="device_forget">Delete the sound saved for this device? Next time it starts with your general sound for its type.</string>
+    <string name="backup_warning">This replaces all your settings and presets with those in the file. Voice recordings are deleted, and the booster is turned off.</string>
 </resources>

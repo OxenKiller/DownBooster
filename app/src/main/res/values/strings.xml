@@ -399,4 +399,13 @@
     <string name="phone_language">Use the phone\'s language</string>
     <string name="reset_app">Reset the app</string>
     <string name="reset_now">Delete and restart</string>
+    <string name="balance">Balance</string>
+    <string name="balance_left">Left %1$d%%</string>
+    <string name="balance_right">Right %1$d%%</string>
+    <string name="balance_center">Center</string>
+    <string name="devices">My devices</string>
+    <string name="backup_save">Save all settings</string>
+    <string name="backup_restore">Restore settings</string>
+    <string name="backup_saved">Settings saved</string>
+    <string name="backup_replace">Replace and restart</string>
 </resources>

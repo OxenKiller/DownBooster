@@ -78,7 +78,7 @@ class Effects(private val session: Int = 0, private val onProblem: () -> Unit) {
 
     /** [bassDb] is how strong bass and sub-bass are at 100%. [hz] are the frequencies of the equalizer curve. */
     fun apply(wanted: Sound, engine: Engine, bassDb: Int, hz: List<Float>) {
-        val sound = if (wanted.eqOn) wanted else Sound(boost = wanted.boost)
+        val sound = if (wanted.eqOn) wanted else Sound(boost = wanted.boost, balance = wanted.balance)
         this.bassDb = bassDb
         this.hz = hz
         wide = sound.surround
@@ -89,7 +89,7 @@ class Effects(private val session: Int = 0, private val onProblem: () -> Unit) {
         // own. That matters because Android silently suspends global Equalizer, BassBoost and
         // LoudnessEnhancer effects while a music player has effects of its own.
         val separate = active[Kind.BOOST] !is DynamicsProcessing
-        val shaped = sound.eq.any { it != 0f } || sound.bass > 0 || sound.subBass > 0 || wide > 0 || sound.voices
+        val shaped = sound.eq.any { it != 0f } || sound.bass > 0 || sound.subBass > 0 || wide > 0 || sound.voices || sound.balance != 0
         if (!toneRefused) use(Kind.EQUALIZER, separate && shaped) { useDynamics(sound.copy(boost = 0f), Kind.EQUALIZER) }
         if (problems[Kind.EQUALIZER] == Problem.FAILED) toneRefused = true
         // Android's own virtualizer adds an echo, which makes voices quiet and far away, and goes
@@ -241,7 +241,9 @@ class Effects(private val session: Int = 0, private val onProblem: () -> Unit) {
     /** The gains of the fine bands on the left and on the right. */
     private fun sides(sound: Sound): List<List<Float>> {
         val both = fineGains(sound)
-        return listOf(1, -1).map { side -> both.mapIndexed { i, db -> db + leaning(side * widening(i)) } }
+        return listOf(1, -1).zip(sound.sidesDb) { side, quieter ->
+            both.mapIndexed { i, db -> db + leaning(side * widening(i)) + quieter }
+        }
     }
 
     private fun useFrames(ms: Float) {

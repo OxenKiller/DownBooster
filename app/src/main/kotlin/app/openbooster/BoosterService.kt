@@ -127,7 +127,7 @@ class BoosterService : Service() {
     /** Any problem, or the output with the sleep timer. */
     private fun statusText(): String {
         val words = words
-        val output = words.say(Booster.output.label)
+        val output = Booster.device ?: words.say(Booster.output.label)
         val minutes = Booster.timerMinutes
         return when {
             Booster.problems.isNotEmpty() -> problemText(words)

@@ -44,6 +44,12 @@ object Booster {
         private set
     var output = Output.SPEAKER
         private set
+    /** The name of the Bluetooth or USB device that is playing, if Android tells it. */
+    var device: String? = null
+        private set
+    /** What settings are saved under: each named device has its own. */
+    private val place get() = placeOf(output, device)
+    private fun placeOf(output: Output, device: String?) = if (device == null) output.name else "$output:$device"
     /** True while the effects are switched off but ready, to compare or to pause. */
     var bypassed = false
         private set
@@ -132,8 +138,8 @@ object Booster {
     }
     private val front by lazy { FrontApp(context) { if (on && perApp && !AppSessions.seesAll(context)) apply(stayPaused = true) else changed() } }
     private val appEffects = mutableMapOf<Int, Effects>()
-    /** Boost used on each output since the booster was turned on. */
-    private val boosts = mutableMapOf<Output, Float>()
+    /** Boost used on each [place] since the booster was turned on. */
+    private val boosts = mutableMapOf<String, Float>()
 
     fun init(c: Context) {
         if (::context.isInitialized) return
@@ -156,7 +162,10 @@ object Booster {
         checkLeftovers()
         KeptAlive.look(context)
         sessions.listen()
-        output = currentOutput()
+        lookAtOutput().let { (now, name) ->
+            output = now
+            device = name
+        }
         loadSound()
         audio.registerAudioDeviceCallback(deviceCallback, handler)
         audio.registerAudioPlaybackCallback(playbackCallback, handler)
@@ -170,7 +179,7 @@ object Booster {
         sound = limited(new)
         if (sound.boost != before.boost) Vibes.turned(context, sound.boost / maxBoost) // However it was changed.
         if (on && new.boost > sound.boost && before.boost < sound.boost) Vibes.happened(context, Vibes.Event.LIMIT)
-        boosts[output] = sound.boost
+        boosts[place] = sound.boost
         if (sound != before) unsaved = true
         if (on) applySoon() else {
             on = true
@@ -207,8 +216,8 @@ object Booster {
     private fun saveSound() {
         if (!unsaved) return
         unsaved = false
-        sound.save(prefs, output)
-        if (memory) prefs.edit().putFloat("boost.$output", sound.boost).apply()
+        sound.save(prefs, place)
+        if (memory) prefs.edit().putFloat("boost.$place", sound.boost).apply()
     }
 
     /** Turns the booster on from outside the app's own screens. */
@@ -249,7 +258,7 @@ object Booster {
         val before = sound
         sound = limited(sound)
         if (sound != before) {
-            boosts[output] = sound.boost
+            boosts[place] = sound.boost
             if (on) apply()
         }
         changed()
@@ -283,7 +292,7 @@ object Booster {
             .putInt("vibration", vibration).putBoolean("memory", memory)
             .putInt("bassDb", bassDb).putBoolean("spectrum", spectrum).putBoolean("floating", floating).apply()
         sound = limited(sound)
-        if (memory) prefs.edit().putFloat("boost.$output", sound.boost).apply()
+        if (memory) prefs.edit().putFloat("boost.$place", sound.boost).apply()
         if (on) apply()
         changed()
     }
@@ -411,14 +420,16 @@ object Booster {
     }
 
     private fun switchOutput() {
-        val now = currentOutput()
-        if (now == output) return
+        val (now, name) = lookAtOutput()
+        if (now == output && name == device) return
         saveSound()
         output = now
+        device = name
         loadSound()
     }
 
-    private fun currentOutput(): Output {
+    /** Where sound goes now, and the name of the device if it has one of its own. */
+    private fun lookAtOutput(): Pair<Output, String?> {
         val routed = if (Build.VERSION.SDK_INT >= 33) {
             val media = AudioAttributes.Builder().setUsage(AudioAttributes.USAGE_MEDIA).build()
             audio.getAudioDevicesForAttributes(media)
@@ -426,11 +437,29 @@ object Booster {
             audio.getDevices(AudioManager.GET_DEVICES_OUTPUTS).toList()
         }
         val outputs = routed.map { outputOf(it.type) }
-        return when {
+        val now = when {
             Output.BLUETOOTH in outputs -> Output.BLUETOOTH
             Output.WIRED in outputs -> Output.WIRED
             else -> Output.SPEAKER
         }
+        return now to routed.filter { outputOf(it.type) == now }.firstNotNullOfOrNull(::nameOf)
+    }
+
+    /** Android gives the phone's own name to outputs that have none, such as the headphone socket. */
+    private fun nameOf(info: AudioDeviceInfo): String? {
+        if (outputOf(info.type) == Output.SPEAKER) return null
+        return info.productName?.toString()?.trim()?.take(80)?.takeIf { it.isNotEmpty() && it != Build.MODEL }
+    }
+
+    /** Every device with settings of its own, except the one in use. */
+    val savedDevices: List<String>
+        get() = prefs.all.keys.filter { it.startsWith("sound.") && ':' in it }.map { it.removePrefix("sound.") }
+            .filter { it != place }.sortedBy { it.substringAfter(':').lowercase() }
+
+    fun forgetDevice(place: String) {
+        boosts.remove(place)
+        prefs.edit().remove("sound.$place").remove("boost.$place").apply()
+        changed()
     }
 
     private fun outputOf(type: Int) = when (type) {
@@ -448,7 +477,7 @@ object Booster {
     }
 
     private fun loadSound() {
-        sound = limited(fitted(Sound.load(prefs, output)).copy(boost = boosts[output] ?: remembered()))
+        sound = limited(fitted(Sound.load(prefs, place, output)).copy(boost = boosts[place] ?: remembered()))
     }
 
     /** With the equalizer curve changed to the current bands. */
@@ -457,12 +486,12 @@ object Booster {
     fun chooseBands(count: Int) {
         Options.bands = count
         sound = fitted(sound)
-        sound.save(prefs, output)
+        sound.save(prefs, place)
         if (on) apply()
         changed()
     }
 
-    private fun remembered() = if (memory) minOf(prefs.getFloat("boost.$output", 0f), WARN_ABOVE_DB) else 0f
+    private fun remembered() = if (memory) minOf(prefs.getFloat("boost.$place", 0f), WARN_ABOVE_DB) else 0f
 
     private fun limited(s: Sound): Sound {
         val limit = if (loudAllowed) maxBoost.toFloat() else minOf(maxBoost.toFloat(), WARN_ABOVE_DB)
@@ -598,7 +627,7 @@ object Booster {
         val choice = choiceFor(app)
         return when {
             choice.boost -> heard.run { copy(boost = boost + choice.volumeDb) }
-            choice.volume < 100 -> Sound(boost = choice.volumeDb)
+            choice.volume < 100 -> Sound(boost = choice.volumeDb, balance = heard.balance)
             else -> null
         }
     }

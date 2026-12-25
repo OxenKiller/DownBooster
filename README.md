@@ -34,7 +34,8 @@ accounts, no paywalls, and no internet permission.
 - 25 presets. Save, rename, import and export yours, or paste a GraphicEQ curve such as those from AutoEq
 - **Clear voices**: lifts quiet speech and holds back sudden loud sounds, for films, podcasts and late evenings
 - Bass boost, sub-bass, and a virtualizer without echo. Strong bass doesn't muffle the voices
-- Separate settings for the speaker, wired headphones and Bluetooth
+- Separate settings for the speaker, wired headphones and each Bluetooth or USB device that gives its name
+- Balance between left and right
 
 **Controls above other apps**
 - Floating button: tap for the panel, drag to move it, hold and slide to change the boost. Drop it
@@ -48,6 +49,7 @@ accounts, no paywalls, and no internet permission.
 - Move, add or remove tabs, parts of the Boost and Equalizer pages, sliders and buttons, with a live preview
 
 **Extras**
+- Save all settings to a file and restore them, for example on a new phone
 - Sleep timer that fades the boost out gently, remembered boost, volume step size, and media that goes quiet with the phone
 - Vibration pattern maker, and a voice changer for recordings made in the app
 - Let chosen apps play at the same time
@@ -116,6 +118,18 @@ any other, is involved.
 
 Without the internet permission, Android does not let the app send anything anywhere itself. Optional
 permissions are asked for only when you turn on the feature that needs them.
+
+### Domains
+
+**The app itself contacts no domain.** These addresses open in your browser, and only when you tap them:
+
+| Domain | When | Why | If you block it |
+| --- | --- | --- | --- |
+| `github.com` | You tap **Source code**, or **Open GitHub** in a problem report | To read the code or report a problem | Only those two buttons stop working |
+
+> **Warning:** your browser, GitHub and whichever app you download updates with have their own connections and privacy
+> rules, and GitHub sees your IP address. If DownBooster ever needs a domain of its own, it will be listed here first
+> with the reason.
 
 | Permission | Why |
 | --- | --- |

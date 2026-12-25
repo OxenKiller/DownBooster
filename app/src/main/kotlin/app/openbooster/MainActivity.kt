@@ -132,8 +132,12 @@ class MainActivity : BoostPage() {
 
     override fun onActivityResult(code: Int, result: Int, data: Intent?) {
         val file = data?.data ?: return
-        val bands = Booster.eqBands ?: return
         if (result != RESULT_OK) return
+        when (code) {
+            BACKUP -> return saveBackup(file)
+            RESTORE -> return restoreBackup(file)
+        }
+        val bands = Booster.eqBands ?: return
         when (code) {
             EXPORT -> exportTo(file, bands)
             IMPORT -> importFrom(file, bands)
@@ -314,6 +318,13 @@ class MainActivity : BoostPage() {
         val more = group(R.id.eq_more, "eqMore", R.string.group_eq_more, R.drawable.ic_saved) { say(R.string.group_eq_more_about) }
         bandCount(more)
         note(more, R.string.eq_bands_hint)
+        slider(more, R.string.balance, -100..100, 5, { Booster.sound.balance }, { set(Booster.sound.copy(balance = it)) }) {
+            when {
+                it < 0 -> say(R.string.balance_left, -it)
+                it > 0 -> say(R.string.balance_right, it)
+                else -> say(R.string.balance_center)
+            }
+        }
         if (Booster.eqBands != null) {
             button(more, { say(R.string.manage) }) { Booster.eqBands?.let(::manageCurves) }
             button(more, { say(R.string.import_file) }) { pickFile(Intent.ACTION_OPEN_DOCUMENT, "*/*", IMPORT) }
@@ -415,6 +426,7 @@ class MainActivity : BoostPage() {
                 } ?: hint)
             }
             note(boosting, R.string.outputs_hint)
+            button(boosting, { say(R.string.devices) }) { manageDevices() }
         }
 
         // Its heading shows both settings, so they can be found and read without opening it.
@@ -472,6 +484,8 @@ class MainActivity : BoostPage() {
             button(tools, { say(R.string.together_title) }) { open(TogetherActivity::class.java) }
             button(tools, { say(R.string.apps_title) }) { open(AppsActivity::class.java) }
             button(tools, { say(R.string.voice_title) }) { open(VoiceActivity::class.java) }
+            button(tools, { say(R.string.backup_save) }) { pickFile(Intent.ACTION_CREATE_DOCUMENT, "application/json", BACKUP) }
+            button(tools, { say(R.string.backup_restore) }) { pickFile(Intent.ACTION_OPEN_DOCUMENT, "*/*", RESTORE) }
         }
 
         val help = card("help", R.string.group_help, R.drawable.ic_help, R.string.group_help_about)
@@ -688,6 +702,7 @@ class MainActivity : BoostPage() {
     private fun pickFile(action: String, type: String, code: Int) {
         val intent = Intent(action).addCategory(Intent.CATEGORY_OPENABLE).setType(type)
         if (code == EXPORT) intent.putExtra(Intent.EXTRA_TITLE, "downbooster-presets.json")
+        if (code == BACKUP) intent.putExtra(Intent.EXTRA_TITLE, "downbooster-settings.json")
         try {
             startActivityForResult(intent, code)
         } catch (e: ActivityNotFoundException) {
@@ -697,12 +712,13 @@ class MainActivity : BoostPage() {
 
     private fun exportTo(file: Uri, bands: EqBands) {
         val text = Eq.toFile(Booster.savedCurves.mapValues { Eq.adapt(it.value, bands) }.filterValues { it.isNotEmpty() }, bands)
-        withFile({
-            (contentResolver.openOutputStream(file, "wt") ?: throw IOException("No stream")).use { it.write(text.toByteArray()) }
-        }) { toast(R.string.exported) }
+        withFile({ write(file, text) }) { toast(R.string.exported) }
     }
 
-    private fun importFrom(file: Uri, bands: EqBands) = withFile({
+    private fun write(file: Uri, text: String) =
+        (contentResolver.openOutputStream(file, "wt") ?: throw IOException("No stream")).use { it.write(text.toByteArray()) }
+
+    private fun read(file: Uri): String {
         val bytes = (contentResolver.openInputStream(file) ?: throw IOException("No stream")).use { input ->
             val buffer = ByteArray(MAX_FILE + 1)
             var size = 0
@@ -714,8 +730,41 @@ class MainActivity : BoostPage() {
             if (size > MAX_FILE) throw IOException("Too large")
             buffer.copyOf(size)
         }
-        Eq.fromFile(bytes.decodeToString(), bands)
-    }) { curves ->
+        return bytes.decodeToString()
+    }
+
+    private fun saveBackup(file: Uri) = withFile({ write(file, Backup.make(applicationContext)) }) { toast(R.string.backup_saved) }
+
+    private fun restoreBackup(file: Uri) = withFile({ Backup.read(read(file)) }) { files ->
+        if (isFinishing || isDestroyed) return@withFile
+        AlertDialog.Builder(this)
+            .setTitle(R.string.backup_restore)
+            .setMessage(say(R.string.backup_warning))
+            .setPositiveButton(R.string.backup_replace) { _, _ -> Backup.restore(this, files) }
+            .setNegativeButton(android.R.string.cancel, null)
+            .show()
+    }
+
+    /** Lists the devices with a sound of their own; tapping one offers to forget it. */
+    private fun manageDevices() {
+        val places = Booster.savedDevices
+        if (places.isEmpty()) return message(R.string.devices, say(R.string.devices_none))
+        val names = places.map { it.substringAfter(':') }
+        AlertDialog.Builder(this)
+            .setTitle(R.string.devices)
+            .setItems(names.toTypedArray()) { _, i ->
+                AlertDialog.Builder(this)
+                    .setTitle(names[i])
+                    .setMessage(say(R.string.device_forget))
+                    .setPositiveButton(R.string.delete) { _, _ -> Booster.forgetDevice(places[i]) }
+                    .setNegativeButton(android.R.string.cancel, null)
+                    .show()
+            }
+            .setNegativeButton(android.R.string.cancel, null)
+            .show()
+    }
+
+    private fun importFrom(file: Uri, bands: EqBands) = withFile({ Eq.fromFile(read(file), bands) }) { curves ->
         val all = Booster.savedCurves.toMutableMap()
         for ((name, curve) in curves) {
             // Never overwrite a different preset of the same name.
@@ -750,6 +799,8 @@ class MainActivity : BoostPage() {
         private const val ASK_MICROPHONE = 1
         private const val EXPORT = 3
         private const val IMPORT = 4
+        private const val BACKUP = 5
+        private const val RESTORE = 6
         private const val MAX_FILE = 1_000_000
         private val BOOST_STEPS = listOf(5, 10, 20, 30, 50)
         private val VOLUME_STEPS = listOf(1, 2, 3, 5)

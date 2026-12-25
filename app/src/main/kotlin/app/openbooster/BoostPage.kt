@@ -111,7 +111,7 @@ abstract class BoostPage : PageActivity() {
         power.put(Booster.on)
         power.put(
             if (Booster.bypassed) say(R.string.paused)
-            else say(if (Booster.on) R.string.on_for else R.string.off_for, say(Booster.output.label))
+            else say(if (Booster.on) R.string.on_for else R.string.off_for, Booster.device ?: say(Booster.output.label))
         )
         findViewById<Button>(R.id.compare).apply {
             visibility = if (Booster.on) View.VISIBLE else View.INVISIBLE

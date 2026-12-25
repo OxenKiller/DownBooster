@@ -15,9 +15,9 @@ import kotlin.system.exitProcess
 
 /** Makes the app as good as newly installed, without having to delete and download it again. */
 object Reset {
-    /** Deletes everything that the app saved, and starts it again in a new process. */
+    /** Deletes everything that the app saved, does [then], and starts the app again in a new process. */
     @SuppressLint("ApplySharedPref") // Must be on the storage before the process ends.
-    fun now(screen: Activity) {
+    fun now(screen: Activity, then: (Context) -> Unit = {}) {
         val c = screen.applicationContext
         // First put back what reaches beyond this app. Afterwards nothing would remember it.
         Booster.turnOff(atOnce = true)
@@ -34,6 +34,7 @@ object Reset {
             keep.forEach { (key, value) -> if (value != null) putString(key, value) }
         }.commit()
         listOf(c.filesDir, c.cacheDir, c.codeCacheDir).forEach { folder -> folder.listFiles().orEmpty().forEach { it.deleteRecursively() } }
+        then(c)
         BoosterWidget.refresh(c)
         if (Build.VERSION.SDK_INT >= 33) c.getSystemService(LocaleManager::class.java).applicationLocales = LocaleList.getEmptyLocaleList()
 

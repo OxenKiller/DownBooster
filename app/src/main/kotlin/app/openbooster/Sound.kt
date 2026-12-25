@@ -7,6 +7,7 @@ import org.json.JSONException
 import org.json.JSONObject
 import java.util.Locale
 import kotlin.math.ln
+import kotlin.math.abs
 import kotlin.math.log10
 
 /** Where sound is playing. Each output keeps its own [Sound] settings. */
@@ -28,20 +29,34 @@ data class Sound(
     val surround: Int = 0,
     /** Lifts quiet speech and holds back sudden loud sounds. */
     val voices: Boolean = false,
+    /** From -100 (only left) to 100 (only right). Works without the equalizer too. */
+    val balance: Int = 0,
 ) {
-    fun save(prefs: SharedPreferences, output: Output) {
+    /** How much quieter the left and the right side get, in dB. Neither ever gets louder. */
+    val sidesDb: List<Float>
+        get() {
+            val quieter = maxOf(SIDE_OFF_DB, 20 * log10(maxOf(1e-6f, 1 - abs(balance) / 100f)))
+            return listOf(if (balance > 0) quieter else 0f, if (balance < 0) quieter else 0f)
+        }
+
+    /** [place] is an output, or one device; see [Booster.place]. */
+    fun save(prefs: SharedPreferences, place: String) {
         val json = JSONObject().put("eq", Eq.toJson(eq)).put("bass", bass).put("surround", surround)
-            .put("subBass", subBass).put("eqOn", eqOn).put("voices", voices)
-        prefs.edit().putString("sound.$output", json.toString()).apply()
+            .put("subBass", subBass).put("eqOn", eqOn).put("voices", voices).put("balance", balance)
+        prefs.edit().putString("sound.$place", json.toString()).apply()
     }
 
     companion object {
-        fun load(prefs: SharedPreferences, output: Output): Sound {
-            val text = prefs.getString("sound.$output", null) ?: return Sound()
+        private const val SIDE_OFF_DB = -60f
+
+        /** A device that was never used before starts with what its [output] had. */
+        fun load(prefs: SharedPreferences, place: String, output: Output): Sound {
+            val text = prefs.getString("sound.$place", null) ?: prefs.getString("sound.$output", null) ?: return Sound()
             return try {
                 val j = JSONObject(text)
                 Sound(eq = Eq.fromJson(j.getJSONArray("eq")), bass = j.getInt("bass"), surround = j.getInt("surround"),
-                    subBass = j.optInt("subBass"), eqOn = j.optBoolean("eqOn", true), voices = j.optBoolean("voices"))
+                    subBass = j.optInt("subBass"), eqOn = j.optBoolean("eqOn", true), voices = j.optBoolean("voices"),
+                    balance = j.optInt("balance").coerceIn(-100, 100))
             } catch (e: JSONException) {
                 Sound()
             }
