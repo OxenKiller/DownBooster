@@ -42,15 +42,17 @@ class FloatingButton(private val base: Context) {
     private var look = emptyList<Any>()
     private var view: TextView? = null
     private var guide: LevelBar? = null
-    private val fade = Runnable { view?.animate()?.alpha(0.6f)?.setDuration(120)?.start() }
+    private val fade = Runnable { view?.animate()?.alpha(Controls.floatIdle / 100f)?.setDuration(120)?.start() }
+
+    private val places = FloatPlaces(base, prefs, handler) { goHome() }
 
     /** Glides the button to the side of the screen. */
     private var glide: ValueAnimator? = null
 
     private val place = params(WindowManager.LayoutParams.FLAG_NOT_FOCUSABLE).apply {
         gravity = Gravity.TOP or Gravity.LEFT
-        x = prefs.getInt("x", 0)
-        y = prefs.getInt("y", 400)
+        x = places.x
+        y = places.y
     }
 
     private fun params(flags: Int) = WindowManager.LayoutParams(
@@ -66,7 +68,7 @@ class FloatingButton(private val base: Context) {
             return removeButton()
         }
         if (panel.showing) return removeButton()
-        val wanted = listOf(Theme.key(base), Options.panelColor)
+        val wanted = listOf(Theme.key(base), Options.panelColor, Controls.floatShape, Controls.floatPerApp)
         if (wanted != look) { // The colours were changed: build it again.
             removeButton()
             look = wanted
@@ -89,6 +91,8 @@ class FloatingButton(private val base: Context) {
     }
 
     private fun removeButton() {
+        touched = false
+        places.stop()
         handler.removeCallbacksAndMessages(null)
         showGuide(false)
         showTargets(false)
@@ -108,7 +112,15 @@ class FloatingButton(private val base: Context) {
             textSize = 15f
             setTextColor(Theme.exact(context, Part.FLOAT_TEXT) ?: edge)
             background = GradientDrawable().apply {
-                shape = GradientDrawable.OVAL
+                shape = if (Controls.floatShape == FloatShape.CIRCLE) GradientDrawable.OVAL else GradientDrawable.RECTANGLE
+                val round = size / 2f
+                when (Controls.floatShape) {
+                    FloatShape.CIRCLE -> Unit
+                    FloatShape.ROUNDED -> cornerRadius = size * 0.3f
+                    FloatShape.SQUARE -> cornerRadius = size * 0.08f
+                    // Round but for the lower right corner, clockwise from the upper left.
+                    FloatShape.DROP -> cornerRadii = floatArrayOf(round, round, round, round, size * 0.08f, size * 0.08f, round, round)
+                }
                 setColor(context.themeColor(R.attr.obBackground))
                 setStroke(dp(2), edge)
             }
@@ -125,11 +137,31 @@ class FloatingButton(private val base: Context) {
             windows.addView(new, place)
             view = new
             wake()
+            places.start()
             new
         } catch (e: RuntimeException) {
             Log.w("OpenBooster", "Floating button refused", e) // Permission removed just now.
             null
         }
+    }
+
+    /** A finger is on it. */
+    private var touched = false
+
+    /** To where it belongs, after another app came to the front. */
+    private fun goHome() {
+        if (view == null || touched) return
+        glide?.cancel()
+        moveTo(places.x, places.y)
+    }
+
+    private fun moveTo(x: Int, y: Int) {
+        val window = view ?: return
+        val screen = context.resources.displayMetrics
+        // Without its real size, which it only has after the first layout, it could end up outside.
+        place.x = x.coerceIn(0, maxOf(0, screen.widthPixels - maxOf(window.width, dp(SIZE))))
+        place.y = y.coerceIn(0, maxOf(0, screen.heightPixels - maxOf(window.height, dp(SIZE))))
+        windows.updateViewLayout(window, place)
     }
 
     /** Lets screen readers change the boost without holding and sliding. */
@@ -299,6 +331,9 @@ class FloatingButton(private val base: Context) {
         private var fromBoost = 0f
         private var dragging = false
         private var sliding = false
+        private var downAt = 0L
+        /** Waits to see whether a second tap follows. */
+        private var waiting: Runnable? = null
         private val hold = Runnable {
             sliding = true
             fromBoost = Booster.sound.boost
@@ -315,6 +350,8 @@ class FloatingButton(private val base: Context) {
             when (event.actionMasked) {
                 MotionEvent.ACTION_DOWN -> {
                     glide?.cancel() // Caught on its way.
+                    touched = true
+                    downAt = event.eventTime
                     startX = event.rawX
                     startY = event.rawY
                     fromX = place.x
@@ -343,17 +380,46 @@ class FloatingButton(private val base: Context) {
                     val drop = if (event.actionMasked == MotionEvent.ACTION_UP) reached(event)?.kind else null
                     if (sliding) showGuide(false)
                     showTargets(false)
-                    if (dragging) {
+                    touched = false
+                    val flick = if (dragging && drop == null) flicked(event, dx, dy) else 0
+                    if (flick != 0) {
+                        moveTo(fromX, fromY)
+                        QuickPresets.step(base, flick)
+                    } else if (dragging) {
                         if (drop != null) moveTo(fromX, fromY) // Where it comes back.
                         settle(glides = drop == null)
                     }
                     sliding = false
                     dragging = false
                     wake()
-                    if (drop != null) discard(drop) else if (tap) v.performClick()
+                    if (drop != null) discard(drop) else if (tap) tapped(v)
                 }
             }
             return true
+        }
+
+        /** With something to do on a double tap, a single one has to wait for it. */
+        private fun tapped(v: View) {
+            val action = Controls.floatDouble
+            val first = waiting
+            waiting = null
+            if (first != null) handler.removeCallbacks(first)
+            when {
+                action == QuickAction.NONE -> v.performClick()
+                first != null -> action.run(base)
+                else -> waiting = Runnable {
+                    waiting = null
+                    v.performClick()
+                }.also { handler.postDelayed(it, ViewConfiguration.getDoubleTapTimeout().toLong()) }
+            }
+        }
+
+        /** 1 for a quick swipe away from the side of the screen, -1 for one towards it, or 0. */
+        private fun flicked(event: MotionEvent, dx: Float, dy: Float): Int {
+            if (!Controls.floatSwipe || event.actionMasked != MotionEvent.ACTION_UP) return 0
+            if (event.eventTime - downAt > FLICK_MS || abs(dx) < dp(FLICK_DP) || abs(dx) < abs(dy) * 2) return 0
+            val onLeft = fromX < context.resources.displayMetrics.widthPixels / 2
+            return if (onLeft == dx > 0) 1 else -1
         }
 
         private fun reached(event: MotionEvent): DropTarget? {
@@ -371,21 +437,13 @@ class FloatingButton(private val base: Context) {
             view?.let(::showLevel) // At once, while the service waits for a pause in the changes.
         }
 
-        private fun moveTo(x: Int, y: Int) {
-            val window = view ?: return
-            val screen = context.resources.displayMetrics
-            place.x = x.coerceIn(0, maxOf(0, screen.widthPixels - window.width))
-            place.y = y.coerceIn(0, maxOf(0, screen.heightPixels - window.height))
-            windows.updateViewLayout(window, place)
-        }
-
         /** Rests at the nearer side, out of the way. */
         private fun settle(glides: Boolean) {
             val width = context.resources.displayMetrics.widthPixels
             val button = view?.width ?: return
             val from = place.x
             val to = if (from + button / 2 < width / 2) 0 else maxOf(0, width - button)
-            prefs.edit().putInt("x", to).putInt("y", place.y).apply()
+            places.save(to, place.y)
             if (!glides || from == to) return moveTo(to, place.y)
             glide = ValueAnimator.ofInt(from, to).apply {
                 duration = 90
@@ -403,6 +461,8 @@ class FloatingButton(private val base: Context) {
         private var hidden = false
         private const val SIZE = 52
         private const val HOLD_MS = 300L
+        private const val FLICK_MS = 250L
+        private const val FLICK_DP = 32
         private const val DP_PER_DB = 14
 
         fun allowed(c: Context) = Settings.canDrawOverlays(c)

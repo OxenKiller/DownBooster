@@ -7,6 +7,7 @@ import android.content.Intent
 import android.graphics.PixelFormat
 import android.graphics.drawable.Drawable
 import android.media.AudioManager
+import android.os.Build
 import android.os.Handler
 import android.os.Looper
 import android.provider.Settings
@@ -18,6 +19,7 @@ import android.view.HapticFeedbackConstants
 import android.view.MotionEvent
 import android.view.View
 import android.view.WindowManager
+import android.view.accessibility.AccessibilityManager
 import android.widget.Button
 import android.widget.FrameLayout
 import android.widget.HorizontalScrollView
@@ -38,6 +40,8 @@ class Panel(private val base: Context, private val type: Int, private val onHide
     private val listener = NextFrame(::refresh)
     private val volumes = VolumeObserver(handler, ::refresh)
     private var context: Context = base
+    /** The theme that it was made with. */
+    private var look = ""
     private var view: View? = null
     private var built = emptyList<Any>()
     private var autoHide = 0L
@@ -54,7 +58,7 @@ class Panel(private val base: Context, private val type: Int, private val onHide
 
     /** Shows the panel at the chosen side, or at [left] or right if the user left that open. */
     fun show(left: Boolean, hideAfter: Long = 0) {
-        autoHide = hideAfter
+        autoHide = if (Controls.panelSeconds > 0) longEnough(Controls.panelSeconds * 1000) else hideAfter
         if (view != null) {
             refresh()
             return stayOpen()
@@ -108,6 +112,11 @@ class Panel(private val base: Context, private val type: Int, private val onHide
         onHide()
     }
 
+    /** Some people have asked Android for more time to reach things. */
+    private fun longEnough(ms: Int): Long = if (Build.VERSION.SDK_INT < 29) ms.toLong()
+    else base.getSystemService(AccessibilityManager::class.java)
+        .getRecommendedTimeoutMillis(ms, AccessibilityManager.FLAG_CONTENT_CONTROLS).toLong()
+
     private fun stayOpen() {
         handler.removeCallbacks(hideLater)
         if (autoHide > 0) handler.postDelayed(hideLater, autoHide)
@@ -115,6 +124,10 @@ class Panel(private val base: Context, private val type: Int, private val onHide
 
     /** Closes the panel on a touch elsewhere, which also reaches the app below. */
     private inner class Frame(c: Context) : FrameLayout(c) {
+        /** Any finger on the panel, such as one drawing a curve. */
+        var touched = false
+            private set
+
         init {
             background = PanelLook(c)
             val space = dp(PanelLook.GLOW + 8)
@@ -126,7 +139,8 @@ class Panel(private val base: Context, private val type: Int, private val onHide
                 handler.post(hideLater)
                 return true
             }
-            stayOpen()
+            touched = event.actionMasked != MotionEvent.ACTION_UP && event.actionMasked != MotionEvent.ACTION_CANCEL
+            if (touched) handler.removeCallbacks(hideLater) else stayOpen()
             return super.dispatchTouchEvent(event)
         }
     }
@@ -135,9 +149,15 @@ class Panel(private val base: Context, private val type: Int, private val onHide
         val frame = view as Frame? ?: return
         val apps = if (Slot.APPS in Options.slots && Booster.perApp) shownApps() else listOfNotNull(focus)
         dual = dualApp(apps)
-        val wanted = listOf(Options.slots, Options.buttons, apps, dual ?: "", Booster.perApp, Options.panelColor, Options.panelSize, focus ?: "")
+        val wanted = listOf(Options.slots, Options.buttons, apps, dual ?: "", Booster.perApp, Options.panelColor, Options.panelSize, focus ?: "",
+            Controls.panelLocked, Controls.panelEq, look)
+        if (look != Theme.key(base)) { // The theme was changed, perhaps with the button here.
+            look = Theme.key(base)
+            context = Theme.wrap(base, Part.Place.PANEL)
+            frame.background = PanelLook(context)
+        }
         // Rebuilding would take the slider away from under the finger.
-        if (wanted != built && !moving && bars.none { it.held }) {
+        if (wanted != built && !moving && bars.none { it.held } && !frame.touched) {
             built = wanted
             bars.clear()
             updates.clear()
@@ -176,6 +196,7 @@ class Panel(private val base: Context, private val type: Int, private val onHide
             isHorizontalScrollBarEnabled = false
             addView(row)
         }, LinearLayout.LayoutParams(LinearLayout.LayoutParams.WRAP_CONTENT, LinearLayout.LayoutParams.WRAP_CONTENT).apply { gravity = Gravity.CENTER_HORIZONTAL })
+        if (Controls.panelEq && Booster.eqBands != null) addEqualizer(all)
         val buttons = LinearLayout(context).apply { isBaselineAligned = false }
         val choices = Options.buttons.map { button ->
             button to action(button.label) {
@@ -185,20 +206,72 @@ class Panel(private val base: Context, private val type: Int, private val onHide
                     PanelButton.CLOSE -> hide()
                     PanelButton.OFF -> {
                         hide()
-                        Booster.turnOff()
+                        TurnOff.ask(base)
                     }
+                    PanelButton.PRESET -> QuickPresets.step(base)
+                    PanelButton.TOO_LOUD -> QuickAction.tooLoud(base)
+                    PanelButton.CANT_HEAR -> QuickAction.cantHear(base)
+                    PanelButton.COMPARE -> Unit // Held instead.
+                    PanelButton.THEME -> nextTheme()
                 }
             }
         }
         for ((button, view) in choices) {
             buttons.addView(view)
-            movable(view, view, button, choices, { Options.buttons }) { Options.buttons = it }
+            if (button == PanelButton.COMPARE) Matched.attach(view) // Holding it must not drag it away.
+            else movable(view, view, button, choices, { Options.buttons }) { Options.buttons = it }
         }
-        all.addView(buttons, LinearLayout.LayoutParams(LinearLayout.LayoutParams.WRAP_CONTENT, LinearLayout.LayoutParams.WRAP_CONTENT).apply {
+        choices.find { it.first == PanelButton.CANT_HEAR }?.second?.let { button ->
+            updates += { button.isSelected = Booster.on && Booster.sound.voices && Booster.sound.eqOn }
+        }
+        all.addView(HorizontalScrollView(context).apply {
+            isHorizontalScrollBarEnabled = false
+            addView(buttons)
+        }, LinearLayout.LayoutParams(LinearLayout.LayoutParams.WRAP_CONTENT, LinearLayout.LayoutParams.WRAP_CONTENT).apply {
             topMargin = dp(8)
             gravity = Gravity.CENTER_HORIZONTAL
         })
         return all
+    }
+
+    /** The curve to draw on, with a button for the next preset. */
+    private fun addEqualizer(all: LinearLayout) {
+        val scale = SCALES[Options.panelSize.coerceIn(SCALES.indices)]
+        val curve = EqView(context, null).apply {
+            // Too small for screen readers, which have better controls on the Equalizer page.
+            importantForAccessibility = View.IMPORTANT_FOR_ACCESSIBILITY_NO
+            onDraw = { QuickAction.set(base, Booster.sound.copy(eq = it)) }
+        }
+        updates += {
+            Booster.eqBands?.let { bands ->
+                if (curve.bands.hz != bands.hz) curve.bands = bands
+                val eq = Booster.sound.eq.takeIf { it.size == bands.hz.size } ?: List(bands.hz.size) { 0f }
+                if (curve.gains != eq) curve.gains = eq
+            }
+            curve.isEnabled = Booster.sound.eqOn
+            curve.alpha = if (curve.isEnabled) 1f else 0.4f
+        }
+        val preset = action(R.string.next_preset) { QuickPresets.step(base) }
+        preset.countEveryTap()
+        updates += {
+            preset.text = QuickPresets.current(context)
+            preset.contentDescription = context.say(R.string.setting, context.say(R.string.next_preset), preset.text)
+        }
+        all.addView(curve, LinearLayout.LayoutParams(dp((220 * scale).toInt()), dp((110 * scale).toInt())).apply {
+            topMargin = dp(8)
+            gravity = Gravity.CENTER_HORIZONTAL
+        })
+        all.addView(preset, LinearLayout.LayoutParams(LinearLayout.LayoutParams.WRAP_CONTENT, dp(44)).apply { gravity = Gravity.CENTER_HORIZONTAL })
+    }
+
+    /** Goes on to the next theme. The panel then changes by itself. */
+    private fun nextTheme() {
+        val all = Theme.entries.filter { it.available && (it != Theme.OWN || Theme.hasOwn(base)) }
+        val next = all[(all.indexOf(Theme.chosen(base)) + 1) % all.size]
+        Theme.choose(base, next)
+        QuickAction.tell(base, next.label)
+        BoosterWidget.refresh(base)
+        Booster.refresh()
     }
 
     /**
@@ -207,6 +280,7 @@ class Panel(private val base: Context, private val type: Int, private val onHide
      */
     @SuppressLint("ClickableViewAccessibility")
     private fun <T> movable(handle: View, view: View, item: T, shown: List<Pair<T, View>>, order: () -> List<T>, set: (List<T>) -> Unit) {
+        if (Controls.panelLocked) return handle.countEveryTap()
         var from = 0f
         var dragging = false
         handle.setOnLongClickListener {

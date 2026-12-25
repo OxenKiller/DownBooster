@@ -135,6 +135,7 @@ abstract class BoostPage : PageActivity() {
         boostDial.visibility = if (Options.boostBar) View.GONE else View.VISIBLE
         findViewById<View>(R.id.player).visibility = if (Options.playerBar && playerFits) View.VISIBLE else View.GONE
         findViewById<TextView>(R.id.player_text).put(say(if (audio.isMusicActive) R.string.playing else R.string.tap_to_play))
+        QuickButtons.name(this)
         limitNote.visibility =
             if (Booster.on && sound.boost > Booster.WARN_ABOVE_DB) View.VISIBLE else View.GONE
         if (fill != null) { // Before the updates, because it can add some.

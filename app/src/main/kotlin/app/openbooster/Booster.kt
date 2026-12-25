@@ -146,6 +146,7 @@ object Booster {
         context = c.applicationContext
         prefs = context.getSharedPreferences("booster", Context.MODE_PRIVATE)
         Options.init(context)
+        Controls.init(context)
         audio = context.getSystemService(AudioManager::class.java)
         maxBoost = prefs.getInt("maxBoost", maxBoost)
         engine = Engine.entries.find { it.name == prefs.getString("engine", null) } ?: engine
@@ -239,6 +240,7 @@ object Booster {
         boosts.clear()
         sound = sound.copy(boost = remembered())
         bypassed = false
+        matched = false
         timerEnd = 0
         handler.removeCallbacks(timerTick)
         handler.removeCallbacks(applyNow)
@@ -268,6 +270,17 @@ object Booster {
         if (!on) return
         bypassed = original
         bypassAll(original)
+        changed()
+    }
+
+    /** While the original is played at about the same loudness. */
+    var matched = false
+        private set
+
+    fun hearMatched(original: Boolean) {
+        if (original == matched || (original && (!on || bypassed))) return
+        matched = original
+        if (on) apply(stayPaused = true)
         changed()
     }
 
@@ -332,9 +345,9 @@ object Booster {
     /** [sound] as it is heard now: the boost fades away before the timer ends, so that nobody is woken by a sudden change. */
     private val heard: Sound
         get() {
-            if (timerEnd == 0L) return sound
-            val left = (timerEnd - SystemClock.elapsedRealtime()).toFloat() / FADE_MS
-            return sound.copy(boost = sound.boost * left.coerceIn(0f, 1f))
+            val left = if (timerEnd == 0L) 1f else (timerEnd - SystemClock.elapsedRealtime()).toFloat() / FADE_MS
+            val faded = sound.copy(boost = sound.boost * left.coerceIn(0f, 1f))
+            return if (matched) Matched.original(faded) else faded
         }
 
     /** Whole minutes until the booster turns itself off, or 0 without a timer. */

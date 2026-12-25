@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: AGPL-3.0-or-later -->
+<!-- Launchers show these on a light or dark ground that we don't know, so they bring their own. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:width="48dp" android:height="48dp">
+        <shape android:shape="oval"><solid android:color="@color/surface" /></shape>
+    </item>
+    <item android:width="24dp" android:height="24dp" android:drawable="@drawable/ic_panel" android:gravity="center" android:tint="@color/accent" />
+</layer-list>

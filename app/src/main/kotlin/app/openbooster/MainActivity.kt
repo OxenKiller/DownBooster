@@ -37,11 +37,6 @@ import java.io.IOException
 class MainActivity : BoostPage() {
 
     private val spectrum by lazy { findViewById<SpectrumView>(R.id.spectrum) }
-    /** Percent for each button: up to 100 is media volume, above that is boost. */
-    private val quick = mapOf(
-        R.id.q0 to 0, R.id.q30 to 30, R.id.q60 to 60, R.id.q100 to 100,
-        R.id.q125 to 125, R.id.q150 to 150, R.id.q175 to 175, R.id.q200 to 200,
-    )
     /** Its button's id. */
     private var tab = 0
     private var warning: AlertDialog? = null
@@ -57,7 +52,7 @@ class MainActivity : BoostPage() {
         setContentView(R.layout.main)
         avoidSystemBars()
 
-        power.setOnClickListener { if (power.isChecked) set(Booster.sound) else Booster.turnOff() }
+        power.setOnClickListener { if (power.isChecked) set(Booster.sound) else TurnOff.ask(this) }
         power.countEveryTap()
         click(R.id.compare) {
             comparing = !Booster.bypassed
@@ -173,7 +168,10 @@ class MainActivity : BoostPage() {
         }
         boostDial.onRelease = ::askIfAudible
         click(R.id.player_text) { pressMediaKey(KeyEvent.KEYCODE_MEDIA_PLAY_PAUSE) }
-        quick.forEach { (id, percent) -> click(id) { setLoudness(percent) } }
+        for (id in QuickButtons.IDS) {
+            click(id) { setLoudness(QuickButtons.percent(id)) }
+            findViewById<View>(id).setOnLongClickListener { QuickButtons.edit(this, id); true }
+        }
         mapOf(
             R.id.previous to KeyEvent.KEYCODE_MEDIA_PREVIOUS,
             R.id.play to KeyEvent.KEYCODE_MEDIA_PLAY_PAUSE,
@@ -184,7 +182,7 @@ class MainActivity : BoostPage() {
         updates += {
             val volume = audio.getStreamVolume(AudioManager.STREAM_MUSIC)
             val full = audio.getStreamMaxVolume(AudioManager.STREAM_MUSIC)
-            quick.forEach { (id, percent) -> findViewById<View>(id)?.isSelected = loudnessIs(percent, volume, full) }
+            for (id in QuickButtons.IDS) findViewById<View>(id)?.isSelected = loudnessIs(QuickButtons.percent(id), volume, full)
         }
         findViewById<View>(R.id.customize).setOnClickListener { openCustomize(Tab.BOOST) }
     }
@@ -325,6 +323,8 @@ class MainActivity : BoostPage() {
                 else -> say(R.string.balance_center)
             }
         }
+        Matched.attach(button(more, { say(R.string.matched) }) {})
+        note(more, R.string.matched_hint)
         if (Booster.eqBands != null) {
             button(more, { say(R.string.manage) }) { Booster.eqBands?.let(::manageCurves) }
             button(more, { say(R.string.import_file) }) { pickFile(Intent.ACTION_OPEN_DOCUMENT, "*/*", IMPORT) }
@@ -427,6 +427,7 @@ class MainActivity : BoostPage() {
             }
             note(boosting, R.string.outputs_hint)
             button(boosting, { say(R.string.devices) }) { manageDevices() }
+            button(boosting, { say(R.string.side_title) }) { open(SideBySideActivity::class.java) }
         }
 
         // Its heading shows both settings, so they can be found and read without opening it.
@@ -456,6 +457,7 @@ class MainActivity : BoostPage() {
             toggle(panel, R.string.floating, { Booster.floating && FloatingButton.allowed(this) }, ::setFloating)
             note(panel, R.string.floating_hint)
             button(panel, { say(R.string.panel_title) }) { open(PanelActivity::class.java) }
+            button(panel, { say(R.string.controls_title) }) { open(ControlsActivity::class.java) }
         }
 
         val look = card("look", R.string.group_look, R.drawable.ic_look, R.string.group_look_about)

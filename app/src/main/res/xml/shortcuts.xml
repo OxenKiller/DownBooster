@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: AGPL-3.0-or-later -->
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:icon="@drawable/shortcut_boost"
+        android:shortcutId="toggle"
+        android:shortcutShortLabel="@string/shortcut_toggle">
+        <intent
+            android:action="app.openbooster.TOGGLE"
+            android:targetClass="app.openbooster.ShortcutActivity"
+            android:targetPackage="app.openbooster" />
+    </shortcut>
+    <shortcut
+        android:icon="@drawable/shortcut_panel"
+        android:shortcutId="panel"
+        android:shortcutShortLabel="@string/shortcut_panel">
+        <intent
+            android:action="app.openbooster.PANEL"
+            android:targetClass="app.openbooster.ShortcutActivity"
+            android:targetPackage="app.openbooster" />
+    </shortcut>
+    <shortcut
+        android:icon="@drawable/shortcut_preset"
+        android:shortcutId="preset"
+        android:shortcutShortLabel="@string/next_preset">
+        <intent
+            android:action="app.openbooster.PRESET"
+            android:targetClass="app.openbooster.ShortcutActivity"
+            android:targetPackage="app.openbooster" />
+    </shortcut>
+    <shortcut
+        android:icon="@drawable/shortcut_quiet"
+        android:shortcutId="tooLoud"
+        android:shortcutShortLabel="@string/too_loud">
+        <intent
+            android:action="app.openbooster.TOO_LOUD"
+            android:targetClass="app.openbooster.ShortcutActivity"
+            android:targetPackage="app.openbooster" />
+    </shortcut>
+</shortcuts>
