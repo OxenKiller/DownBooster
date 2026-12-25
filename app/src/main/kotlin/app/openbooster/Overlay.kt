@@ -107,6 +107,34 @@ object Overlay {
         canvas.drawRect(-size * 0.5f, -size * 0.3f, size * 0.5f, size * 0.3f, paint)
     }
 
+    /** Spots of light from a mirror ball at the top. */
+    fun disco(screen: Activity) {
+        val density = screen.resources.displayMetrics.density
+        val paint = Paint(Paint.ANTI_ALIAS_FLAG)
+        val lights = listOf(0xFFFFC107.toInt(), 0xFF29B6F6.toInt(), 0xFFEC407A.toInt(), 0xFF66BB6A.toInt())
+        play(screen, 3500) { canvas, w, h, time ->
+            val shown = minOf(time, 1 - time, 0.12f) / 0.12f
+            for (i in 0 until SPOTS) {
+                paint.color = lights[i % lights.size]
+                paint.alpha = (90 * shown).toInt()
+                val x = (i * 0.383f + time * 0.5f) % 1f
+                canvas.drawCircle(w * x, h * ((i * 0.617f) % 1f), 16 * density, paint)
+            }
+            val r = 26 * density
+            val y = r * 3 * shown
+            paint.color = 0xFF9E9E9E.toInt()
+            canvas.drawRect(w / 2 - density, 0f, w / 2 + density, y - r, paint)
+            canvas.drawCircle(w / 2, y, r, paint)
+            paint.color = 0xFFFFFFFF.toInt()
+            for (row in -2..2) for (at in -2..2) if (row * row + at * at < 6 && (row + at + (time * 12).toInt()) and 1 == 0) {
+                val side = r * 0.13f
+                canvas.drawRect(w / 2 + at * r * 0.36f - side, y + row * r * 0.36f - side, w / 2 + at * r * 0.36f + side, y + row * r * 0.36f + side, paint)
+            }
+        }
+    }
+
+    private const val SPOTS = 14
+
     private class Flake(val x: Float, val start: Float, val speed: Float, val size: Float, val phase: Float, val color: Int)
 
     private fun fall(screen: Activity, colors: List<Int>, one: (Canvas, Float, Float, Paint) -> Unit) {

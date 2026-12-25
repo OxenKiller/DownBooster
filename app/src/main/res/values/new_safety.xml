@@ -65,6 +65,8 @@
     <string name="ns_app">You set the volume of %1$s to zero in DownBooster.</string>
     <string name="ns_left_only">The balance is all the way to the left. The right side is silent or nearly silent.</string>
     <string name="ns_right_only">The balance is all the way to the right. The left side is silent or nearly silent.</string>
+    <string name="ns_mono">Android plays the same on both sides (mono audio), so surround and the right ear\'s own curve can\'t be heard as intended.</string>
+    <string name="ns_phone_balance">Android\'s own balance isn\'t in the center. It adds to the balance in this app.</string>
     <string name="ns_balance_fix">Put the balance in the center</string>
     <string name="ns_eq">The equalizer makes everything much quieter.</string>
     <string name="ns_eq_fix">Make the equalizer flat</string>

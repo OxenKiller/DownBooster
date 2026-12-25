@@ -21,6 +21,9 @@ object Stats {
         val earned get() = count(count) >= least
     }
 
+    /** Every award was earned. */
+    val complete get() = Award.entries.all { it.earned }
+
     private var running = false
     private var wasOn = false
     private var countedAt = 0L

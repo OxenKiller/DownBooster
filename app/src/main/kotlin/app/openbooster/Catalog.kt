@@ -93,6 +93,7 @@ object Catalog {
         Setting(R.string.eleven, R.string.eleven_hint, false, { Looks.eleven }, { c, on -> Looks.eleven = on; BoosterWidget.refresh(c) }, onOff),
         level(R.string.knob_sound, R.string.knob_sound_hint, 0, { Looks.knobSound }, { Looks.knobSound = it }) { say(KnobSound.LABELS.getOrElse(it) { R.string.off }) },
         switch(R.string.confetti, null, false, { Looks.confetti }) { Looks.confetti = it },
+        switch(R.string.surprises, R.string.surprises_hint, false, { Looks.surprises }) { Looks.surprises = it },
         switch(R.string.stats, R.string.stats_hint, false, { Looks.stats }) {
             if (it) Stats.start() else Stats.stop()
             Looks.stats = it

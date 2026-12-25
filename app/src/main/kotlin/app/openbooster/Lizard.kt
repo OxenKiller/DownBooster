@@ -15,13 +15,14 @@ import kotlin.math.sin
 
 /** The app's own lizard, drawn from a few curves in the accent color. */
 class Lizard(context: Context) {
-    /** [step] moves the legs and the tail, [tongue] goes from 0 to 1. */
+    /** [step] moves the legs and the tail, [tongue] and [bow] go from 0 to 1. */
     class Mood(
         var asleep: Boolean = false, var muffs: Boolean = false, val headphones: Boolean = false, val hat: Boolean = false,
-        var step: Float = 0f, var tongue: Float = 0f,
+        var step: Float = 0f, var tongue: Float = 0f, var bow: Float = 0f,
     )
 
-    private val accent = context.themeColor(R.attr.obAccent)
+    /** Golden for those who have every award. */
+    private val accent = if (Stats.complete) 0xFFD4A017.toInt() else context.themeColor(R.attr.obAccent)
     private val plain = context.themeColor(R.attr.obText)
     private val back = context.themeColor(R.attr.obBackground)
     private val paint = Paint(Paint.ANTI_ALIAS_FLAG).apply { strokeCap = Paint.Cap.ROUND; strokeJoin = Paint.Join.ROUND }
@@ -52,6 +53,7 @@ class Lizard(context: Context) {
         canvas.save()
         canvas.translate(left, ground - HIGH * scale)
         canvas.scale(scale, scale)
+        if (mood.bow > 0) canvas.rotate(14 * mood.bow, 84f, 54f) // Its front goes down.
         val swing = sin(mood.step * 6.28f)
         stroke(5f, accent)
         for ((i, x) in FEET.withIndex()) {
@@ -76,7 +78,7 @@ class Lizard(context: Context) {
             canvas.drawLine(end, 34f, end + 3, 31.5f, paint)
             canvas.drawLine(end, 34f, end + 3, 36.5f, paint)
         }
-        if (mood.asleep) {
+        if (mood.asleep && mood.bow == 0f) {
             stroke(1.8f, back)
             canvas.drawLine(101f, 28f, 108f, 28f, paint)
             stroke(1.8f, plain)
@@ -142,6 +144,7 @@ class LizardView(context: Context) : View(context) {
     private var place = 0f
     private var lick: ValueAnimator? = null
     private var walk: ValueAnimator? = null
+    private var bow: ValueAnimator? = null
     private var goal = 0f
 
     init {
@@ -161,6 +164,7 @@ class LizardView(context: Context) : View(context) {
     fun show(on: Boolean, part: Float, loud: Boolean) {
         val target = if (on) part.coerceIn(0f, 1f) else goal
         if (target == goal && mood.asleep == !on && mood.muffs == loud) return
+        if (!on && !mood.asleep && isLaidOut && !Stillness.wanted()) bow()
         mood.asleep = !on
         mood.muffs = loud
         goal = target
@@ -174,7 +178,17 @@ class LizardView(context: Context) : View(context) {
         invalidate()
     }
 
+    /** Thanks for listening, and good night. */
+    private fun bow() {
+        bow?.cancel()
+        bow = ValueAnimator.ofFloat(0f, 1f, 1f, 0f).setDuration(900).apply {
+            addUpdateListener { mood.bow = it.animatedValue as Float; invalidate() }
+            start()
+        }
+    }
+
     override fun onDetachedFromWindow() {
+        bow?.end()
         walk?.cancel()
         lick?.end()
         super.onDetachedFromWindow()

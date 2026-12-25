@@ -95,6 +95,7 @@
     <string name="knob_neon">Neon</string>
     <string name="knob_record">Record</string>
     <string name="knob_cheese">Cheese</string>
+    <string name="knob_tube">Glowing tube</string>
     <string name="spectrum_style">Picture of the spectrum</string>
     <string name="spectrum_style_hint">All pictures follow the music as it is before the boost. \"Peak and average\", \"Needle\", \"Volcano\" and \"Dancing lizard\" show how loud it is, the others its deep and high notes.</string>
     <string name="spectrum_bars">Bars</string>
@@ -107,6 +108,11 @@
     <string name="spectrum_needle">Needle</string>
     <string name="spectrum_volcano">Volcano</string>
     <string name="spectrum_lizard">Dancing lizard</string>
+    <string name="spectrum_orchestra">Lizard orchestra</string>
+    <string name="spectrum_pot">Boiling pot</string>
+    <string name="spectrum_boss">Boss fight</string>
+    <string name="spectrum_weather">Weather</string>
+    <string name="boss_name">SILENCE</string>
     <string name="level_peak">Peak</string>
     <string name="level_average">Average</string>
 
@@ -121,6 +127,7 @@
     <string name="sound_click">Click</string>
     <string name="sound_key">Key</string>
     <string name="sound_soft">Soft</string>
+    <string name="sound_squeak">Needs oil</string>
     <string name="stats">Statistics and awards</string>
     <string name="stats_hint">Counted from the moment you turn this on, and only on this phone. The times are approximate.</string>
     <string name="stats_show">Show statistics and awards</string>
@@ -145,6 +152,9 @@
     <string name="award_friend">Lizard friend</string>
     <string name="award_friend_about">pet the lizard 25 times</string>
     <string name="confetti">Confetti for a new award</string>
+    <string name="surprises">Small surprises</string>
+    <string name="surprises_hint">Something may happen when you turn the dial to exactly 100% or all the way up. It changes nothing about the sound.</string>
+    <string name="neighbors">The neighbors have been informed.</string>
     <string name="cookie">Open a fortune cookie</string>
     <string name="cookie_title">Your fortune</string>
     <string-array name="cookies">

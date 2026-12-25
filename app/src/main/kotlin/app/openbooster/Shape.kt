@@ -134,6 +134,8 @@ data class Shape(
         .put("limiting", limiting.name).put("attack", attack).put("release", release)
 
     companion object {
+        /** The most for [soften]. */
+        const val SOFTEST = 3
         const val BASS_HZ = 120
         val BASS_RANGE_HZ = 60..240
         val WIDE_RANGE = 0..150
@@ -157,7 +159,7 @@ data class Shape(
                 tilt = percent("tilt", -100), body = percent("body", -100), air = percent("air"), tight = percent("tight"),
                 bassHz = json.optInt("bassHz", BASS_HZ).coerceIn(BASS_RANGE_HZ), easeBass = json.optBoolean("easeBass"),
                 cleanup = Cleanup.entries.find { it.name == json.optString("cleanup") } ?: Cleanup.OFF,
-                soften = json.optInt("soften").coerceIn(0, 3),
+                soften = json.optInt("soften").coerceIn(0, SOFTEST),
                 wideLow = wide("wideLow", 0), wideVoices = wide("wideVoices", 100), wideHigh = wide("wideHigh", 100),
                 headroom = json.optBoolean("headroom"),
                 limiting = Limiting.entries.find { it.name == json.optString("limiting") } ?: Limiting.NORMAL,

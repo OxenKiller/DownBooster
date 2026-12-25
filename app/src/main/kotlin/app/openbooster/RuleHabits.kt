@@ -243,12 +243,20 @@ object RuleHabits {
 
     private fun remindOfListening() {
         if (!Booster.on || listenMinutes == 0) return
-        remind(LISTEN_ID, R.string.listen_title, R.string.listen_text, listenMinutes)
+        val softer = Booster.sound.shape.soften < Shape.SOFTEST && !RuleGuard.on
+        remind(LISTEN_ID, R.string.listen_title, R.string.listen_text, listenMinutes, if (softer) R.string.listen_softer to BoosterService.SOFTER else null)
         listened = 0
         if (playingSince > 0) {
             playingSince = SystemClock.elapsedRealtime()
             listening.start(listenMinutes * 60_000L)
         }
+    }
+
+    /** High notes tire the ears first. From the reminder. */
+    fun softer() {
+        context.getSystemService(NotificationManager::class.java).cancel(LISTEN_ID)
+        val sound = Booster.sound
+        if (Booster.on && sound.shape.soften < Shape.SOFTEST) Booster.change(sound.copy(shape = sound.shape.copy(soften = sound.shape.soften + 1)))
     }
 
     private fun nothingPlayed() {
@@ -263,7 +271,7 @@ object RuleHabits {
         }
     }
 
-    private fun remind(id: Int, title: Int, text: Int, minutes: Int) {
+    private fun remind(id: Int, title: Int, text: Int, minutes: Int, action: Pair<Int, String>? = null) {
         val words = Language.wrap(context)
         val manager = context.getSystemService(NotificationManager::class.java)
         manager.createNotificationChannel(NotificationChannel(CHANNEL, words.say(R.string.reminders), NotificationManager.IMPORTANCE_DEFAULT))
@@ -271,6 +279,8 @@ object RuleHabits {
         manager.notify(id, Notification.Builder(context, CHANNEL).setSmallIcon(R.drawable.ic_boost)
             .setContentTitle(words.say(title)).setContentText(words.say(text, minutes))
             .setStyle(Notification.BigTextStyle().bigText(words.say(text, minutes)))
-            .setContentIntent(open).setAutoCancel(true).build())
+            .setContentIntent(open).setAutoCancel(true)
+            .apply { if (action != null) addAction(Notification.Action.Builder(null, words.say(action.first), BoosterService.pending(context, action.second)).build()) }
+            .build())
     }
 }

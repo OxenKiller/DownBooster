@@ -114,6 +114,7 @@
     <string name="idle_after">Nothing played for</string>
     <string name="no_notifications">Notifications are switched off for DownBooster, so reminders can\'t be shown.</string>
     <string name="reminders">Reminders</string>
+    <string name="listen_softer">Softer treble</string>
     <string name="listen_title">Time for a short break?</string>
     <string name="listen_text">You have been listening for about %1$d minutes. Some quiet is good for your ears.</string>
     <string name="idle_title">The booster is still on</string>

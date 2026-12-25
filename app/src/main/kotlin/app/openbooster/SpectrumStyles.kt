@@ -23,9 +23,11 @@ enum class SpectrumStyle(val label: Int, val height: Int = 64, val levels: Boole
     SONAR(R.string.spectrum_sonar, 160, alive = true),
     LEVELS(R.string.spectrum_levels, levels = true), NEEDLE(R.string.spectrum_needle, 150, levels = true),
     VOLCANO(R.string.spectrum_volcano, 140, levels = true, alive = true),
-    LIZARD(R.string.spectrum_lizard, 110, levels = true, alive = true);
+    POT(R.string.spectrum_pot, 120, levels = true, alive = true), BOSS(R.string.spectrum_boss, levels = true),
+    WEATHER(R.string.spectrum_weather, 120, levels = true, alive = true),
+    LIZARD(R.string.spectrum_lizard, 110, levels = true, alive = true), ORCHESTRA(R.string.spectrum_orchestra, 84, alive = true);
 
-    val available get() = this != LIZARD || Looks.lizard
+    val available get() = (this != LIZARD && this != ORCHESTRA) || Looks.lizard
 }
 
 /** Draws every [SpectrumStyle] but the bars, which [SpectrumView] does itself. */
@@ -45,6 +47,7 @@ class SpectrumPainter(private val context: Context, private val style: SpectrumS
     private val lizard by lazy { Lizard(context) }
     private val mood = Lizard.Mood(headphones = true)
     private val peakName = context.say(R.string.level_peak)
+    private val bossName = context.say(R.string.boss_name)
     private val averageName = context.say(R.string.level_average)
 
     /** Blue and orange can be told apart by nearly everyone, and the stripes by all. */
@@ -73,6 +76,10 @@ class SpectrumPainter(private val context: Context, private val style: SpectrumS
             SpectrumStyle.LEVELS -> levels(canvas, w, h, peak, average)
             SpectrumStyle.NEEDLE -> needle(canvas, w, h, peak, average)
             SpectrumStyle.VOLCANO -> volcano(canvas, w, h, strength(average), seconds)
+            SpectrumStyle.POT -> pot(canvas, w, h, strength(average), seconds)
+            SpectrumStyle.BOSS -> boss(canvas, w, h, strength(average))
+            SpectrumStyle.WEATHER -> weather(canvas, w, h, strength(average), seconds)
+            SpectrumStyle.ORCHESTRA -> orchestra(canvas, w, h, notes, seconds)
             SpectrumStyle.LIZARD -> {
                 val level = strength(average)
                 val hop = if (calm) 0f else level * h * 0.22f * (0.5f + 0.5f * sin(seconds * 9))
@@ -82,6 +89,108 @@ class SpectrumPainter(private val context: Context, private val style: SpectrumS
             }
         }
     }
+
+    /** One lizard for each part of the music, from the deep notes to the high ones. */
+    private fun orchestra(canvas: Canvas, w: Float, h: Float, notes: FloatArray, seconds: Float) {
+        val slot = w / PLAYERS
+        for (i in 0 until PLAYERS) {
+            val from = notes.size * i / PLAYERS
+            var note = 0f
+            for (n in from until notes.size * (i + 1) / PLAYERS) note = maxOf(note, notes[n])
+            mood.asleep = note < 0.05f
+            mood.step = if (calm) 0f else seconds * 2 * note + i * 0.2f
+            val size = minOf(slot * 0.94f, h * 1.3f)
+            lizard.draw(canvas, i * slot + (slot - size) / 2, h * 0.98f - if (calm) 0f else note * h * 0.4f, size, mood)
+        }
+    }
+
+    /** The louder the music, the higher the lid. */
+    private fun pot(canvas: Canvas, w: Float, h: Float, level: Float, seconds: Float) {
+        val x = w / 2
+        val wide = h * 0.55f
+        val top = h * 0.5f
+        val rattle = if (calm) 0f else sin(seconds * 40) * level * h * 0.012f
+        val lid = top - level * level * h * 0.22f + rattle
+        paint.color = color
+        if (level > 0) for (i in 0 until BUBBLES) {
+            val rise = if (calm) (i + 0.5f) / BUBBLES else (seconds * 0.6f + i * 0.37f) % 1f
+            val side = ((i * 4 % BUBBLES) / (BUBBLES - 1f) - 0.5f) * 1.9f
+            // Under the lid until it boils over, then down both sides.
+            if (level > BOILING) canvas.drawCircle(x + side * wide * (1 + 0.15f * rise), top + rise * h * 0.35f, h * 0.035f, paint)
+            else canvas.drawCircle(x + side * wide * 0.8f, top - rise * (top - lid), h * 0.02f, paint)
+        }
+        paint.color = dim
+        box.set(x - wide, top, x + wide, h * 0.97f)
+        canvas.drawRoundRect(box, h * 0.1f, h * 0.1f, paint)
+        for (side in SIDES) {
+            box.set(x + side * wide - h * 0.07f, h * 0.6f, x + side * wide + h * 0.07f, h * 0.68f)
+            canvas.drawRoundRect(box, h * 0.04f, h * 0.04f, paint)
+        }
+        box.set(x - wide * 1.04f, lid - h * 0.07f, x + wide * 1.04f, lid)
+        canvas.drawRoundRect(box, h * 0.035f, h * 0.035f, paint)
+        canvas.drawCircle(x, lid - h * 0.1f, h * 0.045f, paint)
+    }
+
+    /** Loud music hurts the boss. It feels better in every pause. */
+    private fun boss(canvas: Canvas, w: Float, h: Float, level: Float) {
+        letters.textAlign = Paint.Align.LEFT
+        canvas.drawText(bossName, 0f, -letters.ascent(), letters)
+        val top = letters.textSize * 1.4f
+        val left = 1 - level
+        paint.color = track
+        box.set(0f, top, w, h * 0.92f)
+        canvas.drawRoundRect(box, 4 * density, 4 * density, paint)
+        paint.color = if (left < 0.3f) loud else quiet
+        box.right = w * left
+        canvas.drawRoundRect(box, 4 * density, 4 * density, paint)
+        if (left < 0.3f && Looks.safeMeters) stripes(canvas, box.left, box.top, box.right, box.bottom)
+        paint.color = back
+        for (i in 1 until 10) canvas.drawRect(w * i / 10 - density, top, w * i / 10 + density, h * 0.92f, paint)
+    }
+
+    /** Sun for quiet music, clouds and rain for more, and lightning when it is loud. */
+    private fun weather(canvas: Canvas, w: Float, h: Float, level: Float, seconds: Float) {
+        val x = w / 2
+        val y = h * 0.4f
+        val cloudy = ((level - 0.35f) / 0.3f).coerceIn(0f, 1f)
+        paint.color = 0xFFFFB300.toInt()
+        val sun = x - h * 0.28f * cloudy
+        canvas.drawCircle(sun, y, h * 0.2f, paint)
+        paint.strokeWidth = h * 0.03f
+        for (i in 0 until 8) {
+            val turned = PI * i / 4 + seconds * 0.2f
+            val dx = cos(turned).toFloat() * h
+            val dy = sin(turned).toFloat() * h
+            canvas.drawLine(sun + dx * 0.25f, y + dy * 0.25f, sun + dx * 0.32f, y + dy * 0.32f, paint)
+        }
+        if (cloudy == 0f) return
+        paint.color = faded(dim, (255 * cloudy).toInt())
+        for ((side, up, size) in CLOUD) canvas.drawCircle(x + side * h, y + up * h, size * h, paint)
+        box.set(x - h * 0.34f, y + h * 0.02f, x + h * 0.4f, y + h * 0.2f)
+        canvas.drawRoundRect(box, h * 0.09f, h * 0.09f, paint)
+        if (level > 0.6f) {
+            paint.color = color
+            for (i in 0 until 6) {
+                val fall = if (calm) 0.4f else (seconds * 1.4f + i * 0.37f) % 1f
+                val at = x + (i - 2.5f) * h * 0.11f
+                canvas.drawLine(at, y + h * (0.24f + 0.26f * fall), at - h * 0.02f, y + h * (0.31f + 0.26f * fall), paint)
+            }
+        }
+        if (level > 0.85f) {
+            paint.color = 0xFFFFC107.toInt()
+            path.rewind()
+            path.moveTo(x + h * 0.08f, y + h * 0.18f)
+            path.lineTo(x - h * 0.06f, y + h * 0.38f)
+            path.lineTo(x + h * 0.02f, y + h * 0.38f)
+            path.lineTo(x - h * 0.03f, y + h * 0.56f)
+            path.lineTo(x + h * 0.13f, y + h * 0.32f)
+            path.lineTo(x + h * 0.05f, y + h * 0.32f)
+            path.close()
+            canvas.drawPath(path, paint)
+        }
+    }
+
+    private fun faded(color: Int, strength: Int) = Color.argb(strength, Color.red(color), Color.green(color), Color.blue(color))
 
     private fun strength(db: Float) = ((db - SILENT) / -SILENT).coerceIn(0f, 1f)
 
@@ -310,6 +419,11 @@ class SpectrumPainter(private val context: Context, private val style: SpectrumS
         private const val SPREAD = 50f
         private const val ROWS = 8
         private const val STONES = 11
+        private const val PLAYERS = 6
+        private const val BUBBLES = 9
+        private const val BOILING = 0.8f
+        /** To the side, up and size of each part. */
+        private val CLOUD = listOf(Triple(-0.2f, 0.06f, 0.14f), Triple(0f, -0.04f, 0.2f), Triple(0.22f, 0.04f, 0.16f))
         private val SIDES = listOf(-1, 1)
         private val MARKS = listOf(-60, -40, -20, -6, 0)
         private val STREAMS = listOf(0f, -0.07f, 0.075f)

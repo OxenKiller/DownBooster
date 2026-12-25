@@ -172,11 +172,11 @@ open class MainActivity : ExtrasPage() {
         boost.onSlide = {
             setBoost(it / 2f, dragging = true)
         }
-        boost.onRelease = ::askIfAudible
+        boost.onRelease = ::released
         boostDial.onTurn = {
             setBoost(it / 2f, dragging = true)
         }
-        boostDial.onRelease = ::askIfAudible
+        boostDial.onRelease = ::released
         click(R.id.player_text) { pressMediaKey(KeyEvent.KEYCODE_MEDIA_PLAY_PAUSE) }
         for (id in QuickButtons.IDS) {
             click(id) { setLoudness(QuickButtons.percent(id)) }
@@ -237,6 +237,11 @@ open class MainActivity : ExtrasPage() {
      * Android can accept an effect yet ignore it, and only a listener can tell. So ask once in
      * automatic mode, and again after switching method.
      */
+    private fun released() {
+        askIfAudible()
+        surprise()
+    }
+
     private fun askIfAudible() {
         if (Booster.perApp) return // Silence may simply mean that this app isn't boosted.
         val first = Booster.engine == Engine.AUTO && !Booster.methodConfirmed && Booster.sound.boost >= 6

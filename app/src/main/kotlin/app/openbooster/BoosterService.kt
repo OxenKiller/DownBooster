@@ -65,6 +65,7 @@ class BoosterService : Service() {
             TIMER -> Booster.setTimer(Booster.timerMinutes.let { if (it == 0) TIMER_MINUTES else it + MORE_MINUTES })
             TOO_LOUD -> QuickAction.tooLoud(this)
             CANT_HEAR -> QuickAction.cantHear(this)
+            SOFTER -> RuleHabits.softer()
             RESUME -> if (Booster.on) Booster.compare(false) else Booster.turnOn()
             else -> Booster.turnOn() // Restarted by the system.
         }
@@ -216,6 +217,7 @@ class BoosterService : Service() {
         const val PRESET = "app.openbooster.PRESET"
         const val TIMER = "app.openbooster.TIMER"
         const val TOO_LOUD = "app.openbooster.TOO_LOUD"
+        const val SOFTER = "app.openbooster.SOFTER"
         const val CANT_HEAR = "app.openbooster.CANT_HEAR"
         /** What the timer button starts with, and what it adds after that. The texts say the same. */
         private const val TIMER_MINUTES = 30

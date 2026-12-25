@@ -9,6 +9,7 @@ import android.view.View
 import android.widget.Button
 import android.widget.LinearLayout
 import android.widget.TextView
+import kotlin.math.abs
 
 /** Looks for every reason for silence that Android tells an app, and leads to what puts it right. */
 class NoSoundActivity : PageActivity() {
@@ -136,6 +137,12 @@ class NoSoundActivity : PageActivity() {
         if (on && sound.balance.let { it <= -ONE_SIDE || it >= ONE_SIDE }) {
             this += Cause(say(if (sound.balance < 0) R.string.ns_left_only else R.string.ns_right_only), say(R.string.ns_balance_fix)) { set(Booster.sound.copy(balance = 0)) }
         }
+        if (phoneSetting("master_mono") { Settings.System.getInt(contentResolver, it) } == 1) {
+            this += Cause(say(R.string.ns_mono), say(R.string.tools_accessibility)) { openSetting(Settings.ACTION_ACCESSIBILITY_SETTINGS) }
+        }
+        if (phoneSetting("master_balance") { Settings.System.getFloat(contentResolver, it) }.let { it != null && abs(it) > PHONE_LEANS }) {
+            this += Cause(say(R.string.ns_phone_balance), say(R.string.tools_accessibility)) { openSetting(Settings.ACTION_ACCESSIBILITY_SETTINGS) }
+        }
         if (on && sound.eqOn && sound.eq.isNotEmpty() && sound.eq.average() < -QUIET_EQ_DB) {
             this += Cause(say(R.string.ns_eq), say(R.string.ns_eq_fix)) { set(Booster.sound.copy(eq = emptyList())) }
         }
@@ -153,7 +160,18 @@ class NoSoundActivity : PageActivity() {
         else if (!on) this += Cause(say(R.string.ns_off))
     }
 
+    /** Not every phone has them or lets apps read them. */
+    private fun <T> phoneSetting(name: String, read: (String) -> T): T? = try {
+        read(name)
+    } catch (e: Settings.SettingNotFoundException) {
+        null
+    } catch (e: SecurityException) {
+        null
+    }
+
     private companion object {
+        /** How far the phone's own balance, from -1 to 1, may be off before it is worth a word. */
+        const val PHONE_LEANS = 0.05f
         const val HUM_MS = 4000L
         /** Loud enough to hear, and no shock for someone with headphones on. */
         const val SOME_PERCENT = 30

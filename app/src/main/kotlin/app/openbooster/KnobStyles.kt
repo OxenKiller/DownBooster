@@ -15,7 +15,7 @@ import kotlin.math.sin
 /** How a dial is drawn. The names are saved, so keep them. */
 enum class KnobStyle(val label: Int) {
     PLAIN(R.string.knob_plain), VINTAGE(R.string.preset_old_radio), MINIMAL(R.string.knob_minimal),
-    NEON(R.string.knob_neon), RECORD(R.string.knob_record), CHEESE(R.string.knob_cheese),
+    NEON(R.string.knob_neon), RECORD(R.string.knob_record), CHEESE(R.string.knob_cheese), TUBE(R.string.knob_tube),
 }
 
 /** Draws every [KnobStyle] but the plain one, which [KnobView] does itself. */
@@ -65,6 +65,7 @@ class KnobPainter(context: Context, private val style: KnobStyle) {
             }
             KnobStyle.RECORD -> record(angle, part, color)
             KnobStyle.CHEESE -> cheese(part, on)
+            KnobStyle.TUBE -> tube(angle, part, on)
         }
     }
 
@@ -97,6 +98,20 @@ class KnobPainter(context: Context, private val style: KnobStyle) {
         ray(angle, 0.42f, 0.47f, 0.05f, 0xFF101010.toInt())
         ink = Colors.strongest(color)
         smallInk = ink
+    }
+
+    /** An amplifier tube. It glows warmer the further it is turned. */
+    private fun tube(angle: Float, part: Float, on: Boolean) {
+        val heat = 0xFFFF9A3C.toInt()
+        arc(0.98f, 0.04f, KnobView.SWEEP, track)
+        arc(0.98f, 0.04f, KnobView.SWEEP * part, heat)
+        disc(0.88f, 0xFF1B1512.toInt())
+        if (on) for (i in 5 downTo 1) disc(0.14f * i + 0.1f, faded(heat, (12 + 30 * part).toInt()))
+        ring(0.86f, 0.03f, 0xFF8C8078.toInt())
+        ring(0.62f, 0.025f, if (on) faded(heat, (110 + 145 * part).toInt()) else 0xFF5A4A40.toInt())
+        ray(angle, 0.72f, 0.84f, 0.05f, 0xFFF3E3D0.toInt())
+        ink = 0xFFFFF1E0.toInt()
+        smallInk = 0xFFD9C6B4.toInt()
     }
 
     private fun cheese(part: Float, on: Boolean) {
@@ -175,17 +190,19 @@ class KnobPainter(context: Context, private val style: KnobStyle) {
 
 /** The phone's own key sounds, for every step of a control. Quiet, and never when the phone is silent. */
 object KnobSound {
-    val LABELS = listOf(R.string.off, R.string.sound_click, R.string.sound_key, R.string.sound_soft)
+    val LABELS = listOf(R.string.off, R.string.sound_click, R.string.sound_key, R.string.sound_soft, R.string.sound_squeak)
     private val EFFECTS = listOf(AudioManager.FX_KEY_CLICK, AudioManager.FX_KEYPRESS_STANDARD, AudioManager.FX_KEYPRESS_SPACEBAR)
     private const val EVERY_MS = 60L
     private const val VOLUME = 0.25f
     private var last = 0L
 
     fun turned(c: Context) {
-        val effect = EFFECTS.getOrNull(Looks.knobSound - 1) ?: return
+        val chosen = Looks.knobSound
+        if (chosen !in 1..LABELS.lastIndex) return
         val now = SystemClock.uptimeMillis()
         if (now - last < EVERY_MS) return
         last = now
+        val effect = EFFECTS.getOrNull(chosen - 1) ?: return SillySound.SQUEAK.play(c)
         val audio = c.getSystemService(AudioManager::class.java)
         if (audio.ringerMode == AudioManager.RINGER_MODE_NORMAL) audio.playSoundEffect(effect, VOLUME)
     }

@@ -5,6 +5,7 @@ import android.app.AlertDialog
 import android.content.ActivityNotFoundException
 import android.content.Intent
 import android.os.Bundle
+import android.view.Gravity
 import android.view.KeyEvent
 import android.view.KeyboardShortcutGroup
 import android.view.KeyboardShortcutInfo
@@ -12,7 +13,9 @@ import android.view.Menu
 import android.view.MotionEvent
 import android.view.View
 import android.view.ViewGroup
+import android.view.animation.LinearInterpolator
 import android.widget.LinearLayout
+import android.widget.TextView
 import android.widget.Toast
 
 /** What the main screen has for easier use, for looks and for fun. None of it exists until it is turned on or its card is opened. */
@@ -164,9 +167,11 @@ abstract class ExtrasPage : SafetyPage() {
                 Looks.confetti = it
                 if (it) Overlay.confetti(this)
             }
+            toggle(card, R.string.surprises, { Looks.surprises }) { Looks.surprises = it }
+            note(card, R.string.surprises_hint)
             button(card, { say(R.string.cookie) }) { openCookie() }
             button(card, { say(R.string.go_listen) }) { goListen() }
-            button(card, { say(R.string.credits) }) { message(R.string.credits, say(R.string.credits_text)) }
+            button(card, { say(R.string.credits) }) { rollCredits() }
         }
     }
 
@@ -195,6 +200,32 @@ abstract class ExtrasPage : SafetyPage() {
         val new = Stats.fresh().ifEmpty { return }
         Toast.makeText(this, say(R.string.award_new, new.joinToString { say(it.label) }), Toast.LENGTH_LONG).show()
         if (Looks.confetti) Overlay.confetti(this)
+    }
+
+    /** Like at the end of a film. */
+    private fun rollCredits() {
+        val dialog = AlertDialog.Builder(this).setTitle(R.string.credits).setMessage(say(R.string.credits_text)).setPositiveButton(android.R.string.ok, null).showHere()
+        val text = dialog?.findViewById<TextView>(android.R.id.message) ?: return
+        text.gravity = Gravity.CENTER_HORIZONTAL
+        if (Stillness.wanted()) return
+        text.post {
+            text.translationY = text.height.toFloat()
+            text.animate().translationY(0f).setDuration(9000).setInterpolator(LinearInterpolator()).start()
+        }
+    }
+
+    private var surprised: Float? = null
+
+    /** Called when the boost was changed with the dial. Each surprise needs a new way there. */
+    protected fun surprise() {
+        val boost = Booster.sound.boost
+        if (boost == surprised) return
+        surprised = boost
+        if (!Looks.surprises || !Booster.on) return
+        if (boost == Booster.maxBoost.toFloat()) {
+            SillySound.DRUMS.play(this)
+            toast(R.string.neighbors)
+        } else if (boost == 0f) Overlay.disco(this)
     }
 
     private fun openCookie() {
