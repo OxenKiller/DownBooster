@@ -2,7 +2,6 @@
 package app.openbooster
 
 import android.annotation.SuppressLint
-import android.app.AlertDialog
 import android.content.Context
 import android.view.MotionEvent
 import android.view.View
@@ -37,7 +36,7 @@ abstract class ToolsMusic : ToolsMeasure() {
 
     protected fun addListen(card: Int) {
         note(card, R.string.tools_listen_hint)
-        val made = resources.getStringArray(R.array.eq_presets)
+        val made = list(R.array.eq_presets)
         fun curves(): List<Pair<String, List<Float>?>> = made.map { it to null } + Booster.savedCurves.toList()
         fun gains(bands: EqBands): List<Float> {
             val curve = curves().getOrNull(preset)?.second
@@ -51,7 +50,7 @@ abstract class ToolsMusic : ToolsMeasure() {
             if (preset !in curves().indices) preset = 0 // It was deleted.
             setting(R.string.tools_preset, curves()[preset].first)
         }) {
-            AlertDialog.Builder(this).setTitle(R.string.tools_preset)
+            Ask(this).setTitle(R.string.tools_preset)
                 .setItems(curves().map { it.first }.toTypedArray()) { _, i ->
                     preset = i
                     if (sounding == Play.PRESET) playPreset()
@@ -69,7 +68,7 @@ abstract class ToolsMusic : ToolsMeasure() {
         note(card, R.string.tools_compare_hint)
         fun pick(title: Int, get: () -> Int, set: (Int) -> Unit) = button(card, { setting(title, placeName(places().let { it.getOrNull(get()) ?: it[0] })) }) {
             val places = places()
-            AlertDialog.Builder(this).setTitle(title).setItems(places.map(::placeName).toTypedArray()) { _, i ->
+            Ask(this).setTitle(title).setItems(places.map(::placeName).toTypedArray()) { _, i ->
                 set(i)
                 if (sounding == Play.FIRST || sounding == Play.SECOND) stopSound()
                 show()

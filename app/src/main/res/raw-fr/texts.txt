@@ -1,0 +1,1134 @@
+haut-parleur
+casque filaire
+Bluetooth
+Activé pour %1$s
+Désactivé pour %1$s
+Écouter l'original
+Écouter amplifié
+%1$+.1f dB
+%1$d%%
+%1$s Hz
+%1$s kHz
+Volume multimédia
+Moins de %1$s
+Plus de %1$s
+Nom
+Copier la courbe
+Coller la courbe
+Courbe copiée
+Le presse-papiers ne contient pas de courbe GraphicEQ.
+Basses +
+Virtualiseur
+Amplification maximale
+Minuterie d'arrêt
+%1$d min
+%1$s: %2$s
+Amplification désactivée
+Amplification %1$+.1f dB
+%1$s, arrêt dans %2$d min
+Désactiver
+Commandes d'amplification
+Méthode d'amplification
+Automatique
+Standard (LoudnessEnhancer)
+Avancée (DynamicsProcessing)
+Utilisée : %1$s.
+Entendez-vous l'amplification ?
+Oui
+Non, changer de méthode
+Lancer le test sonore
+Arrêter
+Niveau en direct
+Original
+Amplifié
+Activez l'amplification, puis lancez le test.
+Mesuré : %1$s, réglé : %2$s.
+L'amplification fonctionne.
+Le test sonore a besoin du micro.
+D'accord, merci !
+Autre méthode activée
+Régler sur %1$s
+Je m'en occupe
+Désolé, ce téléphone a besoin d'un correctif
+Pas maintenant
+Signaler un problème
+Copier
+Ouvrir GitHub
+Rapport copié
+Ouvrez l'appli pour dépasser +12 dB.
+Bouton flottant
+Dépasser +12 dB ?
+Autoriser
+Rester à +12 dB
+Mes préréglages enregistrés
+Importer des préréglages
+Exporter des préréglages
+Utiliser
+Remplacer par la courbe actuelle
+Renommer
+Vous n'avez pas encore de préréglages enregistrés.
+Un autre préréglage porte déjà ce nom.
+Ce fichier n'a pas pu être utilisé.
+Préréglages exportés
+Préréglages importés : %1$d
+Infrabasses
+À propos : %1$s
+Voix claires
+Amplification en pause
+Activer
+Arrêter
+Mémoriser mon amplification
+Intensité des basses
+Force des vibrations
+Noir et rouge
+Clair
+Sombre
+Clair ou sombre, comme le téléphone
+Langue
+Comme le téléphone
+Barres de spectre
+Continuer
+Questions et réponses
+Autorisations
+Code source
+Licence : AGPL-3.0-or-later
+Facultatif. Uniquement pour le bouton flottant.
+Ajoutée par Android, non utilisée par cette appli.
+Conseils pour ce téléphone
+Paramètres de l'appli
+Démarrage en arrière-plan
+Bouton flottant
+Multimédia
+Applis en lecture
+Sonnerie
+Notifications
+Alarme
+Appel
+Applis
+Ouvrir
+Suspendre ou reprendre l'amplification
+Amplification %1$s
+Volume de %1$s
+Retirer %1$s
+Choisir les applis à amplifier
+Atteindre plus d'applis
+Accès aux données d'utilisation
+Copier la commande
+Commande copiée
+Pour les applis sans choix propre.
+Ajouter une appli
+En cours de lecture
+Afficher le panneau
+Touches de volume
+Ouvrir ce panneau avec les touches de volume
+Raccourcis des touches de volume
+Curseurs
+Double curseur
+Autoriser l'accès à Ne pas déranger
+Style du panneau
+Couleur
+Lumière
+Texture
+Taille
+Côté
+Monter %1$s
+Descendre %1$s
+Ajouter %1$s
+Pas des boutons d'amplification
+Pas des boutons de volume
+Couper le multimédia en mode silencieux
+Gain en dB
+Nombre de bandes
+Celles du téléphone (%1$d)
+Frise de vibration
+Pause
+Faible
+Moyenne
+Forte
+Essayer
+Effacer
+Modifier
+Dessinez d'abord quelque chose.
+Vous n'avez pas encore de motifs enregistrés.
+Quand l'amplification s'active
+Quand l'amplification se désactive
+Quand l'amplification atteint sa limite
+Enregistrer
+Arrêter l'enregistrement
+Effet
+Aucun
+Robot
+Grave
+Aiguë
+Écho
+Lo-fi
+%1$s (%2$d:%3$02d)
+Lire
+Enregistrement sauvegardé
+Le modificateur de voix a besoin du micro.
+Supprimer tous les enregistrements
+Cette action est irréversible.
+Joue les motifs de vibration que vous créez.
+Revenir à la disposition d'origine
+Réglage de l'amplification
+Boutons de volume rapides
+Barre de lecture en bas
+Basses et virtualiseur
+Préréglages de l'égaliseur
+Boutons du panneau
+Choisir toutes les applis
+Appliquer
+Désactiver et tout rétablir
+joue en même temps
+pas encore appliqué
+sera rétabli
+Terminé
+Terminé
+Utiliser Shizuku
+Demander avant de dépasser +12 dB
+Amplification
+Maximum, basses, méthode
+Volume
+Mode silencieux, taille de chaque pas
+Applis et outils
+Commandes flottantes
+Apparence
+Langue, thème, disposition, vibrations
+Aide et à propos
+Plus d'options d'égaliseur
+Choisir et réorganiser
+Couleur, lumière, texture, taille, côté
+Ouvrir le panneau, changer de piste
+Développé
+Réduit
+Moyens d'atteindre plus d'applis
+Organiser les onglets et la page Amplification
+Les touches de volume contrôlent l'appli ouverte
+Onglets
+Ordre d'Amplification, Égaliseur et Test
+Page Amplification
+Minuterie d'arrêt et mémorisation
+Minuterie : %1$s · Mémoriser : %2$s
+Activé
+Volume
+Noir AMOLED
+Couleurs du fond d'écran
+Minuit
+Forêt
+Prune
+Coucher de soleil
+Crème
+Mon thème
+Fond et couleur principale
+Fond
+Noir AMOLED
+Noir avec cartes grises
+Gris foncé
+Bleu nuit
+Vert forêt
+Prune
+Café
+Clair
+Crème
+Couleurs du fond d'écran, sombre
+Couleurs du fond d'écran, clair
+Couleur principale
+Nuance
+Personnalisé
+Curseurs des bandes
+Régler une bande avec précision
+Hauteur des curseurs des bandes
+Organiser la page Égaliseur
+Éléments de la page
+Déplacez-les, masquez-les ou remettez-les
+Cartes
+Boutons et barres vides
+Bordures des cartes
+Texte
+Petit texte
+Texte sur la couleur principale
+Fond du panneau
+Boutons et barres vides du panneau
+Barres et lumière du panneau
+Texte du panneau
+Fond du bouton flottant
+Bord du bouton flottant
+Texte du bouton flottant
+Fond du widget
+Texte du widget
+Niveau d'amplification du widget
+Couleurs du panneau et du bouton (hex)
+Couleurs des cadrans et barres (hex)
+Couleurs flottantes et du widget (hex)
+Remettre toutes les couleurs en automatique
+Automatique
+Teinte
+Intensité
+Luminosité
+Facile à lire.
+Touchez pour écouter
+En cours de lecture
+Thème prêt à l'emploi
+Couleurs de la page (hex)
+Fond, cartes, boutons et texte
+Amplification, basses, égaliseur et spectre
+Panneau de son, bouton flottant et widget
+Masquer pour l'instant
+Désactiver
+Ouvrir %1$s
+Mes motifs enregistrés
+Utiliser la langue du téléphone
+Réinitialiser l'appli
+Supprimer et redémarrer
+Balance
+Gauche %1$d%%
+Droite %1$d%%
+Centre
+Sauvegarder tous les paramètres
+Restaurer les paramètres
+Paramètres sauvegardés
+Remplacer et redémarrer
+Cercle
+Carré arrondi
+Carré
+Goutte
+Suspendre l'amplification
+Petit
+Normal
+Détaillé
+Ouvre l'appli
+Ouvre le panneau de son
+Rien
+Couper ou rétablir le son
+Tout afficher
+Masquer les détails
+Ne pas afficher
+DownBooster est activé
+Mettre la musique en pause
+Ce téléphone ne peut pas rendre les voix plus claires.
+Voix claires activé
+Voix claires désactivé
+L'amplification et l'égaliseur s'arrêtent.
+Préréglages à faire défiler
+Maintenir : original
+Activez d'abord l'amplification.
+Changer ce bouton
+Valeur de 0 à 200
+Demander avant de désactiver
+Forme, touches, glissés, place
+Forme
+Visibilité au repos
+Totale
+Double touche
+Glisser pour les préréglages
+Une place pour chaque appli
+Notification
+Taille, boutons, écran verrouillé
+Taille
+Une touche dessus
+Sur l'écran verrouillé
+Arrêt dans 30 min
++10 min
+Tuiles et widgets
+Appui long, widgets transparents
+Un appui long sur une tuile ouvre l'appli
+Gestes
+Secouer, poser face contre table
+Secouer pour couper le son
+Poser face contre table
+Les deux touches de volume
+Petit égaliseur
+Verrouiller la disposition
+Reste ouvert
+%1$d s
+utilisé
+Copier ici
+La minuterie laisse finir le morceau
+Basses
+Voix et instruments
+Aigus
+%1$s, %2$s
+Grondement
+Impact
+Corps
+Clarté
+Brillance
+beaucoup plus
+nettement plus
+un peu plus
+beaucoup moins
+nettement moins
+un peu moins
+%1$s, %2$s: %3$s
+Neutre
+Courbe de l'égaliseur : %1$s
+Rétablir
+Oreille gauche
+Oreille droite
+Outils de courbe
+Expliquer cette courbe
+Comparer avec une autre courbe
+20 dernières courbes
+Modifier toute la courbe
+Prendre une partie d'une autre courbe
+Bloquer bandes
+Déplacer les bandes ensemble
+Courbes séparées gauche et droite
+Une courbe pour les deux oreilles
+Affichage et taille des pas
+Ligne en pointillés : %1$s
+Comparer
+Écouter l'autre courbe
+Arrêter de comparer
+Votre courbe
+Lisser
+Deux fois moins fort
+Inverser
+Échanger basses et aigus
+Mettre toutes les bandes à 0
+La prendre depuis
+Aucun
+Pas de 0,1 dB
+Couleurs pour basses, voix et aigus
+Ligne de ce que joue vraiment le téléphone
+Montrer la musique dans les barres
+Filtres précis trouvés : %1$d
+Utiliser comme correction du casque
+Utiliser comme points précis (remplace les vôtres)
+Adapter à mes bandes (moins exact)
+aucune
+désactivée
+Utiliser la correction
+Pas encore de correction.
+Coller une correction copiée
+Choisir un fichier
+Retirer la correction
+Mon casque
+Point
+aucune
+%1$d, à %2$s, %3$s
+%1$s, note %2$s
+Ajouter un point
+Retirer ce point
+Forme
+Cloche
+Tout ce qui est en dessous
+Tout ce qui est au-dessus
+Position
+Intensité
+Largeur
+Étroit (Q %1$.1f)
+Moyen (Q %1$.1f)
+Large (Q %1$.1f)
+Garder les points sur les notes
+Niveau de l'ensemble
+Qu'est-ce qui vous gêne le plus ?
+Y a-t-il autre chose ?
+L'égaliseur est désactivé. L'activer
+Ceci change :
+%1$s : de %2$d%% à %3$d%%
+Oui, garder
+Encore un peu
+C'est trop
+Non, revenir
+Gardé
+Remis comme avant
+Annuler tout ce que j'ai changé ici
+Ça résonne trop
+Brouillé ou pas clair
+Pas assez de basses
+Les voix sont trop faibles
+Trop maigre
+Comme au téléphone
+Trop agressif ou fatigant
+Les « s » sifflent
+Trop terne
+Plus facile à voir et à utiliser
+Contraste élevé
+Indicateurs en bleu et orange
+Taille des commandes
+Onglets et interrupteur en bas
+Deux colonnes sur écran large
+Glisser entre les onglets
+Amplification d'abord en pourcentage
+Toujours afficher les décimales
+Ouvrir toutes les cartes
+Fermer toutes les cartes
+S'ouvre en premier
+Le premier onglet
+Gris
+Lézard rouge
+Écran vert
+Écran ambre
+Console de poche
+Nuit néon
+Noir à lignes rouges
+Jour et nuit
+Changer avec le téléphone
+En mode clair
+En mode sombre
+Prendre les couleurs d'une image
+Enregistrer ce thème dans un fichier
+Charger un thème depuis un fichier
+Thème enregistré.
+Remplacer
+Icône et extras
+Icône de l'appli
+Votre téléphone n'a pas permis une autre icône.
+Barres sur rouge
+Barres sur blanc
+Vinyle
+Lézard
+Endormi
+Réveillé
+Protège ses oreilles
+Jours spéciaux
+Courte image de démarrage
+Style des cadrans
+Standard
+Anneau fin
+Néon
+Vinyle
+Fromage
+Lézard enroulé
+Tube lumineux
+Image du spectre
+Barres
+Vague
+Points
+Lampe à lave
+Ville la nuit
+Sonar
+Crête et moyenne
+Aiguille
+Volcan
+Lézard danseur
+Orchestre de lézards
+Marmite
+Combat de boss
+Météo
+SILENCE
+Crête
+Moyenne
+Amusement
+Rien ici n'est indispensable
+Monte jusqu'à 11
+%1$.1f sur 11
+Son des curseurs et cadrans
+Clic
+Touche
+Doux
+Grince
+Statistiques et trophées
+Afficher statistiques et trophées
+Amplification active : %1$d h %2$d min
+Nombre d'activations : %1$d
+Biscuits chinois : %1$d
+Lézard caressé : %1$d
+Tout supprimer
+Nouveau trophée : %1$s
+★ %1$s: %2$s
+☆ %1$s: %2$s
+Bonjour
+activer l'amplification
+Fidèle client
+l'activer 50 fois
+Un album
+une heure en tout
+Jour et nuit
+24 heures en tout
+Bec sucré
+ouvrir 10 biscuits chinois
+Ami des lézards
+caresser le lézard 25 fois
+Confettis pour un nouveau trophée
+Petites surprises
+Les voisins ont été prévenus.
+Problèmes en haïku
+Ouvrir un biscuit chinois
+Votre message
+Allez écouter
+Ouvrir ma musique
+Aucune appli de musique trouvée.
+Crédits
+Musique
+Paroles, films et jeux
+Lieux et situations
+Effets sonores
+Pour rire
+Podcast
+Paroles plus nettes, moins de grondement
+Livre audio
+Voix douce pour écouter longtemps
+Film
+Dialogues clairs avec un peu de profondeur
+Télé
+Jeu
+Impact et petits détails
+Bruits de pas
+Pluie
+Voiture
+Se détache du bruit de la route
+Plein air
+Se détache du vent et de la circulation
+Douche
+Se détache du bruit de l'eau
+Pièce calme
+Téléphone dans une tasse
+Téléphone face contre table
+Coque épaisse
+Petite enceinte Bluetooth
+Retire les basses qu'elle ne peut pas jouer
+Vieille radio
+Seulement le milieu, comme une vieille radio
+Pièce voisine
+Comme si la musique jouait derrière un mur
+Sous l'eau
+Comme si vous étiez sous l'eau
+Volume de papa
+« Baisse ça ! »
+Bibliothécaire
+Chut.
+Ascenseur
+Mercure
+Vénus
+Terre
+Mars
+Jupiter
+Saturne
+Uranus
+Neptune
+Inventé. Personne n'y a jamais entendu de musique.
+Aucune icône
+Casque
+Haut-parleur
+Note de musique
+Cinéma
+Livre
+Manette
+Maison
+Lune
+Cœur
+Couleur principale de l'appli
+Rouge
+Orange
+Jaune
+Vert
+Bleu
+Violet
+Rose vif
+Idéal pour
+Tout
+Pour haut-parleurs
+Pour casque
+Mon ordre
+Dernier usage
+Favoris
+Préréglage du jour
+Mes préréglages
+Archives
+Plus pour %1$s
+Ajouter aux favoris
+Retirer des favoris
+L'écouter 5 secondes
+Partager en texte ou code QR
+Archiver
+Sortir des archives
+Note
+Par exemple, où vous l'utilisez
+Icône et couleur
+Dossier
+Aucun dossier
+Nouveau dossier
+Mélanger avec un autre préréglage
+Mélanger %1$s avec
+%1$s et %2$s
+Régler seulement la courbe
+Règle aussi basses et voix
+%1$s et %2$s
+Monter
+Descendre
+Surprenez-moi
+Ajouter depuis un texte
+Préréglage copié
+Ajouter
+Ajouté : %1$s
+Préréglage ajouté
+Sélection multiple
+Sélectionnés : %1$d
+Changer l'ordre
+Volume similaire (estimation)
+Changer progressivement
+Supprimé : %1$s
+Préréglages supprimés : %1$d
+Partager le texte
+Code QR de %1$s
+Comment marchent les préréglages
+Pourquoi le son a-t-il changé ?
+Vous avez choisi la scène « %1$s »
+%1$s, %2$s
+Retour à votre propre son
+Amplification jusqu'à %1$s
+Essai : %1$s
+En pause pendant un appel
+Le verrou enfant est activé
+Désactivé car rien ne jouait
+à cause de %1$s
+à cause du type de son : %1$s
+car le son sort sur %1$s
+de %1$s à %2$s
+Mes scènes
+Scènes prêtes
+Voiture, cours, livre audio, fête, etc.
+Enregistrer le son actuel comme scène
+Scène enregistrée
+Une autre scène porte déjà ce nom.
+Récemment utilisées : %1$s
+Remplacer par le son actuel
+Une scène supprimée
+Que doit-elle mémoriser ?
+Égaliseur, basses et effets
+Volumes sonnerie, notifications et alarme
+Choisissez au moins une chose.
+Cours
+Musique classique
+Fête
+Chuchotement
+Appareils auditifs
+Règles
+Changer le son selon l'appli, l'appareil ou l'heure
+Toutes les règles sont en pause
+Maintenant : %1$s
+Suspendre toutes les règles
+Ajouter une règle
+%2$s, %1$s
+Modifier : %1$s
+Essayer 10 secondes
+Activer cette règle
+Désactiver cette règle
+Changer ce qu'elle fait
+Vous avez déjà cette règle.
+Quand une appli joue
+Pour un type de son
+Quand un appareil est connecté
+À une heure de la journée
+Musique
+Films et vidéos
+Paroles
+Jeux
+De
+Jusqu'à
+Quels jours commence-t-elle ?
+Choisissez au moins un jour.
+Que doit-elle faire ?
+Régler le volume multimédia
+Volume multimédia %1$d%%
+Sans ampli
+Seulement un moment
+Amplification à durée limitée, mode invité
+Amplifier pour une durée
+Pendant combien de temps ?
+Arrêter l'amplification (reste %1$d min)
+Mode invité
+Le mode invité est activé
+Appels, volume et rappels
+Pause pendant les appels
+Une amplification par volume multimédia
+Me rappeler de reposer mes oreilles après
+Quand rien ne joue
+Me le rappeler
+Désactiver l'amplification
+Rien n'a joué depuis
+Rappels
+Aigus adoucis
+Une petite pause ?
+L'amplification est toujours active
+Verrou enfant et limites
+Limiter l'amplification, avec un PIN si vous voulez
+Le verrou enfant est activé
+Activer le verrou enfant
+Désactiver le verrou enfant
+Amplification maximale pour l'enfant
+Le verrou enfant est activé. Les règles attendent.
+PIN
+Choisissez un PIN
+Saisissez à nouveau le PIN
+Le verrou enfant est activé
+Saisissez le PIN pour continuer.
+Un PIN comporte au moins 4 chiffres.
+Ce n'est pas le PIN.
+Trop d'essais. Attendez %1$d secondes.
+Cette scène n'autorise pas plus de %1$s.
+jusqu'à %1$s
+partagé par d'autres : %1$d
+Amplification maximale
+Pas de limite propre
+Copier le son d'un autre appareil
+Partager un son avec un autre appareil
+Il n'y a pas encore d'autre appareil.
+Redonner à chaque appareil son propre son
+Son des nouveaux appareils
+Le son général pour son type
+Le son que j'ai maintenant
+Aucun changement du son
+Commandes d'autres applis
+Pour Tasker et applis similaires
+Autoriser les commandes
+Copier la clé
+Clé copiée
+Commande d'une autre appli : %1$s
+Nouveautés
+Chercher dans les paramètres
+Aucun paramètre trouvé. Essayez un autre mot.
+Aide auditive
+Réglage facile, une oreille, repos des oreilles
+Sauvegarde et changements
+Normalement : %1$s\nMaintenant : %2$s
+(normalement %1$s)
+Remettre
+Paramètres en texte
+Son pour : %1$s
+Aucune appli de ce téléphone n'accepte du texte.
+La langue de cette appli seulement.
+Les couleurs de l'appli.
+Activé : +6.0 dB. Désactivé : +6 dB.
+Mode simple
+Tout afficher
+Moins d'animations
+Toujours rien ?
+Le volume multimédia est à zéro.
+Mettre le volume multimédia à %1$d%%
+Le volume multimédia est très bas.
+Ne plus couper en mode silencieux
+Ouvrir les paramètres Bluetooth
+Aucune appli ne joue en ce moment.
+Appuyer sur lecture
+Remettre la balance au centre
+Mettre l'égaliseur à plat
+Utiliser %1$s, à partir de 0 dB
+Reprendre l'amplification
+Jouer un court son de test
+Ouvrir les paramètres son du téléphone
+Redémarrer les effets
+Recréation des effets…
+Plantages
+Aucun plantage enregistré.
+Démarrage sans échec
+Démarrer normalement
+Rester en démarrage sans échec
+Paramètres antérieurs
+%1$s, avant une mise à jour
+%1$s, avant une restauration
+Mot de passe
+Mot de passe (facultatif)
+Mot de passe à nouveau
+Ce fichier a un mot de passe.
+Mot de passe incorrect, ou fichier endommagé.
+Préréglages d'égaliseur enregistrés : %1$d
+Choix pour des applis précises : %1$d
+Apparence et vibration (paramètres : %1$d)
+Tout le reste (paramètres : %1$d)
+Inutilisables et ignorés : %1$d
+Cette sauvegarde ne contient aucun paramètre.
+Votre téléphone a été mis à jour
+Premiers pas
+Étape %1$d sur %2$d
+Passer
+Petit guide à partager
+Réglage facile
+Qu'est-ce qui est difficile pour vous ?
+Les deux oreilles entendent-elles aussi bien ?
+Alors rien n'a besoin de changer.
+Est-ce mieux ?
+Garder
+Entendre d'une oreille
+Me rappeler de reposer mes oreilles
+Retour à la normale
+Tout annuler
+Légères
+Moyennes
+Fortes
+Faible et fort
+Voix claires, léger
+Voix claires, moyen
+Voix claires, fort
+Parole uniquement
+Soirée cinéma
+Volume régulier
+Relever les passages faibles
+Adoucir les sons agressifs
+Tonalité
+Neutre
+Chaud ou brillant
+Chaud %1$d%%
+Brillant %1$d%%
+Ampleur
+Moins brouillé %1$d%%
+Plus plein %1$d%%
+Air
+Nettoyage
+Grondement
+Vieil enregistrement
+Détails des basses
+Basses fermes
+Les basses montent jusqu'à environ
+Moins de basses quand l'amplification monte
+Basses plus pleines à faible volume
+Largeur
+Pour les graves, les voix et les aigus
+Notes graves
+Voix
+Notes aiguës
+Monter l'amplification lentement
+Baisser l'amplification après une longue écoute
+Après %1$d min
+L'amplification est maintenant de %1$s.
+Protection contre les grésillements
+Limiteur
+Doux
+Normal
+Fort
+Faire de la place pour l'égaliseur
+Pour les experts
+Attaque
+Relâchement
+%1$.0f ms
+%1$.0f à %2$.0f Hz
+%1$s : au repos, rien n'est amplifié
+Arrêter tous les sons
+Démarrer
+Volume sonore
+Rien pour l'instant.
+Activez d'abord l'amplification.
+inconnu
+%1$d ms
+Gauche et droite
+Gauche
+Droite
+Les deux côtés
+Ouvrir les paramètres d'accessibilité
+Sons purs
+Que jouer
+Son continu
+Balayage du grave à l'aigu
+Basses descendantes
+Trouver un bruit parasite
+Eau dans le haut-parleur
+Rester ici
+Hauteur
+Amplification utile maximale
+Essai de %1$s.
+Amplification %1$s : en réalité %2$s
+Fixer le maximum à %1$s
+Utiliser cette courbe
+L'égaliseur a été modifié.
+Régler le haut-parleur
+Comparer votre audition
+Je l'entends
+Manche %1$d sur %2$d
+Avant et après
+Enregistrer les deux
+Enregistrer avec le micro ?
+Enregistrement. Silence, s'il vous plaît.
+Écouter sans amplification
+Écouter avec amplification
+Latence Bluetooth
+Mesurer avec le micro
+Écoute du haut-parleur du téléphone.
+Lumière
+Lancer lumière et bip
+Latence
+Écouter des préréglages
+Préréglage
+Jouer l'original
+Jouer avec le préréglage
+Utiliser ce préréglage
+Premier
+Second
+Jouer le premier
+Jouer le second
+%1$s : égaliseur désactivé
+Entraînement de l'oreille
+Jouer la version modifiée
+Basses profondes (%1$s)
+Hautes basses (%1$s)
+Médiums (%1$s)
+Présence (%1$s)
+Aigus (%1$s)
+%1$d bonnes réponses sur %2$d.
+Exact !
+C'était %1$s.
+Question suivante
+Accompagner
+Moins de basses
+Moins de voix
+Prêt. Lancez votre musique.
+Remettre mon égaliseur
+Métronome et diapason
+Garder le tempo et accorder des instruments
+Lancer le métronome
+Battements par minute
+Temps par mesure
+Lancer le diapason
+Note
+Le la est accordé à
+Petit clavier
+Jouer quelques notes
+Son
+Octave
+Doux
+Orgue
+Corde pincée
+Bruit doux
+Type
+Grave, comme un vent lointain
+Régulier, comme la pluie
+Clair, comme une cascade
+Arrêter après
+Où va le son
+Lecture sur : %1$s
+Fréquence d'échantillonnage habituelle d'Android : %1$s
+Fréquences annoncées par cette sortie : %1$s
+Nombres de canaux : %1$s
+À l'envers
+Second effet
+Trier par
+Plus récents d'abord
+Plus anciens d'abord
+Plus longs d'abord
+Créer votre propre effet
+L'écouter pendant que vous le modifiez
+Écouter l'enregistrement du haut
+Hauteur de la voix
+Vieux téléphone
+Enregistrer comme mon effet
+Modifier un effet enregistré
+Supprimer un effet enregistré
+Renommer ou couper
+Couper
+De
+À
+Cet enregistrement est trop court pour être coupé.
+%1$s (coupé)
+%1$.1f s
+Le cadran pulse avec la musique
+Vibrer avec les basses
+Jouer la mélodie
+Vous revenez souvent à cette courbe
+Passer sur un autre téléphone par code QR
+Paramètres depuis un texte
+Neutre
+Basses
+Profond
+Aigus
+Voix
+Rock
+Pop
+Hip-hop
+R&B
+Jazz
+Blues
+Classique
+Piano
+Acoustique
+Folk
+Country
+Latino
+Dance
+Électronique
+Heavy metal
+Lounge
+Petite pièce
+Grande pièce
+Salle de concert
+Nuit
+Désactivées
+Légères
+Moyennes
+Fortes
+Couleur du thème
+Rouge
+Orange
+Jaune
+Vert
+Bleu
+Violet
+Blanc
+Désactivée
+Lueur
+Lueur pulsée
+Unie
+Lignes
+Tissage
+Points
+Petit
+Moyen
+Grand
+Le plus proche
+Gauche
+Droite
+Cadrans
+Barres
+Cadran rond
+Grande barre
+Normal
+Grand
+Très grande
+Rouge
+Orange
+Jaune
+Citron vert
+Vert
+Vert d'eau
+Cyan
+Bleu ciel
+Bleu
+Violet
+Rose vif
+Rose
+Très clair
+Lumière
+Moyen
+Sombre
+Très foncé
+L'effet fut appelé.\nSeul le silence a répondu.\nEssayez autrement.
+Chanson sans ailes :\nle téléphone tient la porte\net ne dit pas pourquoi.
+La basse allait fleurir.\nUne autre appli est passée\net a cueilli la fleur.
+Eau calme, sans vague.\nLe curseur bouge, le son dort.\nUne ligne dit pourquoi.
+Une chanson oubliée est sur le point de vous retrouver.
+Le meilleur volume est celui qu'on ne remarque plus.
+Quelqu'un près de vous aimerait aussi ce morceau. Demandez d'abord.
+Le silence entre deux morceaux fait aussi partie de l'album.
+Vos voisins pensent à vous. Baissez un peu.
+C'est un bon jour pour écouter un album du début à la fin.
+Plus de basses ne réglera rien. Mais ça peut aider.
+Vous passerez bientôt un morceau et le regretterez.
+Reposez vos oreilles dix minutes. Elles vous ont mené loin.
+Un lézard vous veut du bien.
+Le prochain morceau est meilleur que le précédent.
+Les grandes choses commencent à 0 dB.
+Vous chanterez les mauvaises paroles avec une grande assurance.
+Un vieux favori sonne neuf sur un autre casque.
+Qui amplifie tout n'entend rien. Laissez un peu de calme.
+Chargez votre casque ce soir.
+Votre fréquence porte-bonheur est 440 Hz.
+L'instrument discret au fond vous attendait.
+Dansez comme si le bouton flottant vous regardait.
+Ce biscuit ne contient ni calories ni traqueurs.
+Basses|bass|boum|percutant|batterie
+Profond|grave|sub|grondement
+Chaud|douillet|plein
+Clair|voix|parole|chant|détail|présent
+Brillant|aigus|vif|net|aéré|pétillant
+Doux|moelleux|sombre|calme|lisse|détendu|sommeil
+Léger|maigre|fin|métallique
+Calme|silencieux|paisible|volume bas
+Neutre|plat|équilibré|simple|naturel
+La parole est difficile à comprendre
+Les sons aigus sont trop faibles, comme les oiseaux ou les clochettes
+Les sons graves sont trop faibles, comme la batterie
+Les sons perçants font mal
+Oui, ou je ne sais pas
+L'oreille gauche entend moins
+L'oreille droite entend moins
+J'entends d'une seule oreille

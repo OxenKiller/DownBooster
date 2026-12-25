@@ -1,7 +1,6 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 package app.openbooster
 
-import android.app.AlertDialog
 import android.os.Bundle
 import android.view.ViewGroup
 import android.widget.Button
@@ -71,26 +70,26 @@ class RuleDevicesActivity : PageActivity() {
                 add(R.string.delete to { sure(place, R.string.device_forget, R.string.delete) { RuleDevices.forget(place) } })
             }
         }
-        AlertDialog.Builder(this).setTitle(RuleDevices.title(this, place))
+        Ask(this).setTitle(RuleDevices.title(this, place))
             .setItems(actions.map { say(it.first) }.toTypedArray()) { _, i -> actions[i].second() }
             .setNegativeButton(android.R.string.cancel, null).showHere()
     }
 
     private fun sure(place: String, text: Int, button: Int, action: () -> Unit) {
-        AlertDialog.Builder(this).setTitle(RuleDevices.title(this, place)).setMessage(say(text))
+        Ask(this).setTitle(RuleDevices.title(this, place)).setMessage(say(text))
             .setPositiveButton(button) { _, _ -> action() }
             .setNegativeButton(android.R.string.cancel, null).showHere()
     }
 
     private fun choose(title: Int, places: List<String>, action: (String) -> Unit) {
-        AlertDialog.Builder(this).setTitle(title)
+        Ask(this).setTitle(title)
             .setItems(places.map { RuleDevices.title(this, it) }.toTypedArray()) { _, i -> action(places[i]) }
             .setNegativeButton(android.R.string.cancel, null).showHere()
     }
 
     private fun chooseLimit(place: String) {
         val limits = listOf(null, 0, 3, 6, 9, 12, 15, 20)
-        AlertDialog.Builder(this).setTitle(R.string.device_limit)
+        Ask(this).setTitle(R.string.device_limit)
             .setItems(limits.map { if (it == null) say(R.string.device_no_limit) else say(R.string.db, it.toFloat()) }.toTypedArray()) { _, i ->
                 RuleDevices.setLimit(place, limits[i])
             }
@@ -99,7 +98,7 @@ class RuleDevicesActivity : PageActivity() {
 
     private fun chooseForNew() {
         val options = listOf(R.string.new_as_kind, R.string.new_as_now, R.string.new_flat)
-        AlertDialog.Builder(this).setTitle(R.string.new_devices)
+        Ask(this).setTitle(R.string.new_devices)
             .setSingleChoiceItems(options.map { say(it) }.toTypedArray(), Booster.soundForNew) { dialog, i ->
                 Booster.soundForNew = i
                 toast(R.string.together_done)

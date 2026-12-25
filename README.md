@@ -224,10 +224,9 @@ After updating a library on purpose, look at what changed and refresh the checks
 
 - **Report a problem:** in the app, open **Settings > Help and about > Report a problem**, or
   [open an issue](https://github.com/OxenKiller/DownBooster/issues). Issues are public, so leave out anything private.
-- **Correct a translation:** edit `app/src/main/res/values-xx/strings.xml`, or open an issue with the
-  wrong words and better ones. Then run `tools/languages.py check`.
-- **Add a language:** `tools/languages.py list` prints the texts to translate and `add` puts them into the
-  app. Then add the language to `Language.ALL` in `Look.kt` and to `res/xml/locales.xml`.
+- **Correct a translation:** `tools/languages.py find xx "words"` shows where it is, or open an issue with the
+  wrong words and better ones. See the [translation guide](docs/TRANSLATING.md).
+- **Add a language:** the same guide shows how, step by step.
 - **Change code:** the rules are no internet permission, no trackers, no ads, and no code or artwork
   taken from other booster apps. Run `tools/privacy.sh` on the finished app.
 

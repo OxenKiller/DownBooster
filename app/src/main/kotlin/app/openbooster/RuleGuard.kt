@@ -2,7 +2,6 @@
 package app.openbooster
 
 import android.app.Activity
-import android.app.AlertDialog
 import android.content.Context
 import android.os.SystemClock
 import android.text.InputType
@@ -172,7 +171,7 @@ object RuleGuard {
             setPadding(space, 0, space, 0)
             addView(field)
         }
-        AlertDialog.Builder(screen).setTitle(title).setMessage(screen.say(about)).setView(box)
+        Ask(screen).setTitle(title).setMessage(screen.say(about)).setView(box)
             .setPositiveButton(android.R.string.ok) { _, _ ->
                 val pin = field.text.toString()
                 if (pin.length >= SHORTEST_PIN) action(pin) else Toast.makeText(screen, screen.say(R.string.pin_short), Toast.LENGTH_SHORT).show()

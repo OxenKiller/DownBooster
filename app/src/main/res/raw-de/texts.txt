@@ -1,0 +1,1134 @@
+Lautsprecher
+kabelgebundene Kopfhörer
+Bluetooth
+An für %1$s
+Aus für %1$s
+Original hören
+Verstärkt hören
+%1$+.1f dB
+%1$d%%
+%1$s Hz
+%1$s kHz
+Medienlautstärke
+Weniger %1$s
+Mehr %1$s
+Name
+Kurve kopieren
+Kurve einfügen
+Kurve kopiert
+Die Zwischenablage enthält keine GraphicEQ-Kurve.
+Bassverstärkung
+Virtualizer
+Maximale Verstärkung
+Sleeptimer
+%1$d Min.
+%1$s: %2$s
+Verstärkung aus
+Verstärkung %1$+.1f dB
+%1$s, aus in %2$d Min.
+Ausschalten
+Verstärkungsregler
+Verstärkungsmethode
+Automatisch
+Standard (LoudnessEnhancer)
+Erweitert (DynamicsProcessing)
+Aktiv: %1$s.
+Hörst du die Verstärkung?
+Ja
+Nein, Methode wechseln
+Klangtest starten
+Stopp
+Live-Pegel
+Original
+Verstärkt
+Schalte die Verstärkung ein und starte dann den Test.
+Gemessen: %1$s, eingestellt: %2$s.
+Die Verstärkung funktioniert.
+Der Klangtest braucht das Mikrofon.
+Okay, danke!
+Zu einer anderen Methode gewechselt
+%1$s einstellen
+Ich mache das selbst
+Entschuldigung, dieses Handy braucht eine Korrektur
+Nicht jetzt
+Problem melden
+Kopieren
+GitHub öffnen
+Bericht kopiert
+Öffne die App, um über +12 dB zu gehen.
+Schwebende Taste
+Über +12 dB gehen?
+Erlauben
+Bei +12 dB bleiben
+Meine Voreinstellungen
+Voreinstellungen importieren
+Voreinstellungen exportieren
+Verwenden
+Durch aktuelle Kurve ersetzen
+Umbenennen
+Du hast noch keine Voreinstellungen gespeichert.
+Eine andere Voreinstellung heißt schon so.
+Diese Datei konnte nicht verwendet werden.
+Voreinstellungen exportiert
+Importierte Voreinstellungen: %1$d
+Subbass
+Info zu %1$s
+Klare Stimmen
+Verstärkung pausiert
+Einschalten
+Stopp
+Verstärkung merken
+Bassintensität
+Vibrationsstärke
+Schwarz und Rot
+Hell
+Dunkel
+Hell oder dunkel, wie das Handy
+Sprache
+Wie das Handy
+Spektrumbalken
+Weiter
+Fragen und Antworten
+Berechtigungen
+Quellcode
+Lizenz: AGPL-3.0-or-later
+Optional. Nur für die schwebende Taste.
+Von Android hinzugefügt, von dieser App nicht genutzt.
+Tipps für dieses Handy
+App-Einstellungen
+Hintergrundstart
+Schwebende Taste
+Medien
+Aktive Apps
+Klingelton
+Benachrichtigungen
+Wecker
+Anruf
+Apps
+Öffnen
+Verstärkung pausieren oder fortsetzen
+Verstärkung %1$s
+Lautstärke von %1$s
+%1$s entfernen
+Apps zum Verstärken wählen
+Mehr Apps erreichen
+Nutzungsdatenzugriff
+Befehl kopieren
+Befehl kopiert
+Für Apps ohne eigene Auswahl.
+App hinzufügen
+Läuft gerade
+Klangleiste zeigen
+Lautstärketasten
+Klangleiste mit den Lautstärketasten öffnen
+Kurzbefehle der Lautstärketasten
+Regler
+Doppelregler
+Zugriff auf Bitte nicht stören erlauben
+Stil der Klangleiste
+Farbe
+Licht
+Struktur
+Größe
+Seite
+%1$s nach oben
+%1$s nach unten
+%1$s hinzufügen
+Schritt der Verstärkungstasten
+Schritt der Lautstärketasten
+Medien im Lautlosmodus stummschalten
+Pegel in dB
+Anzahl der Bänder
+Die des Handys (%1$d)
+Vibrations-Zeitleiste
+Pause
+Schwach
+Mittel
+Stark
+Ausprobieren
+Leeren
+Bearbeiten
+Zeichne zuerst etwas.
+Du hast noch keine Muster gespeichert.
+Wenn die Verstärkung angeht
+Wenn die Verstärkung ausgeht
+Wenn die Verstärkung ihr Limit erreicht
+Aufnehmen
+Aufnahme beenden
+Effekt
+Keiner
+Roboter
+Tief
+Hoch
+Echo
+Lo-Fi
+%1$s (%2$d:%3$02d)
+Abspielen
+Aufnahme gespeichert
+Der Stimmverzerrer braucht das Mikrofon.
+Alle Aufnahmen löschen
+Das lässt sich nicht rückgängig machen.
+Spielt die Vibrationsmuster, die du erstellst.
+Ursprüngliche Anordnung
+Verstärkungsregler
+Schnelltasten für Lautstärke
+Playerleiste unten
+Bass und Virtualizer
+Equalizer-Voreinstellungen
+Tasten der Klangleiste
+Alle Apps wählen
+Anwenden
+Ausschalten und alles wiederherstellen
+spielt mit
+noch nicht angewendet
+wird wiederhergestellt
+Fertig
+Fertig
+Shizuku verwenden
+Vor mehr als +12 dB fragen
+Verstärkung
+Maximum, Bass, Methode
+Lautstärke
+Lautlosmodus, Größe der Schritte
+Apps und Werkzeuge
+Schwebende Bedienung
+Aussehen
+Sprache, Design, Seitenaufbau, Vibration
+Hilfe und Info
+Mehr Equalizer-Optionen
+Auswählen und ordnen
+Farbe, Licht, Struktur, Größe, Seite
+Klangleiste öffnen, Titel überspringen
+Ausgeklappt
+Eingeklappt
+Wege zu mehr Apps
+Tabs und die Seite Verstärkung anordnen
+Lautstärketasten steuern die offene App
+Tabs
+Reihenfolge von Verstärkung, Equalizer und Test
+Seite Verstärkung
+Sleeptimer und Verstärkung merken
+Timer: %1$s · Merken: %2$s
+An
+Lautstärke
+AMOLED-Schwarz
+Hintergrundbildfarben
+Mitternacht
+Wald
+Pflaume
+Sonnenuntergang
+Creme
+Mein Design
+Hintergrund und Hauptfarbe
+Hintergrund
+AMOLED-Schwarz
+Schwarz mit grauen Karten
+Dunkelgrau
+Mitternachtsblau
+Waldgrün
+Pflaume
+Kaffee
+Hell
+Creme
+Hintergrundbildfarben, dunkel
+Hintergrundbildfarben, hell
+Hauptfarbe
+Farbton
+Eigene
+Bandregler
+Ein Band fein einstellen
+Höhe der Bandregler
+Seite Equalizer anordnen
+Teile der Seite
+Verschieben, ausblenden oder zurückholen
+Karten
+Tasten und leere Balken
+Kartenränder
+Text
+Kleiner Text
+Text auf der Hauptfarbe
+Hintergrund der Klangleiste
+Tasten und leere Balken der Klangleiste
+Balken und Licht der Klangleiste
+Text der Klangleiste
+Hintergrund der schwebenden Taste
+Rand der schwebenden Taste
+Text der schwebenden Taste
+Widget-Hintergrund
+Widget-Text
+Verstärkung im Widget
+Farben von Klangleiste und Taste (Hex)
+Farben von Drehreglern und Balken (Hex)
+Schwebende und Widget-Farben (Hex)
+Alle Farben wieder automatisch
+Automatisch
+Farbton
+Sättigung
+Helligkeit
+Gut lesbar.
+Tippen, um Musik abzuspielen
+Läuft gerade
+Fertiges Design
+Seitenfarben (Hex)
+Hintergrund, Karten, Tasten und Text
+Verstärkung, Bass, Equalizer und Spektrum
+Klangleiste, schwebende Taste und Widget
+Vorerst ausblenden
+Ausschalten
+%1$s öffnen
+Meine Muster
+Sprache des Handys verwenden
+App zurücksetzen
+Löschen und neu starten
+Balance
+Links %1$d%%
+Rechts %1$d%%
+Mitte
+Alle Einstellungen speichern
+Einstellungen wiederherstellen
+Einstellungen gespeichert
+Ersetzen und neu starten
+Kreis
+Abgerundetes Quadrat
+Quadrat
+Tropfen
+Verstärkung pausieren
+Klein
+Normal
+Ausführlich
+Öffnet die App
+Öffnet die Klangleiste
+Nichts
+Medien stumm oder laut
+Alles anzeigen
+Details ausblenden
+Nicht anzeigen
+DownBooster ist an
+Musik pausieren
+Dieses Handy kann Stimmen nicht klarer machen.
+Klare Stimmen ist an
+Klare Stimmen ist aus
+Verstärkung und Equalizer hören auf.
+Voreinstellungen zum Durchschalten
+Halten: Original
+Schalte zuerst die Verstärkung ein.
+Diese Taste ändern
+Wert von 0 bis 200
+Vor dem Ausschalten fragen
+Form, Tippen, Wischen, Platz
+Form
+Sichtbarkeit bei Nichtgebrauch
+Voll
+Doppeltipp
+Wischen für Voreinstellungen
+Eigener Platz für jede App
+Benachrichtigung
+Größe, Tasten, Sperrbildschirm
+Größe
+Ein Tipp darauf
+Auf dem Sperrbildschirm
+Aus in 30 Min.
++10 Min.
+Kacheln und Widgets
+Kachel halten, durchsichtige Widgets
+Kachel halten öffnet die App
+Gesten
+Schütteln, umdrehen
+Schütteln für Stumm
+Auf das Display legen
+Beide Lautstärketasten
+Kleiner Equalizer
+Anordnung sperren
+Bleibt offen
+%1$d s
+aktiv
+Hierher kopieren
+Sleeptimer lässt das Lied zu Ende laufen
+Bass
+Stimmen und Instrumente
+Höhen
+%1$s, %2$s
+Grollen
+Wumms
+Fülle
+Klarheit
+Glanz
+viel mehr
+deutlich mehr
+etwas mehr
+viel weniger
+deutlich weniger
+etwas weniger
+%1$s, %2$s: %3$s
+Neutral
+Equalizer-Kurve: %1$s
+Wiederholen
+Linkes Ohr
+Rechtes Ohr
+Kurvenwerkzeuge
+Diese Kurve erklären
+Mit anderer Kurve vergleichen
+Letzte 20 Kurven
+Ganze Kurve ändern
+Nur einen Teil einer anderen Kurve nehmen
+Bänder sperren
+Bänder gemeinsam bewegen
+Eigene Kurven für links und rechts
+Eine Kurve für beide Ohren
+Anzeige und Schrittweite
+Gestrichelte Linie: %1$s
+Vergleichen
+Andere Kurve anhören
+Vergleich beenden
+Deine Kurve
+Glätten
+Halb so stark
+Auf den Kopf stellen
+Bass und Höhen tauschen
+Alle Bänder auf 0 setzen
+Übernehmen aus
+Keiner
+Schritte von 0,1 dB
+Farben für Bass, Stimmen und Höhen
+Linie für das, was das Handy wirklich abspielt
+Musik in den Balken zeigen
+Gefundene genaue Filter: %1$d
+Als Kopfhörerkorrektur verwenden
+Als genaue Punkte verwenden (ersetzt deine)
+An meine Equalizer-Bänder anpassen (ungenauer)
+keine
+aus
+Korrektur verwenden
+Noch keine Korrektur.
+Kopierte Korrektur einfügen
+Datei wählen
+Korrektur entfernen
+Meine Kopfhörer
+Punkt
+keine
+%1$d, bei %2$s, %3$s
+%1$s, Ton %2$s
+Punkt hinzufügen
+Diesen Punkt entfernen
+Form
+Hügel
+Alles darunter
+Alles darüber
+Position
+Stärke
+Breite
+Schmal (Q %1$.1f)
+Mittel (Q %1$.1f)
+Breit (Q %1$.1f)
+Punkte auf Musiknoten halten
+Gesamtpegel
+Was stört dich am meisten?
+Gibt es noch etwas?
+Der Equalizer ist aus. Einschalten
+Das ändert sich:
+%1$s: von %2$d%% auf %3$d%%
+Ja, behalten
+Etwas mehr
+Das ist zu viel
+Nein, zurücksetzen
+Behalten
+Wie vorher eingestellt
+Alle meine Änderungen hier rückgängig machen
+Zu dröhnend
+Matschig oder unklar
+Zu wenig Bass
+Stimmen sind zu leise
+Zu dünn
+Wie durchs Telefon
+Zu scharf oder anstrengend
+S-Laute zischen
+Zu dumpf
+Leichter zu sehen und bedienen
+Hoher Kontrast
+Pegelanzeigen in Blau und Orange
+Größe der Bedienelemente
+Tabs und Schalter unten
+Zwei Spalten auf breiten Bildschirmen
+Zwischen Tabs wischen
+Verstärkung zuerst in Prozent zeigen
+Dezimalstellen der Verstärkung immer zeigen
+Alle Karten öffnen
+Alle Karten schließen
+Öffnet zuerst
+Der erste Tab
+Grau
+Rote Echse
+Grüner Bildschirm
+Bernstein-Bildschirm
+Taschenspiel
+Neonnacht
+Schwarz mit roten Linien
+Tag und Nacht
+Mit dem Handy wechseln
+Im hellen Modus
+Im dunklen Modus
+Farben aus einem Bild übernehmen
+Dieses Design in Datei speichern
+Design aus Datei laden
+Design gespeichert.
+Ersetzen
+Symbol und Extras
+App-Symbol
+Dein Handy hat kein anderes Symbol zugelassen.
+Balken auf Rot
+Balken auf Weiß
+Schallplatte
+Echse
+Schläft
+Wach
+Schützt ihre Ohren
+Besondere Tage
+Kurzes Startbild
+Stil der Drehregler
+Standard
+Dünner Ring
+Neon
+Schallplatte
+Käse
+Eingerollte Echse
+Leuchtröhre
+Bild des Spektrums
+Balken
+Welle
+Punkte
+Lavalampe
+Stadt bei Nacht
+Sonar
+Spitze und Mittelwert
+Nadel
+Vulkan
+Tanzende Echse
+Echsenorchester
+Kochender Topf
+Endgegner
+Wetter
+STILLE
+Spitze
+Mittelwert
+Spaß
+Nichts hiervon ist nötig
+Geht bis 11
+%1$.1f von 11
+Klang der Regler
+Klick
+Taste
+Sanft
+Braucht Öl
+Statistik und Auszeichnungen
+Statistik und Auszeichnungen zeigen
+Verstärkung war an: %1$d h %2$d Min.
+Eingeschaltet: %1$d-mal
+Glückskekse: %1$d
+Echse gestreichelt: %1$d
+Alles löschen
+Neue Auszeichnung: %1$s
+★ %1$s: %2$s
+☆ %1$s: %2$s
+Hallo
+die Verstärkung einschalten
+Stammgast
+50-mal einschalten
+Ein Album
+insgesamt eine Stunde
+Tag und Nacht
+insgesamt 24 Stunden
+Naschkatze
+10 Glückskekse öffnen
+Echsenfreund
+die Echse 25-mal streicheln
+Konfetti bei neuer Auszeichnung
+Kleine Überraschungen
+Die Nachbarn wurden informiert.
+Probleme als Haiku
+Glückskeks öffnen
+Dein Glückskeks
+Geh Musik hören
+Meine Musik öffnen
+Keine Musik-App gefunden.
+Mitwirkende
+Musik
+Sprache, Filme und Spiele
+Orte und Situationen
+Soundeffekte
+Nur zum Spaß
+Podcast
+Klarere Sprache, weniger Grollen
+Hörbuch
+Sanfte Stimme für langes Zuhören
+Film
+Klare Dialoge mit etwas Tiefe
+Fernsehen
+Spiel
+Wucht und feine Details
+Schritte
+Regen
+Auto
+Setzt sich gegen Straßenlärm durch
+Draußen
+Setzt sich gegen Wind und Verkehr durch
+Dusche
+Setzt sich gegen Wasserrauschen durch
+Stiller Raum
+Handy in der Tasse
+Handy auf dem Display
+Dicke Hülle
+Kleiner Bluetooth-Lautsprecher
+Lässt Bass weg, den er nicht kann
+Altes Radio
+Nur die Mitten, wie ein altes Radio
+Nebenzimmer
+Als liefe die Musik hinter einer Wand
+Unter Wasser
+Als wärst du unter Wasser
+Papa-Lautstärke
+„Mach mal leiser!“
+Bibliothek
+Psst.
+Aufzug
+Merkur
+Venus
+Erde
+Mars
+Jupiter
+Saturn
+Uranus
+Neptun
+Erfunden. Dort hat noch niemand Musik gehört.
+Kein Symbol
+Kopfhörer
+Lautsprecher
+Musiknote
+Film
+Buch
+Gamecontroller
+Haus
+Mond
+Herz
+Hauptfarbe der App
+Rot
+Orange
+Gelb
+Grün
+Blau
+Lila
+Pink
+Am besten für
+Alles
+Für Lautsprecher
+Für Kopfhörer
+Eigene Folge
+Zuletzt genutzt
+Favoriten
+Voreinstellung des Tages
+Meine Voreinstellungen
+Archiv
+Mehr zu %1$s
+Zu Favoriten hinzufügen
+Aus Favoriten entfernen
+5 Sekunden anhören
+Als Text oder QR-Code teilen
+Ins Archiv verschieben
+Aus dem Archiv holen
+Notiz
+Zum Beispiel, wo du sie nutzt
+Symbol und Farbe
+Ordner
+Kein Ordner
+Neuer Ordner
+Mit anderer Voreinstellung mischen
+%1$s mischen mit
+%1$s und %2$s
+Nur die Equalizer-Kurve setzen
+Setzt auch Bass und Stimmen
+%1$s und %2$s
+Nach oben
+Nach unten
+Überrasch mich
+Aus Text hinzufügen
+Voreinstellung kopiert
+Hinzufügen
+Hinzugefügt: %1$s
+Neue Voreinstellung
+Mehrere auswählen
+Ausgewählt: %1$d
+Reihenfolge ändern
+Ähnliche Lautheit (geschätzt)
+Allmählich ändern
+Gelöscht: %1$s
+Gelöschte Voreinstellungen: %1$d
+Text teilen
+QR-Code von %1$s
+So funktionieren Voreinstellungen
+Warum hat sich der Klang geändert?
+Du hast die Szene „%1$s“ gewählt
+%1$s, %2$s
+Zurück zu deinem eigenen Klang
+Verstärken bis %1$s
+Test läuft: %1$s
+Pausiert während eines Anrufs
+Kindersicherung ist an
+Ausgeschaltet, weil nichts lief
+wegen %1$s
+wegen der Art des Klangs: %1$s
+weil über %1$s abgespielt wird
+von %1$s bis %2$s
+Meine Szenen
+Fertige Szenen
+Auto, Vorlesung, Hörbuch, Party und mehr
+Aktuellen Klang als Szene speichern
+Szene gespeichert
+Eine andere Szene heißt schon so.
+Zuletzt genutzt: %1$s
+Durch aktuellen Klang ersetzen
+Eine gelöschte Szene
+Was soll sie sich merken?
+Equalizer, Bass und Effekte
+Lautstärke für Klingelton, Benachrichtigungen und Wecker
+Wähle mindestens eine Sache.
+Vorlesung
+Klassische Musik
+Party
+Flüstern
+Hörgeräte
+Regeln
+Klang nach App, Gerät oder Uhrzeit ändern
+Alle Regeln sind pausiert
+Jetzt: %1$s
+Alle Regeln pausieren
+Regel hinzufügen
+%2$s, %1$s
+Ändern: %1$s
+10 Sekunden ausprobieren
+Diese Regel einschalten
+Diese Regel ausschalten
+Ändern, was sie tut
+Diese Regel hast du schon.
+Wenn eine App abspielt
+Für eine Art von Klang
+Wenn ein Gerät verbunden ist
+Zu einer Uhrzeit
+Musik
+Filme und Videos
+Sprache
+Spiele
+Von
+Bis
+An welchen Tagen startet sie?
+Wähle mindestens einen Tag.
+Was soll sie tun?
+Medienlautstärke einstellen
+Medienlautstärke %1$d%%
+Ohne Verstärkung
+Nur für eine Weile
+Verstärkung für feste Zeit, Gastmodus
+Verstärkung für feste Zeit
+Wie lange?
+Verstärkung jetzt beenden (noch %1$d Min.)
+Gastmodus
+Gastmodus ist an
+Anrufe, Lautstärke und Erinnerungen
+Bei Anrufen pausieren
+Eigene Verstärkung je Medienlautstärke
+Ohrenpause erinnern nach
+Wenn nichts läuft
+Erinnere mich
+Verstärkung ausschalten
+Nichts gespielt seit
+Erinnerungen
+Sanftere Höhen
+Zeit für eine kurze Pause?
+Die Verstärkung ist noch an
+Kindersicherung und Grenzen
+Verstärkung begrenzen, auf Wunsch mit PIN
+Die Kindersicherung ist an
+Kindersicherung einschalten
+Kindersicherung ausschalten
+Höchste Verstärkung für das Kind
+Die Kindersicherung ist an. Regeln warten.
+PIN
+PIN wählen
+PIN erneut eingeben
+Die Kindersicherung ist an
+Gib die PIN ein, um weiterzumachen.
+Eine PIN hat mindestens 4 Ziffern.
+Das ist nicht die PIN.
+Zu viele Versuche. Warte %1$d Sekunden.
+Diese Szene erlaubt höchstens %1$s.
+bis zu %1$s
+von anderen geteilt: %1$d
+Höchste Verstärkung
+Keine eigene Grenze
+Klang von anderem Gerät kopieren
+Einen Klang mit anderem Gerät teilen
+Es gibt noch kein anderes Gerät.
+Jedem Gerät wieder eigenen Klang geben
+Klang für neue Geräte
+Der allgemeine Klang für seinen Typ
+Mein jetziger Klang
+Keine Änderungen am Klang
+Befehle von anderen Apps
+Für Tasker und ähnliche Apps
+Befehle erlauben
+Schlüssel kopieren
+Schlüssel kopiert
+Befehl von anderer App: %1$s
+Neuigkeiten
+Einstellungen suchen
+Keine Einstellung gefunden. Versuch ein anderes Wort.
+Hörhilfe
+Einfache Einrichtung, ein Ohr, Ohrenpause
+Sicherung und Änderungen
+Normal: %1$s\nJetzt: %2$s
+(normal %1$s)
+Zurücksetzen
+Einstellungen als Text
+Klang für: %1$s
+Keine App auf diesem Handy kann Text annehmen.
+Nur die Sprache dieser App.
+Die Farben der App.
+An: +6,0 dB. Aus: +6 dB.
+Einfacher Modus
+Alles anzeigen
+Weniger bewegte Bilder
+Immer noch nichts?
+Die Medienlautstärke steht auf null.
+Medienlautstärke auf %1$d%% stellen
+Die Medienlautstärke ist sehr niedrig.
+Im Lautlosmodus nicht mehr stummschalten
+Bluetooth-Einstellungen öffnen
+Gerade spielt keine App.
+Auf Wiedergabe tippen
+Balance in die Mitte stellen
+Equalizer neutral stellen
+%1$s verwenden, ab 0 dB
+Verstärkung fortsetzen
+Kurzen Testton abspielen
+Toneinstellungen des Handys öffnen
+Effekte neu starten
+Effekte werden neu erstellt…
+Absturzprotokoll
+Es wurde kein Absturz aufgezeichnet.
+Sicherer Start
+Normal starten
+Im sicheren Start bleiben
+Frühere Einstellungen
+%1$s, vor einem Update
+%1$s, vor einer Wiederherstellung
+Passwort
+Passwort (optional)
+Passwort wiederholen
+Diese Datei hat ein Passwort.
+Falsches Passwort, oder die Datei ist beschädigt.
+Gespeicherte Equalizer-Voreinstellungen: %1$d
+Auswahl für einzelne Apps: %1$d
+Aussehen und Vibration (Einstellungen: %1$d)
+Alles andere (Einstellungen: %1$d)
+Nicht nutzbar und ausgelassen: %1$d
+In dieser Sicherung sind keine Einstellungen.
+Dein Handy wurde aktualisiert
+Erste Schritte
+Schritt %1$d von %2$d
+Überspringen
+Kurzanleitung zum Teilen
+Einfache Einrichtung
+Was fällt dir schwer?
+Hören beide Ohren gleich gut?
+Dann muss nichts geändert werden.
+Ist es besser?
+Behalten
+Hören mit einem Ohr
+An Ohrenpausen erinnern
+Zurück zu normal
+Alles rückgängig
+Leicht
+Mittel
+Stark
+Leise und laut
+Klare Stimmen, leicht
+Klare Stimmen, mittel
+Klare Stimmen, stark
+Nur Gespräche
+Filmabend
+Gleiche Lautstärke
+Leise Stellen anheben
+Scharfe Töne mildern
+Klangfarbe
+Neutral
+Warm oder hell
+Warm %1$d%%
+Hell %1$d%%
+Fülle
+Weniger matschig %1$d%%
+Voller %1$d%%
+Luftigkeit
+Aufräumen
+Grollen
+Alte Aufnahme
+Bassdetails
+Straffer Bass
+Bass reicht bis etwa
+Weniger Bass bei mehr Verstärkung
+Vollerer Bass bei leiser Lautstärke
+Breite
+Für tiefe Töne, Stimmen und hohe Töne
+Tiefe Töne
+Stimmen
+Hohe Töne
+Verstärkung langsam erhöhen
+Verstärkung nach langem Hören senken
+Nach %1$d Min.
+Die Verstärkung ist jetzt %1$s.
+Schutz vor Knistern
+Limiter
+Sanft
+Normal
+Laut
+Platz für den Equalizer lassen
+Für Profis
+Attack
+Release
+%1$.0f ms
+%1$.0f bis %2$.0f Hz
+%1$s: ruht, da nichts verstärkt wird
+Alle Töne stoppen
+Start
+Lautheit
+Noch nichts.
+Schalte zuerst die Verstärkung ein.
+unbekannt
+%1$d ms
+Links und rechts
+Links
+Rechts
+Beide Seiten
+Bedienungshilfen öffnen
+Töne
+Was abgespielt wird
+Dauerton
+Durchlauf von tief nach hoch
+Fallender Bass
+Klappern finden
+Wasser im Lautsprecher
+Hier bleiben
+Tonhöhe
+Höchste sinnvolle Verstärkung
+Teste %1$s.
+Verstärkung %1$s: wirklich %2$s
+%1$s als maximale Verstärkung setzen
+Diese Kurve verwenden
+Der Equalizer wurde geändert.
+Lautsprecher abstimmen
+Dein Gehör vergleichen
+Ich höre es
+Runde %1$d von %2$d
+Vorher und nachher
+Beides aufnehmen
+Mit dem Mikrofon aufnehmen?
+Aufnahme läuft. Bitte sei leise.
+Ohne Verstärkung abspielen
+Mit Verstärkung abspielen
+Bluetooth-Verzögerung
+Mit dem Mikrofon messen
+Höre dem Lautsprecher des Handys zu.
+Licht
+Licht und Piepton starten
+Verzögerung
+Voreinstellungen anhören
+Voreinstellung
+Original abspielen
+Mit Voreinstellung abspielen
+Diese Voreinstellung nutzen
+Erste
+Zweite
+Erste abspielen
+Zweite abspielen
+%1$s: Equalizer aus
+Gehörtraining
+Geänderte abspielen
+Tiefer Bass (%1$s)
+Oberer Bass (%1$s)
+Mitten (%1$s)
+Präsenz (%1$s)
+Höhen (%1$s)
+%1$d von %2$d richtig.
+Richtig!
+Es war %1$s.
+Nächste Frage
+Mitspielen
+Weniger Bass
+Weniger Stimmen
+Fertig. Spiel jetzt deine Musik ab.
+Meinen Equalizer zurücksetzen
+Metronom und Stimmton
+Takt halten und Instrumente stimmen
+Metronom starten
+Schläge pro Minute
+Schläge pro Takt
+Stimmton starten
+Ton
+A ist gestimmt auf
+Kleine Tastatur
+Spiel ein paar Töne
+Klang
+Oktave
+Sanft
+Orgel
+Gezupft
+Sanftes Rauschen
+Art
+Tief, wie ferner Wind
+Gleichmäßig, wie Regen
+Hell, wie ein Wasserfall
+Stoppen nach
+Wohin der Ton geht
+Wiedergabe über: %1$s
+Übliche Abtastrate von Android: %1$s
+Raten, die dieser Ausgang meldet: %1$s
+Anzahl der Kanäle: %1$s
+Rückwärts
+Zweiter Effekt
+Sortieren nach
+Neueste zuerst
+Älteste zuerst
+Längste zuerst
+Eigenen Effekt erstellen
+Beim Ändern mithören
+Oberste Aufnahme anhören
+Stimmhöhe
+Altes Telefon
+Als meinen Effekt speichern
+Gespeicherten Effekt ändern
+Gespeicherten Effekt löschen
+Umbenennen oder kürzen
+Kürzen
+Von
+Bis
+Diese Aufnahme ist zu kurz zum Kürzen.
+%1$s (gekürzt)
+%1$.1f s
+Der Drehregler pulsiert mit der Musik
+Mit dem Bass vibrieren
+Melodie abspielen
+Du kommst immer wieder auf diese Kurve zurück
+Per QR-Code auf ein anderes Handy umziehen
+Einstellungen aus Text
+Neutral
+Bass
+Tief
+Höhen
+Gesang
+Rock
+Pop
+Hip-Hop
+R&B
+Jazz
+Blues
+Klassik
+Klavier
+Akustik
+Folk
+Country
+Latin
+Dance
+Elektronisch
+Heavy Metal
+Lounge
+Kleiner Raum
+Großer Raum
+Saal
+Nacht
+Aus
+Leicht
+Mittel
+Stark
+Designfarbe
+Rot
+Orange
+Gelb
+Grün
+Blau
+Lila
+Weiß
+Aus
+Leuchten
+Pulsierendes Leuchten
+Schlicht
+Linien
+Gewebe
+Punkte
+Klein
+Mittel
+Groß
+Nächste
+Links
+Rechts
+Drehregler
+Balken
+Runder Drehregler
+Großer Balken
+Normal
+Groß
+Extra groß
+Rot
+Orange
+Gelb
+Limette
+Grün
+Meergrün
+Cyan
+Himmelblau
+Blau
+Lila
+Pink
+Rosé
+Sehr hell
+Licht
+Mittel
+Dunkel
+Sehr dunkel
+Der Effekt gerufen.\nNur die Stille gab Antwort.\nVersuch's anders.
+Ein Lied ohne Flügel:\ndas Handy hält die Tür zu\nund sagt nicht warum.
+Der Bass wollt' blühen.\nEine andre App kam früher\nund pflückte die Blüte.
+Stilles Wasser, ruhig.\nDer Regler geht, der Ton ruht.\nDarunter: warum.
+Ein vergessenes Lied wird dich bald wiederfinden.
+Die beste Lautstärke ist die, die du nicht mehr bemerkst.
+Jemand in deiner Nähe würde dieses Lied auch mögen. Frag erst.
+Die Stille zwischen zwei Liedern gehört auch zum Album.
+Deine Nachbarn denken an dich. Dreh etwas leiser.
+Heute ist ein guter Tag, ein Album von Anfang bis Ende zu hören.
+Mehr Bass löst es nicht. Aber er kann helfen.
+Du wirst bald ein Lied überspringen und es bereuen.
+Gönn deinen Ohren zehn Minuten Ruhe. Sie haben dich weit gebracht.
+Eine Echse wünscht dir alles Gute.
+Das nächste Lied ist besser als das davor.
+Große Dinge beginnen bei 0 dB.
+Du wirst mit großer Überzeugung den falschen Text summen.
+Ein alter Favorit klingt auf anderen Kopfhörern neu.
+Wer alles verstärkt, hört nichts. Lass etwas Stille.
+Lade heute Nacht deine Kopfhörer.
+Deine Glücksfrequenz ist 440 Hz.
+Das leise Instrument ganz hinten hat auf dich gewartet.
+Tanz, als würde die schwebende Taste zusehen.
+Dieser Keks enthält keine Kalorien und keine Tracker.
+Basslastig|bass|dröhnend|wumms|schlagzeug
+Tief|subbass|grollen|tiefton
+Warm|gemütlich|voll
+Klar|stimme|sprache|gesang|detail|präsent
+Hell|höhen|scharf|knackig|luftig|glanz
+Weich|sanft|dunkel|mild|glatt|entspannt|schlaf
+Leicht|dünn|schlank|blechern
+Leise|ruhig|geringe lautstärke
+Ausgewogen|neutral|flach|schlicht|natürlich
+Sprache ist schwer zu verstehen
+Hohe Töne sind zu leise, z. B. Vögel oder Klingeln
+Tiefe Töne sind zu leise, z. B. Trommeln
+Scharfe Töne tun weh
+Ja, oder ich weiß nicht
+Das linke Ohr hört weniger
+Das rechte Ohr hört weniger
+Ich höre nur auf einem Ohr

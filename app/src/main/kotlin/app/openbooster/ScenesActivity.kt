@@ -1,7 +1,6 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 package app.openbooster
 
-import android.app.AlertDialog
 import android.app.NotificationManager
 import android.app.TimePickerDialog
 import android.content.ClipData
@@ -71,7 +70,7 @@ class ScenesActivity : PageActivity() {
         }
 
     private fun menu(title: String, actions: List<Pair<Int, () -> Unit>>, cancel: Int = android.R.string.cancel) {
-        AlertDialog.Builder(this).setTitle(title)
+        Ask(this).setTitle(title)
             .setItems(actions.map { say(it.first) }.toTypedArray()) { _, i -> actions[i].second() }
             .setNegativeButton(cancel, null).showHere()
     }
@@ -97,7 +96,7 @@ class ScenesActivity : PageActivity() {
         val ready = group(page, "readyScenes", R.string.scenes_ready, R.drawable.ic_saved) { say(R.string.scenes_ready_about) }
         whenOpen(ready) {
             for (its in ReadyScene.entries) button(ready, { say(its.label) }) {
-                AlertDialog.Builder(this).setTitle(its.label).setMessage(say(its.about))
+                Ask(this).setTitle(its.label).setMessage(say(its.about))
                     .setPositiveButton(R.string.use_preset) { _, _ -> use(its.scene) }
                     .setNegativeButton(android.R.string.cancel, null).showHere()
             }
@@ -120,7 +119,7 @@ class ScenesActivity : PageActivity() {
             }
         },
         R.string.delete to {
-            AlertDialog.Builder(this).setTitle(scene.name(this)).setMessage(say(R.string.scene_delete))
+            Ask(this).setTitle(scene.name(this)).setMessage(say(R.string.scene_delete))
                 .setPositiveButton(R.string.delete) { _, _ -> Scenes.delete(this, scene) }
                 .setNegativeButton(android.R.string.cancel, null).showHere()
         },
@@ -129,7 +128,7 @@ class ScenesActivity : PageActivity() {
     private fun saveScene(name: String, id: String?) {
         val parts = listOf(R.string.boost, R.string.scene_part_shape, R.string.media_volume, R.string.scene_part_others)
         val chosen = booleanArrayOf(true, true, true, false)
-        AlertDialog.Builder(this).setTitle(R.string.scene_parts)
+        Ask(this).setTitle(R.string.scene_parts)
             .setMultiChoiceItems(parts.map { say(it) }.toTypedArray(), chosen) { _, i, on -> chosen[i] = on }
             .setPositiveButton(R.string.save) { _, _ ->
                 if (chosen.none { it }) toast(R.string.scene_empty)
@@ -213,7 +212,7 @@ class ScenesActivity : PageActivity() {
                 })
                 Trigger.DEVICE -> {
                     val places = RuleDevices.all
-                    AlertDialog.Builder(this).setTitle(trigger.label)
+                    Ask(this).setTitle(trigger.label)
                         .setItems(places.map { RuleDevices.title(this, it) }.toTypedArray()) { _, i -> chooseAct(Rule(trigger, places[i]), ::add) }
                         .setNegativeButton(android.R.string.cancel, null).showHere()
                 }
@@ -224,7 +223,7 @@ class ScenesActivity : PageActivity() {
 
     private fun chooseApp() {
         if (!FrontApp.allowed(this)) {
-            AlertDialog.Builder(this).setTitle(R.string.usage_access).setMessage(say(R.string.rule_needs_usage))
+            Ask(this).setTitle(R.string.usage_access).setMessage(say(R.string.rule_needs_usage))
                 .setPositiveButton(R.string.usage_access) { _, _ -> openSetting(Settings.ACTION_USAGE_ACCESS_SETTINGS, forThisApp = true) }
                 .setNegativeButton(R.string.not_now, null).showHere()
             return
@@ -234,7 +233,7 @@ class ScenesActivity : PageActivity() {
             val names = apps.map { Apps.name(this, it) }.toTypedArray()
             runOnUiThread {
                 if (isFinishing || isDestroyed) return@runOnUiThread
-                AlertDialog.Builder(this).setTitle(R.string.when_app)
+                Ask(this).setTitle(R.string.when_app)
                     .setItems(names) { _, i -> chooseAct(Rule(Trigger.APP, apps[i]), ::add) }
                     .setNegativeButton(android.R.string.cancel, null).showHere()
             }
@@ -254,7 +253,7 @@ class ScenesActivity : PageActivity() {
     private fun chooseDays(action: (Int) -> Unit) {
         val names = DateFormatSymbols.getInstance(resources.configuration.locales[0]).weekdays.drop(1).toTypedArray()
         val chosen = BooleanArray(names.size) { true }
-        AlertDialog.Builder(this).setTitle(R.string.time_days)
+        Ask(this).setTitle(R.string.time_days)
             .setMultiChoiceItems(names, chosen) { _, i, on -> chosen[i] = on }
             .setPositiveButton(android.R.string.ok) { _, _ ->
                 val days = chosen.foldIndexed(0) { i, all, on -> if (on) all or (1 shl i) else all }
@@ -266,12 +265,12 @@ class ScenesActivity : PageActivity() {
     private fun chooseAct(rule: Rule, action: (Rule) -> Unit) {
         val scenes = Scenes.all
         val names = scenes.map { it.name(this) } + say(R.string.act_volume) + say(R.string.does_no_boost)
-        AlertDialog.Builder(this).setTitle(R.string.act_title)
+        Ask(this).setTitle(R.string.act_title)
             .setItems(names.toTypedArray()) { _, i ->
                 when (i) {
                     scenes.size -> {
                         val volumes = (1..10).map { it * 10 }
-                        AlertDialog.Builder(this).setTitle(R.string.act_volume)
+                        Ask(this).setTitle(R.string.act_volume)
                             .setItems(volumes.map { say(R.string.percent, it) }.toTypedArray()) { _, v ->
                                 action(rule.copy(act = Act.VOLUME, volume = volumes[v], scene = ""))
                             }
@@ -303,9 +302,9 @@ class ScenesActivity : PageActivity() {
     private fun chooseTimed() {
         val most = minOf(Booster.WARN_ABOVE_DB.toInt(), Booster.maxBoost)
         val boosts = listOf(3, 6, 9, 12).filter { it <= most }
-        AlertDialog.Builder(this).setTitle(R.string.timed)
+        Ask(this).setTitle(R.string.timed)
             .setItems(boosts.map { say(R.string.db, it.toFloat()) }.toTypedArray()) { _, i ->
-                AlertDialog.Builder(this).setTitle(R.string.timed_minutes)
+                Ask(this).setTitle(R.string.timed_minutes)
                     .setItems(MINUTES.map { say(R.string.minutes, it) }.toTypedArray()) { _, m -> Rules.boostFor(this, boosts[i].toFloat(), MINUTES[m]) }
                     .setNegativeButton(android.R.string.cancel, null).showHere()
             }
@@ -355,7 +354,7 @@ class ScenesActivity : PageActivity() {
 
     private fun startLock() {
         val limits = listOf(0, 3, 6, 9, 12)
-        AlertDialog.Builder(this).setTitle(R.string.child_limit)
+        Ask(this).setTitle(R.string.child_limit)
             .setItems(limits.map { say(R.string.db, it.toFloat()) }.toTypedArray()) { _, i ->
                 RuleGuard.askPin(this, R.string.pin_new, R.string.pin_new_about) { pin ->
                     RuleGuard.askPin(this, R.string.pin_again, R.string.pin_new_about) { again ->

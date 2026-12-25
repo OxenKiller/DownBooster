@@ -1,0 +1,1134 @@
+głośnik
+słuchawki przewodowe
+Bluetooth
+Wł.: %1$s
+Wył.: %1$s
+Słuchaj oryginału
+Słuchaj wzmocnionego
+%1$+.1f dB
+%1$d%%
+%1$s Hz
+%1$s kHz
+Głośność multimediów
+Mniej: %1$s
+Więcej: %1$s
+Nazwa
+Kopiuj krzywą
+Wklej krzywą
+Skopiowano krzywą
+W schowku nie ma krzywej GraphicEQ.
+Wzmocnienie basów
+Wirtualizator
+Maksymalne wzmocnienie
+Wyłącznik czasowy
+%1$d min
+%1$s: %2$s
+Wzmocnienie wyłączone
+Wzmocnienie %1$+.1f dB
+%1$s, wyłączy się za %2$d min
+Wyłącz
+Sterowanie wzmocnieniem
+Metoda wzmocnienia
+Automatyczna
+Standardowa (LoudnessEnhancer)
+Zaawansowana (DynamicsProcessing)
+W użyciu: %1$s.
+Czy słyszysz wzmocnienie?
+Tak
+Nie, zmień metodę
+Rozpocznij test dźwięku
+Zatrzymaj
+Poziom na żywo
+Oryginał
+Wzmocniony
+Włącz wzmocnienie, a potem rozpocznij test.
+Zmierzono: %1$s, ustawiono: %2$s.
+Wzmocnienie działa.
+Test dźwięku wymaga mikrofonu.
+W porządku, dziękuję!
+Przełączono na inną metodę
+Ustaw %1$s
+Ustawię ręcznie
+Przepraszamy, ten telefon wymaga poprawki
+Nie teraz
+Zgłoś problem
+Kopiuj
+Otwórz GitHub
+Skopiowano raport
+Otwórz aplikację, aby przekroczyć +12 dB.
+Pływający przycisk
+Przekroczyć +12 dB?
+Zezwól
+Zostań przy +12 dB
+Moje zapisane presety
+Importuj presety
+Eksportuj presety
+Użyj
+Zastąp bieżącą krzywą
+Zmień nazwę
+Nie masz jeszcze zapisanych presetów.
+Inny preset ma już taką nazwę.
+Nie udało się użyć tego pliku.
+Wyeksportowano presety
+Zaimportowane presety: %1$d
+Subbas
+Informacje: %1$s
+Wyraźne głosy
+Wzmocnienie wstrzymane
+Włącz
+Zatrzymaj
+Pamiętaj wzmocnienie
+Siła basów
+Siła wibracji
+Czarno-czerwony
+Jasny
+Ciemny
+Jasny lub ciemny, jak telefon
+Język
+Taki jak w telefonie
+Słupki widma
+Dalej
+Pytania i odpowiedzi
+Uprawnienia
+Kod źródłowy
+Licencja: AGPL-3.0-or-later
+Opcjonalne. Tylko dla pływającego przycisku.
+Dodane przez Androida, nieużywane przez tę aplikację.
+Wskazówki dla tego telefonu
+Ustawienia aplikacji
+Start w tle
+Pływający przycisk
+Multimedia
+Odtwarzające aplikacje
+Dzwonek
+Powiadomienia
+Alarm
+Połączenie
+Aplikacje
+Otwórz
+Wstrzymaj lub wznów wzmocnienie
+Wzmocnienie %1$s
+Głośność: %1$s
+Usuń: %1$s
+Wybieraj aplikacje do wzmocnienia
+Obejmij więcej aplikacji
+Dostęp do danych o użyciu
+Kopiuj polecenie
+Skopiowano polecenie
+Dla aplikacji bez własnego wyboru.
+Dodaj aplikację
+Teraz odtwarzane
+Pokaż panel
+Przyciski głośności
+Otwieraj ten panel przyciskami głośności
+Skróty przycisków głośności
+Suwaki
+Podwójny suwak
+Zezwól na dostęp do trybu Nie przeszkadzać
+Styl panelu
+Kolor
+Światło
+Tekstura
+Rozmiar
+Strona
+Przenieś w górę: %1$s
+Przenieś w dół: %1$s
+Dodaj: %1$s
+Krok przycisków wzmocnienia
+Krok przycisków głośności
+Wyciszaj multimedia w trybie cichym
+Wzmocnienie w dB
+Liczba pasm
+Pasma telefonu (%1$d)
+Oś czasu wibracji
+Przerwa
+Słabo
+Średnio
+Mocno
+Wypróbuj
+Wyczyść
+Edytuj
+Najpierw coś narysuj.
+Nie masz jeszcze zapisanych wzorów.
+Gdy wzmocnienie się włącza
+Gdy wzmocnienie się wyłącza
+Gdy wzmocnienie osiąga limit
+Nagraj
+Zatrzymaj nagrywanie
+Efekt
+Brak
+Robot
+Niski
+Wysoki
+Echo
+Lo-fi
+%1$s (%2$d:%3$02d)
+Odtwórz
+Zapisano nagranie
+Zmieniacz głosu wymaga mikrofonu.
+Usuń wszystkie nagrania
+Tego nie można cofnąć.
+Odtwarza wzory wibracji, które tworzysz.
+Przywróć pierwotny układ
+Regulacja wzmocnienia
+Szybkie przyciski głośności
+Pasek odtwarzacza na dole
+Basy i wirtualizator
+Presety korektora
+Przyciski panelu
+Wybierz wszystkie aplikacje
+Zastosuj
+Wyłącz i przywróć wszystko
+gra razem
+jeszcze nie zastosowano
+zostanie przywrócone
+Gotowe
+Gotowe
+Użyj Shizuku
+Pytaj przed przekroczeniem +12 dB
+Wzmocnienie
+Maksimum, basy, metoda
+Głośność
+Tryb cichy, wielkość kroków
+Aplikacje i narzędzia
+Pływające sterowanie
+Wygląd
+Język, motyw, układ strony, wibracje
+Pomoc i informacje
+Więcej opcji korektora
+Wybierz i ułóż
+Kolor, światło, tekstura, rozmiar, strona
+Otwieranie panelu, zmiana utworów
+Rozwinięte
+Zwinięte
+Jak objąć więcej aplikacji
+Ułóż karty i stronę Wzmocnienie
+Przyciski głośności sterują otwartą aplikacją
+Karty
+Kolejność: Wzmocnienie, Korektor i Test
+Strona Wzmocnienie
+Wyłącznik czasowy i pamiętanie wzmocnienia
+Wyłącznik: %1$s · Pamiętanie: %2$s
+Wł.
+Głośność
+Czerń AMOLED
+Kolory tapety
+Północ
+Las
+Śliwka
+Zachód słońca
+Kremowy
+Mój motyw
+Tło i główny kolor
+Tło
+Czerń AMOLED
+Czarne z szarymi kartami
+Ciemnoszare
+Granatowe
+Leśna zieleń
+Śliwka
+Kawa
+Jasny
+Kremowy
+Kolory tapety, ciemne
+Kolory tapety, jasne
+Główny kolor
+Odcień
+Własny
+Suwaki pasm
+Dostrój jedno pasmo
+Wysokość suwaków pasm
+Ułóż stronę Korektor
+Części strony
+Przenieś je, ukryj lub przywróć
+Karty
+Przyciski i puste paski
+Obramowania kart
+Tekst
+Mały tekst
+Tekst na głównym kolorze
+Tło panelu
+Przyciski i puste paski panelu
+Paski i światło panelu
+Tekst panelu
+Tło pływającego przycisku
+Krawędź pływającego przycisku
+Tekst pływającego przycisku
+Tło widżetu
+Tekst widżetu
+Poziom wzmocnienia w widżecie
+Kolory panelu i przycisku (hex)
+Kolory pokręteł i pasków (hex)
+Kolory przycisku i widżetu (hex)
+Przywróć automatyczne kolory
+Automatyczna
+Barwa
+Nasycenie
+Jasność
+Dobrze czytelne.
+Dotknij, aby odtworzyć muzykę
+Teraz odtwarzane
+Gotowy motyw
+Kolory strony (hex)
+Tło, karty, przyciski i tekst
+Wzmocnienie, basy, korektor i widmo
+Panel dźwięku, pływający przycisk i widżet
+Ukryj na razie
+Wyłącz
+Otwórz: %1$s
+Moje zapisane wzory
+Użyj języka telefonu
+Zresetuj aplikację
+Usuń i uruchom ponownie
+Balans
+Lewy %1$d%%
+Prawy %1$d%%
+Środek
+Zapisz wszystkie ustawienia
+Przywróć ustawienia
+Zapisano ustawienia
+Zastąp i uruchom ponownie
+Koło
+Zaokrąglony kwadrat
+Kwadrat
+Kropla
+Wstrzymaj wzmocnienie
+Mały
+Normalny
+Szczegółowy
+Otwiera aplikację
+Otwiera panel dźwięku
+Nic
+Wycisz lub włącz multimedia
+Pokaż wszystko
+Ukryj szczegóły
+Nie pokazuj
+DownBooster jest włączony
+Wstrzymaj muzykę
+Ten telefon nie potrafi wyostrzyć głosów.
+Wyraźne głosy włączone
+Wyraźne głosy wyłączone
+Wzmocnienie i korektor przestaną działać.
+Presety do przełączania
+Przytrzymaj: oryginał
+Najpierw włącz wzmocnienie.
+Zmień ten przycisk
+Wartość od 0 do 200
+Pytaj przed wyłączeniem
+Kształt, dotknięcia, gesty, miejsce
+Kształt
+Widoczność w spoczynku
+Pełna
+Dwukrotne dotknięcie
+Przesuń, by zmienić preset
+Osobne miejsce w każdej aplikacji
+Powiadomienie
+Rozmiar, przyciski, ekran blokady
+Rozmiar
+Dotknięcie go
+Na ekranie blokady
+Wyłącz za 30 min
++10 min
+Kafelki i widżety
+Przytrzymanie kafelka, przezroczyste widżety
+Przytrzymanie kafelka otwiera aplikację
+Gesty
+Potrząśnięcie, ekranem w dół
+Potrząśnij, by wyciszyć
+Połóż ekranem w dół
+Oba przyciski głośności
+Mały korektor
+Zablokuj układ
+Pozostaje otwarty
+%1$d s
+w użyciu
+Kopiuj tutaj
+Wyłącznik czeka na koniec utworu
+Basy
+Głosy i instrumenty
+Soprany
+%1$s, %2$s
+Dudnienie
+Uderzenie
+Pełnia
+Klarowność
+Blask
+dużo więcej
+wyraźnie więcej
+trochę więcej
+dużo mniej
+wyraźnie mniej
+trochę mniej
+%1$s, %2$s: %3$s
+Płaski
+Krzywa korektora: %1$s
+Ponów
+Lewe ucho
+Prawe ucho
+Narzędzia krzywej
+Objaśnij tę krzywą
+Porównaj z inną krzywą
+Ostatnie 20 krzywych
+Zmień całą krzywą
+Weź tylko część innej krzywej
+Zablokuj pasma
+Przesuwaj pasma razem
+Osobne krzywe dla lewego i prawego
+Jedna krzywa dla obu uszu
+Widok i wielkość kroku
+Linia przerywana: %1$s
+Porównaj
+Posłuchaj drugiej krzywej
+Zakończ porównanie
+Twoja krzywa
+Wygładź
+O połowę słabiej
+Odwróć
+Zamień basy z sopranami
+Ustaw wszystkie pasma na 0
+Weź z
+Brak
+Kroki co 0,1 dB
+Kolory basów, głosów i sopranów
+Linia tego, co telefon naprawdę gra
+Pokazuj muzykę na słupkach
+Znalezione precyzyjne filtry: %1$d
+Użyj jako korekcji słuchawek
+Użyj jako punktów (zastąpi twoje)
+Dopasuj do moich pasm (mniej dokładne)
+brak
+wył.
+Używaj korekcji
+Nie ma jeszcze korekcji.
+Wklej skopiowaną korekcję
+Wybierz plik
+Usuń korekcję
+Moje słuchawki
+Punkt
+brak
+%1$d, przy %2$s, %3$s
+%1$s, dźwięk %2$s
+Dodaj punkt
+Usuń ten punkt
+Kształt
+Górka
+Wszystko poniżej
+Wszystko powyżej
+Miejsce
+Siła
+Szerokość
+Wąski (Q %1$.1f)
+Średni (Q %1$.1f)
+Szeroki (Q %1$.1f)
+Trzymaj punkty na nutach
+Poziom całości
+Co przeszkadza ci najbardziej?
+Czy coś jeszcze?
+Korektor jest wyłączony. Włącz go
+To zmieni:
+%1$s: z %2$d%% na %3$d%%
+Tak, zostaw
+Trochę więcej
+To za dużo
+Nie, cofnij
+Zostawiono
+Przywrócono jak było
+Cofnij wszystkie zmiany stąd
+Za mocno dudni
+Mętny lub niewyraźny
+Za mało basu
+Głosy są za ciche
+Zbyt cienki
+Jak przez telefon
+Za ostry lub męczący
+Głoski S syczą
+Zbyt stłumiony
+Czytelniej i wygodniej
+Wysoki kontrast
+Mierniki w błękicie i pomarańczu
+Rozmiar elementów
+Karty i przełącznik na dole
+Dwie kolumny na szerokich ekranach
+Przesuwaj między kartami
+Pokazuj wzmocnienie najpierw w procentach
+Zawsze pokazuj ułamki wzmocnienia
+Rozwiń wszystkie sekcje
+Zwiń wszystkie sekcje
+Otwiera się najpierw
+Pierwsza karta
+Szary
+Czerwona jaszczurka
+Zielony ekran
+Bursztynowy ekran
+Gierka kieszonkowa
+Neonowa noc
+Czerń z czerwonymi liniami
+Dzień i noc
+Zmieniaj razem z telefonem
+W trybie jasnym
+W trybie ciemnym
+Weź kolory ze zdjęcia
+Zapisz ten motyw do pliku
+Wczytaj motyw z pliku
+Zapisano motyw.
+Zastąp
+Ikona i dodatki
+Ikona aplikacji
+Twój telefon nie pozwolił na inną ikonę.
+Słupki na czerwieni
+Słupki na bieli
+Płyta
+Jaszczurka
+Śpi
+Nie śpi
+Chroni uszy
+Specjalne dni
+Krótki obraz na start
+Styl pokręteł
+Standardowy
+Cienki pierścień
+Neon
+Płyta
+Ser
+Zwinięta jaszczurka
+Świecąca rurka
+Obraz widma
+Słupki
+Fala
+Kropki
+Lampa lawa
+Miasto nocą
+Sonar
+Szczyt i średnia
+Wskazówka
+Wulkan
+Tańcząca jaszczurka
+Orkiestra jaszczurek
+Wrzący garnek
+Walka z bossem
+Pogoda
+CISZA
+Szczyt
+Średnia
+Zabawa
+Nic z tego nie jest potrzebne
+Aż do 11
+%1$.1f na 11
+Dźwięk suwaków i pokręteł
+Klik
+Klawisz
+Miękki
+Skrzypi
+Statystyki i nagrody
+Pokaż statystyki i nagrody
+Wzmocnienie włączone: %1$d h %2$d min
+Liczba włączeń: %1$d
+Ciasteczka z wróżbą: %1$d
+Głaskania jaszczurki: %1$d
+Usuń wszystko
+Nowa nagroda: %1$s
+★ %1$s: %2$s
+☆ %1$s: %2$s
+Cześć
+włącz wzmocnienie
+Stały bywalec
+włącz 50 razy
+Jeden album
+łącznie godzina
+Dzień i noc
+łącznie 24 godziny
+Łasuch
+otwórz 10 ciasteczek z wróżbą
+W przyjaźni z jaszczurką
+pogłaszcz jaszczurkę 25 razy
+Konfetti za nową nagrodę
+Małe niespodzianki
+Sąsiedzi zostali powiadomieni.
+Problemy jako haiku
+Otwórz ciasteczko z wróżbą
+Twoja wróżba
+Idź słuchać
+Otwórz moją muzykę
+Nie znaleziono aplikacji muzycznej.
+Autorzy
+Muzyka
+Mowa, filmy i gry
+Miejsca i sytuacje
+Efekty dźwiękowe
+Dla zabawy
+Podcast
+Wyraźniejsza mowa, mniej dudnienia
+Audiobook
+Miękki głos do długiego słuchania
+Film
+Czytelne dialogi z odrobiną głębi
+TV
+Gra
+Uderzenie i drobne detale
+Kroki
+Deszcz
+Samochód
+Przebija się przez szum drogi
+Na zewnątrz
+Przebija się przez wiatr i ruch
+Prysznic
+Przebija się przez szum wody
+Ciche pomieszczenie
+Telefon w kubku
+Telefon ekranem w dół
+Grube etui
+Mały głośnik Bluetooth
+Pomija bas, którego nie zagra
+Stare radio
+Tylko środek, jak w starym radiu
+Pokój obok
+Jakby muzyka grała za ścianą
+Pod wodą
+Jak pod wodą
+Głośność dla taty
+„Ścisz to!”
+Bibliotekarz
+Ćśśś.
+Winda
+Merkury
+Wenus
+Ziemia
+Mars
+Jowisz
+Saturn
+Uran
+Neptun
+Zmyślone. Nikt tam nie słyszał muzyki.
+Bez ikony
+Słuchawki
+Głośnik
+Nuta
+Film
+Książka
+Pad do gier
+Dom
+Księżyc
+Serce
+Główny kolor aplikacji
+Czerwony
+Pomarańczowy
+Żółty
+Zielony
+Niebieski
+Fioletowy
+Różowy
+Najlepsze do
+Wszystkiego
+Do głośników
+Do słuchawek
+Moja kolejność
+Ostatnio użyte
+Ulubione
+Preset dnia
+Moje presety
+Archiwum
+Więcej: %1$s
+Dodaj do ulubionych
+Usuń z ulubionych
+Posłuchaj przez 5 sekund
+Udostępnij jako tekst lub kod QR
+Przenieś do archiwum
+Wyjmij z archiwum
+Notatka
+Na przykład gdzie go używasz
+Ikona i kolor
+Folder
+Bez folderu
+Nowy folder
+Zmieszaj z innym presetem
+Zmieszaj %1$s z
+%1$s i %2$s
+Ustaw tylko krzywą
+Ustawia też basy i głosy
+%1$s i %2$s
+W górę
+W dół
+Zaskocz mnie
+Dodaj z tekstu
+Skopiowano preset
+Dodaj
+Dodano: %1$s
+Dodany preset
+Wybierz kilka
+Wybrane: %1$d
+Zmień kolejność
+Podobna głośność (szacunek)
+Zmieniaj stopniowo
+Usunięto: %1$s
+Usunięte presety: %1$d
+Udostępnij tekst
+Kod QR: %1$s
+Jak działają presety
+Dlaczego dźwięk się zmienił?
+Wybrana scena: „%1$s”
+%1$s, %2$s
+Znów twój dźwięk
+Wzmocnienie do %1$s
+Sprawdzanie: %1$s
+Wstrzymane na czas rozmowy
+Blokada rodzicielska jest włączona
+Wyłączone, bo nic nie grało
+przez %1$s
+przez rodzaj dźwięku: %1$s
+bo gra na: %1$s
+od %1$s do %2$s
+Moje sceny
+Gotowe sceny
+Samochód, wykład, audiobook, impreza i inne
+Zapisz obecny dźwięk jako scenę
+Zapisano scenę
+Inna scena ma już tę nazwę.
+Ostatnio używane: %1$s
+Zastąp obecnym dźwiękiem
+Usunięta scena
+Co ma pamiętać?
+Korektor, basy i efekty
+Głośność dzwonka, powiadomień i alarmu
+Wybierz co najmniej jedną rzecz.
+Wykład
+Muzyka klasyczna
+Impreza
+Szept
+Aparaty słuchowe
+Reguły
+Zmieniaj dźwięk wg aplikacji, urządzenia lub pory
+Wszystkie reguły są wstrzymane
+Teraz: %1$s
+Wstrzymaj wszystkie reguły
+Dodaj regułę
+%2$s, %1$s
+Zmień: %1$s
+Wypróbuj przez 10 sekund
+Włącz tę regułę
+Wyłącz tę regułę
+Zmień działanie
+Masz już tę regułę.
+Gdy gra aplikacja
+Dla rodzaju dźwięku
+Po podłączeniu urządzenia
+O porze dnia
+Muzyka
+Filmy i wideo
+Mowa
+Gry
+Od
+Do
+W które dni ma się zaczynać?
+Wybierz co najmniej jeden dzień.
+Co ma robić?
+Ustaw głośność multimediów
+Głośność multimediów %1$d%%
+Bez wzmocnienia
+Tylko na chwilę
+Wzmocnienie na czas, tryb gościa
+Wzmocnienie na określony czas
+Na jak długo?
+Zakończ wzmocnienie teraz (zostało %1$d min)
+Tryb gościa
+Tryb gościa jest włączony
+Rozmowy, głośność i przypomnienia
+Wstrzymuj podczas rozmów
+Wzmocnienie dla każdej głośności multimediów
+Przypomnij o odpoczynku dla uszu po
+Gdy nic nie gra
+Przypomnij mi
+Wyłącz wzmocnienie
+Nic nie grało przez
+Przypomnienia
+Łagodniejsze soprany
+Pora na krótką przerwę?
+Wzmocnienie wciąż jest włączone
+Blokada rodzicielska i limity
+Ogranicz wzmocnienie, z PIN-em, jeśli chcesz
+Blokada rodzicielska jest włączona
+Włącz blokadę rodzicielską
+Wyłącz blokadę rodzicielską
+Najwyższe wzmocnienie dla dziecka
+Blokada rodzicielska włączona. Reguły czekają.
+PIN
+Wybierz PIN
+Wpisz PIN jeszcze raz
+Blokada rodzicielska jest włączona
+Wpisz PIN, aby przejść dalej.
+PIN ma co najmniej 4 cyfry.
+To nie jest ten PIN.
+Za dużo prób. Odczekaj %1$d s.
+Ta scena pozwala najwyżej na %1$s.
+do %1$s
+udostępniony przez inne: %1$d
+Najwyższe wzmocnienie
+Bez własnego limitu
+Skopiuj dźwięk z innego urządzenia
+Współdziel dźwięk z innym urządzeniem
+Nie ma jeszcze innego urządzenia.
+Przywróć każdemu urządzeniu własny dźwięk
+Dźwięk dla nowych urządzeń
+Ogólny dźwięk dla tego typu
+Dźwięk, który mam teraz
+Bez zmian w dźwięku
+Polecenia z innych aplikacji
+Dla Taskera i podobnych aplikacji
+Zezwalaj na polecenia
+Kopiuj klucz
+Skopiowano klucz
+Polecenie z innej aplikacji: %1$s
+Co nowego
+Szukaj w ustawieniach
+Nie znaleziono ustawienia. Spróbuj innego słowa.
+Pomoc dla słuchu
+Łatwa konfiguracja, jedno ucho, przerwy
+Kopia zapasowa i zmiany
+Zwykle: %1$s\nTeraz: %2$s
+(zwykle %1$s)
+Przywróć
+Ustawienia jako tekst
+Dźwięk dla: %1$s
+Żadna aplikacja w tym telefonie nie przyjmie tekstu.
+Język tylko tej aplikacji.
+Kolory aplikacji.
+Wł.: +6,0 dB. Wył.: +6 dB.
+Tryb prosty
+Pokaż wszystko
+Mniej ruchomych obrazów
+Dalej nic?
+Głośność multimediów jest na zerze.
+Ustaw głośność multimediów na %1$d%%
+Głośność multimediów jest bardzo mała.
+Nie wyciszaj w trybie cichym
+Otwórz ustawienia Bluetooth
+Żadna aplikacja teraz nie gra.
+Naciśnij odtwarzanie
+Ustaw balans na środku
+Wyrównaj korektor na płasko
+Użyj %1$s, zaczynając od 0 dB
+Wznów wzmocnienie
+Odtwórz krótki testowy pomruk
+Otwórz ustawienia dźwięku telefonu
+Uruchom efekty od nowa
+Tworzenie efektów od nowa…
+Dziennik awarii
+Nie zapisano żadnej awarii.
+Bezpieczny start
+Uruchom normalnie
+Zostań w bezpiecznym starcie
+Wcześniejsze ustawienia
+%1$s, przed aktualizacją
+%1$s, przed przywróceniem
+Hasło
+Hasło (opcjonalne)
+Powtórz hasło
+Ten plik ma hasło.
+Błędne hasło albo uszkodzony plik.
+Zapisane presety korektora: %1$d
+Wybory dla pojedynczych aplikacji: %1$d
+Wygląd i wibracje (ustawienia: %1$d)
+Wszystko inne (ustawienia: %1$d)
+Nie do użycia i pominięte: %1$d
+Ta kopia nie zawiera ustawień.
+Telefon został zaktualizowany
+Pierwsze kroki
+Krok %1$d z %2$d
+Pomiń
+Krótki przewodnik do udostępnienia
+Łatwa konfiguracja
+Co sprawia ci trudność?
+Czy oboje uszu słyszy tak samo dobrze?
+W takim razie nic nie trzeba zmieniać.
+Czy jest lepiej?
+Zostaw tak
+Słyszenie jednym uchem
+Przypominaj o odpoczynku dla uszu
+Wróć do normy
+Cofnij wszystko
+Lekka
+Średnia
+Mocna
+Cicho i głośno
+Wyraźne głosy, lekko
+Wyraźne głosy, średnio
+Wyraźne głosy, mocno
+Sama rozmowa
+Wieczór filmowy
+Stała głośność
+Podbij ciche fragmenty
+Złagodź ostre dźwięki
+Barwa
+Neutralna
+Ciepła lub jasna
+Ciepło %1$d%%
+Jasno %1$d%%
+Pełnia
+Mniej mętnie %1$d%%
+Pełniej %1$d%%
+Powietrze
+Czyszczenie
+Dudnienie
+Stare nagranie
+Szczegóły basu
+Zwarty bas
+Bas sięga do około
+Mniej basu przy większym wzmocnieniu
+Pełniejszy bas przy cichym słuchaniu
+Szerokość
+Dla niskich nut, głosów i wysokich nut
+Niskie nuty
+Głosy
+Wysokie nuty
+Podnoś wzmocnienie powoli
+Obniż wzmocnienie po długim słuchaniu
+Po %1$d min
+Wzmocnienie wynosi teraz %1$s.
+Ochrona przed trzaskami
+Limiter
+Łagodny
+Normalny
+Głośny
+Zostaw zapas dla korektora
+Dla zaawansowanych
+Atak
+Powrót
+%1$.0f ms
+%1$.0f do %2$.0f Hz
+%1$s: odpoczywa, bo nic nie jest wzmacniane
+Zatrzymaj wszystkie dźwięki
+Start
+Poziom głośności
+Jeszcze nic.
+Najpierw włącz wzmocnienie.
+nieznane
+%1$d ms
+Lewa i prawa
+Lewa
+Prawa
+Obie strony
+Otwórz ustawienia ułatwień dostępu
+Tony
+Co odtworzyć
+Stały ton
+Przemiatanie od niskich do wysokich
+Opadający bas
+Znajdź brzęczenie
+Woda w głośniku
+Zostań tutaj
+Wysokość
+Najwyższe przydatne wzmocnienie
+Sprawdzanie %1$s.
+Wzmocnienie %1$s: naprawdę %2$s
+Ustaw %1$s jako maksymalne wzmocnienie
+Użyj tej krzywej
+Zmieniono korektor.
+Dostrój głośnik
+Porównaj swój słuch
+Słyszę
+Runda %1$d z %2$d
+Przed i po
+Nagraj oba
+Nagrywać mikrofonem?
+Nagrywanie. Prosimy o ciszę.
+Odtwórz bez wzmocnienia
+Odtwórz ze wzmocnieniem
+Opóźnienie Bluetooth
+Zmierz mikrofonem
+Nasłuch głośnika telefonu.
+Światło
+Włącz światło i sygnał
+Opóźnienie
+Słuchaj presetów
+Preset
+Odtwórz oryginał
+Odtwórz z presetem
+Użyj tego presetu
+Pierwsze
+Drugie
+Odtwórz pierwsze
+Odtwórz drugie
+%1$s: korektor wyłączony
+Trening słuchu
+Odtwórz zmienione
+Głęboki bas (%1$s)
+Wyższy bas (%1$s)
+Środek (%1$s)
+Obecność (%1$s)
+Soprany (%1$s)
+Dobrze: %1$d z %2$d.
+Dobrze!
+To było: %1$s.
+Następne pytanie
+Graj razem
+Mniej basu
+Mniej głosów
+Gotowe. Włącz teraz swoją muzykę.
+Przywróć mój korektor
+Metronom i ton do strojenia
+Trzymaj rytm i strój instrumenty
+Włącz metronom
+Uderzeń na minutę
+Uderzeń w takcie
+Włącz ton do strojenia
+Dźwięk
+A nastrojone na
+Mała klawiatura
+Zagraj kilka nut
+Brzmienie
+Oktawa
+Miękki
+Organy
+Szarpane
+Miękki szum
+Rodzaj
+Głęboki, jak daleki wiatr
+Równy, jak deszcz
+Jasny, jak wodospad
+Zatrzymaj po
+Dokąd idzie dźwięk
+Gra na: %1$s
+Zwykła częstotliwość próbkowania Androida: %1$s
+Częstotliwości zgłaszane przez to wyjście: %1$s
+Liczby kanałów: %1$s
+Od tyłu
+Drugi efekt
+Sortuj według
+Od najnowszych
+Od najstarszych
+Od najdłuższych
+Zrób własny efekt
+Słuchaj podczas zmian
+Posłuchaj nagrania z góry
+Wysokość głosu
+Stary telefon
+Zapisz jako mój efekt
+Zmień zapisany efekt
+Usuń zapisany efekt
+Zmień nazwę lub przytnij
+Przytnij
+Od
+Do
+To nagranie jest za krótkie, by je przyciąć.
+%1$s (przycięte)
+%1$.1f s
+Pokrętło pulsuje w rytm muzyki
+Wibruj w rytm basu
+Zagraj melodię
+Ciągle wracasz do tej krzywej
+Przenieś na inny telefon kodem QR
+Ustawienia z tekstu
+Płaski
+Basy
+Głęboki
+Soprany
+Wokal
+Rock
+Pop
+Hip-hop
+R&B
+Jazz
+Blues
+Klasyczna
+Fortepian
+Akustyczna
+Folk
+Country
+Latynoska
+Dance
+Elektroniczna
+Heavy metal
+Lounge
+Mały pokój
+Duży pokój
+Sala
+Noc
+Wył.
+Lekka
+Średnia
+Mocna
+Kolor motywu
+Czerwony
+Pomarańczowy
+Żółty
+Zielony
+Niebieski
+Fioletowy
+Biały
+Wył.
+Poświata
+Pulsująca poświata
+Gładka
+Linie
+Splot
+Kropki
+Mały
+Średni
+Duży
+Najbliższa
+Lewa
+Prawa
+Pokrętła
+Słupki
+Okrągłe pokrętło
+Duży pasek
+Normalny
+Duży
+Bardzo duży
+Czerwony
+Pomarańczowy
+Żółty
+Limonka
+Zielony
+Morska zieleń
+Cyjan
+Błękit nieba
+Niebieski
+Fioletowy
+Różowy
+Różany
+Bardzo jasny
+Światło
+Średni
+Ciemny
+Bardzo ciemny
+Efekt zawołał.\nOdpowiedziała cisza.\nSpróbuj inaczej.
+Pieśń bez skrzydeł:\ntelefon mocno trzyma drzwi\ni nie mówi czemu.
+Bas miał zakwitnąć.\nInna aplikacja przyszła\ni zerwała kwiat.
+Spokojna woda.\nSuwak rusza, dźwięk drzemie.\nNiżej jest powód.
+Zapomniana piosenka zaraz cię odnajdzie.
+Najlepsza głośność to ta, której nie zauważasz.
+Komuś obok też spodobałaby się ta piosenka. Najpierw zapytaj.
+Cisza między utworami też należy do albumu.
+Sąsiedzi o tobie myślą. Trochę przycisz.
+To dobry dzień, by posłuchać albumu od początku do końca.
+Więcej basu tego nie rozwiąże. Ale może pomóc.
+Wkrótce pominiesz piosenkę i tego pożałujesz.
+Daj uszom odpocząć dziesięć minut. Daleko cię zaniosły.
+Jaszczurka życzy ci dobrze.
+Następna piosenka będzie lepsza od poprzedniej.
+Wielkie rzeczy zaczynają się od 0 dB.
+Z wielką pewnością zanucisz złe słowa.
+Stary ulubieniec brzmi jak nowy na innych słuchawkach.
+Kto wzmacnia wszystko, nie słyszy nic. Zostaw trochę ciszy.
+Naładuj dziś słuchawki.
+Twoja szczęśliwa częstotliwość to 440 Hz.
+Cichy instrument w tle czeka na ciebie.
+Tańcz, jakby patrzył pływający przycisk.
+To ciasteczko nie ma kalorii ani trackerów.
+Basowy|bas|dudniący|mocny|perkusja
+Głęboki|sub|niski|dudnienie
+Ciepły|przytulny|pełny
+Wyraźny|głos|mowa|wokal|detal|obecność
+Jasny|soprany|ostry|rześki|zwiewny|blask
+Miękki|łagodny|ciemny|delikatny|gładki|relaks|sen
+Lekki|cienki|chudy|blaszany
+Cichy|spokojny|mała głośność
+Równy|płaski|neutralny|zwykły|naturalny
+Trudno zrozumieć mowę
+Wysokie dźwięki są za ciche, np. ptaki lub dzwonki
+Niskie dźwięki są za ciche, np. bębny
+Ostre dźwięki sprawiają ból
+Tak albo nie wiem
+Lewe ucho słyszy słabiej
+Prawe ucho słyszy słabiej
+Słyszę tylko na jedno ucho

@@ -1,0 +1,1134 @@
+loa
+tai nghe có dây
+Bluetooth
+Đang bật cho %1$s
+Đang tắt cho %1$s
+Nghe âm gốc
+Nghe âm khuếch đại
+%1$+.1f dB
+%1$d%%
+%1$s Hz
+%1$s kHz
+Âm lượng nội dung
+Giảm %1$s
+Tăng %1$s
+Tên
+Sao chép đường cong
+Dán đường cong
+Đã sao chép đường cong
+Bảng nhớ tạm không có đường cong GraphicEQ.
+Tăng âm trầm
+Bộ tạo âm vòm
+Mức khuếch đại tối đa
+Hẹn giờ tắt
+%1$d phút
+%1$s: %2$s
+Khuếch đại đang tắt
+Khuếch đại %1$+.1f dB
+%1$s, tắt sau %2$d phút
+Tắt
+Điều khiển khuếch đại
+Phương thức khuếch đại
+Tự động
+Tiêu chuẩn (LoudnessEnhancer)
+Nâng cao (DynamicsProcessing)
+Đang dùng: %1$s.
+Bạn có nghe thấy khuếch đại không?
+Có
+Không, đổi phương thức
+Bắt đầu kiểm tra âm thanh
+Dừng
+Mức trực tiếp
+Gốc
+Khuếch đại
+Hãy bật khuếch đại rồi bắt đầu kiểm tra.
+Đo được: %1$s, đã đặt: %2$s.
+Khuếch đại đang hoạt động.
+Bài kiểm tra âm thanh cần micrô.
+Được rồi, cảm ơn!
+Đã chuyển sang phương thức khác
+Đặt %1$s
+Tôi sẽ tự chỉnh
+Rất tiếc, điện thoại này cần được sửa lỗi
+Để sau
+Báo cáo sự cố
+Sao chép
+Mở GitHub
+Đã sao chép báo cáo
+Mở ứng dụng để vượt quá +12 dB.
+Nút nổi
+Vượt quá +12 dB?
+Cho phép
+Giữ ở +12 dB
+Mẫu đã lưu của tôi
+Nhập mẫu
+Xuất mẫu
+Dùng
+Thay bằng đường cong hiện tại
+Đổi tên
+Bạn chưa lưu mẫu nào.
+Đã có mẫu khác dùng tên đó.
+Không dùng được tệp đó.
+Đã xuất mẫu
+Số mẫu đã nhập: %1$d
+Âm siêu trầm
+Giới thiệu về %1$s
+Giọng nói rõ
+Đã tạm dừng khuếch đại
+Bật
+Dừng
+Nhớ mức khuếch đại
+Cường độ âm trầm
+Độ mạnh của rung
+Đen và đỏ
+Sáng
+Tối
+Sáng hoặc tối theo điện thoại
+Ngôn ngữ
+Giống điện thoại
+Thanh phổ âm
+Tiếp tục
+Hỏi và đáp
+Quyền
+Mã nguồn
+Giấy phép: AGPL-3.0-or-later
+Không bắt buộc. Chỉ dành cho nút nổi.
+Do Android thêm vào, ứng dụng này không dùng.
+Mẹo cho điện thoại này
+Cài đặt ứng dụng
+Khởi động nền
+Nút nổi
+Nội dung
+Ứng dụng đang phát
+Chuông
+Thông báo
+Báo thức
+Cuộc gọi
+Ứng dụng
+Mở
+Tạm dừng hoặc tiếp tục khuếch đại
+Khuếch đại %1$s
+Âm lượng của %1$s
+Bỏ %1$s
+Chọn ứng dụng để khuếch đại
+Với tới nhiều ứng dụng hơn
+Quyền truy cập dữ liệu sử dụng
+Sao chép lệnh
+Đã sao chép lệnh
+Cho các ứng dụng chưa có lựa chọn riêng.
+Thêm ứng dụng
+Đang phát
+Hiện bảng
+Phím âm lượng
+Mở bảng này bằng phím âm lượng
+Lối tắt phím âm lượng
+Thanh trượt
+Thanh trượt đôi
+Cho phép quyền Không làm phiền
+Kiểu bảng
+Màu
+Ánh sáng
+Họa tiết
+Kích thước
+Bên
+Chuyển %1$s lên
+Chuyển %1$s xuống
+Thêm %1$s
+Bước của nút khuếch đại
+Bước của nút âm lượng
+Tắt tiếng nội dung ở chế độ im lặng
+Độ tăng theo dB
+Số dải
+Của điện thoại này (%1$d)
+Dòng thời gian rung
+Nghỉ
+Yếu
+Vừa
+Mạnh
+Thử
+Xóa hết
+Sửa
+Hãy vẽ gì đó trước.
+Bạn chưa lưu mẫu rung nào.
+Khi khuếch đại bật
+Khi khuếch đại tắt
+Khi khuếch đại chạm giới hạn
+Ghi âm
+Dừng ghi
+Hiệu ứng
+Không có
+Robot
+Trầm
+Cao
+Tiếng vang
+Lo-fi
+%1$s (%2$d:%3$02d)
+Phát
+Đã lưu bản ghi
+Tính năng đổi giọng cần micrô.
+Xóa tất cả bản ghi
+Không thể hoàn tác việc này.
+Phát các mẫu rung bạn tạo.
+Về bố cục ban đầu
+Điều khiển khuếch đại
+Nút âm lượng nhanh
+Thanh trình phát ở dưới
+Âm trầm và âm vòm
+Mẫu bộ chỉnh âm
+Nút của bảng
+Chọn tất cả ứng dụng
+Áp dụng
+Tắt và khôi phục tất cả
+phát cùng
+chưa áp dụng
+sẽ được khôi phục
+Xong
+Xong
+Dùng Shizuku
+Hỏi trước khi vượt quá +12 dB
+Khuếch đại
+Tối đa, âm trầm, phương thức
+Âm lượng
+Chế độ im lặng, độ lớn mỗi bước
+Ứng dụng và công cụ
+Điều khiển nổi
+Giao diện và cảm giác
+Ngôn ngữ, giao diện, bố cục, rung
+Trợ giúp và giới thiệu
+Thêm tùy chọn bộ chỉnh âm
+Chọn và sắp xếp
+Màu, ánh sáng, họa tiết, kích thước, bên
+Mở bảng, chuyển bài
+Đã mở rộng
+Đã thu gọn
+Cách với tới nhiều ứng dụng hơn
+Sắp xếp các thẻ và trang Khuếch đại
+Phím âm lượng điều khiển ứng dụng đang mở
+Thẻ
+Thứ tự của Khuếch đại, Bộ chỉnh âm và Kiểm tra
+Trang Khuếch đại
+Hẹn giờ tắt và nhớ khuếch đại
+Hẹn giờ: %1$s · Nhớ: %2$s
+Bật
+Âm lượng
+Đen AMOLED
+Màu hình nền
+Nửa đêm
+Rừng
+Mận
+Hoàng hôn
+Kem
+Giao diện của tôi
+Nền và màu chính
+Nền
+Đen AMOLED
+Đen với thẻ xám
+Xám đậm
+Xanh nửa đêm
+Xanh rừng
+Mận
+Cà phê
+Sáng
+Kem
+Màu hình nền, tối
+Màu hình nền, sáng
+Màu chính
+Sắc độ
+Tùy chỉnh
+Thanh trượt dải
+Chỉnh tinh một dải
+Chiều cao thanh trượt dải
+Sắp xếp trang Bộ chỉnh âm
+Các phần của trang
+Di chuyển, ẩn hoặc đưa chúng trở lại
+Thẻ nội dung
+Nút và thanh trống
+Viền thẻ
+Chữ
+Chữ nhỏ
+Chữ trên màu chính
+Nền bảng
+Nút và thanh trống của bảng
+Thanh và ánh sáng của bảng
+Chữ của bảng
+Nền nút nổi
+Viền nút nổi
+Chữ nút nổi
+Nền tiện ích
+Chữ tiện ích
+Mức khuếch đại trên tiện ích
+Màu bảng và nút (hex)
+Màu núm và thanh (hex)
+Màu nút nổi và tiện ích (hex)
+Đưa mọi màu về tự động
+Tự động
+Tông màu
+Độ đậm
+Độ sáng
+Dễ đọc.
+Chạm để phát nhạc
+Đang phát
+Giao diện có sẵn
+Màu trang (hex)
+Nền, thẻ, nút và chữ
+Khuếch đại, âm trầm, bộ chỉnh âm và phổ âm
+Bảng âm thanh, nút nổi và tiện ích
+Tạm ẩn
+Tắt
+Mở %1$s
+Mẫu rung đã lưu của tôi
+Dùng ngôn ngữ của điện thoại
+Đặt lại ứng dụng
+Xóa và khởi động lại
+Cân bằng
+Trái %1$d%%
+Phải %1$d%%
+Giữa
+Lưu mọi cài đặt
+Khôi phục cài đặt
+Đã lưu cài đặt
+Thay và khởi động lại
+Hình tròn
+Vuông bo góc
+Hình vuông
+Giọt nước
+Tạm dừng khuếch đại
+Nhỏ
+Bình thường
+Chi tiết
+Mở ứng dụng
+Mở bảng âm thanh
+Không làm gì
+Tắt hoặc bật tiếng nội dung
+Hiện tất cả
+Ẩn chi tiết
+Không hiện
+DownBooster đang bật
+Tạm dừng nhạc
+Điện thoại này không thể làm giọng nói rõ hơn.
+Giọng nói rõ đang bật
+Giọng nói rõ đang tắt
+Khuếch đại và bộ chỉnh âm sẽ dừng.
+Các mẫu để chuyển qua lại
+Giữ: âm gốc
+Hãy bật khuếch đại trước.
+Đổi nút này
+Giá trị từ 0 đến 200
+Hỏi trước khi tắt
+Hình, chạm, vuốt, vị trí
+Hình dạng
+Độ rõ khi không dùng
+Rõ hoàn toàn
+Chạm hai lần
+Vuốt để đổi mẫu
+Vị trí riêng cho mỗi ứng dụng
+Thông báo
+Kích thước, nút, màn hình khóa
+Kích thước
+Khi chạm vào thông báo
+Trên màn hình khóa
+Tắt sau 30 phút
++10 phút
+Ô và tiện ích
+Giữ ô, tiện ích trong suốt
+Giữ ô để mở ứng dụng
+Cử chỉ
+Lắc, úp mặt xuống
+Lắc để tắt tiếng
+Úp mặt xuống
+Cả hai phím âm lượng
+Bộ chỉnh âm nhỏ
+Khóa bố cục
+Luôn mở
+%1$d s
+đang dùng
+Chép sang đây
+Hẹn giờ tắt chờ hết bài
+Âm trầm
+Giọng nói và nhạc cụ
+Âm bổng
+%1$s, %2$s
+Tiếng rền
+Lực đánh
+Độ đầy
+Độ rõ
+Lấp lánh
+nhiều hơn hẳn
+nhiều hơn rõ rệt
+nhiều hơn một chút
+ít hơn hẳn
+ít hơn rõ rệt
+ít hơn một chút
+%1$s, %2$s: %3$s
+Phẳng
+Đường cong bộ chỉnh âm: %1$s
+Làm lại
+Tai trái
+Tai phải
+Công cụ đường cong
+Giải thích đường cong này
+So với đường cong khác
+20 đường cong gần nhất
+Đổi toàn bộ đường cong
+Lấy một phần của đường cong khác
+Khóa các dải
+Di chuyển các dải cùng nhau
+Đường cong riêng cho trái và phải
+Một đường cong cho cả hai tai
+Hiển thị và cỡ bước
+Đường nét đứt: %1$s
+So sánh
+Nghe đường cong kia
+Thôi so sánh
+Đường cong của bạn
+Làm mượt
+Giảm một nửa
+Lật ngược
+Đổi chỗ trầm và bổng
+Đặt mọi dải về 0
+Lấy từ
+Không có
+Bước 0.1 dB
+Màu cho âm trầm, giọng và âm bổng
+Đường điện thoại thực sự phát
+Hiện nhạc trong các thanh
+Số bộ lọc chính xác tìm thấy: %1$d
+Dùng để hiệu chỉnh tai nghe
+Dùng làm điểm chính xác (thay điểm của bạn)
+Khớp vào dải chỉnh âm của tôi (kém chính xác hơn)
+không có
+tắt
+Dùng hiệu chỉnh
+Chưa có hiệu chỉnh.
+Dán hiệu chỉnh đã sao chép
+Chọn tệp
+Bỏ hiệu chỉnh
+Tai nghe của tôi
+Điểm
+không có
+%1$d, tại %2$s, %3$s
+%1$s, nốt %2$s
+Thêm điểm
+Xóa điểm này
+Hình dạng
+Đồi
+Mọi thứ bên dưới
+Mọi thứ bên trên
+Vị trí
+Cường độ
+Độ rộng
+Hẹp (Q %1$.1f)
+Vừa (Q %1$.1f)
+Rộng (Q %1$.1f)
+Giữ điểm trên nốt nhạc
+Mức của toàn bộ
+Điều gì làm bạn khó chịu nhất?
+Còn gì nữa không?
+Bộ chỉnh âm đang tắt. Bật lên
+Sẽ thay đổi:
+%1$s: từ %2$d%% thành %3$d%%
+Có, giữ lại
+Thêm chút nữa
+Quá nhiều rồi
+Không, trả lại
+Đã giữ
+Đã trả lại như trước
+Hoàn tác mọi thứ tôi đổi ở đây
+Ù quá
+Đục hoặc không rõ
+Thiếu âm trầm
+Giọng nói quá nhỏ
+Mỏng quá
+Như nghe qua điện thoại
+Chói hoặc mệt tai quá
+Âm S bị xì
+Tối và bí quá
+Dễ nhìn và dễ dùng hơn
+Tương phản cao
+Vạch đo màu xanh dương và cam
+Cỡ điều khiển
+Thẻ và công tắc ở dưới
+Hai cột trên màn hình rộng
+Vuốt để chuyển thẻ
+Hiện khuếch đại theo phần trăm trước
+Luôn hiện số thập phân của khuếch đại
+Mở mọi thẻ
+Đóng mọi thẻ
+Mở đầu tiên
+Thẻ đầu
+Xám
+Thằn lằn đỏ
+Màn hình xanh lá
+Màn hình hổ phách
+Máy game cầm tay
+Đêm neon
+Đen vạch đỏ
+Ngày và đêm
+Đổi theo điện thoại
+Ở chế độ sáng
+Ở chế độ tối
+Lấy màu từ một bức ảnh
+Lưu giao diện này ra tệp
+Nạp giao diện từ tệp
+Đã lưu giao diện.
+Thay thế
+Biểu tượng và thêm thắt
+Biểu tượng ứng dụng
+Điện thoại không cho dùng biểu tượng khác.
+Vạch trên nền đỏ
+Vạch trên nền trắng
+Đĩa than
+Thằn lằn
+Đang ngủ
+Đang thức
+Đang che tai
+Ngày đặc biệt
+Hình mở đầu ngắn
+Kiểu núm xoay
+Tiêu chuẩn
+Vòng mảnh
+Neon
+Đĩa than
+Phô mai
+Thằn lằn cuộn tròn
+Ống phát sáng
+Hình của phổ âm
+Thanh
+Sóng
+Chấm
+Đèn dung nham
+Thành phố về đêm
+Sonar
+Đỉnh và trung bình
+Kim
+Núi lửa
+Thằn lằn nhảy múa
+Dàn nhạc thằn lằn
+Nồi đang sôi
+Đánh trùm
+Thời tiết
+TĨNH LẶNG
+Đỉnh
+Trung bình
+Cho vui
+Ở đây không có gì bắt buộc
+Lên tới 11
+%1$.1f trên 11
+Tiếng của thanh trượt và núm
+Tách
+Phím
+Êm
+Cần tra dầu
+Thống kê và giải thưởng
+Hiện thống kê và giải thưởng
+Khuếch đại đã bật: %1$d giờ %2$d phút
+Số lần bật: %1$d
+Bánh quy may mắn: %1$d
+Số lần vuốt thằn lằn: %1$d
+Xóa tất cả
+Giải mới: %1$s
+★ %1$s: %2$s
+☆ %1$s: %2$s
+Xin chào
+bật khuếch đại
+Khách quen
+bật 50 lần
+Một album
+tổng cộng một giờ
+Ngày và đêm
+tổng cộng 24 giờ
+Hảo ngọt
+mở 10 bánh quy may mắn
+Bạn của thằn lằn
+vuốt thằn lằn 25 lần
+Hoa giấy khi có giải mới
+Bất ngờ nho nhỏ
+Hàng xóm đã được thông báo.
+Sự cố dạng thơ haiku
+Mở bánh quy may mắn
+Vận may của bạn
+Đi nghe thôi
+Mở nhạc của tôi
+Không tìm thấy ứng dụng nhạc.
+Ghi công
+Âm nhạc
+Lời nói, phim và game
+Nơi chốn và tình huống
+Hiệu ứng âm thanh
+Cho vui thôi
+Podcast
+Lời nói rõ hơn, bớt tiếng rền
+Sách nói
+Giọng êm để nghe lâu
+Phim
+Lời thoại rõ, có chiều sâu
+TV
+Game
+Va chạm và chi tiết nhỏ
+Tiếng bước chân
+Mưa
+Ô tô
+Nổi bật giữa tiếng ồn đường
+Ngoài trời
+Nổi bật giữa gió và xe cộ
+Vòi sen
+Nổi bật giữa tiếng nước
+Phòng yên tĩnh
+Điện thoại trong cốc
+Điện thoại úp mặt
+Ốp dày
+Loa Bluetooth nhỏ
+Bỏ âm trầm mà loa không phát được
+Radio cũ
+Chỉ dải giữa, như radio cũ
+Phòng bên
+Như nhạc phát sau bức tường
+Dưới nước
+Như thể bạn đang ở dưới nước
+Âm lượng của bố
+"Vặn nhỏ xuống!"
+Thủ thư
+Suỵt.
+Thang máy
+Sao Thủy
+Sao Kim
+Trái Đất
+Sao Hỏa
+Sao Mộc
+Sao Thổ
+Sao Thiên Vương
+Sao Hải Vương
+Bịa ra đấy. Chưa ai từng nghe nhạc ở đó.
+Không biểu tượng
+Tai nghe
+Loa
+Nốt nhạc
+Phim
+Sách
+Tay cầm game
+Ngôi nhà
+Mặt trăng
+Trái tim
+Màu chính của ứng dụng
+Đỏ
+Cam
+Vàng
+Xanh lá
+Xanh dương
+Tím
+Hồng
+Hợp nhất cho
+Mọi thứ
+Cho loa
+Cho tai nghe
+Thứ tự của tôi
+Dùng gần đây
+Yêu thích
+Mẫu của ngày
+Mẫu của tôi
+Kho lưu trữ
+Thêm cho %1$s
+Thêm vào yêu thích
+Bỏ khỏi yêu thích
+Nghe thử 5 giây
+Chia sẻ dạng chữ hoặc mã QR
+Chuyển vào kho lưu trữ
+Lấy ra khỏi kho lưu trữ
+Ghi chú
+Ví dụ: bạn dùng nó ở đâu
+Biểu tượng và màu
+Thư mục
+Không thư mục
+Thư mục mới
+Trộn với mẫu khác
+Trộn %1$s với
+%1$s và %2$s
+Chỉ đặt đường cong chỉnh âm
+Đặt cả âm trầm và giọng nói
+%1$s và %2$s
+Chuyển lên
+Chuyển xuống
+Chọn ngẫu nhiên
+Thêm từ văn bản
+Đã sao chép mẫu
+Thêm
+Đã thêm: %1$s
+Mẫu đã thêm
+Chọn nhiều mục
+Đã chọn: %1$d
+Đổi thứ tự
+Độ to tương đương (ước tính)
+Đổi dần dần
+Đã xóa: %1$s
+Số mẫu đã xóa: %1$d
+Chia sẻ văn bản
+Mã QR của %1$s
+Cách dùng mẫu
+Sao âm thanh thay đổi?
+Bạn đã chọn ngữ cảnh “%1$s”
+%1$s, %2$s
+Đã về âm thanh riêng của bạn
+Khuếch đại đến %1$s
+Đang thử: %1$s
+Tạm dừng khi có cuộc gọi
+Khóa trẻ em đang bật
+Đã tắt vì không có gì phát
+vì %1$s
+do loại âm thanh: %1$s
+vì đang phát trên %1$s
+từ %1$s đến %2$s
+Ngữ cảnh của tôi
+Ngữ cảnh có sẵn
+Ô tô, bài giảng, sách nói, tiệc và hơn nữa
+Lưu âm thanh hiện tại thành ngữ cảnh
+Đã lưu ngữ cảnh
+Đã có ngữ cảnh khác trùng tên.
+Dùng gần đây: %1$s
+Thay bằng âm thanh hiện tại
+Một ngữ cảnh đã xóa
+Cần nhớ những gì?
+Bộ chỉnh âm, âm trầm và hiệu ứng
+Âm lượng chuông, thông báo và báo thức
+Hãy chọn ít nhất một mục.
+Bài giảng
+Nhạc cổ điển
+Tiệc
+Thì thầm
+Máy trợ thính
+Quy tắc
+Đổi âm thanh theo ứng dụng, thiết bị hoặc giờ
+Mọi quy tắc đang tạm dừng
+Hiện tại: %1$s
+Tạm dừng mọi quy tắc
+Thêm quy tắc
+%2$s, %1$s
+Sửa: %1$s
+Thử trong 10 giây
+Bật quy tắc này
+Tắt quy tắc này
+Đổi việc nó làm
+Bạn đã có quy tắc này.
+Khi một ứng dụng phát
+Cho một loại âm thanh
+Khi một thiết bị được kết nối
+Vào một giờ trong ngày
+Âm nhạc
+Phim và video
+Lời nói
+Game
+Từ
+Đến
+Bắt đầu vào những ngày nào?
+Hãy chọn ít nhất một ngày.
+Nó nên làm gì?
+Đặt âm lượng nội dung
+Âm lượng nội dung %1$d%%
+Không khuếch đại
+Chỉ trong một lúc
+Khuếch đại theo thời gian, chế độ khách
+Khuếch đại trong thời gian đặt
+Trong bao lâu?
+Kết thúc khuếch đại ngay (còn %1$d phút)
+Chế độ khách
+Chế độ khách đang bật
+Cuộc gọi, âm lượng và nhắc nhở
+Tạm dừng khi gọi điện
+Mỗi mức âm lượng một mức khuếch đại
+Nhắc tôi cho tai nghỉ sau
+Khi không có gì phát
+Nhắc tôi
+Tắt khuếch đại
+Không phát gì trong
+Nhắc nhở
+Âm bổng dịu hơn
+Nghỉ một chút nhé?
+Khuếch đại vẫn đang bật
+Khóa trẻ em và giới hạn
+Giới hạn khuếch đại, có thể dùng PIN
+Khóa trẻ em đang bật
+Bật khóa trẻ em
+Tắt khóa trẻ em
+Khuếch đại cao nhất cho trẻ
+Khóa trẻ em đang bật. Quy tắc tạm chờ.
+PIN
+Chọn mã PIN
+Nhập lại PIN
+Khóa trẻ em đang bật
+Nhập PIN để tiếp tục.
+PIN có ít nhất 4 chữ số.
+PIN không đúng.
+Thử quá nhiều lần. Đợi %1$d giây.
+Ngữ cảnh này chỉ cho phép tối đa %1$s.
+tối đa %1$s
+được người khác chia sẻ: %1$d
+Khuếch đại cao nhất
+Không có giới hạn riêng
+Chép âm thanh từ thiết bị khác
+Dùng chung âm thanh với thiết bị khác
+Chưa có thiết bị nào khác.
+Cho mỗi thiết bị âm thanh riêng trở lại
+Âm thanh cho thiết bị mới
+Âm thanh chung theo loại thiết bị
+Âm thanh tôi đang có
+Không thay đổi âm thanh
+Lệnh từ ứng dụng khác
+Cho Tasker và ứng dụng tương tự
+Cho phép lệnh
+Sao chép khóa
+Đã sao chép khóa
+Lệnh từ ứng dụng khác: %1$s
+Có gì mới
+Tìm trong cài đặt
+Không tìm thấy cài đặt. Hãy thử từ khác.
+Hỗ trợ nghe
+Thiết lập dễ, một tai, cho tai nghỉ
+Sao lưu và thay đổi
+Bình thường: %1$s\nHiện tại: %2$s
+(bình thường là %1$s)
+Trả lại
+Cài đặt dạng văn bản
+Âm thanh cho: %1$s
+Không có ứng dụng nào trên máy nhận được văn bản.
+Chỉ ngôn ngữ của ứng dụng này.
+Màu của ứng dụng.
+Bật: +6.0 dB. Tắt: +6 dB.
+Chế độ đơn giản
+Hiện tất cả
+Ít hình chuyển động hơn
+Vẫn không có gì?
+Âm lượng nội dung đang ở mức 0.
+Đặt âm lượng nội dung thành %1$d%%
+Âm lượng nội dung rất nhỏ.
+Thôi tắt tiếng ở chế độ im lặng
+Mở cài đặt Bluetooth
+Hiện không có ứng dụng nào đang phát.
+Bấm phát
+Đưa cân bằng về giữa
+Đưa bộ chỉnh âm về phẳng
+Dùng %1$s, bắt đầu từ 0 dB
+Tiếp tục khuếch đại
+Phát tiếng ù thử ngắn
+Mở cài đặt âm thanh của điện thoại
+Khởi động lại hiệu ứng
+Đang tạo lại hiệu ứng…
+Nhật ký sự cố
+Chưa ghi nhận sự cố nào.
+Khởi động an toàn
+Khởi động bình thường
+Ở lại chế độ an toàn
+Cài đặt trước đây
+%1$s, trước khi cập nhật
+%1$s, trước khi khôi phục
+Mật khẩu
+Mật khẩu (không bắt buộc)
+Nhập lại mật khẩu
+Tệp này có mật khẩu.
+Sai mật khẩu, hoặc tệp bị hỏng.
+Mẫu bộ chỉnh âm đã lưu: %1$d
+Lựa chọn cho từng ứng dụng: %1$d
+Giao diện và rung (số cài đặt: %1$d)
+Mọi thứ khác (số cài đặt: %1$d)
+Không dùng được và đã bỏ qua: %1$d
+Bản sao lưu này không có cài đặt nào.
+Điện thoại của bạn đã được cập nhật
+Những bước đầu
+Bước %1$d/%2$d
+Bỏ qua
+Hướng dẫn ngắn để chia sẻ
+Thiết lập dễ
+Bạn thấy khó điều gì?
+Hai tai bạn có nghe như nhau không?
+Vậy thì không cần đổi gì.
+Có hay hơn không?
+Giữ lại
+Nghe bằng một tai
+Nhắc tôi cho tai nghỉ
+Về bình thường
+Hoàn tác tất cả
+Nhẹ
+Vừa
+Mạnh
+Nhỏ và to
+Giọng nói rõ, nhẹ
+Giọng nói rõ, vừa
+Giọng nói rõ, mạnh
+Chỉ trò chuyện
+Đêm xem phim
+Âm lượng đều
+Nâng phần nhỏ
+Làm dịu âm chói
+Âm sắc
+Trung tính
+Ấm hoặc sáng
+Ấm %1$d%%
+Sáng %1$d%%
+Độ đầy
+Bớt đục %1$d%%
+Đầy hơn %1$d%%
+Độ thoáng
+Làm sạch
+Tiếng rền
+Bản ghi cũ
+Chi tiết âm trầm
+Trầm gọn
+Âm trầm lên tới khoảng
+Giảm trầm khi khuếch đại tăng
+Trầm đầy hơn khi âm lượng nhỏ
+Độ rộng
+Cho nốt thấp, giọng và nốt cao
+Nốt thấp
+Giọng
+Nốt cao
+Tăng khuếch đại từ từ
+Hạ khuếch đại sau khi nghe lâu
+Sau %1$d phút
+Khuếch đại hiện là %1$s.
+Chống rè
+Bộ giới hạn
+Nhẹ
+Bình thường
+To
+Chừa chỗ cho bộ chỉnh âm
+Cho người rành
+Attack
+Release
+%1$.0f ms
+%1$.0f đến %2$.0f Hz
+%1$s: đang nghỉ vì không khuếch đại gì
+Dừng mọi âm thanh
+Bắt đầu
+Độ to
+Chưa có gì.
+Hãy bật khuếch đại trước.
+không rõ
+%1$d ms
+Trái và phải
+Trái
+Phải
+Cả hai bên
+Mở cài đặt trợ năng
+Âm đơn
+Phát gì
+Âm đều
+Quét từ thấp lên cao
+Âm trầm đi xuống
+Tìm tiếng rè rung
+Nước trong loa
+Giữ ở đây
+Độ cao
+Mức khuếch đại hữu ích cao nhất
+Đang thử %1$s.
+Khuếch đại %1$s: thực tế %2$s
+Đặt %1$s làm khuếch đại tối đa
+Dùng đường cong này
+Đã đổi bộ chỉnh âm.
+Chỉnh loa
+So sánh thính lực
+Tôi nghe thấy
+Vòng %1$d/%2$d
+Trước và sau
+Ghi cả hai
+Ghi bằng micrô?
+Đang ghi. Xin giữ yên lặng.
+Phát không khuếch đại
+Phát có khuếch đại
+Độ trễ Bluetooth
+Đo bằng micrô
+Đang nghe loa của điện thoại.
+Đèn
+Bật đèn và tiếng bíp
+Độ trễ
+Nghe thử mẫu
+Mẫu
+Phát âm gốc
+Phát với mẫu
+Dùng mẫu này
+Thứ nhất
+Thứ hai
+Phát bản thứ nhất
+Phát bản thứ hai
+%1$s: tắt bộ chỉnh âm
+Luyện tai
+Phát bản đã đổi
+Trầm sâu (%1$s)
+Trầm trên (%1$s)
+Giữa (%1$s)
+Hiện diện (%1$s)
+Âm bổng (%1$s)
+Đúng %1$d/%2$d.
+Đúng!
+Đáp án là %1$s.
+Câu tiếp
+Chơi theo
+Bớt âm trầm
+Bớt giọng
+Sẵn sàng. Giờ hãy phát nhạc.
+Trả bộ chỉnh âm của tôi lại
+Máy gõ nhịp và âm chuẩn
+Giữ nhịp và lên dây nhạc cụ
+Bật máy gõ nhịp
+Số phách mỗi phút
+Số phách mỗi ô nhịp
+Phát âm chuẩn
+Nốt
+Nốt A lên ở
+Bàn phím nhỏ
+Chơi vài nốt
+Âm thanh
+Quãng tám
+Êm
+Organ
+Gảy
+Tiếng ồn êm
+Loại
+Trầm, như gió xa
+Đều, như mưa
+Sáng, như thác nước
+Dừng sau
+Âm thanh đi đâu
+Đang phát trên: %1$s
+Tần số lấy mẫu thường dùng của Android: %1$s
+Tần số mà đầu ra này báo: %1$s
+Số kênh: %1$s
+Phát ngược
+Hiệu ứng thứ hai
+Sắp xếp theo
+Mới nhất trước
+Cũ nhất trước
+Dài nhất trước
+Tạo hiệu ứng riêng
+Vừa chỉnh vừa nghe
+Nghe bản ghi trên cùng
+Độ cao giọng
+Điện thoại cổ
+Lưu thành hiệu ứng của tôi
+Sửa hiệu ứng đã lưu
+Xóa hiệu ứng đã lưu
+Đổi tên hoặc cắt
+Cắt
+Từ
+Đến
+Bản ghi này ngắn quá, không cắt được.
+%1$s (đã cắt)
+%1$.1f s
+Núm xoay đập theo nhạc
+Rung theo âm trầm
+Phát giai điệu
+Bạn cứ quay lại với đường cong này
+Chuyển sang điện thoại khác bằng mã QR
+Cài đặt từ văn bản
+Phẳng
+Âm trầm
+Sâu
+Âm bổng
+Giọng hát
+Rock
+Pop
+Hip hop
+R&B
+Jazz
+Blues
+Cổ điển
+Piano
+Mộc
+Dân ca
+Đồng quê
+Latin
+Nhạc nhảy
+Điện tử
+Heavy metal
+Lounge
+Phòng nhỏ
+Phòng lớn
+Hội trường
+Đêm
+Tắt
+Nhẹ
+Vừa
+Mạnh
+Màu giao diện
+Đỏ
+Cam
+Vàng
+Xanh lá
+Xanh dương
+Tím
+Trắng
+Tắt
+Phát sáng
+Sáng nhịp thở
+Trơn
+Đường kẻ
+Đan
+Chấm
+Nhỏ
+Vừa
+Lớn
+Gần nhất
+Trái
+Phải
+Núm xoay
+Thanh
+Núm tròn
+Thanh lớn
+Bình thường
+Lớn
+Rất lớn
+Đỏ
+Cam
+Vàng
+Xanh chanh
+Xanh lá
+Xanh biển
+Lục lam
+Xanh da trời
+Xanh dương
+Tím
+Hồng
+Hồng phấn
+Rất sáng
+Ánh sáng
+Vừa
+Tối
+Rất tối
+Hiệu ứng được gọi.\nChỉ im lặng đáp lời.\nHãy thử cách khác.
+Bài ca không cánh:\nđiện thoại giữ chặt cửa\nchẳng nói vì sao.
+Âm trầm chực nở.\nỨng dụng khác đến trước\nhái mất bông hoa.
+Nước lặng, không sóng.\nThanh trượt đi, tiếng ngủ.\nDòng dưới: vì sao.
+Một bài hát bạn đã quên sắp tìm đến bạn.
+Âm lượng tốt nhất là âm lượng bạn không còn để ý.
+Người gần bạn cũng sẽ thích bài này. Hỏi trước nhé.
+Khoảng lặng giữa hai bài cũng là một phần của album.
+Hàng xóm đang nghĩ đến bạn. Vặn nhỏ lại chút nhé.
+Hôm nay là ngày đẹp để nghe trọn một album từ đầu đến cuối.
+Thêm âm trầm không giải quyết được. Nhưng có thể đỡ.
+Bạn sắp bỏ qua một bài rồi sẽ tiếc.
+Cho tai nghỉ mười phút. Chúng đã đưa bạn đi xa.
+Một chú thằn lằn chúc bạn bình an.
+Bài tiếp theo hay hơn bài trước.
+Điều lớn lao bắt đầu từ 0 dB.
+Bạn sẽ ngân nga sai lời một cách đầy tự tin.
+Bài yêu thích cũ nghe mới lạ trên tai nghe khác.
+Ai khuếch đại mọi thứ sẽ chẳng nghe được gì. Hãy chừa chút yên tĩnh.
+Tối nay nhớ sạc tai nghe.
+Tần số may mắn của bạn là 440 Hz.
+Nhạc cụ thầm lặng phía sau vẫn đang chờ bạn.
+Hãy nhảy như thể nút nổi đang nhìn.
+Bánh quy này không có calo và không có trình theo dõi.
+Nhiều trầm|trầm|ù|chắc|trống
+Sâu|siêu trầm|thấp|rền
+Ấm|ấm cúng|đầy đặn
+Rõ|giọng|lời nói|giọng hát|chi tiết|hiện diện
+Sáng|bổng|sắc|giòn|thoáng|lấp lánh
+Êm|dịu|tối|nhẹ nhàng|mượt|thư giãn|ngủ
+Nhẹ|mỏng|gầy|tiếng lon
+Yên|bình tĩnh|âm lượng nhỏ
+Đều|phẳng|trung tính|mộc mạc|tự nhiên
+Khó nghe hiểu lời nói
+Âm cao quá nhỏ, như tiếng chim hay chuông
+Âm trầm quá nhỏ, như tiếng trống
+Âm chói làm đau tai
+Có, hoặc tôi không biết
+Tai trái nghe kém hơn
+Tai phải nghe kém hơn
+Tôi chỉ nghe được một tai

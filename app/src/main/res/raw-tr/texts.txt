@@ -1,0 +1,1134 @@
+hoparlör
+kablolu kulaklık
+Bluetooth
+Açık: %1$s
+Kapalı: %1$s
+Orijinali dinle
+Güçlendirilmişi dinle
+%1$+.1f dB
+%1$d%%
+%1$s Hz
+%1$s kHz
+Medya sesi
+%1$s azalt
+%1$s artır
+Ad
+Eğriyi kopyala
+Eğriyi yapıştır
+Eğri kopyalandı
+Panoda GraphicEQ eğrisi yok.
+Bas güçlendirme
+Sanallaştırıcı
+En yüksek güçlendirme
+Uyku zamanlayıcısı
+%1$d dk
+%1$s: %2$s
+Güçlendirme kapalı
+Güçlendirme %1$+.1f dB
+%1$s, %2$d dk sonra kapanır
+Kapat
+Güçlendirme denetimleri
+Güçlendirme yöntemi
+Otomatik
+Standart (LoudnessEnhancer)
+Gelişmiş (DynamicsProcessing)
+Kullanılan: %1$s.
+Güçlendirmeyi duyabiliyor musunuz?
+Evet
+Hayır, yöntemi değiştir
+Ses testini başlat
+Durdur
+Anlık düzey
+Orijinal
+Güçlendirilmiş
+Güçlendirmeyi açın, sonra testi başlatın.
+Ölçülen: %1$s, ayarlanan: %2$s.
+Güçlendirme çalışıyor.
+Ses testi için mikrofon gerekir.
+Tamam, teşekkürler!
+Başka bir yönteme geçildi
+%1$s yap
+Kendim yaparım
+Üzgünüz, bu telefon için bir düzeltme gerekiyor
+Şimdi değil
+Sorun bildir
+Kopyala
+GitHub'ı aç
+Rapor kopyalandı
++12 dB üzerine çıkmak için uygulamayı açın.
+Kayan düğme
++12 dB üzerine çıkılsın mı?
+İzin ver
++12 dB'de kal
+Kayıtlı ayarlarım
+Hazır ayarları içe aktar
+Hazır ayarları dışa aktar
+Kullan
+Şu anki eğriyle değiştir
+Yeniden adlandır
+Henüz kayıtlı hazır ayarınız yok.
+Başka bir hazır ayar zaten bu adı taşıyor.
+Bu dosya kullanılamadı.
+Hazır ayarlar dışa aktarıldı
+İçe aktarılan hazır ayar: %1$d
+Alt bas
+%1$s hakkında
+Net sesler
+Güçlendirme duraklatıldı
+Aç
+Durdur
+Güçlendirmemi hatırla
+Bas yoğunluğu
+Titreşim gücü
+Siyah ve kırmızı
+Açık renk
+Koyu
+Telefon gibi açık veya koyu
+Dil
+Telefonla aynı
+Spektrum çubukları
+Devam
+Sorular ve yanıtlar
+İzinler
+Kaynak kodu
+Lisans: AGPL-3.0-or-later
+İsteğe bağlı. Yalnızca kayan düğme için.
+Android tarafından eklenir, bu uygulama kullanmaz.
+Bu telefon için ipuçları
+Uygulama ayarları
+Arka planda başlatma
+Kayan düğme
+Medya
+Çalan uygulamalar
+Zil sesi
+Bildirimler
+Alarm
+Arama
+Uygulamalar
+Aç
+Güçlendirmeyi duraklat veya sürdür
+Güçlendirme %1$s
+%1$s ses düzeyi
+%1$s öğesini kaldır
+Güçlendirilecek uygulamaları seç
+Daha çok uygulamaya ulaş
+Kullanım erişimi
+Komutu kopyala
+Komut kopyalandı
+Kendi seçimi olmayan uygulamalar için.
+Uygulama ekle
+Şimdi çalıyor
+Paneli göster
+Ses tuşları
+Bu paneli ses tuşlarıyla aç
+Ses tuşu kısayolları
+Kaydırıcılar
+Çift kaydırıcı
+Rahatsız Etmeyin erişimine izin ver
+Panel stili
+Renk
+Işık
+Doku
+Boyut
+Taraf
+%1$s yukarı taşı
+%1$s aşağı taşı
+%1$s ekle
+Güçlendirme düğmesi adımı
+Ses düğmesi adımı
+Sessiz modda medyayı sustur
+dB cinsinden kazanç
+Bant sayısı
+Telefonun kendi bantları (%1$d)
+Titreşim zaman çizgisi
+Ara
+Zayıf
+Orta
+Güçlü
+Dene
+Temizle
+Düzenle
+Önce bir şey çizin.
+Henüz kayıtlı deseniniz yok.
+Güçlendirme açıldığında
+Güçlendirme kapandığında
+Güçlendirme sınırına ulaştığında
+Kaydet
+Kaydı durdur
+Efekt
+Yok
+Robot
+Kalın
+İnce
+Yankı
+Lo-fi
+%1$s (%2$d:%3$02d)
+Oynat
+Kayıt saklandı
+Ses değiştirici için mikrofon gerekir.
+Tüm kayıtları sil
+Bu geri alınamaz.
+Oluşturduğunuz titreşim desenlerini çalar.
+Özgün düzene dön
+Güçlendirme denetimi
+Hızlı ses düğmeleri
+Alttaki oynatıcı çubuğu
+Bas ve sanallaştırıcı
+Ekolayzer hazır ayarları
+Panel düğmeleri
+Tüm uygulamaları seç
+Uygula
+Kapat ve her şeyi geri yükle
+birlikte çalıyor
+henüz uygulanmadı
+geri yüklenecek
+Bitti
+Bitti
+Shizuku'yu kullan
++12 dB üzerine çıkmadan önce sor
+Güçlendirme
+Sınır, bas, yöntem
+Ses düzeyi
+Sessiz mod, her adımın boyutu
+Uygulamalar ve araçlar
+Kayan denetimler
+Görünüm
+Dil, tema, sayfa düzeni, titreşim
+Yardım ve hakkında
+Diğer ekolayzer seçenekleri
+Seç ve sırala
+Renk, ışık, doku, boyut, taraf
+Paneli aç, parça atla
+Genişletildi
+Daraltıldı
+Daha çok uygulamaya ulaşmanın yolları
+Sekmeleri ve Güçlendirme sayfasını düzenle
+Ses tuşları açık uygulamayı yönetsin
+Sekmeler
+Güçlendirme, Ekolayzer ve Test sırası
+Güçlendirme sayfası
+Uyku zamanlayıcısı ve güçlendirmeyi hatırlama
+Zamanlayıcı: %1$s · Hatırla: %2$s
+Açık
+Ses düzeyi
+AMOLED siyahı
+Duvar kâğıdı renkleri
+Gece yarısı
+Orman
+Erik
+Gün batımı
+Krem
+Temam
+Arka plan ve ana renk
+Arka plan
+AMOLED siyahı
+Gri kartlı siyah
+Koyu gri
+Gece mavisi
+Orman yeşili
+Erik
+Kahve
+Açık renk
+Krem
+Duvar kâğıdı renkleri, koyu
+Duvar kâğıdı renkleri, açık
+Ana renk
+Ton
+Özel
+Bant kaydırıcıları
+Tek bandı ince ayarla
+Bant kaydırıcılarının yüksekliği
+Ekolayzer sayfasını düzenle
+Sayfanın bölümleri
+Taşıyın, gizleyin veya geri getirin
+Kartlar
+Düğmeler ve boş çubuklar
+Kart kenarlıkları
+Metin
+Küçük metin
+Ana renk üzerindeki metin
+Panel arka planı
+Panel düğmeleri ve boş çubukları
+Panel çubukları ve ışığı
+Panel metni
+Kayan düğme arka planı
+Kayan düğme kenarı
+Kayan düğme metni
+Widget arka planı
+Widget metni
+Widget güçlendirme düzeyi
+Panel ve düğme renkleri (hex)
+Kadran ve çubuk renkleri (hex)
+Kayan düğme ve widget renkleri (hex)
+Tüm renkleri otomatiğe döndür
+Otomatik
+Renk tonu
+Yoğunluk
+Parlaklık
+Kolay okunuyor.
+Müzik çalmak için dokunun
+Şimdi çalıyor
+Hazır tema
+Sayfa renkleri (hex)
+Arka plan, kartlar, düğmeler ve metin
+Güçlendirme, bas, ekolayzer ve spektrum
+Ses paneli, kayan düğme ve widget
+Şimdilik gizle
+Kapat
+%1$s uygulamasını aç
+Kayıtlı desenlerim
+Telefonun dilini kullan
+Uygulamayı sıfırla
+Sil ve yeniden başlat
+Denge
+Sol %%%1$d
+Sağ %%%1$d
+Orta
+Tüm ayarları kaydet
+Ayarları geri yükle
+Ayarlar kaydedildi
+Değiştir ve yeniden başlat
+Daire
+Yuvarlak köşeli kare
+Kare
+Damla
+Güçlendirmeyi duraklat
+Küçük
+Normal
+Ayrıntılı
+Uygulamayı açar
+Ses panelini açar
+Hiçbir şey
+Medyayı sustur veya aç
+Her şeyi göster
+Ayrıntıları gizle
+Hiç gösterme
+DownBooster açık
+Müziği duraklat
+Bu telefon sesleri netleştiremiyor.
+Net sesler açık
+Net sesler kapalı
+Güçlendirme ve ekolayzer durur.
+Sırayla geçilecek hazır ayarlar
+Basılı tut: orijinal
+Önce güçlendirmeyi açın.
+Bu düğmeyi değiştir
+0 ile 200 arası değer
+Kapatmadan önce sor
+Şekil, dokunma, kaydırma, yer
+Şekil
+Kullanılmazken görünürlük
+Tam
+Çift dokunma
+Hazır ayar için kaydır
+Her uygulamada ayrı yer
+Bildirim
+Boyut, düğmeler, kilit ekranı
+Boyut
+Üzerine dokununca
+Kilit ekranında
+30 dk sonra kapan
++10 dk
+Kutucuklar ve widget'lar
+Kutucuğa basılı tutma, saydam widget'lar
+Kutucuğa basılı tutunca uygulama açılır
+Hareketler
+Sallama, yüzüstü koyma
+Sallayınca sustur
+Yüzüstü koyma
+İki ses tuşu birden
+Küçük ekolayzer
+Düzeni kilitle
+Açık kalır
+%1$d s
+kullanımda
+Buraya kopyala
+Uyku zamanlayıcısı şarkının bitmesini beklesin
+Bas
+Sesler ve çalgılar
+Tiz
+%1$s, %2$s
+Gümbürtü
+Vuruş
+Gövde
+Netlik
+Parıltı
+çok daha fazla
+belirgin şekilde fazla
+biraz daha fazla
+çok daha az
+belirgin şekilde az
+biraz daha az
+%1$s, %2$s: %3$s
+Düz
+Ekolayzer eğrisi: %1$s
+Yinele
+Sol kulak
+Sağ kulak
+Eğri araçları
+Bu eğriyi açıkla
+Başka bir eğriyle karşılaştır
+Son 20 eğri
+Tüm eğriyi değiştir
+Başka eğriden yalnızca bir bölüm al
+Bantları kilitle
+Bantları birlikte hareket ettir
+Sol ve sağ için ayrı eğriler
+İki kulak için tek eğri
+Görünüm ve adım boyutu
+Kesik çizgi: %1$s
+Karşılaştır
+Diğer eğriyi dinle
+Karşılaştırmayı bitir
+Sizin eğriniz
+Yumuşat
+Yarı şiddette
+Ters çevir
+Bas ile tizin yerini değiştir
+Tüm bantları 0 yap
+Nereden alınsın
+Yok
+0,1 dB'lik adımlar
+Bas, vokal ve tiz için renkler
+Telefonun gerçekte çaldığını gösteren çizgi
+Müziği çubuklarda göster
+Bulunan hassas filtre: %1$d
+Kulaklık düzeltmesi olarak kullan
+Hassas nokta olarak kullan (sizinkilerin yerine)
+Ekolayzer bantlarıma uydur (daha az kesin)
+yok
+kapalı
+Düzeltmeyi kullan
+Henüz düzeltme yok.
+Kopyalanmış düzeltmeyi yapıştır
+Dosya seç
+Düzeltmeyi kaldır
+Kulaklığım
+Nokta
+yok
+%1$d, konum %2$s, %3$s
+%1$s, %2$s notası
+Nokta ekle
+Bu noktayı kaldır
+Şekil
+Tepe
+Altındaki her şey
+Üstündeki her şey
+Yer
+Güç
+Genişlik
+Dar (Q %1$.1f)
+Orta (Q %1$.1f)
+Geniş (Q %1$.1f)
+Noktaları müzik notalarında tut
+Genel düzey
+Sizi en çok ne rahatsız ediyor?
+Başka bir şey var mı?
+Ekolayzer kapalı. Açın
+Bu şunu değiştirir:
+%1$s: %%%2$d yerine %%%3$d
+Evet, böyle kalsın
+Biraz daha
+Bu fazla oldu
+Hayır, geri al
+Korundu
+Eski haline döndürüldü
+Burada değiştirdiklerimin hepsini geri al
+Çok uğultulu
+Boğuk veya anlaşılmaz
+Bas çok az
+Vokaller çok kısık
+Çok cılız
+Telefondan geliyor gibi
+Çok keskin veya yorucu
+S sesleri tıslıyor
+Çok donuk
+Görmesi ve kullanması daha kolay
+Yüksek karşıtlık
+Göstergeler mavi ve turuncu
+Denetimlerin boyutu
+Sekmeler ve anahtar altta
+Geniş ekranda iki sütun
+Kaydırarak sekme değiştir
+Güçlendirmeyi önce yüzde olarak göster
+Güçlendirmede ondalıkları hep göster
+Tüm kartları aç
+Tüm kartları kapat
+İlk açılan
+İlk sekme
+Gri
+Kızıl Kertenkele
+Yeşil ekran
+Kehribar ekran
+El oyunu
+Neon gece
+Kırmızı çizgili siyah
+Gündüz ve gece
+Telefonla birlikte değişsin
+Açık modda
+Koyu modda
+Bir resmin renklerini al
+Bu temayı dosyaya kaydet
+Dosyadan tema yükle
+Tema kaydedildi.
+Değiştir
+Simge ve ekstralar
+Uygulama simgesi
+Telefonunuz başka simgeye izin vermedi.
+Kırmızıda çubuklar
+Beyazda çubuklar
+Plak
+Kertenkele
+Uyuyor
+Uyanık
+Kulaklarını koruyor
+Özel günler
+Kısa açılış resmi
+Kadran stili
+Standart
+İnce halka
+Neon
+Plak
+Peynir
+Kıvrılmış kertenkele
+Parlayan tüp
+Spektrum görüntüsü
+Çubuklar
+Dalga
+Noktalar
+Lav lambası
+Gece şehir
+Sonar
+Tepe ve ortalama
+İbre
+Yanardağ
+Dans eden kertenkele
+Kertenkele orkestrası
+Kaynayan tencere
+Bölüm sonu canavarı
+Hava durumu
+SESSİZLİK
+Tepe
+Ortalama
+Eğlence
+Buradakilerin hiçbiri şart değil
+11'e kadar
+11 üzerinden %1$.1f
+Kaydırıcı ve kadran sesi
+Tık
+Tuş
+Yumuşak
+Yağ ister
+İstatistikler ve ödüller
+İstatistikleri ve ödülleri göster
+Güçlendirme açık kaldı: %1$d sa %2$d dk
+Açılma sayısı: %1$d
+Şans kurabiyesi: %1$d
+Kertenkele okşandı: %1$d
+Hepsini sil
+Yeni ödül: %1$s
+★ %1$s: %2$s
+☆ %1$s: %2$s
+Merhaba
+güçlendirmeyi açın
+Müdavim
+50 kez açın
+Bir albüm
+toplam bir saat
+Gündüz ve gece
+toplam 24 saat
+Tatlı düşkünü
+10 şans kurabiyesi açın
+Kertenkele dostu
+kertenkeleyi 25 kez okşayın
+Yeni ödülde konfeti
+Küçük sürprizler
+Komşular bilgilendirildi.
+Sorunlar haiku olarak
+Bir şans kurabiyesi aç
+Falınız
+Hadi dinleyin
+Müziğimi aç
+Müzik uygulaması bulunamadı.
+Emeği geçenler
+Müzik
+Konuşma, film ve oyun
+Yerler ve durumlar
+Ses efektleri
+Sırf eğlence
+Podcast
+Daha net konuşma, daha az gümbürtü
+Sesli kitap
+Uzun dinleme için yumuşak ses
+Film
+Biraz derinlikle net diyaloglar
+TV
+Oyun
+Darbeler ve küçük ayrıntılar
+Ayak sesleri
+Yağmur
+Araba
+Yol gürültüsünden sıyrılır
+Açık hava
+Rüzgâr ve trafikten sıyrılır
+Duş
+Su sesinden sıyrılır
+Sessiz oda
+Telefon bardakta
+Telefon yüzüstü
+Kalın kılıf
+Küçük Bluetooth hoparlör
+Çalamadığı basları dışarıda bırakır
+Eski radyo
+Yalnızca orta sesler, eski radyo gibi
+Yan oda
+Müzik duvarın arkasında çalıyormuş gibi
+Su altı
+Suyun altındaymışsınız gibi
+Baba sesi
+"Kıs şunu!"
+Kütüphaneci
+Şşşt.
+Asansör
+Merkür
+Venüs
+Dünya
+Mars
+Jüpiter
+Satürn
+Uranüs
+Neptün
+Uydurma. Orada kimse müzik duymadı.
+Simgesiz
+Kulaklık
+Hoparlör
+Nota
+Film
+Kitap
+Oyun kolu
+Ev
+Ay
+Kalp
+Uygulamanın ana rengi
+Kırmızı
+Turuncu
+Sarı
+Yeşil
+Mavi
+Mor
+Pembe
+Neye uygun
+Her şeye
+Hoparlör için
+Kulaklık için
+Benim sıram
+Son kullanılan
+Favoriler
+Günün hazır ayarı
+Hazır ayarlarım
+Arşiv
+%1$s için diğer seçenekler
+Favorilere ekle
+Favorilerden çıkar
+5 saniye dinle
+Metin veya QR kod olarak paylaş
+Arşive taşı
+Arşivden çıkar
+Not
+Örneğin, nerede kullandığınız
+Simge ve renk
+Klasör
+Klasör yok
+Yeni klasör
+Başka hazır ayarla karıştır
+%1$s şununla karışsın
+%1$s ve %2$s
+Yalnızca ekolayzer eğrisini ayarla
+Bas ve sesleri de ayarlar
+%1$s ve %2$s
+Yukarı taşı
+Aşağı taşı
+Şaşırt beni
+Metinden ekle
+Hazır ayar kopyalandı
+Ekle
+Eklendi: %1$s
+Eklenen hazır ayar
+Birkaçını seç
+Seçilen: %1$d
+Sırayı değiştir
+Benzer ses yüksekliği (tahmini)
+Yavaş yavaş değiştir
+Silindi: %1$s
+Silinen hazır ayar: %1$d
+Metni paylaş
+%1$s için QR kod
+Hazır ayarlar nasıl çalışır
+Ses neden değişti?
+“%1$s” sahnesini seçtiniz
+%1$s, %2$s
+Kendi sesinize dönüldü
+Güçlendirme %1$s zamanına kadar
+Deneniyor: %1$s
+Arama sırasında duraklatıldı
+Çocuk kilidi açık
+Hiçbir şey çalmadığı için kapatıldı
+%1$s yüzünden
+ses türü yüzünden: %1$s
+%1$s üzerinde çaldığı için
+%1$s - %2$s arası
+Sahnelerim
+Hazır sahneler
+Araba, ders, sesli kitap, parti ve dahası
+Şu anki sesi sahne olarak kaydet
+Sahne kaydedildi
+Bu adda başka bir sahne var.
+Son kullanılan: %1$s
+Şu anki sesle değiştir
+Silinmiş bir sahne
+Neyi hatırlasın?
+Ekolayzer, bas ve efektler
+Zil, bildirim ve alarm sesleri
+En az bir şey seçin.
+Ders
+Klasik müzik
+Parti
+Fısıltı
+İşitme cihazı
+Kurallar
+Sesi uygulama, cihaz veya saate göre değiştir
+Tüm kurallar duraklatıldı
+Şimdi: %1$s
+Tüm kuralları duraklat
+Kural ekle
+%2$s, %1$s
+Değiştir: %1$s
+10 saniye dene
+Bu kuralı aç
+Bu kuralı kapat
+Yaptığı işi değiştir
+Bu kural zaten var.
+Bir uygulama çalarken
+Bir ses türü için
+Bir cihaz bağlanınca
+Günün belli bir saatinde
+Müzik
+Film ve video
+Konuşma
+Oyunlar
+Başlangıç
+Bitiş
+Hangi günler başlasın?
+En az bir gün seçin.
+Ne yapsın?
+Medya sesini ayarla
+Medya sesi %%%1$d
+Güçlendirme yok
+Yalnızca bir süreliğine
+Süreli güçlendirme, misafir modu
+Belirli süre güçlendir
+Ne kadar süre?
+Güçlendirmeyi şimdi bitir (%1$d dk kaldı)
+Misafir modu
+Misafir modu açık
+Aramalar, ses ve hatırlatıcılar
+Arama sırasında duraklat
+Her medya sesi için ayrı güçlendirme
+Kulak dinlendirmeyi şu süreden sonra hatırlat
+Hiçbir şey çalmayınca
+Bana hatırlat
+Güçlendirmeyi kapat
+Şu süredir bir şey çalmadıysa
+Hatırlatıcılar
+Daha yumuşak tiz
+Kısa bir ara zamanı mı?
+Güçlendirme hâlâ açık
+Çocuk kilidi ve sınırlar
+Güçlendirmeyi sınırla, isterseniz PIN ile
+Çocuk kilidi açık
+Çocuk kilidini aç
+Çocuk kilidini kapat
+Çocuk için en yüksek güçlendirme
+Çocuk kilidi açık. Kurallar bekliyor.
+PIN
+PIN belirleyin
+PIN'i tekrar yazın
+Çocuk kilidi açık
+Devam etmek için PIN'i yazın.
+PIN en az 4 rakamdır.
+PIN yanlış.
+Çok fazla deneme. %1$d saniye bekleyin.
+Bu sahne en fazla %1$s izin verir.
+en fazla %1$s
+başkalarıyla ortak: %1$d
+En yüksek güçlendirme
+Kendine ait sınır yok
+Sesi başka cihazdan kopyala
+Sesi başka cihazla ortak kullan
+Henüz başka cihaz yok.
+Her cihaza yine kendi sesini ver
+Yeni cihazların sesi
+Türünün genel sesi
+Şu anki sesim
+Seste değişiklik yok
+Diğer uygulamalardan komutlar
+Tasker ve benzeri uygulamalar için
+Komutlara izin ver
+Anahtarı kopyala
+Anahtar kopyalandı
+Başka uygulamadan komut: %1$s
+Yenilikler
+Ayarlarda ara
+Ayar bulunamadı. Başka bir sözcük deneyin.
+İşitme yardımı
+Kolay kurulum, tek kulak, kulakları dinlendirme
+Yedek ve değişiklikler
+Normalde: %1$s\nŞimdi: %2$s
+(normalde %1$s)
+Geri al
+Metin olarak ayarlar
+Şunun sesi: %1$s
+Bu telefonda metin alabilen uygulama yok.
+Yalnızca bu uygulamanın dili.
+Uygulamanın renkleri.
+Açık: +6,0 dB. Kapalı: +6 dB.
+Basit mod
+Her şeyi göster
+Daha az hareketli görüntü
+Hâlâ ses yok mu?
+Medya sesi sıfırda.
+Medya sesini %%%1$d yap
+Medya sesi çok kısık.
+Sessiz modda susturmayı bırak
+Bluetooth ayarlarını aç
+Şu anda hiçbir uygulama çalmıyor.
+Oynat'a bas
+Dengeyi ortaya al
+Ekolayzeri düzleştir
+%1$s kullan, 0 dB'den başlayarak
+Güçlendirmeyi sürdür
+Kısa bir test uğultusu çal
+Telefonun ses ayarlarını aç
+Efektleri yeniden başlat
+Efektler yeniden oluşturuluyor…
+Çökme kaydı
+Kaydedilmiş çökme yok.
+Güvenli başlatma
+Normal başlat
+Güvenli başlatmada kal
+Önceki ayarlar
+%1$s, güncellemeden önce
+%1$s, geri yüklemeden önce
+Parola
+Parola (isteğe bağlı)
+Parola tekrar
+Bu dosya parolalı.
+Parola yanlış veya dosya bozuk.
+Kayıtlı ekolayzer ayarları: %1$d
+Uygulamalara özel seçimler: %1$d
+Görünüm ve titreşim (ayar: %1$d)
+Diğer her şey (ayar: %1$d)
+Kullanılamayan ve atlanan: %1$d
+Bu yedekte ayar yok.
+Telefonunuz güncellendi
+İlk adımlar
+Adım %1$d / %2$d
+Atla
+Paylaşılacak kısa kılavuz
+Kolay kurulum
+Sizin için zor olan ne?
+İki kulağınız eşit duyuyor mu?
+O halde değişiklik gerekmiyor.
+Daha iyi mi?
+Böyle kalsın
+Tek kulakla duyma
+Kulaklarımı dinlendirmeyi hatırlat
+Normale dön
+Hepsini geri al
+Hafif
+Orta
+Güçlü
+Kısık ve yüksek sesler
+Net sesler, hafif
+Net sesler, orta
+Net sesler, güçlü
+Yalnızca konuşma
+Film gecesi
+Sabit ses düzeyi
+Kısık bölümleri yükselt
+Keskin sesleri yumuşat
+Ton
+Nötr
+Sıcak veya parlak
+Sıcak %%%1$d
+Parlak %%%1$d
+Dolgunluk
+%%%1$d daha az boğuk
+%%%1$d daha dolgun
+Hava
+Temizle
+Gümbürtü
+Eski kayıt
+Bas ayrıntıları
+Sıkı bas
+Basın çıktığı yaklaşık sınır
+Güçlendirme arttıkça daha az bas
+Düşük seste daha dolgun bas
+Genişlik
+Kalın notalar, vokaller ve ince notalar için
+Kalın notalar
+Vokaller
+İnce notalar
+Güçlendirmeyi yavaşça artır
+Uzun dinlemeden sonra güçlendirmeyi azalt
+%1$d dk sonra
+Güçlendirme şimdi %1$s.
+Cızırtıya karşı koruma
+Sınırlayıcı
+Yumuşak
+Normal
+Yüksek
+Ekolayzere yer aç
+Uzmanlar için
+Atak
+Bırakma
+%1$.0f ms
+%1$.0f - %2$.0f Hz
+%1$s: hiçbir şey güçlendirilmediği için beklemede
+Tüm sesleri durdur
+Başlat
+Ses yüksekliği
+Henüz bir şey yok.
+Önce güçlendirmeyi açın.
+bilinmiyor
+%1$d ms
+Sol ve sağ
+Sol
+Sağ
+İki taraf
+Erişilebilirlik ayarlarını aç
+Tonlar
+Ne çalınsın
+Sabit ton
+Kalından inceye tarama
+Alçalan bas
+Zırıltı bul
+Hoparlörde su
+Burada kal
+Perde
+En yüksek yararlı güçlendirme
+%1$s deneniyor.
+%1$s güçlendirme: gerçekte %2$s
+En yüksek güçlendirmeyi %1$s yap
+Bu eğriyi kullan
+Ekolayzer değiştirildi.
+Hoparlörü ayarla
+İşitmenizi karşılaştırın
+Duyuyorum
+Tur %1$d / %2$d
+Öncesi ve sonrası
+İkisini de kaydet
+Mikrofonla kayıt yapılsın mı?
+Kaydediliyor. Lütfen sessiz olun.
+Güçlendirmesiz oynat
+Güçlendirmeli oynat
+Bluetooth gecikmesi
+Mikrofonla ölç
+Telefonun hoparlörü dinleniyor.
+Işık
+Işığı ve bip sesini başlat
+Gecikme
+Hazır ayarları dinle
+Hazır ayar
+Orijinali oynat
+Hazır ayarla oynat
+Bu hazır ayarı kullan
+Birinci
+İkinci
+Birinciyi oynat
+İkinciyi oynat
+%1$s: ekolayzer kapalı
+Kulak eğitimi
+Değiştirilmişi oynat
+Derin bas (%1$s)
+Üst bas (%1$s)
+Orta (%1$s)
+Canlılık (%1$s)
+Tiz (%1$s)
+%2$d sorudan %1$d doğru.
+Doğru!
+Cevap %1$s idi.
+Sonraki soru
+Eşlik et
+Daha az bas
+Daha az vokal
+Hazır. Şimdi müziğinizi çalın.
+Ekolayzerimi geri getir
+Metronom ve akort sesi
+Tempo tutun ve çalgı akort edin
+Metronomu başlat
+Dakikadaki vuruş
+Ölçüdeki vuruş
+Akort sesini başlat
+Nota
+La akordu
+Küçük klavye
+Birkaç nota çalın
+Ses
+Oktav
+Yumuşak
+Org
+Tel çekme
+Yumuşak gürültü
+Tür
+Derin, uzaktaki rüzgâr gibi
+Dengeli, yağmur gibi
+Parlak, şelale gibi
+Şu süre sonunda dur
+Ses nereye gidiyor
+Şurada çalıyor: %1$s
+Android'in olağan örnekleme hızı: %1$s
+Bu çıkışın bildirdiği hızlar: %1$s
+Kanal sayıları: %1$s
+Tersten
+İkinci efekt
+Sırala
+En yeni önce
+En eski önce
+En uzun önce
+Kendi efektinizi yapın
+Değiştirirken dinle
+En üstteki kaydı dinle
+Ses perdesi
+Eski telefon
+Efektim olarak kaydet
+Kayıtlı efekti değiştir
+Kayıtlı efekti sil
+Yeniden adlandır veya kırp
+Kırp
+Başlangıç
+Bitiş
+Bu kayıt kırpmak için çok kısa.
+%1$s (kırpılmış)
+%1$.1f s
+Kadran müzikle birlikte atar
+Basla birlikte titre
+Melodiyi çal
+Bu eğriye dönüp duruyorsunuz
+QR kodla başka telefona taşı
+Metinden ayarlar
+Düz
+Bas
+Derin
+Tiz
+Vokal
+Rock
+Pop
+Hip hop
+R&B
+Caz
+Blues
+Klasik
+Piyano
+Akustik
+Folk
+Country
+Latin
+Dans
+Elektronik
+Heavy metal
+Lounge
+Küçük oda
+Büyük oda
+Salon
+Gece
+Kapalı
+Hafif
+Orta
+Güçlü
+Tema rengi
+Kırmızı
+Turuncu
+Sarı
+Yeşil
+Mavi
+Mor
+Beyaz
+Kapalı
+Parıltı
+Nefes alan parıltı
+Düz
+Çizgiler
+Örgü
+Noktalar
+Küçük
+Orta
+Büyük
+En yakın
+Sol
+Sağ
+Kadranlar
+Çubuklar
+Yuvarlak kadran
+Büyük çubuk
+Normal
+Büyük
+Çok büyük
+Kırmızı
+Turuncu
+Sarı
+Limon yeşili
+Yeşil
+Deniz yeşili
+Camgöbeği
+Gök mavisi
+Mavi
+Mor
+Pembe
+Gül rengi
+Çok açık
+Işık
+Orta
+Koyu
+Çok koyu
+Efekt çağrıldı.\nYalnız sessizlik geldi.\nBaşka yol dene.
+Kanatsız bir şarkı:\ntelefon kapıyı tutmuş,\nnedenini söylemez.
+Bas açacaktı.\nBaşka uygulama gelip\nçiçeği kopardı.
+Durgun su, dalga yok.\nKaydırıcı oynar, ses uyur.\nAltta bir satır: neden.
+Unuttuğunuz bir şarkı sizi bulmak üzere.
+En iyi ses düzeyi, fark etmeyi bıraktığınızdır.
+Yakınınızdaki biri de bu şarkıyı severdi. Önce sorun.
+İki şarkı arasındaki sessizlik de albümün parçasıdır.
+Komşularınız sizi düşünüyor. Biraz kısın.
+Bugün bir albümü baştan sona dinlemek için güzel bir gün.
+Daha fazla bas çözmeyecek. Ama yardımı olabilir.
+Birazdan bir şarkıyı atlayıp pişman olacaksınız.
+Kulaklarınızı on dakika dinlendirin. Sizi uzaklara taşıdılar.
+Bir kertenkele size iyilikler diliyor.
+Sıradaki şarkı öncekinden daha güzel.
+Büyük işler 0 dB'de başlar.
+Yanlış sözleri büyük bir özgüvenle mırıldanacaksınız.
+Eski bir favori, başka kulaklıkta yeni gibi gelir.
+Her şeyi güçlendiren hiçbir şey duymaz. Biraz sessizlik bırakın.
+Bu gece kulaklığınızı şarj edin.
+Şanslı frekansınız 440 Hz.
+Arkadaki sessiz çalgı sizi bekliyordu.
+Kayan düğme izliyormuş gibi dans edin.
+Bu kurabiyede kalori de izleyici de yoktur.
+Bol bas|bas|uğultulu|vurucu|davul
+Derin|alt|düşük|gümbürtü
+Sıcak|samimi|dolgun
+Net|ses|konuşma|vokal|ayrıntı|canlı
+Parlak|tiz|keskin|berrak|havadar|parıltı
+Yumuşak|tatlı|koyu|nazik|pürüzsüz|rahat|uyku
+Hafif|ince|zayıf|teneke
+Sessiz|sakin|kısık ses
+Düz|dengeli|nötr|sade|doğal
+Konuşmayı anlamak zor
+Kuş veya zil gibi ince sesler çok kısık
+Davul gibi kalın sesler çok kısık
+Keskin sesler rahatsız ediyor
+Evet veya bilmiyorum
+Sol kulak daha az duyuyor
+Sağ kulak daha az duyuyor
+Yalnızca tek kulakla duyuyorum

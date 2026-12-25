@@ -72,7 +72,7 @@ abstract class PageActivity : Activity() {
     protected fun openPage(heading: Int): Int {
         setContentView(R.layout.page)
         avoidSystemBars()
-        setTitle(heading)
+        setTitle(say(heading))
         findViewById<TextView>(R.id.heading).text = say(heading)
         click(R.id.back) { finish() }
         return R.id.page
@@ -287,7 +287,7 @@ abstract class PageActivity : Activity() {
         val id = View.generateViewId()
         body.id = id
         body.tag = GROUP
-        card.findViewById<TextView>(R.id.group_title).setText(title)
+        card.findViewById<TextView>(R.id.group_title).text = say(title)
         head.isAccessibilityHeading = true
         card.findViewById<ImageView>(R.id.group_icon).setImageResource(icon)
         head.setOnClickListener {
@@ -366,7 +366,7 @@ abstract class PageActivity : Activity() {
     }
 
     fun message(title: Int, text: CharSequence) {
-        AlertDialog.Builder(this).setTitle(title).setMessage(text).setPositiveButton(android.R.string.ok, null).showHere()
+        Ask(this).setTitle(title).setMessage(text).setPositiveButton(android.R.string.ok, null).showHere()
     }
 
     protected fun askName(title: Int, hint: Int?, current: String = "", action: (String) -> Unit) {
@@ -389,7 +389,7 @@ abstract class PageActivity : Activity() {
             setPadding(space, 0, space, 0)
             addView(field)
         }
-        AlertDialog.Builder(this)
+        Ask(this)
             .setTitle(title)
             .setView(box)
             .setPositiveButton(R.string.save) { _, _ -> action() }

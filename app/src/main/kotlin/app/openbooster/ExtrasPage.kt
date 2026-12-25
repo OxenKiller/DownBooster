@@ -108,7 +108,7 @@ abstract class ExtrasPage : SafetyPage() {
         whenOpen(card) {
             addCalmer(card)
             rebuilding(R.string.high_contrast, { Looks.sharp }) { Looks.sharp = it }
-            val sizes = resources.getStringArray(R.array.control_sizes)
+            val sizes = list(R.array.control_sizes)
             choice(card, R.string.control_size, sizes.indices.toList(), { Looks.size }, {
                 Looks.size = it
                 recreate()
@@ -192,7 +192,7 @@ abstract class ExtrasPage : SafetyPage() {
         val awards = Stats.Award.entries.map {
             say(if (it.earned) R.string.award_line else R.string.award_open_line, say(it.label), say(it.about))
         }
-        AlertDialog.Builder(this)
+        Ask(this)
             .setTitle(R.string.stats)
             .setMessage(lines.joinToString("\n") + "\n\n" + awards.joinToString("\n"))
             .setPositiveButton(android.R.string.ok, null)
@@ -208,7 +208,7 @@ abstract class ExtrasPage : SafetyPage() {
 
     /** Like at the end of a film. */
     private fun rollCredits() {
-        val dialog = AlertDialog.Builder(this).setTitle(R.string.credits).setMessage(say(R.string.credits_text))
+        val dialog = Ask(this).setTitle(R.string.credits).setMessage(say(R.string.credits_text))
             .setPositiveButton(android.R.string.ok, null)
             .setNeutralButton(R.string.credits_melody, null)
             .setOnDismissListener { SillySound.MELODY.stop() }
@@ -240,13 +240,13 @@ abstract class ExtrasPage : SafetyPage() {
 
     private fun openCookie() {
         Stats.add(Stats.Count.COOKIES)
-        message(R.string.cookie_title, resources.getStringArray(R.array.cookies).random())
+        message(R.string.cookie_title, list(R.array.cookies).random())
         if (Looks.stats) tellAwards()
     }
 
     /** The best page of the app is the one that sends people away from it. */
     private fun goListen() {
-        AlertDialog.Builder(this)
+        Ask(this)
             .setTitle(R.string.go_listen)
             .setMessage(say(R.string.go_listen_text))
             .setPositiveButton(R.string.listen_open) { _, _ ->

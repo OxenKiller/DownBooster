@@ -109,9 +109,7 @@ Plutajuće dugme je isključeno. Možete ponovo da ga uključite u Podešavanjim
 Plutajuće dugme je sakriveno. Vraća se kada otvorite DownBooster.
 I drugi ekvilajzer je uključen za %1$s. Dodaje se na ono što ovde izaberete, pa podešavanja mogu da zvuče loše ili kao da nemaju efekta. Isključite ga u podešavanjima aplikacije %1$s, obično pod Ekvilajzer, pa ponovo pustite.
 Ovo briše sva podešavanja, sačuvane krive, obrasce vibracije i snimke glasa, pa pokreće aplikaciju kao da je tek instalirana. Ne može da se opozove. Prvo izvezite ili podelite ono što želite da zadržite. Android dozvole ostaju iste.
-Još nijedan drugi uređaj nema svoj zvuk. Bluetooth i USB uređaji se dodaju kad promenite zvuk dok sviraju.
 Izbrisati zvuk sačuvan za ovaj uređaj? Sledeći put počinje sa vašim opštim zvukom za njegovu vrstu.
-Ovo zamenjuje sva vaša podešavanja i gotova podešavanja onima iz datoteke. Snimci glasa se brišu, a pojačivač se isključuje.
 Jasni glasovi su uključeni, a s njima i ekvilajzer
 Prvo izaberite neka podešavanja, pod „Dugmad i pokreti“.
 „Sledeće podešavanje“ ide redom kroz ova. Naći ćete ga kao pločicu, kao dugme i kad držite ikonu aplikacije.

@@ -109,9 +109,7 @@ Botón flotante desactivado. Puedes volver a activarlo en Ajustes.
 Botón flotante oculto. Vuelve cuando abras DownBooster.
 Otro ecualizador también está activo en %1$s. Se suma a lo que eliges aquí, así que tus ajustes pueden sonar mal o parecer que no hacen nada. Desactívalo en los ajustes de %1$s, normalmente en Ecualizador, y vuelve a reproducir.
 Se borrarán todos los ajustes, preajustes guardados, patrones de vibración y grabaciones de voz, y la app se iniciará como recién instalada. No se puede deshacer. Exporta o comparte antes lo que quieras conservar. Los permisos de Android no cambian.
-Ningún otro dispositivo tiene sonido propio aún. Los dispositivos Bluetooth y USB se añaden cuando cambias el sonido mientras suenan.
 ¿Eliminar el sonido guardado de este dispositivo? La próxima vez empezará con tu sonido general para su tipo.
-Esto sustituye todos tus ajustes y preajustes por los del archivo. Las grabaciones de voz se eliminan y el refuerzo se apaga.
 Voces claras está activado, y con él el ecualizador
 Elige primero algunos preajustes en «Botones y gestos».
 «Siguiente preajuste» los recorre uno tras otro. Lo encuentras como mosaico, como botón y al mantener pulsado el icono de la app.

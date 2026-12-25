@@ -2,7 +2,6 @@
 package app.openbooster
 
 import android.app.Activity
-import android.app.AlertDialog
 import android.text.InputFilter
 import android.text.InputType
 import android.widget.Button
@@ -70,7 +69,7 @@ object QuickButtons {
             setText(own[id]?.second)
         }
         val space = (20 * screen.resources.displayMetrics.density).toInt()
-        AlertDialog.Builder(screen)
+        Ask(screen)
             .setTitle(R.string.quick_edit)
             .setMessage(screen.say(R.string.quick_edit_hint))
             .setView(LinearLayout(screen).apply {

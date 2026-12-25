@@ -2,7 +2,6 @@
 package app.openbooster
 
 import android.app.Activity
-import android.app.AlertDialog
 import android.content.Context
 import org.json.JSONArray
 import org.json.JSONException
@@ -48,7 +47,7 @@ object QuickPresets {
         val all = all(screen)
         if (all.isEmpty()) return QuickAction.tell(screen, R.string.eq_missing)
         val keys = chosen(all).toMutableSet()
-        AlertDialog.Builder(screen)
+        Ask(screen)
             .setTitle(R.string.preset_cycle)
             .setMultiChoiceItems(all.map { it.name }.toTypedArray(), BooleanArray(all.size) { all[it].id in keys }) { _, i, on ->
                 if (on) keys += all[i].id else keys -= all[i].id

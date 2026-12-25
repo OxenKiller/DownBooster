@@ -26,22 +26,27 @@ Issues are public. Look closely at screenshots before you add one.
 
 ## Edit the files yourself
 
-Each language has two files in `app/src/main/res`. For German, whose code is `de`:
+Each language has three files in `app/src/main/res`. For German, whose code is `de`:
 
 | File | Contains |
 | --- | --- |
-| `values-de/strings.xml` | Short texts, each with a name |
-| `raw-de/long_texts.txt` | Long texts, one in each line, in the order of `values/long.xml` |
+| `raw-de/texts.txt` | Most short texts, one in each line |
+| `raw-de/long_texts.txt` | Long texts, one in each line |
+| `values-de/strings.xml` | A few texts that Android needs itself, each with a name |
+
+This finds the file and line of a text, by its words in your language or in English:
+
+    python3 tools/languages.py find de "words to look for"
 
 Some folders have a code that looks different: `iw` is Hebrew, `in` Indonesian, `b+zh+Hans` simplified and `b+zh+Hant` traditional
 Chinese, `b+sr+Latn` Serbian in Latin letters, and `pt-rBR` Brazilian Portuguese.
 
-- Change only the words between `>` and `<`, never the `name`.
+- In `strings.xml`, change only the words between `>` and `<`, never the `name`.
 - Keep `%1$s`, `%2$s`, `%1$d`, `%%` and the like. The app puts a name or number there. You may move them within the sentence.
 - `\n` is a line break. Keep as many as there are in English.
-- In `strings.xml`, write `\'` for an apostrophe, `\"` for a quotation mark and `&amp;` for &. In `long_texts.txt`, leave these characters as they
-  are in the lines around them.
-- In `long_texts.txt`, never add, remove or join lines. The app finds each text by its line number.
+- In `strings.xml`, write `\'` for an apostrophe, `\"` for a quotation mark and `&amp;` for &. In the `.txt` files, write these
+  characters as they are.
+- In the `.txt` files, never add, remove or join lines. The app finds each text by its line number.
 - Arabic, Persian, Hebrew and Urdu have invisible marks around values such as "+12 dB", which keep them in the right order.
   Change the words around them, not the values.
 

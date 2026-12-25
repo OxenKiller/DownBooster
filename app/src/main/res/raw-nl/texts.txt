@@ -1,0 +1,1134 @@
+luidspreker
+bedrade koptelefoon
+Bluetooth
+Aan voor %1$s
+Uit voor %1$s
+Origineel horen
+Versterkt horen
+%1$+.1f dB
+%1$d%%
+%1$s Hz
+%1$s kHz
+Mediavolume
+Minder %1$s
+Meer %1$s
+Naam
+Curve kopiëren
+Curve plakken
+Curve gekopieerd
+Er staat geen GraphicEQ-curve op het klembord.
+Basversterking
+Virtualizer
+Maximale versterking
+Slaaptimer
+%1$d min
+%1$s: %2$s
+Versterking uit
+Versterking %1$+.1f dB
+%1$s, uit over %2$d min
+Uitzetten
+Versterkingsknoppen
+Versterkingsmethode
+Automatisch
+Standaard (LoudnessEnhancer)
+Geavanceerd (DynamicsProcessing)
+In gebruik: %1$s.
+Hoor je de versterking?
+Ja
+Nee, andere methode
+Geluidstest starten
+Stoppen
+Live niveau
+Origineel
+Versterkt
+Zet de versterking aan en start dan de test.
+Gemeten: %1$s, ingesteld: %2$s.
+De versterking werkt.
+De geluidstest heeft de microfoon nodig.
+Oké, bedankt!
+Overgeschakeld naar een andere methode
+%1$s instellen
+Ik doe het zelf
+Sorry, deze telefoon heeft een oplossing nodig
+Niet nu
+Probleem melden
+Kopiëren
+GitHub openen
+Rapport gekopieerd
+Open de app om boven +12 dB te gaan.
+Zwevende knop
+Boven +12 dB gaan?
+Toestaan
+Op +12 dB blijven
+Mijn opgeslagen presets
+Presets importeren
+Presets exporteren
+Gebruiken
+Vervangen door huidige curve
+Hernoemen
+Je hebt nog geen opgeslagen presets.
+Een andere preset heeft die naam al.
+Dat bestand kon niet worden gebruikt.
+Presets geëxporteerd
+Geïmporteerde presets: %1$d
+Subbas
+Over %1$s
+Heldere stemmen
+Versterking gepauzeerd
+Aanzetten
+Stoppen
+Mijn versterking onthouden
+Sterkte van de bas
+Trilsterkte
+Zwart en rood
+Licht
+Donker
+Licht of donker, net als de telefoon
+Taal
+Zelfde als telefoon
+Spectrumbalken
+Doorgaan
+Vragen en antwoorden
+Rechten
+Broncode
+Licentie: AGPL-3.0-or-later
+Optioneel. Alleen voor de zwevende knop.
+Toegevoegd door Android, niet gebruikt door deze app.
+Tips voor deze telefoon
+App-instellingen
+Starten op achtergrond
+Zwevende knop
+Media
+Spelende apps
+Beltoon
+Meldingen
+Wekker
+Gesprek
+Apps
+Openen
+Versterking pauzeren of hervatten
+Versterking %1$s
+Volume van %1$s
+%1$s verwijderen
+Apps kiezen om te versterken
+Meer apps bereiken
+Toegang tot gebruiksgegevens
+Opdracht kopiëren
+Opdracht gekopieerd
+Voor apps zonder eigen keuze.
+App toevoegen
+Speelt nu
+Paneel tonen
+Volumeknoppen
+Dit paneel openen met de volumeknoppen
+Snelkoppelingen volumeknoppen
+Schuifregelaars
+Dubbele schuifregelaar
+Toegang tot Niet storen toestaan
+Stijl van het paneel
+Kleur
+Licht
+Structuur
+Grootte
+Kant
+%1$s omhoog
+%1$s omlaag
+%1$s toevoegen
+Stap van de versterkingsknoppen
+Stap van de volumeknoppen
+Media dempen in stille modus
+Versterking in dB
+Aantal banden
+Die van de telefoon (%1$d)
+Tijdlijn van de trilling
+Pauze
+Zwak
+Middel
+Sterk
+Proberen
+Wissen
+Bewerken
+Teken eerst iets.
+Je hebt nog geen opgeslagen patronen.
+Als de versterking aangaat
+Als de versterking uitgaat
+Als de versterking de grens bereikt
+Opnemen
+Opname stoppen
+Effect
+Geen
+Robot
+Laag
+Hoog
+Echo
+Lo-fi
+%1$s (%2$d:%3$02d)
+Afspelen
+Opname opgeslagen
+De stemvervormer heeft de microfoon nodig.
+Alle opnamen verwijderen
+Dit kan niet ongedaan worden gemaakt.
+Speelt de trilpatronen die je maakt.
+Terug naar de oorspronkelijke indeling
+Versterkingsregelaar
+Snelle volumeknoppen
+Spelerbalk onderaan
+Bas en virtualizer
+Equalizerpresets
+Paneelknoppen
+Alle apps kiezen
+Toepassen
+Uitzetten en alles herstellen
+speelt mee
+nog niet toegepast
+wordt hersteld
+Klaar
+Klaar
+Shizuku gebruiken
+Vragen voordat je boven +12 dB gaat
+Versterking
+Maximum, bas, methode
+Volume
+Stille modus, grootte van elke stap
+Apps en hulpmiddelen
+Zwevende bediening
+Uiterlijk
+Taal, thema, pagina-indeling, trillen
+Hulp en info
+Meer equalizeropties
+Kiezen en ordenen
+Kleur, licht, structuur, grootte, kant
+Paneel openen, nummers overslaan
+Uitgeklapt
+Ingeklapt
+Manieren om meer apps te bereiken
+Tabbladen en de pagina Versterking indelen
+Volumeknoppen bedienen de open app
+Tabbladen
+Volgorde van Versterking, Equalizer en Test
+Pagina Versterking
+Slaaptimer en versterking onthouden
+Timer: %1$s · Onthouden: %2$s
+Aan
+Volume
+AMOLED-zwart
+Achtergrondkleuren
+Middernacht
+Bos
+Pruim
+Zonsondergang
+Crème
+Mijn thema
+Achtergrond en hoofdkleur
+Achtergrond
+AMOLED-zwart
+Zwart met grijze kaarten
+Donkergrijs
+Middernachtblauw
+Bosgroen
+Pruim
+Koffie
+Licht
+Crème
+Achtergrondkleuren, donker
+Achtergrondkleuren, licht
+Hoofdkleur
+Tint
+Aangepast
+Schuifregelaars per band
+Eén band nauwkeurig instellen
+Hoogte van de bandregelaars
+De pagina Equalizer indelen
+Onderdelen van de pagina
+Verplaats ze, verberg ze of haal ze terug
+Kaarten
+Knoppen en lege balken
+Randen van kaarten
+Tekst
+Kleine tekst
+Tekst op de hoofdkleur
+Achtergrond van het paneel
+Knoppen en lege balken van het paneel
+Balken en licht van het paneel
+Tekst van het paneel
+Achtergrond van de zwevende knop
+Rand van de zwevende knop
+Tekst van de zwevende knop
+Achtergrond van de widget
+Tekst van de widget
+Versterkingsniveau van de widget
+Kleuren van paneel en knop (hex)
+Kleuren van draaiknoppen en balken (hex)
+Zwevende en widgetkleuren (hex)
+Alle kleuren weer automatisch
+Automatisch
+Kleurtoon
+Verzadiging
+Helderheid
+Goed leesbaar.
+Tik om muziek af te spelen
+Speelt nu
+Kant-en-klaar thema
+Paginakleuren (hex)
+Achtergrond, kaarten, knoppen en tekst
+Versterking, bas, equalizer en spectrum
+Geluidspaneel, zwevende knop en widget
+Voorlopig verbergen
+Uitzetten
+%1$s openen
+Mijn opgeslagen patronen
+Taal van de telefoon gebruiken
+App resetten
+Verwijderen en herstarten
+Balans
+Links %1$d%%
+Rechts %1$d%%
+Midden
+Alle instellingen opslaan
+Instellingen herstellen
+Instellingen opgeslagen
+Vervangen en herstarten
+Cirkel
+Afgerond vierkant
+Vierkant
+Druppel
+Versterking pauzeren
+Klein
+Normaal
+Uitgebreid
+Opent de app
+Opent het geluidspaneel
+Niets
+Media dempen of niet
+Alles tonen
+Details verbergen
+Niet tonen
+DownBooster staat aan
+Muziek pauzeren
+Deze telefoon kan stemmen niet helderder maken.
+Heldere stemmen staat aan
+Heldere stemmen staat uit
+De versterking en de equalizer stoppen.
+Presets om te wisselen
+Vasthouden: origineel
+Zet eerst de versterking aan.
+Deze knop wijzigen
+Waarde van 0 tot 200
+Vragen voor uitzetten
+Vorm, tikken, vegen, plek
+Vorm
+Zichtbaar in rust
+Volledig
+Dubbeltik
+Vegen voor presets
+Eigen plek per app
+Melding
+Grootte, knoppen, vergrendelscherm
+Grootte
+Een tik erop
+Op het vergrendelscherm
+Uit over 30 min
++10 min
+Tegels en widgets
+Tegel vasthouden, doorzichtige widgets
+Tegel vasthouden opent de app
+Gebaren
+Schudden, omdraaien
+Schudden om te dempen
+Op het scherm leggen
+Beide volumeknoppen
+Kleine equalizer
+Indeling vergrendelen
+Blijft open
+%1$d s
+in gebruik
+Hierheen kopiëren
+Slaaptimer laat het nummer uitspelen
+Bas
+Stemmen en instrumenten
+Hoge tonen
+%1$s, %2$s
+Gerommel
+Dreun
+Volheid
+Helderheid
+Glans
+veel meer
+duidelijk meer
+iets meer
+veel minder
+duidelijk minder
+iets minder
+%1$s, %2$s: %3$s
+Vlak
+Equalizercurve: %1$s
+Opnieuw
+Linkeroor
+Rechteroor
+Curvegereedschap
+Deze curve uitleggen
+Met andere curve vergelijken
+Laatste 20 curves
+Hele curve wijzigen
+Alleen een deel van een andere curve overnemen
+Banden vergrendelen
+Banden samen bewegen
+Aparte curves voor links en rechts
+Eén curve voor beide oren
+Weergave en stapgrootte
+Stippellijn: %1$s
+Vergelijken
+Naar de andere curve luisteren
+Stoppen met vergelijken
+Jouw curve
+Gladstrijken
+Half zo sterk
+Ondersteboven
+Bas en hoge tonen omwisselen
+Alle banden op 0 zetten
+Overnemen van
+Geen
+Stappen van 0,1 dB
+Kleuren voor bas, stemmen en hoge tonen
+Lijn voor wat de telefoon echt afspeelt
+De muziek in de balken tonen
+Gevonden precieze filters: %1$d
+Gebruiken als koptelefooncorrectie
+Gebruiken als precieze punten (vervangt de jouwe)
+Aanpassen aan mijn equalizerbanden (minder exact)
+geen
+uit
+De correctie gebruiken
+Nog geen correctie.
+Een gekopieerde correctie plakken
+Bestand kiezen
+Correctie verwijderen
+Mijn koptelefoon
+Punt
+geen
+%1$d, op %2$s, %3$s
+%1$s, noot %2$s
+Punt toevoegen
+Dit punt verwijderen
+Vorm
+Heuvel
+Alles eronder
+Alles erboven
+Plaats
+Sterkte
+Breedte
+Smal (Q %1$.1f)
+Middel (Q %1$.1f)
+Breed (Q %1$.1f)
+Punten op muzieknoten houden
+Niveau van alles
+Wat stoort je het meest?
+Is er nog iets anders?
+De equalizer staat uit. Zet hem aan
+Dit verandert:
+%1$s: van %2$d%% naar %3$d%%
+Ja, houden
+Iets meer
+Dat is te veel
+Nee, terugzetten
+Behouden
+Teruggezet zoals eerder
+Alles wat ik hier veranderde ongedaan maken
+Te dreunend
+Modderig of onduidelijk
+Te weinig bas
+Stemmen zijn te zacht
+Te dun
+Alsof door een telefoon
+Te scherp of vermoeiend
+S-klanken sissen
+Te dof
+Makkelijker te zien en gebruiken
+Hoog contrast
+Meters in blauw en oranje
+Grootte van knoppen
+Tabbladen en schakelaar onderaan
+Twee kolommen op brede schermen
+Vegen tussen tabbladen
+Versterking eerst in procenten tonen
+Altijd decimalen van de versterking tonen
+Alle kaarten openen
+Alle kaarten sluiten
+Opent eerst
+Het eerste tabblad
+Grijs
+Rode hagedis
+Groen scherm
+Amberkleurig scherm
+Zakspelletje
+Neonnacht
+Zwart met rode lijnen
+Dag en nacht
+Meewisselen met de telefoon
+In lichte modus
+In donkere modus
+Kleuren uit een afbeelding halen
+Dit thema opslaan als bestand
+Een thema uit een bestand laden
+Thema opgeslagen.
+Vervangen
+Pictogram en extra's
+App-pictogram
+Je telefoon stond geen ander pictogram toe.
+Balken op rood
+Balken op wit
+Vinylplaat
+Hagedis
+Slaapt
+Wakker
+Beschermt zijn oren
+Speciale dagen
+Kort startbeeld
+Stijl van de draaiknoppen
+Standaard
+Dunne ring
+Neon
+Vinylplaat
+Kaas
+Opgerolde hagedis
+Lichtbuis
+Beeld van het spectrum
+Balken
+Golf
+Stippen
+Lavalamp
+Stad bij nacht
+Sonar
+Piek en gemiddelde
+Naald
+Vulkaan
+Dansende hagedis
+Hagedissenorkest
+Kokende pan
+Eindbaas
+Weer
+STILTE
+Piek
+Gemiddelde
+Plezier
+Niets hiervan is nodig
+Gaat tot 11
+%1$.1f van 11
+Geluid van schuiven en knoppen
+Klik
+Toets
+Zacht
+Heeft olie nodig
+Statistieken en prijzen
+Statistieken en prijzen tonen
+Versterking aan geweest: %1$d u %2$d min
+Aantal keer aangezet: %1$d
+Gelukskoekjes: %1$d
+Hagedis geaaid: %1$d
+Alles verwijderen
+Nieuwe prijs: %1$s
+★ %1$s: %2$s
+☆ %1$s: %2$s
+Hallo
+de versterking aanzetten
+Vaste gast
+50 keer aanzetten
+Eén album
+in totaal één uur
+Dag en nacht
+in totaal 24 uur
+Zoetekauw
+10 gelukskoekjes openen
+Hagedissenvriend
+de hagedis 25 keer aaien
+Confetti bij een nieuwe prijs
+Kleine verrassingen
+De buren zijn op de hoogte gebracht.
+Problemen als haiku
+Een gelukskoekje openen
+Jouw gelukskoekje
+Ga luisteren
+Mijn muziek openen
+Geen muziekapp gevonden.
+Credits
+Muziek
+Spraak, films en spellen
+Plekken en situaties
+Geluidseffecten
+Gewoon voor de lol
+Podcast
+Duidelijkere spraak, minder gerommel
+Luisterboek
+Zachte stem om lang te luisteren
+Film
+Heldere dialogen met wat diepte
+Tv
+Spel
+Impact en kleine details
+Voetstappen
+Regen
+Auto
+Komt boven het geluid van de weg uit
+Buiten
+Komt boven wind en verkeer uit
+Douche
+Komt boven het geluid van water uit
+Stille kamer
+Telefoon in een kopje
+Telefoon op het scherm
+Dik hoesje
+Kleine Bluetooth-luidspreker
+Laat bas weg die hij niet aankan
+Oude radio
+Alleen het midden, als een oude radio
+Kamer hiernaast
+Alsof de muziek achter een muur speelt
+Onder water
+Alsof je onder water bent
+Papavolume
+"Zet dat zachter!"
+Bibliotheek
+Sssst.
+Lift
+Mercurius
+Venus
+Aarde
+Mars
+Jupiter
+Saturnus
+Uranus
+Neptunus
+Verzonnen. Niemand heeft daar ooit muziek gehoord.
+Geen pictogram
+Koptelefoon
+Luidspreker
+Muzieknoot
+Film
+Boek
+Gamecontroller
+Huis
+Maan
+Hart
+Hoofdkleur van de app
+Rood
+Oranje
+Geel
+Groen
+Blauw
+Paars
+Roze
+Het best voor
+Alles
+Voor luidsprekers
+Voor koptelefoons
+Mijn volgorde
+Laatst gebruikt
+Favorieten
+Preset van de dag
+Mijn presets
+Archief
+Meer voor %1$s
+Aan favorieten toevoegen
+Uit favorieten halen
+5 seconden beluisteren
+Delen als tekst of QR-code
+Naar het archief
+Uit het archief halen
+Notitie
+Bijvoorbeeld waar je hem gebruikt
+Pictogram en kleur
+Map
+Geen map
+Nieuwe map
+Mengen met een andere preset
+%1$s mengen met
+%1$s en %2$s
+Alleen de equalizercurve instellen
+Stelt ook bas en stemmen in
+%1$s en %2$s
+Omhoog
+Omlaag
+Verras me
+Toevoegen uit tekst
+Preset gekopieerd
+Toevoegen
+Toegevoegd: %1$s
+Nieuwe preset
+Meerdere kiezen
+Gekozen: %1$d
+Volgorde wijzigen
+Gelijke luidheid (schatting)
+Geleidelijk veranderen
+Verwijderd: %1$s
+Presets verwijderd: %1$d
+Tekst delen
+QR-code van %1$s
+Hoe presets werken
+Waarom is het geluid veranderd?
+Je koos de scène “%1$s”
+%1$s, %2$s
+Terug naar je eigen geluid
+Versterken tot %1$s
+Uitproberen: %1$s
+Gepauzeerd tijdens een gesprek
+Kinderslot staat aan
+Uitgezet omdat er niets speelde
+vanwege %1$s
+vanwege het soort geluid: %1$s
+omdat het speelt op %1$s
+van %1$s tot %2$s
+Mijn scènes
+Kant-en-klare scènes
+Auto, college, luisterboek, feest en meer
+Huidig geluid als scène opslaan
+Scène opgeslagen
+Een andere scène heet al zo.
+Onlangs gebruikt: %1$s
+Vervangen door het huidige geluid
+Een verwijderde scène
+Wat moet hij onthouden?
+Equalizer, bas en effecten
+Volume van beltoon, meldingen en wekker
+Kies minstens één ding.
+College
+Klassieke muziek
+Feest
+Fluisteren
+Hoorapparaten
+Regels
+Geluid wijzigen per app, apparaat of tijd
+Alle regels zijn gepauzeerd
+Nu: %1$s
+Alle regels pauzeren
+Regel toevoegen
+%2$s, %1$s
+Wijzigen: %1$s
+10 seconden uitproberen
+Deze regel aanzetten
+Deze regel uitzetten
+Wijzigen wat hij doet
+Deze regel heb je al.
+Als een app speelt
+Voor een soort geluid
+Als een apparaat verbonden is
+Op een tijdstip
+Muziek
+Films en video's
+Spraak
+Spellen
+Van
+Tot
+Op welke dagen begint hij?
+Kies minstens één dag.
+Wat moet hij doen?
+Mediavolume instellen
+Mediavolume %1$d%%
+Geen versterking
+Alleen voor even
+Versterken voor een tijdje, gastmodus
+Versterken voor een tijdje
+Hoe lang?
+Versterking nu stoppen (nog %1$d min)
+Gastmodus
+Gastmodus staat aan
+Gesprekken, volume en herinneringen
+Pauzeren tijdens gesprekken
+Een versterking per mediavolume
+Herinner me aan oorrust na
+Als er niets speelt
+Herinner me
+Versterking uitzetten
+Niets gespeeld gedurende
+Herinneringen
+Zachtere hoge tonen
+Tijd voor een korte pauze?
+De versterking staat nog aan
+Kinderslot en grenzen
+De versterking begrenzen, met pin als je wilt
+Het kinderslot staat aan
+Kinderslot aanzetten
+Kinderslot uitzetten
+Hoogste versterking voor het kind
+Het kinderslot staat aan. Regels wachten.
+PIN
+Kies een PIN
+Typ de PIN nog eens
+Het kinderslot staat aan
+Typ de PIN om door te gaan.
+Een PIN heeft minstens 4 cijfers.
+Dat is niet de PIN.
+Te veel pogingen. Wacht %1$d seconden.
+Deze scène staat niet meer toe dan %1$s.
+tot %1$s
+gedeeld door anderen: %1$d
+Hoogste versterking
+Geen eigen grens
+Geluid van ander apparaat kopiëren
+Eén geluid delen met ander apparaat
+Er is nog geen ander apparaat.
+Elk apparaat weer een eigen geluid geven
+Geluid voor nieuwe apparaten
+Het algemene geluid voor zijn type
+Het geluid dat ik nu heb
+Geen wijzigingen aan het geluid
+Opdrachten van andere apps
+Voor Tasker en vergelijkbare apps
+Opdrachten toestaan
+Sleutel kopiëren
+Sleutel gekopieerd
+Opdracht van andere app: %1$s
+Wat is er nieuw
+Instellingen zoeken
+Geen instelling gevonden. Probeer een ander woord.
+Hoorhulp
+Makkelijk instellen, één oor, oorrust
+Back-up en wijzigingen
+Normaal: %1$s\nNu: %2$s
+(normaal %1$s)
+Terugzetten
+Instellingen als tekst
+Geluid voor: %1$s
+Geen app op deze telefoon kan tekst ontvangen.
+Alleen de taal van deze app.
+De kleuren van de app.
+Aan: +6,0 dB. Uit: +6 dB.
+Eenvoudige modus
+Alles tonen
+Minder bewegende beelden
+Nog steeds niets?
+Het mediavolume staat op nul.
+Mediavolume op %1$d%% zetten
+Het mediavolume is heel laag.
+Niet meer dempen in stille modus
+Bluetooth-instellingen openen
+Er speelt nu geen app.
+Druk op afspelen
+De balans in het midden zetten
+De equalizer vlak zetten
+%1$s gebruiken, vanaf 0 dB
+Versterking hervatten
+Een korte testtoon afspelen
+Geluidsinstellingen van de telefoon openen
+De effecten herstarten
+Effecten worden opnieuw gemaakt…
+Crashlogboek
+Er is geen crash vastgelegd.
+Veilige start
+Normaal starten
+In veilige start blijven
+Eerdere instellingen
+%1$s, voor een update
+%1$s, voor een herstel
+Wachtwoord
+Wachtwoord (optioneel)
+Wachtwoord nogmaals
+Dit bestand heeft een wachtwoord.
+Verkeerd wachtwoord, of het bestand is beschadigd.
+Opgeslagen equalizerpresets: %1$d
+Keuzes voor losse apps: %1$d
+Uiterlijk en trillen (instellingen: %1$d)
+Al het andere (instellingen: %1$d)
+Niet bruikbaar en weggelaten: %1$d
+Deze back-up bevat geen instellingen.
+Je telefoon is bijgewerkt
+Eerste stappen
+Stap %1$d van %2$d
+Overslaan
+Korte handleiding om te delen
+Makkelijk instellen
+Wat is lastig voor je?
+Horen beide oren even goed?
+Dan hoeft er niets te veranderen.
+Is het beter?
+Houden
+Horen met één oor
+Herinner me aan oorrust
+Terug naar normaal
+Alles ongedaan maken
+Licht
+Gemiddeld
+Sterk
+Zacht en hard
+Heldere stemmen, licht
+Heldere stemmen, middel
+Heldere stemmen, sterk
+Alleen praten
+Filmavond
+Gelijkmatig volume
+Zachte stukken optillen
+Scherpe geluiden verzachten
+Klankkleur
+Neutraal
+Warm of helder
+Warm %1$d%%
+Helder %1$d%%
+Volheid
+Minder modderig %1$d%%
+Voller %1$d%%
+Lucht
+Opschonen
+Gerommel
+Oude opname
+Basdetails
+Strakke bas
+Bas reikt tot ongeveer
+Minder bas bij meer versterking
+Vollere bas bij laag volume
+Breedte
+Voor lage tonen, stemmen en hoge tonen
+Lage tonen
+Stemmen
+Hoge tonen
+De versterking langzaam verhogen
+De versterking verlagen na lang luisteren
+Na %1$d min
+De versterking is nu %1$s.
+Bescherming tegen kraken
+Limiter
+Mild
+Normaal
+Luid
+Ruimte maken voor de equalizer
+Voor experts
+Attack
+Release
+%1$.0f ms
+%1$.0f tot %2$.0f Hz
+%1$s: rust, want er wordt niets versterkt
+Alle geluiden stoppen
+Start
+Luidheid
+Nog niets.
+Zet eerst de versterking aan.
+onbekend
+%1$d ms
+Links en rechts
+Links
+Rechts
+Beide kanten
+Toegankelijkheidsinstellingen openen
+Tonen
+Wat afspelen
+Constante toon
+Verloop van laag naar hoog
+Dalende bas
+Een rammel zoeken
+Water in de luidspreker
+Hier blijven
+Toonhoogte
+Hoogste nuttige versterking
+%1$s wordt geprobeerd.
+Versterking %1$s: echt %2$s
+%1$s als maximale versterking instellen
+Deze curve gebruiken
+De equalizer is gewijzigd.
+De luidspreker afstemmen
+Je gehoor vergelijken
+Ik hoor het
+Ronde %1$d van %2$d
+Voor en na
+Beide opnemen
+Opnemen met de microfoon?
+Opname loopt. Wees even stil.
+Afspelen zonder versterking
+Afspelen met versterking
+Bluetooth-vertraging
+Meten met de microfoon
+Aan het luisteren naar de luidspreker van de telefoon.
+Licht
+Licht en piep starten
+Vertraging
+Naar presets luisteren
+Preset
+Origineel afspelen
+Met de preset afspelen
+Deze preset gebruiken
+Eerste
+Tweede
+De eerste afspelen
+De tweede afspelen
+%1$s: equalizer uit
+Oortraining
+De veranderde afspelen
+Diepe bas (%1$s)
+Hoge bas (%1$s)
+Midden (%1$s)
+Presence (%1$s)
+Hoge tonen (%1$s)
+%1$d van %2$d goed.
+Goed!
+Het was %1$s.
+Volgende vraag
+Meespelen
+Minder bas
+Minder stemmen
+Klaar. Speel nu je muziek af.
+Mijn equalizer terugzetten
+Metronoom en stemtoon
+Maat houden en instrumenten stemmen
+De metronoom starten
+Slagen per minuut
+Slagen per maat
+De stemtoon starten
+Noot
+A is gestemd op
+Klein klavier
+Speel een paar noten
+Klank
+Octaaf
+Zacht
+Orgel
+Getokkeld
+Zachte ruis
+Soort
+Diep, als verre wind
+Gelijkmatig, als regen
+Helder, als een waterval
+Stoppen na
+Waar het geluid heen gaat
+Speelt op: %1$s
+Gebruikelijke samplefrequentie van Android: %1$s
+Frequenties die deze uitgang meldt: %1$s
+Aantal kanalen: %1$s
+Achterstevoren
+Tweede effect
+Sorteren op
+Nieuwste eerst
+Oudste eerst
+Langste eerst
+Zelf een effect maken
+Meeluisteren terwijl je het aanpast
+De bovenste opname beluisteren
+Hoogte van de stem
+Oude telefoon
+Opslaan als mijn effect
+Een opgeslagen effect wijzigen
+Een opgeslagen effect verwijderen
+Hernoemen of inkorten
+Inkorten
+Van
+Tot
+Deze opname is te kort om in te korten.
+%1$s (ingekort)
+%1$.1f s
+De draaiknop klopt mee met de muziek
+Meetrillen met de bas
+De melodie spelen
+Je komt steeds terug bij deze curve
+Via QR-code naar een andere telefoon verhuizen
+Instellingen uit tekst
+Vlak
+Bas
+Diep
+Hoge tonen
+Zang
+Rock
+Pop
+Hiphop
+R&B
+Jazz
+Blues
+Klassiek
+Piano
+Akoestisch
+Folk
+Country
+Latin
+Dance
+Elektronisch
+Heavy metal
+Lounge
+Kleine kamer
+Grote kamer
+Zaal
+Nacht
+Uit
+Licht
+Gemiddeld
+Sterk
+Themakleur
+Rood
+Oranje
+Geel
+Groen
+Blauw
+Paars
+Wit
+Uit
+Gloed
+Ademende gloed
+Effen
+Lijnen
+Weefsel
+Stippen
+Klein
+Middel
+Groot
+Dichtstbij
+Links
+Rechts
+Draaiknoppen
+Balken
+Ronde draaiknop
+Grote balk
+Normaal
+Groot
+Extra groot
+Rood
+Oranje
+Geel
+Limoen
+Groen
+Zeegroen
+Cyaan
+Hemelsblauw
+Blauw
+Paars
+Roze
+Oudroze
+Heel licht
+Licht
+Middel
+Donker
+Heel donker
+Het effect geroepen.\nAlleen stilte antwoordde.\nProbeer iets anders.
+Een lied zonder wiek:\nde telefoon houdt de deur\nen zegt niet waarom.
+De bas wou bloeien.\nEen andere app was eerst\nen plukte de bloem.
+Stil water, geen golf.\nDe schuif beweegt, klank rust uit.\nEronder: waarom.
+Een vergeten liedje vindt je binnenkort weer.
+Het beste volume is het volume dat je niet meer opmerkt.
+Iemand bij jou in de buurt zou dit liedje ook mooi vinden. Vraag het eerst.
+De stilte tussen twee liedjes hoort ook bij het album.
+Je buren denken aan je. Zet het iets zachter.
+Vandaag is een goede dag om een album van begin tot eind te horen.
+Meer bas lost het niet op. Maar het kan helpen.
+Je slaat straks een nummer over en krijgt er spijt van.
+Geef je oren tien minuten rust. Ze hebben je ver gebracht.
+Een hagedis wenst je het beste.
+Het volgende nummer is beter dan het vorige.
+Grote dingen beginnen bij 0 dB.
+Je gaat vol vertrouwen de verkeerde tekst neuriën.
+Een oude favoriet klinkt nieuw op een andere koptelefoon.
+Wie alles versterkt, hoort niets. Laat wat stilte over.
+Laad vannacht je koptelefoon op.
+Jouw geluksfrequentie is 440 Hz.
+Het stille instrument achterin heeft op je gewacht.
+Dans alsof de zwevende knop toekijkt.
+Dit koekje bevat geen calorieën en geen trackers.
+Basrijk|bas|dreunend|stevig|drums
+Diep|sub|laag|gerommel
+Warm|knus|vol
+Helder|stem|spraak|zang|detail|aanwezig
+Fris|hoge tonen|scherp|knisperig|luchtig|glans
+Zacht|mild|donker|teder|glad|ontspannen|slaap
+Licht|dun|mager|blikkerig
+Stil|rustig|laag volume
+Egaal|vlak|neutraal|gewoon|natuurlijk
+Spraak is moeilijk te verstaan
+Hoge geluiden zijn te zacht, zoals vogels of bellen
+Lage geluiden zijn te zacht, zoals trommels
+Scherpe geluiden doen pijn
+Ja, of ik weet het niet
+Het linkeroor hoort minder
+Het rechteroor hoort minder
+Ik hoor met maar één oor

@@ -7,10 +7,11 @@ import java.io.File
 
 /**
  * Saved settings, which can also come from a file that somebody else made. A setting of the wrong type counts
- * as not set. Android would throw instead, and again at every start, so that the app could never be opened.
+ * as not set, and a number out of its range as the nearest possible one. Android would throw instead, and again at
+ * every start, so that the app could never be opened.
  */
 class SafePrefs(private val real: SharedPreferences) : SharedPreferences by real {
-    override fun getInt(key: String?, default: Int) = typed(default) { real.getInt(key, default) }
+    override fun getInt(key: String?, default: Int) = typed(default) { Backup.limited(key, real.getInt(key, default)) }
     override fun getLong(key: String?, default: Long) = typed(default) { real.getLong(key, default) }
     override fun getFloat(key: String?, default: Float) = typed(default) { real.getFloat(key, default) }
     override fun getBoolean(key: String?, default: Boolean) = typed(default) { real.getBoolean(key, default) }

@@ -341,7 +341,7 @@ class Panel(private val base: Context, private val type: Int, private val onHide
             iconHint = context.say(R.string.pause_boost),
             onIcon = { if (Booster.on) Booster.compare(!Booster.bypassed) else Booster.start(base) },
             onRelease = {
-                if (wanted / 2f > Booster.sound.boost) Toast.makeText(context, R.string.open_for_more, Toast.LENGTH_SHORT).show()
+                if (wanted / 2f > Booster.sound.boost) Toast.makeText(context, context.say(R.string.open_for_more), Toast.LENGTH_SHORT).show()
             },
             onSlide = {
                 wanted = it

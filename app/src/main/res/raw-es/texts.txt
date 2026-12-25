@@ -1,0 +1,1134 @@
+altavoz
+auriculares con cable
+Bluetooth
+Activado: %1$s
+Desactivado: %1$s
+Oír original
+Oír reforzado
+%1$+.1f dB
+%1$d%%
+%1$s Hz
+%1$s kHz
+Volumen multimedia
+Menos: %1$s
+Más: %1$s
+Nombre
+Copiar curva
+Pegar curva
+Curva copiada
+El portapapeles no tiene ninguna curva GraphicEQ.
+Graves
+Virtualizador
+Refuerzo máximo
+Apagado automático
+%1$d min
+%1$s: %2$s
+Refuerzo desactivado
+Refuerzo %1$+.1f dB
+%1$s, se apaga en %2$d min
+Desactivar
+Controles del refuerzo
+Método de refuerzo
+Automático
+Estándar (LoudnessEnhancer)
+Avanzado (DynamicsProcessing)
+En uso: %1$s.
+¿Oyes el refuerzo?
+Sí
+No, cambiar de método
+Iniciar la prueba de sonido
+Detener
+Nivel actual
+Original
+Reforzado
+Activa el refuerzo y luego inicia la prueba.
+Medido: %1$s. Refuerzo elegido: %2$s.
+El refuerzo funciona.
+La prueba de sonido necesita el micrófono.
+¡Vale, gracias!
+Se cambió de método
+Poner %1$s
+Lo hago yo
+Lo sentimos, hay que corregir algo para este teléfono
+Ahora no
+Informar de un problema
+Copiar
+Abrir GitHub
+Informe copiado
+Abre la app para pasar de +12 dB.
+Botón flotante
+¿Pasar de +12 dB?
+Permitir
+Quedarme en +12 dB
+Mis preajustes guardados
+Importar preajustes
+Exportar preajustes
+Usar
+Reemplazar por la curva actual
+Cambiar nombre
+Todavía no tienes ajustes guardados.
+Ya hay otro ajuste con ese nombre.
+No se pudo usar ese archivo.
+Ajustes exportados
+Ajustes importados: %1$d
+Subgraves
+Acerca de %1$s
+Voces claras
+Refuerzo en pausa
+Activar
+Detener
+Recordar mi refuerzo
+Intensidad de los graves
+Intensidad de la vibración
+Negro y rojo
+Claro
+Oscuro
+Claro u oscuro, como el teléfono
+Idioma
+Igual que el teléfono
+Barras de espectro
+Continuar
+Preguntas y respuestas
+Permisos
+Código fuente
+Licencia: AGPL-3.0-or-later
+Opcional. Solo para el botón flotante.
+Añadido por Android; esta app no lo usa.
+Consejos para este teléfono
+Ajustes de la app
+Inicio en segundo plano
+Botón flotante
+Multimedia
+Apps sonando
+Tono
+Avisos
+Alarma
+Llamada
+Apps
+Abrir
+Pausar o continuar el refuerzo
+Reforzar %1$s
+Volumen de %1$s
+Quitar %1$s
+Elegir qué apps reforzar
+Llegar a más apps
+Acceso de uso
+Copiar comando
+Comando copiado
+Para las apps sin una elección propia.
+Añadir una app
+Sonando ahora
+Mostrar el panel
+Teclas de volumen
+Abrir este panel con las teclas de volumen
+Atajos con las teclas de volumen
+Controles
+Control doble
+Permitir el acceso a No molestar
+Estilo del panel
+Color
+Luz
+Textura
+Tamaño
+Lado
+Subir %1$s
+Bajar %1$s
+Añadir %1$s
+Paso de los botones de refuerzo
+Paso de los botones de volumen
+Silenciar multimedia en modo silencio
+Ganancia en dB
+Número de bandas
+Las del teléfono (%1$d)
+Línea de tiempo de la vibración
+Pausa
+Baja
+Media
+Alta
+Probar
+Borrar
+Editar
+Dibuja algo primero.
+Aún no tienes patrones guardados.
+Al activar el refuerzo
+Al desactivar el refuerzo
+Al llegar al límite del refuerzo
+Grabar
+Detener la grabación
+Efecto
+Ninguno
+Robot
+Grave
+Agudo
+Eco
+Lo-fi
+%1$s (%2$d:%3$02d)
+Oír
+Grabación guardada
+El cambiador de voz necesita el micrófono.
+Eliminar todas las grabaciones
+No se puede deshacer.
+Reproduce los patrones de vibración que creas.
+Volver al diseño original
+Control de refuerzo
+Botones rápidos de volumen
+Barra del reproductor abajo
+Graves y virtualizador
+Ajustes del ecualizador
+Botones del panel
+Elegir todas las apps
+Aplicar
+Desactivar y restaurar todo
+suena a la vez
+sin aplicar
+se restaurará
+Hecho
+Hecho
+Usar Shizuku
+Preguntar antes de pasar de +12 dB
+Refuerzo
+Máximo, graves, método
+Volumen
+Modo silencio, tamaño de cada paso
+Apps y herramientas
+Controles flotantes
+Aspecto y tacto
+Idioma, tema, orden de páginas, vibración
+Ayuda e información
+Más opciones del ecualizador
+Elige y ordena
+Color, luz, textura, tamaño, lado
+Abrir el panel, cambiar de pista
+Desplegado
+Plegado
+Formas de llegar a más apps
+Ordenar las pestañas y la página de refuerzo
+Las teclas de volumen controlan la app abierta
+Pestañas
+Orden de Refuerzo, Ecualizador y Prueba
+Página de refuerzo
+Apagado automático y recordar refuerzo
+Temporizador: %1$s · Recordar: %2$s
+Activado
+Volumen
+Negro AMOLED
+Colores del fondo de pantalla
+Medianoche
+Bosque
+Ciruela
+Atardecer
+Crema
+Mi tema
+Fondo y color principal
+Fondo
+Negro AMOLED
+Negro con tarjetas grises
+Gris oscuro
+Azul medianoche
+Verde bosque
+Ciruela
+Café
+Claro
+Crema
+Colores del fondo de pantalla, oscuro
+Colores del fondo de pantalla, claro
+Color principal
+Tono más claro u oscuro
+Personalizado
+Controles de bandas
+Ajuste fino de una banda
+Altura de los controles de bandas
+Ordenar la página del ecualizador
+Partes de la página
+Muévelas, ocúltalas o recupéralas
+Tarjetas
+Botones y barras vacías
+Bordes de las tarjetas
+Texto
+Texto pequeño
+Texto sobre el color principal
+Fondo del panel
+Botones y barras vacías del panel
+Barras y luz del panel
+Texto del panel
+Fondo del botón flotante
+Borde del botón flotante
+Texto del botón flotante
+Fondo del widget
+Texto del widget
+Nivel de refuerzo del widget
+Colores del panel y del botón (hex)
+Colores de diales y barras (hex)
+Colores flotantes y del widget (hex)
+Todos los colores en automático
+Automático
+Tono
+Intensidad
+Brillo
+Se lee bien.
+Toca para poner música
+Sonando ahora
+Tema listo
+Colores de las páginas (hex)
+Fondo, tarjetas, botones y texto
+Refuerzo, graves, ecualizador y espectro
+Panel de sonido, botón flotante y widget
+Ocultar por ahora
+Desactivar
+Abrir %1$s
+Mis patrones guardados
+Usar el idioma del teléfono
+Restablecer la app
+Borrar y reiniciar
+Balance
+Izquierda %1$d%%
+Derecha %1$d%%
+Centro
+Guardar todos los ajustes
+Restaurar ajustes
+Ajustes guardados
+Reemplazar y reiniciar
+Círculo
+Cuadrado redondeado
+Cuadrado
+Gota
+Pausar el refuerzo
+Pequeño
+Normal
+Detallada
+Abre la app
+Abre el panel de sonido
+Nada
+Silenciar o no multimedia
+Mostrar todo
+Ocultar los detalles
+No mostrarla
+DownBooster está activado
+Pausar la música
+Este teléfono no puede aclarar las voces.
+Voces claras activado
+Voces claras desactivado
+El refuerzo y el ecualizador se detienen.
+Preajustes para ir alternando
+Mantén: original
+Activa primero el refuerzo.
+Cambiar este botón
+Valor de 0 a 200
+Preguntar antes de desactivar
+Forma, toques, deslizar, lugar
+Forma
+Visibilidad en reposo
+Total
+Doble toque
+Deslizar para preajustes
+Un sitio propio en cada app
+Notificación
+Tamaño, botones, pantalla de bloqueo
+Tamaño
+Al tocarla
+En la pantalla de bloqueo
+Apagar en 30 min
++10 min
+Mosaicos y widgets
+Mantener un mosaico, widgets transparentes
+Mantener un mosaico abre la app
+Gestos
+Agitar, poner boca abajo
+Agitar para silenciar
+Poner boca abajo
+Ambas teclas de volumen
+Ecualizador pequeño
+Bloquear el diseño
+Permanece abierto
+%1$d s
+en uso
+Copiar aquí
+El apagado espera al final de la canción
+Graves
+Voces e instrumentos
+Agudos
+%1$s, %2$s
+Retumbo
+Pegada
+Cuerpo
+Claridad
+Brillo
+mucho más
+claramente más
+un poco más
+mucho menos
+claramente menos
+un poco menos
+%1$s, %2$s: %3$s
+Plano
+Curva del ecualizador: %1$s
+Rehacer
+Oído izquierdo
+Oído derecho
+Herramientas de curva
+Explicar esta curva
+Comparar con otra curva
+Últimas 20 curvas
+Cambiar toda la curva
+Tomar solo una parte de otra curva
+Bloquear bandas
+Mover bandas juntas
+Curvas separadas para izquierda y derecha
+Una curva para ambos oídos
+Vista y tamaño del paso
+Línea discontinua: %1$s
+Comparar
+Escuchar la otra curva
+Dejar de comparar
+Tu curva
+Suavizar
+A la mitad de intensidad
+Invertir
+Intercambiar graves y agudos
+Poner todas las bandas a 0
+Tomarla de
+Ninguno
+Pasos de 0,1 dB
+Colores para graves, voces y agudos
+Línea de lo que el teléfono reproduce de verdad
+Mostrar la música en las barras
+Filtros precisos encontrados: %1$d
+Usar como corrección de auriculares
+Usar como puntos precisos (sustituye los tuyos)
+Ajustar a mis bandas (menos exacto)
+ninguna
+desactivada
+Usar la corrección
+Aún no hay corrección.
+Pegar una corrección copiada
+Elegir un archivo
+Quitar la corrección
+Mis auriculares
+Punto
+ninguna
+%1$d, en %2$s, %3$s
+%1$s, nota %2$s
+Añadir un punto
+Quitar este punto
+Forma
+Loma
+Todo lo de abajo
+Todo lo de arriba
+Posición
+Intensidad
+Anchura
+Estrecho (Q %1$.1f)
+Medio (Q %1$.1f)
+Ancho (Q %1$.1f)
+Mantener los puntos en notas musicales
+Nivel de todo
+¿Qué es lo que más te molesta?
+¿Hay algo más?
+El ecualizador está desactivado. Actívalo
+Esto cambia:
+%1$s: de %2$d%% a %3$d%%
+Sí, dejarlo
+Un poco más
+Es demasiado
+No, volver atrás
+Guardado
+Restaurado como antes
+Deshacer todo lo cambiado aquí
+Muy retumbante
+Turbio o poco claro
+Pocos graves
+Voces demasiado bajas
+Demasiado fino
+Como por un teléfono
+Demasiado agudo o cansado
+Las eses silban
+Muy apagado
+Más fácil de ver y usar
+Alto contraste
+Medidores en azul y naranja
+Tamaño de los controles
+Pestañas e interruptor abajo
+Dos columnas en pantallas anchas
+Deslizar entre pestañas
+Mostrar primero el refuerzo en porcentaje
+Mostrar siempre los decimales del refuerzo
+Abrir todas las tarjetas
+Cerrar todas las tarjetas
+Se abre primero
+La primera pestaña
+Gris
+Lagarto rojo
+Pantalla verde
+Pantalla ámbar
+Consola de bolsillo
+Noche de neón
+Negro con líneas rojas
+Día y noche
+Cambiar con el teléfono
+En modo claro
+En modo oscuro
+Tomar los colores de una foto
+Guardar este tema en un archivo
+Cargar un tema de un archivo
+Tema guardado.
+Reemplazar
+Icono y extras
+Icono de la app
+Tu teléfono no permitió otro icono.
+Barras sobre rojo
+Barras sobre blanco
+Disco
+Lagarto
+Dormido
+Despierto
+Cuidando sus oídos
+Días especiales
+Breve imagen de inicio
+Estilo de los diales
+Estándar
+Anillo fino
+Neón
+Disco
+Queso
+Lagarto enroscado
+Tubo luminoso
+Imagen del espectro
+Barras
+Onda
+Puntos
+Lámpara de lava
+Ciudad de noche
+Sonar
+Pico y media
+Aguja
+Volcán
+Lagarto bailarín
+Orquesta de lagartos
+Olla hirviendo
+Jefe final
+El tiempo
+SILENCIO
+Pico
+Media
+Diversión
+Nada de esto es necesario
+Llega hasta 11
+%1$.1f de 11
+Sonido de controles y diales
+Clic
+Tecla
+Suave
+Falta aceite
+Estadísticas y premios
+Mostrar estadísticas y premios
+Refuerzo encendido: %1$d h %2$d min
+Veces activado: %1$d
+Galletas de la suerte: %1$d
+Mimos al lagarto: %1$d
+Borrar todo
+Nuevo premio: %1$s
+★ %1$s: %2$s
+☆ %1$s: %2$s
+Hola
+activa el refuerzo
+Cliente habitual
+actívalo 50 veces
+Un álbum
+una hora en total
+Día y noche
+24 horas en total
+Goloso
+abre 10 galletas de la suerte
+Amistad lagartija
+acaricia al lagarto 25 veces
+Confeti por un premio nuevo
+Pequeñas sorpresas
+Los vecinos han sido informados.
+Problemas en forma de haiku
+Abrir una galleta de la suerte
+Tu suerte
+Ve a escuchar
+Abrir mi música
+No se encontró ninguna app de música.
+Créditos
+Música
+Voz, películas y juegos
+Lugares y situaciones
+Efectos de sonido
+Por diversión
+Pódcast
+Voz más clara, menos retumbo
+Audiolibro
+Voz suave para escuchar mucho rato
+Película
+Diálogos claros con algo de profundidad
+TV
+Juego
+Impacto y detalles
+Pasos
+Lluvia
+Coche
+Destaca sobre el ruido de la carretera
+Exterior
+Destaca sobre el viento y el tráfico
+Ducha
+Destaca sobre el ruido del agua
+Habitación tranquila
+Teléfono en un vaso
+Teléfono boca abajo
+Funda gruesa
+Altavoz Bluetooth pequeño
+Quita los graves que no puede reproducir
+Radio antigua
+Solo los medios, como una radio antigua
+Otro cuarto
+Como si la música sonara tras una pared
+Bajo el agua
+Como si estuvieras bajo el agua
+Volumen de papá
+«¡Baja eso!»
+Biblioteca
+Shhh.
+Ascensor
+Mercurio
+Venus
+Tierra
+Marte
+Júpiter
+Saturno
+Urano
+Neptuno
+Inventado. Allí nadie ha oído música.
+Sin icono
+Auriculares
+Altavoz
+Nota musical
+Película
+Libro
+Mando de juego
+Casa
+Luna
+Corazón
+Color principal de la app
+Rojo
+Naranja
+Amarillo
+Verde
+Azul
+Morado
+Rosa
+Ideal para
+Cualquier cosa
+Para altavoces
+Para auriculares
+Mi orden
+Último usado
+Favoritos
+Preajuste del día
+Mis preajustes
+Archivo
+Más sobre %1$s
+Añadir a favoritos
+Quitar de favoritos
+Oírlo 5 segundos
+Compartir como texto o código QR
+Mover al archivo
+Sacar del archivo
+Nota
+Por ejemplo, dónde lo usas
+Icono y color
+Carpeta
+Sin carpeta
+Nueva carpeta
+Mezclar con otro preajuste
+Mezclar %1$s con
+%1$s y %2$s
+Cambiar solo la curva
+También cambia graves y voces
+%1$s y %2$s
+Subir
+Bajar
+Sorpréndeme
+Añadir desde texto
+Preajuste copiado
+Añadir
+Añadido: %1$s
+Preajuste añadido
+Seleccionar varios
+Seleccionados: %1$d
+Cambiar el orden
+Volumen similar (estimado)
+Cambiar poco a poco
+Eliminado: %1$s
+Preajustes eliminados: %1$d
+Compartir texto
+Código QR de %1$s
+Cómo funcionan los preajustes
+¿Por qué cambió el sonido?
+Elegiste la escena «%1$s»
+%1$s, %2$s
+De vuelta a tu sonido
+Reforzar hasta %1$s
+Probando: %1$s
+En pausa durante una llamada
+El bloqueo infantil está activado
+Se apagó porque no sonaba nada
+por %1$s
+por el tipo de sonido: %1$s
+porque suena en %1$s
+de %1$s a %2$s
+Mis escenas
+Escenas listas
+Coche, clase, audiolibro, fiesta y más
+Guardar el sonido actual como escena
+Escena guardada
+Ya hay otra escena con ese nombre.
+Usado hace poco: %1$s
+Reemplazar con el sonido actual
+Una escena eliminada
+¿Qué debe recordar?
+Ecualizador, graves y efectos
+Volúmenes de tono, avisos y alarma
+Elige al menos una cosa.
+Clase
+Música clásica
+Fiesta
+Susurro
+Audífonos
+Reglas
+Cambiar el sonido según app, dispositivo u hora
+Todas las reglas están en pausa
+Ahora: %1$s
+Pausar todas las reglas
+Añadir una regla
+%2$s, %1$s
+Cambiar: %1$s
+Probar 10 segundos
+Activar esta regla
+Desactivar esta regla
+Cambiar lo que hace
+Ya tienes esta regla.
+Cuando suena una app
+Para un tipo de sonido
+Al conectar un dispositivo
+A una hora del día
+Música
+Películas y vídeos
+Voz
+Juegos
+Desde
+Hasta
+¿Qué días empieza?
+Elige al menos un día.
+¿Qué debe hacer?
+Ajustar el volumen multimedia
+Volumen multimedia %1$d%%
+Sin refuerzo
+Solo por un rato
+Refuerzo por tiempo limitado, modo invitado
+Refuerzo por tiempo limitado
+¿Durante cuánto tiempo?
+Acabar el refuerzo ya (quedan %1$d min)
+Modo invitado
+El modo invitado está activado
+Llamadas, volumen y recordatorios
+Pausar durante las llamadas
+Un refuerzo para cada volumen multimedia
+Recordarme descansar los oídos tras
+Cuando no suena nada
+Recordármelo
+Apagar el refuerzo
+Nada ha sonado durante
+Recordatorios
+Agudos más suaves
+¿Hora de un pequeño descanso?
+El refuerzo sigue activado
+Bloqueo infantil y límites
+Limita el refuerzo, con PIN si quieres
+El bloqueo infantil está activado
+Activar el bloqueo infantil
+Desactivar el bloqueo infantil
+Refuerzo máximo para el niño
+El bloqueo infantil está activado. Las reglas esperan.
+PIN
+Elige un PIN
+Escribe el PIN otra vez
+El bloqueo infantil está activado
+Escribe el PIN para continuar.
+Un PIN tiene al menos 4 dígitos.
+Ese no es el PIN.
+Demasiados intentos. Espera %1$d segundos.
+Esta escena no permite más de %1$s.
+hasta %1$s
+compartido por otros: %1$d
+Refuerzo máximo
+Sin límite propio
+Copiar el sonido de otro dispositivo
+Compartir un sonido con otro dispositivo
+Todavía no hay otro dispositivo.
+Dar otra vez a cada dispositivo su sonido
+Sonido para dispositivos nuevos
+El sonido general de su tipo
+El sonido que tengo ahora
+Sin cambios en el sonido
+Órdenes de otras apps
+Para Tasker y apps similares
+Permitir órdenes
+Copiar la clave
+Clave copiada
+Orden de otra app: %1$s
+Novedades
+Buscar en los ajustes
+No se encontró ningún ajuste. Prueba otra palabra.
+Ayuda auditiva
+Configuración fácil, un oído, descanso
+Copia de seguridad y cambios
+Normalmente: %1$s\nAhora: %2$s
+(normalmente %1$s)
+Restaurar
+Ajustes como texto
+Sonido para: %1$s
+Ninguna app de este teléfono admite texto.
+Solo el idioma de esta app.
+Los colores de la app.
+Activado: +6,0 dB. Desactivado: +6 dB.
+Modo sencillo
+Mostrar todo
+Menos imágenes en movimiento
+¿Todavía nada?
+El volumen multimedia está a cero.
+Poner el volumen multimedia al %1$d%%
+El volumen multimedia está muy bajo.
+No silenciar en modo silencio
+Abrir ajustes de Bluetooth
+Ninguna app está sonando ahora.
+Pulsar reproducir
+Poner el balance en el centro
+Poner el ecualizador plano
+Usar %1$s, empezando en 0 dB
+Continuar el refuerzo
+Reproducir un zumbido de prueba
+Abrir ajustes de sonido del teléfono
+Reiniciar los efectos
+Creando los efectos de nuevo…
+Registro de fallos
+No se ha registrado ningún fallo.
+Inicio seguro
+Iniciar normalmente
+Seguir en inicio seguro
+Ajustes anteriores
+%1$s, antes de una actualización
+%1$s, antes de una restauración
+Contraseña
+Contraseña (opcional)
+Repetir contraseña
+Este archivo tiene contraseña.
+Contraseña incorrecta o archivo dañado.
+Preajustes de ecualizador guardados: %1$d
+Elecciones para apps concretas: %1$d
+Aspecto y vibración (ajustes: %1$d)
+Todo lo demás (ajustes: %1$d)
+No utilizables y omitidos: %1$d
+Esta copia no contiene ajustes.
+Tu teléfono se actualizó
+Primeros pasos
+Paso %1$d de %2$d
+Saltar
+Guía corta para compartir
+Configuración fácil
+¿Qué te cuesta oír?
+¿Oyen igual de bien los dos oídos?
+Entonces no hace falta cambiar nada.
+¿Suena mejor?
+Dejarlo así
+Oír con un solo oído
+Recordarme descansar los oídos
+Volver a lo normal
+Deshacerlo todo
+Suave
+Media
+Fuerte
+Suave y fuerte
+Voces claras, ligero
+Voces claras, medio
+Voces claras, fuerte
+Solo conversación
+Noche de cine
+Volumen estable
+Subir las partes suaves
+Suavizar sonidos estridentes
+Tono
+Neutro
+Cálido o brillante
+Cálido %1$d%%
+Brillante %1$d%%
+Cuerpo
+Menos turbio %1$d%%
+Más lleno %1$d%%
+Aire
+Limpieza
+Retumbo
+Grabación antigua
+Detalles de graves
+Graves secos
+Los graves llegan hasta unos
+Menos graves al subir el refuerzo
+Graves más llenos a bajo volumen
+Amplitud
+Para notas graves, voces y notas agudas
+Notas graves
+Voces
+Notas agudas
+Subir el refuerzo despacio
+Bajar el refuerzo tras escuchar mucho
+Tras %1$d min
+El refuerzo ahora es %1$s.
+Protección contra chasquidos
+Limitador
+Suave
+Normal
+Fuerte
+Dejar margen para el ecualizador
+Para expertos
+Ataque
+Liberación
+%1$.0f ms
+De %1$.0f a %2$.0f Hz
+%1$s: en reposo, pues no se refuerza nada
+Detener todo sonido
+Iniciar
+Sonoridad
+Aún no hay nada.
+Activa primero el refuerzo.
+desconocido
+%1$d ms
+Izquierda y derecha
+Izquierdo
+Derecho
+Ambos lados
+Abrir ajustes de accesibilidad
+Tonos
+Qué reproducir
+Tono constante
+Barrido de grave a agudo
+Graves descendentes
+Buscar una vibración
+Agua en el altavoz
+Quedarme aquí
+Altura
+Refuerzo útil máximo
+Probando %1$s.
+Refuerzo %1$s: en realidad %2$s
+Fijar %1$s como refuerzo máximo
+Usar esta curva
+El ecualizador se cambió.
+Ajustar el altavoz
+Comparar tu oído
+Lo oigo
+Ronda %1$d de %2$d
+Antes y después
+Grabar ambos
+¿Grabar con el micrófono?
+Grabando. Silencio, por favor.
+Oír sin refuerzo
+Oír con refuerzo
+Retardo de Bluetooth
+Medir con el micrófono
+Escuchando el altavoz del teléfono.
+Luz
+Iniciar luz y pitido
+Retardo
+Escuchar preajustes
+Preajuste
+Oír el original
+Oír con el preajuste
+Usar este preajuste
+Primero
+Segundo
+Oír el primero
+Oír el segundo
+%1$s: ecualizador desactivado
+Entrenar el oído
+Oír el cambiado
+Graves profundos (%1$s)
+Graves altos (%1$s)
+Medios (%1$s)
+Presencia (%1$s)
+Agudos (%1$s)
+%1$d de %2$d aciertos.
+¡Correcto!
+Era %1$s.
+Siguiente pregunta
+Tocar encima
+Menos graves
+Menos voces
+Listo. Pon tu música ahora.
+Recuperar mi ecualizador
+Metrónomo y tono de afinación
+Marca el compás y afina instrumentos
+Iniciar el metrónomo
+Pulsos por minuto
+Pulsos por compás
+Iniciar el tono de afinación
+Nota
+El la está afinado a
+Teclado pequeño
+Toca unas notas
+Sonido
+Octava
+Suave
+Órgano
+Pulsada
+Ruido suave
+Tipo
+Profundo, como viento lejano
+Parejo, como lluvia
+Brillante, como una cascada
+Parar después de
+Adónde va el sonido
+Sonando en: %1$s
+Frecuencia de muestreo habitual de Android: %1$s
+Frecuencias que indica esta salida: %1$s
+Números de canales: %1$s
+Al revés
+Segundo efecto
+Ordenar por
+Más recientes primero
+Más antiguas primero
+Más largas primero
+Crea tu propio efecto
+Escucharlo mientras lo cambias
+Escuchar la grabación de arriba
+Tono de la voz
+Teléfono antiguo
+Guardar como mi efecto
+Cambiar un efecto guardado
+Eliminar un efecto guardado
+Renombrar o recortar
+Recortar
+Desde
+Hasta
+La grabación es muy corta para recortarla.
+%1$s (recortada)
+%1$.1f s
+El dial late con la música
+Vibrar con los graves
+Tocar la melodía
+Siempre vuelves a esta curva
+Pasar a otro teléfono con código QR
+Ajustes desde texto
+Plano
+Graves
+Profundo
+Agudos
+Voces
+Rock
+Pop
+Hip hop
+R&B
+Jazz
+Blues
+Clásica
+Piano
+Acústico
+Folk
+Country
+Latina
+Dance
+Electrónica
+Heavy metal
+Lounge
+Sala pequeña
+Sala grande
+Auditorio
+Noche
+Desactivada
+Suave
+Media
+Fuerte
+Color del tema
+Rojo
+Naranja
+Amarillo
+Verde
+Azul
+Morado
+Blanco
+Apagada
+Resplandor
+Resplandor pulsante
+Lisa
+Líneas
+Trama
+Puntos
+Pequeño
+Mediano
+Grande
+El más cercano
+Izquierdo
+Derecho
+Diales
+Barras
+Dial redondo
+Barra grande
+Normal
+Grande
+Muy grande
+Rojo
+Naranja
+Amarillo
+Lima
+Verde
+Verde mar
+Cian
+Azul cielo
+Azul
+Morado
+Rosa
+Rosa intenso
+Muy claro
+Luz
+Mediano
+Oscuro
+Muy oscuro
+El efecto llamó.\nSolo respondió el silencio.\nPrueba otro camino.
+Canción sin alas:\nel teléfono sujeta la puerta\ny no dice por qué.
+El grave iba a florecer.\nOtra app llegó antes\ny cortó la flor.
+Agua quieta, sin olas.\nEl control se mueve, el sonido duerme.\nAbajo está el porqué.
+Una canción que habías olvidado está a punto de encontrarte.
+El mejor volumen es el que dejas de notar.
+A alguien cerca de ti también le gustaría esta canción. Pregunta antes.
+El silencio entre dos canciones también es parte del álbum.
+Tus vecinos piensan en ti. Baja un poco.
+Hoy es un buen día para oír un álbum de principio a fin.
+Más graves no lo arreglarán. Pero quizá ayuden.
+Pronto saltarás una canción y te arrepentirás.
+Descansa los oídos diez minutos. Te han llevado muy lejos.
+Un lagarto te desea lo mejor.
+La próxima canción es mejor que la anterior.
+Las grandes cosas empiezan en 0 dB.
+Tararearás la letra equivocada con gran seguridad.
+Un viejo favorito suena nuevo en otros auriculares.
+Quien lo refuerza todo no oye nada. Deja algo de silencio.
+Carga tus auriculares esta noche.
+Tu frecuencia de la suerte es 440 Hz.
+El instrumento callado del fondo te estaba esperando.
+Baila como si el botón flotante estuviera mirando.
+Esta galleta no tiene calorías ni rastreadores.
+Con graves|graves|retumbante|pegada|batería
+Profundo|sub|grave|retumbo
+Cálido|acogedor|lleno
+Claro|voz|habla|vocal|detalle|presente
+Brillante|agudos|nítido|fresco|aireado|chispa
+Suave|meloso|oscuro|tierno|fluido|relajado|dormir
+Ligero|fino|delgado|metálico
+Bajito|calma|volumen bajo
+Parejo|plano|neutro|sencillo|natural
+Cuesta entender el habla
+Los agudos suenan bajos, como pájaros o timbres
+Los graves suenan bajos, como tambores
+Los sonidos agudos molestan
+Sí, o no lo sé
+El oído izquierdo oye menos
+El oído derecho oye menos
+Solo oigo por un oído

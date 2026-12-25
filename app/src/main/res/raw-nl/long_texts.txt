@@ -109,9 +109,7 @@ Zwevende knop uitgezet. Je kunt hem weer aanzetten in Instellingen.
 Zwevende knop verborgen. Hij komt terug als je DownBooster opent.
 Er staat ook een andere equalizer aan voor %1$s. Die komt bovenop wat je hier kiest, dus je instellingen kunnen verkeerd klinken of niets lijken te doen. Zet hem uit in de instellingen van %1$s, meestal onder Equalizer, en speel opnieuw af.
 Alle instellingen, opgeslagen presets, trilpatronen en spraakopnamen worden verwijderd. Daarna start de app alsof die net is geïnstalleerd. Dit kan niet ongedaan worden gemaakt. Exporteer of deel eerst wat je wilt bewaren. Android-machtigingen blijven zoals ze zijn.
-Nog geen ander apparaat heeft een eigen geluid. Bluetooth- en USB-apparaten komen erbij als je het geluid wijzigt terwijl ze spelen.
 Het opgeslagen geluid voor dit apparaat verwijderen? De volgende keer start het met je algemene geluid voor zijn type.
-Dit vervangt al je instellingen en presets door die uit het bestand. Spraakopnamen worden verwijderd en de versterking wordt uitgezet.
 Heldere stemmen staat aan, en daarmee de equalizer
 Kies eerst presets onder “Knoppen en gebaren”.
 “Volgende preset” gaat ze een voor een af. Je vindt het als tegel, als knop en als je het app-pictogram vasthoudt.

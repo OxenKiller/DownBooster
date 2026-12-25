@@ -1,0 +1,1134 @@
+difuzor
+căști cu fir
+Bluetooth
+Pornit: %1$s
+Oprit: %1$s
+Ascultă originalul
+Ascultă amplificat
+%1$+.1f dB
+%1$d%%
+%1$s Hz
+%1$s kHz
+Volum media
+Mai puțin: %1$s
+Mai mult: %1$s
+Nume
+Copiază curba
+Lipește curba
+Curbă copiată
+În clipboard nu există o curbă GraphicEQ.
+Amplificare bas
+Virtualizator
+Amplificare maximă
+Temporizator de somn
+%1$d min
+%1$s: %2$s
+Amplificare oprită
+Amplificare %1$+.1f dB
+%1$s, se oprește în %2$d min
+Oprește
+Comenzi de amplificare
+Metodă de amplificare
+Automată
+Standard (LoudnessEnhancer)
+Avansată (DynamicsProcessing)
+În uz: %1$s.
+Auzi amplificarea?
+Da
+Nu, schimbă metoda
+Începe testul de sunet
+Oprește
+Nivel în timp real
+Original
+Amplificat
+Pornește amplificarea, apoi începe testul.
+Măsurat: %1$s, setat: %2$s.
+Amplificarea funcționează.
+Testul de sunet are nevoie de microfon.
+Bine, mulțumesc!
+S-a trecut la altă metodă
+Setează %1$s
+Setez manual
+Ne pare rău, acest telefon are nevoie de o remediere
+Nu acum
+Raportează o problemă
+Copiază
+Deschide GitHub
+Raport copiat
+Deschide aplicația pentru a trece de +12 dB.
+Buton flotant
+Treci de +12 dB?
+Permite
+Rămâi la +12 dB
+Presetările mele salvate
+Importă presetări
+Exportă presetări
+Folosește
+Înlocuiește cu curba actuală
+Redenumește
+Nu ai încă presetări salvate.
+Altă presetare are deja acest nume.
+Fișierul nu a putut fi folosit.
+Presetări exportate
+Presetări importate: %1$d
+Sub-bas
+Despre %1$s
+Voci clare
+Amplificare în pauză
+Pornește
+Oprește
+Ține minte amplificarea
+Intensitatea basului
+Puterea vibrației
+Negru și roșu
+Luminoasă
+Întunecată
+Luminoasă sau întunecată, ca telefonul
+Limbă
+La fel ca telefonul
+Bare de spectru
+Continuă
+Întrebări și răspunsuri
+Permisiuni
+Cod sursă
+Licență: AGPL-3.0-or-later
+Opțional. Doar pentru butonul flotant.
+Adăugată de Android, nefolosită de această aplicație.
+Sfaturi pentru acest telefon
+Setările aplicației
+Pornire în fundal
+Buton flotant
+Media
+Aplicații care redau
+Sonerie
+Notificări
+Alarmă
+Apel
+Aplicații
+Deschide
+Pune pe pauză sau continuă amplificarea
+Amplificare %1$s
+Volum: %1$s
+Elimină: %1$s
+Alege aplicațiile de amplificat
+Ajungi la mai multe aplicații
+Acces la utilizare
+Copiază comanda
+Comandă copiată
+Pentru aplicațiile fără o alegere proprie.
+Adaugă o aplicație
+Se redă acum
+Arată panoul
+Butoane de volum
+Deschide acest panou cu butoanele de volum
+Comenzi rapide cu butoanele de volum
+Glisoare
+Glisor dublu
+Permite accesul la Nu deranja
+Stilul panoului
+Culoare
+Lumină
+Textură
+Mărime
+Parte
+Mută în sus: %1$s
+Mută în jos: %1$s
+Adaugă: %1$s
+Pasul butoanelor de amplificare
+Pasul butoanelor de volum
+Fără sunet media în modul silențios
+Câștig în dB
+Număr de benzi
+Ale telefonului (%1$d)
+Axa timpului pentru vibrație
+Pauză
+Slab
+Mediu
+Puternic
+Încearcă
+Golește
+Editează
+Desenează ceva mai întâi.
+Nu ai încă modele salvate.
+Când pornește amplificarea
+Când se oprește amplificarea
+Când amplificarea ajunge la limită
+Înregistrează
+Oprește înregistrarea
+Efect
+Niciunul
+Robot
+Gros
+Subțire
+Ecou
+Lo-fi
+%1$s (%2$d:%3$02d)
+Redă
+Înregistrare salvată
+Modificatorul de voce are nevoie de microfon.
+Șterge toate înregistrările
+Acțiunea nu poate fi anulată.
+Redă modelele de vibrație pe care le faci.
+Revino la aspectul original
+Comanda de amplificare
+Butoane rapide de volum
+Bara playerului, jos
+Bas și virtualizator
+Presetări de egalizator
+Butoanele panoului
+Alege toate aplicațiile
+Aplică
+Oprește și restabilește tot
+redă împreună
+încă neaplicat
+va fi restabilită
+Gata
+Gata
+Folosește Shizuku
+Întreabă înainte de a trece de +12 dB
+Amplificare
+Maximum, bas, metodă
+Volum
+Mod silențios, mărimea pașilor
+Aplicații și instrumente
+Comenzi flotante
+Aspect
+Limbă, temă, aranjarea paginii, vibrație
+Ajutor și despre
+Mai multe opțiuni de egalizator
+Alege și reordonează
+Culoare, lumină, textură, mărime, parte
+Deschide panoul, sari peste piese
+Extins
+Restrâns
+Moduri de a ajunge la mai multe aplicații
+Aranjează filele și pagina Amplificare
+Butoanele de volum controlează aplicația deschisă
+File
+Ordinea: Amplificare, Egalizator și Test
+Pagina Amplificare
+Temporizator și memorarea amplificării
+Temporizator: %1$s · Memorare: %2$s
+Pornit
+Volum
+Negru AMOLED
+Culorile imaginii de fundal
+Miezul nopții
+Pădure
+Prună
+Apus
+Crem
+Tema mea
+Fundal și culoare principală
+Fundal
+Negru AMOLED
+Negru cu carduri gri
+Gri închis
+Albastru de noapte
+Verde de pădure
+Prună
+Cafea
+Luminoasă
+Crem
+Culorile imaginii de fundal, întunecat
+Culorile imaginii de fundal, luminos
+Culoare principală
+Nuanță
+Personalizat
+Glisoarele benzilor
+Reglează fin o bandă
+Înălțimea glisoarelor benzilor
+Aranjează pagina Egalizator
+Părțile paginii
+Mută-le, ascunde-le sau adu-le înapoi
+Carduri
+Butoane și bare goale
+Marginile cardurilor
+Text
+Text mic
+Text pe culoarea principală
+Fundalul panoului
+Butoanele și barele goale ale panoului
+Barele și lumina panoului
+Textul panoului
+Fundalul butonului flotant
+Marginea butonului flotant
+Textul butonului flotant
+Fundalul widgetului
+Textul widgetului
+Nivelul de amplificare din widget
+Culorile panoului și ale butonului (hex)
+Culorile cadranelor și barelor (hex)
+Culorile flotante și ale widgetului (hex)
+Toate culorile înapoi la automat
+Automată
+Ton
+Intensitate
+Luminozitate
+Ușor de citit.
+Atinge pentru a reda muzică
+Se redă acum
+Temă gata făcută
+Culorile paginii (hex)
+Fundal, carduri, butoane și text
+Amplificare, bas, egalizator și spectru
+Panou de sunet, buton flotant și widget
+Ascunde deocamdată
+Oprește
+Deschide %1$s
+Modelele mele salvate
+Folosește limba telefonului
+Resetează aplicația
+Șterge și repornește
+Balans
+Stânga %1$d%%
+Dreapta %1$d%%
+Centru
+Salvează toate setările
+Restaurează setările
+Setări salvate
+Înlocuiește și repornește
+Cerc
+Pătrat rotunjit
+Pătrat
+Picătură
+Pauză amplificare
+Mic
+Normal
+Detaliat
+Deschide aplicația
+Deschide panoul de sunet
+Nimic
+Oprește sau pornește sunetul
+Arată tot
+Ascunde detaliile
+Nu o arăta
+DownBooster este pornit
+Pune muzica pe pauză
+Acest telefon nu poate face vocile mai clare.
+Voci clare e pornit
+Voci clare e oprit
+Amplificarea și egalizatorul se opresc.
+Presetări de parcurs
+Ține: original
+Pornește mai întâi amplificarea.
+Schimbă acest buton
+Valoare de la 0 la 200
+Întreabă înainte de oprire
+Formă, atingeri, glisări, loc
+Formă
+Vizibilitate în repaus
+Complet
+Atingere dublă
+Glisează pentru presetări
+Loc propriu pentru fiecare aplicație
+Notificare
+Mărime, butoane, ecran blocat
+Mărime
+O atingere pe ea
+Pe ecranul de blocare
+Oprire în 30 min
++10 min
+Casete și widgeturi
+Ținere pe casetă, widgeturi transparente
+Ținerea unei casete deschide aplicația
+Gesturi
+Scuturare, așezare cu fața în jos
+Scutură pentru mut
+Așezare cu fața în jos
+Ambele butoane de volum
+Egalizator mic
+Blochează aranjarea
+Rămâne deschis
+%1$d s
+în uz
+Copiază aici
+Temporizatorul lasă piesa să se termine
+Bas
+Voci și instrumente
+Înalte
+%1$s, %2$s
+Huruit
+Impact
+Corp
+Claritate
+Strălucire
+mult mai mult
+clar mai mult
+puțin mai mult
+mult mai puțin
+clar mai puțin
+puțin mai puțin
+%1$s, %2$s: %3$s
+Plat
+Curba egalizatorului: %1$s
+Refă
+Urechea stângă
+Urechea dreaptă
+Unelte pentru curbă
+Explică această curbă
+Compară cu altă curbă
+Ultimele 20 de curbe
+Schimbă toată curba
+Ia doar o parte din altă curbă
+Blochează benzi
+Mută benzile împreună
+Curbe separate pentru stânga și dreapta
+O curbă pentru ambele urechi
+Afișare și mărimea pasului
+Linie punctată: %1$s
+Compară
+Ascultă cealaltă curbă
+Oprește comparația
+Curba ta
+Netezește
+Pe jumătate de puternică
+Răstoarnă
+Schimbă basul cu înaltele
+Toate benzile la 0
+Ia-o de la
+Niciunul
+Pași de 0,1 dB
+Culori pentru bas, voci și înalte
+Linie pentru ce redă telefonul de fapt
+Arată muzica în bare
+Filtre precise găsite: %1$d
+Folosește ca o corecție de căști
+Folosește ca puncte precise (le înlocuiește pe ale tale)
+Potrivește pe benzile mele (mai puțin exact)
+niciuna
+oprită
+Folosește corecția
+Nicio corecție încă.
+Lipește o corecție copiată
+Alege un fișier
+Elimină corecția
+Căștile mele
+Punct
+niciuna
+%1$d, la %2$s, %3$s
+%1$s, nota %2$s
+Adaugă un punct
+Elimină acest punct
+Formă
+Clopot
+Tot ce e dedesubt
+Tot ce e deasupra
+Poziție
+Intensitate
+Lățime
+Îngust (Q %1$.1f)
+Mediu (Q %1$.1f)
+Lat (Q %1$.1f)
+Ține punctele pe note muzicale
+Nivelul întregului sunet
+Ce te deranjează cel mai tare?
+Mai e ceva?
+Egalizatorul e oprit. Pornește-l
+Asta schimbă:
+%1$s: de la %2$d%% la %3$d%%
+Da, păstrează
+Puțin mai mult
+E prea mult
+Nu, pune la loc
+Păstrat
+Pus ca înainte
+Anulează tot ce am schimbat aici
+Bubuie prea tare
+Încărcat sau neclar
+Prea puțin bas
+Vocile sunt prea încete
+Prea subțire
+Ca printr-un telefon
+Prea ascuțit sau obositor
+Sunetele „s” șuieră
+Prea șters
+Mai ușor de văzut și folosit
+Contrast ridicat
+Indicatoare în albastru și portocaliu
+Mărimea comenzilor
+File și comutator jos
+Două coloane pe ecrane late
+Glisează între file
+Arată întâi amplificarea în procente
+Arată mereu zecimalele amplificării
+Deschide toate cardurile
+Închide toate cardurile
+Se deschide prima
+Prima filă
+Gri
+Șopârla roșie
+Ecran verde
+Ecran chihlimbar
+Joc de buzunar
+Noapte cu neon
+Negru cu linii roșii
+Zi și noapte
+Schimbă odată cu telefonul
+În modul luminos
+În modul întunecat
+Ia culorile dintr-o imagine
+Salvează tema într-un fișier
+Încarcă o temă dintr-un fișier
+Temă salvată.
+Înlocuiește
+Pictogramă și extra
+Pictograma aplicației
+Telefonul tău nu a permis altă pictogramă.
+Bare pe roșu
+Bare pe alb
+Disc vinil
+Șopârlă
+Adormită
+Trează
+Își ferește urechile
+Zile speciale
+Scurtă imagine de pornire
+Stilul cadranelor
+Standard
+Inel subțire
+Neon
+Disc vinil
+Brânză
+Șopârlă încolăcită
+Tub luminos
+Imaginea spectrului
+Bare
+Val
+Puncte
+Lampă cu lavă
+Oraș noaptea
+Sonar
+Vârf și medie
+Ac
+Vulcan
+Șopârla dansatoare
+Orchestra șopârlelor
+Oală în clocot
+Lupta cu șeful
+Vremea
+TĂCERE
+Vârf
+Medie
+Distracție
+Nimic de aici nu e necesar
+Merge până la 11
+%1$.1f din 11
+Sunetul glisoarelor și cadranelor
+Clic
+Tastă
+Moale
+Scârțâit
+Statistici și premii
+Arată statisticile și premiile
+Amplificare pornită: %1$d h %2$d min
+Porniri: %1$d
+Prăjituri cu noroc: %1$d
+Șopârla mângâiată: %1$d
+Șterge tot
+Premiu nou: %1$s
+★ %1$s: %2$s
+☆ %1$s: %2$s
+Salut
+pornește amplificarea
+Client fidel
+pornește-o de 50 de ori
+Un album
+o oră în total
+Zi și noapte
+24 de ore în total
+Poftă de dulce
+deschide 10 prăjituri cu noroc
+Prieten cu șopârla
+mângâie șopârla de 25 de ori
+Confetti la un premiu nou
+Mici surprize
+Vecinii au fost informați.
+Problemele în haiku
+Deschide o prăjitură cu noroc
+Norocul tău
+Mergi și ascultă
+Deschide muzica mea
+Nu s-a găsit nicio aplicație de muzică.
+Credite
+Muzică
+Vorbire, filme și jocuri
+Locuri și situații
+Efecte sonore
+Doar de distracție
+Podcast
+Vorbire mai clară, mai puțin huruit
+Carte audio
+Voce blândă pentru ascultare lungă
+Film
+Dialog clar, cu puțină profunzime
+TV
+Joc
+Impact și detalii fine
+Pași
+Ploaie
+Mașină
+Se aude peste zgomotul drumului
+În aer liber
+Se aude peste vânt și trafic
+Duș
+Se aude peste zgomotul apei
+Cameră liniștită
+Telefon într-o cană
+Telefon cu fața în jos
+Husă groasă
+Boxă Bluetooth mică
+Lasă deoparte basul pe care nu-l poate reda
+Radio vechi
+Doar mediile, ca un radio vechi
+Camera de alături
+Ca și cum muzica s-ar auzi de după un perete
+Sub apă
+Ca și cum ai fi sub apă
+Volumul tatei
+„Dă mai încet!”
+Bibliotecar
+Șșșt.
+Lift
+Mercur
+Venus
+Pământ
+Marte
+Jupiter
+Saturn
+Uranus
+Neptun
+Inventat. Nimeni n-a auzit muzică acolo.
+Fără pictogramă
+Căști
+Difuzor
+Notă muzicală
+Peliculă
+Carte
+Controler de joc
+Casă
+Lună
+Inimă
+Culoarea principală a aplicației
+Roșu
+Portocaliu
+Galben
+Verde
+Albastru
+Mov
+Roz
+Potrivit pentru
+Orice
+Pentru difuzoare
+Pentru căști
+Ordinea mea
+Ultima folosire
+Favorite
+Presetarea zilei
+Presetările mele
+Arhivă
+Mai multe pentru %1$s
+Adaugă la favorite
+Elimină din favorite
+Ascultă 5 secunde
+Distribuie ca text sau cod QR
+Mută în arhivă
+Scoate din arhivă
+Notă
+De exemplu, unde o folosești
+Pictogramă și culoare
+Dosar
+Fără dosar
+Dosar nou
+Amestecă cu altă presetare
+Amestecă %1$s cu
+%1$s și %2$s
+Setează doar curba egalizatorului
+Setează și basul și vocile
+%1$s și %2$s
+Mută în sus
+Mută în jos
+Surprinde-mă
+Adaugă din text
+Presetare copiată
+Adaugă
+Adăugat: %1$s
+Presetare adăugată
+Selectează mai multe
+Selectate: %1$d
+Schimbă ordinea
+Tărie similară (estimare)
+Schimbă treptat
+Șters: %1$s
+Presetări șterse: %1$d
+Distribuie textul
+Cod QR pentru %1$s
+Cum funcționează presetările
+De ce s-a schimbat sunetul?
+Ai ales scena „%1$s”
+%1$s, %2$s
+Înapoi la sunetul tău
+Amplificare până la %1$s
+Se încearcă: %1$s
+În pauză în timpul unui apel
+Blocarea pentru copii e pornită
+Oprit pentru că nu se reda nimic
+din cauza %1$s
+din cauza tipului de sunet: %1$s
+pentru că redă pe %1$s
+de la %1$s la %2$s
+Scenele mele
+Scene gata făcute
+Mașină, curs, carte audio, petrecere și altele
+Salvează sunetul actual ca scenă
+Scenă salvată
+Altă scenă are deja acest nume.
+Folosite recent: %1$s
+Înlocuiește cu sunetul actual
+O scenă ștearsă
+Ce să țină minte?
+Egalizator, bas și efecte
+Volumele pentru sonerie, notificări și alarmă
+Alege cel puțin un lucru.
+Curs
+Muzică clasică
+Petrecere
+Șoaptă
+Aparate auditive
+Reguli
+Schimbă sunetul după aplicație, dispozitiv sau oră
+Toate regulile sunt în pauză
+Acum: %1$s
+Pune toate regulile pe pauză
+Adaugă o regulă
+%2$s, %1$s
+Schimbă: %1$s
+Încearcă 10 secunde
+Pornește această regulă
+Oprește această regulă
+Schimbă ce face
+Ai deja această regulă.
+Când redă o aplicație
+Pentru un tip de sunet
+Când e conectat un dispozitiv
+La o oră din zi
+Muzică
+Filme și video
+Vorbire
+Jocuri
+De la
+Până la
+În ce zile începe?
+Alege cel puțin o zi.
+Ce să facă?
+Setează volumul media
+Volum media %1$d%%
+Fără amplificare
+Doar un timp
+Amplificare pe timp limitat, mod invitat
+Amplifică pentru un timp
+Pentru cât timp?
+Încheie amplificarea (mai sunt %1$d min)
+Mod invitat
+Modul invitat e pornit
+Apeluri, volum și mementouri
+Pauză în timpul apelurilor
+O amplificare pentru fiecare volum media
+Amintește-mi să-mi odihnesc urechile după
+Când nu se redă nimic
+Amintește-mi
+Oprește amplificarea
+Nimic nu s-a redat de
+Mementouri
+Înalte mai blânde
+E timpul pentru o scurtă pauză?
+Amplificarea e încă pornită
+Blocare pentru copii și limite
+Limitează amplificarea, cu PIN dacă vrei
+Blocarea pentru copii e pornită
+Pornește blocarea pentru copii
+Oprește blocarea pentru copii
+Amplificarea maximă pentru copil
+Blocarea pentru copii e pornită. Regulile așteaptă.
+PIN
+Alege un PIN
+Scrie din nou PIN-ul
+Blocarea pentru copii e pornită
+Scrie PIN-ul ca să continui.
+Un PIN are cel puțin 4 cifre.
+Acesta nu e PIN-ul.
+Prea multe încercări. Așteaptă %1$d secunde.
+Această scenă nu permite mai mult de %1$s.
+până la %1$s
+partajat de altele: %1$d
+Amplificare maximă
+Fără limită proprie
+Copiază sunetul de la alt dispozitiv
+Partajează un sunet cu alt dispozitiv
+Nu există încă alt dispozitiv.
+Redă fiecărui dispozitiv propriul sunet
+Sunet pentru dispozitive noi
+Sunetul general pentru tipul lui
+Sunetul pe care îl am acum
+Fără schimbări de sunet
+Comenzi de la alte aplicații
+Pentru Tasker și aplicații similare
+Permite comenzile
+Copiază cheia
+Cheie copiată
+Comandă de la altă aplicație: %1$s
+Noutăți
+Caută în setări
+Nicio setare găsită. Încearcă alt cuvânt.
+Ajutor pentru auz
+Configurare ușoară, o ureche, odihnă
+Copii de rezervă și schimbări
+Normal: %1$s\nAcum: %2$s
+(normal %1$s)
+Pune la loc
+Setările ca text
+Sunet pentru: %1$s
+Nicio aplicație de pe telefon nu poate primi un text.
+Doar limba acestei aplicații.
+Culorile aplicației.
+Pornit: +6.0 dB. Oprit: +6 dB.
+Mod simplu
+Arată tot
+Mai puține animații
+Tot nimic?
+Volumul media e la zero.
+Pune volumul media la %1$d%%
+Volumul media e foarte mic.
+Nu mai opri sunetul în modul silențios
+Deschide setările Bluetooth
+Nicio aplicație nu redă acum.
+Apasă redare
+Pune balansul la centru
+Fă egalizatorul plat
+Folosește %1$s, pornind de la 0 dB
+Continuă amplificarea
+Redă un scurt zumzet de test
+Deschide setările de sunet ale telefonului
+Repornește efectele
+Se refac efectele…
+Jurnal de erori
+Nicio închidere bruscă înregistrată.
+Pornire sigură
+Pornește normal
+Rămâi în pornire sigură
+Setări anterioare
+%1$s, înainte de o actualizare
+%1$s, înainte de o restaurare
+Parolă
+Parolă (opțional)
+Parola din nou
+Acest fișier are o parolă.
+Parolă greșită sau fișier deteriorat.
+Presetări de egalizator salvate: %1$d
+Alegeri pentru aplicații anume: %1$d
+Aspect și vibrație (setări: %1$d)
+Tot restul (setări: %1$d)
+Nefolosibile și omise: %1$d
+Această copie de rezervă nu conține setări.
+Telefonul tău a fost actualizat
+Primii pași
+Pasul %1$d din %2$d
+Sari peste
+Ghid scurt de distribuit
+Configurare ușoară
+Ce îți este greu?
+Ambele urechi aud la fel de bine?
+Atunci nu trebuie schimbat nimic.
+E mai bine?
+Păstrează
+Ascultare cu o ureche
+Amintește-mi să-mi odihnesc urechile
+Înapoi la normal
+Anulează tot
+Ușoară
+Medie
+Puternică
+Încet și tare
+Voci clare, ușor
+Voci clare, mediu
+Voci clare, puternic
+Doar vorbire
+Seară de film
+Volum constant
+Ridică părțile încete
+Îndulcește sunetele ascuțite
+Ton
+Neutru
+Cald sau luminos
+Cald %1$d%%
+Luminos %1$d%%
+Plinătate
+Mai puțin încărcat %1$d%%
+Mai plin %1$d%%
+Aer
+Curățare
+Huruit
+Înregistrare veche
+Detalii de bas
+Bas strâns
+Basul urcă până la circa
+Mai puțin bas când crește amplificarea
+Bas mai plin la volum mic
+Lățime
+Pentru note joase, voci și note înalte
+Note joase
+Voci
+Note înalte
+Crește amplificarea încet
+Scade amplificarea după ascultare lungă
+După %1$d min
+Amplificarea e acum %1$s.
+Protecție contra pârâiturilor
+Limitator
+Blând
+Normal
+Tare
+Fă loc pentru egalizator
+Pentru experți
+Atac
+Revenire
+%1$.0f ms
+%1$.0f până la %2$.0f Hz
+%1$s: în repaus, fiindcă nimic nu e amplificat
+Oprește toate sunetele
+Începe
+Tărie
+Nimic încă.
+Pornește mai întâi amplificarea.
+necunoscut
+%1$d ms
+Stânga și dreapta
+Stânga
+Dreapta
+Ambele părți
+Deschide setările de accesibilitate
+Tonuri
+Ce să redea
+Ton constant
+Baleiaj de jos în sus
+Bas coborâtor
+Găsește un zdrăngănit
+Apă în difuzor
+Rămâi aici
+Înălțime
+Amplificarea utilă maximă
+Se încearcă %1$s.
+Amplificare %1$s: în realitate %2$s
+Fă %1$s amplificarea maximă
+Folosește această curbă
+Egalizatorul a fost schimbat.
+Reglează difuzorul
+Compară auzul
+Îl aud
+Runda %1$d din %2$d
+Înainte și după
+Înregistrează ambele
+Înregistrezi cu microfonul?
+Se înregistrează. Liniște, te rog.
+Redă fără amplificare
+Redă cu amplificare
+Întârziere Bluetooth
+Măsoară cu microfonul
+Se ascultă difuzorul telefonului.
+Lumină
+Pornește lumina și bipul
+Întârziere
+Ascultă presetări
+Presetare
+Redă originalul
+Redă cu presetarea
+Folosește presetarea
+Primul
+Al doilea
+Redă primul
+Redă al doilea
+%1$s: egalizator oprit
+Antrenarea auzului
+Redă varianta schimbată
+Bas profund (%1$s)
+Bas de sus (%1$s)
+Medii (%1$s)
+Prezență (%1$s)
+Înalte (%1$s)
+%1$d din %2$d corecte.
+Corect!
+Era %1$s.
+Următoarea întrebare
+Cântă alături
+Mai puțin bas
+Mai puține voci
+Gata. Pornește muzica.
+Pune la loc egalizatorul meu
+Metronom și ton de acordaj
+Ține ritmul și acordează instrumente
+Pornește metronomul
+Bătăi pe minut
+Bătăi pe măsură
+Pornește tonul de acordaj
+Notă
+Nota La e acordată la
+Claviatură mică
+Cântă câteva note
+Sunet
+Octavă
+Moale
+Orgă
+Coardă ciupită
+Zgomot moale
+Tip
+Grav, ca vântul în depărtare
+Egal, ca ploaia
+Luminos, ca o cascadă
+Oprește după
+Unde ajunge sunetul
+Redare pe: %1$s
+Rata de eșantionare obișnuită a Android: %1$s
+Rate raportate de această ieșire: %1$s
+Numere de canale: %1$s
+Invers
+Al doilea efect
+Sortează după
+Cele mai noi întâi
+Cele mai vechi întâi
+Cele mai lungi întâi
+Creează propriul efect
+Ascultă-l în timp ce îl schimbi
+Ascultă prima înregistrare
+Înălțimea vocii
+Telefon de altădată
+Salvează ca efectul meu
+Schimbă un efect salvat
+Șterge un efect salvat
+Redenumește sau taie
+Taie
+De la
+Până la
+Înregistrarea e prea scurtă pentru a fi tăiată.
+%1$s (tăiată)
+%1$.1f s
+Cadranul pulsează odată cu muzica
+Vibrează odată cu basul
+Redă melodia
+Revii mereu la curba aceasta
+Mută pe alt telefon cu cod QR
+Setări din text
+Plat
+Bas
+Profund
+Înalte
+Voce
+Rock
+Pop
+Hip hop
+R&B
+Jazz
+Blues
+Clasică
+Pian
+Acustic
+Folk
+Country
+Latino
+Dance
+Electronică
+Heavy metal
+Lounge
+Cameră mică
+Cameră mare
+Sală
+Noapte
+Oprită
+Ușoară
+Medie
+Puternică
+Culoarea temei
+Roșu
+Portocaliu
+Galben
+Verde
+Albastru
+Mov
+Alb
+Oprită
+Strălucire
+Strălucire pulsatorie
+Simplă
+Linii
+Țesătură
+Puncte
+Mic
+Mediu
+Mare
+Cea mai apropiată
+Stânga
+Dreapta
+Cadrane
+Bare
+Cadran rotund
+Bară mare
+Normal
+Mare
+Foarte mare
+Roșu
+Portocaliu
+Galben
+Lime
+Verde
+Verde de mare
+Cyan
+Albastru-cer
+Albastru
+Mov
+Roz
+Roz trandafiriu
+Foarte deschis
+Lumină
+Mediu
+Întunecată
+Foarte închis
+Efectul fu chemat.\nDoar liniștea răspunse.\nÎncearcă altfel.
+Cântec fără aripi:\ntelefonul ține ușa strâns\nși nu spune de ce.
+Basul voia să-nflorească.\nAltă aplicație a trecut\nși a cules floarea.
+Apă lină, fără val.\nGlisorul merge, sunetul doarme.\nUn rând spune de ce.
+O melodie uitată e pe cale să te găsească.
+Cel mai bun volum e cel pe care nu-l mai observi.
+Și cineva de lângă tine ar vrea piesa asta. Întreabă mai întâi.
+Și liniștea dintre două piese face parte din album.
+Vecinii se gândesc la tine. Dă puțin mai încet.
+Azi e o zi bună să asculți un album de la cap la coadă.
+Mai mult bas nu rezolvă. Dar poate ajuta.
+În curând vei sări o piesă și vei regreta.
+Odihnește-ți urechile zece minute. Te-au dus departe.
+O șopârlă îți vrea binele.
+Următoarea piesă e mai bună decât cea dinainte.
+Lucrurile mari încep la 0 dB.
+Vei fredona cuvintele greșite cu multă încredere.
+O piesă veche dragă sună nou în alte căști.
+Cine amplifică totul nu aude nimic. Lasă puțină liniște.
+Încarcă-ți căștile în seara asta.
+Frecvența ta norocoasă este 440 Hz.
+Instrumentul discret din spate te aștepta.
+Dansează ca și cum butonul flotant te-ar privi.
+Prăjitura asta nu conține calorii și nici trackere.
+Cu bas|bas|bubuitor|cu impact|tobe
+Profund|jos|sub|huruit
+Cald|intim|plin
+Clar|voce|vorbire|vocal|detaliu|prezent
+Luminos|înalte|ascuțit|limpede|aerisit|sclipitor
+Moale|catifelat|întunecat|blând|neted|relaxat|somn
+Ușor|subțire|slab|metalic
+Liniștit|calm|volum mic
+Egal|plat|neutru|simplu|natural
+Vorbirea e greu de înțeles
+Sunetele înalte sunt prea slabe, ca păsările sau clopoțeii
+Sunetele joase sunt prea slabe, ca tobele
+Sunetele ascuțite dor
+Da, sau nu știu
+Urechea stângă aude mai slab
+Urechea dreaptă aude mai slab
+Aud doar cu o ureche

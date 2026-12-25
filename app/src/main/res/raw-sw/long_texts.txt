@@ -109,9 +109,7 @@ Kitufe kinachoelea kimezimwa. Unaweza kukiwasha tena katika Mipangilio.
 Kitufe kinachoelea kimefichwa. Kitarudi ukifungua DownBooster.
 Kisawazishi kingine pia kimewashwa kwa %1$s. Kinaongezwa kwenye unachochagua hapa, kwa hivyo mipangilio yako inaweza kusikika vibaya au kuonekana haifanyi kazi. Kizime katika mipangilio ya %1$s, kwa kawaida chini ya Kisawazishi, kisha ucheze tena.
 Hii hufuta mipangilio yote, mipangilio tayari uliyohifadhi, mifumo ya mtetemo na rekodi za sauti, kisha huanzisha programu kana kwamba imesakinishwa upya. Huwezi kutendua. Kwanza hamisha au shiriki unachotaka kuhifadhi. Ruhusa za Android hubaki zilivyo.
-Hakuna kifaa kingine chenye sauti yake bado. Vifaa vya Bluetooth na USB huongezwa unapobadilisha sauti vikiwa vinacheza.
 Ufute sauti iliyohifadhiwa ya kifaa hiki? Mara ijayo kitaanza na sauti yako ya jumla ya aina yake.
-Hii inabadilisha mipangilio yako yote kwa iliyo kwenye faili. Rekodi za sauti zinafutwa, na kiongeza sauti kinazimwa.
 Maneno wazi yamewashwa, pamoja na kisawazishi
 Chagua mipangilio kwanza, chini ya Vitufe na ishara.
 Mpangilio unaofuata hupitia hii, mmoja baada ya mwingine. Unaupata kama kigae, kama kitufe na unaposhikilia aikoni ya programu.

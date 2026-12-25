@@ -109,9 +109,7 @@ Pływający przycisk wyłączony. Możesz go znów włączyć w ustawieniach.
 Pływający przycisk ukryty. Wróci, gdy otworzysz DownBooster.
 Dla aplikacji %1$s działa też inny korektor. Dodaje się do twoich ustawień, więc mogą brzmieć źle lub wydawać się bez efektu. Wyłącz go w ustawieniach aplikacji %1$s, zwykle w sekcji Korektor, i odtwórz ponownie.
 Spowoduje to usunięcie wszystkich ustawień, zapisanych presetów, wzorów wibracji i nagrań głosu, a potem aplikacja uruchomi się jak nowo zainstalowana. Tego nie można cofnąć. Najpierw wyeksportuj lub udostępnij to, co chcesz zachować. Uprawnienia Androida pozostaną bez zmian.
-Żadne inne urządzenie nie ma jeszcze własnego dźwięku. Urządzenia Bluetooth i USB są dodawane, gdy zmieniasz dźwięk, kiedy grają.
 Usunąć dźwięk zapisany dla tego urządzenia? Następnym razem zacznie z ogólnym dźwiękiem dla swojego typu.
-To zastąpi wszystkie twoje ustawienia i presety tymi z pliku. Nagrania głosowe zostaną usunięte, a wzmocnienie wyłączone.
 Wyraźne głosy są włączone, a z nimi korektor
 Najpierw wybierz presety w „Przyciski i gesty”.
 „Następny preset” przechodzi przez nie po kolei. Znajdziesz go jako kafelek, przycisk i po przytrzymaniu ikony aplikacji.

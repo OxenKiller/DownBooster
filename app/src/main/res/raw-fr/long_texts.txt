@@ -109,9 +109,7 @@ Bouton flottant désactivé. Vous pouvez le réactiver dans Paramètres.
 Bouton flottant masqué. Il revient quand vous ouvrez DownBooster.
 Un autre égaliseur est aussi actif pour %1$s. Il s'ajoute à vos choix ici : vos réglages peuvent sonner faux ou sembler sans effet. Désactivez-le dans les paramètres de %1$s, souvent sous Égaliseur, puis relancez la lecture.
 Tous les réglages, préréglages enregistrés, motifs de vibration et enregistrements vocaux seront supprimés, puis l'appli redémarrera comme si elle venait d'être installée. Cette action est irréversible. Exportez ou partagez d'abord ce que vous voulez garder. Les autorisations Android ne changent pas.
-Aucun autre appareil n'a encore son propre son. Les appareils Bluetooth et USB sont ajoutés quand vous changez le son pendant qu'ils jouent.
 Supprimer le son enregistré pour cet appareil ? La prochaine fois, il démarre avec votre son général pour son type.
-Ceci remplace tous vos paramètres et préréglages par ceux du fichier. Les enregistrements vocaux sont supprimés et l'amplification est désactivée.
 Voix claires est activé, et l'égaliseur avec
 Choisissez d'abord des préréglages, dans Boutons et gestes.
 Préréglage suivant passe de l'un à l'autre. On le trouve en tuile, en bouton et par un appui long sur l'icône de l'appli.

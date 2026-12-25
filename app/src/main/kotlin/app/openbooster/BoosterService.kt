@@ -109,7 +109,7 @@ class BoosterService : Service() {
         val from = if (Booster.on) Booster.sound.boost else 0f
         Booster.change(Booster.sound.copy(boost = from + by))
         if (from + by > Booster.WARN_ABOVE_DB && !Booster.loudAllowed && Booster.maxBoost > Booster.WARN_ABOVE_DB) {
-            Toast.makeText(this, words.getText(R.string.open_for_more), Toast.LENGTH_SHORT).show()
+            Toast.makeText(this, words.say(R.string.open_for_more), Toast.LENGTH_SHORT).show()
         }
     }
 

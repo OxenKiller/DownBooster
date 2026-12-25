@@ -1,7 +1,6 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 package app.openbooster
 
-import android.app.AlertDialog
 import android.os.SystemClock
 import android.view.Gravity
 import android.view.View
@@ -105,7 +104,7 @@ abstract class ToolsMeasure : ToolsPage() {
     protected fun addClips(card: Int) {
         note(card, R.string.tools_clips_hint)
         testButton(card, clips, R.string.tools_clips_record) {
-            AlertDialog.Builder(this).setTitle(R.string.tools_clips_ask).setMessage(say(R.string.tools_clips_ask_about))
+            Ask(this).setTitle(R.string.tools_clips_ask).setMessage(say(R.string.tools_clips_ask_about))
                 .setPositiveButton(R.string.voice_record) { _, _ -> prepare({ sample.plain }) { start(clips) } }
                 .setNegativeButton(android.R.string.cancel, null).showHere()
         }

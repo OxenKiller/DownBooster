@@ -1,0 +1,1134 @@
+karnay
+simli quloqchin
+Bluetooth
+Yoqilgan: %1$s
+Oʻchirilgan: %1$s
+Asl tovush
+Kuchaytirilgan
+%1$+.1f dB
+%1$d%%
+%1$s Hz
+%1$s kHz
+Media tovushi
+%1$s: kamaytirish
+%1$s: oshirish
+Nomi
+Egri chiziqni nusxalash
+Egri chiziqni qoʻyish
+Egri chiziq nusxalandi
+Buferda GraphicEQ egri chizigʻi yoʻq.
+Bas kuchi
+Virtualizator
+Eng yuqori kuchaytirish
+Uyqu taymeri
+%1$d daq
+%1$s: %2$s
+Kuchaytirish oʻchiq
+Kuchaytirish %1$+.1f dB
+%1$s, %2$d daqiqadan keyin oʻchadi
+Oʻchirish
+Kuchaytirish boshqaruvi
+Kuchaytirish usuli
+Avtomatik
+Oddiy (LoudnessEnhancer)
+Kengaytirilgan (DynamicsProcessing)
+Ishlatilmoqda: %1$s.
+Tovush kuchayganini eshityapsizmi?
+Ha
+Yoʻq, usulni almashtirish
+Tovush sinovini boshlash
+Toʻxtatish
+Hozirgi daraja
+Asl
+Kuchaytirilgan
+Kuchaytirishni yoqing, keyin sinovni boshlang.
+Oʻlchandi: %1$s, sozlangan kuchaytirish: %2$s.
+Kuchaytirish ishlayapti.
+Tovush sinovi uchun mikrofon kerak.
+Yaxshi, rahmat!
+Boshqa usulga oʻtildi
+%1$s ga sozlash
+Oʻzim qilaman
+Kechirasiz, bu telefon uchun tuzatish kerak
+Hozir emas
+Muammo haqida xabar berish
+Nusxalash
+GitHubni ochish
+Hisobot nusxalandi
++12 dB dan oshirish uchun ilovani oching.
+Suzuvchi tugma
++12 dB dan oshirilsinmi?
+Ruxsat berish
++12 dB da qolish
+Saqlangan sozlamalarim
+Sozlamalarni import qilish
+Sozlamalarni eksport qilish
+Qoʻllash
+Hozirgi egri chiziq bilan almashtirish
+Nomini oʻzgartirish
+Hali saqlangan sozlamalar yoʻq.
+Boshqa sozlama allaqachon shu nomda.
+Bu fayldan foydalanib boʻlmadi.
+Sozlamalar eksport qilindi
+Import qilingan sozlamalar: %1$d
+Sub-bas
+%1$s haqida
+Aniq ovozlar
+Kuchaytirish pauzada
+Yoqish
+Toʻxtatish
+Kuchaytirishni eslab qolish
+Bas kuchliligi
+Tebranish kuchi
+Qora va qizil
+Yorugʻ
+Qorongʻi
+Yorugʻ yoki qorongʻi, telefondagidek
+Til
+Telefondagidek
+Spektr ustunlari
+Davom etish
+Savol va javoblar
+Ruxsatlar
+Dastur kodi
+Litsenziya: AGPL-3.0-or-later
+Ixtiyoriy. Faqat suzuvchi tugma uchun.
+Android qoʻshgan, bu ilova undan foydalanmaydi.
+Bu telefon uchun maslahatlar
+Ilova sozlamalari
+Fonda ishga tushish
+Suzuvchi tugma
+Media
+Ijro etayotgan ilovalar
+Jiringlash
+Bildirishnomalar
+Budilnik
+Qoʻngʻiroq
+Ilovalar
+Ochish
+Kuchaytirishni pauza qilish yoki davom ettirish
+Kuchaytirish: %1$s
+Tovush balandligi: %1$s
+Olib tashlash: %1$s
+Kuchaytiriladigan ilovalarni tanlash
+Koʻproq ilovalarga yetish
+Foydalanish maʼlumotlariga ruxsat
+Buyruqni nusxalash
+Buyruq nusxalandi
+Oʻz tanlovi yoʻq ilovalar uchun.
+Ilova qoʻshish
+Hozir ijro etilmoqda
+Panelni koʻrsatish
+Tovush tugmalari
+Bu panelni tovush tugmalari bilan ochish
+Tovush tugmalari yorliqlari
+Slayderlar
+Qoʻsh slayder
+“Bezovta qilinmasin” rejimiga ruxsat berish
+Panel uslubi
+Rang
+Nur
+Tekstura
+Oʻlcham
+Tomon
+%1$s: yuqoriga
+%1$s: pastga
+Qoʻshish: %1$s
+Kuchaytirish tugmasi qadami
+Tovush tugmasi qadami
+Ovozsiz rejimda media tovushini oʻchirish
+Kuchaytirish, dB
+Chastotalar soni
+Telefonning oʻziniki (%1$d)
+Tebranish vaqt chizigʻi
+Pauza
+Past
+Oʻrta
+Yuqori
+Sinab koʻrish
+Tozalash
+Tahrirlash
+Avval biror narsa chizing.
+Hali saqlangan naqshlar yoʻq.
+Kuchaytirgich yoqilganda
+Kuchaytirgich oʻchirilganda
+Kuchaytirish chegaraga yetganda
+Yozib olish
+Yozishni toʻxtatish
+Effekt
+Yoʻq
+Robot
+Yoʻgʻon
+Ingichka
+Aks sado
+Lo-fi
+%1$s (%2$d:%3$02d)
+Ijro etish
+Yozuv saqlandi
+Ovoz oʻzgartirgichga mikrofon kerak.
+Barcha yozuvlarni oʻchirib tashlash
+Buni ortga qaytarib boʻlmaydi.
+Siz yaratgan tebranish naqshlarini ijro etadi.
+Asl joylashuvga qaytish
+Kuchaytirish boshqaruvi
+Tezkor tovush tugmalari
+Pastdagi pleyer paneli
+Bas va virtualizator
+Ekvalayzer sozlamalari
+Panel tugmalari
+Barcha ilovalarni tanlash
+Qoʻllash
+Oʻchirish va hammasini tiklash
+birga ijro etiladi
+hali qoʻllanmagan
+tiklanadi
+Tayyor
+Tayyor
+Shizuku orqali
++12 dB dan oshishdan oldin soʻrash
+Kuchaytirish
+Eng yuqori daraja, bas, usul
+Tovush balandligi
+Ovozsiz rejim, har bir qadam oʻlchami
+Ilovalar va vositalar
+Suzuvchi boshqaruv
+Koʻrinish
+Til, mavzu, sahifa joylashuvi, tebranish
+Yordam va ilova haqida
+Boshqa ekvalayzer sozlamalari
+Tanlash va tartiblash
+Rang, nur, tekstura, oʻlcham, tomon
+Panelni ochish, treklarni oʻtkazish
+Ochilgan
+Yigʻilgan
+Koʻproq ilovalarga yetish yoʻllari
+Varaqlar va Kuchaytirish sahifasini tartiblash
+Tovush tugmalari ochiq ilovani boshqaradi
+Varaqlar
+Kuchaytirish, Ekvalayzer va Sinov tartibi
+Kuchaytirish sahifasi
+Uyqu taymeri va kuchaytirishni eslab qolish
+Taymer: %1$s · Eslab qolish: %2$s
+Yoniq
+Tovush balandligi
+AMOLED qora
+Fon rasmi ranglari
+Yarim tun
+Oʻrmon
+Olxoʻri
+Quyosh botishi
+Krem
+Mening mavzuim
+Fon va asosiy rang
+Fon
+AMOLED qora
+Qora, kulrang kartalar bilan
+Toʻq kulrang
+Tungi koʻk
+Oʻrmon yashili
+Olxoʻri
+Qahva
+Yorugʻ
+Krem
+Fon rasmi ranglari, qorongʻi
+Fon rasmi ranglari, yorugʻ
+Asosiy rang
+Tus
+Maxsus
+Chastota slayderlari
+Bitta chastotani aniq sozlash
+Chastota slayderlari balandligi
+Ekvalayzer sahifasini tartiblash
+Sahifa qismlari
+Koʻchiring, yashiring yoki qaytaring
+Kartalar
+Tugmalar va boʻsh ustunlar
+Karta chegaralari
+Matn
+Kichik matn
+Asosiy rangdagi matn
+Panel foni
+Panel tugmalari va boʻsh ustunlari
+Panel ustunlari va nuri
+Panel matni
+Suzuvchi tugma foni
+Suzuvchi tugma cheti
+Suzuvchi tugma matni
+Vidjet foni
+Vidjet matni
+Vidjetdagi kuchaytirish darajasi
+Panel va tugma ranglari (hex)
+Regulyator va ustun ranglari (hex)
+Suzuvchi tugma va vidjet ranglari (hex)
+Barcha ranglarni avtomatikka qaytarish
+Avtomatik
+Rang tusi
+Toʻyinganlik
+Yorqinlik
+Oson oʻqiladi.
+Musiqa uchun bosing
+Hozir ijro etilmoqda
+Tayyor mavzu
+Sahifa ranglari (hex)
+Fon, kartalar, tugmalar va matn
+Kuchaytirish, bas, ekvalayzer va spektr
+Tovush paneli, suzuvchi tugma va vidjet
+Hozircha yashirish
+Oʻchirish
+%1$s ilovasini ochish
+Saqlangan naqshlarim
+Telefon tilidan foydalanish
+Ilovani asl holiga qaytarish
+Oʻchirib, qayta boshlash
+Balans
+Chap %1$d%%
+Oʻng %1$d%%
+Markaz
+Barcha sozlamalarni saqlash
+Sozlamalarni tiklash
+Sozlamalar saqlandi
+Almashtirib, qayta boshlash
+Doira
+Yumaloq burchakli kvadrat
+Kvadrat
+Tomchi
+Kuchaytirishni pauza qilish
+Kichik
+Oddiy
+Batafsil
+Ilovani ochadi
+Tovush panelini ochadi
+Hech narsa
+Mediani oʻchirish yoki yoqish
+Hammasini koʻrsatish
+Tafsilotlarni yashirish
+Umuman koʻrsatmaslik
+DownBooster yoqilgan
+Musiqani pauza qilish
+Bu telefon ovozlarni aniqroq qila olmaydi.
+Aniq ovozlar yoqilgan
+Aniq ovozlar oʻchirilgan
+Kuchaytirish va ekvalayzer toʻxtaydi.
+Navbat bilan almashadigan sozlamalar
+Bosib turing: asl
+Avval kuchaytirishni yoqing.
+Bu tugmani oʻzgartirish
+0 dan 200 gacha qiymat
+Oʻchirishdan oldin soʻrash
+Shakl, bosish, surish, joy
+Shakl
+Ishlatilmaganda koʻrinishi
+Toʻliq
+Ikki marta bosish
+Sozlama uchun surish
+Har ilovada oʻz joyi
+Bildirishnoma
+Oʻlcham, tugmalar, qulf ekrani
+Oʻlcham
+Unga bosilganda
+Qulf ekranida
+30 daq keyin oʻchish
++10 daq
+Plitkalar va vidjetlar
+Plitkani bosib turish, shaffof vidjetlar
+Plitkani bosib tursa, ilova ochiladi
+Imo-ishoralar
+Silkitish, ekranni pastga qoʻyish
+Silkitib ovozsiz qilish
+Ekranni pastga qoʻyish
+Ikkala tovush tugmasi
+Kichik ekvalayzer
+Joylashuvni qulflash
+Ochiq qoladi
+%1$d s
+ishlatilmoqda
+Bu yerga nusxalash
+Uyqu taymeri qoʻshiq tugashini kutsin
+Bas
+Ovozlar va cholgʻular
+Yuqori tovushlar
+%1$s, %2$s
+Guvillash
+Zarb
+Toʻlaqonlik
+Tiniqlik
+Yaltirash
+ancha koʻproq
+sezilarli koʻproq
+biroz koʻproq
+ancha kamroq
+sezilarli kamroq
+biroz kamroq
+%1$s, %2$s: %3$s
+Tekis
+Ekvalayzer egri chizigʻi: %1$s
+Qaytarish
+Chap quloq
+Oʻng quloq
+Egri chiziq vositalari
+Bu egri chiziqni tushuntirish
+Boshqa egri chiziq bilan taqqoslash
+Oxirgi 20 ta egri chiziq
+Butun egri chiziqni oʻzgartirish
+Boshqa egri chiziqdan faqat bir qismini olish
+Qulflash
+Chastotalarni birga surish
+Chap va oʻng uchun alohida chiziqlar
+Ikkala quloqqa bitta chiziq
+Koʻrinish va qadam oʻlchami
+Uzuq chiziq: %1$s
+Taqqoslash
+Boshqa egri chiziqni tinglash
+Taqqoslashni tugatish
+Sizning chizigʻingiz
+Silliqlash
+Yarim kuchda
+Teskari qilish
+Bas va yuqorini almashtirish
+Barcha chastotalarni 0 qilish
+Qayerdan olinsin
+Yoʻq
+0,1 dB qadamlar
+Bas, ovoz va yuqori uchun ranglar
+Telefon aslida ijro etayotgan chiziq
+Musiqani ustunlarda koʻrsatish
+Topilgan aniq filtrlar: %1$d
+Quloqchin tuzatishi sifatida ishlatish
+Aniq nuqta sifatida ishlatish (sizniki oʻrniga)
+Ekvalayzer chastotalarimga moslash (kamroq aniq)
+yoʻq
+oʻchiq
+Tuzatishni ishlatish
+Hali tuzatish yoʻq.
+Nusxalangan tuzatishni qoʻyish
+Fayl tanlash
+Tuzatishni olib tashlash
+Quloqchinim
+Nuqta
+yoʻq
+%1$d, joyi %2$s, %3$s
+%1$s, %2$s notasi
+Nuqta qoʻshish
+Bu nuqtani olib tashlash
+Shakl
+Tepalik
+Pastidagi hammasi
+Ustidagi hammasi
+Joyi
+Kuch
+Kenglik
+Tor (Q %1$.1f)
+Oʻrtacha (Q %1$.1f)
+Keng (Q %1$.1f)
+Nuqtalarni musiqa notalarida ushlash
+Umumiy daraja
+Sizni eng koʻp nima bezovta qilyapti?
+Yana biror narsa bormi?
+Ekvalayzer oʻchiq. Uni yoqish
+Bu quyidagini oʻzgartiradi:
+%1$s: %2$d%% dan %3$d%% ga
+Ha, shunday qolsin
+Yana biroz
+Bu ortiqcha
+Yoʻq, qaytarish
+Qoldirildi
+Avvalgidek qaytarildi
+Bu yerda oʻzgartirganlarimni bekor qilish
+Juda gumburlaydi
+Boʻgʻiq yoki noaniq
+Bas juda kam
+Ovozlar juda past
+Juda ingichka
+Telefondan chiqayotgandek
+Juda keskin yoki charchatadi
+S tovushlari vishillaydi
+Juda xira
+Koʻrish va ishlatish osonroq
+Yuqori kontrast
+Oʻlchagichlar koʻk va toʻq sariq
+Boshqaruv elementlari oʻlchami
+Varaqlar va kalit pastda
+Keng ekranda ikki ustun
+Surib varaq almashtirish
+Kuchaytirishni avval foizda koʻrsatish
+Kuchaytirish kasrlarini doim koʻrsatish
+Barcha kartalarni ochish
+Barcha kartalarni yopish
+Birinchi ochiladi
+Birinchi varaq
+Kulrang
+Qizil kaltakesak
+Yashil ekran
+Qahrabo ekran
+Choʻntak oʻyini
+Neon tun
+Qora, qizil chiziqli
+Kun va tun
+Telefon bilan birga oʻzgarsin
+Yorugʻ rejimda
+Qorongʻi rejimda
+Rasm ranglarini olish
+Bu mavzuni faylga saqlash
+Fayldan mavzu yuklash
+Mavzu saqlandi.
+Almashtirish
+Belgi va qoʻshimchalar
+Ilova belgisi
+Telefoningiz boshqa belgiga ruxsat bermadi.
+Qizil ustida ustunlar
+Oq ustida ustunlar
+Plastinka
+Kaltakesak
+Uxlayapti
+Uygʻoq
+Quloqlarini asrayapti
+Maxsus kunlar
+Qisqa boshlanish rasmi
+Regulyatorlar uslubi
+Oddiy
+Ingichka halqa
+Neon
+Plastinka
+Pishloq
+Gʻujanak kaltakesak
+Yonuvchi naycha
+Spektr rasmi
+Ustunlar
+Toʻlqin
+Nuqtalar
+Lava chirogʻi
+Tungi shahar
+Sonar
+Choʻqqi va oʻrtacha
+Strelka
+Vulqon
+Raqsga tushayotgan kaltakesak
+Kaltakesaklar orkestri
+Qaynayotgan qozon
+Bosh dushman
+Ob-havo
+SUKUNAT
+Choʻqqi
+Oʻrtacha
+Koʻngilochar
+Bu yerdagi hech narsa shart emas
+11 gacha
+11 dan %1$.1f
+Slayder va regulyator tovushi
+Chiq
+Klavish
+Mayin
+Moylash kerak
+Statistika va mukofotlar
+Statistika va mukofotlarni koʻrsatish
+Kuchaytirgich yoqiq turdi: %1$d soat %2$d daq
+Yoqilgan marta: %1$d
+Omad pechenyesi: %1$d
+Kaltakesak silandi: %1$d
+Hammasini oʻchirish
+Yangi mukofot: %1$s
+★ %1$s: %2$s
+☆ %1$s: %2$s
+Salom
+kuchaytirgichni yoqing
+Doimiy mehmon
+50 marta yoqing
+Bir albom
+jami bir soat
+Kun va tun
+jami 24 soat
+Shirinxoʻr
+10 ta omad pechenyesini oching
+Kaltakesak doʻsti
+kaltakesakni 25 marta silang
+Yangi mukofotga konfetti
+Kichik kutilmagan sovgʻalar
+Qoʻshnilar xabardor qilindi.
+Muammolar xokku shaklida
+Omad pechenyesini ochish
+Sizning omadingiz
+Borib tinglang
+Musiqamni ochish
+Musiqa ilovasi topilmadi.
+Mualliflar
+Musiqa
+Nutq, film va oʻyinlar
+Joylar va vaziyatlar
+Tovush effektlari
+Shunchaki qiziq uchun
+Podkast
+Aniqroq nutq, kamroq guvillash
+Audiokitob
+Uzoq tinglash uchun mayin tovush
+Film
+Biroz chuqurlik bilan aniq dialog
+TV
+Oʻyin
+Zarbalar va mayda tafsilotlar
+Qadam tovushlari
+Yomgʻir
+Mashina
+Yoʻl shovqinidan ajralib turadi
+Ochiq havo
+Shamol va transport shovqinidan ajralib turadi
+Dush
+Suv tovushidan ajralib turadi
+Sokin xona
+Telefon stakanda
+Telefon ekrani pastda
+Qalin gʻilof
+Kichik Bluetooth karnay
+Karnay chala olmaydigan basni qoldiradi
+Eski radio
+Faqat oʻrta tovushlar, eski radiodek
+Qoʻshni xona
+Musiqa devor ortida chalinayotgandek
+Suv ostida
+Suv ostida turgandek
+Dada ovozi
+"Pasaytiring shuni!"
+Kutubxonachi
+Tsss.
+Lift
+Merkuriy
+Venera
+Yer
+Mars
+Yupiter
+Saturn
+Uran
+Neptun
+Toʻqib chiqarilgan. U yerda hech kim musiqa eshitmagan.
+Belgisiz
+Quloqchin
+Karnay
+Nota
+Film
+Kitob
+Geympad
+Uy
+Oy
+Yurak
+Ilovaning asosiy rangi
+Qizil
+Toʻq sariq
+Sariq
+Yashil
+Koʻk
+Binafsha
+Pushti
+Nimaga mos
+Hamma narsaga
+Karnaylar uchun
+Quloqchinlar uchun
+Mening tartibim
+Oxirgi ishlatilgan
+Sevimlilar
+Kun sozlamasi
+Sozlamalarim
+Arxiv
+%1$s uchun boshqa amallar
+Sevimlilarga qoʻshish
+Sevimlilardan olib tashlash
+5 soniya tinglash
+Matn yoki QR kod qilib ulashish
+Arxivga koʻchirish
+Arxivdan chiqarish
+Izoh
+Masalan, qayerda ishlatishingiz
+Belgi va rang
+Jild
+Jildsiz
+Yangi jild
+Boshqa sozlama bilan aralashtirish
+%1$s nima bilan aralashtirilsin
+%1$s va %2$s
+Faqat ekvalayzer chizigʻini sozlash
+Bas va ovozlarni ham sozlaydi
+%1$s va %2$s
+Yuqoriga surish
+Pastga surish
+Ajablantiring
+Matndan qoʻshish
+Sozlama nusxalandi
+Qoʻshish
+Qoʻshildi: %1$s
+Qoʻshilgan sozlama
+Bir nechtasini tanlash
+Tanlandi: %1$d
+Tartibni oʻzgartirish
+Oʻxshash balandlik (taxminiy)
+Asta-sekin oʻzgartirish
+Oʻchirildi: %1$s
+Oʻchirilgan sozlamalar: %1$d
+Matnni ulashish
+%1$s uchun QR kod
+Sozlamalar qanday ishlaydi
+Tovush nega oʻzgardi?
+Siz “%1$s” sahnasini tanladingiz
+%1$s, %2$s
+Oʻz tovushingizga qaytildi
+%1$s gacha kuchaytirish
+Sinab koʻrilmoqda: %1$s
+Qoʻngʻiroq vaqtida pauza qilindi
+Bolalar qulfi yoqilgan
+Hech narsa ijro etilmagani uchun oʻchirildi
+sababi: %1$s
+tovush turi sababli: %1$s
+%1$s orqali ijro etilgani uchun
+%1$s dan %2$s gacha
+Sahnalarim
+Tayyor sahnalar
+Mashina, maʼruza, audiokitob, bazm va boshqalar
+Hozirgi tovushni sahna qilib saqlash
+Sahna saqlandi
+Bu nomli boshqa sahna bor.
+Yaqinda ishlatilgan: %1$s
+Hozirgi tovush bilan almashtirish
+Oʻchirib tashlangan sahna
+Nimani eslab qolsin?
+Ekvalayzer, bas va effektlar
+Jiringlash, bildirishnoma va budilnik tovushi
+Kamida bitta narsani tanlang.
+Maʼruza
+Klassik musiqa
+Bazm
+Shivirlash
+Eshitish apparati
+Qoidalar
+Tovushni ilova, qurilma yoki vaqtga qarab oʻzgartirish
+Barcha qoidalar pauzada
+Hozir: %1$s
+Barcha qoidalarni pauza qilish
+Qoida qoʻshish
+%2$s, %1$s
+Oʻzgartirish: %1$s
+10 soniya sinab koʻrish
+Bu qoidani yoqish
+Bu qoidani oʻchirish
+Nima qilishini oʻzgartirish
+Bu qoida sizda bor.
+Ilova ijro etganda
+Tovush turi uchun
+Qurilma ulanganda
+Kunning maʼlum vaqtida
+Musiqa
+Film va videolar
+Nutq
+Oʻyinlar
+Boshlanishi
+Tugashi
+Qaysi kunlari boshlansin?
+Kamida bitta kunni tanlang.
+Nima qilsin?
+Media tovushini sozlash
+Media tovushi %1$d%%
+Kuchaytirishsiz
+Faqat maʼlum vaqtga
+Vaqtli kuchaytirish, mehmon rejimi
+Belgilangan vaqtga kuchaytirish
+Qancha vaqtga?
+Kuchaytirishni hozir tugatish (%1$d daq qoldi)
+Mehmon rejimi
+Mehmon rejimi yoqilgan
+Qoʻngʻiroqlar, tovush va eslatmalar
+Qoʻngʻiroq vaqtida pauza
+Har bir media tovushiga alohida kuchaytirish
+Quloqni dam oldirishni shundan keyin eslatish
+Hech narsa ijro etilmaganda
+Eslatib turish
+Kuchaytirgichni oʻchirish
+Hech narsa ijro etilmagan vaqt
+Eslatmalar
+Mayinroq yuqori tovushlar
+Qisqa tanaffus vaqti keldimi?
+Kuchaytirgich hali ham yoqiq
+Bolalar qulfi va chegaralar
+Kuchaytirishni cheklash, xohlasangiz PIN bilan
+Bolalar qulfi yoqilgan
+Bolalar qulfini yoqish
+Bolalar qulfini oʻchirish
+Bola uchun eng yuqori kuchaytirish
+Bolalar qulfi yoqiq. Qoidalar kutadi.
+PIN
+PIN tanlang
+PINni qayta kiriting
+Bolalar qulfi yoqilgan
+Davom etish uchun PINni kiriting.
+PIN kamida 4 ta raqamdan iborat.
+PIN notoʻgʻri.
+Juda koʻp urinish. %1$d soniya kuting.
+Bu sahna %1$s dan oshirishga ruxsat bermaydi.
+%1$s gacha
+boshqalar bilan umumiy: %1$d
+Eng yuqori kuchaytirish
+Oʻz chegarasi yoʻq
+Tovushni boshqa qurilmadan nusxalash
+Tovushni boshqa qurilma bilan umumiy qilish
+Hali boshqa qurilma yoʻq.
+Har bir qurilmaga yana oʻz tovushini berish
+Yangi qurilmalar tovushi
+Turi uchun umumiy tovush
+Hozirgi tovushim
+Tovush oʻzgarmaydi
+Boshqa ilovalardan buyruqlar
+Tasker va shunga oʻxshash ilovalar uchun
+Buyruqlarga ruxsat berish
+Kalitni nusxalash
+Kalit nusxalandi
+Boshqa ilovadan buyruq: %1$s
+Yangiliklar
+Sozlamalardan qidirish
+Sozlama topilmadi. Boshqa soʻzni sinang.
+Eshitishga yordam
+Oson sozlash, bitta quloq, quloqlarga dam
+Zaxira va oʻzgarishlar
+Odatda: %1$s\nHozir: %2$s
+(odatda %1$s)
+Qaytarish
+Sozlamalar matn koʻrinishida
+Quyidagining tovushi: %1$s
+Bu telefonda matn qabul qiladigan ilova yoʻq.
+Faqat shu ilovaning tili.
+Ilovaning ranglari.
+Yoqiq: +6,0 dB. Oʻchiq: +6 dB.
+Oddiy rejim
+Hammasini koʻrsatish
+Harakatlanuvchi tasvirlar kamroq
+Hali ham tovush yoʻqmi?
+Media tovushi nolda.
+Media tovushini %1$d%% qilish
+Media tovushi juda past.
+Ovozsiz rejimda oʻchirishni bekor qilish
+Bluetooth sozlamalarini ochish
+Hozir hech bir ilova ijro etmayapti.
+Ijroni bosish
+Balansni markazga qoʻyish
+Ekvalayzerni tekislash
+%1$s ishlatish, 0 dB dan boshlab
+Kuchaytirishni davom ettirish
+Qisqa sinov guvillashini chalish
+Telefonning tovush sozlamalarini ochish
+Effektlarni qayta ishga tushirish
+Effektlar qayta yaratilmoqda…
+Qulash jurnali
+Qulash qayd etilmagan.
+Xavfsiz ishga tushish
+Odatdagidek boshlash
+Xavfsiz rejimda qolish
+Oldingi sozlamalar
+%1$s, yangilanishdan oldin
+%1$s, tiklashdan oldin
+Parol
+Parol (ixtiyoriy)
+Parolni takrorlang
+Bu faylda parol bor.
+Parol notoʻgʻri yoki fayl buzilgan.
+Saqlangan ekvalayzer sozlamalari: %1$d
+Alohida ilovalar uchun tanlovlar: %1$d
+Koʻrinish va tebranish (sozlamalar: %1$d)
+Qolgan hammasi (sozlamalar: %1$d)
+Yaroqsiz va tashlab ketilgan: %1$d
+Bu zaxirada sozlamalar yoʻq.
+Telefoningiz yangilandi
+Dastlabki qadamlar
+%1$d-qadam, jami %2$d
+Oʻtkazish
+Ulashish uchun qisqa qoʻllanma
+Oson sozlash
+Sizga nima qiyin?
+Ikkala quloq bir xil eshitadimi?
+Unda hech narsani oʻzgartirish shart emas.
+Yaxshiroqmi?
+Shunday qolsin
+Bitta quloq bilan eshitish
+Quloqlarimni dam oldirishni eslatish
+Odatdagiga qaytish
+Hammasini bekor qilish
+Yengil
+Oʻrtacha
+Kuchli
+Past va baland tovushlar
+Aniq ovozlar, yengil
+Aniq ovozlar, oʻrtacha
+Aniq ovozlar, kuchli
+Faqat suhbat
+Kino kechasi
+Bir tekis balandlik
+Past joylarni koʻtarish
+Keskin tovushlarni yumshatish
+Ohang
+Neytral
+Iliq yoki jarangdor
+Iliq %1$d%%
+Jarangdor %1$d%%
+Toʻlaqonlik
+Boʻgʻiqlik %1$d%% kamroq
+%1$d%% toʻlaroq
+Havo
+Tozalash
+Guvillash
+Eski yozuv
+Bas tafsilotlari
+Zich bas
+Bas taxminan shu chegaragacha
+Kuchaytirish oshgani sari bas kamayadi
+Past ovozda toʻlaroq bas
+Kenglik
+Past notalar, ovozlar va yuqori notalar uchun
+Past notalar
+Ovozlar
+Yuqori notalar
+Kuchaytirishni asta oshirish
+Uzoq tinglashdan keyin kuchaytirishni pasaytirish
+%1$d daq keyin
+Kuchaytirish hozir %1$s.
+Shitirlashdan himoya
+Cheklagich
+Mayin
+Oddiy
+Baland
+Ekvalayzerga joy ochish
+Mutaxassislar uchun
+Ataka
+Qoʻyib yuborish
+%1$.0f ms
+%1$.0f–%2$.0f Hz
+%1$s: hech narsa kuchaytirilmagani uchun dam olmoqda
+Barcha tovushlarni toʻxtatish
+Boshlash
+Balandlik
+Hali hech narsa yoʻq.
+Avval kuchaytirgichni yoqing.
+nomaʼlum
+%1$d ms
+Chap va oʻng
+Chap
+Oʻng
+Ikkala tomon
+Maxsus imkoniyatlar sozlamalarini ochish
+Ohanglar
+Nima chalinsin
+Bir xil ton
+Pastdan yuqoriga surilish
+Pasayuvchi bas
+Diringlashni topish
+Karnayda suv
+Shu yerda qolish
+Balandlik
+Eng yuqori foydali kuchaytirish
+%1$s sinab koʻrilmoqda.
+%1$s kuchaytirish: aslida %2$s
+Eng yuqori kuchaytirishni %1$s qilish
+Bu egri chiziqni ishlatish
+Ekvalayzer oʻzgartirildi.
+Karnayni sozlash
+Eshitishingizni taqqoslang
+Eshityapman
+%1$d-tur, jami %2$d
+Oldin va keyin
+Ikkalasini yozib olish
+Mikrofon bilan yozib olinsinmi?
+Yozilmoqda. Iltimos, jim turing.
+Kuchaytirgichsiz ijro etish
+Kuchaytirgich bilan ijro etish
+Bluetooth kechikishi
+Mikrofon bilan oʻlchash
+Telefon karnayi tinglanmoqda.
+Chiroq
+Chiroq va signalni boshlash
+Kechikish
+Sozlamalarni tinglash
+Sozlama
+Aslini ijro etish
+Sozlama bilan ijro etish
+Bu sozlamani ishlatish
+Birinchi
+Ikkinchi
+Birinchisini ijro etish
+Ikkinchisini ijro etish
+%1$s: ekvalayzer oʻchiq
+Quloqni mashq qildirish
+Oʻzgartirilganini ijro etish
+Chuqur bas (%1$s)
+Yuqori bas (%1$s)
+Oʻrta (%1$s)
+Yaqinlik (%1$s)
+Yuqori tovushlar (%1$s)
+%2$d tadan %1$d tasi toʻgʻri.
+Toʻgʻri!
+Javob: %1$s.
+Keyingi savol
+Joʻr boʻlish
+Bas kamroq
+Ovoz kamroq
+Tayyor. Endi musiqangizni qoʻying.
+Ekvalayzerimni qaytarish
+Metronom va sozlash toni
+Ritm saqlang va cholgʻu sozlang
+Metronomni boshlash
+Daqiqadagi zarblar
+Taktdagi zarblar
+Sozlash tonini boshlash
+Nota
+Lya sozlanishi
+Kichik klaviatura
+Bir necha nota chaling
+Tovush
+Oktava
+Mayin
+Organ
+Chertma tor
+Mayin shovqin
+Turi
+Chuqur, uzoqdagi shamoldek
+Bir tekis, yomgʻirdek
+Jarangdor, sharsharadek
+Toʻxtash vaqti
+Tovush qayerga ketadi
+Ijro joyi: %1$s
+Androidning odatiy diskretlash chastotasi: %1$s
+Bu chiqish bildirgan chastotalar: %1$s
+Kanallar soni: %1$s
+Teskari
+Ikkinchi effekt
+Saralash
+Avval yangilari
+Avval eskilari
+Avval uzunlari
+Oʻz effektingizni yarating
+Oʻzgartirayotganda tinglash
+Eng yuqoridagi yozuvni tinglash
+Ovoz balandligi toni
+Eski telefon
+Effektim sifatida saqlash
+Saqlangan effektni oʻzgartirish
+Saqlangan effektni oʻchirib tashlash
+Nomlash yoki qirqish
+Qirqish
+Boshi
+Oxiri
+Bu yozuv qirqish uchun juda qisqa.
+%1$s (qirqilgan)
+%1$.1f s
+Regulyator musiqa bilan birga urib turadi
+Basga mos tebranish
+Kuyni chalish
+Siz bu egri chiziqqa qayta-qayta qaytasiz
+QR kod bilan boshqa telefonga koʻchirish
+Matndan sozlamalar
+Tekis
+Bas
+Chuqur
+Yuqori tovushlar
+Vokal
+Rok
+Pop
+Hip-hop
+R&B
+Jaz
+Blyuz
+Klassika
+Pianino
+Akustik
+Folk
+Kantri
+Lotin
+Raqs
+Elektron
+Hevi-metal
+Launj
+Kichik xona
+Katta xona
+Zal
+Tun
+Oʻchiq
+Yengil
+Oʻrtacha
+Kuchli
+Mavzu rangi
+Qizil
+Toʻq sariq
+Sariq
+Yashil
+Koʻk
+Binafsha
+Oq
+Yoʻq
+Nurlanish
+Nafas oluvchi nur
+Tekis
+Chiziqlar
+Toʻqima
+Nuqtalar
+Kichik
+Oʻrtacha
+Katta
+Eng yaqin
+Chap
+Oʻng
+Aylana regulyatorlar
+Ustunlar
+Aylana regulyator
+Katta ustun
+Oddiy
+Katta
+Juda katta
+Qizil
+Toʻq sariq
+Sariq
+Laym
+Yashil
+Dengiz yashili
+Moviy-yashil
+Osmon rang
+Koʻk
+Binafsha
+Pushti
+Atirgul rang
+Juda yorugʻ
+Nur
+Oʻrtacha
+Qorongʻi
+Juda qorongʻi
+Effekt chaqirildi.\nFaqat sukut javob berdi.\nBoshqa yoʻlni sinang.
+Qanotsiz qoʻshiq:\ntelefon eshikni mahkam tutar,\nsababini aytmas.
+Bas gullamoqchi edi.\nBoshqa ilova avval kelib,\ngulni uzib ketdi.
+Tinch suv, toʻlqin yoʻq.\nSlayder surilar, tovush uxlar.\nPastdagi satrda: sababi.
+Unutgan qoʻshigʻingiz sizni topay deb turibdi.
+Eng yaxshi tovush balandligi: sezmay qoʻyganingiz.
+Yoningizdagi kimgadir ham bu qoʻshiq yoqardi. Avval soʻrang.
+Ikki qoʻshiq orasidagi sukut ham albomning bir qismi.
+Qoʻshnilaringiz sizni eslayapti. Biroz pasaytiring.
+Bugun albomni boshidan oxirigacha tinglash uchun yaxshi kun.
+Koʻproq bas buni hal qilmaydi. Lekin yordam berishi mumkin.
+Tez orada bir qoʻshiqni oʻtkazib yuborib, afsuslanasiz.
+Quloqlaringizni oʻn daqiqa dam oldiring. Ular sizni uzoqqa olib keldi.
+Bir kaltakesak sizga yaxshilik tilaydi.
+Keyingi qoʻshiq oldingisidan yaxshiroq.
+Buyuk ishlar 0 dB dan boshlanadi.
+Notoʻgʻri soʻzlarni katta ishonch bilan xirgoyi qilasiz.
+Eski sevimli qoʻshiq boshqa quloqchinda yangidek eshitiladi.
+Hammasini kuchaytirgan hech narsa eshitmaydi. Biroz sukut qoldiring.
+Bugun kechqurun quloqchinni quvvatlang.
+Omadli chastotangiz: 440 Hz.
+Orqadagi past ovozli cholgʻu sizni kutayotgan edi.
+Suzuvchi tugma qarab turgandek raqsga tushing.
+Bu pechenyeda kaloriya ham, kuzatuvchi ham yoʻq.
+Basli|bas|gumburlovchi|zarbli|nogʻora
+Chuqur|sub|past|guvillash
+Iliq|shinam|toʻla
+Aniq|ovoz|nutq|vokal|tafsilot|yorqin
+Jarangdor|yuqori|keskin|tiniq|havodor|yaltiroq
+Mayin|yumshoq|toʻq|nozik|silliq|sokin|uyqu
+Yengil|ingichka|zaif|jaranglama
+Sokin|tinch|past ovoz
+Tekis|bir xil|neytral|oddiy|tabiiy
+Nutqni tushunish qiyin
+Qush yoki qoʻngʻiroqcha kabi ingichka tovushlar juda past
+Nogʻora kabi yoʻgʻon tovushlar juda past
+Keskin tovushlar quloqni ogʻritadi
+Ha yoki bilmayman
+Chap quloq kamroq eshitadi
+Oʻng quloq kamroq eshitadi
+Faqat bitta quloq bilan eshitaman

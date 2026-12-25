@@ -109,9 +109,7 @@ Botão flutuante desligado. Você pode ligá-lo de novo em Configurações.
 Botão flutuante oculto. Ele volta quando você abrir o DownBooster.
 Outro equalizador também está ligado para %1$s. Ele se soma ao que você escolhe aqui, então seus ajustes podem soar errados ou parecer não fazer nada. Desligue-o nas configurações de %1$s, geralmente em Equalizador, e toque de novo.
 Isso apaga todas as configurações, predefinições salvas, padrões de vibração e gravações de voz e inicia o app como se fosse recém-instalado. Não é possível desfazer. Exporte ou compartilhe antes o que quiser manter. As permissões do Android não mudam.
-Nenhum outro dispositivo tem som próprio ainda. Dispositivos Bluetooth e USB são adicionados quando você muda o som enquanto eles tocam.
 Excluir o som salvo para este dispositivo? Da próxima vez ele começa com seu som geral para o tipo dele.
-Isto substitui todas as suas configurações e predefinições pelas do arquivo. As gravações de voz são excluídas e o reforço é desligado.
 Vozes claras está ligado, e o equalizador junto
 Escolha primeiro algumas predefinições em "Botões e gestos".
 "Próxima predefinição" passa por elas, uma após a outra. Você a encontra como bloco, como botão e ao segurar o ícone do app.

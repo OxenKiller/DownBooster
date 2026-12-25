@@ -1,7 +1,6 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 package app.openbooster
 
-import android.app.AlertDialog
 import android.os.Bundle
 import android.view.ViewGroup
 import android.widget.Button
@@ -97,7 +96,7 @@ class VibrationActivity : PageActivity() {
             },
             R.string.delete to { Vibes.saved -= name },
         )
-        AlertDialog.Builder(this).setTitle(name).setItems(actions.map { say(it.first) }.toTypedArray()) { _, i -> actions[i].second() }
+        Ask(this).setTitle(name).setItems(actions.map { say(it.first) }.toTypedArray()) { _, i -> actions[i].second() }
             .setNegativeButton(android.R.string.cancel, null).showHere()
     }
 
@@ -108,7 +107,7 @@ class VibrationActivity : PageActivity() {
     }
 
     private fun list(title: Int, names: List<String>, action: (Int) -> Unit) {
-        AlertDialog.Builder(this).setTitle(title).setItems(names.toTypedArray()) { _, i -> action(i) }
+        Ask(this).setTitle(title).setItems(names.toTypedArray()) { _, i -> action(i) }
             .setNegativeButton(android.R.string.cancel, null).showHere()
     }
 }

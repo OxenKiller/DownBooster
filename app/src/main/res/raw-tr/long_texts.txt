@@ -109,9 +109,7 @@ Kayan düğme kapatıldı. Ayarlar'dan yeniden açabilirsiniz.
 Kayan düğme gizlendi. DownBooster'ı açtığınızda geri gelir.
 %1$s için başka bir ekolayzer de açık. Burada seçtiklerinize eklenir, bu yüzden ayarlarınız yanlış gelebilir veya hiçbir şey yapmıyor gibi görünebilir. %1$s ayarlarında, genellikle Ekolayzer altında kapatın ve yeniden çalın.
 Tüm ayarlar, kayıtlı hazır ayarlar, titreşim desenleri ve ses kayıtları silinir, ardından uygulama yeni yüklenmiş gibi başlar. Bu işlem geri alınamaz. Saklamak istediklerinizi önce dışa aktarın veya paylaşın. Android izinleri olduğu gibi kalır.
-Henüz başka hiçbir cihazın kendi sesi yok. Bluetooth ve USB cihazları, onlar çalarken sesi değiştirdiğinizde eklenir.
 Bu cihaz için kayıtlı ses silinsin mi? Bir dahaki sefere türünün genel sesiyle başlar.
-Bu işlem tüm ayarlarınızı ve hazır ayarlarınızı dosyadakilerle değiştirir. Ses kayıtları silinir ve güçlendirme kapatılır.
 Net sesler açık, ekolayzer de onunla birlikte
 Önce Düğmeler ve hareketler altından birkaç hazır ayar seçin.
 “Sonraki hazır ayar” bunlar arasında sırayla geçer. Onu kutucuk olarak, düğme olarak ve uygulama simgesine basılı tutunca bulursunuz.

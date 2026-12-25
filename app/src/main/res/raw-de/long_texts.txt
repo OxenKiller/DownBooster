@@ -109,9 +109,7 @@ Schwebende Taste ausgeschaltet. Du kannst sie in den Einstellungen wieder einsch
 Schwebende Taste ausgeblendet. Sie kommt zurück, wenn du DownBooster öffnest.
 Für %1$s ist noch ein anderer Equalizer an. Er kommt zu deiner Auswahl hier hinzu, daher können deine Einstellungen falsch klingen oder scheinbar nichts bewirken. Schalte ihn in den Einstellungen von %1$s aus, meist unter Equalizer, und starte die Wiedergabe neu.
 Alle Einstellungen, gespeicherten Voreinstellungen, Vibrationsmuster und Sprachaufnahmen werden gelöscht. Danach startet die App wie neu installiert. Das lässt sich nicht rückgängig machen. Exportiere oder teile vorher, was du behalten möchtest. Android-Berechtigungen bleiben unverändert.
-Noch hat kein anderes Gerät eigenen Klang. Bluetooth- und USB-Geräte kommen dazu, wenn du den Klang änderst, während sie spielen.
 Gespeicherten Klang für dieses Gerät löschen? Nächstes Mal startet es mit deinem allgemeinen Klang für seinen Typ.
-Das ersetzt alle deine Einstellungen und Voreinstellungen durch die in der Datei. Sprachaufnahmen werden gelöscht, und die Verstärkung wird ausgeschaltet.
 Klare Stimmen ist an, und damit auch der Equalizer
 Wähle zuerst Voreinstellungen unter „Tasten und Gesten“.
 „Nächste Voreinstellung“ geht diese nacheinander durch. Du findest es als Kachel, als Taste und beim Halten des App-Symbols.

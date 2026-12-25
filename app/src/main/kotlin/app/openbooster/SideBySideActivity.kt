@@ -1,7 +1,6 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 package app.openbooster
 
-import android.app.AlertDialog
 import android.content.Context
 import android.os.Bundle
 import android.text.Layout
@@ -116,7 +115,7 @@ class SideBySideActivity : PageActivity() {
      * isn't either, as it fits only the headphones that it was made for.
      */
     private fun copyTo(output: Output, name: String) {
-        AlertDialog.Builder(this)
+        Ask(this)
             .setTitle(R.string.side_copy)
             .setMessage(say(R.string.side_copy_sure, name))
             .setPositiveButton(R.string.side_copy) { _, _ ->

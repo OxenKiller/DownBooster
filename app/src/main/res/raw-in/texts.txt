@@ -1,0 +1,1134 @@
+speaker
+headphone kabel
+Bluetooth
+Aktif untuk %1$s
+Nonaktif untuk %1$s
+Dengar suara asli
+Dengar yang dikuatkan
+%1$+.1f dB
+%1$d%%
+%1$s Hz
+%1$s kHz
+Volume media
+Kurangi %1$s
+Tambah %1$s
+Nama
+Salin kurva
+Tempel kurva
+Kurva disalin
+Papan klip tidak berisi kurva GraphicEQ.
+Penguat bass
+Virtualizer
+Penguatan maksimum
+Timer tidur
+%1$d mnt
+%1$s: %2$s
+Penguatan nonaktif
+Penguatan %1$+.1f dB
+%1$s, mati dalam %2$d mnt
+Matikan
+Kontrol penguatan
+Metode penguatan
+Otomatis
+Standar (LoudnessEnhancer)
+Lanjutan (DynamicsProcessing)
+Dipakai: %1$s.
+Apakah penguatannya terdengar?
+Ya
+Tidak, ganti metode
+Mulai tes suara
+Berhenti
+Level langsung
+Asli
+Dikuatkan
+Aktifkan penguatan, lalu mulai tes.
+Terukur: %1$s, disetel: %2$s.
+Penguatan berfungsi.
+Tes suara memerlukan mikrofon.
+Oke, terima kasih!
+Beralih ke metode lain
+Setel %1$s
+Saya setel sendiri
+Maaf, ponsel ini perlu perbaikan
+Nanti saja
+Laporkan masalah
+Salin
+Buka GitHub
+Laporan disalin
+Buka aplikasi untuk melewati +12 dB.
+Tombol mengambang
+Melewati +12 dB?
+Izinkan
+Tetap di +12 dB
+Preset tersimpan saya
+Impor preset
+Ekspor preset
+Pakai
+Ganti dengan kurva saat ini
+Ganti nama
+Anda belum punya preset tersimpan.
+Preset lain sudah memakai nama itu.
+File itu tidak bisa dipakai.
+Preset diekspor
+Preset diimpor: %1$d
+Sub-bass
+Tentang %1$s
+Suara jelas
+Penguatan dijeda
+Aktifkan
+Berhenti
+Ingat penguatan saya
+Intensitas bass
+Kekuatan getaran
+Hitam dan merah
+Terang
+Gelap
+Terang atau gelap, mengikuti ponsel
+Bahasa
+Sama dengan ponsel
+Bilah spektrum
+Lanjut
+Tanya jawab
+Izin
+Kode sumber
+Lisensi: AGPL-3.0-or-later
+Opsional. Hanya untuk tombol mengambang.
+Ditambahkan oleh Android, tidak dipakai aplikasi ini.
+Tips untuk ponsel ini
+Setelan aplikasi
+Mulai di latar belakang
+Tombol mengambang
+Media
+Aplikasi yang memutar
+Dering
+Notifikasi
+Alarm
+Panggilan
+Aplikasi
+Buka
+Jeda atau lanjutkan penguatan
+Penguatan %1$s
+Volume %1$s
+Hapus %1$s
+Pilih aplikasi yang dikuatkan
+Jangkau lebih banyak aplikasi
+Akses penggunaan
+Salin perintah
+Perintah disalin
+Untuk aplikasi tanpa pilihan sendiri.
+Tambah aplikasi
+Sedang diputar
+Tampilkan panel
+Tombol volume
+Buka panel ini dengan tombol volume
+Pintasan tombol volume
+Penggeser
+Penggeser ganda
+Izinkan akses Jangan Ganggu
+Gaya panel
+Warna
+Cahaya
+Tekstur
+Ukuran
+Sisi
+Naikkan posisi %1$s
+Turunkan posisi %1$s
+Tambah %1$s
+Langkah tombol penguatan
+Langkah tombol volume
+Bisukan media dalam mode senyap
+Penguatan dalam dB
+Jumlah pita
+Milik ponsel ini (%1$d)
+Garis waktu getaran
+Jeda
+Lemah
+Sedang
+Kuat
+Coba
+Kosongkan
+Edit
+Gambar sesuatu dulu.
+Anda belum punya pola tersimpan.
+Saat penguatan aktif
+Saat penguatan mati
+Saat penguatan mencapai batasnya
+Rekam
+Hentikan rekaman
+Efek
+Tidak ada
+Robot
+Berat
+Tinggi
+Gema
+Lo-fi
+%1$s (%2$d:%3$02d)
+Putar
+Rekaman disimpan
+Pengubah suara memerlukan mikrofon.
+Hapus semua rekaman
+Ini tidak bisa dibatalkan.
+Memutar pola getaran yang Anda buat.
+Kembali ke tata letak asli
+Kontrol penguatan
+Tombol volume cepat
+Bilah pemutar di bawah
+Bass dan virtualizer
+Preset ekualiser
+Tombol panel
+Pilih semua aplikasi
+Terapkan
+Matikan dan pulihkan semuanya
+ikut memutar
+belum diterapkan
+akan dipulihkan
+Selesai
+Selesai
+Pakai Shizuku
+Tanya sebelum melewati +12 dB
+Penguat
+Maksimum, bass, metode
+Volume
+Mode senyap, besar tiap langkah
+Aplikasi dan alat
+Kontrol mengambang
+Tampilan
+Bahasa, tema, tata letak, getaran
+Bantuan dan tentang
+Opsi ekualiser lainnya
+Pilih dan urutkan
+Warna, cahaya, tekstur, ukuran, sisi
+Buka panel, lompati lagu
+Dibentangkan
+Diciutkan
+Cara menjangkau lebih banyak aplikasi
+Atur tab dan halaman Penguat
+Tombol volume mengontrol aplikasi yang terbuka
+Tab
+Urutan Penguat, Ekualiser, dan Tes
+Halaman Penguat
+Timer tidur dan ingat penguatan
+Timer: %1$s · Ingat: %2$s
+Aktif
+Volume
+Hitam AMOLED
+Warna wallpaper
+Tengah malam
+Hutan
+Plum
+Senja
+Krem
+Tema saya
+Latar dan warna utama
+Latar
+Hitam AMOLED
+Hitam dengan kartu abu-abu
+Abu-abu tua
+Biru malam
+Hijau hutan
+Plum
+Kopi
+Terang
+Krem
+Warna wallpaper, gelap
+Warna wallpaper, terang
+Warna utama
+Corak
+Khusus
+Penggeser pita
+Setel satu pita dengan teliti
+Tinggi penggeser pita
+Atur halaman Ekualiser
+Bagian halaman
+Pindahkan, sembunyikan, atau kembalikan
+Kartu
+Tombol dan bilah kosong
+Tepi kartu
+Teks
+Teks kecil
+Teks di atas warna utama
+Latar panel
+Tombol dan bilah kosong panel
+Bilah dan cahaya panel
+Teks panel
+Latar tombol mengambang
+Tepi tombol mengambang
+Teks tombol mengambang
+Latar widget
+Teks widget
+Level penguatan widget
+Warna panel dan tombol (hex)
+Warna putaran dan bilah (hex)
+Warna mengambang dan widget (hex)
+Kembalikan semua warna ke otomatis
+Otomatis
+Rona
+Kekuatan
+Kecerahan
+Mudah dibaca.
+Ketuk untuk memutar musik
+Sedang diputar
+Tema siap pakai
+Warna halaman (hex)
+Latar, kartu, tombol, dan teks
+Penguatan, bass, ekualiser, dan spektrum
+Panel suara, tombol mengambang, dan widget
+Sembunyikan dulu
+Matikan
+Buka %1$s
+Pola tersimpan saya
+Pakai bahasa ponsel
+Atur ulang aplikasi
+Hapus dan mulai ulang
+Keseimbangan
+Kiri %1$d%%
+Kanan %1$d%%
+Tengah
+Simpan semua setelan
+Pulihkan setelan
+Setelan disimpan
+Ganti dan mulai ulang
+Lingkaran
+Persegi membulat
+Persegi
+Tetesan
+Jeda penguatan
+Kecil
+Normal
+Rinci
+Membuka aplikasi
+Membuka panel suara
+Tidak ada
+Bisukan atau bunyikan media
+Tampilkan semua
+Sembunyikan detail
+Jangan tampilkan
+DownBooster aktif
+Jeda musik
+Ponsel ini tidak bisa membuat suara lebih jelas.
+Suara jelas aktif
+Suara jelas nonaktif
+Penguatan dan ekualiser akan berhenti.
+Preset untuk digilir
+Tahan: asli
+Aktifkan penguatan dulu.
+Ubah tombol ini
+Nilai dari 0 sampai 200
+Tanya sebelum mematikan
+Bentuk, ketukan, usapan, tempat
+Bentuk
+Terlihat saat tidak dipakai
+Penuh
+Ketuk dua kali
+Usap untuk preset
+Tempat sendiri tiap aplikasi
+Notifikasi
+Ukuran, tombol, layar kunci
+Ukuran
+Saat diketuk
+Di layar kunci
+Mati 30 mnt lagi
++10 mnt
+Ubin dan widget
+Tahan ubin, widget tembus pandang
+Menahan ubin membuka aplikasi
+Gestur
+Goyangkan, telungkupkan
+Goyang untuk membisukan
+Telungkupkan
+Kedua tombol volume
+Ekualiser kecil
+Kunci tata letak
+Tetap terbuka
+%1$d s
+dipakai
+Salin ke sini
+Timer tidur menunggu lagu selesai
+Bass
+Vokal dan instrumen
+Treble
+%1$s, %2$s
+Gemuruh
+Hentakan
+Badan suara
+Kejernihan
+Kilau
+jauh lebih banyak
+jelas lebih banyak
+sedikit lebih banyak
+jauh lebih sedikit
+jelas lebih sedikit
+sedikit lebih sedikit
+%1$s, %2$s: %3$s
+Datar
+Kurva ekualiser: %1$s
+Ulangi
+Telinga kiri
+Telinga kanan
+Alat kurva
+Jelaskan kurva ini
+Bandingkan dengan kurva lain
+20 kurva terakhir
+Ubah seluruh kurva
+Ambil sebagian saja dari kurva lain
+Kunci pita
+Gerakkan pita bersama
+Kurva terpisah kiri dan kanan
+Satu kurva untuk kedua telinga
+Tampilan dan besar langkah
+Garis putus-putus: %1$s
+Bandingkan
+Dengarkan kurva lain
+Berhenti membandingkan
+Kurva Anda
+Haluskan
+Setengah kekuatan
+Balik atas-bawah
+Tukar bass dan treble
+Atur semua pita ke 0
+Ambil dari
+Tidak ada
+Langkah 0,1 dB
+Warna untuk bass, vokal, dan treble
+Garis suara yang benar-benar dimainkan ponsel
+Tampilkan musik di bilah
+Filter presisi ditemukan: %1$d
+Pakai sebagai koreksi headphone
+Pakai sebagai titik presisi (mengganti milik Anda)
+Sesuaikan ke pita ekualiser saya (kurang tepat)
+tidak ada
+nonaktif
+Pakai koreksi
+Belum ada koreksi.
+Tempel koreksi yang disalin
+Pilih file
+Hapus koreksi
+Headphone saya
+Titik
+tidak ada
+%1$d, di %2$s, %3$s
+%1$s, nada %2$s
+Tambah titik
+Hapus titik ini
+Bentuk
+Bukit
+Semua di bawahnya
+Semua di atasnya
+Posisi
+Kekuatan
+Lebar
+Sempit (Q %1$.1f)
+Sedang (Q %1$.1f)
+Lebar (Q %1$.1f)
+Titik tetap di nada musik
+Level keseluruhan
+Apa yang paling mengganggu?
+Ada lagi yang lain?
+Ekualiser nonaktif. Aktifkan
+Ini mengubah:
+%1$s: dari %2$d%% ke %3$d%%
+Ya, simpan
+Sedikit lagi
+Itu terlalu banyak
+Tidak, kembalikan
+Disimpan
+Dikembalikan seperti semula
+Urungkan semua yang saya ubah di sini
+Terlalu berdentum
+Keruh atau tidak jelas
+Bass terlalu sedikit
+Vokal terlalu pelan
+Terlalu tipis
+Seperti lewat telepon
+Terlalu tajam atau melelahkan
+Bunyi S mendesis
+Terlalu kusam
+Lebih mudah dilihat dan dipakai
+Kontras tinggi
+Meter berwarna biru dan jingga
+Ukuran kontrol
+Tab dan sakelar di bawah
+Dua kolom di layar lebar
+Usap antar tab
+Tampilkan penguatan dalam persen dulu
+Selalu tampilkan desimal penguatan
+Buka semua kartu
+Tutup semua kartu
+Dibuka pertama
+Tab pertama
+Abu-abu
+Kadal Merah
+Layar hijau
+Layar kuning
+Gim saku
+Malam neon
+Hitam bergaris merah
+Siang dan malam
+Berubah mengikuti ponsel
+Dalam mode terang
+Dalam mode gelap
+Ambil warna dari gambar
+Simpan tema ini ke file
+Muat tema dari file
+Tema disimpan.
+Ganti
+Ikon dan tambahan
+Ikon aplikasi
+Ponsel Anda tidak mengizinkan ikon lain.
+Bilah di atas merah
+Bilah di atas putih
+Piringan hitam
+Kadal
+Tidur
+Bangun
+Melindungi telinganya
+Hari istimewa
+Gambar pembuka singkat
+Gaya putaran
+Standar
+Cincin tipis
+Neon
+Piringan hitam
+Keju
+Kadal melingkar
+Tabung menyala
+Gambar spektrum
+Bilah
+Gelombang
+Titik
+Lampu lava
+Kota di malam hari
+Sonar
+Puncak dan rata-rata
+Jarum
+Gunung api
+Kadal menari
+Orkestra kadal
+Panci mendidih
+Lawan bos
+Cuaca
+SUNYI
+Puncak
+Rata-rata
+Seru-seruan
+Semua di sini tidak wajib
+Sampai angka 11
+%1$.1f dari 11
+Suara penggeser dan putaran
+Klik
+Tuts
+Lembut
+Kurang oli
+Statistik dan penghargaan
+Tampilkan statistik dan penghargaan
+Penguat aktif selama: %1$d j %2$d mnt
+Diaktifkan: %1$d kali
+Kue keberuntungan: %1$d
+Kadal dielus: %1$d
+Hapus semua
+Penghargaan baru: %1$s
+★ %1$s: %2$s
+☆ %1$s: %2$s
+Halo
+aktifkan penguat
+Pelanggan tetap
+aktifkan 50 kali
+Satu album
+total satu jam
+Siang dan malam
+total 24 jam
+Si penyuka manis
+buka 10 kue keberuntungan
+Sahabat kadal
+elus kadal 25 kali
+Konfeti untuk penghargaan baru
+Kejutan kecil
+Para tetangga sudah diberi tahu.
+Masalah sebagai haiku
+Buka kue keberuntungan
+Ramalan Anda
+Dengarkan sana
+Buka musik saya
+Aplikasi musik tidak ditemukan.
+Kredit
+Musik
+Ucapan, film, dan gim
+Tempat dan situasi
+Efek suara
+Hanya untuk seru-seruan
+Podcast
+Ucapan lebih jelas, gemuruh berkurang
+Buku audio
+Vokal lembut untuk didengar lama
+Film
+Dialog jelas dengan sedikit kedalaman
+TV
+Gim
+Dentuman dan detail kecil
+Langkah kaki
+Hujan
+Mobil
+Menonjol di atas bising jalan
+Luar ruangan
+Menonjol di atas angin dan lalu lintas
+Mandi
+Menonjol di atas suara air
+Ruangan hening
+Ponsel dalam gelas
+Ponsel telungkup
+Casing tebal
+Speaker Bluetooth kecil
+Membuang bass yang tak bisa dimainkannya
+Radio lawas
+Hanya nada tengah, seperti radio lawas
+Kamar sebelah
+Seakan musik diputar di balik dinding
+Bawah air
+Seakan Anda berada di dalam air
+Volume Ayah
+"Kecilkan itu!"
+Pustakawan
+Ssst.
+Lift
+Merkurius
+Venus
+Bumi
+Mars
+Jupiter
+Saturnus
+Uranus
+Neptunus
+Karangan belaka. Belum ada yang mendengar musik di sana.
+Tanpa ikon
+Headphone
+Speaker
+Not musik
+Film
+Buku
+Stik gim
+Rumah
+Bulan
+Hati
+Warna utama aplikasi
+Merah
+Oranye
+Kuning
+Hijau
+Biru
+Ungu
+Merah muda
+Cocok untuk
+Apa saja
+Untuk speaker
+Untuk headphone
+Urutan saya
+Terakhir dipakai
+Favorit
+Preset hari ini
+Preset saya
+Arsip
+Lainnya untuk %1$s
+Tambah ke favorit
+Hapus dari favorit
+Dengarkan 5 detik
+Bagikan sebagai teks atau kode QR
+Pindahkan ke arsip
+Keluarkan dari arsip
+Catatan
+Misalnya, di mana Anda memakainya
+Ikon dan warna
+Folder
+Tanpa folder
+Folder baru
+Campur dengan preset lain
+Campur %1$s dengan
+%1$s dan %2$s
+Atur kurva ekualiser saja
+Juga mengatur bass dan vokal
+%1$s dan %2$s
+Naikkan
+Turunkan
+Kejutkan saya
+Tambah dari teks
+Preset disalin
+Tambah
+Ditambahkan: %1$s
+Preset tambahan
+Pilih beberapa
+Dipilih: %1$d
+Ubah urutan
+Kenyaringan setara (perkiraan)
+Ubah bertahap
+Dihapus: %1$s
+Preset dihapus: %1$d
+Bagikan teks
+Kode QR untuk %1$s
+Cara kerja preset
+Mengapa suaranya berubah?
+Anda memilih skenario “%1$s”
+%1$s, %2$s
+Kembali ke suara Anda sendiri
+Penguatan sampai %1$s
+Mencoba: %1$s
+Dijeda selama panggilan
+Kunci anak aktif
+Dimatikan karena tidak ada yang diputar
+karena %1$s
+karena jenis suaranya: %1$s
+karena diputar di %1$s
+dari %1$s sampai %2$s
+Skenario saya
+Skenario siap pakai
+Mobil, kuliah, buku audio, pesta, dan lainnya
+Simpan suara saat ini sebagai skenario
+Skenario disimpan
+Skenario lain sudah memakai nama itu.
+Baru dipakai: %1$s
+Ganti dengan suara saat ini
+Skenario yang sudah dihapus
+Apa yang perlu diingat?
+Ekualiser, bass, dan efek
+Volume dering, notifikasi, dan alarm
+Pilih setidaknya satu.
+Kuliah
+Musik klasik
+Pesta
+Bisikan
+Alat bantu dengar
+Aturan
+Ubah suara menurut aplikasi, perangkat, atau waktu
+Semua aturan dijeda
+Sekarang: %1$s
+Jeda semua aturan
+Tambah aturan
+%2$s, %1$s
+Ubah: %1$s
+Coba selama 10 detik
+Aktifkan aturan ini
+Nonaktifkan aturan ini
+Ubah tindakannya
+Anda sudah punya aturan ini.
+Saat aplikasi memutar
+Untuk satu jenis suara
+Saat perangkat tersambung
+Pada jam tertentu
+Musik
+Film dan video
+Ucapan
+Gim
+Dari
+Sampai
+Dimulai pada hari apa?
+Pilih setidaknya satu hari.
+Apa yang harus dilakukan?
+Atur volume media
+Volume media %1$d%%
+Tanpa penguatan
+Hanya untuk sementara
+Penguatan berbatas waktu, mode tamu
+Penguatan berbatas waktu
+Berapa lama?
+Akhiri penguatan sekarang (sisa %1$d mnt)
+Mode tamu
+Mode tamu aktif
+Panggilan, volume, dan pengingat
+Jeda selama panggilan
+Penguatan untuk tiap volume media
+Ingatkan istirahatkan telinga setelah
+Saat tidak ada yang diputar
+Ingatkan saya
+Matikan penguat
+Tidak ada yang diputar selama
+Pengingat
+Treble lebih lembut
+Istirahat sebentar?
+Penguat masih aktif
+Kunci anak dan batas
+Batasi penguatan, bisa dengan PIN
+Kunci anak aktif
+Aktifkan kunci anak
+Matikan kunci anak
+Penguatan tertinggi untuk anak
+Kunci anak aktif. Aturan menunggu.
+PIN
+Pilih PIN
+Ketik PIN sekali lagi
+Kunci anak aktif
+Ketik PIN untuk lanjut.
+PIN minimal 4 angka.
+PIN salah.
+Terlalu banyak percobaan. Tunggu %1$d detik.
+Skenario ini membolehkan paling banyak %1$s.
+sampai %1$s
+dipakai bersama perangkat lain: %1$d
+Penguatan tertinggi
+Tanpa batas sendiri
+Salin suara dari perangkat lain
+Pakai satu suara bersama perangkat lain
+Belum ada perangkat lain.
+Beri tiap perangkat suaranya sendiri lagi
+Suara untuk perangkat baru
+Suara umum untuk jenisnya
+Suara saya saat ini
+Suara tidak diubah
+Perintah dari aplikasi lain
+Untuk Tasker dan aplikasi serupa
+Izinkan perintah
+Salin kunci
+Kunci disalin
+Perintah dari aplikasi lain: %1$s
+Yang baru
+Cari setelan
+Setelan tidak ditemukan. Coba kata lain.
+Bantuan pendengaran
+Pengaturan mudah, satu telinga, istirahat telinga
+Cadangan dan perubahan
+Biasanya: %1$s\nSekarang: %2$s
+(biasanya %1$s)
+Kembalikan
+Setelan sebagai teks
+Suara untuk: %1$s
+Tidak ada aplikasi di ponsel ini yang bisa menerima teks.
+Bahasa untuk aplikasi ini saja.
+Warna aplikasi.
+Aktif: +6.0 dB. Nonaktif: +6 dB.
+Mode sederhana
+Tampilkan semua
+Lebih sedikit gambar bergerak
+Masih belum ada?
+Volume media ada di nol.
+Atur volume media ke %1$d%%
+Volume media sangat rendah.
+Jangan bisukan lagi dalam mode senyap
+Buka setelan Bluetooth
+Tidak ada aplikasi yang sedang memutar.
+Tekan putar
+Taruh keseimbangan di tengah
+Ratakan ekualiser
+Pakai %1$s, mulai dari 0 dB
+Lanjutkan penguatan
+Putar dengung tes singkat
+Buka setelan suara ponsel
+Mulai ulang efek
+Membuat ulang efek…
+Log kerusakan
+Belum ada kerusakan yang tercatat.
+Mulai aman
+Mulai normal
+Tetap di mulai aman
+Setelan sebelumnya
+%1$s, sebelum pembaruan
+%1$s, sebelum pemulihan
+Kata sandi
+Kata sandi (opsional)
+Kata sandi sekali lagi
+File ini memakai kata sandi.
+Kata sandi salah, atau file rusak.
+Preset ekualiser tersimpan: %1$d
+Pilihan untuk aplikasi tertentu: %1$d
+Tampilan dan getaran (setelan: %1$d)
+Lain-lain (setelan: %1$d)
+Tidak bisa dipakai dan dilewati: %1$d
+Cadangan ini tidak berisi setelan.
+Ponsel Anda telah diperbarui
+Langkah awal
+Langkah %1$d dari %2$d
+Lewati
+Panduan singkat untuk dibagikan
+Pengaturan mudah
+Apa yang sulit bagi Anda?
+Apakah kedua telinga mendengar sama baik?
+Kalau begitu tidak ada yang perlu diubah.
+Apakah lebih baik?
+Pertahankan
+Mendengar dengan satu telinga
+Ingatkan saya mengistirahatkan telinga
+Kembali normal
+Urungkan semua
+Ringan
+Sedang
+Kuat
+Pelan dan keras
+Suara jelas, ringan
+Suara jelas, sedang
+Suara jelas, kuat
+Hanya bicara
+Malam film
+Volume stabil
+Angkat bagian pelan
+Lunakkan suara tajam
+Nada suara
+Netral
+Hangat atau cerah
+Hangat %1$d%%
+Cerah %1$d%%
+Kepenuhan
+Kurangi keruh %1$d%%
+Lebih penuh %1$d%%
+Udara
+Bersihkan
+Gemuruh
+Rekaman lama
+Detail bass
+Bass padat
+Bass menjangkau hingga sekitar
+Bass berkurang saat penguatan naik
+Bass lebih penuh di volume rendah
+Kelebaran
+Untuk nada rendah, vokal, dan nada tinggi
+Nada rendah
+Vokal
+Nada tinggi
+Naikkan penguatan perlahan
+Turunkan penguatan setelah mendengar lama
+Setelah %1$d mnt
+Penguatan sekarang %1$s.
+Perlindungan dari bunyi kresek
+Limiter
+Lembut
+Normal
+Keras
+Beri ruang untuk ekualiser
+Untuk ahli
+Attack
+Release
+%1$.0f ms
+%1$.0f sampai %2$.0f Hz
+%1$s: istirahat, karena tidak ada yang dikuatkan
+Hentikan semua suara
+Mulai
+Kenyaringan
+Belum ada apa-apa.
+Aktifkan penguat dulu.
+tidak diketahui
+%1$d ms
+Kiri dan kanan
+Kiri
+Kanan
+Kedua sisi
+Buka setelan aksesibilitas
+Nada
+Yang akan diputar
+Nada tetap
+Sapuan dari rendah ke tinggi
+Bass menurun
+Cari bunyi getar
+Air di speaker
+Tahan di sini
+Tinggi nada
+Penguatan berguna tertinggi
+Mencoba %1$s.
+Penguatan %1$s: nyatanya %2$s
+Jadikan %1$s penguatan maksimum
+Pakai kurva ini
+Ekualiser telah diubah.
+Setel speaker
+Bandingkan pendengaran Anda
+Saya mendengarnya
+Putaran %1$d dari %2$d
+Sebelum dan sesudah
+Rekam keduanya
+Rekam dengan mikrofon?
+Merekam. Harap tenang.
+Putar tanpa penguat
+Putar dengan penguat
+Penundaan Bluetooth
+Ukur dengan mikrofon
+Mendengarkan speaker ponsel.
+Lampu
+Mulai lampu dan bip
+Penundaan
+Dengarkan preset
+Preset
+Putar yang asli
+Putar dengan preset
+Pakai preset ini
+Pertama
+Kedua
+Putar yang pertama
+Putar yang kedua
+%1$s: ekualiser nonaktif
+Latihan telinga
+Putar yang diubah
+Bass dalam (%1$s)
+Bass atas (%1$s)
+Tengah (%1$s)
+Presence (%1$s)
+Treble (%1$s)
+%1$d dari %2$d benar.
+Benar!
+Jawabannya %1$s.
+Pertanyaan berikutnya
+Main bersama
+Kurangi bass
+Kurangi vokal
+Siap. Putar musik Anda sekarang.
+Kembalikan ekualiser saya
+Metronom dan nada stem
+Jaga tempo dan stem alat musik
+Mulai metronom
+Ketukan per menit
+Ketukan per birama
+Mulai nada stem
+Nada
+A disetel ke
+Keyboard kecil
+Mainkan beberapa nada
+Suara
+Oktaf
+Lembut
+Organ
+Petikan
+Desau lembut
+Jenis
+Dalam, seperti angin di kejauhan
+Rata, seperti hujan
+Cerah, seperti air terjun
+Berhenti setelah
+Ke mana suara mengalir
+Diputar di: %1$s
+Sample rate biasa Android: %1$s
+Sample rate yang dilaporkan keluaran ini: %1$s
+Jumlah kanal: %1$s
+Terbalik
+Efek kedua
+Urutkan menurut
+Terbaru dulu
+Terlama dulu
+Terpanjang dulu
+Buat efek sendiri
+Dengarkan sambil mengubahnya
+Dengarkan rekaman teratas
+Tinggi suara
+Telepon lawas
+Simpan sebagai efek saya
+Ubah efek tersimpan
+Hapus efek tersimpan
+Ganti nama atau pangkas
+Pangkas
+Dari
+Sampai
+Rekaman ini terlalu pendek untuk dipangkas.
+%1$s (dipangkas)
+%1$.1f s
+Putaran berdenyut mengikuti musik
+Getar mengikuti bass
+Mainkan melodinya
+Anda terus kembali ke kurva ini
+Pindah ke ponsel lain dengan kode QR
+Setelan dari teks
+Datar
+Bass
+Dalam
+Treble
+Vokal
+Rock
+Pop
+Hip Hop
+R&B
+Jazz
+Blues
+Klasik
+Piano
+Akustik
+Folk
+Country
+Latin
+Dance
+Elektronik
+Heavy Metal
+Lounge
+Ruang kecil
+Ruang besar
+Aula
+Malam
+Nonaktif
+Ringan
+Sedang
+Kuat
+Warna tema
+Merah
+Oranye
+Kuning
+Hijau
+Biru
+Ungu
+Putih
+Nonaktif
+Pendar
+Pendar berdenyut
+Polos
+Garis
+Anyaman
+Titik
+Kecil
+Sedang
+Besar
+Terdekat
+Kiri
+Kanan
+Putaran
+Bilah
+Putaran bulat
+Bilah besar
+Normal
+Besar
+Ekstra besar
+Merah
+Oranye
+Kuning
+Hijau limau
+Hijau
+Hijau laut
+Sian
+Biru langit
+Biru
+Ungu
+Merah muda
+Mawar
+Sangat terang
+Cahaya
+Sedang
+Gelap
+Sangat gelap
+Efek sudah dipanggil.\nHanya sunyi yang menjawab.\nCoba cara lain.
+Lagu tanpa sayap:\nponsel menahan pintu erat\ndan tak mau bilang mengapa.
+Bass hendak mekar.\nAplikasi lain datang dulu\ndan memetik bunganya.
+Air tenang, tanpa riak.\nPenggeser bergerak, suara diam.\nSatu baris di bawah: sebabnya.
+Lagu yang Anda lupakan akan segera menemukan Anda.
+Volume terbaik adalah yang tak lagi Anda sadari.
+Orang di dekat Anda juga akan suka lagu ini. Tanya dulu.
+Hening di antara dua lagu juga bagian dari album.
+Tetangga memikirkan Anda. Kecilkan sedikit.
+Hari ini cocok untuk mendengar satu album dari awal sampai akhir.
+Menambah bass tidak akan menyelesaikannya. Tapi mungkin membantu.
+Anda akan melewati sebuah lagu lalu menyesal.
+Istirahatkan telinga sepuluh menit. Mereka sudah menemani Anda jauh.
+Seekor kadal mendoakan yang terbaik untuk Anda.
+Lagu berikutnya lebih bagus dari sebelumnya.
+Hal besar dimulai dari 0 dB.
+Anda akan menggumamkan lirik yang salah dengan sangat percaya diri.
+Lagu lama favorit terdengar baru di headphone lain.
+Yang menguatkan segalanya tak mendengar apa-apa. Sisakan sedikit hening.
+Isi daya headphone Anda malam ini.
+Frekuensi keberuntungan Anda 440 Hz.
+Instrumen pelan di belakang sudah menunggu Anda.
+Menarilah seakan tombol mengambang sedang menonton.
+Kue ini tanpa kalori dan tanpa pelacak.
+Banyak bass|bass|berdentum|menghentak|drum
+Dalam|sub|rendah|gemuruh
+Hangat|nyaman|penuh
+Jelas|suara|ucapan|vokal|detail|menonjol
+Cerah|treble|tajam|renyah|lapang|kilau
+Lembut|empuk|gelap|halus|mulus|santai|tidur
+Ringan|tipis|ramping|cempreng
+Pelan|tenang|volume rendah
+Rata|datar|netral|polos|alami
+Ucapan sulit dipahami
+Suara tinggi terlalu pelan, seperti burung atau lonceng
+Suara rendah terlalu pelan, seperti drum
+Suara tajam terasa menyakitkan
+Ya, atau saya tidak tahu
+Telinga kiri kurang mendengar
+Telinga kanan kurang mendengar
+Saya hanya mendengar dengan satu telinga

@@ -222,7 +222,7 @@ open class MainActivity : ExtrasPage() {
         set(Booster.sound.copy(boost = db)) // Stops at the warning level until that is accepted.
         if (RuleGuard.stops(this, db)) return
         if (db <= Booster.WARN_ABOVE_DB || Booster.loudAllowed || warning?.isShowing == true) return
-        warning = AlertDialog.Builder(this)
+        warning = Ask(this)
             .setTitle(R.string.loud_title)
             .setMessage(say(R.string.loud_warning))
             .setPositiveButton(R.string.loud_accept) { _, _ ->
@@ -247,7 +247,7 @@ open class MainActivity : ExtrasPage() {
         val first = Booster.engine == Engine.AUTO && !Booster.methodConfirmed && Booster.sound.boost >= 6
         val again = Booster.askAgain && Booster.sound.boost >= secondTry()
         if ((!first && !again) || !audio.isMusicActive || !Booster.on || warning?.isShowing == true) return
-        warning = AlertDialog.Builder(this)
+        warning = Ask(this)
             .setTitle(R.string.audible_title)
             .setMessage(say(R.string.audible_message))
             .setPositiveButton(R.string.audible_yes) { _, _ ->
@@ -265,7 +265,7 @@ open class MainActivity : ExtrasPage() {
         Booster.changeSettings(engine = Engine.LOUDNESS)
         Booster.askAgain = true
         val db = say(R.string.db, secondTry())
-        warning = AlertDialog.Builder(this)
+        warning = Ask(this)
             .setTitle(R.string.method_switched)
             .setMessage(say(R.string.method_switched_message, db))
             .setPositiveButton(say(R.string.set_boost, db)) { _, _ ->
@@ -280,7 +280,7 @@ open class MainActivity : ExtrasPage() {
 
     private fun offerReport() {
         Booster.confirmMethod() // Asked enough; the report stays available in Settings.
-        warning = AlertDialog.Builder(this)
+        warning = Ask(this)
             .setTitle(R.string.sorry)
             .setMessage(say(R.string.sorry_message))
             .setPositiveButton(R.string.report) { _, _ -> report() }
@@ -292,7 +292,7 @@ open class MainActivity : ExtrasPage() {
     private fun report() {
         val text = Report.text(this, if (meter.original != null) verdict() else "")
         val issue = Report.issue(this)
-        AlertDialog.Builder(this)
+        Ask(this)
             .setTitle(R.string.report)
             .setMessage(say(if (issue != null) R.string.report_public else R.string.report_copy_only) + "\n\n" + text)
             .setNeutralButton(R.string.copy_report) { _, _ -> copy(text) }
@@ -518,7 +518,7 @@ open class MainActivity : ExtrasPage() {
             button(look, { say(R.string.customize_boost) }) { openCustomize(Tab.BOOST) }
             button(look, { say(R.string.customize_eq) }) { openCustomize(Tab.EQUALIZER) }
             addNumbers(look)
-            val strengths = resources.getStringArray(R.array.vibration_levels)
+            val strengths = list(R.array.vibration_levels)
             choice(look, R.string.vibration, strengths.indices.toList(), { Booster.vibration }, {
                 Booster.changeSettings(vibration = it)
                 Vibes.turned(this, 1f) // To try it.
@@ -548,7 +548,7 @@ open class MainActivity : ExtrasPage() {
     }
 
     private fun askReset() = RuleGuard.ask(this) {
-        AlertDialog.Builder(this)
+        Ask(this)
             .setTitle(R.string.reset_app)
             .setMessage(say(R.string.reset_message))
             .setPositiveButton(R.string.reset_now) { _, _ -> Reset.now(this) }
@@ -562,7 +562,7 @@ open class MainActivity : ExtrasPage() {
     ) {
         val text = tips.filterNotNull().joinToString("\n\n") { say(it) }
         val page = KeptAlive.makerPage(this)
-        AlertDialog.Builder(this)
+        Ask(this)
             .setTitle(R.string.tips)
             .setMessage(text)
             .setPositiveButton(android.R.string.ok, null)
@@ -584,7 +584,7 @@ open class MainActivity : ExtrasPage() {
     private fun letSongFinish(on: Boolean) {
         Options.timerSong = on
         if (!on || SongEnd.allowed(this)) return
-        AlertDialog.Builder(this)
+        Ask(this)
             .setTitle(R.string.timer_song)
             .setMessage(say(R.string.song_access_why))
             .setPositiveButton(R.string.go_on) { _, _ -> openSetting(Settings.ACTION_NOTIFICATION_LISTENER_SETTINGS) }

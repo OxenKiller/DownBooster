@@ -1,7 +1,6 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 package app.openbooster
 
-import android.app.AlertDialog
 import android.os.Bundle
 import android.provider.Settings
 import android.view.ViewGroup
@@ -84,7 +83,7 @@ class ControlsActivity : PageActivity() {
             Controls.floatPerApp = on
             return
         }
-        AlertDialog.Builder(this)
+        Ask(this)
             .setTitle(R.string.usage_access)
             .setMessage(say(R.string.float_per_app_access))
             .setPositiveButton(R.string.go_on) { _, _ ->

@@ -1,7 +1,6 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 package app.openbooster
 
-import android.app.AlertDialog
 import android.os.Bundle
 import android.os.SystemClock
 import android.view.View
@@ -185,7 +184,7 @@ abstract class EqPage : BoostPage() {
     // The menu
 
     private fun menu(title: Int, items: List<Pair<Int, () -> Unit>>) {
-        AlertDialog.Builder(this)
+        Ask(this)
             .setTitle(say(title))
             .setItems(items.map { say(it.first) }.toTypedArray()) { _, i -> items[i].second() }
             .setNegativeButton(android.R.string.cancel, null)
@@ -224,14 +223,14 @@ abstract class EqPage : BoostPage() {
 
     /** For somebody who makes the same curve again and again. */
     private fun offerToSave(eq: List<Float>, bands: EqBands) {
-        AlertDialog.Builder(this).setTitle(R.string.curve_again).setMessage(say(R.string.curve_again_about))
+        Ask(this).setTitle(R.string.curve_again).setMessage(say(R.string.curve_again_about))
             .setPositiveButton(R.string.save_preset) { _, _ -> saveCurve(eq, bands) }
             .setNegativeButton(android.R.string.cancel, null).showHere()
     }
 
     private fun chooseCurve(title: Int, action: (String, List<Float>) -> Unit) {
         val all = Presets.all(this).map { it.name to it.curve }
-        AlertDialog.Builder(this)
+        Ask(this)
             .setTitle(say(title))
             .setItems(all.map { it.first }.toTypedArray()) { _, i -> action(all[i].first, all[i].second) }
             .setNegativeButton(android.R.string.cancel, null)
@@ -259,7 +258,7 @@ abstract class EqPage : BoostPage() {
         val all = EqOptions.recent.map { it.at to Eq.adapt(it.eq, bands) }.filter { it.second.isNotEmpty() }
         if (all.isEmpty()) return message(R.string.tool_recent, say(R.string.recent_none))
         val time = DateFormat.getDateTimeInstance(DateFormat.SHORT, DateFormat.SHORT, resources.configuration.locales[0])
-        AlertDialog.Builder(this)
+        Ask(this)
             .setTitle(R.string.tool_recent)
             .setItems(all.map { (at, eq) -> time.format(Date(at)) + "\n" + Curves.short(this, eq, bands.hz) }.toTypedArray()) { _, i -> setEq(all[i].second) }
             .setNegativeButton(android.R.string.cancel, null)
@@ -283,7 +282,7 @@ abstract class EqPage : BoostPage() {
     private fun chooseBands(title: Int, now: Set<Int>, done: (Set<Int>) -> Unit) {
         val hz = eqView.bands.hz
         val chosen = BooleanArray(hz.size) { it in now }
-        AlertDialog.Builder(this)
+        Ask(this)
             .setTitle(say(title))
             .setMultiChoiceItems(hz.map(::bandName).toTypedArray(), chosen) { _, i, on -> chosen[i] = on }
             .setPositiveButton(android.R.string.ok) { _, _ -> done(chosen.indices.filter { chosen[it] }.toSet()) }
@@ -314,7 +313,7 @@ abstract class EqPage : BoostPage() {
             R.string.view_played to EqOptions::played,
             (R.string.view_music to EqOptions::music).takeIf { spectrumOn() },
         )
-        AlertDialog.Builder(this)
+        Ask(this)
             .setTitle(R.string.tool_view)
             .setMultiChoiceItems(options.map { say(it.first) }.toTypedArray(), options.map { it.second.get() }.toBooleanArray()) { _, i, on ->
                 options[i].second.set(on)
@@ -333,7 +332,7 @@ abstract class EqPage : BoostPage() {
             R.string.filters_as_points to { set(Booster.sound.copy(layers = layers.copy(filters = filters), eqOn = true)) },
             R.string.filters_as_bands to { setEq(Curves.averaged(eqView.bands, filters::db)) },
         )
-        AlertDialog.Builder(this)
+        Ask(this)
             .setTitle(say(R.string.filters_found, filters.list.size) + if (read.unread > 0) "\n" + say(R.string.filters_unread, read.unread) else "")
             .setItems(choices.map { say(it.first) }.toTypedArray()) { _, i -> choices[i].second() }
             .setNegativeButton(android.R.string.cancel, null)

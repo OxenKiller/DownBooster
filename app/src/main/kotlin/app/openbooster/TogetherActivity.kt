@@ -1,7 +1,6 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 package app.openbooster
 
-import android.app.AlertDialog
 import android.content.ClipData
 import android.os.Bundle
 import android.view.ViewGroup
@@ -69,7 +68,7 @@ class TogetherActivity : PageActivity() {
         runOnUiThread {
             if (isFinishing) return@runOnUiThread
             val chosen = mutableSetOf<String>()
-            AlertDialog.Builder(this).setTitle(R.string.add_app)
+            Ask(this).setTitle(R.string.add_app)
                 .setMultiChoiceItems(apps.map { Apps.name(this, it) }.toTypedArray(), null) { _, i, on ->
                     if (on) chosen += apps[i] else chosen -= apps[i]
                 }
@@ -82,7 +81,7 @@ class TogetherActivity : PageActivity() {
         val apps = Apps.all(this).toSet()
         runOnUiThread {
             if (isFinishing) return@runOnUiThread
-            AlertDialog.Builder(this).setTitle(R.string.together_all).setMessage(say(R.string.together_all_sure, apps.size))
+            Ask(this).setTitle(R.string.together_all).setMessage(say(R.string.together_all_sure, apps.size))
                 .setPositiveButton(android.R.string.ok) { _, _ -> Together.apps = apps }
                 .setNegativeButton(android.R.string.cancel, null).showHere()
         }
@@ -112,7 +111,7 @@ class TogetherActivity : PageActivity() {
         val text = Together.commands(changes)
         // Read before the user runs the command.
         val before = changes.keys.associateWith { Together.mode(this, it) ?: Together.USUAL }
-        AlertDialog.Builder(this).setTitle(if (on) R.string.together_apply else R.string.together_off)
+        Ask(this).setTitle(if (on) R.string.together_apply else R.string.together_off)
             .setMessage(say(R.string.together_computer) + "\n\n" + text)
             .setPositiveButton(R.string.copy_command) { _, _ ->
                 clipboard().setPrimaryClip(ClipData.newPlainText("adb", text))

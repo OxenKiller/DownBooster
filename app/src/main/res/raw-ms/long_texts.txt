@@ -109,9 +109,7 @@ Butang terapung dimatikan. Anda boleh menghidupkannya semula dalam Tetapan.
 Butang terapung disembunyikan. Ia kembali apabila anda membuka DownBooster.
 Ekualiser lain juga hidup untuk %1$s. Ia bertambah pada pilihan anda di sini, jadi tetapan anda boleh berbunyi pelik atau seolah-olah tiada kesan. Matikannya dalam tetapan %1$s, biasanya di bawah Ekualiser, kemudian main semula.
 Ini memadam semua tetapan, pratetap yang disimpan, corak getaran dan rakaman suara, kemudian memulakan apl seolah-olah baru dipasang. Anda tidak boleh membuat asal. Eksport atau kongsi dahulu apa yang mahu disimpan. Kebenaran Android kekal seperti sedia ada.
-Belum ada peranti lain yang ada bunyi sendiri. Peranti Bluetooth dan USB ditambah apabila anda mengubah bunyi semasa peranti itu bermain.
 Padam bunyi yang disimpan untuk peranti ini? Lain kali ia bermula dengan bunyi umum untuk jenisnya.
-Ini menggantikan semua tetapan dan pratetap anda dengan yang ada dalam fail. Rakaman suara dipadam, dan penguat dimatikan.
 Suara jelas hidup, begitu juga ekualiser
 Pilih beberapa pratetap dahulu, di bawah Butang dan gerak isyarat.
 Pratetap seterusnya melalui pratetap ini satu demi satu. Ada sebagai jubin, sebagai butang dan apabila anda menahan ikon apl.

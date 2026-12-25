@@ -1,0 +1,1134 @@
+spika
+vipokea sauti vya waya
+Bluetooth
+Imewashwa: %1$s
+Imezimwa: %1$s
+Sikia ya asili
+Sikia iliyoongezwa
+%1$+.1f dB
+%1$d%%
+%1$s Hz
+%1$s kHz
+Sauti ya media
+Punguza %1$s
+Ongeza %1$s
+Jina
+Nakili mchoro
+Bandika mchoro
+Mchoro umenakiliwa
+Ubao wa kunakili hauna mchoro wa GraphicEQ.
+Kuongeza besi
+Virtualizer
+Kiwango cha juu
+Kipima muda cha kulala
+dakika %1$d
+%1$s: %2$s
+Kiongeza sauti kimezimwa
+Imeongezwa %1$+.1f dB
+%1$s, itazimwa baada ya dakika %2$d
+Zima
+Vidhibiti vya kuongeza sauti
+Njia ya kuongeza sauti
+Otomatiki
+Kawaida (LoudnessEnhancer)
+Ya juu (DynamicsProcessing)
+Inatumika: %1$s.
+Je, unasikia ongezeko la sauti?
+Ndiyo
+Hapana, badilisha njia
+Anza jaribio la sauti
+Simamisha
+Kiwango cha sasa
+Asili
+Imeongezwa
+Washa kiongeza sauti, kisha anza jaribio.
+Kipimo ni %1$s, ongezeko limewekwa %2$s.
+Kiongeza sauti kinafanya kazi.
+Jaribio la sauti linahitaji maikrofoni.
+Sawa, asante!
+Imebadilishwa hadi njia nyingine
+Weka %1$s
+Nitafanya mwenyewe
+Samahani, simu hii inahitaji marekebisho
+Si sasa
+Ripoti tatizo
+Nakili
+Fungua GitHub
+Ripoti imenakiliwa
+Fungua programu ili kupita +12 dB.
+Kitufe kinachoelea
+Upite +12 dB?
+Ruhusu
+Baki +12 dB
+Mipangilio niliyohifadhi
+Ingiza mipangilio
+Hamisha mipangilio
+Tumia
+Badilisha kwa mchoro wa sasa
+Badilisha jina
+Bado hujahifadhi mipangilio yoyote.
+Mpangilio mwingine tayari una jina hilo.
+Faili hiyo haikuweza kutumika.
+Mipangilio imehamishwa
+Mipangilio iliyoingizwa: %1$d
+Besi nzito
+Kuhusu %1$s
+Maneno wazi
+Ongezeko limesitishwa
+Washa
+Simamisha
+Kumbuka kiwango changu
+Nguvu ya besi
+Nguvu ya mtetemo
+Nyeusi na nyekundu
+Nyeupe
+Nyeusi
+Nyeupe au nyeusi, kama simu
+Lugha
+Kama simu
+Pau za masafa
+Endelea
+Maswali na majibu
+Ruhusa
+Msimbo wa programu
+Leseni: AGPL-3.0-or-later
+Si lazima. Kwa kitufe kinachoelea pekee.
+Imeongezwa na Android, haitumiwi na programu hii.
+Vidokezo vya simu hii
+Mipangilio ya programu
+Kuanza chinichini
+Kitufe kinachoelea
+Media
+Programu zinazocheza
+Mlio
+Arifa
+Kengele
+Simu
+Programu
+Fungua
+Sitisha au endeleza ongezeko
+Ongeza sauti ya %1$s
+Sauti ya %1$s
+Ondoa %1$s
+Chagua programu za kuongeza sauti
+Fikia programu zaidi
+Ufikiaji wa matumizi
+Nakili amri
+Amri imenakiliwa
+Kwa programu zisizo na chaguo lake.
+Ongeza programu
+Inacheza sasa
+Onyesha paneli
+Vitufe vya sauti
+Fungua paneli hii kwa vitufe vya sauti
+Njia za mkato za vitufe vya sauti
+Vitelezi
+Kitelezi pacha
+Ruhusu ufikiaji wa Usinisumbue
+Mtindo wa paneli
+Rangi
+Mwanga
+Umbile
+Ukubwa
+Upande
+Sogeza %1$s juu
+Sogeza %1$s chini
+Ongeza %1$s
+Hatua ya kitufe cha kuongeza
+Hatua ya kitufe cha sauti
+Nyamazisha media katika hali ya kimya
+Ongezeko kwa dB
+Idadi ya bendi
+Za simu hii (%1$d)
+Mstari wa muda wa mtetemo
+Pumziko
+Chini
+Kati
+Juu
+Jaribu
+Safisha
+Hariri
+Kwanza chora kitu.
+Bado hujahifadhi mifumo yoyote.
+Kiongeza sauti kinapowashwa
+Kiongeza sauti kinapozimwa
+Kiwango kinapofika kikomo
+Rekodi
+Acha kurekodi
+Madoido
+Hakuna
+Roboti
+Nzito
+Nyembamba
+Mwangwi
+Lo-fi
+%1$s (%2$d:%3$02d)
+Cheza
+Rekodi imehifadhiwa
+Kibadilisha sauti kinahitaji maikrofoni.
+Futa rekodi zote
+Hii haiwezi kutenduliwa.
+Hucheza mifumo ya mtetemo unayotengeneza.
+Rudi kwenye mpangilio wa asili
+Kidhibiti cha ongezeko
+Vitufe vya haraka vya sauti
+Upau wa kicheza muziki chini
+Besi na virtualizer
+Mipangilio tayari ya kisawazishi
+Vitufe vya paneli
+Chagua programu zote
+Tekeleza
+Zima na urejeshe kila kitu
+hucheza pamoja
+bado haijatekelezwa
+itarejeshwa
+Imekamilika
+Imekamilika
+Tumia Shizuku
+Uliza kabla ya kupita +12 dB
+Kuongeza sauti
+Kiwango cha juu, besi, njia
+Sauti
+Hali ya kimya, ukubwa wa kila hatua
+Programu na zana
+Vidhibiti vinavyoelea
+Mwonekano
+Lugha, mandhari, mpangilio wa ukurasa, mtetemo
+Usaidizi na kuhusu
+Chaguo zaidi za kisawazishi
+Chagua na upange
+Rangi, mwanga, umbile, ukubwa, upande
+Fungua paneli, ruka nyimbo
+Imepanuliwa
+Imekunjwa
+Njia za kufikia programu zaidi
+Panga vichupo na ukurasa wa Kuongeza sauti
+Vitufe vya sauti hudhibiti programu iliyo wazi
+Vichupo
+Mpangilio wa Kuongeza sauti, Kisawazishi na Jaribio
+Ukurasa wa Kuongeza sauti
+Kipima muda cha kulala na kumbuka kiwango
+Muda: %1$s · Kumbuka: %2$s
+Imewashwa
+Sauti
+Nyeusi ya AMOLED
+Rangi za mandhari ya simu
+Usiku wa manane
+Msitu
+Plamu
+Machweo
+Krimu
+Mandhari yangu
+Mandharinyuma na rangi kuu
+Mandharinyuma
+Nyeusi ya AMOLED
+Nyeusi yenye kadi za kijivu
+Kijivu iliyokolea
+Bluu ya usiku
+Kijani ya msitu
+Plamu
+Kahawa
+Nyeupe
+Krimu
+Rangi za mandhari ya simu, nyeusi
+Rangi za mandhari ya simu, nyeupe
+Rangi kuu
+Kivuli cha rangi
+Maalum
+Vitelezi vya bendi
+Rekebisha bendi moja
+Urefu wa vitelezi vya bendi
+Panga ukurasa wa Kisawazishi
+Sehemu za ukurasa
+Zisogeze, zifiche au uzirudishe
+Kadi
+Vitufe na pau tupu
+Mipaka ya kadi
+Maandishi
+Maandishi madogo
+Maandishi juu ya rangi kuu
+Mandharinyuma ya paneli
+Vitufe na pau tupu za paneli
+Pau na mwanga wa paneli
+Maandishi ya paneli
+Mandharinyuma ya kitufe kinachoelea
+Ukingo wa kitufe kinachoelea
+Maandishi ya kitufe kinachoelea
+Mandharinyuma ya wijeti
+Maandishi ya wijeti
+Kiwango cha ongezeko kwenye wijeti
+Rangi za paneli na kitufe (hex)
+Rangi za vidhibiti na pau (hex)
+Rangi za kitufe na wijeti (hex)
+Rudisha rangi zote kuwa otomatiki
+Otomatiki
+Aina ya rangi
+Ukolezi
+Mwangaza
+Inasomeka kwa urahisi.
+Gusa kucheza muziki
+Inacheza sasa
+Mandhari tayari
+Rangi za ukurasa (hex)
+Mandharinyuma, kadi, vitufe na maandishi
+Ongezeko, besi, kisawazishi na masafa
+Paneli ya sauti, kitufe kinachoelea na wijeti
+Ficha kwa sasa
+Zima
+Fungua %1$s
+Mifumo niliyohifadhi
+Tumia lugha ya simu
+Weka upya programu
+Futa na uanze upya
+Usawa
+Kushoto %1$d%%
+Kulia %1$d%%
+Katikati
+Hifadhi mipangilio yote
+Rejesha mipangilio
+Mipangilio imehifadhiwa
+Badilisha na uanze upya
+Duara
+Mraba wa pembe mviringo
+Mraba
+Tone
+Sitisha ongezeko
+Ndogo
+Kawaida
+Kwa kina
+Hufungua programu
+Hufungua paneli ya sauti
+Hakuna
+Nyamazisha au rudisha media
+Onyesha kila kitu
+Ficha maelezo
+Usiionyeshe
+DownBooster imewashwa
+Sitisha muziki
+Simu hii haiwezi kufanya maneno yawe wazi zaidi.
+Maneno wazi yamewashwa
+Maneno wazi yamezimwa
+Ongezeko na kisawazishi vitasimama.
+Mipangilio ya kuzungukia
+Shikilia: asili
+Washa ongezeko kwanza.
+Badilisha kitufe hiki
+Thamani kutoka 0 hadi 200
+Uliza kabla ya kuzima
+Umbo, miguso, telezesha, mahali
+Umbo
+Kuonekana kisipotumika
+Kamili
+Gusa mara mbili
+Telezesha kubadili mpangilio
+Mahali pake kwa kila programu
+Arifa
+Ukubwa, vitufe, skrini iliyofungwa
+Ukubwa
+Ukiigusa
+Kwenye skrini iliyofungwa
+Zima baada ya dk 30
+Dk +10
+Vigae na wijeti
+Kushikilia kigae, wijeti angavu
+Kushikilia kigae hufungua programu
+Ishara
+Tikisa, laza kifudifudi
+Tikisa ili kunyamazisha
+Laza kifudifudi
+Vitufe vyote viwili vya sauti
+Kisawazishi kidogo
+Funga mpangilio
+Hubaki wazi
+s %1$d
+inatumika
+Nakili hapa
+Kipima muda cha kulala husubiri wimbo uishe
+Besi
+Sauti na ala
+Sauti za juu
+%1$s, %2$s
+Ngurumo
+Kishindo
+Mwili wa sauti
+Uwazi
+Mng'ao
+zaidi sana
+zaidi waziwazi
+zaidi kidogo
+pungufu sana
+pungufu waziwazi
+pungufu kidogo
+%1$s, %2$s: %3$s
+Bapa
+Mchoro wa kisawazishi: %1$s
+Rudia
+Sikio la kushoto
+Sikio la kulia
+Zana za mchoro
+Eleza mchoro huu
+Linganisha na mchoro mwingine
+Michoro 20 ya mwisho
+Badilisha mchoro wote
+Chukua sehemu tu ya mchoro mwingine
+Funga bendi
+Sogeza bendi pamoja
+Michoro tofauti ya kushoto na kulia
+Mchoro mmoja kwa masikio yote
+Onyesho na ukubwa wa hatua
+Mstari wa vistari: %1$s
+Linganisha
+Sikiliza mchoro mwingine
+Acha kulinganisha
+Mchoro wako
+Lainisha
+Nusu ya nguvu
+Geuza juu chini
+Badilishana besi na sauti za juu
+Weka bendi zote kuwa 0
+Ichukue kutoka
+Hakuna
+Hatua za dB 0.1
+Rangi za besi, sauti na sauti za juu
+Mstari wa kile simu inacheza kweli
+Onyesha muziki kwenye pau
+Vichujio sahihi vilivyopatikana: %1$d
+Tumia kama marekebisho ya vipokea sauti
+Tumia kama nukta sahihi (hubadilisha zako)
+Linganisha na bendi zangu (si sahihi sana)
+hakuna
+imezimwa
+Tumia marekebisho
+Hakuna marekebisho bado.
+Bandika marekebisho yaliyonakiliwa
+Chagua faili
+Ondoa marekebisho
+Vipokea sauti vyangu
+Nukta
+hakuna
+%1$d, kwenye %2$s, %3$s
+%1$s, noti %2$s
+Ongeza nukta
+Ondoa nukta hii
+Umbo
+Kilima
+Kila kitu chini
+Kila kitu juu
+Mahali
+Nguvu
+Upana
+Nyembamba (Q %1$.1f)
+Wastani (Q %1$.1f)
+Pana (Q %1$.1f)
+Weka nukta kwenye noti za muziki
+Kiwango cha kila kitu
+Nini kinakusumbua zaidi?
+Kuna kitu kingine?
+Kisawazishi kimezimwa. Kiwashe
+Hii inabadilisha:
+%1$s: kutoka %2$d%% hadi %3$d%%
+Ndiyo, ibaki
+Zaidi kidogo
+Hiyo ni nyingi mno
+Hapana, irudishe
+Imebaki
+Imerudishwa kama awali
+Tendua yote niliyobadilisha hapa
+Inavuma mno
+Matope au haiko wazi
+Besi ni kidogo mno
+Sauti za watu ni ndogo mno
+Nyembamba mno
+Kama kupitia simu
+Kali mno au inachosha
+Herufi S zinazomea
+Butu mno
+Rahisi kuona na kutumia
+Utofautishaji wa juu
+Vipimo vya bluu na machungwa
+Ukubwa wa vidhibiti
+Vichupo na swichi chini
+Safu mbili kwenye skrini pana
+Telezesha kati ya vichupo
+Onyesha ongezeko kwa asilimia kwanza
+Onyesha desimali za ongezeko kila wakati
+Fungua kadi zote
+Funga kadi zote
+Hufunguka kwanza
+Kichupo cha kwanza
+Kijivu
+Mjusi Mwekundu
+Skrini ya kijani
+Skrini ya kahawia-manjano
+Mchezo wa mfukoni
+Usiku wa neon
+Nyeusi yenye mistari myekundu
+Mchana na usiku
+Badilika pamoja na simu
+Katika hali ya mwanga
+Katika hali ya giza
+Chukua rangi za picha
+Hifadhi mandhari haya kwenye faili
+Pakia mandhari kutoka faili
+Mandhari yamehifadhiwa.
+Badilisha
+Aikoni na ziada
+Aikoni ya programu
+Simu yako haikuruhusu aikoni nyingine.
+Pau juu ya nyekundu
+Pau juu ya nyeupe
+Santuri
+Mjusi
+Amelala
+Yuko macho
+Analinda masikio yake
+Siku maalum
+Picha fupi ya kuanzia
+Mtindo wa vidhibiti vya duara
+Kawaida
+Pete nyembamba
+Neon
+Santuri
+Jibini
+Mjusi aliyejikunja
+Mrija unaong'aa
+Picha ya masafa
+Pau
+Wimbi
+Nukta
+Taa ya lava
+Jiji usiku
+Sona
+Kilele na wastani
+Sindano
+Volkano
+Mjusi anayecheza dansi
+Okestra ya mijusi
+Sufuria inayochemka
+Pambano na bosi
+Hali ya hewa
+KIMYA
+Kilele
+Wastani
+Burudani
+Hakuna cha lazima hapa
+Inafika 11
+%1$.1f kati ya 11
+Sauti ya vitelezi na vidhibiti
+Mbofyo
+Kibonye
+Laini
+Inahitaji mafuta
+Takwimu na tuzo
+Onyesha takwimu na tuzo
+Kiongeza sauti kimewaka: saa %1$d dk %2$d
+Mara ilizowashwa: %1$d
+Biskuti za bahati: %1$d
+Mjusi alipapaswa: %1$d
+Futa yote
+Tuzo mpya: %1$s
+★ %1$s: %2$s
+☆ %1$s: %2$s
+Habari
+washa kiongeza sauti
+Mgeni wa kawaida
+iwashe mara 50
+Albamu moja
+saa moja kwa jumla
+Mchana na usiku
+saa 24 kwa jumla
+Mpenda vitamu
+fungua biskuti 10 za bahati
+Rafiki wa mjusi
+mpapase mjusi mara 25
+Vikaratasi vya sherehe kwa tuzo mpya
+Mambo madogo ya kushtukiza
+Majirani wamearifiwa.
+Matatizo kama haiku
+Fungua biskuti ya bahati
+Bahati yako
+Nenda usikilize
+Fungua muziki wangu
+Hakuna programu ya muziki iliyopatikana.
+Shukrani
+Muziki
+Maongezi, filamu na michezo
+Mahali na hali
+Madoido ya sauti
+Kwa kujifurahisha tu
+Podikasti
+Maongezi wazi, ngurumo kidogo
+Kitabu cha sauti
+Sauti laini kwa kusikiliza muda mrefu
+Filamu
+Mazungumzo wazi yenye kina kidogo
+TV
+Mchezo
+Vishindo na maelezo madogo
+Hatua za miguu
+Mvua
+Gari
+Husikika juu ya kelele za barabara
+Nje
+Husikika juu ya upepo na magari
+Bafuni
+Husikika juu ya sauti ya maji
+Chumba kimya
+Simu ndani ya kikombe
+Simu kifudifudi
+Kava nene
+Spika ndogo ya Bluetooth
+Huondoa besi ambayo haiwezi kuicheza
+Redio ya zamani
+Sauti za kati tu, kama redio ya zamani
+Chumba cha jirani
+Kana kwamba muziki unacheza nyuma ya ukuta
+Chini ya maji
+Kana kwamba uko chini ya maji
+Sauti ya Baba
+"Punguza hiyo!"
+Mkutubi
+Shhh.
+Lifti
+Zebaki
+Zuhura
+Dunia
+Mirihi
+Mshtarii
+Zohali
+Uranus
+Neptuni
+Imebuniwa. Hakuna aliyesikia muziki huko.
+Hakuna aikoni
+Vipokea sauti
+Spika
+Noti ya muziki
+Filamu
+Kitabu
+Kidhibiti cha mchezo
+Nyumba
+Mwezi
+Moyo
+Rangi kuu ya programu
+Nyekundu
+Chungwa
+Manjano
+Kijani
+Bluu
+Zambarau
+Waridi
+Bora kwa
+Chochote
+Kwa spika
+Kwa vipokea sauti
+Mpangilio wangu
+Za karibuni
+Vipendwa
+Mpangilio wa leo
+Mipangilio yangu
+Kumbukumbu
+Zaidi kwa %1$s
+Ongeza kwenye vipendwa
+Ondoa kwenye vipendwa
+Isikie kwa sekunde 5
+Shiriki kama maandishi au msimbo wa QR
+Hamishia kwenye kumbukumbu
+Toa kwenye kumbukumbu
+Maelezo
+Kwa mfano, unapoutumia
+Aikoni na rangi
+Folda
+Bila folda
+Folda mpya
+Changanya na mpangilio mwingine
+Changanya %1$s na
+%1$s na %2$s
+Weka mchoro wa kisawazishi tu
+Huweka pia besi na maneno
+%1$s na %2$s
+Sogeza juu
+Sogeza chini
+Nishangaze
+Ongeza kutoka maandishi
+Mpangilio umenakiliwa
+Ongeza
+Imeongezwa: %1$s
+Mpangilio ulioongezwa
+Chagua kadhaa
+Zilizochaguliwa: %1$d
+Badilisha mfuatano
+Ukubwa sawa wa sauti (makadirio)
+Badilisha polepole
+Imefutwa: %1$s
+Mipangilio iliyofutwa: %1$d
+Shiriki maandishi
+Msimbo wa QR wa %1$s
+Jinsi mipangilio inavyofanya kazi
+Kwa nini sauti ilibadilika?
+Umechagua mazingira “%1$s”
+%1$s, %2$s
+Umerudi kwenye sauti yako
+Ongezeko hadi %1$s
+Inajaribu: %1$s
+Imesitishwa wakati wa simu
+Kufuli ya watoto imewashwa
+Imezimwa kwa sababu hakuna kilichocheza
+kwa sababu ya %1$s
+kwa sababu ya aina ya sauti: %1$s
+kwa sababu inacheza kwenye %1$s
+kuanzia %1$s hadi %2$s
+Mazingira yangu
+Mazingira tayari
+Gari, mhadhara, kitabu cha sauti, sherehe na zaidi
+Hifadhi sauti ya sasa kama mazingira
+Mazingira yamehifadhiwa
+Mazingira mengine tayari yana jina hilo.
+Yaliyotumika karibuni: %1$s
+Badilisha kwa sauti ya sasa
+Mazingira yaliyofutwa
+Yakumbuke nini?
+Kisawazishi, besi na madoido
+Sauti za mlio, arifa na kengele
+Chagua angalau kitu kimoja.
+Mhadhara
+Muziki wa klasiki
+Sherehe
+Mnong'ono
+Visaidizi vya kusikia
+Kanuni
+Badilisha sauti kwa programu, kifaa au saa
+Kanuni zote zimesitishwa
+Sasa: %1$s
+Sitisha kanuni zote
+Ongeza kanuni
+%2$s, %1$s
+Badilisha: %1$s
+Ijaribu kwa sekunde 10
+Washa kanuni hii
+Zima kanuni hii
+Badilisha inachofanya
+Tayari una kanuni hii.
+Programu inapocheza
+Kwa aina ya sauti
+Kifaa kinapounganishwa
+Saa fulani ya siku
+Muziki
+Filamu na video
+Maongezi
+Michezo
+Kuanzia
+Hadi
+Inaanza siku zipi?
+Chagua angalau siku moja.
+Ifanye nini?
+Weka sauti ya media
+Sauti ya media %1$d%%
+Bila ongezeko
+Kwa muda tu
+Ongezeko kwa muda maalum, hali ya mgeni
+Ongezeko kwa muda maalum
+Kwa muda gani?
+Maliza ongezeko sasa (zimebaki dk %1$d)
+Hali ya mgeni
+Hali ya mgeni imewashwa
+Simu, sauti na vikumbusho
+Sitisha wakati wa simu
+Ongezeko kwa kila kiwango cha sauti ya media
+Nikumbushe kupumzisha masikio baada ya
+Hakuna kinachocheza
+Nikumbushe
+Zima kiongeza sauti
+Hakuna kilichocheza kwa
+Vikumbusho
+Sauti za juu laini zaidi
+Ni wakati wa mapumziko mafupi?
+Kiongeza sauti bado kimewaka
+Kufuli ya watoto na vikomo
+Wekea ongezeko kikomo, kwa PIN ukipenda
+Kufuli ya watoto imewashwa
+Washa kufuli ya watoto
+Zima kufuli ya watoto
+Ongezeko la juu zaidi kwa mtoto
+Kufuli ya watoto imewashwa. Kanuni zinasubiri.
+PIN
+Chagua PIN
+Andika PIN tena
+Kufuli ya watoto imewashwa
+Andika PIN ili kuendelea.
+PIN ina angalau tarakimu 4.
+Hiyo si PIN sahihi.
+Majaribio mengi mno. Subiri sekunde %1$d.
+Mazingira haya hayaruhusu zaidi ya %1$s.
+hadi %1$s
+inashirikiwa na vingine: %1$d
+Ongezeko la juu zaidi
+Hakina kikomo chake
+Nakili sauti kutoka kifaa kingine
+Shiriki sauti moja na kifaa kingine
+Hakuna kifaa kingine bado.
+Rudishia kila kifaa sauti yake
+Sauti ya vifaa vipya
+Sauti ya jumla ya aina yake
+Sauti niliyo nayo sasa
+Hakuna mabadiliko ya sauti
+Amri kutoka programu nyingine
+Kwa Tasker na programu kama hizo
+Ruhusu amri
+Nakili ufunguo
+Ufunguo umenakiliwa
+Amri kutoka programu nyingine: %1$s
+Mapya
+Tafuta mipangilio
+Hakuna mpangilio uliopatikana. Jaribu neno lingine.
+Msaada wa kusikia
+Usanidi rahisi, sikio moja, pumziko la masikio
+Nakala na mabadiliko
+Kwa kawaida: %1$s\nSasa: %2$s
+(kwa kawaida %1$s)
+Rudisha
+Mipangilio kama maandishi
+Sauti ya: %1$s
+Hakuna programu kwenye simu hii inayoweza kupokea maandishi.
+Lugha ya programu hii pekee.
+Rangi za programu.
+Imewashwa: +6.0 dB. Imezimwa: +6 dB.
+Hali rahisi
+Onyesha kila kitu
+Picha chache zinazosogea
+Bado hakuna?
+Sauti ya media iko sifuri.
+Weka sauti ya media kuwa %1$d%%
+Sauti ya media iko chini sana.
+Acha kunyamazisha katika hali ya kimya
+Fungua mipangilio ya Bluetooth
+Hakuna programu inayocheza sasa.
+Bonyeza cheza
+Weka usawa katikati
+Fanya kisawazishi kiwe bapa
+Tumia %1$s, ukianzia dB 0
+Endeleza ongezeko
+Cheza mvumo mfupi wa jaribio
+Fungua mipangilio ya sauti ya simu
+Anzisha madoido upya
+Inaunda madoido upya…
+Logi ya hitilafu
+Hakuna kuacha kufanya kazi kulikorekodiwa.
+Kuanza salama
+Anza kawaida
+Baki katika kuanza salama
+Mipangilio ya awali
+%1$s, kabla ya sasisho
+%1$s, kabla ya kurejesha
+Nenosiri
+Nenosiri (si lazima)
+Nenosiri tena
+Faili hii ina nenosiri.
+Nenosiri si sahihi, au faili imeharibika.
+Mipangilio ya kisawazishi iliyohifadhiwa: %1$d
+Chaguo za programu mojamoja: %1$d
+Mwonekano na mtetemo (mipangilio: %1$d)
+Mengine yote (mipangilio: %1$d)
+Yasiyotumika na yaliyoachwa: %1$d
+Nakala hii haina mipangilio ndani yake.
+Simu yako ilisasishwa
+Hatua za kwanza
+Hatua ya %1$d kati ya %2$d
+Ruka
+Mwongozo mfupi wa kushiriki
+Usanidi rahisi
+Nini ni kigumu kwako?
+Je, masikio yote mawili yanasikia sawa?
+Basi hakuna haja ya kubadilisha kitu.
+Je, ni bora zaidi?
+Ibaki
+Kusikia kwa sikio moja
+Nikumbushe kupumzisha masikio
+Rudi kawaida
+Tendua yote
+Nyepesi
+Wastani
+Yenye nguvu
+Sauti ndogo na kubwa
+Maneno wazi, kidogo
+Maneno wazi, wastani
+Maneno wazi, sana
+Maongezi tu
+Usiku wa filamu
+Sauti thabiti
+Inua sehemu za chini
+Lainisha sauti kali
+Toni
+Wastani
+Joto au angavu
+Joto %1$d%%
+Angavu %1$d%%
+Ujazo
+Punguza matope %1$d%%
+Jaza zaidi %1$d%%
+Hewa
+Safisha
+Ngurumo
+Rekodi ya zamani
+Maelezo ya besi
+Besi iliyobana
+Besi inafika hadi takriban
+Besi kidogo ongezeko linapopanda
+Besi kamili zaidi sauti ikiwa chini
+Upana
+Kwa noti za chini, sauti na noti za juu
+Noti za chini
+Sauti za watu
+Noti za juu
+Pandisha ongezeko polepole
+Punguza ongezeko baada ya kusikiliza muda mrefu
+Baada ya dk %1$d
+Ongezeko sasa ni %1$s.
+Kinga dhidi ya mikwaruzo ya sauti
+Kidhibiti kikomo
+Pole
+Kawaida
+Kubwa
+Acha nafasi ya kisawazishi
+Kwa wataalamu
+Attack
+Release
+ms %1$.0f
+%1$.0f hadi %2$.0f Hz
+%1$s: inapumzika, kwani hakuna kinachoongezwa
+Simamisha sauti zote
+Anza
+Ukubwa wa sauti
+Hakuna kitu bado.
+Washa kiongeza sauti kwanza.
+haijulikani
+ms %1$d
+Kushoto na kulia
+Kushoto
+Kulia
+Pande zote mbili
+Fungua mipangilio ya ufikivu
+Milio
+Cha kucheza
+Mlio thabiti
+Mpito kutoka chini hadi juu
+Besi inayoshuka
+Tafuta mtetemeko
+Maji kwenye spika
+Baki hapa
+Urefu wa mlio
+Ongezeko la juu lenye manufaa
+Inajaribu %1$s.
+Ongezeko %1$s: kwa kweli %2$s
+Fanya %1$s kiwe kiwango cha juu
+Tumia mchoro huu
+Kisawazishi kimebadilishwa.
+Rekebisha spika
+Linganisha usikivu wako
+Naisikia
+Raundi %1$d kati ya %2$d
+Kabla na baada
+Rekodi zote mbili
+Urekodi kwa maikrofoni?
+Inarekodi. Tafadhali kaa kimya.
+Cheza bila kiongeza sauti
+Cheza na kiongeza sauti
+Ucheleweshaji wa Bluetooth
+Pima kwa maikrofoni
+Inasikiliza spika ya simu.
+Mwanga
+Anzisha mwanga na mlio
+Ucheleweshaji
+Sikiliza mipangilio
+Mpangilio
+Cheza ya asili
+Cheza na mpangilio
+Tumia mpangilio huu
+Ya kwanza
+Ya pili
+Cheza ya kwanza
+Cheza ya pili
+%1$s: kisawazishi kimezimwa
+Mafunzo ya sikio
+Cheza iliyobadilishwa
+Besi nzito (%1$s)
+Besi ya juu (%1$s)
+Kati (%1$s)
+Uwepo (%1$s)
+Sauti za juu (%1$s)
+%1$d kati ya %2$d sahihi.
+Sahihi!
+Ilikuwa %1$s.
+Swali linalofuata
+Cheza pamoja
+Punguza besi
+Punguza waimbaji
+Tayari. Cheza muziki wako sasa.
+Rudisha kisawazishi changu
+Metronomu na mlio wa kurekebisha ala
+Shika mdundo na urekebishe ala
+Anzisha metronomu
+Mapigo kwa dakika
+Mapigo kwa kila kipimo
+Anzisha mlio wa kurekebisha
+Noti
+A imewekwa kuwa
+Kinanda kidogo
+Cheza noti chache
+Sauti
+Oktavu
+Laini
+Ogani
+Uzi uliopigwa
+Sauti laini ya mvumo
+Aina
+Nzito, kama upepo wa mbali
+Sawia, kama mvua
+Angavu, kama maporomoko ya maji
+Simamisha baada ya
+Sauti inakokwenda
+Inacheza kwenye: %1$s
+Kiwango cha kawaida cha sampuli cha Android: %1$s
+Viwango vinavyoripotiwa na njia hii ya kutoa: %1$s
+Idadi ya chaneli: %1$s
+Kinyume
+Madoido ya pili
+Panga kwa
+Mpya kwanza
+Za zamani kwanza
+Ndefu kwanza
+Unda madoido yako
+Isikilize unapoibadilisha
+Sikiliza rekodi ya juu
+Urefu wa sauti
+Simu ya zamani
+Hifadhi kama madoido yangu
+Badilisha madoido yaliyohifadhiwa
+Futa madoido yaliyohifadhiwa
+Badilisha jina au punguza
+Punguza
+Kuanzia
+Hadi
+Rekodi hii ni fupi mno kupunguzwa.
+%1$s (imepunguzwa)
+s %1$.1f
+Kidhibiti cha duara kinadunda kwa muziki
+Tetema kwa besi
+Cheza wimbo
+Unaendelea kurudi kwenye mchoro huu
+Hamia simu nyingine kwa msimbo wa QR
+Mipangilio kutoka maandishi
+Bapa
+Besi
+Nzito
+Sauti za juu
+Sauti za waimbaji
+Rock
+Pop
+Hip Hop
+R&B
+Jazz
+Blues
+Klasiki
+Piano
+Akustika
+Folk
+Country
+Latin
+Dansi
+Elektroniki
+Heavy Metal
+Lounge
+Chumba kidogo
+Chumba kikubwa
+Ukumbi
+Usiku
+Imezimwa
+Nyepesi
+Wastani
+Yenye nguvu
+Rangi ya mandhari
+Nyekundu
+Chungwa
+Manjano
+Kijani
+Bluu
+Zambarau
+Nyeupe
+Hakuna
+Mng’ao
+Mng’ao unaopumua
+Wazi
+Mistari
+Ufumaji
+Nukta
+Ndogo
+Wastani
+Kubwa
+Ulio karibu
+Kushoto
+Kulia
+Vidhibiti vya mviringo
+Pau
+Kidhibiti cha mviringo
+Upau mkubwa
+Kawaida
+Kubwa
+Kubwa zaidi
+Nyekundu
+Chungwa
+Manjano
+Kijani ndimu
+Kijani
+Kijani bahari
+Samawati
+Bluu ya anga
+Bluu
+Zambarau
+Waridi
+Waridi kali
+Nyeupe sana
+Mwanga
+Wastani
+Nyeusi
+Nyeusi sana
+Madoido yaliitwa.\nKimya tu kilijibu.\nJaribu njia nyingine.
+Wimbo bila mabawa:\nsimu inashika mlango kwa nguvu\nna haisemi kwa nini.
+Besi ilitaka kuchanua.\nProgramu nyingine iliwahi\nikachuma ua.
+Maji tulivu, hakuna wimbi.\nKitelezi chasogea, sauti yapumzika.\nMstari mmoja chini: sababu.
+Wimbo uliousahau unakaribia kukupata.
+Sauti bora ni ile unayoacha kuitambua.
+Mtu aliye karibu angependa wimbo huu pia. Uliza kwanza.
+Kimya kati ya nyimbo mbili pia ni sehemu ya albamu.
+Majirani wanakufikiria. Punguza kidogo.
+Leo ni siku nzuri ya kusikia albamu tangu mwanzo hadi mwisho.
+Besi zaidi haitatatua. Lakini huenda ikasaidia.
+Hivi karibuni utaruka wimbo na kujuta.
+Pumzisha masikio dakika kumi. Yamekubeba mbali.
+Mjusi anakutakia heri.
+Wimbo unaofuata ni bora kuliko uliotangulia.
+Mambo makuu huanzia dB 0.
+Utaimba maneno yasiyo sahihi kwa kujiamini sana.
+Wimbo wa zamani uupendao husikika mpya kwenye vipokea sauti vingine.
+Anayeongeza kila kitu hasikii chochote. Acha utulivu kidogo.
+Chaji vipokea sauti vyako usiku huu.
+Masafa yako ya bahati ni 440 Hz.
+Ala tulivu ya nyuma imekuwa ikikusubiri.
+Cheza dansi kana kwamba kitufe kinachoelea kinatazama.
+Biskuti hii haina kalori wala vifuatiliaji.
+Besi nyingi|besi|mvumo|kishindo|ngoma
+Nzito|sub|chini|ngurumo
+Joto|starehe|kamili
+Wazi|sauti|maongezi|waimbaji|maelezo|dhahiri
+Angavu|sauti za juu|kali|changamfu|hewa|mng'ao
+Laini|tulivu|giza|pole|nyororo|starehe|usingizi
+Nyepesi|nyembamba|hafifu|kama bati
+Kimya|tulivu|sauti ndogo
+Sawa|bapa|wastani|kawaida|asilia
+Maongezi ni magumu kuelewa
+Sauti nyembamba ni ndogo mno, kama ndege au kengele
+Sauti nzito ni ndogo mno, kama ngoma
+Sauti kali zinaumiza
+Ndiyo, au sijui
+Sikio la kushoto linasikia kidogo
+Sikio la kulia linasikia kidogo
+Nasikia kwa sikio moja tu

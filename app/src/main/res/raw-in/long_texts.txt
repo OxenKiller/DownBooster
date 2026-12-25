@@ -109,9 +109,7 @@ Tombol mengambang dimatikan. Anda bisa mengaktifkannya lagi di Setelan.
 Tombol mengambang disembunyikan. Tombol kembali saat Anda membuka DownBooster.
 Ekualiser lain juga aktif untuk %1$s. Efeknya ditambahkan ke pilihan Anda di sini, jadi setelan Anda bisa terdengar salah atau seperti tidak berpengaruh. Matikan di setelan %1$s, biasanya di bagian Ekualiser, lalu putar lagi.
 Semua setelan, preset tersimpan, pola getaran, dan rekaman suara akan dihapus, lalu aplikasi dimulai seperti baru dipasang. Tindakan ini tidak dapat dibatalkan. Ekspor atau bagikan dulu yang ingin Anda simpan. Izin Android tidak berubah.
-Belum ada perangkat lain yang punya suara sendiri. Perangkat Bluetooth dan USB ditambahkan saat Anda mengubah suara ketika perangkat itu memutar.
 Hapus suara yang disimpan untuk perangkat ini? Lain kali ia mulai dengan suara umum untuk jenisnya.
-Ini mengganti semua setelan dan preset Anda dengan yang ada di file. Rekaman suara dihapus, dan penguat dimatikan.
 Suara jelas aktif, begitu juga ekualiser
 Pilih beberapa preset dulu, di Tombol dan gestur.
 Preset berikutnya berpindah melalui preset ini satu per satu. Tersedia sebagai ubin, sebagai tombol, dan saat Anda menahan ikon aplikasi.

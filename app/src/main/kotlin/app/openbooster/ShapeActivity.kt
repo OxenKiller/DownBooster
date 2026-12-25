@@ -1,7 +1,6 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 package app.openbooster
 
-import android.app.AlertDialog
 import android.os.Bundle
 
 /** The finer controls of the sound, in a few cards. */
@@ -28,7 +27,7 @@ class ShapeActivity : PageActivity() {
         addWidth(page)
         addLimiter(page)
         button(page, { say(R.string.shape_reset) }) {
-            AlertDialog.Builder(this).setTitle(R.string.shape_reset).setMessage(say(R.string.shape_reset_sure))
+            Ask(this).setTitle(R.string.shape_reset).setMessage(say(R.string.shape_reset_sure))
                 // "Quiet and loud" is on the Equalizer page, not here.
                 .setPositiveButton(R.string.shape_reset_yes) { _, _ -> change(Shape(leveling = shape.leveling)) }
                 .setNegativeButton(android.R.string.cancel, null).showHere()

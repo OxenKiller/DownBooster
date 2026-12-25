@@ -1,7 +1,6 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 package app.openbooster
 
-import android.app.AlertDialog
 import android.os.Bundle
 import android.widget.Button
 import android.widget.LinearLayout
@@ -37,7 +36,7 @@ class ChangedActivity : PageActivity() {
 
 /** What [setting] does, with a way to put it back. */
 fun PageActivity.explain(setting: Setting<*>) {
-    AlertDialog.Builder(this)
+    Ask(this)
         .setTitle(setting.title)
         .setMessage(listOf(setting.help(this), say(R.string.standard_is, setting.standard(this), setting.value(this))).filter { it.isNotEmpty() }.joinToString("\n\n"))
         .setPositiveButton(android.R.string.ok, null)
@@ -54,7 +53,7 @@ fun PageActivity.explain(setting: Setting<*>) {
 
 /** Shows [text] with a way to share it. */
 fun PageActivity.readText(title: Int, text: String) {
-    AlertDialog.Builder(this)
+    Ask(this)
         .setTitle(title)
         .setMessage(text)
         .setPositiveButton(R.string.voice_share) { _, _ -> if (!shareText(text)) message(R.string.voice_share, say(R.string.no_share)) }

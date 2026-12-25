@@ -34,6 +34,7 @@ you found one, without details, so that a private way can be arranged.
 3. Keep it small and plain, like the code around it. Comments say why, not what. New files start with
    `// SPDX-License-Identifier: AGPL-3.0-or-later`.
 4. Texts that users see go into the resource files, in short and simple sentences. Read them with `say()`.
+   After you add, move or remove one, run `tools/languages.py ids`.
 5. Check it:
 
        ./gradlew assembleDebug lintDebug

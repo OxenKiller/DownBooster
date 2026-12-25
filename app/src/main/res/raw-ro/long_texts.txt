@@ -109,9 +109,7 @@ Butonul flotant este oprit. Îl poți porni din nou în Setări.
 Butonul flotant este ascuns. Revine când deschizi DownBooster.
 Și alt egalizator este pornit pentru %1$s. Se adaugă la ce alegi aici, deci setările pot suna greșit sau pot părea fără efect. Oprește-l din setările %1$s, de obicei la Egalizator, apoi redă din nou.
 Se vor șterge toate setările, presetările salvate, modelele de vibrație și înregistrările vocale, apoi aplicația va porni ca și cum ar fi fost abia instalată. Acțiunea nu poate fi anulată. Exportă sau distribuie mai întâi ce vrei să păstrezi. Permisiunile Android rămân neschimbate.
-Niciun alt dispozitiv nu are încă sunet propriu. Dispozitivele Bluetooth și USB sunt adăugate când schimbi sunetul în timp ce redau.
 Ștergi sunetul salvat pentru acest dispozitiv? Data viitoare pornește cu sunetul tău general pentru tipul lui.
-Asta înlocuiește toate setările și presetările tale cu cele din fișier. Înregistrările vocale sunt șterse, iar amplificarea se oprește.
 Voci clare e pornit, și egalizatorul odată cu el
 Alege mai întâi niște presetări, la Butoane și gesturi.
 Presetarea următoare le parcurge pe rând. O găsești ca o casetă, ca buton și când ții apăsată pictograma aplicației.

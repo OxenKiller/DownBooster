@@ -109,9 +109,7 @@ Plovoucí tlačítko vypnuto. Znovu ho zapnete v Nastavení.
 Plovoucí tlačítko je skryté. Vrátí se, až otevřete DownBooster.
 Pro aplikaci %1$s je zapnutý ještě jiný ekvalizér. Přičítá se k tomu, co zvolíte zde, takže nastavení může znít špatně nebo zdánlivě nic nedělat. Vypněte ho v nastavení aplikace %1$s, obvykle pod položkou Ekvalizér, a přehrajte znovu.
 Smaže všechna nastavení, uložené předvolby, vzory vibrací a hlasové nahrávky a pak aplikaci spustí jako nově nainstalovanou. Tuto akci nelze vrátit zpět. Nejdřív exportujte nebo sdílejte, co si chcete ponechat. Oprávnění Androidu se nezmění.
-Žádné jiné zařízení zatím nemá vlastní zvuk. Zařízení Bluetooth a USB se přidají, když při jejich přehrávání změníte zvuk.
 Smazat zvuk uložený pro toto zařízení? Příště začne s vaším obecným zvukem pro daný typ.
-Tímto se všechna vaše nastavení a předvolby nahradí těmi ze souboru. Hlasové nahrávky se smažou a zesílení se vypne.
 Jasné hlasy jsou zapnuté a s nimi ekvalizér
 Nejdřív vyberte předvolby v části „Tlačítka a gesta“.
 „Další předvolba“ je prochází jednu po druhé. Najdete ji jako dlaždici, jako tlačítko a při podržení ikony aplikace.

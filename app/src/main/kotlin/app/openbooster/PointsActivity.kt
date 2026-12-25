@@ -1,7 +1,6 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 package app.openbooster
 
-import android.app.AlertDialog
 import android.os.Bundle
 import android.view.ViewGroup
 import android.widget.LinearLayout
@@ -70,7 +69,7 @@ class PointsActivity : PageActivity() {
     private fun name(i: Int, point: Filter) = say(R.string.point_name, i + 1, frequency(point.hz), say(R.string.db, point.gain))
 
     private fun choosePoint() {
-        AlertDialog.Builder(this)
+        Ask(this)
             .setTitle(R.string.point)
             .setItems(filters.list.mapIndexed(::name).toTypedArray()) { _, i -> selected = i; show() }
             .setNegativeButton(android.R.string.cancel, null)

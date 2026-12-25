@@ -56,6 +56,8 @@ object Backup {
         "panelSeconds" to 0..60, "floatIdle" to 20..100, "widgetSolid" to 0..100,
     )
 
+    fun limited(key: String?, value: Int) = LIMITS[key]?.let(value::coerceIn) ?: value
+
     /** Where the floating button is: "x" and "y", also for single apps. */
     private val PLACES = 0..20_000
 
@@ -238,7 +240,7 @@ object Backup {
             else -> null
         }
         return when {
-            key in LIMITS -> (value as? Int)?.coerceIn(LIMITS.getValue(key))
+            key in LIMITS -> (value as? Int)?.let { limited(key, it) }
             file == "floating" -> (value as? Int)?.coerceIn(PLACES)
             key.startsWith("boost.") -> (value as? Float)?.coerceIn(0f, Booster.WARN_ABOVE_DB)
             // These names become part of a command for the user to run.

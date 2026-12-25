@@ -76,10 +76,14 @@ object Comfort {
 
     /** Nothing has played for a moment, so with [slowRise] the next sound starts without boost. */
     private var idle = false
-    private val fallIdle = Runnable {
-        if (audio.isMusicActive) return@Runnable
-        idle = true
-        Booster.reapply()
+    private val fallIdle = object : Runnable {
+        override fun run() {
+            if (audio.isMusicActive) handler.postDelayed(this, IDLE_MS) // Android can take a moment to notice.
+            else {
+                idle = true
+                Booster.reapply()
+            }
+        }
     }
     private val players = object : AudioManager.AudioPlaybackCallback() {
         override fun onPlaybackConfigChanged(configs: MutableList<AudioPlaybackConfiguration>?) = heardPlayers(configs.orEmpty().isNotEmpty())

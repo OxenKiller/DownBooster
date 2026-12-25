@@ -39,7 +39,7 @@ class ColorDialog(private val screen: Activity, private val part: Part, private 
             }
         }
         field.imeOptions = EditorInfo.IME_ACTION_DONE or EditorInfo.IME_FLAG_NO_EXTRACT_UI
-        dialog = AlertDialog.Builder(screen)
+        dialog = Ask(screen)
             .setTitle(part.label)
             .setView(body)
             .setPositiveButton(R.string.save) { _, _ -> parse(field.text.toString())?.let(done) }

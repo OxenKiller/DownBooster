@@ -109,9 +109,7 @@ Suzuvchi tugma oʻchirildi. Uni Sozlamalarda qayta yoqishingiz mumkin.
 Suzuvchi tugma yashirildi. DownBoosterni ochganingizda qaytadi.
 %1$s uchun boshqa ekvalayzer ham yoqilgan. U bu yerda tanlaganingiz ustiga qoʻshiladi, shuning uchun sozlamalaringiz notoʻgʻri eshitilishi yoki ishlamayotgandek tuyulishi mumkin. Uni %1$s sozlamalarida, odatda Ekvalayzer boʻlimida oʻchiring va qayta ijro eting.
 Bu barcha sozlamalar, saqlangan sozlamalar toʻplamlari, tebranish naqshlari va ovoz yozuvlarini oʻchirib tashlaydi, keyin ilovani yangi oʻrnatilgandek boshlaydi. Buni ortga qaytarib boʻlmaydi. Avval saqlamoqchi boʻlganlaringizni eksport qiling yoki ulashing. Android ruxsatlari oʻzgarmaydi.
-Hali boshqa hech bir qurilmaning oʻz tovushi yoʻq. Bluetooth va USB qurilmalar ular ijro etayotganda tovushni oʻzgartirsangiz qoʻshiladi.
 Bu qurilma uchun saqlangan tovush oʻchirilsinmi? Keyingi safar u turi uchun umumiy tovush bilan boshlaydi.
-Bu barcha sozlamalaringiz va tayyor sozlamalaringizni fayldagilari bilan almashtiradi. Ovoz yozuvlari oʻchiriladi va kuchaytirgich oʻchiriladi.
 Aniq ovozlar yoqilgan, ekvalayzer ham u bilan birga
 Avval “Tugmalar va imo-ishoralar” ostida bir nechta sozlama tanlang.
 “Keyingi sozlama” shularni birin-ketin almashtiradi. U plitka va tugma sifatida hamda ilova belgisini bosib turganda chiqadi.

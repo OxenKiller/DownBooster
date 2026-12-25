@@ -1,7 +1,6 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 package app.openbooster
 
-import android.app.AlertDialog
 import android.app.NotificationManager
 import android.os.Bundle
 import android.provider.Settings
@@ -64,7 +63,7 @@ class PanelActivity : PageActivity() {
 
         val looks = group(page, "looks", R.string.looks, R.drawable.ic_look) { say(R.string.group_looks_about) }
         fun look(title: Int, names: Int, get: () -> Int, set: (Int) -> Unit) {
-            val texts = resources.getStringArray(names)
+            val texts = list(names)
             choice(looks, title, texts.indices.toList(), get, set) { texts[it] }
         }
         look(R.string.look_color, R.array.panel_colors, { Options.panelColor }) {
@@ -113,7 +112,7 @@ class PanelActivity : PageActivity() {
             return
         }
         if (KeyService.running != null) return change()
-        AlertDialog.Builder(this)
+        Ask(this)
             .setTitle(R.string.volume_keys)
             .setMessage(say(R.string.keys_explanation))
             .setPositiveButton(R.string.go_on) { _, _ ->

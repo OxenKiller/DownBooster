@@ -1,0 +1,1134 @@
+zvučnik
+žične slušalice
+Bluetooth
+Uklj.: %1$s
+Isklj.: %1$s
+Čuj original
+Čuj pojačano
+%1$+.1f dB
+%1$d%%
+%1$s Hz
+%1$s kHz
+Jačina medija
+Manje: %1$s
+Više: %1$s
+Ime
+Kopiraj krivu
+Nalepi krivu
+Kriva je kopirana
+U klipbordu nema GraphicEQ krive.
+Pojačanje basa
+Virtuelizator
+Najveće pojačanje
+Tajmer za spavanje
+%1$d min
+%1$s: %2$s
+Pojačanje isključeno
+Pojačanje %1$+.1f dB
+%1$s, isključuje se za %2$d min
+Isključi
+Kontrole pojačanja
+Način pojačanja
+Automatski
+Standardni (LoudnessEnhancer)
+Napredni (DynamicsProcessing)
+Koristi se: %1$s.
+Da li čujete pojačanje?
+Da
+Ne, promeni način
+Započni test zvuka
+Zaustavi
+Trenutni nivo
+Original
+Pojačano
+Uključite pojačanje, pa započnite test.
+Izmereno %1$s, podešeno pojačanje %2$s.
+Pojačanje radi.
+Za test zvuka je potreban mikrofon.
+U redu, hvala!
+Prebačeno na drugi način
+Postavi %1$s
+Uradiću ručno
+Žao nam je, ovom telefonu treba popravka
+Ne sada
+Prijavi problem
+Kopiraj
+Otvori GitHub
+Izveštaj je kopiran
+Otvorite aplikaciju za više od +12 dB.
+Plutajuće dugme
+Preko +12 dB?
+Dozvoli
+Ostani na +12 dB
+Moja sačuvana podešavanja
+Uvezi podešavanja
+Izvezi podešavanja
+Koristi
+Zameni trenutnom krivom
+Preimenuj
+Još nemate sačuvanih podešavanja.
+Drugo podešavanje već ima to ime.
+Ta datoteka ne može da se koristi.
+Podešavanja su izvezena
+Uvezeno podešavanja: %1$d
+Duboki bas
+O stavci: %1$s
+Jasni glasovi
+Pojačanje je pauzirano
+Uključi
+Zaustavi
+Zapamti moje pojačanje
+Jačina basa
+Jačina vibracije
+Crna i crvena
+Svetla
+Tamna
+Svetla ili tamna, kao telefon
+Jezik
+Kao telefon
+Trake spektra
+Nastavi
+Pitanja i odgovori
+Dozvole
+Izvorni kod
+Licenca: AGPL-3.0-or-later
+Opciono. Samo za plutajuće dugme.
+Dodao Android, ova aplikacija to ne koristi.
+Saveti za ovaj telefon
+Podešavanja aplikacije
+Rad u pozadini
+Plutajuće dugme
+Mediji
+Aplikacije koje sviraju
+Zvono
+Obaveštenja
+Alarm
+Poziv
+Aplikacije
+Otvori
+Pauziraj ili nastavi pojačanje
+Pojačaj: %1$s
+Jačina: %1$s
+Ukloni: %1$s
+Izaberi aplikacije za pojačanje
+Pristupi većem broju aplikacija
+Pristup korišćenju
+Kopiraj komandu
+Komanda je kopirana
+Za aplikacije bez sopstvenog izbora.
+Dodaj aplikaciju
+Sada svira
+Prikaži panel
+Tasteri za jačinu
+Otvori ovaj panel tasterima za jačinu
+Prečice na tasterima za jačinu
+Klizači
+Dvostruki klizač
+Dozvoli pristup režimu Ne uznemiravaj
+Stil panela
+Boja
+Svetlo
+Tekstura
+Veličina
+Strana
+Pomeri nagore: %1$s
+Pomeri nadole: %1$s
+Dodaj: %1$s
+Korak dugmeta za pojačanje
+Korak dugmeta za jačinu
+Utišaj medije u nečujnom režimu
+Pojačanje u dB
+Broj opsega
+Od telefona (%1$d)
+Vremenska linija vibracije
+Pauza
+Slabo
+Srednje
+Jako
+Probaj
+Obriši sve
+Izmeni
+Prvo nešto nacrtajte.
+Još nemate sačuvanih obrazaca.
+Kada se pojačivač uključi
+Kada se pojačivač isključi
+Kada pojačanje dostigne granicu
+Snimi
+Zaustavi snimanje
+Efekat
+Bez efekta
+Robot
+Dubok
+Visok
+Eho
+Lo-fi
+%1$s (%2$d:%3$02d)
+Pusti
+Snimak je sačuvan
+Za menjač glasa je potreban mikrofon.
+Izbriši sve snimke
+Ovo ne može da se opozove.
+Pušta obrasce vibracije koje napravite.
+Vrati prvobitni raspored
+Kontrola pojačanja
+Brza dugmad za jačinu
+Traka plejera na dnu
+Bas i virtuelizator
+Gotova podešavanja ekvilajzera
+Dugmad panela
+Izaberi sve aplikacije
+Primeni
+Isključi i vrati sve
+svira zajedno
+još nije primenjeno
+biće vraćeno
+Gotovo
+Gotovo
+Koristi Shizuku
+Pitaj pre prelaska +12 dB
+Pojačanje
+Maksimum, bas, način
+Jačina zvuka
+Nečujni režim, veličina koraka
+Aplikacije i alati
+Plutajuće kontrole
+Izgled i osećaj
+Jezik, tema, raspored, vibracija
+Pomoć i informacije
+Još opcija ekvilajzera
+Izaberi i rasporedi
+Boja, svetlo, tekstura, veličina, strana
+Otvaranje panela, promena pesama
+Prošireno
+Skupljeno
+Načini za pristup drugim aplikacijama
+Rasporedi kartice i stranicu Pojačanje
+Tasteri za jačinu upravljaju otvorenom aplikacijom
+Kartice
+Redosled za Pojačanje, Ekvilajzer i Test
+Stranica Pojačanje
+Tajmer za spavanje i pamćenje
+Tajmer: %1$s · Pamćenje: %2$s
+Uključeno
+Jačina zvuka
+AMOLED crna
+Boje pozadine telefona
+Ponoć
+Šuma
+Šljiva
+Zalazak sunca
+Krem
+Moja tema
+Pozadina i glavna boja
+Pozadina
+AMOLED crna
+Crna sa sivim karticama
+Tamnosiva
+Ponoćno plava
+Šumsko zelena
+Šljiva
+Kafa
+Svetla
+Krem
+Boje pozadine telefona, tamne
+Boje pozadine telefona, svetle
+Glavna boja
+Nijansa
+Prilagođeno
+Klizači opsega
+Fino podesi jedan opseg
+Visina klizača opsega
+Rasporedi stranicu Ekvilajzer
+Delovi stranice
+Pomerite ih, sakrijte ili vratite
+Kartice sadržaja
+Dugmad i prazne trake
+Ivice kartica
+Tekst
+Sitan tekst
+Tekst na glavnoj boji
+Pozadina panela
+Dugmad i prazne trake panela
+Trake i svetlo panela
+Tekst panela
+Pozadina plutajućeg dugmeta
+Ivica plutajućeg dugmeta
+Tekst plutajućeg dugmeta
+Pozadina vidžeta
+Tekst vidžeta
+Nivo pojačanja u vidžetu
+Boje panela i dugmeta (hex)
+Boje točkića i traka (hex)
+Boje dugmeta i vidžeta (hex)
+Sve boje ponovo automatski
+Automatski
+Ton
+Zasićenost
+Osvetljenost
+Lako se čita.
+Dodirnite da pustite muziku
+Sada svira
+Gotova tema
+Boje stranice (hex)
+Pozadina, kartice, dugmad i tekst
+Pojačanje, bas, ekvilajzer i spektar
+Panel zvuka, plutajuće dugme i vidžet
+Sakrij za sada
+Isključi
+Otvori %1$s
+Moji sačuvani obrasci
+Koristi jezik telefona
+Resetuj aplikaciju
+Izbriši i pokreni ponovo
+Balans
+Levo %1$d%%
+Desno %1$d%%
+Sredina
+Sačuvaj sva podešavanja
+Vrati podešavanja
+Podešavanja sačuvana
+Zameni i pokreni ponovo
+Krug
+Zaobljeni kvadrat
+Kvadrat
+Kap
+Pauziraj pojačanje
+Malo
+Normalno
+Detaljno
+Otvara aplikaciju
+Otvara panel zvuka
+Ništa
+Isključi ili vrati zvuk medija
+Prikaži sve
+Sakrij detalje
+Ne prikazuj
+DownBooster je uključen
+Pauziraj muziku
+Ovaj telefon ne može da učini glasove jasnijim.
+Jasni glasovi su uključeni
+Jasni glasovi su isključeni
+Pojačanje i ekvilajzer prestaju da rade.
+Gotova podešavanja za menjanje
+Drži: original
+Prvo uključite pojačanje.
+Promeni ovo dugme
+Vrednost od 0 do 200
+Pitaj pre isključivanja
+Oblik, dodiri, prevlačenja, mesto
+Oblik
+Vidljivost kad se ne koristi
+Potpuno
+Dvostruki dodir
+Prevlačenje za gotova podešavanja
+Posebno mesto za svaku aplikaciju
+Obaveštenje
+Veličina, dugmad, zaključan ekran
+Veličina
+Dodir na njega
+Na zaključanom ekranu
+Isklj. za 30 min
++10 min
+Pločice i vidžeti
+Držanje pločice, providni vidžeti
+Držanje pločice otvara aplikaciju
+Pokreti
+Protresanje, okretanje licem nadole
+Protresi za bez zvuka
+Okreni licem nadole
+Oba tastera za jačinu
+Mali ekvilajzer
+Zaključaj raspored
+Ostaje otvoren
+%1$d s
+u upotrebi
+Kopiraj ovde
+Tajmer za spavanje čeka kraj pesme
+Bas
+Glasovi i instrumenti
+Visoki tonovi
+%1$s, %2$s
+Tutnjava
+Udar
+Punoća
+Jasnoća
+Sjaj
+mnogo više
+osetno više
+malo više
+mnogo manje
+osetno manje
+malo manje
+%1$s, %2$s: %3$s
+Ravno
+Kriva ekvilajzera: %1$s
+Ponovi
+Levo uvo
+Desno uvo
+Alatke za krivu
+Objasni ovu krivu
+Uporedi sa drugom krivom
+Poslednjih 20 krivih
+Promeni celu krivu
+Uzmi samo jedan deo druge krive
+Zaključaj opsege
+Pomeri opsege zajedno
+Odvojene krive za levo i desno
+Jedna kriva za oba uva
+Prikaz i veličina koraka
+Isprekidana linija: %1$s
+Uporedi
+Slušaj drugu krivu
+Prekini poređenje
+Vaša kriva
+Uglačaj
+Upola slabije
+Naopačke
+Zameni bas i visoke tonove
+Postavi sve opsege na 0
+Uzmi iz
+Bez efekta
+Koraci od 0,1 dB
+Boje za bas, glasove i visoke tonove
+Linija za ono što telefon zaista pušta
+Prikaži muziku na trakama
+Nađeno preciznih filtera: %1$d
+Koristi kao korekciju slušalica
+Koristi kao precizne tačke (menja vaše)
+Uklopi u opsege ekvilajzera (manje tačno)
+nema
+isključeno
+Koristi korekciju
+Još nema korekcije.
+Nalepi kopiranu korekciju
+Izaberi datoteku
+Ukloni korekciju
+Moje slušalice
+Tačka
+nema
+%1$d, na %2$s, %3$s
+%1$s, nota %2$s
+Dodaj tačku
+Ukloni ovu tačku
+Oblik
+Brdo
+Sve ispod
+Sve iznad
+Položaj
+Jačina
+Širina
+Usko (Q %1$.1f)
+Srednje (Q %1$.1f)
+Široko (Q %1$.1f)
+Drži tačke na muzičkim notama
+Nivo svega
+Šta vam najviše smeta?
+Ima li još nešto?
+Ekvilajzer je isključen. Uključite ga
+Ovo menja:
+%1$s: sa %2$d%% na %3$d%%
+Da, zadrži
+Još malo
+To je previše
+Ne, vrati nazad
+Zadržano
+Vraćeno kao pre
+Opozovi sve moje izmene ovde
+Previše bubi
+Mutno ili nejasno
+Premalo basa
+Glasovi su pretihi
+Previše tanko
+Kao preko telefona
+Preoštro ili zamara
+Glasovi S šište
+Previše tupo
+Lakše za gledanje i korišćenje
+Visok kontrast
+Merači u plavoj i narandžastoj
+Veličina kontrola
+Kartice i prekidač na dnu
+Dve kolone na širokim ekranima
+Prevlačenje između kartica
+Prvo prikaži pojačanje u procentima
+Uvek prikaži decimale pojačanja
+Otvori sve kartice sadržaja
+Zatvori sve kartice sadržaja
+Otvara se prva
+Prva kartica
+Siva
+Crveni gušter
+Zeleni ekran
+Ćilibarni ekran
+Džepna igra
+Neonska noć
+Crna sa crvenim linijama
+Dan i noć
+Menja se sa telefonom
+U svetlom režimu
+U tamnom režimu
+Uzmi boje sa slike
+Sačuvaj ovu temu u datoteku
+Učitaj temu iz datoteke
+Tema sačuvana.
+Zameni
+Ikona i dodaci
+Ikona aplikacije
+Vaš telefon nije dozvolio drugu ikonu.
+Trake na crvenom
+Trake na belom
+Ploča
+Gušter
+Spava
+Budan
+Čuva uši
+Posebni dani
+Kratka početna slika
+Stil točkića
+Standardni
+Tanak prsten
+Neon
+Ploča
+Sir
+Sklupčani gušter
+Svetleća cev
+Slika spektra
+Trake
+Talas
+Tačke
+Lava lampa
+Grad noću
+Sonar
+Vrh i prosek
+Kazaljka
+Vulkan
+Gušter plesač
+Orkestar guštera
+Lonac koji vri
+Borba s bosom
+Vreme
+TIŠINA
+Vrh
+Prosek
+Zabava
+Ništa ovde nije neophodno
+Ide do 11
+%1$.1f od 11
+Zvuk klizača i točkića
+Klik
+Taster
+Meko
+Treba podmazati
+Statistika i nagrade
+Prikaži statistiku i nagrade
+Pojačivač uključen: %1$d h %2$d min
+Broj uključivanja: %1$d
+Kolačići sreće: %1$d
+Maženja guštera: %1$d
+Izbriši sve
+Nova nagrada: %1$s
+★ %1$s: %2$s
+☆ %1$s: %2$s
+Zdravo
+uključite pojačivač
+Stalni gost
+uključite ga 50 puta
+Jedan album
+ukupno jedan sat
+Dan i noć
+ukupno 24 sata
+Sladokusac
+otvorite 10 kolačića sreće
+Prijatelj guštera
+pomazite guštera 25 puta
+Konfete za novu nagradu
+Mala iznenađenja
+Komšije su obaveštene.
+Problemi kao haiku
+Otvori kolačić sreće
+Vaša sreća
+Idite da slušate
+Otvori moju muziku
+Nije pronađena aplikacija za muziku.
+Zasluge
+Muzika
+Govor, filmovi i igre
+Mesta i situacije
+Zvučni efekti
+Samo za zabavu
+Podkast
+Jasniji govor, manje tutnjave
+Audio-knjiga
+Mek glas za dugo slušanje
+Film
+Jasni dijalozi sa malo dubine
+TV
+Igra
+Udar i sitni detalji
+Koraci
+Kiša
+Auto
+Ističe se iznad buke puta
+Napolju
+Ističe se iznad vetra i saobraćaja
+Tuš
+Ističe se iznad šuma vode
+Tiha soba
+Telefon u šolji
+Telefon licem nadole
+Debela maska
+Mali Bluetooth zvučnik
+Izostavlja bas koji ne može da pusti
+Stari radio
+Samo sredina, kao na starom radiju
+Susedna soba
+Kao da muzika svira iza zida
+Pod vodom
+Kao da ste pod vodom
+Tatina jačina
+„Smanji to!“
+Bibliotekar
+Pssst.
+Lift
+Merkur
+Venera
+Zemlja
+Mars
+Jupiter
+Saturn
+Uran
+Neptun
+Izmišljeno. Tamo niko nije čuo muziku.
+Bez ikone
+Slušalice
+Zvučnik
+Nota
+Film
+Knjiga
+Džojstik
+Kuća
+Mesec
+Srce
+Glavna boja aplikacije
+Crvena
+Narandžasta
+Žuta
+Zelena
+Plava
+Ljubičasta
+Roze
+Najbolje za
+Bilo šta
+Za zvučnike
+Za slušalice
+Moj redosled
+Nedavno korišćena
+Omiljena
+Podešavanje dana
+Moja podešavanja
+Arhiva
+Još za: %1$s
+Dodaj u omiljene
+Ukloni iz omiljenih
+Čuj 5 sekundi
+Podeli kao tekst ili QR kod
+Premesti u arhivu
+Vrati iz arhive
+Beleška
+Na primer, gde ga koristite
+Ikona i boja
+Fascikla
+Bez fascikle
+Nova fascikla
+Pomešaj sa drugim podešavanjem
+Pomešaj %1$s sa
+%1$s i %2$s
+Postavi samo krivu ekvilajzera
+Postavlja i bas i glasove
+%1$s i %2$s
+Pomeri nagore
+Pomeri nadole
+Iznenadi me
+Dodaj iz teksta
+Podešavanje je kopirano
+Dodaj
+Dodato: %1$s
+Dodato podešavanje
+Izaberi više
+Izabrano: %1$d
+Promeni redosled
+Slična glasnost (procena)
+Menjaj postepeno
+Izbrisano: %1$s
+Izbrisano podešavanja: %1$d
+Podeli tekst
+QR kod: %1$s
+Kako rade gotova podešavanja
+Zašto se zvuk promenio?
+Izabrali ste scenu „%1$s“
+%1$s, %2$s
+Nazad na vaš zvuk
+Pojačanje do %1$s
+Proba: %1$s
+Pauzirano tokom poziva
+Dečja brava je uključena
+Isključeno jer ništa nije sviralo
+zbog: %1$s
+zbog vrste zvuka: %1$s
+jer svira na: %1$s
+od %1$s do %2$s
+Moje scene
+Gotove scene
+Auto, predavanje, audio-knjiga, žurka i još
+Sačuvaj trenutni zvuk kao scenu
+Scena sačuvana
+Druga scena već ima to ime.
+Nedavno korišćene: %1$s
+Zameni trenutnim zvukom
+Izbrisana scena
+Šta da zapamti?
+Ekvilajzer, bas i efekti
+Jačine zvona, obaveštenja i alarma
+Izaberite bar jednu stvar.
+Predavanje
+Klasična muzika
+Žurka
+Šapat
+Slušni aparati
+Pravila
+Menjaj zvuk po aplikaciji, uređaju ili vremenu
+Sva pravila su pauzirana
+Sada: %1$s
+Pauziraj sva pravila
+Dodaj pravilo
+%2$s, %1$s
+Promeni: %1$s
+Isprobaj 10 sekundi
+Uključi ovo pravilo
+Isključi ovo pravilo
+Promeni šta radi
+Već imate ovo pravilo.
+Kad aplikacija svira
+Za vrstu zvuka
+Kad se uređaj poveže
+U određeno doba dana
+Muzika
+Filmovi i video
+Govor
+Igre
+Od
+Do
+Kojim danima počinje?
+Izaberite bar jedan dan.
+Šta da uradi?
+Postavi jačinu medija
+Jačina medija %1$d%%
+Bez pojačanja
+Samo neko vreme
+Pojačanje na određeno vreme, režim za goste
+Pojačanje na određeno vreme
+Koliko dugo?
+Završi pojačanje odmah (još %1$d min)
+Režim za goste
+Režim za goste je uključen
+Pozivi, jačina i podsetnici
+Pauziraj tokom poziva
+Pojačanje za svaku jačinu medija
+Podseti me da odmorim uši posle
+Kad ništa ne svira
+Podseti me
+Isključi pojačivač
+Ništa ne svira već
+Podsetnici
+Blaži visoki tonovi
+Vreme za kratku pauzu?
+Pojačivač je još uključen
+Dečja brava i ograničenja
+Ograniči pojačanje, po želji sa PIN-om
+Dečja brava je uključena
+Uključi dečju bravu
+Isključi dečju bravu
+Najveće pojačanje za dete
+Dečja brava je uključena. Pravila čekaju.
+PIN
+Izaberite PIN
+Unesite PIN ponovo
+Dečja brava je uključena
+Unesite PIN za nastavak.
+PIN ima najmanje 4 cifre.
+To nije taj PIN.
+Previše pokušaja. Sačekajte %1$d sekundi.
+Ova scena dozvoljava najviše %1$s.
+do %1$s
+sa zajedničkim zvukom: %1$d
+Najveće pojačanje
+Bez sopstvenog ograničenja
+Kopiraj zvuk sa drugog uređaja
+Deli jedan zvuk sa drugim uređajem
+Još nema drugog uređaja.
+Vrati svakom uređaju njegov zvuk
+Zvuk za nove uređaje
+Opšti zvuk za njegovu vrstu
+Zvuk koji sada imam
+Bez promena zvuka
+Komande iz drugih aplikacija
+Za Tasker i slične aplikacije
+Dozvoli komande
+Kopiraj ključ
+Ključ je kopiran
+Komanda iz druge aplikacije: %1$s
+Šta je novo
+Pretraži podešavanja
+Nema takvog podešavanja. Probajte drugu reč.
+Pomoć za sluh
+Lako podešavanje, jedno uvo, odmor za uši
+Rezervna kopija i izmene
+Obično: %1$s\nSada: %2$s
+(obično %1$s)
+Vrati
+Podešavanja kao tekst
+Zvuk za: %1$s
+Nijedna aplikacija na ovom telefonu ne prima tekst.
+Jezik samo ove aplikacije.
+Boje aplikacije.
+Uklj.: +6,0 dB. Isklj.: +6 dB.
+Jednostavan režim
+Prikaži sve
+Manje pokretnih slika
+I dalje ništa?
+Jačina medija je na nuli.
+Postavi jačinu medija na %1$d%%
+Jačina medija je veoma mala.
+Ne utišavaj u nečujnom režimu
+Otvori Bluetooth podešavanja
+Trenutno nijedna aplikacija ne svira.
+Pritisni puštanje
+Postavi balans na sredinu
+Izravnaj ekvilajzer
+Koristi %1$s, počev od 0 dB
+Nastavi pojačanje
+Pusti kratak probni ton
+Otvori podešavanja zvuka telefona
+Ponovo pokreni efekte
+Efekti se ponovo prave…
+Evidencija padova
+Nije zabeležen nijedan pad.
+Bezbedno pokretanje
+Pokreni normalno
+Ostani u bezbednom pokretanju
+Ranija podešavanja
+%1$s, pre ažuriranja
+%1$s, pre vraćanja
+Lozinka
+Lozinka (nije obavezna)
+Lozinka ponovo
+Ova datoteka ima lozinku.
+Pogrešna lozinka ili je datoteka oštećena.
+Sačuvana podešavanja ekvilajzera: %1$d
+Izbori za pojedinačne aplikacije: %1$d
+Izgled i vibracija (podešavanja: %1$d)
+Sve ostalo (podešavanja: %1$d)
+Neupotrebljivo i izostavljeno: %1$d
+Ova rezervna kopija nema podešavanja.
+Vaš telefon je ažuriran
+Prvi koraci
+Korak %1$d od %2$d
+Preskoči
+Kratko uputstvo za deljenje
+Lako podešavanje
+Šta vam je teško?
+Da li oba uva čuju jednako dobro?
+Onda ništa ne treba menjati.
+Da li je bolje?
+Zadrži
+Slušanje na jedno uvo
+Podseti me da odmorim uši
+Nazad na normalno
+Opozovi sve
+Slaba
+Srednja
+Jaka
+Tiho i glasno
+Jasni glasovi, slabo
+Jasni glasovi, srednje
+Jasni glasovi, jako
+Samo govor
+Filmsko veče
+Ujednačena jačina
+Istakni tihe delove
+Ublaži oštre zvuke
+Ton
+Neutralno
+Toplo ili svetlo
+Toplo %1$d%%
+Svetlo %1$d%%
+Punoća
+Manje mutno %1$d%%
+Punije %1$d%%
+Vazduh
+Čišćenje
+Tutnjava
+Stari snimak
+Detalji basa
+Čvrst bas
+Bas doseže do oko
+Manje basa kako pojačanje raste
+Puniji bas na maloj jačini
+Širina
+Za duboke note, glasove i visoke note
+Duboke note
+Glasovi
+Visoke note
+Podiži pojačanje polako
+Smanji pojačanje posle dugog slušanja
+Nakon %1$d min
+Pojačanje je sada %1$s.
+Zaštita od krčanja
+Limiter
+Nežno
+Normalno
+Glasno
+Napravi mesta za ekvilajzer
+Za stručnjake
+Napad
+Otpuštanje
+%1$.0f ms
+%1$.0f do %2$.0f Hz
+%1$s: miruje, jer se ništa ne pojačava
+Zaustavi sve zvukove
+Započni
+Glasnost
+Još ništa.
+Prvo uključite pojačivač.
+nepoznato
+%1$d ms
+Levo i desno
+Levo
+Desno
+Obe strane
+Otvori podešavanja pristupačnosti
+Tonovi
+Šta pustiti
+Stalni ton
+Prelaz od niskog ka visokom
+Padajući bas
+Nađi zvrjanje
+Voda u zvučniku
+Ostani ovde
+Visina
+Najveće korisno pojačanje
+Proba: %1$s.
+Pojačanje %1$s: stvarno %2$s
+Postavi %1$s kao najveće pojačanje
+Koristi ovu krivu
+Ekvilajzer je promenjen.
+Podesi zvučnik
+Uporedi svoj sluh
+Čujem
+Krug %1$d od %2$d
+Pre i posle
+Snimi oba
+Snimiti mikrofonom?
+Snimanje. Budite tihi.
+Pusti bez pojačivača
+Pusti sa pojačivačem
+Bluetooth kašnjenje
+Izmeri mikrofonom
+Sluša se zvučnik telefona.
+Svetlo
+Pokreni svetlo i pištanje
+Kašnjenje
+Slušaj gotova podešavanja
+Podešavanje
+Pusti original
+Pusti sa podešavanjem
+Koristi ovo podešavanje
+Prvi
+Drugi
+Pusti prvi
+Pusti drugi
+%1$s: ekvilajzer isključen
+Vežbanje sluha
+Pusti izmenjeno
+Duboki bas (%1$s)
+Gornji bas (%1$s)
+Sredina (%1$s)
+Prisutnost (%1$s)
+Visoki tonovi (%1$s)
+Tačno: %1$d od %2$d.
+Tačno!
+Bilo je: %1$s.
+Sledeće pitanje
+Sviraj uz muziku
+Manje basa
+Manje glasova
+Spremno. Pustite svoju muziku.
+Vrati moj ekvilajzer
+Metronom i ton za štimovanje
+Držite ritam i štimujte instrumente
+Pokreni metronom
+Otkucaja u minutu
+Otkucaja po taktu
+Pokreni ton za štimovanje
+Nota
+A je naštimovano na
+Mala klavijatura
+Odsvirajte par nota
+Zvuk
+Oktava
+Meko
+Orgulje
+Trzana žica
+Mek šum
+Vrsta
+Duboko, kao daleki vetar
+Ravnomerno, kao kiša
+Svetlo, kao vodopad
+Zaustavi posle
+Kuda ide zvuk
+Svira na: %1$s
+Uobičajena frekvencija uzorkovanja Android-a: %1$s
+Frekvencije koje ovaj izlaz prijavljuje: %1$s
+Broj kanala: %1$s
+Unazad
+Drugi efekat
+Poređaj po
+Prvo najnoviji
+Prvo najstariji
+Prvo najduži
+Napravite svoj efekat
+Slušajte dok ga menjate
+Slušajte gornji snimak
+Visina glasa
+Stari telefon
+Sačuvaj kao moj efekat
+Izmeni sačuvan efekat
+Izbriši sačuvan efekat
+Preimenuj ili skrati
+Skrati
+Od
+Do
+Ovaj snimak je prekratak za skraćivanje.
+%1$s (skraćeno)
+%1$.1f s
+Točkić pulsira uz muziku
+Vibriraj uz bas
+Pusti melodiju
+Stalno se vraćate ovoj krivi
+Prenos na drugi telefon QR kodom
+Podešavanja iz teksta
+Ravno
+Bas
+Duboko
+Visoki tonovi
+Vokali
+Rok
+Pop
+Hip-hop
+R&B
+Džez
+Bluz
+Klasika
+Klavir
+Akustika
+Folk
+Kantri
+Latino
+Dens
+Elektronska
+Hevi metal
+Laundž
+Mala soba
+Velika soba
+Dvorana
+Noć
+Isključeno
+Slaba
+Srednja
+Jaka
+Boja teme
+Crvena
+Narandžasta
+Žuta
+Zelena
+Plava
+Ljubičasta
+Bela
+Isključeno
+Sjaj
+Sjaj koji diše
+Obično
+Linije
+Pletivo
+Tačke
+Malo
+Srednje
+Veliko
+Najbliža
+Levo
+Desno
+Točkići
+Trake
+Okrugli točkić
+Velika traka
+Normalno
+Veliko
+Veoma velike
+Crvena
+Narandžasta
+Žuta
+Limeta
+Zelena
+Morsko zelena
+Cijan
+Nebesko plava
+Plava
+Ljubičasta
+Roze
+Ružičasta
+Veoma svetlo
+Svetlo
+Srednje
+Tamna
+Veoma tamno
+Efekat pozvan.\nSamo tišina odgovara.\nProbaj drugi put.
+Pesma bez krila:\ntelefon čvrsto drži vrata\ni ne kaže zašto.
+Bas htede da cveta.\nDruga aplikacija stiže prva\ni ubra cvet.
+Mirna voda, bez talasa.\nKlizač se miče, zvuk miruje.\nRed ispod: zašto.
+Pesma koju ste zaboravili uskoro će vas pronaći.
+Najbolja jačina je ona koju prestanete da primećujete.
+Neko blizu vas bi takođe voleo ovu pesmu. Prvo pitajte.
+I tišina između dve pesme je deo albuma.
+Komšije misle na vas. Malo utišajte.
+Danas je dobar dan da čujete album od početka do kraja.
+Više basa to neće rešiti. Ali može pomoći.
+Uskoro ćete preskočiti pesmu i zažaliti.
+Odmorite uši deset minuta. Daleko su vas donele.
+Gušter vam želi sve najbolje.
+Sledeća pesma je bolja od prethodne.
+Velike stvari počinju na 0 dB.
+Pevušićete pogrešne reči sa velikim samopouzdanjem.
+Stara omiljena pesma zvuči novo na drugim slušalicama.
+Ko pojača sve, ne čuje ništa. Ostavite malo tišine.
+Napunite slušalice večeras.
+Vaša srećna frekvencija je 440 Hz.
+Tihi instrument u pozadini vas čeka.
+Plešite kao da vas plutajuće dugme gleda.
+Ovaj kolačić nema kalorija ni pratilaca.
+Basovito|bas|bubi|udarno|bubnjevi
+Duboko|sab|nisko|tutnjava
+Toplo|prijatno|puno
+Jasno|glas|govor|vokal|detalj|prisutno
+Svetlo|visoki|oštro|hrskavo|prozračno|sjaj
+Meko|blago|tamno|nežno|glatko|opušteno|san
+Tanko|lako|mršavo|limeno
+Tiho|mirno|mala jačina
+Ravno|neutralno|obično|prirodno
+Govor se teško razume
+Visoki zvuci su pretihi, kao ptice ili zvonca
+Duboki zvuci su pretihi, kao bubnjevi
+Oštri zvuci bole
+Da, ili ne znam
+Levo uvo čuje slabije
+Desno uvo čuje slabije
+Čujem samo na jedno uvo

@@ -44,7 +44,7 @@ class PresetDialogs(private val screen: Activity, private val set: (Sound) -> Un
     private fun dp(value: Int) = (value * density).toInt()
 
     private fun ask(title: String, build: AlertDialog.Builder.() -> Unit): AlertDialog =
-        AlertDialog.Builder(screen).setTitle(title).apply(build).create().also { open = it }
+        Ask(screen).setTitle(title).apply(build).create().also { open = it }
 
     fun list(title: String, items: List<Pair<Int, () -> Unit>>) = ask(title) {
         setItems(items.map { screen.say(it.first) }.toTypedArray()) { _, i -> items[i].second() }
@@ -305,7 +305,7 @@ class PresetDialogs(private val screen: Activity, private val set: (Sound) -> Un
         private const val MAX_TEXT = 20_000
 
         /** For each [Feel], its word for a name and then others to find it by. */
-        fun feelWords(c: Context) = c.resources.getStringArray(R.array.preset_feels).map { it.split('|') }
+        fun feelWords(c: Context) = c.list(R.array.preset_feels).map { it.split('|') }
 
         /** The name of a file without its ending. Can be slow. */
         fun fileName(c: Context, file: Uri): String = c.contentResolver.query(file, arrayOf(OpenableColumns.DISPLAY_NAME), null, null, null)

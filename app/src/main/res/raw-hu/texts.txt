@@ -1,0 +1,1134 @@
+hangszóró
+vezetékes fejhallgató
+Bluetooth
+Be: %1$s
+Ki: %1$s
+Eredeti hang
+Erősített hang
+%1$+.1f dB
+%1$d%%
+%1$s Hz
+%1$s kHz
+Médiahangerő
+Kevesebb: %1$s
+Több: %1$s
+Név
+Görbe másolása
+Görbe beillesztése
+Görbe másolva
+A vágólapon nincs GraphicEQ-görbe.
+Basszuskiemelés
+Virtualizáló
+Legnagyobb erősítés
+Elalvási időzítő
+%1$d perc
+%1$s: %2$s
+Erősítés kikapcsolva
+Erősítés %1$+.1f dB
+%1$s, kikapcsol %2$d perc múlva
+Kikapcsolás
+Erősítés vezérlői
+Erősítés módja
+Automatikus
+Normál (LoudnessEnhancer)
+Haladó (DynamicsProcessing)
+Használatban: %1$s.
+Hallod az erősítést?
+Igen
+Nem, legyen más mód
+Hangteszt indítása
+Leállítás
+Élő szint
+Eredeti
+Erősített
+Kapcsold be az erősítést, majd indítsd el a tesztet.
+Mért érték: %1$s, beállított erősítés: %2$s.
+Az erősítés működik.
+A hangteszthez mikrofon kell.
+Rendben, köszönjük!
+Átváltva másik módra
+Legyen %1$s
+Majd én
+Sajnáljuk, ez a telefon javítást igényel
+Most nem
+Hiba jelentése
+Másolás
+GitHub megnyitása
+Jelentés másolva
++12 dB fölé az alkalmazásban mehetsz.
+Lebegő gomb
++12 dB fölé mész?
+Engedélyezés
+Maradjon +12 dB
+Mentett hangzásaim
+Hangzások importálása
+Hangzások exportálása
+Használat
+Csere a jelenlegi görbére
+Átnevezés
+Még nincsenek mentett hangzásaid.
+Már van ilyen nevű hangzás.
+Ez a fájl nem használható.
+Hangzások exportálva
+Importált hangzások: %1$d
+Mélybasszus
+Névjegy: %1$s
+Tiszta beszéd
+Erősítés szüneteltetve
+Bekapcsolás
+Leállítás
+Erősítés megjegyzése
+Basszus ereje
+Rezgés erőssége
+Fekete és piros
+Világos
+Sötét
+Világos vagy sötét, mint a telefon
+Nyelv
+Mint a telefoné
+Spektrumsávok
+Tovább
+Kérdések és válaszok
+Engedélyek
+Forráskód
+Licenc: AGPL-3.0-or-later
+Nem kötelező. Csak a lebegő gombhoz.
+Az Android adta hozzá, ez az alkalmazás nem használja.
+Tippek ehhez a telefonhoz
+Alkalmazásbeállítások
+Indítás háttérben
+Lebegő gomb
+Média
+Lejátszó alkalmazások
+Csengő
+Értesítések
+Ébresztő
+Hívás
+Alkalmazások
+Megnyitás
+Erősítés szüneteltetése vagy folytatása
+Erősítés: %1$s
+Hangerő: %1$s
+Eltávolítás: %1$s
+Erősítendő alkalmazások
+Több alkalmazás elérése
+Használati hozzáférés
+Parancs másolása
+Parancs másolva
+Azokhoz, amelyekhez nem választottál semmit.
+Alkalmazás hozzáadása
+Most szól
+Panel megjelenítése
+Hangerőgombok
+Panel megnyitása a hangerőgombokkal
+Hangerőgomb-parancsok
+Csúszkák
+Kettős csúszka
+Ne zavarjanak hozzáférés engedélyezése
+Panel stílusa
+Szín
+Fény
+Textúra
+Méret
+Oldal
+%1$s feljebb
+%1$s lejjebb
+Hozzáadás: %1$s
+Erősítésgomb lépése
+Hangerőgomb lépése
+Média némítása néma módban
+Kiemelés dB-ben
+Sávok száma
+A telefon sajátja (%1$d)
+Rezgés idővonala
+Szünet
+Gyenge
+Közepes
+Erős
+Kipróbálás
+Törlés
+Szerkesztés
+Előbb rajzolj valamit.
+Még nincsenek mentett mintáid.
+Amikor az erősítő bekapcsol
+Amikor az erősítő kikapcsol
+Amikor az erősítés eléri a határát
+Felvétel
+Felvétel leállítása
+Effekt
+Nincs
+Robot
+Mély
+Magas
+Visszhang
+Lo-fi
+%1$s (%2$d:%3$02d)
+Lejátszás
+Felvétel mentve
+A hangváltoztatóhoz mikrofon kell.
+Összes felvétel törlése
+Ez nem vonható vissza.
+Lejátssza az általad készített rezgésmintákat.
+Vissza az eredeti elrendezéshez
+Erősítésszabályzó
+Gyors hangerőgombok
+Lejátszósáv alul
+Basszus és virtualizáló
+Hangzások
+Panel gombjai
+Összes alkalmazás kiválasztása
+Alkalmaz
+Kikapcsolás és minden visszaállítása
+együtt szól
+még nincs alkalmazva
+visszaáll
+Kész
+Kész
+Shizuku használata
+Kérdezzen +12 dB fölött
+Erősítés
+Maximum, basszus, mód
+Hangerő
+Néma mód, lépések mérete
+Alkalmazások és eszközök
+Lebegő vezérlők
+Megjelenés
+Nyelv, téma, elrendezés, rezgés
+Súgó és névjegy
+További hangszínbeállítások
+Kiválasztás és átrendezés
+Szín, fény, textúra, méret, oldal
+Panel megnyitása, számok léptetése
+Kinyitva
+Becsukva
+Több alkalmazás elérésének módjai
+Lapok és az Erősítés oldal elrendezése
+A hangerőgombok a megnyitott alkalmazást vezérlik
+Lapok
+Az Erősítés, a Hangszínszabályzó és a Teszt sorrendje
+Erősítés oldal
+Elalvási időzítő és megjegyzés
+Időzítő: %1$s · Megjegyzés: %2$s
+Be
+Hangerő
+AMOLED fekete
+Háttérkép színei
+Éjfél
+Erdő
+Szilva
+Naplemente
+Krém
+Saját témám
+Háttér és fő szín
+Háttér
+AMOLED fekete
+Fekete szürke kártyákkal
+Sötétszürke
+Éjkék
+Erdőzöld
+Szilva
+Kávé
+Világos
+Krém
+Háttérkép színei, sötét
+Háttérkép színei, világos
+Fő szín
+Árnyalat
+Egyéni
+Sávcsúszkák
+Egy sáv finomhangolása
+Sávcsúszkák magassága
+A Hangszínszabályzó oldal elrendezése
+Az oldal részei
+Áthelyezés, elrejtés vagy visszahozás
+Kártyák
+Gombok és üres sávok
+Kártyák szegélye
+Szöveg
+Kis szöveg
+Szöveg a fő színen
+Panel háttere
+Panel gombjai és üres sávjai
+Panel sávjai és fénye
+Panel szövege
+Lebegő gomb háttere
+Lebegő gomb széle
+Lebegő gomb szövege
+Modul háttere
+Modul szövege
+Modul erősítési szintje
+Panel és gomb színei (hex)
+Tárcsák és sávok színei (hex)
+Lebegő elemek és modul színei (hex)
+Minden szín vissza automatikusra
+Automatikus
+Színárnyalat
+Telítettség
+Fényerő
+Jól olvasható.
+Koppints a zenéhez
+Most szól
+Kész témák
+Oldal színei (hex)
+Háttér, kártyák, gombok és szöveg
+Erősítés, basszus, hangszín és spektrum
+Hangpanel, lebegő gomb és modul
+Elrejtés most
+Kikapcsolás
+Megnyitás: %1$s
+Mentett mintáim
+A telefon nyelvének használata
+Alkalmazás visszaállítása
+Törlés és újraindítás
+Egyensúly
+Bal %1$d%%
+Jobb %1$d%%
+Közép
+Minden beállítás mentése
+Beállítások visszaállítása
+Beállítások elmentve
+Csere és újraindítás
+Kör
+Lekerekített négyzet
+Négyzet
+Csepp
+Erősítés szüneteltetése
+Kicsi
+Normál
+Részletes
+Megnyitja az appot
+Megnyitja a hangpanelt
+Semmi
+Média némítása vagy visszakapcsolása
+Minden megjelenítése
+Részletek elrejtése
+Ne jelenjen meg
+A DownBooster be van kapcsolva
+Zene szüneteltetése
+Ez a telefon nem tudja tisztábbá tenni a beszédet.
+Tiszta beszéd bekapcsolva
+Tiszta beszéd kikapcsolva
+Az erősítés és a hangszínszabályzó leáll.
+Váltogatandó hangzások
+Tartsd: eredeti
+Előbb kapcsold be az erősítést.
+Gomb módosítása
+Érték 0 és 200 között
+Kérdezzen kikapcsolás előtt
+Forma, koppintás, húzás, hely
+Forma
+Láthatóság, amikor nem használod
+Teljes
+Dupla koppintás
+Húzás a hangzásokhoz
+Saját hely minden appban
+Értesítés
+Méret, gombok, zárképernyő
+Méret
+Koppintás rá
+A zárképernyőn
+Ki 30 perc múlva
++10 perc
+Csempék és modulok
+Csempe nyomva tartása, átlátszó modulok
+Csempét nyomva tartva megnyílik az app
+Mozdulatok
+Rázás, képernyővel lefelé fordítás
+Rázás a némításhoz
+Képernyővel lefelé fordítás
+Mindkét hangerőgomb
+Kis hangszínszabályzó
+Elrendezés zárolása
+Nyitva marad
+%1$d s
+használatban
+Ide másolás
+Az időzítő megvárja a szám végét
+Basszus
+Beszéd és hangszerek
+Magas
+%1$s, %2$s
+Dübörgés
+Ütés
+Test
+Tisztaság
+Csillogás
+sokkal több
+jóval több
+kicsit több
+sokkal kevesebb
+jóval kevesebb
+kicsit kevesebb
+%1$s, %2$s: %3$s
+Sima
+Hangszíngörbe: %1$s
+Újra
+Bal fül
+Jobb fül
+Görbeeszközök
+A görbe magyarázata
+Összevetés másik görbével
+Utolsó 20 görbe
+Az egész görbe módosítása
+Csak egy rész átvétele másik görbéből
+Sávok zárolása
+Sávok együtt mozgatása
+Külön görbe balra és jobbra
+Egy görbe mindkét fülre
+Kijelzés és lépésköz
+Szaggatott vonal: %1$s
+Összevetés
+A másik görbe meghallgatása
+Összevetés leállítása
+A te görbéd
+Simítás
+Fele olyan erős
+Fejjel lefelé
+Basszus és magas felcserélése
+Minden sáv 0-ra
+Innen vedd át
+Nincs
+0,1 dB-es lépések
+Színek: basszus, beszéd, magas
+Vonal arról, amit a telefon tényleg lejátszik
+Zene megjelenítése a sávokban
+Talált pontos szűrők: %1$d
+Használat fejhallgató-korrekcióként
+Használat pontos pontokként (a tieid helyett)
+Illesztés a sávjaimhoz (kevésbé pontos)
+nincs
+ki
+Korrekció használata
+Még nincs korrekció.
+Másolt korrekció beillesztése
+Fájl választása
+Korrekció eltávolítása
+Saját fejhallgatóm
+Pont
+nincs
+%1$d, itt: %2$s, %3$s
+%1$s, hang: %2$s
+Pont hozzáadása
+Pont eltávolítása
+Forma
+Domb
+Minden ez alatt
+Minden e fölött
+Hely
+Erősség
+Szélesség
+Keskeny (Q %1$.1f)
+Közepes (Q %1$.1f)
+Széles (Q %1$.1f)
+Pontok a zenei hangokon maradjanak
+Minden szintje
+Mi zavar a legjobban?
+Van még valami?
+A hangszínszabályzó ki van kapcsolva. Kapcsold be
+Ez változik:
+%1$s: %2$d%% helyett %3$d%%
+Igen, maradjon
+Még egy kicsit
+Ez már sok
+Nem, legyen visszaállítva
+Megtartva
+Visszaállítva, mint előtte
+Minden itteni módosításom visszavonása
+Túl döngő
+Tompa vagy zavaros
+Kevés a basszus
+A beszéd túl halk
+Túl vékony
+Mintha telefonból szólna
+Túl éles vagy fárasztó
+Sziszegnek az S hangok
+Túl fakó
+Könnyebb látni és használni
+Nagy kontraszt
+Mérők kékben és narancsban
+Vezérlők mérete
+Lapok és kapcsoló alul
+Két oszlop széles képernyőn
+Lapváltás húzással
+Az erősítés először százalékban
+Az erősítés mindig tizedesekkel
+Minden kártya kinyitása
+Minden kártya becsukása
+Ezzel indul
+Az első lap
+Szürke
+Vörös gyík
+Zöld képernyő
+Borostyán képernyő
+Zsebjáték
+Neonéjszaka
+Fekete piros vonalakkal
+Nappal és éjjel
+Váltson a telefonnal együtt
+Világos módban
+Sötét módban
+Színek átvétele egy képről
+Téma mentése fájlba
+Téma betöltése fájlból
+Téma elmentve.
+Csere
+Ikon és extrák
+Appikon
+A telefon nem engedett másik ikont.
+Sávok piroson
+Sávok fehéren
+Bakelitlemez
+Gyík
+Alszik
+Ébren
+Védi a fülét
+Különleges napok
+Rövid indítókép
+Tárcsák stílusa
+Normál
+Vékony gyűrű
+Neon
+Bakelitlemez
+Sajt
+Összekunkorodott gyík
+Izzó cső
+Spektrum képe
+Sávok
+Hullám
+Pontok
+Lávalámpa
+Város éjjel
+Szonár
+Csúcs és átlag
+Mutató
+Vulkán
+Táncoló gyík
+Gyíkzenekar
+Fortyogó fazék
+Főellenség
+Időjárás
+CSEND
+Csúcs
+Átlag
+Móka
+Itt semmi sem kötelező
+11-ig megy
+%1$.1f a 11-ből
+Csúszkák és tárcsák hangja
+Kattanás
+Billentyű
+Lágy
+Olajozni kéne
+Statisztika és díjak
+Statisztika és díjak mutatása
+Az erősítő ennyit volt bekapcsolva: %1$d ó %2$d perc
+Bekapcsolások száma: %1$d
+Szerencsesütik: %1$d
+Gyíksimogatások: %1$d
+Minden törlése
+Új díj: %1$s
+★ %1$s: %2$s
+☆ %1$s: %2$s
+Helló
+kapcsold be az erősítőt
+Törzsvendég
+kapcsold be 50-szer
+Egy album
+összesen egy óra
+Nappal és éjjel
+összesen 24 óra
+Édesszájú
+nyiss ki 10 szerencsesütit
+Gyíkbarát
+simogasd meg a gyíkot 25-ször
+Konfetti új díjnál
+Apró meglepetések
+A szomszédok értesítve.
+Hibák haiku formában
+Szerencsesüti kinyitása
+A jóslatod
+Irány hallgatni
+Zenéim megnyitása
+Nem található zenelejátszó app.
+Stáblista
+Zene
+Beszéd, filmek és játékok
+Helyek és helyzetek
+Hangeffektek
+Csak a móka kedvéért
+Podcast
+Tisztább beszéd, kevesebb dübörgés
+Hangoskönyv
+Lágy hang hosszú hallgatáshoz
+Film
+Tiszta párbeszéd, némi mélységgel
+Tévé
+Játék
+Ütős hatások és apró részletek
+Léptek
+Eső
+Autó
+Kitűnik az út zajából
+Szabadban
+Kitűnik a szélből és forgalomból
+Zuhany
+Kitűnik a víz zajából
+Csendes szoba
+Telefon egy bögrében
+Telefon kijelzővel lefelé
+Vastag tok
+Kis Bluetooth-hangszóró
+Kihagyja a basszust, amit nem tud lejátszani
+Régi rádió
+Csak a közép, mint egy régi rádió
+Szomszéd szoba
+Mintha fal mögött szólna a zene
+Víz alatt
+Mintha a víz alatt lennél
+Apa-hangerő
+„Halkítsd le azt!”
+Könyvtáros
+Pszt.
+Lift
+Merkúr
+Vénusz
+Föld
+Mars
+Jupiter
+Szaturnusz
+Uránusz
+Neptunusz
+Kitalált. Ott még senki nem hallott zenét.
+Nincs ikon
+Fejhallgató
+Hangszóró
+Hangjegy
+Film
+Könyv
+Játékvezérlő
+Ház
+Hold
+Szív
+Az app fő színe
+Piros
+Narancs
+Sárga
+Zöld
+Kék
+Lila
+Rózsaszín
+Mire a legjobb
+Bármi
+Hangszóróhoz
+Fejhallgatóhoz
+Saját sorrend
+Utoljára használt
+Kedvencek
+A nap hangzása
+Saját hangzásaim
+Archívum
+Több ehhez: %1$s
+Kedvencekhez adás
+Eltávolítás a kedvencekből
+Meghallgatás 5 másodpercig
+Megosztás szövegként vagy QR-kódként
+Áthelyezés az archívumba
+Kivétel az archívumból
+Jegyzet
+Például hol használod
+Ikon és szín
+Mappa
+Nincs mappa
+Új mappa
+Keverés másik hangzással
+Keverés: %1$s és…
+%1$s és %2$s
+Csak a hangszíngörbét állítja
+Basszust és beszédet is állít
+%1$s és %2$s
+Feljebb
+Lejjebb
+Lepj meg
+Hozzáadás szövegből
+Hangzás másolva
+Hozzáadás
+Hozzáadva: %1$s
+Hozzáadott hangzás
+Több kijelölése
+Kijelölve: %1$d
+Sorrend módosítása
+Hasonló hangerő (becslés)
+Fokozatos váltás
+Törölve: %1$s
+Törölt hangzások: %1$d
+Szöveg megosztása
+QR-kód: %1$s
+Így működnek a hangzások
+Miért változott a hang?
+A(z) „%1$s” jelenetet választottad
+%1$s, %2$s
+Vissza a saját hangodra
+Erősítés eddig: %1$s
+Kipróbálás: %1$s
+Hívás alatt szünetel
+A gyerekzár be van kapcsolva
+Kikapcsolt, mert semmi nem szólt
+oka: %1$s
+a hang fajtája miatt: %1$s
+mert itt szól: %1$s
+ettől eddig: %1$s – %2$s
+Saját jeleneteim
+Kész jelenetek
+Autó, előadás, hangoskönyv, buli és más
+A mostani hang mentése jelenetként
+Jelenet elmentve
+Már van ilyen nevű jelenet.
+Nemrég használt: %1$s
+Csere a mostani hangra
+Egy törölt jelenet
+Mit jegyezzen meg?
+Hangszínszabályzó, basszus és effektek
+Csengő, értesítés és ébresztő hangereje
+Válassz legalább egy dolgot.
+Előadás
+Komolyzene
+Buli
+Suttogás
+Hallókészülék
+Szabályok
+Hang váltása app, eszköz vagy idő szerint
+Minden szabály szünetel
+Most: %1$s
+Minden szabály szüneteltetése
+Szabály hozzáadása
+%2$s, %1$s
+Módosítás: %1$s
+Próba 10 másodpercig
+Szabály bekapcsolása
+Szabály kikapcsolása
+A szabály hatásának módosítása
+Ez a szabály már megvan.
+Amikor egy app szól
+Egy hangfajtánál
+Amikor csatlakozik egy eszköz
+A nap egy adott idejében
+Zene
+Filmek és videók
+Beszéd
+Játékok
+Ettől
+Eddig
+Mely napokon indul?
+Válassz legalább egy napot.
+Mit csináljon?
+Médiahangerő beállítása
+Médiahangerő %1$d%%
+Nincs erősítés
+Csak egy időre
+Erősítés adott ideig, vendég mód
+Erősítés adott ideig
+Mennyi ideig?
+Erősítés befejezése most (még %1$d perc)
+Vendég mód
+A vendég mód be van kapcsolva
+Hívások, hangerő és emlékeztetők
+Szünet hívás alatt
+Külön erősítés minden médiahangerőhöz
+Fülpihentetés-emlékeztető ennyi után
+Ha semmi nem szól
+Emlékeztessen
+Erősítő kikapcsolása
+Ennyi ideje semmi nem szólt
+Emlékeztetők
+Lágyabb magasak
+Ideje egy kis szünetet tartani?
+Az erősítő még be van kapcsolva
+Gyerekzár és korlátok
+Az erősítés korlátozása, akár PIN-kóddal
+A gyerekzár be van kapcsolva
+Gyerekzár bekapcsolása
+Gyerekzár kikapcsolása
+Legnagyobb erősítés a gyereknek
+A gyerekzár be van kapcsolva. A szabályok várnak.
+PIN
+Válassz PIN-kódot
+Írd be újra a PIN-kódot
+A gyerekzár be van kapcsolva
+A folytatáshoz írd be a PIN-kódot.
+A PIN legalább 4 számjegyű.
+Ez nem a jó PIN.
+Túl sok próbálkozás. Várj %1$d másodpercet.
+Ez a jelenet legfeljebb ennyit enged: %1$s.
+legfeljebb %1$s
+mások is osztoznak: %1$d
+Legnagyobb erősítés
+Nincs saját korlát
+Hang másolása másik eszközről
+Közös hang egy másik eszközzel
+Még nincs másik eszköz.
+Minden eszköz kapjon újra saját hangot
+Új eszközök hangja
+A típusa szerinti általános hang
+A mostani hangom
+A hang nem változik
+Parancsok más appoktól
+Taskerhez és hasonló appokhoz
+Parancsok engedélyezése
+Kulcs másolása
+Kulcs másolva
+Parancs egy másik apptól: %1$s
+Újdonságok
+Keresés a beállításokban
+Nincs találat. Próbálj másik szót.
+Hallássegítség
+Egyszerű beállítás, egy fül, pihenő
+Biztonsági mentés és módosítások
+Alapból: %1$s\nMost: %2$s
+(alapból %1$s)
+Visszaállítás
+Beállítások szövegként
+Hang ehhez: %1$s
+A telefonon nincs szöveget fogadó app.
+Csak ennek az appnak a nyelve.
+Az app színei.
+Be: +6,0 dB. Ki: +6 dB.
+Egyszerű mód
+Minden megjelenítése
+Kevesebb mozgókép
+Még mindig semmi?
+A médiahangerő nullán áll.
+Médiahangerő beállítása: %1$d%%
+A médiahangerő nagyon alacsony.
+Ne némítson néma módban
+Bluetooth-beállítások megnyitása
+Most egy app sem játszik le semmit.
+Indíts lejátszást
+Egyensúly középre
+Hangszínszabályzó kisimítása
+%1$s használata, 0 dB-ről indulva
+Erősítés folytatása
+Rövid próbahang lejátszása
+A telefon hangbeállításainak megnyitása
+Effektek újraindítása
+Effektek újbóli létrehozása…
+Összeomlási napló
+Nincs feljegyzett összeomlás.
+Biztonságos indítás
+Normál indítás
+Maradok biztonságos módban
+Korábbi beállítások
+%1$s, frissítés előtt
+%1$s, visszaállítás előtt
+Jelszó
+Jelszó (nem kötelező)
+Jelszó újra
+Ez a fájl jelszavas.
+Rossz jelszó, vagy sérült a fájl.
+Mentett hangzások: %1$d
+Egyes appokra szóló választások: %1$d
+Kinézet és rezgés (beállítások: %1$d)
+Minden más (beállítások: %1$d)
+Nem használható, kihagyva: %1$d
+Ebben a biztonsági mentésben nincsenek beállítások.
+A telefonod frissült
+Első lépések
+%1$d. lépés, összesen %2$d
+Kihagyás
+Rövid, megosztható útmutató
+Egyszerű beállítás
+Mi okoz neked nehézséget?
+Mindkét füled egyformán jól hall?
+Akkor semmit sem kell módosítani.
+Jobb így?
+Maradjon
+Hallás egy füllel
+Emlékeztessen a fülpihentetésre
+Vissza a megszokotthoz
+Mindent visszavonok
+Gyenge
+Közepes
+Erős
+Halk és hangos
+Tiszta beszéd, enyhe
+Tiszta beszéd, közepes
+Tiszta beszéd, erős
+Csak beszéd
+Filmest
+Egyenletes hangerő
+Halk részek kiemelése
+Éles hangok tompítása
+Hangszín
+Semleges
+Meleg vagy fényes
+Meleg %1$d%%
+Fényes %1$d%%
+Teltség
+Kevésbé tompa %1$d%%
+Teltebb %1$d%%
+Levegő
+Tisztítás
+Dübörgés
+Régi felvétel
+Basszus részletei
+Feszes basszus
+A basszus kb. eddig ér fel
+Kevesebb basszus, ahogy nő az erősítés
+Teltebb basszus kis hangerőn
+Szélesség
+Mély hangokra, beszédre és magas hangokra
+Mély hangok
+Beszédhangok
+Magas hangok
+Az erősítés lassú emelése
+Erősítés csökkentése hosszú hallgatás után
+%1$d perc után
+Az erősítés most %1$s.
+Védelem a recsegés ellen
+Limiter
+Enyhe
+Normál
+Hangos
+Hely a hangszínszabályzónak
+Haladóknak
+Attack
+Release
+%1$.0f ms
+%1$.0f–%2$.0f Hz
+%1$s: pihen, mert semmi nincs erősítve
+Minden hang leállítása
+Indítás
+Hangosság
+Még semmi.
+Előbb kapcsold be az erősítőt.
+ismeretlen
+%1$d ms
+Bal és jobb
+Bal
+Jobb
+Mindkét oldal
+Kisegítő beállítások megnyitása
+Hangok
+Mit játsszon le
+Folyamatos hang
+Pásztázás mélytől magasig
+Ereszkedő basszus
+Zörgés keresése
+Víz a hangszóróban
+Itt maradok
+Magasság
+Legnagyobb hasznos erősítés
+Kipróbálás: %1$s.
+Erősítés %1$s: valójában %2$s
+Legyen %1$s a legnagyobb erősítés
+Görbe használata
+A hangszínszabályzó módosult.
+Hangszóró hangolása
+Hallásod összevetése
+Hallom
+%1$d. kör, összesen %2$d
+Előtte és utána
+Mindkettő felvétele
+Felvétel a mikrofonnal?
+Felvétel folyik. Maradj csendben.
+Lejátszás erősítő nélkül
+Lejátszás erősítővel
+Bluetooth-késés
+Mérés a mikrofonnal
+A telefon hangszórójának figyelése.
+Fény
+Fény és sípszó indítása
+Késleltetés
+Hangzások meghallgatása
+Hangzás
+Eredeti lejátszása
+Lejátszás a hangzással
+Hangzás használata
+Első
+Második
+Az első lejátszása
+A második lejátszása
+%1$s: hangszínszabályzó ki
+Hallásedzés
+Módosított lejátszása
+Mélybasszus (%1$s)
+Felső basszus (%1$s)
+Közép (%1$s)
+Jelenlét (%1$s)
+Magas (%1$s)
+%2$d közül %1$d jó.
+Helyes!
+Ez volt: %1$s.
+Következő kérdés
+Együtt játszás
+Kevesebb basszus
+Kevesebb beszédhang
+Kész. Indítsd el a zenéd.
+Hangszínszabályzóm visszaállítása
+Metronóm és hangolóhang
+Tempótartás és hangszerhangolás
+Metronóm indítása
+Ütés percenként
+Ütés ütemenként
+Hangolóhang indítása
+Hang
+Az A hangolása
+Kis billentyűzet
+Játssz néhány hangot
+Hangzás
+Oktáv
+Lágy
+Orgona
+Pengetett
+Lágy zaj
+Fajta
+Mély, mint a távoli szél
+Egyenletes, mint az eső
+Fényes, mint a vízesés
+Leállás ennyi után
+Hová megy a hang
+Itt szól: %1$s
+Az Android szokásos mintavételi frekvenciája: %1$s
+A kimenet által jelzett frekvenciák: %1$s
+Csatornák száma: %1$s
+Visszafelé
+Második effekt
+Rendezés
+Legújabb elöl
+Legrégebbi elöl
+Leghosszabb elöl
+Készíts saját effektet
+Hallgasd, miközben módosítod
+A legfelső felvétel meghallgatása
+A beszédhang magassága
+Régi telefon
+Mentés saját effektként
+Mentett effekt módosítása
+Mentett effekt törlése
+Átnevezés vagy vágás
+Vágás
+Ettől
+Eddig
+Ez a felvétel túl rövid a vágáshoz.
+%1$s (vágott)
+%1$.1f s
+A tárcsa a zenére lüktet
+Rezgés a basszusra
+Dallam lejátszása
+Újra meg újra visszatérsz ehhez a görbéhez
+Átköltözés másik telefonra QR-kóddal
+Beállítások szövegből
+Sima
+Basszus
+Mély
+Magas
+Ének
+Rock
+Pop
+Hip-hop
+R&B
+Jazz
+Blues
+Klasszikus
+Zongora
+Akusztikus
+Folk
+Country
+Latin
+Dance
+Elektronikus
+Heavy metal
+Lounge
+Kis szoba
+Nagy szoba
+Terem
+Éjszaka
+Ki
+Gyenge
+Közepes
+Erős
+Téma színe
+Piros
+Narancs
+Sárga
+Zöld
+Kék
+Lila
+Fehér
+Ki
+Ragyogás
+Lélegző ragyogás
+Sima
+Vonalak
+Szövet
+Pontok
+Kicsi
+Közepes
+Nagy
+Legközelebbi
+Bal
+Jobb
+Tárcsák
+Sávok
+Kerek tárcsa
+Nagy sáv
+Normál
+Nagy
+Extra nagy
+Piros
+Narancs
+Sárga
+Lime
+Zöld
+Tengerzöld
+Cián
+Égszínkék
+Kék
+Lila
+Rózsaszín
+Rózsapiros
+Nagyon világos
+Fény
+Közepes
+Sötét
+Nagyon sötét
+Hívtuk az effektet.\nCsak a csend felelt.\nPróbálj más utat.
+Szárnyatlan dal:\na telefon fogja az ajtót,\ns nem mondja, miért.
+A basszus nyílni készült.\nMás app járt erre előbb,\ns leszakította.
+Állóvíz, nincs hullám.\nA csúszka mozdul, a hang pihen.\nAlatta egy sor: miért.
+Egy elfeledett dal mindjárt rád talál.
+A legjobb hangerő az, amit már észre sem veszel.
+Valakinek a közeledben is tetszene ez a dal. Előbb kérdezd meg.
+Két dal közt a csend is az album része.
+A szomszédok gondolnak rád. Vedd kicsit halkabbra.
+A mai nap jó arra, hogy egy albumot végighallgass.
+A több basszus nem oldja meg. De segíthet.
+Hamarosan átugrasz egy dalt, és megbánod.
+Pihentesd a füled tíz percig. Messzire elvitt már.
+Egy gyík minden jót kíván neked.
+A következő dal jobb, mint az előző.
+A nagy dolgok 0 dB-nél kezdődnek.
+Nagy magabiztossággal dúdolsz majd rossz szöveget.
+Egy régi kedvenc másik fejhallgatón újnak hat.
+Aki mindent felerősít, semmit sem hall. Hagyj egy kis csendet.
+Töltsd fel ma este a fejhallgatód.
+A szerencsefrekvenciád 440 Hz.
+A háttérben a halk hangszer már várt rád.
+Táncolj, mintha a lebegő gomb nézne.
+Ebben a sütiben nincs kalória és nincs nyomkövető.
+Basszusos|bass|döngő|ütős|dobok|basszus
+Mély|szub|alacsony|dübörgés
+Meleg|otthonos|telt
+Tiszta|hang|beszéd|ének|részlet|jelenlét
+Fényes|magas|éles|ropogós|légies|csillogás
+Lágy|puha|sötét|finom|sima|nyugodt|alvás
+Könnyű|vékony|sovány|bádoghangú
+Halk|nyugis|kis hangerő
+Egyenletes|sima|semleges|egyszerű|természetes
+Nehéz érteni a beszédet
+A magas hangok túl halkak, például a madarak vagy csengők
+A mély hangok túl halkak, például a dobok
+Az éles hangok bántanak
+Igen, vagy nem tudom
+A bal fülem rosszabbul hall
+A jobb fülem rosszabbul hall
+Csak az egyik fülemre hallok

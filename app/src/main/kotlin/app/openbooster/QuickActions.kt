@@ -148,7 +148,7 @@ class ConfirmOffActivity : SeeThroughActivity() {
             BoosterWidget.refresh(this)
             return finish()
         }
-        dialog = AlertDialog.Builder(this)
+        dialog = Ask(this)
             .setTitle(say(R.string.confirm_off_title))
             .setMessage(say(R.string.confirm_off_message))
             .setPositiveButton(R.string.turn_off) { _, _ -> Booster.turnOff() }

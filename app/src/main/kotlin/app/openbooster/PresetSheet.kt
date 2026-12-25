@@ -173,7 +173,7 @@ class PresetSheet(
             Mode.ARRANGE -> screen.say(R.string.preset_arrange)
             Mode.SELECT -> screen.say(R.string.preset_selected, selected.size)
         }
-        page.findViewById<Button>(R.id.preset_close).setText(if (mode == Mode.USE) R.string.close else R.string.together_done)
+        page.findViewById<Button>(R.id.preset_close).text = page.context.say(if (mode == Mode.USE) R.string.close else R.string.together_done)
         for (id in listOf(R.id.preset_move, R.id.preset_export, R.id.preset_delete)) page.findViewById<View>(id).run {
             isEnabled = selected.isNotEmpty()
             alpha = if (isEnabled) 1f else 0.4f

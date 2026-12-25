@@ -185,7 +185,7 @@ class NoSoundActivity : PageActivity() {
 fun PageActivity.problemInWords(): String {
     val reason = BoosterService.problemText(this)
     if (!Looks.haiku) return reason
-    val poems = resources.getStringArray(R.array.haikus)
+    val poems = list(R.array.haikus)
     return poems[Math.floorMod(reason.hashCode(), poems.size)] + "\n\n" + reason // The same problem keeps its poem.
 }
 

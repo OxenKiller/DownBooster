@@ -1,0 +1,1134 @@
+pembesar suara
+fon kepala berwayar
+Bluetooth
+Hidup untuk %1$s
+Mati untuk %1$s
+Dengar asal
+Dengar dikuatkan
+%1$+.1f dB
+%1$d%%
+%1$s Hz
+%1$s kHz
+Kelantangan media
+Kurangkan %1$s
+Tambah %1$s
+Nama
+Salin lengkung
+Tampal lengkung
+Lengkung disalin
+Papan keratan tiada lengkung GraphicEQ.
+Penguat bes
+Virtualizer
+Penguatan maksimum
+Pemasa tidur
+%1$d min
+%1$s: %2$s
+Penguat mati
+Penguat %1$+.1f dB
+%1$s, mati dalam %2$d min
+Matikan
+Kawalan penguat
+Kaedah penguatan
+Automatik
+Standard (LoudnessEnhancer)
+Lanjutan (DynamicsProcessing)
+Sedang digunakan: %1$s.
+Bolehkah anda mendengar penguatannya?
+Ya
+Tidak, tukar kaedah
+Mulakan ujian bunyi
+Henti
+Aras langsung
+Asal
+Dikuatkan
+Hidupkan penguat, kemudian mulakan ujian.
+Diukur %1$s, penguatan ditetapkan pada %2$s.
+Penguat berfungsi.
+Ujian bunyi memerlukan mikrofon.
+Baik, terima kasih!
+Bertukar kepada kaedah lain
+Tetapkan %1$s
+Saya buat sendiri
+Maaf, telefon ini perlukan pembaikan
+Bukan sekarang
+Laporkan masalah
+Salin
+Buka GitHub
+Laporan disalin
+Buka apl untuk melebihi +12 dB.
+Butang terapung
+Lebih daripada +12 dB?
+Benarkan
+Kekal pada +12 dB
+Pratetap saya
+Import pratetap
+Eksport pratetap
+Guna
+Ganti dengan lengkung semasa
+Namakan semula
+Anda belum menyimpan sebarang pratetap.
+Pratetap lain sudah menggunakan nama itu.
+Fail itu tidak dapat digunakan.
+Pratetap dieksport
+Pratetap diimport: %1$d
+Sub-bes
+Tentang %1$s
+Suara jelas
+Penguat dijeda
+Hidupkan
+Henti
+Ingat penguatan saya
+Keamatan bes
+Kekuatan getaran
+Hitam dan merah
+Cerah
+Gelap
+Cerah atau gelap, seperti telefon
+Bahasa
+Sama seperti telefon
+Bar spektrum
+Teruskan
+Soal jawab
+Kebenaran
+Kod sumber
+Lesen: AGPL-3.0-or-later
+Pilihan. Hanya untuk butang terapung.
+Ditambah oleh Android, tidak digunakan oleh apl ini.
+Petua untuk telefon ini
+Tetapan apl
+Mula di latar belakang
+Butang terapung
+Media
+Apl yang bermain
+Deringan
+Pemberitahuan
+Penggera
+Panggilan
+Apl
+Buka
+Jeda atau sambung penguatan
+Kuatkan %1$s
+Kelantangan %1$s
+Alih keluar %1$s
+Pilih apl untuk dikuatkan
+Capai lebih banyak apl
+Akses penggunaan
+Salin perintah
+Perintah disalin
+Untuk apl tanpa pilihan sendiri.
+Tambah apl
+Sedang dimainkan
+Tunjukkan panel
+Kekunci kelantangan
+Buka panel ini dengan kekunci kelantangan
+Pintasan kekunci kelantangan
+Peluncur
+Peluncur berkembar
+Benarkan akses Jangan Ganggu
+Gaya panel
+Warna
+Cahaya
+Tekstur
+Saiz
+Sisi
+Alihkan %1$s ke atas
+Alihkan %1$s ke bawah
+Tambah %1$s
+Langkah butang penguat
+Langkah butang kelantangan
+Senyapkan media dalam mod senyap
+Gandaan dalam dB
+Bilangan jalur
+Milik telefon ini (%1$d)
+Garis masa getaran
+Jeda
+Rendah
+Tengah
+Tinggi
+Cuba
+Kosongkan
+Edit
+Lukis sesuatu dahulu.
+Anda belum menyimpan sebarang corak.
+Apabila penguat hidup
+Apabila penguat mati
+Apabila penguatan mencapai hadnya
+Rakam
+Henti merakam
+Kesan
+Tiada
+Robot
+Garau
+Nyaring
+Gema
+Lo-fi
+%1$s (%2$d:%3$02d)
+Main
+Rakaman disimpan
+Penukar suara memerlukan mikrofon.
+Padam semua rakaman
+Ini tidak boleh dibuat asal.
+Memainkan corak getaran yang anda buat.
+Kembali ke susun atur asal
+Kawalan penguat
+Butang kelantangan pantas
+Bar pemain di bawah
+Bes dan virtualizer
+Pratetap ekualiser
+Butang panel
+Pilih semua apl
+Gunakan
+Matikan dan pulihkan semuanya
+bermain bersama
+belum digunakan
+akan dipulihkan
+Selesai
+Selesai
+Guna Shizuku
+Tanya sebelum melebihi +12 dB
+Penguat
+Maksimum, bes, kaedah
+Kelantangan
+Mod senyap, saiz setiap langkah
+Apl dan alat
+Kawalan terapung
+Rupa dan rasa
+Bahasa, tema, susun atur halaman, getaran
+Bantuan dan perihal
+Lagi pilihan ekualiser
+Pilih dan susun semula
+Warna, cahaya, tekstur, saiz, sisi
+Buka panel, langkau lagu
+Dikembangkan
+Diruntuhkan
+Cara mencapai lebih banyak apl
+Susun tab dan halaman Penguat
+Kekunci kelantangan mengawal apl yang terbuka
+Tab
+Susunan Penguat, Ekualiser dan Ujian
+Halaman Penguat
+Pemasa tidur dan ingat penguatan
+Pemasa: %1$s · Ingat: %2$s
+Hidup
+Kelantangan
+Hitam AMOLED
+Warna kertas dinding
+Tengah malam
+Hutan
+Plum
+Matahari terbenam
+Krim
+Tema saya
+Latar belakang dan warna utama
+Latar belakang
+Hitam AMOLED
+Hitam dengan kad kelabu
+Kelabu gelap
+Biru tengah malam
+Hijau hutan
+Plum
+Kopi
+Cerah
+Krim
+Warna kertas dinding, gelap
+Warna kertas dinding, cerah
+Warna utama
+Rona gelap terang
+Tersuai
+Peluncur jalur
+Laras halus satu jalur
+Ketinggian peluncur jalur
+Susun halaman Ekualiser
+Bahagian halaman
+Alihkan, sembunyikan atau kembalikannya
+Kad
+Butang dan bar kosong
+Sempadan kad
+Teks
+Teks kecil
+Teks pada warna utama
+Latar belakang panel
+Butang panel dan bar kosong
+Bar dan cahaya panel
+Teks panel
+Latar belakang butang terapung
+Tepi butang terapung
+Teks butang terapung
+Latar belakang widget
+Teks widget
+Aras penguatan widget
+Warna panel dan butang (heks)
+Warna dail dan bar (heks)
+Warna terapung dan widget (heks)
+Semua warna kembali ke automatik
+Automatik
+Rona
+Kekuatan
+Kecerahan
+Mudah dibaca.
+Ketik untuk memainkan muzik
+Sedang dimainkan
+Tema sedia guna
+Warna halaman (heks)
+Latar belakang, kad, butang dan teks
+Penguat, bes, ekualiser dan spektrum
+Panel bunyi, butang terapung dan widget
+Sembunyikan buat masa ini
+Matikan
+Buka %1$s
+Corak saya yang disimpan
+Guna bahasa telefon
+Tetapkan semula apl
+Padam dan mulakan semula
+Imbangan
+Kiri %1$d%%
+Kanan %1$d%%
+Tengah
+Simpan semua tetapan
+Pulihkan tetapan
+Tetapan disimpan
+Ganti dan mulakan semula
+Bulatan
+Segi empat bulat
+Segi empat sama
+Titisan
+Jeda penguatan
+Kecil
+Biasa
+Terperinci
+Membuka apl
+Membuka panel bunyi
+Tiada apa
+Senyap/bunyikan media
+Tunjukkan semua
+Sembunyikan butiran
+Jangan tunjukkan
+DownBooster hidup
+Jeda muzik
+Telefon ini tidak boleh menjelaskan suara.
+Suara jelas hidup
+Suara jelas mati
+Penguatan dan ekualiser akan berhenti.
+Pratetap untuk digilirkan
+Tahan: asal
+Hidupkan penguatan dahulu.
+Tukar butang ini
+Nilai dari 0 hingga 200
+Tanya sebelum mematikan
+Bentuk, ketikan, leretan, tempat
+Bentuk
+Kelihatan bila tak diguna
+Penuh
+Ketik dua kali
+Leret untuk pratetap
+Tempat sendiri setiap apl
+Pemberitahuan
+Saiz, butang, skrin kunci
+Saiz
+Bila diketik
+Pada skrin kunci
+Mati dalam 30 min
++10 min
+Jubin dan widget
+Tahan jubin, widget lut sinar
+Menahan jubin membuka apl
+Gerak isyarat
+Goncang, telangkupkan
+Goncang untuk senyapkan
+Telangkupkan
+Kedua-dua kekunci kelantangan
+Ekualiser kecil
+Kunci susun atur
+Kekal terbuka
+%1$d s
+sedang diguna
+Salin ke sini
+Pemasa tidur tunggu lagu habis
+Bes
+Vokal dan alat muzik
+Trebel
+%1$s, %2$s
+Gemuruh
+Hentaman
+Isi bunyi
+Kejelasan
+Kilauan
+jauh lebih banyak
+jelas lebih banyak
+sedikit lebih banyak
+jauh lebih sedikit
+jelas lebih sedikit
+sedikit kurang
+%1$s, %2$s: %3$s
+Rata
+Lengkung ekualiser: %1$s
+Buat semula
+Telinga kiri
+Telinga kanan
+Alat lengkung
+Terangkan lengkung ini
+Bandingkan dengan lengkung lain
+20 lengkung terakhir
+Ubah seluruh lengkung
+Ambil sebahagian sahaja daripada lengkung lain
+Kunci jalur
+Gerakkan jalur bersama
+Lengkung berasingan kiri dan kanan
+Satu lengkung untuk kedua-dua telinga
+Paparan dan saiz langkah
+Garis putus-putus: %1$s
+Bandingkan
+Dengar lengkung lain
+Henti membandingkan
+Lengkung anda
+Licinkan
+Separuh kekuatan
+Terbalikkan atas bawah
+Tukar bes dan trebel
+Tetapkan semua jalur ke 0
+Ambil dari
+Tiada
+Langkah 0.1 dB
+Warna untuk bes, vokal dan trebel
+Garis bunyi sebenar yang dimainkan telefon
+Tunjukkan muzik pada bar
+Penapis tepat ditemui: %1$d
+Guna sebagai pembetulan fon kepala
+Guna sebagai titik tepat (ganti milik anda)
+Padankan dengan jalur ekualiser saya (kurang tepat)
+tiada
+mati
+Guna pembetulan
+Belum ada pembetulan.
+Tampal pembetulan yang disalin
+Pilih fail
+Buang pembetulan
+Fon kepala saya
+Titik
+tiada
+%1$d, pada %2$s, %3$s
+%1$s, not %2$s
+Tambah titik
+Buang titik ini
+Bentuk
+Bukit
+Semua di bawah
+Semua di atas
+Kedudukan
+Kekuatan
+Lebar
+Sempit (Q %1$.1f)
+Sederhana (Q %1$.1f)
+Lebar (Q %1$.1f)
+Kekalkan titik pada not muzik
+Aras keseluruhan
+Apa yang paling mengganggu?
+Ada apa-apa lagi?
+Ekualiser mati. Hidupkan
+Ini mengubah:
+%1$s: daripada %2$d%% kepada %3$d%%
+Ya, simpan
+Lebih sedikit lagi
+Itu terlalu banyak
+Tidak, pulihkan
+Disimpan
+Dipulihkan seperti dahulu
+Buat asal semua yang saya ubah di sini
+Terlalu berdentum
+Keruh atau tak jelas
+Bes terlalu sedikit
+Vokal terlalu perlahan
+Terlalu nipis
+Macam melalui telefon
+Terlalu tajam atau memenatkan
+Bunyi S berdesis
+Terlalu pudar
+Lebih mudah dilihat dan diguna
+Kontras tinggi
+Meter berwarna biru dan jingga
+Saiz kawalan
+Tab dan suis di bawah
+Dua lajur pada skrin lebar
+Leret antara tab
+Tunjukkan penguatan dalam peratus dahulu
+Sentiasa tunjukkan perpuluhan penguatan
+Buka semua kad
+Tutup semua kad
+Dibuka dahulu
+Tab pertama
+Kelabu
+Cicak Merah
+Skrin hijau
+Skrin kuning jingga
+Permainan poket
+Malam neon
+Hitam bergaris merah
+Siang dan malam
+Berubah ikut telefon
+Dalam mod cerah
+Dalam mod gelap
+Ambil warna daripada gambar
+Simpan tema ini ke fail
+Muatkan tema daripada fail
+Tema disimpan.
+Ganti
+Ikon dan tambahan
+Ikon apl
+Telefon anda tidak membenarkan ikon lain.
+Bar atas merah
+Bar atas putih
+Piring hitam
+Cicak
+Tidur
+Jaga
+Melindungi telinganya
+Hari istimewa
+Gambar permulaan ringkas
+Gaya dail
+Standard
+Gelang nipis
+Neon
+Piring hitam
+Keju
+Cicak bergelung
+Tiub bercahaya
+Gambar spektrum
+Bar
+Gelombang
+Titik
+Lampu lava
+Bandar waktu malam
+Sonar
+Puncak dan purata
+Jarum
+Gunung berapi
+Cicak menari
+Orkestra cicak
+Periuk mendidih
+Lawan bos
+Cuaca
+SUNYI
+Puncak
+Purata
+Keseronokan
+Semua di sini tidak wajib
+Sampai 11
+%1$.1f daripada 11
+Bunyi peluncur dan dail
+Klik
+Kekunci
+Lembut
+Perlu minyak
+Statistik dan anugerah
+Tunjukkan statistik dan anugerah
+Penguat dihidupkan selama: %1$d j %2$d min
+Kali dihidupkan: %1$d
+Biskut nasib: %1$d
+Cicak dibelai: %1$d
+Padam semua
+Anugerah baharu: %1$s
+★ %1$s: %2$s
+☆ %1$s: %2$s
+Helo
+hidupkan penguat
+Tetamu tetap
+hidupkan 50 kali
+Satu album
+sejam kesemuanya
+Siang dan malam
+24 jam kesemuanya
+Kaki manisan
+buka 10 biskut nasib
+Kawan cicak
+belai cicak 25 kali
+Konfeti untuk anugerah baharu
+Kejutan kecil
+Jiran-jiran sudah dimaklumkan.
+Masalah sebagai haiku
+Buka biskut nasib
+Tilikan anda
+Pergi dengar
+Buka muzik saya
+Tiada apl muzik ditemui.
+Penghargaan
+Muzik
+Pertuturan, filem dan permainan
+Tempat dan situasi
+Kesan bunyi
+Sekadar suka-suka
+Podcast
+Pertuturan lebih jelas, kurang gemuruh
+Buku audio
+Suara lembut untuk dengar lama
+Filem
+Dialog jelas dengan sedikit kedalaman
+TV
+Permainan
+Hentaman dan butiran halus
+Bunyi tapak kaki
+Hujan
+Kereta
+Menonjol daripada bising jalan
+Luar
+Menonjol daripada angin dan trafik
+Bilik mandi
+Menonjol daripada bunyi air
+Bilik senyap
+Telefon dalam cawan
+Telefon telangkup
+Sarung tebal
+Pembesar suara Bluetooth kecil
+Buang bes yang ia tak boleh mainkan
+Radio lama
+Bahagian tengah sahaja, macam radio lama
+Bilik sebelah
+Seolah-olah muzik dimainkan di sebalik dinding
+Dalam air
+Seolah-olah anda di dalam air
+Kelantangan Ayah
+"Perlahankan tu!"
+Pustakawan
+Syyy.
+Lif
+Utarid
+Zuhrah
+Bumi
+Marikh
+Musytari
+Zuhal
+Uranus
+Neptun
+Rekaan semata. Belum ada orang dengar muzik di sana.
+Tiada ikon
+Fon kepala
+Pembesar suara
+Not muzik
+Filem
+Buku
+Alat kawalan permainan
+Rumah
+Bulan
+Hati
+Warna utama apl
+Merah
+Jingga
+Kuning
+Hijau
+Biru
+Ungu
+Merah jambu
+Sesuai untuk
+Apa sahaja
+Untuk pembesar suara
+Untuk fon kepala
+Susunan saya
+Terakhir diguna
+Kegemaran
+Pratetap hari ini
+Pratetap saya
+Arkib
+Lagi untuk %1$s
+Tambah ke kegemaran
+Buang daripada kegemaran
+Dengar 5 saat
+Kongsi sebagai teks atau kod QR
+Pindahkan ke arkib
+Keluarkan daripada arkib
+Catatan
+Contohnya, di mana anda menggunakannya
+Ikon dan warna
+Folder
+Tiada folder
+Folder baharu
+Adun dengan pratetap lain
+Adun %1$s dengan
+%1$s dan %2$s
+Tetapkan lengkung ekualiser sahaja
+Turut menetapkan bes dan vokal
+%1$s dan %2$s
+Alih ke atas
+Alih ke bawah
+Kejutkan saya
+Tambah daripada teks
+Pratetap disalin
+Tambah
+Ditambah: %1$s
+Pratetap ditambah
+Pilih beberapa
+Dipilih: %1$d
+Tukar susunan
+Kenyaringan sama (anggaran)
+Ubah beransur-ansur
+Dipadam: %1$s
+Pratetap dipadam: %1$d
+Kongsi teks
+Kod QR untuk %1$s
+Cara pratetap berfungsi
+Kenapa bunyi berubah?
+Anda memilih senario “%1$s”
+%1$s, %2$s
+Kembali kepada bunyi anda sendiri
+Penguatan hingga %1$s
+Sedang mencuba: %1$s
+Dijeda semasa panggilan
+Kunci kanak-kanak hidup
+Dimatikan kerana tiada apa dimainkan
+kerana %1$s
+kerana jenis bunyi: %1$s
+kerana dimainkan pada %1$s
+dari %1$s hingga %2$s
+Senario saya
+Senario sedia guna
+Kereta, kuliah, buku audio, parti dan lagi
+Simpan bunyi semasa sebagai senario
+Senario disimpan
+Senario lain sudah guna nama itu.
+Diguna baru-baru ini: %1$s
+Ganti dengan bunyi semasa
+Senario yang dipadam
+Apa yang perlu diingat?
+Ekualiser, bes dan kesan
+Kelantangan deringan, pemberitahuan dan penggera
+Pilih sekurang-kurangnya satu.
+Kuliah
+Muzik klasik
+Parti
+Bisikan
+Alat bantu dengar
+Peraturan
+Tukar bunyi mengikut apl, peranti atau masa
+Semua peraturan dijeda
+Sekarang: %1$s
+Jeda semua peraturan
+Tambah peraturan
+%2$s, %1$s
+Ubah: %1$s
+Cuba selama 10 saat
+Hidupkan peraturan ini
+Matikan peraturan ini
+Ubah tindakannya
+Anda sudah ada peraturan ini.
+Apabila apl bermain
+Untuk sejenis bunyi
+Apabila peranti disambungkan
+Pada waktu tertentu
+Muzik
+Filem dan video
+Pertuturan
+Permainan
+Dari
+Hingga
+Bermula pada hari apa?
+Pilih sekurang-kurangnya satu hari.
+Apa yang patut dilakukan?
+Tetapkan kelantangan media
+Kelantangan media %1$d%%
+Tanpa penguatan
+Untuk sementara sahaja
+Penguatan untuk tempoh tertentu, mod tetamu
+Penguatan untuk tempoh tertentu
+Berapa lama?
+Tamatkan penguatan sekarang (tinggal %1$d min)
+Mod tetamu
+Mod tetamu hidup
+Panggilan, kelantangan dan peringatan
+Jeda semasa panggilan
+Penguatan bagi setiap kelantangan media
+Ingatkan saya rehatkan telinga selepas
+Apabila tiada apa dimainkan
+Ingatkan saya
+Matikan penguat
+Tiada apa dimainkan selama
+Peringatan
+Trebel lebih lembut
+Masa rehat sekejap?
+Penguat masih hidup
+Kunci kanak-kanak dan had
+Hadkan penguatan, dengan PIN jika mahu
+Kunci kanak-kanak hidup
+Hidupkan kunci kanak-kanak
+Matikan kunci kanak-kanak
+Penguatan tertinggi untuk kanak-kanak
+Kunci kanak-kanak hidup. Peraturan menunggu.
+PIN
+Pilih PIN
+Taip PIN sekali lagi
+Kunci kanak-kanak hidup
+Taip PIN untuk teruskan.
+PIN mesti sekurang-kurangnya 4 digit.
+Itu bukan PIN yang betul.
+Terlalu banyak cubaan. Tunggu %1$d saat.
+Senario ini membenarkan tidak lebih daripada %1$s.
+sehingga %1$s
+dikongsi dengan yang lain: %1$d
+Penguatan tertinggi
+Tiada had sendiri
+Salin bunyi daripada peranti lain
+Kongsi satu bunyi dengan peranti lain
+Belum ada peranti lain.
+Beri setiap peranti bunyi sendiri semula
+Bunyi untuk peranti baharu
+Bunyi umum untuk jenisnya
+Bunyi saya sekarang
+Bunyi tidak diubah
+Perintah daripada apl lain
+Untuk Tasker dan apl seumpamanya
+Benarkan perintah
+Salin kunci
+Kunci disalin
+Perintah daripada apl lain: %1$s
+Apa yang baharu
+Cari tetapan
+Tiada tetapan ditemui. Cuba perkataan lain.
+Bantuan pendengaran
+Persediaan mudah, satu telinga, rehat telinga
+Sandaran dan perubahan
+Biasanya: %1$s\nSekarang: %2$s
+(biasanya %1$s)
+Pulihkan
+Tetapan sebagai teks
+Bunyi untuk: %1$s
+Tiada apl pada telefon ini boleh menerima teks.
+Bahasa untuk apl ini sahaja.
+Warna apl.
+Hidup: +6.0 dB. Mati: +6 dB.
+Mod ringkas
+Tunjukkan semua
+Kurang gambar bergerak
+Masih tiada?
+Kelantangan media pada sifar.
+Tetapkan kelantangan media ke %1$d%%
+Kelantangan media sangat rendah.
+Henti menyenyapkan dalam mod senyap
+Buka tetapan Bluetooth
+Tiada apl sedang bermain.
+Tekan main
+Letakkan imbangan di tengah
+Ratakan ekualiser
+Guna %1$s, bermula pada 0 dB
+Sambung penguatan
+Mainkan dengung ujian pendek
+Buka tetapan bunyi telefon
+Mulakan semula kesan
+Membina semula kesan…
+Log ranap
+Tiada ranap direkodkan.
+Mula selamat
+Mula seperti biasa
+Kekal dalam mula selamat
+Tetapan terdahulu
+%1$s, sebelum kemas kini
+%1$s, sebelum pemulihan
+Kata laluan
+Kata laluan (pilihan)
+Kata laluan sekali lagi
+Fail ini ada kata laluan.
+Kata laluan salah, atau fail rosak.
+Pratetap ekualiser disimpan: %1$d
+Pilihan untuk apl tertentu: %1$d
+Rupa dan getaran (tetapan: %1$d)
+Yang lain (tetapan: %1$d)
+Tidak boleh diguna dan ditinggalkan: %1$d
+Sandaran ini tiada tetapan di dalamnya.
+Telefon anda telah dikemas kini
+Langkah pertama
+Langkah %1$d daripada %2$d
+Langkau
+Panduan ringkas untuk dikongsi
+Persediaan mudah
+Apa yang sukar bagi anda?
+Adakah kedua-dua telinga mendengar sama baik?
+Jadi tiada apa perlu diubah.
+Adakah lebih baik?
+Kekalkan
+Mendengar dengan satu telinga
+Ingatkan saya rehatkan telinga
+Kembali ke biasa
+Buat asal semua
+Ringan
+Sederhana
+Kuat
+Perlahan dan kuat
+Suara jelas, ringan
+Suara jelas, sederhana
+Suara jelas, kuat
+Percakapan sahaja
+Malam wayang
+Kelantangan stabil
+Angkat bahagian perlahan
+Lembutkan bunyi tajam
+Ton
+Neutral
+Hangat atau cerah
+Hangat %1$d%%
+Cerah %1$d%%
+Kepenuhan
+Kurang keruh %1$d%%
+Lebih penuh %1$d%%
+Udara
+Bersihkan
+Gemuruh
+Rakaman lama
+Butiran bes
+Bes padat
+Bes mencecah hingga kira-kira
+Kurang bes apabila penguatan naik
+Bes lebih penuh pada kelantangan rendah
+Keluasan
+Untuk not rendah, vokal dan not tinggi
+Not rendah
+Vokal
+Not tinggi
+Naikkan penguatan perlahan-lahan
+Turunkan penguatan selepas lama mendengar
+Selepas %1$d min
+Penguatan kini %1$s.
+Perlindungan daripada bunyi kertak
+Pengehad
+Lembut
+Biasa
+Kuat
+Beri ruang untuk ekualiser
+Untuk pakar
+Attack
+Release
+%1$.0f ms
+%1$.0f hingga %2$.0f Hz
+%1$s: berehat, kerana tiada apa dikuatkan
+Henti semua bunyi
+Mula
+Kenyaringan
+Belum ada apa-apa.
+Hidupkan penguat dahulu.
+tidak diketahui
+%1$d ms
+Kiri dan kanan
+Kiri
+Kanan
+Kedua-dua belah
+Buka tetapan kebolehaksesan
+Nada
+Apa nak dimainkan
+Nada tetap
+Sapuan dari rendah ke tinggi
+Bes menurun
+Cari bunyi bergetar
+Air dalam pembesar suara
+Kekal di sini
+Ketinggian nada
+Penguatan berguna tertinggi
+Mencuba %1$s.
+Penguatan %1$s: sebenarnya %2$s
+Jadikan %1$s penguatan maksimum
+Guna lengkung ini
+Ekualiser telah diubah.
+Tala pembesar suara
+Bandingkan pendengaran anda
+Saya dengar
+Pusingan %1$d daripada %2$d
+Sebelum dan selepas
+Rakam kedua-duanya
+Rakam dengan mikrofon?
+Sedang merakam. Sila senyap.
+Main tanpa penguat
+Main dengan penguat
+Lengah Bluetooth
+Ukur dengan mikrofon
+Mendengar pembesar suara telefon.
+Lampu
+Mula lampu dan bip
+Lengah
+Dengar pratetap
+Pratetap
+Main yang asal
+Main dengan pratetap
+Guna pratetap ini
+Pertama
+Kedua
+Main yang pertama
+Main yang kedua
+%1$s: ekualiser mati
+Latihan telinga
+Main yang diubah
+Bes dalam (%1$s)
+Bes atas (%1$s)
+Tengah (%1$s)
+Presence (%1$s)
+Trebel (%1$s)
+%1$d daripada %2$d betul.
+Betul!
+Jawapannya %1$s.
+Soalan seterusnya
+Main bersama
+Kurang bes
+Kurang vokal
+Sedia. Mainkan muzik anda sekarang.
+Pulihkan ekualiser saya
+Metronom dan nada penalaan
+Jaga tempo dan tala alat muzik
+Mulakan metronom
+Degupan seminit
+Degupan setiap bar
+Mulakan nada penalaan
+Not
+A ditala kepada
+Papan kekunci kecil
+Mainkan beberapa not
+Bunyi
+Oktaf
+Lembut
+Organ
+Petikan
+Desir lembut
+Jenis
+Dalam, seperti angin jauh
+Sekata, seperti hujan
+Cerah, seperti air terjun
+Berhenti selepas
+Ke mana bunyi pergi
+Dimainkan pada: %1$s
+Kadar sampel biasa Android: %1$s
+Kadar yang dilaporkan output ini: %1$s
+Bilangan saluran: %1$s
+Songsang
+Kesan kedua
+Isih mengikut
+Terbaharu dahulu
+Terlama dahulu
+Terpanjang dahulu
+Buat kesan sendiri
+Dengar sambil mengubahnya
+Dengar rakaman teratas
+Ketinggian suara
+Telefon lama
+Simpan sebagai kesan saya
+Ubah kesan disimpan
+Padam kesan disimpan
+Namakan semula atau potong
+Potong
+Dari
+Hingga
+Rakaman ini terlalu pendek untuk dipotong.
+%1$s (dipotong)
+%1$.1f s
+Dail berdenyut mengikut muzik
+Bergetar mengikut bes
+Mainkan melodinya
+Anda asyik kembali kepada lengkung ini
+Pindah ke telefon lain dengan kod QR
+Tetapan daripada teks
+Rata
+Bes
+Dalam
+Trebel
+Vokal
+Rock
+Pop
+Hip Hop
+R&B
+Jazz
+Blues
+Klasik
+Piano
+Akustik
+Folk
+Country
+Latin
+Tarian
+Elektronik
+Heavy Metal
+Lounge
+Bilik kecil
+Bilik besar
+Dewan
+Malam
+Mati
+Ringan
+Sederhana
+Kuat
+Warna tema
+Merah
+Jingga
+Kuning
+Hijau
+Biru
+Ungu
+Putih
+Mati
+Cahaya
+Cahaya bernafas
+Kosong
+Garisan
+Anyaman
+Titik
+Kecil
+Sederhana
+Besar
+Terdekat
+Kiri
+Kanan
+Dail
+Bar
+Dail bulat
+Bar besar
+Biasa
+Besar
+Ekstra besar
+Merah
+Jingga
+Kuning
+Hijau limau
+Hijau
+Hijau laut
+Sian
+Biru langit
+Biru
+Ungu
+Merah jambu
+Mawar
+Sangat cerah
+Cahaya
+Sederhana
+Gelap
+Sangat gelap
+Kesan telah diseru.\nHanya sunyi menyahut.\nCuba cara lain.
+Lagu tanpa sayap:\ntelefon menggenggam pintu erat\ndan enggan beritahu sebabnya.
+Bes mahu mekar.\nApl lain datang dahulu\nlalu memetik bunganya.
+Air tenang, tanpa ombak.\nPeluncur bergerak, bunyi berehat.\nSebaris di bawah: sebabnya.
+Lagu yang anda lupa akan menemui anda tidak lama lagi.
+Kelantangan terbaik ialah yang anda tak perasan lagi.
+Orang di sebelah pun mungkin suka lagu ini. Tanya dahulu.
+Sunyi antara dua lagu pun sebahagian daripada album.
+Jiran anda teringatkan anda. Perlahankan sikit.
+Hari ini sesuai untuk mendengar satu album dari mula hingga habis.
+Tambah bes tak akan selesaikannya. Tapi mungkin membantu.
+Anda akan langkau sebuah lagu dan menyesal.
+Rehatkan telinga sepuluh minit. Ia sudah menemani anda jauh.
+Seekor cicak mendoakan yang baik untuk anda.
+Lagu seterusnya lebih sedap daripada yang sebelumnya.
+Perkara hebat bermula pada 0 dB.
+Anda akan menyanyi lirik yang salah dengan penuh yakin.
+Lagu lama kegemaran berbunyi baharu pada fon kepala lain.
+Yang menguatkan semuanya tak dengar apa-apa. Tinggalkan sedikit sunyi.
+Caj fon kepala anda malam ini.
+Frekuensi bertuah anda ialah 440 Hz.
+Alat muzik perlahan di belakang sedang menunggu anda.
+Menarilah seolah-olah butang terapung sedang melihat.
+Biskut ini tiada kalori dan tiada penjejak.
+Banyak bes|bes|berdentum|menghentam|dram
+Dalam|sub|rendah|gemuruh
+Hangat|selesa|penuh
+Jelas|suara|pertuturan|vokal|butiran|menonjol
+Cerah|trebel|tajam|garing|lapang|kilauan
+Lembut|empuk|gelap|halus|lancar|santai|tidur
+Ringan|nipis|kurus|nyaring kosong
+Perlahan|tenang|kelantangan rendah
+Sekata|rata|neutral|biasa|semula jadi
+Pertuturan sukar difahami
+Bunyi nyaring terlalu perlahan, seperti burung atau loceng
+Bunyi rendah terlalu perlahan, seperti dram
+Bunyi tajam menyakitkan
+Ya, atau saya tak pasti
+Telinga kiri kurang dengar
+Telinga kanan kurang dengar
+Saya dengar dengan satu telinga sahaja

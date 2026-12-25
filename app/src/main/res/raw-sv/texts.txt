@@ -1,0 +1,1134 @@
+högtalare
+trådbundna hörlurar
+Bluetooth
+På för %1$s
+Av för %1$s
+Hör original
+Hör förstärkt
+%1$+.1f dB
+%1$d%%
+%1$s Hz
+%1$s kHz
+Medievolym
+Mindre %1$s
+Mer %1$s
+Namn
+Kopiera kurva
+Klistra in kurva
+Kurvan har kopierats
+Urklipp innehåller ingen GraphicEQ-kurva.
+Basförstärkning
+Virtualizer
+Högsta förstärkning
+Insomningstimer
+%1$d min
+%1$s: %2$s
+Förstärkning av
+Förstärkning %1$+.1f dB
+%1$s, av om %2$d min
+Stäng av
+Förstärkningskontroller
+Förstärkningsmetod
+Automatisk
+Standard (LoudnessEnhancer)
+Avancerad (DynamicsProcessing)
+Används: %1$s.
+Hör du förstärkningen?
+Ja
+Nej, byt metod
+Starta ljudtestet
+Stoppa
+Nivå just nu
+Original
+Förstärkt
+Slå på förstärkningen och starta sedan testet.
+Uppmätt: %1$s, inställt: %2$s.
+Förstärkningen fungerar.
+Ljudtestet behöver mikrofonen.
+Okej, tack!
+Bytte till en annan metod
+Ställ in %1$s
+Jag gör det själv
+Tyvärr, den här telefonen behöver en rättning
+Inte nu
+Rapportera ett problem
+Kopiera
+Öppna GitHub
+Rapporten har kopierats
+Öppna appen för att gå över +12 dB.
+Flytande knapp
+Gå över +12 dB?
+Tillåt
+Stanna på +12 dB
+Mina sparade förinställningar
+Importera förinställningar
+Exportera förinställningar
+Använd
+Ersätt med nuvarande kurva
+Byt namn
+Du har inga sparade förinställningar än.
+En annan förinställning har redan det namnet.
+Filen kunde inte användas.
+Förinställningar exporterade
+Importerade förinställningar: %1$d
+Subbas
+Om %1$s
+Tydliga röster
+Förstärkningen är pausad
+Slå på
+Stoppa
+Kom ihåg min förstärkning
+Basens styrka
+Vibrationsstyrka
+Svart och rött
+Ljust
+Mörkt
+Ljust eller mörkt, som telefonen
+Språk
+Samma som telefonen
+Spektrumstaplar
+Fortsätt
+Frågor och svar
+Behörigheter
+Källkod
+Licens: AGPL-3.0-or-later
+Valfri. Bara för den flytande knappen.
+Tillagd av Android, används inte av appen.
+Tips för den här telefonen
+Appinställningar
+Bakgrundsstart
+Flytande knapp
+Media
+Appar som spelar
+Ringsignal
+Aviseringar
+Alarm
+Samtal
+Appar
+Öppna
+Pausa eller fortsätt förstärkningen
+Förstärkning %1$s
+Volym för %1$s
+Ta bort %1$s
+Välj appar att förstärka
+Nå fler appar
+Användningsåtkomst
+Kopiera kommando
+Kommandot har kopierats
+För appar utan eget val.
+Lägg till en app
+Spelas nu
+Visa panelen
+Volymknappar
+Öppna panelen med volymknapparna
+Genvägar med volymknapparna
+Reglage
+Dubbelt reglage
+Tillåt åtkomst till Stör ej
+Panelens stil
+Färg
+Ljus
+Struktur
+Storlek
+Sida
+Flytta upp %1$s
+Flytta ned %1$s
+Lägg till %1$s
+Steg för förstärkningsknappar
+Steg för volymknappar
+Stäng av medieljud i tyst läge
+Förstärkning i dB
+Antal band
+Telefonens egna (%1$d)
+Tidslinje för vibration
+Paus
+Svag
+Medel
+Stark
+Prova
+Rensa
+Redigera
+Rita något först.
+Du har inga sparade mönster än.
+När förstärkningen slås på
+När förstärkningen stängs av
+När förstärkningen når sin gräns
+Spela in
+Stoppa inspelningen
+Effekt
+Ingen
+Robot
+Mörk
+Ljus
+Eko
+Lo-fi
+%1$s (%2$d:%3$02d)
+Spela
+Inspelningen har sparats
+Röstförvrängaren behöver mikrofonen.
+Ta bort alla inspelningar
+Det går inte att ångra.
+Spelar vibrationsmönstren du skapar.
+Tillbaka till ursprunglig layout
+Förstärkningsreglage
+Snabbknappar för volym
+Spelarfält längst ned
+Bas och virtualizer
+Equalizerns förinställningar
+Panelens knappar
+Välj alla appar
+Verkställ
+Stäng av och återställ allt
+spelar samtidigt
+inte verkställt än
+kommer att återställas
+Klar
+Klar
+Använd Shizuku
+Fråga innan +12 dB överskrids
+Förstärkning
+Max, bas, metod
+Volym
+Tyst läge, stegens storlek
+Appar och verktyg
+Flytande kontroller
+Utseende
+Språk, tema, sidlayout, vibration
+Hjälp och om
+Fler equalizeralternativ
+Välj och ordna
+Färg, ljus, struktur, storlek, sida
+Öppna panelen, hoppa mellan låtar
+Utfälld
+Infälld
+Sätt att nå fler appar
+Ordna flikarna och sidan Förstärkning
+Volymknapparna styr den öppna appen
+Flikar
+Ordningen på Förstärkning, Equalizer och Test
+Sidan Förstärkning
+Insomningstimer och kom ihåg förstärkning
+Timer: %1$s · Kom ihåg: %2$s
+På
+Volym
+AMOLED-svart
+Bakgrundsbildens färger
+Midnatt
+Skog
+Plommon
+Solnedgång
+Kräm
+Mitt tema
+Bakgrund och huvudfärg
+Bakgrund
+AMOLED-svart
+Svart med grå kort
+Mörkgrå
+Midnattsblå
+Skogsgrön
+Plommon
+Kaffe
+Ljust
+Kräm
+Bakgrundsbildens färger, mörkt
+Bakgrundsbildens färger, ljust
+Huvudfärg
+Nyans
+Anpassad
+Bandreglage
+Finjustera ett band
+Bandreglagens höjd
+Ordna sidan Equalizer
+Sidans delar
+Flytta, dölj eller ta tillbaka dem
+Kort
+Knappar och tomma staplar
+Kortens kanter
+Text
+Liten text
+Text på huvudfärgen
+Panelens bakgrund
+Panelens knappar och tomma staplar
+Panelens staplar och ljus
+Panelens text
+Flytande knappens bakgrund
+Flytande knappens kant
+Flytande knappens text
+Widgetens bakgrund
+Widgetens text
+Widgetens förstärkningsnivå
+Färger för panel och knapp (hex)
+Färger för rattar och staplar (hex)
+Färger för flytande knapp och widget (hex)
+Återställ alla färger till automatiska
+Automatisk
+Kulör
+Mättnad
+Ljusstyrka
+Lätt att läsa.
+Tryck för att spela musik
+Spelas nu
+Färdigt tema
+Sidans färger (hex)
+Bakgrund, kort, knappar och text
+Förstärkning, bas, equalizer och spektrum
+Ljudpanel, flytande knapp och widget
+Dölj tills vidare
+Stäng av
+Öppna %1$s
+Mina sparade mönster
+Använd telefonens språk
+Återställ appen
+Radera och starta om
+Balans
+Vänster %1$d%%
+Höger %1$d%%
+Mitten
+Spara alla inställningar
+Återställ inställningar
+Inställningarna har sparats
+Ersätt och starta om
+Cirkel
+Rundad fyrkant
+Fyrkant
+Droppe
+Pausa förstärkningen
+Liten
+Normal
+Detaljerad
+Öppnar appen
+Öppnar ljudpanelen
+Ingenting
+Ljud av eller på för media
+Visa allt
+Dölj detaljerna
+Visa den inte
+DownBooster är på
+Pausa musiken
+Den här telefonen kan inte göra röster tydligare.
+Tydliga röster är på
+Tydliga röster är av
+Förstärkningen och equalizern stoppas.
+Förinställningar att växla mellan
+Håll: original
+Slå på förstärkningen först.
+Ändra den här knappen
+Värde från 0 till 200
+Fråga före avstängning
+Form, tryck, svep, plats
+Form
+Synlighet när den inte används
+Helt
+Dubbeltryck
+Svep för förinställningar
+Egen plats för varje app
+Avisering
+Storlek, knappar, låsskärm
+Storlek
+Ett tryck på den
+På låsskärmen
+Av om 30 min
++10 min
+Snabbrutor och widgetar
+Håll inne en ruta, genomskinliga widgetar
+Att hålla inne en ruta öppnar appen
+Gester
+Skaka, lägg med skärmen ned
+Skaka för att tysta
+Lägg med skärmen ned
+Båda volymknapparna
+Liten equalizer
+Lås layouten
+Förblir öppen
+%1$d s
+används
+Kopiera hit
+Insomningstimern låter låten spela klart
+Bas
+Röster och instrument
+Diskant
+%1$s, %2$s
+Muller
+Tryck
+Kropp
+Klarhet
+Glans
+mycket mer
+klart mer
+lite mer
+mycket mindre
+klart mindre
+lite mindre
+%1$s, %2$s: %3$s
+Rak
+Equalizerkurva: %1$s
+Gör om
+Vänster öra
+Höger öra
+Kurvverktyg
+Förklara den här kurvan
+Jämför med en annan kurva
+De 20 senaste kurvorna
+Ändra hela kurvan
+Ta bara en del av en annan kurva
+Lås band
+Flytta band tillsammans
+Separata kurvor för vänster och höger
+En kurva för båda öronen
+Visning och stegstorlek
+Streckad linje: %1$s
+Jämför
+Lyssna på den andra kurvan
+Sluta jämföra
+Din kurva
+Jämna ut
+Hälften så stark
+Upp och ned
+Byt plats på bas och diskant
+Sätt alla band till 0
+Hämta den från
+Ingen
+Steg om 0,1 dB
+Färger för bas, röster och diskant
+Linje för vad telefonen faktiskt spelar
+Visa musiken i staplarna
+Exakta filter som hittades: %1$d
+Använd som hörlurskorrigering
+Använd som exakta punkter (ersätter dina)
+Anpassa till mina equalizerband (mindre exakt)
+ingen
+av
+Använd korrigeringen
+Ingen korrigering än.
+Klistra in en kopierad korrigering
+Välj en fil
+Ta bort korrigeringen
+Mina hörlurar
+Punkt
+ingen
+%1$d, vid %2$s, %3$s
+%1$s, ton %2$s
+Lägg till en punkt
+Ta bort den här punkten
+Form
+Kulle
+Allt under
+Allt över
+Plats
+Styrka
+Bredd
+Smal (Q %1$.1f)
+Medel (Q %1$.1f)
+Bred (Q %1$.1f)
+Håll punkterna på musikaliska toner
+Nivå för allt
+Vad stör dig mest?
+Är det något mer?
+Equalizern är av. Slå på den
+Det här ändras:
+%1$s: från %2$d%% till %3$d%%
+Ja, behåll
+Lite mer
+Det blev för mycket
+Nej, ändra tillbaka
+Behållen
+Återställt som förut
+Ångra allt jag har ändrat här
+För dunkig
+Grumlig eller otydlig
+För lite bas
+Rösterna är för svaga
+För tunn
+Som genom en telefon
+För vass eller tröttsam
+S-ljuden väser
+För dov
+Lättare att se och använda
+Hög kontrast
+Mätare i blått och orange
+Storlek på reglage och knappar
+Flikar och strömbrytare längst ned
+Två kolumner på breda skärmar
+Svep mellan flikar
+Visa förstärkningen i procent först
+Visa alltid decimaler för förstärkningen
+Öppna alla kort
+Stäng alla kort
+Öppnas först
+Den första fliken
+Grått
+Röda ödlan
+Grön skärm
+Bärnstensskärm
+Fickspel
+Neonnatt
+Svart med röda linjer
+Dag och natt
+Växla med telefonen
+I ljust läge
+I mörkt läge
+Hämta färgerna från en bild
+Spara temat till en fil
+Läs in ett tema från en fil
+Temat har sparats.
+Ersätt
+Ikon och extrafunktioner
+Appikon
+Telefonen tillät inte en annan ikon.
+Staplar på rött
+Staplar på vitt
+Vinylskiva
+Ödla
+Sover
+Vaken
+Skyddar öronen
+Speciella dagar
+Kort startbild
+Rattarnas stil
+Standard
+Tunn ring
+Neon
+Vinylskiva
+Ost
+Hoprullad ödla
+Glödande rör
+Spektrumets bild
+Staplar
+Våg
+Prickar
+Lavalampa
+Stad på natten
+Ekolod
+Topp och medel
+Visare
+Vulkan
+Dansande ödla
+Ödleorkester
+Kokande gryta
+Bosstrid
+Väder
+TYSTNAD
+Topp
+Medel
+Skoj
+Inget här behövs
+Går till 11
+%1$.1f av 11
+Ljud för reglage och rattar
+Klick
+Tangent
+Mjukt
+Behöver olja
+Statistik och utmärkelser
+Visa statistik och utmärkelser
+Förstärkaren har varit på: %1$d h %2$d min
+Antal gånger påslagen: %1$d
+Lyckokakor: %1$d
+Ödlan klappad: %1$d
+Ta bort allt
+Ny utmärkelse: %1$s
+★ %1$s: %2$s
+☆ %1$s: %2$s
+Hej
+slå på förstärkaren
+Stamgäst
+slå på den 50 gånger
+Ett album
+en timme totalt
+Dag och natt
+24 timmar totalt
+Gottegris
+öppna 10 lyckokakor
+Ödlevän
+klappa ödlan 25 gånger
+Konfetti vid ny utmärkelse
+Små överraskningar
+Grannarna har informerats.
+Problem som haiku
+Öppna en lyckokaka
+Din spådom
+Gå och lyssna
+Öppna min musik
+Ingen musikapp hittades.
+Medverkande
+Musik
+Tal, filmer och spel
+Platser och situationer
+Ljudeffekter
+Bara på skoj
+Podd
+Tydligare tal, mindre muller
+Ljudbok
+Mjuk röst för lång lyssning
+Film
+Tydlig dialog med lite djup
+TV
+Spel
+Slagkraft och små detaljer
+Fotsteg
+Regn
+Bil
+Hörs över vägbullret
+Utomhus
+Hörs över vind och trafik
+Dusch
+Hörs över vattenbruset
+Tyst rum
+Telefon i en kopp
+Telefon med skärmen ned
+Tjockt skal
+Liten Bluetooth-högtalare
+Utelämnar bas som den inte kan spela
+Gammal radio
+Bara mellanregistret, som en gammal radio
+Rummet intill
+Som om musiken spelades bakom en vägg
+Under vattnet
+Som om du var under vattnet
+Pappavolym
+”Sänk det där!”
+Bibliotekarie
+Schhh.
+Hiss
+Merkurius
+Venus
+Jorden
+Mars
+Jupiter
+Saturnus
+Uranus
+Neptunus
+Påhittat. Ingen har hört musik där.
+Ingen ikon
+Hörlurar
+Högtalare
+Musiknot
+Film
+Bok
+Handkontroll
+Hus
+Måne
+Hjärta
+Appens huvudfärg
+Röd
+Orange
+Gul
+Grön
+Blå
+Lila
+Rosa
+Passar bäst för
+Vad som helst
+För högtalare
+För hörlurar
+Min ordning
+Senast använda
+Favoriter
+Dagens förinställning
+Mina förinställningar
+Arkiv
+Mer för %1$s
+Lägg till i favoriter
+Ta bort från favoriter
+Hör den i 5 sekunder
+Dela som text eller QR-kod
+Flytta till arkivet
+Ta ut ur arkivet
+Anteckning
+Till exempel var du använder den
+Ikon och färg
+Mapp
+Ingen mapp
+Ny mapp
+Blanda med en annan förinställning
+Blanda %1$s med
+%1$s och %2$s
+Ställer bara in equalizerkurvan
+Ställer även in bas och röster
+%1$s och %2$s
+Flytta upp
+Flytta ned
+Överraska mig
+Lägg till från text
+Förinställningen kopierad
+Lägg till
+Tillagd: %1$s
+Tillagd förinställning
+Markera flera
+Markerade: %1$d
+Ändra ordningen
+Liknande ljudstyrka (uppskattad)
+Ändra gradvis
+Borttagen: %1$s
+Borttagna förinställningar: %1$d
+Dela text
+QR-kod för %1$s
+Så fungerar förinställningar
+Varför ändrades ljudet?
+Du valde scenen ”%1$s”
+%1$s, %2$s
+Tillbaka till ditt eget ljud
+Förstärkning till %1$s
+Provar: %1$s
+Pausad under samtal
+Barnlåset är på
+Avstängd eftersom inget spelades
+på grund av %1$s
+på grund av typen av ljud: %1$s
+eftersom det spelas på %1$s
+från %1$s till %2$s
+Mina scener
+Färdiga scener
+Bil, föreläsning, ljudbok, fest med mera
+Spara nuvarande ljud som en scen
+Scenen har sparats
+En annan scen har redan det namnet.
+Nyligen använd: %1$s
+Ersätt med nuvarande ljud
+En borttagen scen
+Vad ska den komma ihåg?
+Equalizer, bas och effekter
+Volym för ringsignal, aviseringar och alarm
+Välj minst en sak.
+Föreläsning
+Klassisk musik
+Fest
+Viskning
+Hörapparater
+Regler
+Ändra ljudet efter app, enhet eller tid
+Alla regler är pausade
+Nu: %1$s
+Pausa alla regler
+Lägg till en regel
+%2$s, %1$s
+Ändra: %1$s
+Prova i 10 sekunder
+Slå på regeln
+Stäng av regeln
+Ändra vad den gör
+Du har redan den här regeln.
+När en app spelar
+För en typ av ljud
+När en enhet är ansluten
+Vid en tid på dygnet
+Musik
+Filmer och videor
+Tal
+Spel
+Från
+Till
+Vilka dagar börjar den?
+Välj minst en dag.
+Vad ska den göra?
+Ställ in medievolymen
+Medievolym %1$d%%
+Ingen förstärkning
+Bara en stund
+Förstärkning en viss tid, gästläge
+Förstärkning en viss tid
+Hur länge?
+Avsluta förstärkningen nu (%1$d min kvar)
+Gästläge
+Gästläget är på
+Samtal, volym och påminnelser
+Pausa under samtal
+En förstärkning för varje medievolym
+Påminn mig om att vila öronen efter
+När inget spelas
+Påminn mig
+Stäng av förstärkaren
+Inget har spelats på
+Påminnelser
+Mjukare diskant
+Dags för en kort paus?
+Förstärkaren är fortfarande på
+Barnlås och gränser
+Begränsa förstärkningen, med PIN om du vill
+Barnlåset är på
+Slå på barnlåset
+Stäng av barnlåset
+Högsta förstärkning för barnet
+Barnlåset är på. Reglerna väntar.
+PIN
+Välj en PIN
+Skriv PIN-koden igen
+Barnlåset är på
+Skriv PIN-koden för att fortsätta.
+En PIN har minst 4 siffror.
+Det är inte rätt PIN.
+För många försök. Vänta %1$d sekunder.
+Den här scenen tillåter inte mer än %1$s.
+upp till %1$s
+delas av andra: %1$d
+Högsta förstärkning
+Ingen egen gräns
+Kopiera ljudet från en annan enhet
+Dela ett ljud med en annan enhet
+Det finns ingen annan enhet än.
+Ge varje enhet sitt eget ljud igen
+Ljud för nya enheter
+Det allmänna ljudet för sin typ
+Ljudet jag har nu
+Inga ändringar av ljudet
+Kommandon från andra appar
+För Tasker och liknande appar
+Tillåt kommandon
+Kopiera nyckeln
+Nyckeln har kopierats
+Kommando från en annan app: %1$s
+Nyheter
+Sök bland inställningar
+Ingen inställning hittades. Prova ett annat ord.
+Hörselhjälp
+Enkel inställning, ett öra, vila för öronen
+Säkerhetskopia och ändringar
+Normalt: %1$s\nNu: %2$s
+(normalt %1$s)
+Återställ
+Inställningar som text
+Ljud för: %1$s
+Ingen app på telefonen kan ta emot en text.
+Språket bara för den här appen.
+Appens färger.
+På: +6,0 dB. Av: +6 dB.
+Enkelt läge
+Visa allt
+Färre rörliga bilder
+Fortfarande inget?
+Medievolymen står på noll.
+Ställ medievolymen på %1$d%%
+Medievolymen är mycket låg.
+Sluta stänga av ljudet i tyst läge
+Öppna Bluetooth-inställningarna
+Ingen app spelar just nu.
+Tryck på spela
+Ställ balansen i mitten
+Gör equalizern rak
+Använd %1$s, börja på 0 dB
+Fortsätt förstärkningen
+Spela en kort testton
+Öppna telefonens ljudinställningar
+Starta om effekterna
+Skapar effekterna på nytt…
+Kraschlogg
+Ingen krasch har registrerats.
+Säker start
+Starta normalt
+Stanna i säker start
+Tidigare inställningar
+%1$s, före en uppdatering
+%1$s, före en återställning
+Lösenord
+Lösenord (valfritt)
+Lösenordet igen
+Den här filen har ett lösenord.
+Fel lösenord, eller så är filen skadad.
+Sparade equalizerförinställningar: %1$d
+Val för enskilda appar: %1$d
+Utseende och vibration (inställningar: %1$d)
+Allt annat (inställningar: %1$d)
+Oanvändbara och utelämnade: %1$d
+Den här säkerhetskopian har inga inställningar.
+Din telefon har uppdaterats
+Första stegen
+Steg %1$d av %2$d
+Hoppa över
+Kort guide att dela
+Enkel inställning
+Vad är svårt för dig?
+Hör båda öronen lika bra?
+Då behöver inget ändras.
+Är det bättre?
+Behåll
+Hörsel på ett öra
+Påminn mig om att vila öronen
+Tillbaka till normalt
+Ångra allt
+Lätt
+Medel
+Stark
+Tyst och högt
+Tydliga röster, lätt
+Tydliga röster, medel
+Tydliga röster, stark
+Bara prat
+Filmkväll
+Jämn volym
+Lyft tysta partier
+Mildra vassa ljud
+Klang
+Neutral
+Varm eller ljus
+Varm %1$d%%
+Ljus %1$d%%
+Fyllighet
+Mindre grumlig %1$d%%
+Fylligare %1$d%%
+Luft
+Rensa upp
+Muller
+Gammal inspelning
+Basdetaljer
+Stram bas
+Basen når upp till cirka
+Mindre bas när förstärkningen ökar
+Fylligare bas på låg volym
+Bredd
+För låga toner, röster och höga toner
+Låga toner
+Röster
+Höga toner
+Höj förstärkningen långsamt
+Sänk förstärkningen efter lång lyssning
+Efter %1$d min
+Förstärkningen är nu %1$s.
+Skydd mot sprakande
+Limiter
+Mild
+Normal
+Stark
+Ge plats åt equalizern
+För experter
+Attack
+Release
+%1$.0f ms
+%1$.0f till %2$.0f Hz
+%1$s: vilar, eftersom inget förstärks
+Stoppa alla ljud
+Starta
+Ljudstyrka
+Inget än.
+Slå på förstärkaren först.
+okänt
+%1$d ms
+Vänster och höger
+Vänster
+Höger
+Båda sidorna
+Öppna tillgänglighetsinställningarna
+Toner
+Vad som ska spelas
+Jämn ton
+Svep från lågt till högt
+Fallande bas
+Hitta något som skallrar
+Vatten i högtalaren
+Stanna här
+Höjd
+Högsta användbara förstärkning
+Provar %1$s.
+Förstärkning %1$s: i verkligheten %2$s
+Gör %1$s till högsta förstärkning
+Använd kurvan
+Equalizern har ändrats.
+Trimma högtalaren
+Jämför din hörsel
+Jag hör det
+Omgång %1$d av %2$d
+Före och efter
+Spela in båda
+Spela in med mikrofonen?
+Spelar in. Var tyst.
+Spela utan förstärkare
+Spela med förstärkare
+Bluetooth-fördröjning
+Mät med mikrofonen
+Lyssnar på telefonens högtalare.
+Ljus
+Starta ljus och pip
+Fördröjning
+Lyssna på förinställningar
+Förinställning
+Spela originalet
+Spela med förinställningen
+Använd förinställningen
+Första
+Andra
+Spela den första
+Spela den andra
+%1$s: equalizer av
+Gehörsträning
+Spela den ändrade
+Djupbas (%1$s)
+Övre bas (%1$s)
+Mellanregister (%1$s)
+Närvaro (%1$s)
+Diskant (%1$s)
+%1$d av %2$d rätt.
+Rätt!
+Det var %1$s.
+Nästa fråga
+Spela med
+Mindre bas
+Mindre röster
+Klart. Spela din musik nu.
+Återställ min equalizer
+Metronom och stämton
+Håll takten och stäm instrument
+Starta metronomen
+Slag per minut
+Slag per takt
+Starta stämtonen
+Ton
+A är stämt till
+Litet klaviatur
+Spela några toner
+Klang
+Oktav
+Mjukt
+Orgel
+Knäppt
+Mjukt brus
+Typ
+Djupt, som vind på avstånd
+Jämnt, som regn
+Ljust, som ett vattenfall
+Stoppa efter
+Vart ljudet går
+Spelas på: %1$s
+Androids vanliga samplingsfrekvens: %1$s
+Frekvenser som den här utgången uppger: %1$s
+Antal kanaler: %1$s
+Baklänges
+Andra effekten
+Sortera efter
+Nyast först
+Äldst först
+Längst först
+Gör en egen effekt
+Lyssna medan du ändrar
+Lyssna på den översta inspelningen
+Röstens tonhöjd
+Gammal telefon
+Spara som min effekt
+Ändra en sparad effekt
+Ta bort en sparad effekt
+Byt namn eller korta
+Korta
+Från
+Till
+Inspelningen är för kort att korta.
+%1$s (kortad)
+%1$.1f s
+Ratten pulserar med musiken
+Vibrera med basen
+Spela melodin
+Du återvänder ofta till den här kurvan
+Flytta till en annan telefon med QR-kod
+Inställningar från text
+Rak
+Bas
+Djup
+Diskant
+Sång
+Rock
+Pop
+Hiphop
+R&B
+Jazz
+Blues
+Klassiskt
+Piano
+Akustiskt
+Folk
+Country
+Latin
+Dans
+Elektroniskt
+Heavy metal
+Lounge
+Litet rum
+Stort rum
+Sal
+Natt
+Av
+Lätt
+Medel
+Stark
+Temafärg
+Röd
+Orange
+Gul
+Grön
+Blå
+Lila
+Vit
+Av
+Glöd
+Pulserande glöd
+Slät
+Linjer
+Väv
+Prickar
+Liten
+Mellan
+Stor
+Närmaste
+Vänster
+Höger
+Rattar
+Staplar
+Rund ratt
+Stor stapel
+Normal
+Stor
+Extra stor
+Röd
+Orange
+Gul
+Lime
+Grön
+Havsgrönt
+Cyan
+Himmelsblått
+Blå
+Lila
+Rosa
+Rosenrött
+Mycket ljust
+Ljus
+Mellan
+Mörkt
+Mycket mörkt
+Effekten kallades.\nBara tystnaden svarade.\nPröva en annan väg.
+En sång utan vingar:\ntelefonen håller dörren hårt\noch säger inte varför.
+Basen skulle blomma.\nEn annan app kom förbi först\noch plockade blomman.
+Stilla vatten, ingen våg.\nReglaget rör sig, ljudet vilar.\nEn rad nedanför: varför.
+En sång du glömt är på väg att hitta dig.
+Den bästa volymen är den du slutar lägga märke till.
+Någon nära dig skulle också gilla den här låten. Fråga först.
+Tystnaden mellan två låtar hör också till albumet.
+Dina grannar tänker på dig. Sänk lite.
+I dag är en bra dag att höra ett album från början till slut.
+Mer bas löser det inte. Men det kan hjälpa.
+Snart hoppar du över en låt och ångrar dig.
+Vila öronen i tio minuter. De har burit dig långt.
+En ödla önskar dig allt gott.
+Nästa låt är bättre än den förra.
+Stora ting börjar vid 0 dB.
+Du kommer att nynna fel ord med stort självförtroende.
+En gammal favorit låter ny i andra hörlurar.
+Den som förstärker allt hör ingenting. Lämna lite tystnad.
+Ladda hörlurarna i kväll.
+Din lyckofrekvens är 440 Hz.
+Det tysta instrumentet längst bak har väntat på dig.
+Dansa som om den flytande knappen tittade på.
+Den här kakan innehåller inga kalorier och inga spårare.
+Basigt|bas|dunkande|slagkraftigt|trummor
+Djupt|sub|låg|muller
+Varmt|mysigt|fylligt
+Tydligt|röst|tal|sång|detalj|närvaro
+Ljust|diskant|vasst|krispigt|luftigt|glans
+Mjukt|milt|mörkt|försiktigt|len|avslappnat|sömn
+Lätt|tunt|smalt|burkigt
+Tyst|lugnt|låg volym
+Jämnt|rakt|neutralt|enkelt|naturligt
+Tal är svårt att förstå
+Höga toner hörs för svagt, som fåglar eller klockor
+Djupa toner hörs för svagt, som trummor
+Vassa ljud gör ont
+Ja, eller vet inte
+Vänster öra hör sämre
+Höger öra hör sämre
+Jag hör bara på ett öra

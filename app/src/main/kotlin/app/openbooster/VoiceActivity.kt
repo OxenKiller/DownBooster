@@ -83,7 +83,7 @@ class VoiceActivity : PageActivity() {
     private fun effectChoice(page: Int, title: Int, get: () -> VoiceEffect, set: (VoiceEffect) -> Unit) {
         button(page, { setting(title, label(get())) }) {
             val all = VoiceFx.entries + notes.effects
-            AlertDialog.Builder(this).setTitle(title)
+            Ask(this).setTitle(title)
                 .setSingleChoiceItems(all.map(::label).toTypedArray(), all.indexOf(get())) { dialog, i ->
                     set(all[i])
                     stopPlaying()
@@ -129,7 +129,7 @@ class VoiceActivity : PageActivity() {
 
     private fun pickOwn(title: Int, action: (OwnFx) -> Unit) {
         val all = notes.effects
-        AlertDialog.Builder(this).setTitle(title).setItems(all.map { it.name }.toTypedArray()) { _, i -> action(all[i]) }
+        Ask(this).setTitle(title).setItems(all.map { it.name }.toTypedArray()) { _, i -> action(all[i]) }
             .setNegativeButton(android.R.string.cancel, null).showHere()
     }
 
@@ -219,7 +219,7 @@ class VoiceActivity : PageActivity() {
             }
             action(R.id.voice_more, R.string.voice_more) { more(file) }
             action(R.id.voice_play, if (file == playing) R.string.stop else R.string.voice_play) { play(file) }
-                .setText(if (file == playing) R.string.stop else R.string.voice_play)
+                .text = say(if (file == playing) R.string.stop else R.string.voice_play)
             action(R.id.voice_save, R.string.save) { save(file) }
             action(R.id.voice_share, R.string.voice_share) { share(file) }
             action(R.id.voice_delete, R.string.delete) {
@@ -235,7 +235,7 @@ class VoiceActivity : PageActivity() {
 
     private fun more(file: File) {
         val names = arrayOf(say(R.string.rename), say(R.string.voice_trim))
-        AlertDialog.Builder(this).setTitle(nameOf(file)).setItems(names) { _, i ->
+        Ask(this).setTitle(nameOf(file)).setItems(names) { _, i ->
             if (i == 1) trim(file) else askName(R.string.rename, null, nameOf(file)) {
                 notes.rename(file, it)
                 listVoices()
@@ -282,7 +282,7 @@ class VoiceActivity : PageActivity() {
         bar(R.string.voice_trim_from, { from }) { from = it.coerceIn(0, to - 1) }
         bar(R.string.voice_trim_to, { to }) { to = it.coerceIn(from + 1, length) }
         shows.forEach { it() }
-        val dialog = AlertDialog.Builder(this).setTitle(R.string.voice_trim).setMessage(say(R.string.voice_trim_hint)).setView(box)
+        val dialog = Ask(this).setTitle(R.string.voice_trim).setMessage(say(R.string.voice_trim_hint)).setView(box)
             .setPositiveButton(R.string.save) { _, _ ->
                 val name = say(R.string.voice_trimmed, nameOf(file))
                 withFile({ voices.cut(file, from, to) }) {
@@ -300,7 +300,7 @@ class VoiceActivity : PageActivity() {
     }
 
     private fun confirm(title: Int, action: () -> Unit) {
-        AlertDialog.Builder(this).setTitle(title).setMessage(say(R.string.voice_delete_sure))
+        Ask(this).setTitle(title).setMessage(say(R.string.voice_delete_sure))
             .setPositiveButton(R.string.delete) { _, _ ->
                 action()
                 listVoices()

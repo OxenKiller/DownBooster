@@ -109,9 +109,7 @@ Den flytende knappen er slått av. Du kan slå den på igjen i Innstillinger.
 Den flytende knappen er skjult. Den kommer tilbake når du åpner DownBooster.
 En annen equalizer er også på for %1$s. Den legges oppå det du velger her, så innstillingene dine kan høres feil ut eller se ut til å ikke gjøre noe. Slå den av i innstillingene for %1$s, vanligvis under Equalizer, og spill av igjen.
 Dette sletter alle innstillinger, lagrede forvalg, vibrasjonsmønstre og stemmeopptak, og starter appen som om den nettopp ble installert. Dette kan ikke angres. Eksporter eller del først det du vil beholde. Androids tillatelser forblir som de er.
-Ingen annen enhet har sin egen lyd ennå. Bluetooth- og USB-enheter legges til når du endrer lyden mens de spiller.
 Slette lyden som er lagret for denne enheten? Neste gang starter den med den generelle lyden din for typen.
-Dette erstatter alle innstillingene og forvalgene dine med dem i filen. Taleopptak slettes, og forsterkeren slås av.
 Tydelige stemmer er på, og equalizeren også
 Velg noen forvalg først, under Knapper og bevegelser.
 Neste forvalg går gjennom disse, ett etter ett. Du finner det som flis, som knapp og når du holder på appens ikon.

@@ -2,7 +2,6 @@
 package app.openbooster
 
 import android.Manifest
-import android.app.AlertDialog
 import android.content.pm.PackageManager
 import android.os.Bundle
 import android.view.View
@@ -33,7 +32,7 @@ class CustomizeActivity : BoostPage() {
             first.getOrNull(it)?.let { tab -> say(tab.label) } ?: say(R.string.first_in_row)
         }
         val parts = group(page, "parts", R.string.parts, R.drawable.ic_boost) { say(R.string.parts_about) }
-        val shapes = resources.getStringArray(R.array.boost_shapes)
+        val shapes = list(R.array.boost_shapes)
         choice(parts, R.string.section_knob, listOf(0, 1), { if (Options.boostBar) 1 else 0 }, { Options.boostBar = it == 1 }) { shapes[it] }
         choice(parts, R.string.knob_style, KnobStyle.entries.indices.toList(), { Looks.knob.ordinal }, {
             Looks.knob = KnobStyle.entries[it]
@@ -84,9 +83,9 @@ class CustomizeActivity : BoostPage() {
         val rows = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
         findViewById<ViewGroup>(parts).addView(rows)
         eqList = rows
-        val styles = resources.getStringArray(R.array.eq_dial_styles)
+        val styles = list(R.array.eq_dial_styles)
         choice(page, R.string.section_bass, listOf(0, 1), { if (Options.eqBars) 1 else 0 }, { Options.eqBars = it == 1 }) { styles[it] }
-        val sizes = resources.getStringArray(R.array.panel_sizes)
+        val sizes = list(R.array.panel_sizes)
         choice(page, R.string.eq_size, sizes.indices.toList(), { Options.eqSize }, { Options.eqSize = it }) { sizes[it] }
         button(page, { say(R.string.customize_reset) }, { Options.eqParts != EqPart.entries || Options.eqBars || Options.eqSize != 1 }) {
             Options.eqParts = EqPart.entries
@@ -144,7 +143,7 @@ class CustomizeActivity : BoostPage() {
 
     private fun setSpectrum(on: Boolean) {
         if (!on || canListen()) return useSpectrum(on)
-        AlertDialog.Builder(this)
+        Ask(this)
             .setTitle(R.string.spectrum)
             .setMessage(say(R.string.spectrum_explanation))
             .setPositiveButton(R.string.go_on) { _, _ ->

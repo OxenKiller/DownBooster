@@ -1,7 +1,6 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 package app.openbooster
 
-import android.app.AlertDialog
 import android.content.ActivityNotFoundException
 import android.content.Context
 import android.content.Intent
@@ -75,7 +74,7 @@ class ThemeActivity : BoostPage() {
         max = if (label == R.string.accent) Accent.HUES else Accent.SHADES - 1
         value = start
         fun name(it: Int) = if (label == R.string.accent) hueName(it * 360 / Accent.HUES, it == Accent.HUES)
-            else resources.getStringArray(R.array.shade_names)[it]
+            else list(R.array.shade_names)[it]
         text = "${start + 1}"
         spoken = name(start)
         onSlide = {
@@ -147,7 +146,7 @@ class ThemeActivity : BoostPage() {
     private fun use(theme: ThemeFile) {
         if (isFinishing || isDestroyed) return
         if (!Theme.hasOwn(this)) return apply(theme)
-        AlertDialog.Builder(this)
+        Ask(this)
             .setTitle(R.string.theme_own)
             .setMessage(say(R.string.theme_replace))
             .setPositiveButton(R.string.theme_replace_yes) { _, _ -> apply(theme) }
@@ -211,4 +210,4 @@ class ThemeActivity : BoostPage() {
 
 /** A color in words, for [degrees] around the color wheel. */
 fun Context.hueName(degrees: Int, gray: Boolean = false): String =
-    if (gray) say(R.string.gray) else resources.getStringArray(R.array.hue_names).let { it[(degrees + 15) / 30 % it.size] }
+    if (gray) say(R.string.gray) else list(R.array.hue_names).let { it[(degrees + 15) / 30 % it.size] }

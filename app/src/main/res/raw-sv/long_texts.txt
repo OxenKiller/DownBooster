@@ -109,9 +109,7 @@ Den flytande knappen är avstängd. Du kan slå på den igen i Inställningar.
 Den flytande knappen är dold. Den kommer tillbaka när du öppnar DownBooster.
 En annan equalizer är också på för %1$s. Den läggs ovanpå det du väljer här, så inställningarna kan låta fel eller verka utan effekt. Stäng av den i inställningarna för %1$s, oftast under Equalizer, och spela igen.
 Detta raderar alla inställningar, sparade förinställningar, vibrationsmönster och röstinspelningar och startar sedan appen som om den vore nyinstallerad. Det går inte att ångra. Exportera eller dela först det du vill behålla. Android-behörigheter ändras inte.
-Ingen annan enhet har ett eget ljud än. Bluetooth- och USB-enheter läggs till när du ändrar ljudet medan de spelar.
 Ta bort ljudet som sparats för den här enheten? Nästa gång börjar den med ditt allmänna ljud för sin typ.
-Det här ersätter alla dina inställningar och förinställningar med dem i filen. Röstinspelningar tas bort och förstärkaren stängs av.
 Tydliga röster är på, och equalizern också
 Välj några förinställningar först, under Knappar och gester.
 Nästa förinställning går igenom dessa, en efter en. Du hittar den som snabbruta, som knapp och när du håller inne appens ikon.

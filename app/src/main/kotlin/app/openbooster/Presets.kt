@@ -174,7 +174,7 @@ object Presets {
         from?.let { if (it.bands === bands && it.curves === curves && it.language == language) return list }
         from = From(bands, curves, language)
         list = curves.map { (name, eq) -> Preset(OWN + name, name, "", null, Eq.adapt(eq, bands), bands) } +
-            c.resources.getStringArray(R.array.eq_presets).mapIndexed { i, name ->
+            c.list(R.array.eq_presets).mapIndexed { i, name ->
                 Preset("${OURS}eq$i", name, "", Shelf.MUSIC, Eq.preset(i, bands), bands)
             } +
             Ready.ALL.map { Preset(OURS + it.key, c.say(it.name), c.say(it.about), it.shelf, it.curve(bands), bands) }

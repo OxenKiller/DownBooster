@@ -1,0 +1,1134 @@
+reproduktor
+kabelová sluchátka
+Bluetooth
+Zapnuto: %1$s
+Vypnuto: %1$s
+Poslechnout originál
+Poslechnout zesílené
+%1$+.1f dB
+%1$d%%
+%1$s Hz
+%1$s kHz
+Hlasitost médií
+Méně: %1$s
+Více: %1$s
+Název
+Kopírovat křivku
+Vložit křivku
+Křivka zkopírována
+Ve schránce není křivka GraphicEQ.
+Zesílení basů
+Virtualizér
+Maximální zesílení
+Časovač vypnutí
+%1$d min
+%1$s: %2$s
+Zesílení vypnuto
+Zesílení %1$+.1f dB
+%1$s, vypne se za %2$d min
+Vypnout
+Ovládání zesílení
+Metoda zesílení
+Automatická
+Standardní (LoudnessEnhancer)
+Pokročilá (DynamicsProcessing)
+Používá se: %1$s.
+Slyšíte zesílení?
+Ano
+Ne, změnit metodu
+Spustit test zvuku
+Zastavit
+Aktuální úroveň
+Originál
+Zesílené
+Zapněte zesílení a pak spusťte test.
+Naměřeno: %1$s, nastaveno: %2$s.
+Zesílení funguje.
+Test zvuku potřebuje mikrofon.
+Dobře, děkuji!
+Přepnuto na jinou metodu
+Nastavit %1$s
+Nastavím ručně
+Omlouváme se, tento telefon potřebuje opravu
+Teď ne
+Nahlásit problém
+Kopírovat
+Otevřít GitHub
+Hlášení zkopírováno
+Nad +12 dB se dostanete po otevření aplikace.
+Plovoucí tlačítko
+Překročit +12 dB?
+Povolit
+Zůstat na +12 dB
+Moje uložené předvolby
+Importovat předvolby
+Exportovat předvolby
+Použít
+Nahradit aktuální křivkou
+Přejmenovat
+Zatím nemáte uložené předvolby.
+Tento název už má jiná předvolba.
+Tento soubor se nepodařilo použít.
+Předvolby exportovány
+Importované předvolby: %1$d
+Hluboké basy
+Informace: %1$s
+Jasné hlasy
+Zesílení pozastaveno
+Zapnout
+Zastavit
+Pamatovat si zesílení
+Síla basů
+Síla vibrací
+Černá a červená
+Světlý
+Tmavý
+Světlý nebo tmavý podle telefonu
+Jazyk
+Stejný jako telefon
+Sloupce spektra
+Pokračovat
+Otázky a odpovědi
+Oprávnění
+Zdrojový kód
+Licence: AGPL-3.0-or-later
+Volitelné. Jen pro plovoucí tlačítko.
+Přidal Android, aplikace ho nepoužívá.
+Tipy pro tento telefon
+Nastavení aplikace
+Spouštění na pozadí
+Plovoucí tlačítko
+Média
+Hrající aplikace
+Vyzvánění
+Oznámení
+Budík
+Hovor
+Aplikace
+Otevřít
+Pozastavit nebo obnovit zesílení
+Zesílení %1$s
+Hlasitost: %1$s
+Odebrat: %1$s
+Vybírat aplikace k zesílení
+Dosáhnout na více aplikací
+Přístup k údajům o využití
+Kopírovat příkaz
+Příkaz zkopírován
+Pro aplikace bez vlastní volby.
+Přidat aplikaci
+Právě hraje
+Zobrazit panel
+Tlačítka hlasitosti
+Otevírat tento panel tlačítky hlasitosti
+Zkratky tlačítek hlasitosti
+Posuvníky
+Dvojitý posuvník
+Povolit přístup k režimu Nerušit
+Vzhled panelu
+Barva
+Světlo
+Textura
+Velikost
+Strana
+Posunout nahoru: %1$s
+Posunout dolů: %1$s
+Přidat: %1$s
+Krok tlačítek zesílení
+Krok tlačítek hlasitosti
+Ztlumit média v tichém režimu
+Zisk v dB
+Počet pásem
+Pásma telefonu (%1$d)
+Časová osa vibrací
+Pauza
+Slabě
+Středně
+Silně
+Vyzkoušet
+Vymazat
+Upravit
+Nejdřív něco nakreslete.
+Zatím nemáte uložené vzory.
+Když se zesílení zapne
+Když se zesílení vypne
+Když zesílení dosáhne limitu
+Nahrát
+Zastavit nahrávání
+Efekt
+Žádný
+Robot
+Hluboký
+Vysoký
+Ozvěna
+Lo-fi
+%1$s (%2$d:%3$02d)
+Přehrát
+Nahrávka uložena
+Měnič hlasu potřebuje mikrofon.
+Smazat všechny nahrávky
+Tuto akci nelze vrátit.
+Přehrává vzory vibrací, které vytvoříte.
+Zpět na původní rozložení
+Ovladač zesílení
+Rychlá tlačítka hlasitosti
+Lišta přehrávače dole
+Basy a virtualizér
+Předvolby ekvalizéru
+Tlačítka panelu
+Vybrat všechny aplikace
+Použít změny
+Vypnout a vše obnovit
+hraje souběžně
+zatím nepoužito
+bude obnoveno
+Hotovo
+Hotovo
+Použít Shizuku
+Ptát se před překročením +12 dB
+Zesílení
+Maximum, basy, metoda
+Hlasitost
+Tichý režim, velikost kroků
+Aplikace a nástroje
+Plovoucí ovládání
+Vzhled
+Jazyk, motiv, rozložení stránky, vibrace
+Nápověda a informace
+Další možnosti ekvalizéru
+Vybrat a seřadit
+Barva, světlo, textura, velikost, strana
+Otevření panelu, přeskakování skladeb
+Rozbaleno
+Sbaleno
+Jak dosáhnout na více aplikací
+Uspořádat karty a stránku Zesílení
+Tlačítka hlasitosti ovládají otevřenou aplikaci
+Karty
+Pořadí: Zesílení, Ekvalizér a Test
+Stránka Zesílení
+Časovač vypnutí a pamatování zesílení
+Časovač: %1$s · Pamatovat: %2$s
+Zapnuto
+Hlasitost
+Černá AMOLED
+Barvy tapety
+Půlnoc
+Les
+Švestka
+Západ slunce
+Krémová
+Můj motiv
+Pozadí a hlavní barva
+Pozadí
+Černá AMOLED
+Černé se šedými kartami
+Tmavě šedé
+Půlnoční modrá
+Lesní zelená
+Švestka
+Káva
+Světlý
+Krémová
+Barvy tapety, tmavé
+Barvy tapety, světlé
+Hlavní barva
+Odstín
+Vlastní
+Posuvníky pásem
+Jemně doladit jedno pásmo
+Výška posuvníků pásem
+Uspořádat stránku Ekvalizér
+Části stránky
+Přesuňte je, skryjte nebo vraťte
+Karty
+Tlačítka a prázdné lišty
+Okraje karet
+Text
+Malý text
+Text na hlavní barvě
+Pozadí panelu
+Tlačítka a prázdné lišty panelu
+Lišty a světlo panelu
+Text panelu
+Pozadí plovoucího tlačítka
+Okraj plovoucího tlačítka
+Text plovoucího tlačítka
+Pozadí widgetu
+Text widgetu
+Úroveň zesílení ve widgetu
+Barvy panelu a tlačítka (hex)
+Barvy ovladačů a lišt (hex)
+Barvy tlačítka a widgetu (hex)
+Vrátit všechny barvy na automatické
+Automatická
+Tón
+Sytost
+Jas
+Dobře čitelné.
+Klepnutím přehrajete hudbu
+Právě hraje
+Hotový motiv
+Barvy stránky (hex)
+Pozadí, karty, tlačítka a text
+Zesílení, basy, ekvalizér a spektrum
+Panel zvuku, plovoucí tlačítko a widget
+Prozatím skrýt
+Vypnout
+Otevřít %1$s
+Moje uložené vzory
+Použít jazyk telefonu
+Resetovat aplikaci
+Smazat a restartovat
+Vyvážení
+Vlevo %1$d %%
+Vpravo %1$d %%
+Střed
+Uložit všechna nastavení
+Obnovit nastavení
+Nastavení uloženo
+Nahradit a restartovat
+Kruh
+Zaoblený čtverec
+Čtverec
+Kapka
+Pozastavit zesílení
+Malá
+Normální
+Podrobné
+Otevře aplikaci
+Otevře panel zvuku
+Nic
+Ztlumit nebo zapnout média
+Zobrazit vše
+Skrýt podrobnosti
+Nezobrazovat
+DownBooster je zapnutý
+Pozastavit hudbu
+Tento telefon neumí zvýraznit hlasy.
+Jasné hlasy zapnuty
+Jasné hlasy vypnuty
+Zesílení a ekvalizér se zastaví.
+Předvolby k přepínání
+Podržet: originál
+Nejdřív zapněte zesílení.
+Změnit toto tlačítko
+Hodnota od 0 do 200
+Ptát se před vypnutím
+Tvar, klepnutí, přejetí, místo
+Tvar
+Viditelnost v klidu
+Plně
+Dvojité klepnutí
+Přejetí pro předvolby
+Vlastní místo v každé aplikaci
+Oznámení
+Velikost, tlačítka, zamykací obrazovka
+Velikost
+Klepnutí na něj
+Na zamykací obrazovce
+Vypnout za 30 min
++10 min
+Dlaždice a widgety
+Podržení dlaždice, průhledné widgety
+Podržení dlaždice otevře aplikaci
+Gesta
+Zatřesení, položení displejem dolů
+Zatřesením ztlumit
+Položit displejem dolů
+Obě tlačítka hlasitosti
+Malý ekvalizér
+Zamknout rozložení
+Zůstává otevřený
+%1$d s
+používá se
+Zkopírovat sem
+Časovač nechá skladbu dohrát
+Basy
+Hlasy a nástroje
+Výšky
+%1$s, %2$s
+Dunění
+Úder
+Plnost
+Zřetelnost
+Jiskra
+mnohem víc
+znatelně víc
+o něco víc
+mnohem méně
+znatelně méně
+o něco méně
+%1$s, %2$s: %3$s
+Rovný
+Křivka ekvalizéru: %1$s
+Znovu
+Levé ucho
+Pravé ucho
+Nástroje křivky
+Vysvětlit tuto křivku
+Porovnat s jinou křivkou
+Posledních 20 křivek
+Změnit celou křivku
+Vzít jen část jiné křivky
+Zamknout pásma
+Posouvat pásma společně
+Zvláštní křivky pro levé a pravé
+Jedna křivka pro obě uši
+Zobrazení a velikost kroku
+Čárkovaná čára: %1$s
+Porovnat
+Poslechnout druhou křivku
+Ukončit porovnání
+Vaše křivka
+Vyhladit
+O polovinu slabší
+Vzhůru nohama
+Prohodit basy a výšky
+Všechna pásma na 0
+Převzít z
+Žádný
+Kroky po 0,1 dB
+Barvy pro basy, hlasy a výšky
+Čára toho, co telefon opravdu hraje
+Zobrazit hudbu ve sloupcích
+Nalezené přesné filtry: %1$d
+Použít jako korekci sluchátek
+Použít jako přesné body (nahradí vaše)
+Přizpůsobit pásmům ekvalizéru (méně přesné)
+žádná
+vypnuto
+Používat korekci
+Zatím žádná korekce.
+Vložit zkopírovanou korekci
+Vybrat soubor
+Odstranit korekci
+Moje sluchátka
+Bod
+žádná
+%1$d, na %2$s, %3$s
+%1$s, tón %2$s
+Přidat bod
+Odstranit tento bod
+Tvar
+Kopec
+Vše pod
+Vše nad
+Poloha
+Síla
+Šířka
+Úzký (Q %1$.1f)
+Střední (Q %1$.1f)
+Široký (Q %1$.1f)
+Držet body na hudebních tónech
+Úroveň všeho
+Co vám vadí nejvíc?
+Je ještě něco?
+Ekvalizér je vypnutý. Zapnout
+Tím se změní:
+%1$s: z %2$d %% na %3$d %%
+Ano, ponechat
+Ještě trochu
+To už je moc
+Ne, vrátit zpět
+Ponecháno
+Vráceno jako dřív
+Vrátit všechny zdejší změny
+Moc duní
+Zahuhlané nebo nejasné
+Málo basů
+Hlasy jsou moc tiché
+Moc tenké
+Jako z telefonu
+Moc ostré nebo únavné
+Sykavky syčí
+Moc tupé
+Lépe vidět a ovládat
+Vysoký kontrast
+Ukazatele v modré a oranžové
+Velikost ovládacích prvků
+Karty a vypínač dole
+Dva sloupce na širokých displejích
+Přejíždět mezi kartami
+Nejdřív zesílení v procentech
+Vždy ukazovat desetiny zesílení
+Rozbalit všechny karty
+Sbalit všechny karty
+Otevře se první
+První karta
+Šedá
+Červený ještěr
+Zelená obrazovka
+Jantarová obrazovka
+Kapesní hra
+Neonová noc
+Černá s červenými linkami
+Den a noc
+Měnit s telefonem
+Ve světlém režimu
+V tmavém režimu
+Vzít barvy z obrázku
+Uložit motiv do souboru
+Načíst motiv ze souboru
+Motiv uložen.
+Nahradit
+Ikona a doplňky
+Ikona aplikace
+Váš telefon jinou ikonu nepovolil.
+Sloupce na červené
+Sloupce na bílé
+Deska
+Ještěr
+Spí
+Bdí
+Chrání si uši
+Zvláštní dny
+Krátký úvodní obrázek
+Styl ovladačů
+Standardní
+Tenký prstenec
+Neon
+Deska
+Sýr
+Stočený ještěr
+Zářící trubice
+Obraz spektra
+Lišty
+Vlna
+Tečky
+Lávová lampa
+Noční město
+Sonar
+Špička a průměr
+Ručička
+Sopka
+Tančící ještěr
+Ještěří orchestr
+Vroucí hrnec
+Souboj s bossem
+Počasí
+TICHO
+Špička
+Průměr
+Zábava
+Nic z toho není potřeba
+Jede až do 11
+%1$.1f z 11
+Zvuk posuvníků a ovladačů
+Cvaknutí
+Klávesa
+Jemný
+Chce namazat
+Statistiky a ocenění
+Zobrazovat statistiky a ocenění
+Zesílení zapnuté: %1$d h %2$d min
+Počet zapnutí: %1$d
+Sušenky štěstí: %1$d
+Pohlazení ještěra: %1$d
+Smazat vše
+Nové ocenění: %1$s
+★ %1$s: %2$s
+☆ %1$s: %2$s
+Nazdar
+zapněte zesílení
+Štamgast
+zapněte ho 50krát
+Jedno album
+celkem jedna hodina
+Den a noc
+celkem 24 hodin
+Mlsoun
+otevřete 10 sušenek štěstí
+Přítel ještěrů
+pohlaďte ještěra 25krát
+Konfety za nové ocenění
+Malá překvapení
+Sousedé byli informováni.
+Problémy jako haiku
+Otevřít sušenku štěstí
+Vaše věštba
+Jít poslouchat
+Otevřít mou hudbu
+Žádná hudební aplikace nenalezena.
+Titulky
+Hudba
+Řeč, filmy a hry
+Místa a situace
+Zvukové efekty
+Jen pro zábavu
+Podcast
+Jasnější řeč, méně dunění
+Audiokniha
+Měkký hlas pro dlouhý poslech
+Film
+Čisté dialogy s trochou hloubky
+TV
+Hra
+Údery a drobné detaily
+Kroky
+Déšť
+Auto
+Vynikne nad hlukem silnice
+Venku
+Vynikne nad větrem a dopravou
+Sprcha
+Vynikne nad šuměním vody
+Tichý pokoj
+Telefon v hrnku
+Telefon displejem dolů
+Tlustý obal
+Malý Bluetooth reproduktor
+Vynechá basy, které nezahraje
+Staré rádio
+Jen středy, jako ze starého rádia
+Vedlejší pokoj
+Jako by hudba hrála za zdí
+Pod vodou
+Jako byste byli pod vodou
+Tátova hlasitost
+„Ztlum to!“
+Knihovník
+Pšššt.
+Výtah
+Merkur
+Venuše
+Země
+Mars
+Jupiter
+Saturn
+Uran
+Neptun
+Vymyšlené. Hudbu tam nikdo neslyšel.
+Bez ikony
+Sluchátka
+Reproduktor
+Nota
+Film
+Kniha
+Herní ovladač
+Dům
+Měsíc
+Srdce
+Hlavní barva aplikace
+Červená
+Oranžová
+Žlutá
+Zelená
+Modrá
+Fialová
+Růžová
+Nejlepší pro
+Cokoli
+Pro reproduktory
+Pro sluchátka
+Moje pořadí
+Naposledy použité
+Oblíbené
+Předvolba dne
+Moje předvolby
+Archiv
+Více: %1$s
+Přidat k oblíbeným
+Odebrat z oblíbených
+Poslechnout 5 sekund
+Sdílet jako text nebo QR kód
+Přesunout do archivu
+Vrátit z archivu
+Poznámka
+Třeba kde ji používáte
+Ikona a barva
+Složka
+Bez složky
+Nová složka
+Smíchat s jinou předvolbou
+Smíchat %1$s s
+%1$s a %2$s
+Nastavit jen křivku ekvalizéru
+Nastaví i basy a hlasy
+%1$s a %2$s
+Posunout nahoru
+Posunout dolů
+Překvapte mě
+Přidat z textu
+Předvolba zkopírována
+Přidat
+Přidáno: %1$s
+Přidaná předvolba
+Vybrat několik
+Vybráno: %1$d
+Změnit pořadí
+Podobná hlasitost (odhad)
+Měnit postupně
+Smazáno: %1$s
+Smazané předvolby: %1$d
+Sdílet text
+QR kód: %1$s
+Jak fungují předvolby
+Proč se zvuk změnil?
+Zvolili jste scénu „%1$s“
+%1$s, %2$s
+Zpět na váš zvuk
+Zesílení do %1$s
+Zkouší se: %1$s
+Během hovoru pozastaveno
+Dětský zámek je zapnutý
+Vypnuto, protože nic nehrálo
+kvůli: %1$s
+kvůli druhu zvuku: %1$s
+protože hraje na: %1$s
+od %1$s do %2$s
+Moje scény
+Hotové scény
+Auto, přednáška, audiokniha, večírek a další
+Uložit současný zvuk jako scénu
+Scéna uložena
+Tento název už má jiná scéna.
+Nedávno použité: %1$s
+Nahradit současným zvukem
+Smazaná scéna
+Co si má pamatovat?
+Ekvalizér, basy a efekty
+Hlasitost vyzvánění, oznámení a budíku
+Vyberte aspoň jednu věc.
+Přednáška
+Vážná hudba
+Večírek
+Šepot
+Naslouchadla
+Pravidla
+Měnit zvuk podle aplikace, zařízení či času
+Všechna pravidla jsou pozastavena
+Teď: %1$s
+Pozastavit všechna pravidla
+Přidat pravidlo
+%2$s, %1$s
+Změnit: %1$s
+Vyzkoušet na 10 sekund
+Zapnout toto pravidlo
+Vypnout toto pravidlo
+Změnit, co dělá
+Toto pravidlo už máte.
+Když hraje aplikace
+Pro druh zvuku
+Když se připojí zařízení
+V určitou denní dobu
+Hudba
+Filmy a videa
+Řeč
+Hry
+Od
+Do
+Ve které dny začíná?
+Vyberte aspoň jeden den.
+Co má udělat?
+Nastavit hlasitost médií
+Hlasitost médií %1$d %%
+Bez zesílení
+Jen na chvíli
+Zesílení na čas, režim hosta
+Zesílení na určitý čas
+Na jak dlouho?
+Ukončit zesílení hned (zbývá %1$d min)
+Režim hosta
+Režim hosta je zapnutý
+Hovory, hlasitost a připomínky
+Pozastavit během hovorů
+Zesílení pro každou hlasitost médií
+Připomenout odpočinek uší po
+Když nic nehraje
+Připomenout
+Vypnout zesílení
+Nic nehrálo
+Připomínky
+Měkčí výšky
+Čas na krátkou pauzu?
+Zesílení je stále zapnuté
+Dětský zámek a limity
+Omezit zesílení, třeba i s PIN
+Dětský zámek je zapnutý
+Zapnout dětský zámek
+Vypnout dětský zámek
+Nejvyšší zesílení pro dítě
+Dětský zámek je zapnutý. Pravidla čekají.
+PIN
+Zvolte PIN
+Zadejte PIN znovu
+Dětský zámek je zapnutý
+Pro pokračování zadejte PIN.
+PIN má aspoň 4 číslice.
+To není správný PIN.
+Příliš mnoho pokusů. Počkejte %1$d sekund.
+Tato scéna dovoluje nejvýše %1$s.
+až %1$s
+sdílí s ostatními: %1$d
+Nejvyšší zesílení
+Bez vlastního limitu
+Zkopírovat zvuk z jiného zařízení
+Sdílet jeden zvuk s jiným zařízením
+Zatím tu není jiné zařízení.
+Vrátit každému zařízení vlastní zvuk
+Zvuk pro nová zařízení
+Obecný zvuk pro daný typ
+Zvuk, který mám teď
+Beze změn zvuku
+Příkazy z jiných aplikací
+Pro Tasker a podobné aplikace
+Povolit příkazy
+Zkopírovat klíč
+Klíč zkopírován
+Příkaz z jiné aplikace: %1$s
+Co je nového
+Hledat v nastavení
+Žádné nastavení nenalezeno. Zkuste jiné slovo.
+Pomoc se sluchem
+Snadné nastavení, jedno ucho, odpočinek uší
+Záloha a změny
+Obvykle: %1$s\nTeď: %2$s
+(obvykle %1$s)
+Vrátit
+Nastavení jako text
+Zvuk pro: %1$s
+Žádná aplikace v telefonu neumí přijmout text.
+Jazyk jen této aplikace.
+Barvy aplikace.
+Zapnuto: +6,0 dB. Vypnuto: +6 dB.
+Jednoduchý režim
+Zobrazit vše
+Méně pohyblivých obrázků
+Pořád nic?
+Hlasitost médií je na nule.
+Nastavit hlasitost médií na %1$d %%
+Hlasitost médií je velmi nízká.
+Neztlumovat v tichém režimu
+Otevřít nastavení Bluetooth
+Teď nehraje žádná aplikace.
+Stisknout přehrát
+Dát vyvážení na střed
+Srovnat ekvalizér
+Použít %1$s, začít na 0 dB
+Obnovit zesílení
+Přehrát krátký zkušební tón
+Otevřít nastavení zvuku telefonu
+Restartovat efekty
+Efekty se vytvářejí znovu…
+Záznam pádů
+Žádný pád nebyl zaznamenán.
+Bezpečný start
+Spustit normálně
+Zůstat v bezpečném startu
+Dřívější nastavení
+%1$s, před aktualizací
+%1$s, před obnovením
+Heslo
+Heslo (nepovinné)
+Heslo znovu
+Tento soubor má heslo.
+Špatné heslo, nebo je soubor poškozený.
+Uložené předvolby ekvalizéru: %1$d
+Volby pro jednotlivé aplikace: %1$d
+Vzhled a vibrace (nastavení: %1$d)
+Všechno ostatní (nastavení: %1$d)
+Nepoužitelné a vynechané: %1$d
+V této záloze nejsou žádná nastavení.
+Váš telefon byl aktualizován
+První kroky
+Krok %1$d z %2$d
+Přeskočit
+Krátký návod ke sdílení
+Snadné nastavení
+Co je pro vás těžké?
+Slyší obě uši stejně dobře?
+Pak není třeba nic měnit.
+Je to lepší?
+Ponechat
+Poslech jedním uchem
+Připomínat odpočinek uší
+Zpět do normálu
+Vše vrátit
+Slabé
+Střední
+Silné
+Tiché a hlasité
+Jasné hlasy, mírně
+Jasné hlasy, středně
+Jasné hlasy, silně
+Jen mluvené slovo
+Filmový večer
+Stálá hlasitost
+Zvýraznit tichá místa
+Změkčit ostré zvuky
+Zabarvení
+Neutrální
+Teplý nebo jasný
+Teplý %1$d %%
+Jasný %1$d %%
+Plnost
+Méně zahuhlané %1$d %%
+Plnější %1$d %%
+Vzdušnost
+Vyčistit
+Dunění
+Stará nahrávka
+Detaily basů
+Pevné basy
+Basy sahají asi po
+Méně basů s rostoucím zesílením
+Plnější basy při nízké hlasitosti
+Šířka
+Pro hluboké tóny, hlasy a vysoké tóny
+Hluboké tóny
+Hlasy
+Vysoké tóny
+Zesilovat pomalu
+Po dlouhém poslechu zesílení snížit
+Po %1$d min
+Zesílení je teď %1$s.
+Ochrana proti praskání
+Limiter
+Jemný
+Normální
+Hlasitý
+Udělat místo pro ekvalizér
+Pro odborníky
+Náběh
+Doběh
+%1$.0f ms
+%1$.0f až %2$.0f Hz
+%1$s: odpočívá, nic se nezesiluje
+Zastavit všechny zvuky
+Spustit
+Hlasitost
+Zatím nic.
+Nejdřív zapněte zesílení.
+neznámé
+%1$d ms
+Vlevo a vpravo
+Vlevo
+Vpravo
+Obě strany
+Otevřít nastavení přístupnosti
+Tóny
+Co přehrát
+Stálý tón
+Přejezd od hlubokých k vysokým
+Klesající bas
+Najít drnčení
+Voda v reproduktoru
+Zůstat tady
+Výška
+Nejvyšší užitečné zesílení
+Zkouší se %1$s.
+Zesílení %1$s: skutečně %2$s
+Nastavit %1$s jako maximum
+Použít tuto křivku
+Ekvalizér byl změněn.
+Vyladit reproduktor
+Porovnat svůj sluch
+Slyším to
+Kolo %1$d z %2$d
+Před a po
+Nahrát obojí
+Nahrávat mikrofonem?
+Nahrává se. Buďte prosím potichu.
+Přehrát bez zesílení
+Přehrát se zesílením
+Zpoždění Bluetooth
+Změřit mikrofonem
+Poslouchá se reproduktor telefonu.
+Světlo
+Spustit světlo a pípání
+Zpoždění
+Poslech předvoleb
+Předvolba
+Přehrát originál
+Přehrát s předvolbou
+Použít tuto předvolbu
+První
+Druhý
+Přehrát první
+Přehrát druhý
+%1$s: ekvalizér vypnutý
+Trénink sluchu
+Přehrát změněnou verzi
+Hluboké basy (%1$s)
+Horní basy (%1$s)
+Středy (%1$s)
+Prezence (%1$s)
+Výšky (%1$s)
+Správně %1$d z %2$d.
+Správně!
+Bylo to %1$s.
+Další otázka
+Hraní s hudbou
+Méně basů
+Méně hlasů
+Hotovo. Pusťte si hudbu.
+Vrátit můj ekvalizér
+Metronom a ladicí tón
+Držet rytmus a ladit nástroje
+Spustit metronom
+Úderů za minutu
+Dob v taktu
+Spustit ladicí tón
+Tón
+A je naladěno na
+Malá klaviatura
+Zahrajte si pár tónů
+Zvuk
+Oktáva
+Jemný
+Varhany
+Drnkaná struna
+Jemný šum
+Druh
+Hluboký, jako vzdálený vítr
+Vyrovnaný, jako déšť
+Jasný, jako vodopád
+Zastavit po
+Kam jde zvuk
+Hraje na: %1$s
+Obvyklá vzorkovací frekvence Androidu: %1$s
+Frekvence hlášené tímto výstupem: %1$s
+Počty kanálů: %1$s
+Pozpátku
+Druhý efekt
+Seřadit podle
+Od nejnovějších
+Od nejstarších
+Od nejdelších
+Vytvořte si vlastní efekt
+Poslouchat během úprav
+Poslouchat horní nahrávku
+Výška hlasu
+Starý telefon
+Uložit jako můj efekt
+Upravit uložený efekt
+Smazat uložený efekt
+Přejmenovat nebo zkrátit
+Zkrátit
+Od
+Do
+Nahrávka je na zkrácení příliš krátká.
+%1$s (zkráceno)
+%1$.1f s
+Ovladač pulzuje s hudbou
+Vibrovat s basy
+Přehrát melodii
+K této křivce se stále vracíte
+Přenést do jiného telefonu QR kódem
+Nastavení z textu
+Rovný
+Basy
+Hluboký
+Výšky
+Zpěv
+Rock
+Pop
+Hip hop
+R&B
+Jazz
+Blues
+Klasika
+Klavír
+Akustická
+Folk
+Country
+Latina
+Taneční
+Elektronická
+Heavy metal
+Lounge
+Malá místnost
+Velká místnost
+Sál
+Noc
+Vypnuto
+Slabé
+Střední
+Silné
+Barva motivu
+Červená
+Oranžová
+Žlutá
+Zelená
+Modrá
+Fialová
+Bílá
+Vypnuto
+Záře
+Pulzující záře
+Hladká
+Čáry
+Tkanina
+Tečky
+Malá
+Střední
+Velká
+Nejbližší
+Vlevo
+Vpravo
+Otočné ovladače
+Lišty
+Kulatý ovladač
+Velká lišta
+Normální
+Velká
+Extra velké
+Červená
+Oranžová
+Žlutá
+Limetková
+Zelená
+Mořská zelená
+Azurová
+Nebesky modrá
+Modrá
+Fialová
+Růžová
+Růžově červená
+Velmi světlé
+Světlo
+Střední
+Tmavý
+Velmi tmavé
+Efekt byl vyzván.\nOdpovědělo jen ticho.\nZkuste to jinak.
+Píseň bez křídel:\ntelefon drží dveře\na neřekne proč.
+Basy měly kvést.\nJiná appka přišla dřív\na utrhla květ.
+Hladina bez vln.\nPosuvník jede, zvuk spí.\nŘádek pod tím: proč.
+Zapomenutá píseň si vás brzy najde.
+Nejlepší hlasitost je ta, kterou přestanete vnímat.
+Někomu poblíž by se ta píseň taky líbila. Nejdřív se zeptejte.
+I ticho mezi dvěma skladbami patří k albu.
+Sousedé na vás myslí. Trochu to ztlumte.
+Dnes je dobrý den poslechnout si album od začátku do konce.
+Víc basů to nevyřeší. Ale může to pomoct.
+Brzy přeskočíte píseň a budete toho litovat.
+Dopřejte uším deset minut klidu. Donesly vás daleko.
+Ještěr vám přeje vše dobré.
+Další písnička je lepší než ta předchozí.
+Velké věci začínají na 0 dB.
+S velkou jistotou budete broukat špatná slova.
+Stará oblíbená zní v jiných sluchátkách nově.
+Kdo zesiluje vše, neslyší nic. Nechte trochu ticha.
+Dnes večer si nabijte sluchátka.
+Vaše šťastná frekvence je 440 Hz.
+Tichý nástroj vzadu na vás čekal.
+Tančete, jako by se plovoucí tlačítko dívalo.
+Tato sušenka neobsahuje kalorie ani sledovací prvky.
+Basové|bas|dunivé|úderné|bicí
+Hluboké|sub|nízké|dunění
+Teplé|útulné|plné
+Čisté|hlas|řeč|zpěv|detail|zřetelné
+Jasné|výšky|ostré|svěží|vzdušné|jiskra
+Měkké|hebké|temné|jemné|hladké|relax|spánek
+Tenké|lehké|hubené|plechové
+Tiché|klidné|nízká hlasitost
+Rovné|neutrální|prosté|přirozené
+Řeči je špatně rozumět
+Vysoké zvuky jsou moc tiché, třeba ptáci nebo zvonky
+Hluboké zvuky jsou moc tiché, třeba bubny
+Ostré zvuky bolí
+Ano, nebo nevím
+Levé ucho slyší hůř
+Pravé ucho slyší hůř
+Slyším jen na jedno ucho

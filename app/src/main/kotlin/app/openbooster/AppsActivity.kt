@@ -1,7 +1,6 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 package app.openbooster
 
-import android.app.AlertDialog
 import android.content.ClipData
 import android.os.Bundle
 import android.provider.Settings
@@ -99,7 +98,7 @@ class AppsActivity : PageActivity() {
             switch.put(choice.boost)
             bar.value = choice.volume
             bar.text = say(R.string.percent, choice.volume)
-            state.setText(R.string.app_playing)
+            state.text = say(R.string.app_playing)
             state.visibility = if (app in Booster.playing) View.VISIBLE else View.GONE
             remove.visibility = if (app in Booster.apps) View.VISIBLE else View.INVISIBLE
         }
@@ -110,7 +109,7 @@ class AppsActivity : PageActivity() {
         val apps = Apps.all(this) + work - Booster.apps.keys
         runOnUiThread {
             if (isFinishing) return@runOnUiThread
-            AlertDialog.Builder(this)
+            Ask(this)
                 .setTitle(R.string.add_app)
                 .setItems(apps.map { Apps.name(this, it) }.toTypedArray()) { _, i ->
                     // Choosing one app usually means treating it differently from the rest.
@@ -124,7 +123,7 @@ class AppsActivity : PageActivity() {
     /** Explains the two ways to reach more apps. */
     private fun access() {
         val command = AppSessions.command(this)
-        AlertDialog.Builder(this)
+        Ask(this)
             .setTitle(R.string.access)
             .setMessage(say(R.string.access_hint, command))
             .setPositiveButton(R.string.usage_access) { _, _ -> openSetting(Settings.ACTION_USAGE_ACCESS_SETTINGS, forThisApp = true) }

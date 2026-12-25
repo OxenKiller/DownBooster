@@ -4,6 +4,8 @@
 
   languages.py list             numbered English texts to translate, one per line
   languages.py add TAG FILE     writes res/values-TAG and res/raw-TAG from lines "number|translation"
+  languages.py find TAG WORDS   shows the file and line of a translation, by its words or the English ones
+  languages.py ids              writes TextIds.kt, needed after adding, moving or removing an English text
   languages.py check            fails if a language misses a text or breaks a placeholder
 
 Texts that are the same in English and in Spanish share a number. In the lines, \\n is a line break.
@@ -11,6 +13,7 @@ Texts that are the same in English and in Spanish share a number. In the lines, 
 import re
 import sys
 import xml.etree.ElementTree as ET
+from functools import cache
 from pathlib import Path
 
 RES = Path(__file__).parent.parent / "app/src/main/res"
@@ -22,23 +25,45 @@ LEVEL = re.compile(r"[-+\u2212]?(?:\d+|%1\$[+]?[.]1f) dB")  # Would be scrambled
 SAME = {"app_name", "github_project"}  # Never translated.
 
 
+CODE = RES.parent / "kotlin/app/openbooster"
+
+
+@cache
 def long_names():
     """The texts of values/long.xml, whose translations are lines in raw-TAG/long_texts.txt."""
-    return list(parse(RES / "values/long.xml")[0]) if (RES / "values/long.xml").exists() else []
+    return list(parse(RES / "values/long.xml")[0])
+
+
+@cache
+def in_layouts():
+    """The texts that Android reads by itself. Only their translations have to be in its own table."""
+    files = [RES.parent / "AndroidManifest.xml"] + [f for f in RES.glob("*/*.xml") if not f.parent.name.startswith("values-")]
+    return {name for file in files for name in re.findall(r"@string/(\w+)", file.read_text())}
+
+
+@cache
+def short_names():
+    """All other texts of values/strings.xml, whose translations are lines in raw-TAG/texts.txt. Lists come last."""
+    names = [n for n in parse(RES / "values/strings.xml")[0] if n not in in_layouts()]
+    return [n for n in names if "#" not in n] + [n for n in names if "#" in n]
+
+
+FILES = {"texts.txt": short_names, "long_texts.txt": long_names}
 
 
 def read(folder):
     """Every text by name; items of a list are called name#0, name#1 and so on."""
     texts, plain = parse(RES / folder / "strings.xml")
     if folder == "values":
-        more, more_plain = parse(RES / "values/long.xml") if long_names() else ({}, set())
+        more, more_plain = parse(RES / "values/long.xml")
         return texts | more, plain | more_plain
-    file = RES / folder.replace("values", "raw") / "long_texts.txt"
-    if file.exists():
-        lines = file.read_text().split("\n")[:-1]
-        if len(lines) != len(long_names()):
-            sys.exit(f"{file}: {len(lines)} lines instead of {len(long_names())}")
-        texts |= dict(zip(long_names(), lines))
+    for file, names in FILES.items():
+        file = RES / folder.replace("values", "raw") / file
+        if file.exists():
+            lines = file.read_text().split("\n")[:-1]
+            if len(lines) != len(names()):
+                sys.exit(f"{file}: {len(lines)} lines instead of {len(names())}")
+            texts |= dict(zip(names(), lines))
     return texts, plain
 
 
@@ -50,9 +75,9 @@ def parse(file):
         if node.get("formatted") == "false":
             plain.add(node.get("name"))
         if node.tag == "string":
-            texts[node.get("name")] = node.text or ""
+            texts[node.get("name")] = unescape(node.text or "")
         else:
-            texts |= {f"{node.get('name')}#{i}": item.text or "" for i, item in enumerate(node)}
+            texts |= {f"{node.get('name')}#{i}": unescape(item.text or "") for i, item in enumerate(node)}
     return texts, plain
 
 
@@ -105,31 +130,42 @@ def write(tag, texts):
     """Writes every text of a language, given by name and without escapes."""
     if tag in RIGHT_TO_LEFT:
         texts = {name: rightward(text) for name, text in texts.items()}
-    plain = read("values")[1]
-    long = long_names()
-    out, arrays = [], {}
-    for name in parse(RES / "values/strings.xml")[0]:
-        base, _, item = name.partition("#")
-        if item:
-            arrays.setdefault(base, []).append(texts[name])
-            if item == "0":
-                out.append((base, None))
-        else:
-            out.append((name, texts[name]))
     body = ""
-    for name, text in out:
-        if text is None:
-            items = "".join(f"        <item>{escape(t)}</item>\n" for t in arrays[name])
-            body += f'    <string-array name="{name}">\n{items}    </string-array>\n'
-        else:
-            extra = ' formatted="false"' if name in plain else ""
-            body += f'    <string name="{name}"{extra}>{escape(text)}</string>\n'
+    for name, text in parse(RES / "values/strings.xml")[0].items():
+        if name in in_layouts():
+            body += f'    <string name="{name}">{escape(texts[name])}</string>\n'
     path = RES / f"values-{FOLDERS.get(tag, tag)}" / "strings.xml"
     path.parent.mkdir(exist_ok=True)
     path.write_text(f'<?xml version="1.0" encoding="utf-8"?>\n<resources>\n{body}</resources>\n')
-    file = RES / f"raw-{FOLDERS.get(tag, tag)}" / "long_texts.txt"
-    file.parent.mkdir(exist_ok=True)
-    file.write_text("".join(texts[name] + "\n" for name in long))
+    for file, names in FILES.items():
+        file = RES / f"raw-{FOLDERS.get(tag, tag)}" / file
+        file.parent.mkdir(exist_ok=True)
+        file.write_text("".join(texts[name] + "\n" for name in names()))
+
+
+def ids():
+    """The code that finds the line of a text. Has to be written again after adding, moving or removing a text."""
+    def table(name, about, kind, names):
+        lines = "".join(f"    R.{kind}.{n},\n" for n in names)
+        return f"\n/** {about} */\ninternal val {name} = intArrayOf(\n{lines})\n"
+
+    short = short_names()
+    return (
+        "// SPDX-License-Identifier: AGPL-3.0-or-later\n// Written by tools/languages.py ids. Don't change it by hand.\npackage app.openbooster\n"
+        + table("SHORT_TEXTS", "The lines of raw/texts.txt. After them come the items of [LISTS].", "string", [n for n in short if "#" not in n])
+        + table("LISTS", "The lists in raw/texts.txt.", "array", dict.fromkeys(n.split("#")[0] for n in short if "#" in n))
+        + table("LONG_TEXTS", "The lines of raw/long_texts.txt. After them come the questions and answers.", "string", [n for n in long_names() if "#" not in n])
+    )
+
+
+def find(tag, words):
+    """Where a translation is, for somebody who wants to correct it."""
+    folder = f"values-{FOLDERS.get(tag, tag)}"
+    english, texts = read("values")[0], read(folder)[0]
+    places = {name: f"{folder.replace('values', 'raw')}/{file}:{i}" for file, names in FILES.items() for i, name in enumerate(names(), 1)}
+    for name, text in texts.items():
+        if words.lower() in text.lower() or words.lower() in english[name].lower():
+            print(f"{places.get(name, folder + '/strings.xml')}\n  {english[name]}\n  {text}")
 
 
 def check():
@@ -151,22 +187,19 @@ def check():
             print(f"{folder}: {problem}")
         bad += len(problems)
     tags = {"en"} | {{v: k for k, v in FOLDERS.items()}.get(f[7:], f[7:]) for f in folders}
-    picker = (RES.parent / "kotlin/app/openbooster/Look.kt").read_text().split("val TAGS")[1].split("\n    )")[0].replace('PIRATE', '"qaa"')
+    picker = (CODE / "Look.kt").read_text().split("val TAGS")[1].split("\n    )")[0].replace('PIRATE', '"qaa"')
     system = re.findall('locale android:name="(.*?)"', (RES / "xml/locales.xml").read_text())
     for place, listed in (("Look.kt", set(re.findall('"(.*?)"', picker))), ("locales.xml", set(system))):
         for tag in sorted(tags ^ listed):
             print(f"{place}: {tag} is listed or translated, but not both")
             bad += 1
-    code = {p.name: p.read_text() for p in (RES.parent / "kotlin/app/openbooster").glob("*.kt")}
-    listed = re.findall(r"R\.string\.(\w+)", code["LongTexts.kt"].split("intArrayOf(")[1].split("\n    )")[0])
-    if listed != [n for n in long_names() if "#" not in n]:
-        print("LongTexts.kt: IDS is not in the order of values/long.xml")
+    if (CODE / "TextIds.kt").read_text() != ids():
+        print("TextIds.kt is old: run tools/languages.py ids")
         bad += 1
-    shows = re.compile(r"(?:getString|getText|setText|setMessage|setTitle)\((?:(?!say\()[^\n])*?R\.string\.(\w+)")
-    for file, text in code.items():
-        for name in set(shows.findall(text)) & set(long_names()):
-            print(f"{file}: {name} is a long text, so show it with say()")
-            bad += 1
+    code = "".join(p.read_text() for p in CODE.glob("*.kt") if p.name != "TextIds.kt")
+    for name in sorted({n.split("#")[0] for n in english} - in_layouts() - set(re.findall(r"R\.(?:string|array)\.(\w+)", code))):
+        print(f"{name} is not used")
+        bad += 1
     print(f"{len(folders) + 1} languages, {len(english)} texts each, {bad} problems")
     sys.exit(bad > 0)
 
@@ -175,9 +208,13 @@ if __name__ == "__main__":
     match sys.argv[1:]:
         case ["list"]:
             for i, (text, _) in enumerate(groups(), 1):
-                print(f"{i}|{unescape(text)}")
+                print(f"{i}|{text}")
         case ["add", tag, file]:
             add(tag, file)
+        case ["ids"]:
+            (CODE / "TextIds.kt").write_text(ids())
+        case ["find", tag, *words]:
+            find(tag, " ".join(words))
         case ["check"]:
             check()
         case _:

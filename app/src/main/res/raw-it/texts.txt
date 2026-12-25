@@ -1,0 +1,1134 @@
+altoparlante
+cuffie con filo
+Bluetooth
+Attivo per %1$s
+Disattivato per %1$s
+Ascolta l'originale
+Ascolta amplificato
+%1$+.1f dB
+%1$d%%
+%1$s Hz
+%1$s kHz
+Volume contenuti multimediali
+Meno %1$s
+Più %1$s
+Nome
+Copia curva
+Incolla curva
+Curva copiata
+Negli appunti non c'è una curva GraphicEQ.
+Potenziamento bassi
+Virtualizzatore
+Amplificazione massima
+Timer di spegnimento
+%1$d min
+%1$s: %2$s
+Amplificazione disattivata
+Amplificazione %1$+.1f dB
+%1$s, si spegne tra %2$d min
+Disattiva
+Comandi di amplificazione
+Metodo di amplificazione
+Automatico
+Standard (LoudnessEnhancer)
+Avanzato (DynamicsProcessing)
+In uso: %1$s.
+Senti l'amplificazione?
+Sì
+No, cambia metodo
+Avvia il test audio
+Ferma
+Livello in tempo reale
+Originale
+Amplificato
+Attiva l'amplificazione, poi avvia il test.
+Misurato: %1$s, impostato: %2$s.
+L'amplificazione funziona.
+Il test audio ha bisogno del microfono.
+Va bene, grazie!
+Passato a un altro metodo
+Imposta %1$s
+Faccio io
+Purtroppo questo telefono ha bisogno di una correzione
+Non ora
+Segnala un problema
+Copia
+Apri GitHub
+Rapporto copiato
+Apri l'app per superare +12 dB.
+Pulsante mobile
+Superare +12 dB?
+Consenti
+Resta a +12 dB
+I miei preset salvati
+Importa preset
+Esporta preset
+Usa
+Sostituisci con la curva attuale
+Rinomina
+Non hai ancora preset salvati.
+Un altro preset ha già questo nome.
+Non è stato possibile usare questo file.
+Preset esportati
+Preset importati: %1$d
+Sub-bassi
+Informazioni su %1$s
+Voci chiare
+Amplificazione in pausa
+Attiva
+Ferma
+Ricorda la mia amplificazione
+Intensità dei bassi
+Forza della vibrazione
+Nero e rosso
+Chiaro
+Scuro
+Chiaro o scuro, come il telefono
+Lingua
+Come il telefono
+Barre dello spettro
+Continua
+Domande e risposte
+Autorizzazioni
+Codice sorgente
+Licenza: AGPL-3.0-or-later
+Facoltativa. Solo per il pulsante mobile.
+Aggiunta da Android, non usata da questa app.
+Consigli per questo telefono
+Impostazioni dell'app
+Avvio in background
+Pulsante mobile
+Multimedia
+App in riproduzione
+Suoneria
+Notifiche
+Sveglia
+Chiamata
+App
+Apri
+Metti in pausa o riprendi l'amplificazione
+Amplificazione %1$s
+Volume di %1$s
+Rimuovi %1$s
+Scegli le app da amplificare
+Raggiungi più app
+Accesso ai dati di utilizzo
+Copia comando
+Comando copiato
+Per le app senza una scelta propria.
+Aggiungi un'app
+In riproduzione
+Mostra il pannello
+Tasti volume
+Apri questo pannello con i tasti volume
+Scorciatoie dei tasti volume
+Cursori
+Doppio cursore
+Consenti l'accesso a Non disturbare
+Stile del pannello
+Colore
+Luce
+Trama
+Dimensione
+Lato
+Sposta %1$s in su
+Sposta %1$s in giù
+Aggiungi %1$s
+Passo dei pulsanti di amplificazione
+Passo dei pulsanti del volume
+Silenzia i contenuti in modalità silenziosa
+Guadagno in dB
+Numero di bande
+Quelle del telefono (%1$d)
+Linea del tempo della vibrazione
+Pausa
+Debole
+Media
+Forte
+Prova
+Cancella
+Modifica
+Prima disegna qualcosa.
+Non hai ancora schemi salvati.
+Quando l'amplificazione si attiva
+Quando l'amplificazione si disattiva
+Quando l'amplificazione arriva al limite
+Registra
+Ferma registrazione
+Effetto
+Nessuno
+Robot
+Profonda
+Acuta
+Eco
+Lo-fi
+%1$s (%2$d:%3$02d)
+Riproduci
+Registrazione salvata
+Il modificatore di voce ha bisogno del microfono.
+Elimina tutte le registrazioni
+L'operazione non si può annullare.
+Riproduce gli schemi di vibrazione che crei.
+Torna alla disposizione originale
+Comando di amplificazione
+Pulsanti rapidi del volume
+Barra di riproduzione in basso
+Bassi e virtualizzatore
+Preset dell'equalizzatore
+Pulsanti del pannello
+Scegli tutte le app
+Applica
+Disattiva e ripristina tutto
+suona insieme
+non ancora applicato
+verrà ripristinata
+Fatto
+Fatto
+Usa Shizuku
+Chiedi prima di superare +12 dB
+Amplifica
+Massimo, bassi, metodo
+Volume
+Modalità silenziosa, ampiezza dei passi
+App e strumenti
+Comandi mobili
+Aspetto
+Lingua, tema, disposizione, vibrazione
+Aiuto e informazioni
+Altre opzioni dell'equalizzatore
+Scegli e riordina
+Colore, luce, trama, dimensione, lato
+Apri il pannello, salta i brani
+Aperto
+Chiuso
+Modi per raggiungere più app
+Disponi le schede e la pagina Amplifica
+I tasti volume controllano l'app aperta
+Schede
+Ordine di Amplifica, Equalizzatore e Test
+Pagina Amplifica
+Timer di spegnimento e ricorda amplificazione
+Timer: %1$s · Ricorda: %2$s
+Attivo
+Volume
+Nero AMOLED
+Colori dello sfondo
+Mezzanotte
+Foresta
+Prugna
+Tramonto
+Crema
+Il mio tema
+Sfondo e colore principale
+Sfondo
+Nero AMOLED
+Nero con schede grigie
+Grigio scuro
+Blu notte
+Verde foresta
+Prugna
+Caffè
+Chiaro
+Crema
+Colori dello sfondo, scuro
+Colori dello sfondo, chiaro
+Colore principale
+Tonalità
+Personalizzato
+Cursori delle bande
+Regola con precisione una banda
+Altezza dei cursori delle bande
+Disponi la pagina Equalizzatore
+Parti della pagina
+Spostale, nascondile o riportale
+Schede
+Pulsanti e barre vuote
+Bordi delle schede
+Testo
+Testo piccolo
+Testo sul colore principale
+Sfondo del pannello
+Pulsanti e barre vuote del pannello
+Barre e luce del pannello
+Testo del pannello
+Sfondo del pulsante mobile
+Bordo del pulsante mobile
+Testo del pulsante mobile
+Sfondo del widget
+Testo del widget
+Livello di amplificazione del widget
+Colori di pannello e pulsante (hex)
+Colori di manopole e barre (hex)
+Colori mobili e del widget (hex)
+Riporta tutti i colori ad automatico
+Automatico
+Tinta
+Intensità
+Luminosità
+Facile da leggere.
+Tocca per riprodurre musica
+In riproduzione
+Tema pronto
+Colori della pagina (hex)
+Sfondo, schede, pulsanti e testo
+Amplificazione, bassi, equalizzatore e spettro
+Pannello audio, pulsante mobile e widget
+Nascondi per ora
+Disattiva
+Apri %1$s
+I miei schemi salvati
+Usa la lingua del telefono
+Ripristina l'app
+Elimina e riavvia
+Bilanciamento
+Sinistra %1$d%%
+Destra %1$d%%
+Centro
+Salva tutte le impostazioni
+Ripristina impostazioni
+Impostazioni salvate
+Sostituisci e riavvia
+Cerchio
+Quadrato smussato
+Quadrato
+Goccia
+Pausa amplificazione
+Piccolo
+Normale
+Dettagliata
+Apre l'app
+Apre il pannello audio
+Niente
+Silenzia o riattiva
+Mostra tutto
+Nascondi i dettagli
+Non mostrarla
+DownBooster è attivo
+Metti in pausa la musica
+Questo telefono non può rendere più chiare le voci.
+Voci chiare attivo
+Voci chiare disattivato
+L'amplificazione e l'equalizzatore si fermano.
+Preset da scorrere
+Tieni: originale
+Prima attiva l'amplificazione.
+Cambia questo pulsante
+Valore da 0 a 200
+Chiedi prima di disattivare
+Forma, tocchi, scorrimenti, posto
+Forma
+Visibilità a riposo
+Piena
+Doppio tocco
+Scorri per i preset
+Un posto per ogni app
+Notifica
+Dimensione, pulsanti, blocco schermo
+Dimensione
+Un tocco su di essa
+Sulla schermata di blocco
+Spegni tra 30 min
++10 min
+Riquadri e widget
+Pressione su riquadri, widget trasparenti
+Tenendo premuto un riquadro si apre l'app
+Gesti
+Scuoti, appoggia a faccia in giù
+Scuoti per silenziare
+Appoggia a faccia in giù
+Entrambi i tasti volume
+Piccolo equalizzatore
+Blocca la disposizione
+Resta aperto
+%1$d s
+in uso
+Copia qui
+Il timer lascia finire il brano
+Bassi
+Voci e strumenti
+Alti
+%1$s, %2$s
+Rombo
+Impatto
+Corpo
+Nitidezza
+Scintillio
+molto di più
+chiaramente di più
+un po' di più
+molto di meno
+chiaramente di meno
+un po' di meno
+%1$s, %2$s: %3$s
+Neutro
+Curva dell'equalizzatore: %1$s
+Ripeti
+Orecchio sinistro
+Orecchio destro
+Strumenti curva
+Spiega questa curva
+Confronta con un'altra curva
+Ultime 20 curve
+Cambia tutta la curva
+Prendi solo una parte di un'altra curva
+Blocca bande
+Muovi le bande insieme
+Curve separate per sinistra e destra
+Una curva per entrambe le orecchie
+Visualizzazione e passo
+Linea tratteggiata: %1$s
+Confronta
+Ascolta l'altra curva
+Smetti di confrontare
+La tua curva
+Ammorbidisci
+Forza dimezzata
+Capovolgi
+Scambia bassi e alti
+Porta tutte le bande a 0
+Prendila da
+Nessuno
+Passi di 0,1 dB
+Colori per bassi, voci e alti
+Linea di ciò che il telefono riproduce davvero
+Mostra la musica nelle barre
+Filtri precisi trovati: %1$d
+Usa come correzione cuffie
+Usa come punti precisi (sostituisce i tuoi)
+Adatta alle mie bande (meno esatto)
+nessuna
+disattivata
+Usa la correzione
+Ancora nessuna correzione.
+Incolla una correzione copiata
+Scegli un file
+Rimuovi la correzione
+Le mie cuffie
+Punto
+nessuna
+%1$d, a %2$s, %3$s
+%1$s, nota %2$s
+Aggiungi un punto
+Rimuovi questo punto
+Forma
+Campana
+Tutto ciò che è sotto
+Tutto ciò che è sopra
+Posizione
+Intensità
+Larghezza
+Stretto (Q %1$.1f)
+Medio (Q %1$.1f)
+Largo (Q %1$.1f)
+Tieni i punti sulle note musicali
+Livello di tutto
+Cosa ti dà più fastidio?
+C'è altro?
+L'equalizzatore è spento. Accendilo
+Questo cambia:
+%1$s: da %2$d%% a %3$d%%
+Sì, tienilo
+Ancora un po'
+È troppo
+No, rimetti com'era
+Tenuto
+Rimesso come prima
+Annulla tutto ciò che ho cambiato qui
+Rimbomba troppo
+Impastato o poco chiaro
+Pochi bassi
+Le voci sono troppo basse
+Troppo sottile
+Come al telefono
+Troppo pungente o stancante
+Le «s» sibilano
+Troppo spento
+Più facile da vedere e usare
+Contrasto elevato
+Indicatori in blu e arancione
+Dimensione dei comandi
+Schede e interruttore in basso
+Due colonne su schermi larghi
+Scorri tra le schede
+Mostra prima la percentuale
+Mostra sempre i decimali
+Apri tutte le schede
+Chiudi tutte le schede
+Si apre per primo
+La prima scheda
+Grigio
+Lucertola rossa
+Schermo verde
+Schermo ambra
+Gioco tascabile
+Notte al neon
+Nero a righe rosse
+Giorno e notte
+Cambia con il telefono
+In modalità chiara
+In modalità scura
+Prendi i colori di un'immagine
+Salva questo tema in un file
+Carica un tema da un file
+Tema salvato.
+Sostituisci
+Icona e extra
+Icona dell'app
+Il telefono non ha permesso un'altra icona.
+Barre su rosso
+Barre su bianco
+Vinile
+Lucertola
+Addormentata
+Sveglia
+Si protegge le orecchie
+Giorni speciali
+Breve immagine di avvio
+Stile delle manopole
+Standard
+Anello sottile
+Neon
+Vinile
+Formaggio
+Lucertola arrotolata
+Tubo luminoso
+Immagine dello spettro
+Barre
+Onda
+Punti
+Lampada lava
+Città di notte
+Sonar
+Picco e media
+Lancetta
+Vulcano
+Lucertola ballerina
+Orchestra di lucertole
+Pentola che bolle
+Scontro col boss
+Meteo
+SILENZIO
+Picco
+Media
+Divertimento
+Niente qui è necessario
+Arriva a 11
+%1$.1f su 11
+Suono di cursori e manopole
+Clic
+Tasto
+Morbido
+Cigolio
+Statistiche e premi
+Mostra statistiche e premi
+Amplificazione accesa: %1$d h %2$d min
+Volte attivata: %1$d
+Biscotti della fortuna: %1$d
+Lucertola accarezzata: %1$d
+Elimina tutto
+Nuovo premio: %1$s
+★ %1$s: %2$s
+☆ %1$s: %2$s
+Ciao
+attiva l'amplificazione
+Cliente fisso
+attivala 50 volte
+Un album
+un'ora in tutto
+Giorno e notte
+24 ore in tutto
+Golosità
+apri 10 biscotti della fortuna
+Amicizia lucertolina
+accarezza la lucertola 25 volte
+Coriandoli per un nuovo premio
+Piccole sorprese
+I vicini sono stati informati.
+Problemi in haiku
+Apri un biscotto della fortuna
+La tua fortuna
+Vai ad ascoltare
+Apri la mia musica
+Nessuna app musicale trovata.
+Crediti
+Musica
+Parlato, film e giochi
+Luoghi e situazioni
+Effetti sonori
+Per divertimento
+Podcast
+Parlato più chiaro, meno rombo
+Audiolibro
+Voce morbida per ascolti lunghi
+Film
+Dialoghi chiari con un po' di profondità
+TV
+Gioco
+Impatto e piccoli dettagli
+Passi
+Pioggia
+Auto
+Si distingue dal rumore della strada
+All'aperto
+Si distingue da vento e traffico
+Doccia
+Si distingue dal rumore dell'acqua
+Stanza silenziosa
+Telefono in una tazza
+Telefono a faccia in giù
+Custodia spessa
+Piccolo altoparlante Bluetooth
+Toglie i bassi che non riesce a riprodurre
+Vecchia radio
+Solo i medi, come una vecchia radio
+Stanza accanto
+Come se la musica suonasse dietro un muro
+Sott'acqua
+Come quando si è sott'acqua
+Volume da papà
+«Abbassa quella roba!»
+Biblioteca
+Ssst.
+Ascensore
+Mercurio
+Venere
+Terra
+Marte
+Giove
+Saturno
+Urano
+Nettuno
+Inventato. Lì nessuno ha mai sentito musica.
+Nessuna icona
+Cuffie
+Altoparlante
+Nota musicale
+Pellicola
+Libro
+Controller di gioco
+Casa
+Luna
+Cuore
+Colore principale dell'app
+Rosso
+Arancione
+Giallo
+Verde
+Blu
+Viola
+Rosa
+Ideale per
+Qualsiasi cosa
+Per altoparlanti
+Per cuffie
+Il mio ordine
+Ultimo uso
+Preferiti
+Preset del giorno
+I miei preset
+Archivio
+Altro per %1$s
+Aggiungi ai preferiti
+Rimuovi dai preferiti
+Ascoltalo per 5 secondi
+Condividi come testo o codice QR
+Sposta in archivio
+Togli dall'archivio
+Nota
+Per esempio, dove lo usi
+Icona e colore
+Cartella
+Nessuna cartella
+Nuova cartella
+Unisci a un altro preset
+Unisci %1$s con
+%1$s e %2$s
+Imposta solo la curva
+Imposta anche bassi e voci
+%1$s e %2$s
+Sposta su
+Sposta giù
+Sorprendimi
+Aggiungi da testo
+Preset copiato
+Aggiungi
+Aggiunto: %1$s
+Preset aggiunto
+Selezione multipla
+Selezionati: %1$d
+Cambia l'ordine
+Volume simile (stima)
+Cambia gradualmente
+Eliminato: %1$s
+Preset eliminati: %1$d
+Condividi testo
+Codice QR di %1$s
+Come funzionano i preset
+Perché il suono è cambiato?
+Hai scelto la scena “%1$s”
+%1$s, %2$s
+Ritorno al tuo suono
+Amplificazione fino a %1$s
+Prova: %1$s
+In pausa durante una chiamata
+Il blocco bambini è attivo
+Disattivato perché non suonava nulla
+a causa di %1$s
+a causa del tipo di suono: %1$s
+perché suona su %1$s
+dalle %1$s alle %2$s
+Le mie scene
+Scene pronte
+Auto, lezione, audiolibro, festa e altro
+Salva il suono attuale come scena
+Scena salvata
+Un'altra scena ha già quel nome.
+Usate di recente: %1$s
+Sostituisci con il suono attuale
+Una scena eliminata
+Cosa deve ricordare?
+Equalizzatore, bassi ed effetti
+Volumi di suoneria, notifiche e sveglia
+Scegli almeno una cosa.
+Lezione
+Musica classica
+Festa
+Sussurro
+Apparecchi acustici
+Regole
+Cambia il suono in base ad app, dispositivo o ora
+Tutte le regole sono in pausa
+Ora: %1$s
+Metti in pausa tutte le regole
+Aggiungi una regola
+%2$s, %1$s
+Modifica: %1$s
+Prova per 10 secondi
+Attiva questa regola
+Disattiva questa regola
+Cambia cosa fa
+Hai già questa regola.
+Quando un'app riproduce
+Per un tipo di suono
+Quando si collega un dispositivo
+A un'ora del giorno
+Musica
+Film e video
+Parlato
+Giochi
+Dalle
+Fino alle
+In quali giorni inizia?
+Scegli almeno un giorno.
+Cosa deve fare?
+Imposta il volume multimediale
+Volume multimediale %1$d%%
+Non amplificare
+Solo per un po'
+Amplificazione a tempo, modalità ospite
+Amplifica per un tempo stabilito
+Per quanto tempo?
+Termina l'amplificazione (ancora %1$d min)
+Modalità ospite
+La modalità ospite è attiva
+Chiamate, volume e promemoria
+Pausa durante le chiamate
+Un'amplificazione per ogni volume
+Ricordami di riposare le orecchie dopo
+Quando non suona nulla
+Ricordamelo
+Disattiva l'amplificazione
+Non suona nulla da
+Promemoria
+Alti più morbidi
+Ora di una breve pausa?
+L'amplificazione è ancora attiva
+Blocco bambini e limiti
+Limita l'amplificazione, con un PIN se vuoi
+Il blocco bambini è attivo
+Attiva il blocco bambini
+Disattiva il blocco bambini
+Amplificazione massima per i bambini
+Il blocco bambini è attivo. Le regole aspettano.
+PIN
+Scegli un PIN
+Digita di nuovo il PIN
+Il blocco bambini è attivo
+Digita il PIN per continuare.
+Un PIN ha almeno 4 cifre.
+Il PIN non è quello.
+Troppi tentativi. Attendi %1$d secondi.
+Questa scena non consente più di %1$s.
+fino a %1$s
+condiviso da altri: %1$d
+Amplificazione massima
+Nessun limite proprio
+Copia il suono da un altro dispositivo
+Condividi un suono con un altro dispositivo
+Non c'è ancora un altro dispositivo.
+Ridai a ogni dispositivo il suo suono
+Suono per i nuovi dispositivi
+Il suono generale per il suo tipo
+Il suono che ho ora
+Nessuna modifica al suono
+Comandi da altre app
+Per Tasker e app simili
+Consenti i comandi
+Copia la chiave
+Chiave copiata
+Comando da un'altra app: %1$s
+Novità
+Cerca nelle impostazioni
+Nessuna impostazione trovata. Prova un'altra parola.
+Aiuto per l'udito
+Configurazione facile, un orecchio, riposo
+Backup e modifiche
+Di norma: %1$s\nOra: %2$s
+(di norma %1$s)
+Ripristina
+Impostazioni come testo
+Suono per: %1$s
+Nessuna app del telefono accetta un testo.
+La lingua solo di questa app.
+I colori dell'app.
+Attivo: +6.0 dB. Disattivo: +6 dB.
+Modalità semplice
+Mostra tutto
+Meno animazioni
+Ancora niente?
+Il volume multimediale è a zero.
+Imposta il volume multimediale al %1$d%%
+Il volume multimediale è molto basso.
+Non silenziare in modalità silenziosa
+Apri impostazioni Bluetooth
+Nessuna app sta riproducendo ora.
+Premi play
+Porta il bilanciamento al centro
+Rendi neutro l'equalizzatore
+Usa %1$s, partendo da 0 dB
+Riprendi l'amplificazione
+Riproduci un breve ronzio di prova
+Apri le impostazioni audio del telefono
+Riavvia gli effetti
+Sto ricreando gli effetti…
+Registro arresti
+Nessun arresto anomalo registrato.
+Avvio sicuro
+Avvia normalmente
+Resta in avvio sicuro
+Impostazioni precedenti
+%1$s, prima di un aggiornamento
+%1$s, prima di un ripristino
+Password
+Password (facoltativa)
+Ripeti la password
+Questo file ha una password.
+Password errata, o file danneggiato.
+Preset dell'equalizzatore salvati: %1$d
+Scelte per singole app: %1$d
+Aspetto e vibrazione (impostazioni: %1$d)
+Tutto il resto (impostazioni: %1$d)
+Non utilizzabili e ignorati: %1$d
+Questo backup non contiene impostazioni.
+Il telefono è stato aggiornato
+Primi passi
+Passo %1$d di %2$d
+Salta
+Breve guida da condividere
+Configurazione facile
+Cosa ti risulta difficile?
+Le due orecchie sentono allo stesso modo?
+Allora non serve cambiare nulla.
+Va meglio?
+Tienilo
+Ascolto con un orecchio
+Ricordami di riposare le orecchie
+Torna alla normalità
+Annulla tutto
+Leggera
+Media
+Forte
+Piano e forte
+Voci chiare, leggero
+Voci chiare, medio
+Voci chiare, forte
+Solo parlato
+Serata film
+Volume costante
+Alza le parti deboli
+Addolcisci i suoni pungenti
+Tono
+Neutro
+Caldo o brillante
+Caldo %1$d%%
+Brillante %1$d%%
+Pienezza
+Meno impastato %1$d%%
+Più pieno %1$d%%
+Aria
+Pulizia
+Rombo
+Registrazione vecchia
+Dettagli dei bassi
+Bassi asciutti
+I bassi arrivano fino a circa
+Meno bassi quando l'amplificazione sale
+Bassi più pieni a basso volume
+Ampiezza
+Per note basse, voci e note alte
+Note basse
+Voci
+Note alte
+Alza l'amplificazione lentamente
+Abbassa l'amplificazione dopo un lungo ascolto
+Dopo %1$d min
+L'amplificazione ora è %1$s.
+Protezione dal gracchiare
+Limitatore
+Delicato
+Normale
+Forte
+Lascia spazio all'equalizzatore
+Per esperti
+Attacco
+Rilascio
+%1$.0f ms
+Da %1$.0f a %2$.0f Hz
+%1$s: a riposo, perché nulla è amplificato
+Ferma tutti i suoni
+Avvia
+Volume percepito
+Ancora niente.
+Prima attiva l'amplificazione.
+sconosciuto
+%1$d ms
+Sinistra e destra
+Sinistra
+Destra
+Entrambi i lati
+Apri impostazioni di accessibilità
+Toni
+Cosa riprodurre
+Tono fisso
+Scansione dal basso all'alto
+Basso discendente
+Trova una vibrazione
+Acqua nell'altoparlante
+Resta qui
+Altezza
+Amplificazione utile massima
+Prova di %1$s.
+Amplificazione %1$s: in realtà %2$s
+Imposta %1$s come massimo
+Usa questa curva
+L'equalizzatore è stato modificato.
+Regola l'altoparlante
+Confronta il tuo udito
+Lo sento
+Turno %1$d di %2$d
+Prima e dopo
+Registra entrambi
+Registrare con il microfono?
+Registrazione. Silenzio, per favore.
+Ascolta senza amplificazione
+Ascolta con amplificazione
+Ritardo Bluetooth
+Misura con il microfono
+Ascolto dell'altoparlante del telefono.
+Luce
+Avvia luce e bip
+Ritardo
+Ascolta i preset
+Preset
+Riproduci l'originale
+Riproduci con il preset
+Usa questo preset
+Primo
+Secondo
+Riproduci il primo
+Riproduci il secondo
+%1$s: equalizzatore spento
+Allena l'orecchio
+Riproduci quello modificato
+Bassi profondi (%1$s)
+Bassi alti (%1$s)
+Medi (%1$s)
+Presenza (%1$s)
+Alti (%1$s)
+%1$d risposte giuste su %2$d.
+Giusto!
+Era %1$s.
+Prossima domanda
+Suona insieme
+Meno bassi
+Meno voci
+Tutto pronto. Fai partire la musica.
+Rimetti il mio equalizzatore
+Metronomo e diapason
+Tieni il tempo e accorda strumenti
+Avvia il metronomo
+Battiti al minuto
+Battiti per battuta
+Avvia il tono di accordatura
+Nota
+Il La è accordato a
+Piccola tastiera
+Suona qualche nota
+Suono
+Ottava
+Morbido
+Organo
+Pizzicato
+Rumore morbido
+Tipo
+Grave, come vento lontano
+Uniforme, come la pioggia
+Brillante, come una cascata
+Ferma dopo
+Dove va il suono
+In riproduzione su: %1$s
+Frequenza di campionamento abituale di Android: %1$s
+Frequenze indicate da questa uscita: %1$s
+Numeri di canali: %1$s
+Al contrario
+Secondo effetto
+Ordina per
+Prima le più recenti
+Prima le più vecchie
+Prima le più lunghe
+Crea il tuo effetto
+Ascoltalo mentre lo modifichi
+Ascolta la prima registrazione
+Altezza della voce
+Telefono antico
+Salva come mio effetto
+Modifica un effetto salvato
+Elimina un effetto salvato
+Rinomina o taglia
+Taglia
+Da
+A
+La registrazione è troppo breve per tagliarla.
+%1$s (tagliata)
+%1$.1f s
+La manopola pulsa con la musica
+Vibra con i bassi
+Suona la melodia
+Torni spesso a questa curva
+Passa a un altro telefono con codice QR
+Impostazioni da testo
+Neutro
+Bassi
+Profondo
+Alti
+Voci
+Rock
+Pop
+Hip hop
+R&B
+Jazz
+Blues
+Classica
+Pianoforte
+Acustica
+Folk
+Country
+Latina
+Dance
+Elettronica
+Heavy metal
+Lounge
+Stanza piccola
+Stanza grande
+Sala
+Notte
+Disattivata
+Leggera
+Media
+Forte
+Colore del tema
+Rosso
+Arancione
+Giallo
+Verde
+Blu
+Viola
+Bianco
+Spenta
+Bagliore
+Bagliore pulsante
+Liscia
+Linee
+Intreccio
+Punti
+Piccolo
+Medio
+Grande
+Più vicino
+Sinistra
+Destra
+Manopole
+Barre
+Manopola rotonda
+Barra grande
+Normale
+Grande
+Molto grande
+Rosso
+Arancione
+Giallo
+Lime
+Verde
+Verde acqua
+Ciano
+Azzurro cielo
+Blu
+Viola
+Rosa
+Rosa antico
+Molto chiaro
+Luce
+Medio
+Scuro
+Molto scuro
+L'effetto fu chiamato.\nSolo il silenzio rispose.\nProva un'altra via.
+Canzone senz'ali:\nil telefono stringe la porta\ne non dice perché.
+Il basso stava fiorendo.\nPassò prima un'altra app\ne colse il fiore.
+Acqua ferma, senza onde.\nIl cursore va, il suono riposa.\nSotto, una riga dice perché.
+Una canzone dimenticata sta per ritrovarti.
+Il volume migliore è quello che non noti più.
+Anche a chi ti sta vicino piacerebbe questo brano. Prima chiedi.
+Anche il silenzio tra due brani fa parte dell'album.
+I vicini ti pensano. Abbassa un po'.
+Oggi è il giorno giusto per ascoltare un album dall'inizio alla fine.
+Più bassi non risolveranno. Ma possono aiutare.
+Presto salterai un brano e te ne pentirai.
+Riposa le orecchie per dieci minuti. Ti hanno portato lontano.
+Una lucertola ti augura ogni bene.
+Il prossimo brano è migliore del precedente.
+Le grandi cose cominciano a 0 dB.
+Canterai le parole sbagliate con grande sicurezza.
+Un vecchio preferito suona nuovo con altre cuffie.
+Chi amplifica tutto non sente nulla. Lascia un po' di quiete.
+Stasera ricarica le cuffie.
+La tua frequenza fortunata è 440 Hz.
+Lo strumento discreto in fondo ti stava aspettando.
+Balla come se il pulsante mobile ti guardasse.
+Questo biscotto non contiene calorie né tracciatori.
+Corposo|bassi|rimbombante|d'impatto|batteria
+Profondo|grave|sub|rombo
+Caldo|accogliente|pieno
+Chiaro|voce|parlato|canto|dettaglio|presente
+Brillante|alti|acuto|nitido|arioso|scintillio
+Morbido|soffice|scuro|delicato|liscio|rilassato|sonno
+Leggero|sottile|magro|metallico
+Quieto|calmo|volume basso
+Uniforme|piatto|neutro|semplice|naturale
+Il parlato è difficile da capire
+I suoni acuti sono troppo deboli, come uccelli o campanelli
+I suoni gravi sono troppo deboli, come la batteria
+I suoni pungenti fanno male
+Sì, o non lo so
+L'orecchio sinistro sente meno
+L'orecchio destro sente meno
+Sento da un solo orecchio

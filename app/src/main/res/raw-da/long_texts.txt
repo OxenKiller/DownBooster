@@ -109,9 +109,7 @@ Den flydende knap er slået fra. Du kan slå den til igen under Indstillinger.
 Den flydende knap er skjult. Den kommer tilbage, når du åbner DownBooster.
 En anden equalizer er også slået til for %1$s. Den lægges oven i det, du vælger her, så dine indstillinger kan lyde forkert eller se ud til ikke at gøre noget. Slå den fra i indstillingerne i %1$s, som regel under Equalizer, og afspil igen.
 Dette sletter alle indstillinger, gemte forvalg, vibrationsmønstre og stemmeoptagelser og starter appen, som om den lige var installeret. Det kan ikke fortrydes. Eksportér eller del først det, du vil beholde. Androids tilladelser forbliver uændrede.
-Ingen anden enhed har sin egen lyd endnu. Bluetooth- og USB-enheder tilføjes, når du ændrer lyden, mens de spiller.
 Slet den gemte lyd for denne enhed? Næste gang starter den med din generelle lyd for dens type.
-Det erstatter alle dine indstillinger og forvalg med dem i filen. Stemmeoptagelser slettes, og forstærkeren slås fra.
 Tydelige stemmer er slået til, og dermed equalizeren
 Vælg først nogle forvalg under “Knapper og bevægelser”.
 “Næste forvalg” går dem igennem, et efter et. Du finder det som felt, som knap, og når du holder på appikonet.

@@ -109,9 +109,7 @@ Lebegő gomb kikapcsolva. A Beállításokban újra bekapcsolhatod.
 Lebegő gomb elrejtve. A DownBooster megnyitásakor visszatér.
 Egy másik hangszínszabályzó is be van kapcsolva itt: %1$s. Hozzáadódik ahhoz, amit itt választasz, ezért a beállításaid rosszul szólhatnak, vagy hatástalannak tűnhetnek. Kapcsold ki itt: %1$s, a beállításokban, általában a Hangszínszabályzó alatt, majd játszd le újra.
 Ez törli az összes beállítást, mentett hangzást, rezgésmintát és hangfelvételt, majd úgy indítja el az alkalmazást, mintha most telepítetted volna. Nem vonható vissza. Előbb exportáld vagy oszd meg, amit meg szeretnél tartani. Az Android-engedélyek megmaradnak.
-Még egy eszköznek sincs saját hangja. A Bluetooth- és USB-eszközök akkor kerülnek ide, ha lejátszás közben módosítod a hangot.
 Törlöd az ehhez az eszközhöz mentett hangot? Legközelebb a típusa szerinti általános hangoddal indul.
-Ez minden beállításodat és hangzásodat a fájlban lévőkre cseréli. A hangfelvételek törlődnek, és az erősítő kikapcsol.
 A Tiszta beszéd be van kapcsolva, vele a hangszínszabályzó is
 Előbb válassz hangzásokat a „Gombok és mozdulatok” alatt.
 A „Következő hangzás” ezeken megy végig, egymás után. Megtalálod csempeként, gombként és az app ikonját nyomva tartva.

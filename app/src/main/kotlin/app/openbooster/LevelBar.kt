@@ -8,19 +8,10 @@ import android.graphics.Color
 import android.graphics.Paint
 import android.graphics.Path
 import android.graphics.Typeface
-import android.os.Build
-import android.os.Bundle
 import android.util.AttributeSet
 import android.util.TypedValue
-import android.view.KeyEvent
 import android.view.MotionEvent
 import android.view.View
-import android.view.ViewConfiguration
-import android.view.accessibility.AccessibilityEvent
-import android.view.accessibility.AccessibilityNodeInfo
-import android.view.accessibility.AccessibilityNodeInfo.AccessibilityAction
-import android.widget.ProgressBar
-import android.widget.SeekBar
 import kotlin.math.abs
 import kotlin.math.roundToInt
 
@@ -28,7 +19,7 @@ import kotlin.math.roundToInt
  * A thick slider that fills with color, and carries its own texts. It follows the finger's movement
  * rather than its position, so touching it by accident never makes the volume jump.
  */
-class LevelBar(context: Context, attrs: AttributeSet?, accent: Int?) : View(context, attrs) {
+class LevelBar(context: Context, attrs: AttributeSet?, accent: Int?) : Level(context, attrs) {
     constructor(context: Context, accent: Int) : this(context, null, accent)
     constructor(context: Context, attrs: AttributeSet?) : this(context, attrs, null)
 
@@ -47,37 +38,12 @@ class LevelBar(context: Context, attrs: AttributeSet?, accent: Int?) : View(cont
 
     var form = Form.TALL
         set(value) { if (field != value) { field = value; invalidate() } }
-    var min = 0
-        set(value) { if (field != value) { field = value; invalidate() } }
-    var max = 100
-        set(value) { if (field != value) { field = value; invalidate() } }
-    var value = 0
-        set(new) { if (field != new) { field = new; invalidate() } }
-    /** Shown on the bar and read aloud. */
-    var text = ""
-        set(new) {
-            if (field == new) return
-            field = new
-            tell()
-            invalidate()
-        }
-    var smallText = ""
-        set(new) { if (field != new) { field = new; tell(); invalidate() } }
-    /** Read aloud instead of the texts, where those say little without seeing the bar. */
-    var spoken: String? = null
-        set(new) { if (field != new) { field = new; tell() } }
     var name = ""
-        set(new) { if (field != new) { field = new; invalidate() } }
-    var lit = true
         set(new) { if (field != new) { field = new; invalidate() } }
     /** One color per value, to choose a color with. */
     var palette: IntArray? = null
         set(new) { if (field != new) { field = new; invalidate() } }
-    /** Only shows a level. */
-    var readOnly = false
-        set(new) { field = new; isFocusable = !new }
     var onSlide: (Int) -> Unit = {}
-    var onRelease: () -> Unit = {}
     /** True while a finger is on it. */
     var held = false
         private set
@@ -86,7 +52,6 @@ class LevelBar(context: Context, attrs: AttributeSet?, accent: Int?) : View(cont
     private val letters = Paint(Paint.ANTI_ALIAS_FLAG)
     private val shape = Path()
     private val density = resources.displayMetrics.density
-    private val slop = ViewConfiguration.get(context).scaledTouchSlop
     private var startX = 0f
     private var startY = 0f
     private var startTime = 0L
@@ -94,18 +59,6 @@ class LevelBar(context: Context, attrs: AttributeSet?, accent: Int?) : View(cont
     private var sliding = false
     /** This touch turned out to be for the page. */
     private var given = false
-
-    init {
-        isFocusable = true
-    }
-
-    private val state get() = spoken ?: if (smallText.isEmpty()) text else "$text, $smallText"
-
-    private fun tell() {
-        if (Build.VERSION.SDK_INT >= 30) stateDescription = state
-    }
-
-    private val part get() = if (max <= min) 0f else ((value - min).toFloat() / (max - min)).coerceIn(0f, 1f)
 
     private fun sp(size: Float) = TypedValue.applyDimension(TypedValue.COMPLEX_UNIT_SP, size, resources.displayMetrics)
 
@@ -245,7 +198,7 @@ class LevelBar(context: Context, attrs: AttributeSet?, accent: Int?) : View(cont
                     parent.requestDisallowInterceptTouchEvent(true)
                     return true
                 }
-                slideTo((from + along / (if (wide) width else height) * (max - min)).roundToInt())
+                moveTo((from + along / (if (wide) width else height) * (max - min)).roundToInt())
             }
             MotionEvent.ACTION_UP, MotionEvent.ACTION_CANCEL -> {
                 held = false
@@ -261,7 +214,7 @@ class LevelBar(context: Context, attrs: AttributeSet?, accent: Int?) : View(cont
     /** Where the last vibration was: a finger that goes on beyond a limit must not cause more. */
     private var felt = -1
 
-    private fun slideTo(new: Int) {
+    override fun moveTo(new: Int) {
         val target = new.coerceIn(min, max)
         if (target == value) return
         if (palette != null) value = target // Nobody else keeps it up to date while sliding.
@@ -271,57 +224,6 @@ class LevelBar(context: Context, attrs: AttributeSet?, accent: Int?) : View(cont
             KnobSound.turned(context)
         }
         felt = target
-    }
-
-    override fun onKeyDown(code: Int, event: KeyEvent): Boolean {
-        if (!isEnabled || readOnly) return false
-        when (code) {
-            KeyEvent.KEYCODE_DPAD_RIGHT, KeyEvent.KEYCODE_PLUS -> slideTo(value + 1)
-            KeyEvent.KEYCODE_DPAD_LEFT, KeyEvent.KEYCODE_MINUS -> slideTo(value - 1)
-            KeyEvent.KEYCODE_PAGE_UP -> slideTo(value + bigStep)
-            KeyEvent.KEYCODE_PAGE_DOWN -> slideTo(value - bigStep)
-            KeyEvent.KEYCODE_MOVE_HOME -> slideTo(min) // But no key for the loudest.
-            else -> return super.onKeyDown(code, event)
-        }
-        onRelease()
-        return true
-    }
-
-    private val bigStep get() = maxOf(1, (max - min) / 20)
-
-    override fun getAccessibilityClassName(): CharSequence = (if (readOnly) ProgressBar::class.java else SeekBar::class.java).name
-
-    override fun onInitializeAccessibilityNodeInfo(info: AccessibilityNodeInfo) {
-        super.onInitializeAccessibilityNodeInfo(info)
-        if (Build.VERSION.SDK_INT < 30) info.contentDescription = "$contentDescription, $state"
-        info.rangeInfo = AccessibilityNodeInfo.RangeInfo.obtain(
-            AccessibilityNodeInfo.RangeInfo.RANGE_TYPE_INT, min.toFloat(), max.toFloat(), value.toFloat()
-        )
-        if (!isEnabled || readOnly) return
-        if (value < max) info.addAction(AccessibilityAction.ACTION_SCROLL_FORWARD)
-        if (value > min) info.addAction(AccessibilityAction.ACTION_SCROLL_BACKWARD)
-        info.addAction(AccessibilityAction.ACTION_SET_PROGRESS)
-    }
-
-    override fun onInitializeAccessibilityEvent(event: AccessibilityEvent) {
-        super.onInitializeAccessibilityEvent(event)
-        event.itemCount = max - min
-        event.currentItemIndex = value - min
-    }
-
-    override fun performAccessibilityAction(action: Int, arguments: Bundle?): Boolean {
-        val new = if (!isEnabled || readOnly) null else when (action) {
-            AccessibilityNodeInfo.ACTION_SCROLL_FORWARD -> value + bigStep
-            AccessibilityNodeInfo.ACTION_SCROLL_BACKWARD -> value - bigStep
-            AccessibilityAction.ACTION_SET_PROGRESS.id ->
-                arguments?.getFloat(AccessibilityNodeInfo.ACTION_ARGUMENT_PROGRESS_VALUE)?.roundToInt()
-            else -> null
-        }
-        if (new == null) return super.performAccessibilityAction(action, arguments)
-        slideTo(new)
-        onRelease()
-        sendAccessibilityEvent(AccessibilityEvent.TYPE_VIEW_SELECTED)
-        return true
     }
 
     private companion object {

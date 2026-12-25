@@ -1,0 +1,1134 @@
+høyttaler
+hodetelefoner med kabel
+Bluetooth
+På for %1$s
+Av for %1$s
+Hør original
+Hør forsterket
+%1$+.1f dB
+%1$d%%
+%1$s Hz
+%1$s kHz
+Medievolum
+Mindre %1$s
+Mer %1$s
+Navn
+Kopier kurve
+Lim inn kurve
+Kurven er kopiert
+Det er ingen GraphicEQ-kurve på utklippstavlen.
+Bassforsterkning
+Virtualizer
+Største forsterkning
+Innsovningstimer
+%1$d min
+%1$s: %2$s
+Forsterkning av
+Forsterkning %1$+.1f dB
+%1$s, av om %2$d min
+Slå av
+Styring av forsterkning
+Forsterkningsmetode
+Automatisk
+Standard (LoudnessEnhancer)
+Avansert (DynamicsProcessing)
+I bruk: %1$s.
+Hører du forsterkningen?
+Ja
+Nei, bytt metode
+Start lydtesten
+Stopp
+Nivå nå
+Original
+Forsterket
+Slå på forsterkningen, og start så testen.
+Målt %1$s, forsterkning satt til %2$s.
+Forsterkningen virker.
+Lydtesten trenger mikrofonen.
+Ok, takk!
+Byttet til en annen metode
+Sett til %1$s
+Jeg gjør det selv
+Beklager, denne telefonen trenger en rettelse
+Ikke nå
+Rapporter et problem
+Kopier
+Åpne GitHub
+Rapporten er kopiert
+Åpne appen for å gå over +12 dB.
+Flytende knapp
+Over +12 dB?
+Tillat
+Bli på +12 dB
+Mine lagrede forvalg
+Importer forvalg
+Eksporter forvalg
+Bruk
+Erstatt med gjeldende kurve
+Gi nytt navn
+Du har ingen lagrede forvalg ennå.
+Et annet forvalg har allerede det navnet.
+Filen kunne ikke brukes.
+Forvalg eksportert
+Importerte forvalg: %1$d
+Dypbass
+Om %1$s
+Tydelige stemmer
+Forsterkning på pause
+Slå på
+Stopp
+Husk forsterkningen min
+Basstyrke
+Vibrasjonsstyrke
+Svart og rødt
+Lyst
+Mørkt
+Lyst eller mørkt, som telefonen
+Språk
+Som telefonen
+Spektrumsøyler
+Fortsett
+Spørsmål og svar
+Tillatelser
+Kildekode
+Lisens: AGPL-3.0-or-later
+Valgfri. Bare for den flytende knappen.
+Lagt til av Android, brukes ikke av denne appen.
+Tips for denne telefonen
+Appinnstillinger
+Start i bakgrunnen
+Flytende knapp
+Medier
+Apper som spiller
+Ringelyd
+Varsler
+Alarm
+Samtale
+Apper
+Åpne
+Sett forsterkningen på pause eller fortsett
+Forsterk %1$s
+Volum for %1$s
+Fjern %1$s
+Velg apper som skal forsterkes
+Nå flere apper
+Tilgang til bruksdata
+Kopier kommando
+Kommandoen er kopiert
+For apper uten et eget valg.
+Legg til en app
+Spiller nå
+Vis panelet
+Volumknapper
+Åpne dette panelet med volumknappene
+Snarveier med volumknappene
+Glidebrytere
+Dobbel glidebryter
+Tillat tilgang til Ikke forstyrr
+Panelets stil
+Farge
+Lys
+Struktur
+Størrelse
+Side
+Flytt %1$s opp
+Flytt %1$s ned
+Legg til %1$s
+Trinn for forsterkningsknapp
+Trinn for volumknapp
+Demp medier i lydløs modus
+Forsterkning i dB
+Antall bånd
+Telefonens egne (%1$d)
+Tidslinje for vibrasjon
+Pause
+Lav
+Middels
+Høy
+Prøv
+Tøm
+Rediger
+Tegn noe først.
+Du har ingen lagrede mønstre ennå.
+Når forsterkeren slås på
+Når forsterkeren slås av
+Når forsterkningen når grensen
+Ta opp
+Stopp opptak
+Effekt
+Ingen
+Robot
+Dyp
+Lys
+Ekko
+Lo-fi
+%1$s (%2$d:%3$02d)
+Spill av
+Opptaket er lagret
+Stemmeforvrengeren trenger mikrofonen.
+Slett alle opptak
+Dette kan ikke angres.
+Spiller av vibrasjonsmønstrene du lager.
+Tilbake til opprinnelig oppsett
+Forsterkningskontroll
+Hurtigknapper for volum
+Avspillerlinje nederst
+Bass og virtualizer
+Equalizer-forvalg
+Panelknapper
+Velg alle apper
+Bruk nå
+Slå av og gjenopprett alt
+spiller med
+ikke tatt i bruk ennå
+blir gjenopprettet
+Ferdig
+Ferdig
+Bruk Shizuku
+Spør før den går over +12 dB
+Forsterk
+Maksimum, bass, metode
+Volum
+Lydløs modus, størrelse på hvert trinn
+Apper og verktøy
+Flytende kontroller
+Utseende
+Språk, tema, sideoppsett, vibrasjon
+Hjelp og om
+Flere equalizer-valg
+Velg og endre rekkefølge
+Farge, lys, struktur, størrelse, side
+Åpne panelet, hopp over spor
+Utvidet
+Skjult
+Måter å nå flere apper på
+Ordne fanene og siden Forsterk
+Volumknappene styrer den åpne appen
+Faner
+Rekkefølge på Forsterk, Equalizer og Test
+Siden Forsterk
+Innsovningstimer og husk forsterkning
+Timer: %1$s · Husk: %2$s
+På
+Volum
+AMOLED-svart
+Bakgrunnsbildets farger
+Midnatt
+Skog
+Plomme
+Solnedgang
+Krem
+Mitt tema
+Bakgrunn og hovedfarge
+Bakgrunn
+AMOLED-svart
+Svart med grå kort
+Mørkegrå
+Midnattsblå
+Skoggrønn
+Plomme
+Kaffe
+Lyst
+Krem
+Bakgrunnsbildets farger, mørk
+Bakgrunnsbildets farger, lys
+Hovedfarge
+Nyanse
+Egendefinert
+Glidebrytere for bånd
+Finjuster ett bånd
+Høyde på båndenes glidebrytere
+Ordne siden Equalizer
+Deler av siden
+Flytt dem, skjul dem eller hent dem tilbake
+Kort
+Knapper og tomme søyler
+Kantene på kortene
+Tekst
+Liten tekst
+Tekst på hovedfargen
+Panelets bakgrunn
+Panelets knapper og tomme søyler
+Panelets søyler og lys
+Panelets tekst
+Den flytende knappens bakgrunn
+Den flytende knappens kant
+Den flytende knappens tekst
+Modulens bakgrunn
+Modulens tekst
+Modulens forsterkningsnivå
+Farger på panel og knapp (hex)
+Farger på dreieknapper og søyler (hex)
+Farger på flytende knapp og modul (hex)
+Alle farger tilbake til automatisk
+Automatisk
+Fargetone
+Styrke
+Lysstyrke
+Lett å lese.
+Trykk for å spille musikk
+Spiller nå
+Ferdig tema
+Sidens farger (hex)
+Bakgrunn, kort, knapper og tekst
+Forsterkning, bass, equalizer og spektrum
+Lydpanel, flytende knapp og modul
+Skjul foreløpig
+Slå av
+Åpne %1$s
+Mine lagrede mønstre
+Bruk telefonens språk
+Tilbakestill appen
+Slett og start på nytt
+Balanse
+Venstre %1$d%%
+Høyre %1$d%%
+Midten
+Lagre alle innstillinger
+Gjenopprett innstillinger
+Innstillingene er lagret
+Erstatt og start på nytt
+Sirkel
+Avrundet firkant
+Firkant
+Dråpe
+Sett forsterkningen på pause
+Liten
+Normal
+Detaljert
+Åpner appen
+Åpner lydpanelet
+Ingenting
+Demp medier eller slå på lyden
+Vis alt
+Skjul detaljene
+Ikke vis den
+DownBooster er på
+Sett musikken på pause
+Denne telefonen kan ikke gjøre stemmer tydeligere.
+Tydelige stemmer er på
+Tydelige stemmer er av
+Forsterkningen og equalizeren stopper.
+Forvalg å bla mellom
+Hold: original
+Slå på forsterkningen først.
+Endre denne knappen
+Verdi fra 0 til 200
+Spør før den slås av
+Form, trykk, sveip, plass
+Form
+Synlighet når den ikke brukes
+Helt
+Dobbelttrykk
+Sveip for forvalg
+Egen plass for hver app
+Varsel
+Størrelse, knapper, låseskjerm
+Størrelse
+Et trykk på det
+På låseskjermen
+Av om 30 min
++10 min
+Fliser og moduler
+Holde på en flis, gjennomsiktige moduler
+Å holde på en flis åpner appen
+Bevegelser
+Riste, legge med skjermen ned
+Rist for å dempe
+Legg med skjermen ned
+Begge volumknappene
+Liten equalizer
+Lås oppsettet
+Forblir åpen
+%1$d s
+i bruk
+Kopier hit
+Innsovningstimeren lar sangen spille ferdig
+Bass
+Stemmer og instrumenter
+Diskant
+%1$s, %2$s
+Rumling
+Trøkk
+Fylde
+Klarhet
+Glitter
+mye mer
+klart mer
+litt mer
+mye mindre
+klart mindre
+litt mindre
+%1$s, %2$s: %3$s
+Flat
+Equalizerkurve: %1$s
+Gjør om
+Venstre øre
+Høyre øre
+Kurveverktøy
+Forklar denne kurven
+Sammenlign med en annen kurve
+De 20 siste kurvene
+Endre hele kurven
+Ta bare en del av en annen kurve
+Lås bånd
+Flytt bånd sammen
+Egne kurver for venstre og høyre
+Én kurve for begge ører
+Visning og trinnstørrelse
+Stiplet linje: %1$s
+Sammenlign
+Lytt til den andre kurven
+Slutt å sammenligne
+Din kurve
+Jevn ut
+Halvparten så sterk
+Opp ned
+Bytt om bass og diskant
+Sett alle bånd til 0
+Hent den fra
+Ingen
+Trinn på 0,1 dB
+Farger for bass, stemmer og diskant
+Linje for det telefonen faktisk spiller
+Vis musikken i søylene
+Presise filtre funnet: %1$d
+Bruk som hodetelefonkorreksjon
+Bruk som presise punkter (erstatter dine)
+Tilpass til equalizerbåndene mine (mindre nøyaktig)
+ingen
+av
+Bruk korreksjonen
+Ingen korreksjon ennå.
+Lim inn en kopiert korreksjon
+Velg en fil
+Fjern korreksjonen
+Mine hodetelefoner
+Punkt
+ingen
+%1$d, ved %2$s, %3$s
+%1$s, tone %2$s
+Legg til et punkt
+Fjern dette punktet
+Form
+Bakke
+Alt under
+Alt over
+Plass
+Styrke
+Bredde
+Smal (Q %1$.1f)
+Middels (Q %1$.1f)
+Bred (Q %1$.1f)
+Hold punktene på musikalske toner
+Nivå på alt
+Hva plager deg mest?
+Er det noe mer?
+Equalizeren er av. Slå den på
+Dette endres:
+%1$s: fra %2$d%% til %3$d%%
+Ja, behold
+Litt mer
+Det ble for mye
+Nei, sett tilbake
+Beholdt
+Satt tilbake som før
+Angre alt jeg har endret her
+For dundrende
+Grumsete eller utydelig
+For lite bass
+Stemmene er for svake
+For tynn
+Som gjennom en telefon
+For skarp eller slitsom
+S-lydene freser
+For matt
+Lettere å se og bruke
+Høy kontrast
+Målere i blått og oransje
+Størrelse på kontrollene
+Faner og bryter nederst
+To kolonner på brede skjermer
+Sveip mellom fanene
+Vis forsterkningen i prosent først
+Vis alltid desimaler for forsterkningen
+Åpne alle kort
+Lukk alle kort
+Åpnes først
+Den første fanen
+Grå
+Rød øgle
+Grønn skjerm
+Ravgul skjerm
+Lommespill
+Neonnatt
+Svart med røde linjer
+Dag og natt
+Skift med telefonen
+I lys modus
+I mørk modus
+Hent fargene fra et bilde
+Lagre temaet i en fil
+Last inn et tema fra en fil
+Temaet er lagret.
+Erstatt
+Ikon og ekstra
+Appikon
+Telefonen tillot ikke et annet ikon.
+Søyler på rødt
+Søyler på hvitt
+Vinylplate
+Øgle
+Sover
+Våken
+Verner ørene
+Spesielle dager
+Kort startbilde
+Stil på dreieknappene
+Standard
+Tynn ring
+Neon
+Vinylplate
+Ost
+Sammenkrøllet øgle
+Glødende rør
+Bildet av spekteret
+Søyler
+Bølge
+Prikker
+Lavalampe
+By om natten
+Ekkolodd
+Topp og snitt
+Viser
+Vulkan
+Dansende øgle
+Øgleorkester
+Kokende gryte
+Sjefskamp
+Vær
+STILLHET
+Topp
+Snitt
+Moro
+Ingenting her er nødvendig
+Går til 11
+%1$.1f av 11
+Lyd fra glidebrytere og dreieknapper
+Klikk
+Tast
+Myk
+Trenger olje
+Statistikk og utmerkelser
+Vis statistikk og utmerkelser
+Forsterkeren har vært på: %1$d t %2$d min
+Antall ganger slått på: %1$d
+Lykkekaker: %1$d
+Øglen klappet: %1$d
+Slett alt
+Ny utmerkelse: %1$s
+★ %1$s: %2$s
+☆ %1$s: %2$s
+Hei
+slå på forsterkeren
+Stamgjest
+slå den på 50 ganger
+Ett album
+én time til sammen
+Dag og natt
+24 timer til sammen
+Søttann
+åpne 10 lykkekaker
+Øglevenn
+klapp øglen 25 ganger
+Konfetti ved ny utmerkelse
+Små overraskelser
+Naboene er informert.
+Problemer som haiku
+Åpne en lykkekake
+Din spådom
+Gå og lytt
+Åpne musikken min
+Fant ingen musikkapp.
+Medvirkende
+Musikk
+Tale, film og spill
+Steder og situasjoner
+Lydeffekter
+Bare for moro skyld
+Podkast
+Tydeligere tale, mindre rumling
+Lydbok
+Myk stemme for lang lytting
+Film
+Tydelig dialog med litt dybde
+TV
+Spill
+Slagkraft og små detaljer
+Fottrinn
+Regn
+Bil
+Høres over veistøyen
+Utendørs
+Høres over vind og trafikk
+Dusj
+Høres over vannbruset
+Stille rom
+Telefon i en kopp
+Telefon med skjermen ned
+Tykt deksel
+Liten Bluetooth-høyttaler
+Utelater bass den ikke kan spille
+Gammel radio
+Bare mellomtonen, som en gammel radio
+Naborommet
+Som om musikken spilte bak en vegg
+Under vann
+Som om du var under vann
+Pappavolum
+«Skru ned det der!»
+Bibliotekar
+Hysj.
+Heis
+Merkur
+Venus
+Jorden
+Mars
+Jupiter
+Saturn
+Uranus
+Neptun
+Oppdiktet. Ingen har hørt musikk der.
+Ingen ikon
+Hodetelefoner
+Høyttaler
+Musikknote
+Film
+Bok
+Spillkontroller
+Hus
+Måne
+Hjerte
+Appens hovedfarge
+Rød
+Oransje
+Gul
+Grønn
+Blå
+Lilla
+Rosa
+Passer best til
+Hva som helst
+For høyttalere
+For hodetelefoner
+Min rekkefølge
+Sist brukt
+Favoritter
+Dagens forvalg
+Mine forvalg
+Arkiv
+Mer for %1$s
+Legg til i favoritter
+Fjern fra favoritter
+Hør i 5 sekunder
+Del som tekst eller QR-kode
+Flytt til arkivet
+Ta ut av arkivet
+Merknad
+For eksempel hvor du bruker det
+Ikon og farge
+Mappe
+Ingen mappe
+Ny mappe
+Bland med et annet forvalg
+Bland %1$s med
+%1$s og %2$s
+Stiller bare inn equalizerkurven
+Stiller også inn bass og stemmer
+%1$s og %2$s
+Flytt opp
+Flytt ned
+Overrask meg
+Legg til fra tekst
+Forvalg kopiert
+Legg til
+Lagt til: %1$s
+Forvalg lagt til
+Velg flere
+Valgt: %1$d
+Endre rekkefølgen
+Lik lydstyrke (anslag)
+Endre gradvis
+Slettet: %1$s
+Forvalg slettet: %1$d
+Del tekst
+QR-kode for %1$s
+Slik virker forvalg
+Hvorfor endret lyden seg?
+Du valgte scenen «%1$s»
+%1$s, %2$s
+Tilbake til din egen lyd
+Forsterkning til %1$s
+Prøver: %1$s
+På pause under en samtale
+Barnesikringen er på
+Slått av fordi ingenting ble spilt
+på grunn av %1$s
+på grunn av typen lyd: %1$s
+fordi det spilles på %1$s
+fra %1$s til %2$s
+Mine scener
+Ferdige scener
+Bil, forelesning, lydbok, fest og mer
+Lagre lyden nå som en scene
+Scenen er lagret
+En annen scene har allerede det navnet.
+Nylig brukt: %1$s
+Erstatt med lyden nå
+En slettet scene
+Hva skal den huske?
+Equalizer, bass og effekter
+Volum for ringelyd, varsler og alarm
+Velg minst én ting.
+Forelesning
+Klassisk musikk
+Fest
+Hvisking
+Høreapparater
+Regler
+Endre lyden etter app, enhet eller tid
+Alle regler er på pause
+Nå: %1$s
+Sett alle regler på pause
+Legg til en regel
+%2$s, %1$s
+Endre: %1$s
+Prøv i 10 sekunder
+Slå på denne regelen
+Slå av denne regelen
+Endre hva den gjør
+Du har allerede denne regelen.
+Når en app spiller
+For en type lyd
+Når en enhet er koblet til
+På en tid av døgnet
+Musikk
+Filmer og videoer
+Tale
+Spill
+Fra
+Til
+Hvilke dager starter den?
+Velg minst én dag.
+Hva skal den gjøre?
+Still inn medievolumet
+Medievolum %1$d%%
+Ingen forsterkning
+Bare en stund
+Forsterkning en viss tid, gjestemodus
+Forsterkning en viss tid
+Hvor lenge?
+Avslutt forsterkningen nå (%1$d min igjen)
+Gjestemodus
+Gjestemodus er på
+Samtaler, volum og påminnelser
+Pause under samtaler
+En forsterkning for hvert medievolum
+Minn meg på å hvile ørene etter
+Når ingenting spilles
+Minn meg på det
+Slå av forsterkeren
+Ingenting har spilt på
+Påminnelser
+Mykere diskant
+På tide med en liten pause?
+Forsterkeren er fortsatt på
+Barnesikring og grenser
+Begrens forsterkningen, med PIN hvis du vil
+Barnesikringen er på
+Slå på barnesikringen
+Slå av barnesikringen
+Største forsterkning for barnet
+Barnesikringen er på. Reglene venter.
+PIN
+Velg en PIN
+Skriv PIN-koden en gang til
+Barnesikringen er på
+Skriv PIN-koden for å fortsette.
+En PIN har minst 4 sifre.
+Det er ikke riktig PIN.
+For mange forsøk. Vent %1$d sekunder.
+Denne scenen tillater ikke mer enn %1$s.
+opptil %1$s
+delt av andre: %1$d
+Største forsterkning
+Ingen egen grense
+Kopier lyden fra en annen enhet
+Del én lyd med en annen enhet
+Det er ingen annen enhet ennå.
+Gi hver enhet sin egen lyd igjen
+Lyd for nye enheter
+Den generelle lyden for typen
+Lyden jeg har nå
+Ingen endringer i lyden
+Kommandoer fra andre apper
+For Tasker og lignende apper
+Tillat kommandoer
+Kopier nøkkelen
+Nøkkelen er kopiert
+Kommando fra en annen app: %1$s
+Nyheter
+Søk i innstillingene
+Fant ingen innstilling. Prøv et annet ord.
+Hørselshjelp
+Enkelt oppsett, ett øre, hvile for ørene
+Sikkerhetskopi og endringer
+Vanligvis: %1$s\nNå: %2$s
+(vanligvis %1$s)
+Sett tilbake
+Innstillinger som tekst
+Lyd for: %1$s
+Ingen app på telefonen kan ta imot en tekst.
+Språket bare i denne appen.
+Fargene i appen.
+På: +6,0 dB. Av: +6 dB.
+Enkel modus
+Vis alt
+Færre bevegelige bilder
+Fortsatt ingenting?
+Medievolumet står på null.
+Sett medievolumet til %1$d%%
+Medievolumet er veldig lavt.
+Slutt å dempe i lydløs modus
+Åpne Bluetooth-innstillingene
+Ingen app spiller akkurat nå.
+Trykk på spill av
+Sett balansen i midten
+Gjør equalizeren flat
+Bruk %1$s, start på 0 dB
+Fortsett forsterkningen
+Spill en kort testtone
+Åpne telefonens lydinnstillinger
+Start effektene på nytt
+Lager effektene på nytt…
+Krasjlogg
+Ingen krasj er registrert.
+Sikker start
+Start normalt
+Bli i sikker start
+Tidligere innstillinger
+%1$s, før en oppdatering
+%1$s, før en gjenoppretting
+Passord
+Passord (valgfritt)
+Passordet en gang til
+Denne filen har et passord.
+Feil passord, eller filen er skadet.
+Lagrede equalizer-forvalg: %1$d
+Valg for enkeltapper: %1$d
+Utseende og vibrasjon (innstillinger: %1$d)
+Alt annet (innstillinger: %1$d)
+Ubrukelige og utelatt: %1$d
+Denne sikkerhetskopien har ingen innstillinger.
+Telefonen din er oppdatert
+Første steg
+Steg %1$d av %2$d
+Hopp over
+Kort veiledning til å dele
+Enkelt oppsett
+Hva er vanskelig for deg?
+Hører begge ører like godt?
+Da trenger ingenting å endres.
+Er det bedre?
+Behold
+Hørsel på ett øre
+Minn meg på å hvile ørene
+Tilbake til normalt
+Angre alt
+Lett
+Middels
+Kraftig
+Lavt og høyt
+Tydelige stemmer, lett
+Tydelige stemmer, middels
+Tydelige stemmer, sterk
+Bare prat
+Filmkveld
+Jevnt volum
+Løft svake partier
+Demp skarpe lyder
+Klang
+Nøytral
+Varm eller lys
+Varm %1$d%%
+Lys %1$d%%
+Fylde
+Mindre grumsete %1$d%%
+Fyldigere %1$d%%
+Luft
+Rydd opp
+Rumling
+Gammelt opptak
+Bassdetaljer
+Stram bass
+Bassen når opp til cirka
+Mindre bass når forsterkningen øker
+Fyldigere bass på lavt volum
+Bredde
+For lave toner, stemmer og høye toner
+Lave toner
+Stemmer
+Høye toner
+Øk forsterkningen sakte
+Senk forsterkningen etter lang lytting
+Etter %1$d min
+Forsterkningen er nå %1$s.
+Vern mot spraking
+Limiter
+Mild
+Normal
+Kraftig
+Gi plass til equalizeren
+For eksperter
+Attack
+Release
+%1$.0f ms
+%1$.0f til %2$.0f Hz
+%1$s: hviler, siden ingenting forsterkes
+Stopp alle lyder
+Start
+Lydstyrke
+Ingenting ennå.
+Slå på forsterkeren først.
+ukjent
+%1$d ms
+Venstre og høyre
+Venstre
+Høyre
+Begge sider
+Åpne tilgjengelighetsinnstillingene
+Toner
+Hva som skal spilles
+Jevn tone
+Sveip fra lavt til høyt
+Fallende bass
+Finn noe som skrangler
+Vann i høyttaleren
+Bli her
+Høyde
+Største nyttige forsterkning
+Prøver %1$s.
+Forsterkning %1$s: egentlig %2$s
+Gjør %1$s til største forsterkning
+Bruk denne kurven
+Equalizeren er endret.
+Tilpass høyttaleren
+Sammenlign hørselen din
+Jeg hører det
+Runde %1$d av %2$d
+Før og etter
+Ta opp begge
+Ta opp med mikrofonen?
+Tar opp. Vær stille.
+Spill uten forsterker
+Spill med forsterker
+Bluetooth-forsinkelse
+Mål med mikrofonen
+Lytter til telefonens høyttaler.
+Lys
+Start lys og pip
+Forsinkelse
+Lytt til forvalg
+Forvalg
+Spill originalen
+Spill med forvalget
+Bruk dette forvalget
+Første
+Andre
+Spill den første
+Spill den andre
+%1$s: equalizer av
+Øretrening
+Spill den endrede
+Dyp bass (%1$s)
+Øvre bass (%1$s)
+Mellomtone (%1$s)
+Nærvær (%1$s)
+Diskant (%1$s)
+%1$d av %2$d riktige.
+Riktig!
+Det var %1$s.
+Neste spørsmål
+Spill med
+Mindre bass
+Mindre stemmer
+Klart. Spill musikken din nå.
+Sett tilbake equalizeren min
+Metronom og stemmetone
+Hold takten og stem instrumenter
+Start metronomen
+Slag per minutt
+Slag per takt
+Start stemmetonen
+Tone
+A er stemt til
+Lite klaviatur
+Spill noen toner
+Klang
+Oktav
+Myk
+Orgel
+Klimpret
+Mykt sus
+Type
+Dypt, som vind langt borte
+Jevnt, som regn
+Lyst, som en foss
+Stopp etter
+Hvor lyden går
+Spiller på: %1$s
+Androids vanlige samplingsfrekvens: %1$s
+Frekvenser denne utgangen oppgir: %1$s
+Antall kanaler: %1$s
+Baklengs
+Andre effekt
+Sorter etter
+Nyeste først
+Eldste først
+Lengste først
+Lag din egen effekt
+Lytt mens du endrer den
+Lytt til det øverste opptaket
+Stemmens tonehøyde
+Gammel telefon
+Lagre som min effekt
+Endre en lagret effekt
+Slett en lagret effekt
+Gi nytt navn eller kutt
+Kutt
+Fra
+Til
+Opptaket er for kort til å kuttes.
+%1$s (kuttet)
+%1$.1f s
+Dreieknappen pulserer med musikken
+Vibrer med bassen
+Spill melodien
+Du kommer stadig tilbake til denne kurven
+Flytt til en annen telefon med QR-kode
+Innstillinger fra tekst
+Flat
+Bass
+Dyp
+Diskant
+Vokal
+Rock
+Pop
+Hiphop
+R&B
+Jazz
+Blues
+Klassisk
+Piano
+Akustisk
+Folkemusikk
+Country
+Latin
+Dance
+Elektronisk
+Heavy metal
+Lounge
+Lite rom
+Stort rom
+Sal
+Natt
+Av
+Lett
+Middels
+Kraftig
+Temafarge
+Rød
+Oransje
+Gul
+Grønn
+Blå
+Lilla
+Hvit
+Av
+Glød
+Pulserende glød
+Ensfarget
+Linjer
+Vevd
+Prikker
+Liten
+Middels
+Stor
+Nærmeste
+Venstre
+Høyre
+Dreieknapper
+Søyler
+Rund dreieknapp
+Stor søyle
+Normal
+Stor
+Ekstra store
+Rød
+Oransje
+Gul
+Lime
+Grønn
+Sjøgrønn
+Cyan
+Himmelblå
+Blå
+Lilla
+Rosa
+Rosenrød
+Veldig lyst
+Lys
+Middels
+Mørkt
+Veldig mørkt
+Effekten ble kalt.\nBare stillheten svarte.\nPrøv en annen vei.
+En sang uten vinger:\ntelefonen holder døren hardt\nog vil ikke si hvorfor.
+Bassen skulle blomstre.\nEn annen app kom først forbi\nog plukket blomsten.
+Stille vann, ingen bølge.\nBryteren glir, lyden hviler.\nEn linje under: hvorfor.
+En sang du hadde glemt, er i ferd med å finne deg.
+Det beste volumet er det du slutter å legge merke til.
+Noen i nærheten ville også likt denne sangen. Spør først.
+Stillheten mellom to sanger hører også med til albumet.
+Naboene tenker på deg. Skru litt ned.
+I dag er en god dag til å høre et album fra start til slutt.
+Mer bass løser det ikke. Men det kan hjelpe.
+Snart hopper du over en sang og angrer.
+Hvil ørene i ti minutter. De har båret deg langt.
+En øgle ønsker deg alt godt.
+Neste sang er bedre enn den forrige.
+Store ting begynner ved 0 dB.
+Du kommer til å nynne feil ord med stor selvtillit.
+En gammel favoritt høres ny ut i andre hodetelefoner.
+Den som forsterker alt, hører ingenting. La det være litt stille.
+Lad hodetelefonene i kveld.
+Din lykkefrekvens er 440 Hz.
+Det stille instrumentet bakerst har ventet på deg.
+Dans som om den flytende knappen så på.
+Denne kaken inneholder ingen kalorier og ingen sporere.
+Basstungt|bass|dundrende|trøkk|trommer
+Dypt|sub|lav|rumling
+Varmt|koselig|fyldig
+Tydelig|stemme|tale|vokal|detalj|nærvær
+Lyst|diskant|skarpt|sprøtt|luftig|glitter
+Mykt|mildt|mørkt|forsiktig|jevnt|avslappet|søvn
+Lett|tynt|slankt|blikkaktig
+Stille|rolig|lavt volum
+Jevnt|flatt|nøytralt|enkelt|naturlig
+Tale er vanskelig å forstå
+Lyse lyder er for svake, som fugler eller bjeller
+Dype lyder er for svake, som trommer
+Skarpe lyder gjør vondt
+Ja, eller vet ikke
+Venstre øre hører dårligere
+Høyre øre hører dårligere
+Jeg hører bare på ett øre

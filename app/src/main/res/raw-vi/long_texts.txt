@@ -109,9 +109,7 @@ Có thể có chỗ khó đọc với màu này.
 Đã ẩn nút nổi. Nút sẽ trở lại khi bạn mở DownBooster.
 Một bộ chỉnh âm khác cũng đang bật cho %1$s. Nó cộng thêm vào lựa chọn của bạn ở đây, nên cài đặt của bạn có thể nghe sai hoặc như không có tác dụng. Hãy tắt nó trong cài đặt của %1$s, thường ở mục Bộ chỉnh âm, rồi phát lại.
 Thao tác này xóa mọi cài đặt, mẫu đã lưu, mẫu rung và bản ghi âm giọng nói, rồi khởi động ứng dụng như mới cài đặt. Bạn không thể hoàn tác. Hãy xuất hoặc chia sẻ trước những gì bạn muốn giữ. Các quyền Android vẫn giữ nguyên.
-Chưa có thiết bị nào khác có âm thanh riêng. Thiết bị Bluetooth và USB được thêm khi bạn đổi âm thanh trong lúc chúng đang phát.
 Xóa âm thanh đã lưu cho thiết bị này? Lần sau nó sẽ bắt đầu với âm thanh chung theo loại.
-Việc này thay mọi cài đặt và mẫu của bạn bằng nội dung trong tệp. Các bản ghi giọng bị xóa và khuếch đại bị tắt.
 Giọng nói rõ đang bật, bộ chỉnh âm cũng vậy
 Hãy chọn vài mẫu trước, trong “Nút và cử chỉ”.
 “Mẫu tiếp theo” lần lượt chuyển qua các mẫu này. Bạn thấy nó ở ô, ở nút và khi giữ biểu tượng ứng dụng.

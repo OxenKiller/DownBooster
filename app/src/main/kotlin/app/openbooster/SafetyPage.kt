@@ -30,7 +30,7 @@ abstract class SafetyPage : EqPage() {
 
     private fun notice(title: Int, build: AlertDialog.Builder.() -> Unit) {
         notice?.dismiss()
-        notice = AlertDialog.Builder(this).setTitle(say(title)).apply(build).showHere()
+        notice = Ask(this).setTitle(say(title)).apply(build).showHere()
     }
 
     // Things to tell once
@@ -260,7 +260,7 @@ abstract class SafetyPage : EqPage() {
         }
         val notes = rows.drop(rows.indexOf(row) + 1).takeWhile(::isNote).joinToString("\n\n", transform = ::words)
         if (notes.isEmpty()) return false
-        AlertDialog.Builder(this).setTitle(row.text).setMessage(notes).setPositiveButton(android.R.string.ok, null).showHere()
+        Ask(this).setTitle(row.text).setMessage(notes).setPositiveButton(android.R.string.ok, null).showHere()
         return true
     }
 
@@ -284,7 +284,7 @@ abstract class SafetyPage : EqPage() {
     // Hearing
 
     private fun easySetup() {
-        val names = resources.getStringArray(R.array.hard_to_hear)
+        val names = list(R.array.hard_to_hear).toTypedArray()
         val hard = BooleanArray(names.size)
         notice(R.string.easy_what) {
             setMultiChoiceItems(names, hard) { _, i, on -> hard[i] = on }
@@ -294,7 +294,7 @@ abstract class SafetyPage : EqPage() {
     }
 
     private fun askSides(names: Array<String>, hard: Set<Int>) = notice(R.string.easy_sides) {
-        setItems(R.array.hearing_sides) { _, i ->
+        setItems(list(R.array.hearing_sides).toTypedArray()) { _, i ->
             if (i == ONE_SIDE_ONLY) oneSide() else proposeSound(names, hard, intArrayOf(0, -1, 1)[i])
         }
         setNegativeButton(android.R.string.cancel, null)

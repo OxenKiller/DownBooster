@@ -23,7 +23,7 @@ object Catalog {
     private val onOff: Context.(Boolean) -> String = { say(if (it) R.string.yes_on else R.string.off) }
     private val db: Context.(Int) -> String = { say(R.string.db, it.toFloat()) }
     private val number: Context.(Int) -> String = { it.toString() }
-    private fun oneOf(names: Int): Context.(Int) -> String = { resources.getStringArray(names).getOrNull(it) ?: it.toString() }
+    private fun oneOf(names: Int): Context.(Int) -> String = { list(names).getOrNull(it) ?: it.toString() }
 
     private fun switch(title: Int, help: Int?, standard: Boolean, get: () -> Boolean, set: (Boolean) -> Unit) =
         Setting(title, help, standard, { get() }, { _, on -> set(on) }, onOff)
