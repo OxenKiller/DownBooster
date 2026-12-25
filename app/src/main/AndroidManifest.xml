@@ -86,6 +86,10 @@
         </service>
 
         <activity android:name=".ThemeActivity" android:exported="false" android:label="@string/theme" />
+        <!-- Turning the phone must not start the questions again. -->
+        <activity android:name=".GuidedActivity" android:exported="false" android:label="@string/guided_title" android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboardHidden" />
+        <activity android:name=".PointsActivity" android:exported="false" android:label="@string/tool_points" />
+        <activity android:name=".CorrectionActivity" android:exported="false" android:label="@string/correction" />
         <activity android:name=".AppsActivity" android:exported="false" android:label="@string/apps_title" />
         <activity android:name=".VibrationActivity" android:exported="false" android:label="@string/vibe_title" />
         <activity android:name=".VoiceActivity" android:exported="false" android:label="@string/voice_title" />

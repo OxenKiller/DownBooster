@@ -289,7 +289,7 @@ abstract class BoostPage : PageActivity() {
     }
 
     /** The current gains, with a flat curve filled in. */
-    protected fun shownEq(): List<Float> {
+    protected open fun shownEq(): List<Float> {
         val count = Booster.eqBands?.hz?.size ?: 0
         return Booster.sound.eq.takeIf { it.size == count } ?: List(count) { 0f }
     }
@@ -316,10 +316,15 @@ abstract class BoostPage : PageActivity() {
         val hz = eqView.bands.hz[eqView.selected]
         bandText.put(say(
             R.string.setting,
-            if (hz >= 1000) say(R.string.khz, short(hz / 1000)) else say(R.string.hz, short(hz)),
+            bandName(hz),
             say(R.string.db, eq[eqView.selected]),
         ))
     }
+
+    /** Such as "125 Hz, Punch". */
+    protected fun bandName(hz: Float) = say(
+        R.string.band_name, if (hz >= 1000) say(R.string.khz, short(hz / 1000)) else say(R.string.hz, short(hz)), say(Zone.of(hz).label),
+    )
 
     protected fun short(value: Float) = if (value % 1 == 0f) value.toInt().toString() else value.toString()
 

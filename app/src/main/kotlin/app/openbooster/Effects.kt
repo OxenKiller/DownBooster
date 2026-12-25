@@ -59,6 +59,9 @@ class Effects(private val session: Int = 0, private val onProblem: () -> Unit) {
     private var fineBands = emptyList<FineBand>()
     /** The frame length that [fineBands] are for. */
     private var frameMs = 0f
+    /** What the phone was really given: the middle of each fine band in Hz, and its gain on the left and on the right. */
+    val finalCurve get() = fineGains?.takeIf { active.values.any { it is DynamicsProcessing && it.enabled } }
+        ?.let { (left, right) -> fineBands.mapIndexed { i, band -> Triple(sqrt(band.low * band.high), left[i], right[i]) }.distinctBy { it.first } }
     private var bassDb = 12
     private var hz = emptyList<Float>()
 
@@ -78,7 +81,7 @@ class Effects(private val session: Int = 0, private val onProblem: () -> Unit) {
 
     /** [bassDb] is how strong bass and sub-bass are at 100%. [hz] are the frequencies of the equalizer curve. */
     fun apply(wanted: Sound, engine: Engine, bassDb: Int, hz: List<Float>) {
-        val sound = if (wanted.eqOn) wanted else Sound(boost = wanted.boost, balance = wanted.balance)
+        val sound = if (wanted.eqOn) wanted else Sound(boost = wanted.boost, balance = wanted.balance, layers = wanted.layers.beneath)
         this.bassDb = bassDb
         this.hz = hz
         wide = sound.surround
@@ -89,14 +92,14 @@ class Effects(private val session: Int = 0, private val onProblem: () -> Unit) {
         // own. That matters because Android silently suspends global Equalizer, BassBoost and
         // LoudnessEnhancer effects while a music player has effects of its own.
         val separate = active[Kind.BOOST] !is DynamicsProcessing
-        val shaped = sound.eq.any { it != 0f } || sound.bass > 0 || sound.subBass > 0 || wide > 0 || sound.voices || sound.balance != 0
+        val shaped = sound.eq.any { it != 0f } || sound.bass > 0 || sound.subBass > 0 || wide > 0 || sound.voices || sound.balance != 0 || sound.layers.heard
         if (!toneRefused) use(Kind.EQUALIZER, separate && shaped) { useDynamics(sound.copy(boost = 0f), Kind.EQUALIZER) }
         if (problems[Kind.EQUALIZER] == Problem.FAILED) toneRefused = true
         // Android's own virtualizer adds an echo, which makes voices quiet and far away, and goes
         // silent while a player has effects of its own. So it is only for phones that refuse ours.
         use(Kind.SURROUND, toneRefused && separate && wide > 0 && AudioEffect.EFFECT_TYPE_VIRTUALIZER in types) { surround(wide) }
         if (!toneRefused) return drop(Kind.BASS)
-        use(Kind.EQUALIZER, separate && sound.eq.any { it != 0f }) { equalize(sound.eq) }
+        use(Kind.EQUALIZER, separate && (sound.eq.any { it != 0f } || sound.layers.heard)) { equalize(sound) }
         use(Kind.BASS, separate && sound.bass > 0) {
             val fx = active[Kind.BASS] as BassBoost? ?: BassBoost(0, session).also { keep(Kind.BASS, it) }
             fx.setStrength((sound.bass * 10 * bassDb / MAX_BASS_DB).toShort())
@@ -240,9 +243,8 @@ class Effects(private val session: Int = 0, private val onProblem: () -> Unit) {
 
     /** The gains of the fine bands on the left and on the right. */
     private fun sides(sound: Sound): List<List<Float>> {
-        val both = fineGains(sound)
         return listOf(1, -1).zip(sound.sidesDb) { side, quieter ->
-            both.mapIndexed { i, db -> db + leaning(side * widening(i)) + quieter }
+            fineGains(sound, right = side < 0).mapIndexed { i, db -> db + leaning(side * widening(i)) + quieter }
         }
     }
 
@@ -392,11 +394,10 @@ class Effects(private val session: Int = 0, private val onProblem: () -> Unit) {
     }
 
     /** The equalizer curve and the bass boosts together, averaged over each fine band. */
-    private fun fineGains(sound: Sound): List<Float> {
-        val curve = hz.zip(sound.eq).takeIf { hz.isNotEmpty() && hz.size == sound.eq.size } ?: listOf(1000f to 0f)
+    private fun fineGains(sound: Sound, right: Boolean): List<Float> {
         return fineBands.map { band ->
             val at = band.points()
-            val eq = Eq.interpolate(curve, at)
+            val eq = sound.layers.curve(sound.eq, hz, at, right)
             at.indices.sumOf { i ->
                 eq[i].toDouble() + bassDb * sound.bass / 100f / (1 + (at[i] / BASS_HZ).pow(4)) +
                     minOf(MAX_CLEARED_DB, bassDb * (sound.bass + sound.subBass) / 100f) * clearing(at[i])
@@ -404,12 +405,12 @@ class Effects(private val session: Int = 0, private val onProblem: () -> Unit) {
         }
     }
 
-    private fun equalize(gains: List<Float>) {
+    private fun equalize(sound: Sound) {
         val fx = active[Kind.EQUALIZER] as Equalizer? ?: Equalizer(0, session).also { keep(Kind.EQUALIZER, it) }
         val phone = checkNotNull(bands) { "No equalizer" }
         check(fx.numberOfBands.toInt() == phone.hz.size) { "Band count changed" }
         // The phone's own equalizer may have fewer bands than the curve.
-        val fitted = if (phone.hz == hz) gains else Eq.interpolate(hz.zip(gains), phone.hz).map { it.coerceIn(phone.minDb, phone.maxDb) }
+        val fitted = if (phone.hz == hz && !sound.layers.heard) sound.eq else sound.layers.both(sound.eq, hz, phone.hz).map { it.coerceIn(phone.minDb, phone.maxDb) }
         fitted.forEachIndexed { i, db ->
             val millibels = (db * 100).toInt()
             fx.setBandLevel(i.toShort(), millibels.toShort())

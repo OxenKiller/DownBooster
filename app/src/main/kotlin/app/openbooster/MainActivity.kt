@@ -34,7 +34,7 @@ import android.widget.TextView
 import android.widget.Toast
 import java.io.IOException
 
-class MainActivity : BoostPage() {
+class MainActivity : EqPage() {
 
     private val spectrum by lazy { findViewById<SpectrumView>(R.id.spectrum) }
     /** Percent for each button: up to 100 is media volume, above that is boost. */
@@ -309,8 +309,8 @@ class MainActivity : BoostPage() {
         eqView.onDraw = ::setEq
         click(R.id.band_previous) { selectBand(-1) }
         click(R.id.band_next) { selectBand(+1) }
-        click(R.id.band_down) { nudgeBand(-0.5f) }
-        click(R.id.band_up) { nudgeBand(+0.5f) }
+        click(R.id.band_down) { nudgeBand(-1) }
+        click(R.id.band_up) { nudgeBand(+1) }
         click(R.id.band) { typeGain() }
         click(R.id.eq_presets) { choosePreset() }
         click(R.id.eq_save) { savePreset() }
@@ -338,7 +338,7 @@ class MainActivity : BoostPage() {
             }
             button(more, { say(R.string.paste) }) {
                 val text = clipboard().primaryClip?.takeIf { it.itemCount > 0 }?.getItemAt(0)?.text // Never opens a copied file or link.
-                Eq.parse(text?.toString().orEmpty(), eqView.bands)?.let(::setEq) ?: toast(R.string.paste_failed)
+                if (!pasteFilters(text?.toString().orEmpty())) Eq.parse(text?.toString().orEmpty(), eqView.bands)?.let(::setEq) ?: toast(R.string.paste_failed)
             }
             note(more, R.string.paste_hint)
         }
@@ -589,19 +589,6 @@ class MainActivity : BoostPage() {
 
     // Equalizer
 
-    private fun setEq(eq: List<Float>) = set(Booster.sound.copy(eq = eq))
-
-    private fun selectBand(by: Int) {
-        eqView.selected = (eqView.selected + by).coerceIn(eqView.gains.indices)
-        show()
-    }
-
-    private fun nudgeBand(by: Float) {
-        val eq = shownEq().toMutableList()
-        eq[eqView.selected] = (eq[eqView.selected] + by).coerceIn(eqView.bands.minDb, eqView.bands.maxDb)
-        setEq(eq)
-    }
-
     private fun typeGain() {
         val band = eqView.selected
         val field = EditText(this).apply {
@@ -629,7 +616,7 @@ class MainActivity : BoostPage() {
             for ((name, curve) in pair) row.addView((layoutInflater.inflate(R.layout.theme_button, row, false) as Button).apply {
                 text = name
                 buttons += this to curve
-                setOnClickListener { set(Booster.sound.copy(eq = curve, eqOn = true)) }
+                setOnClickListener { set(edited(curve).copy(eqOn = true)) }
             })
             if (pair.size == 1) row.addView(View(this), LinearLayout.LayoutParams(0, 1, 1f))
         }

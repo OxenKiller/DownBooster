@@ -31,6 +31,8 @@ data class Sound(
     val voices: Boolean = false,
     /** From -100 (only left) to 100 (only right). Works without the equalizer too. */
     val balance: Int = 0,
+    /** What works together with [eq]: a curve of its own for the right ear, precise filters, and headphone correction. */
+    val layers: Layers = Layers(),
 ) {
     /** How much quieter the left and the right side get, in dB. Neither ever gets louder. */
     val sidesDb: List<Float>
@@ -42,7 +44,7 @@ data class Sound(
     /** [place] is an output, or one device; see [Booster.place]. */
     fun save(prefs: SharedPreferences, place: String) {
         val json = JSONObject().put("eq", Eq.toJson(eq)).put("bass", bass).put("surround", surround)
-            .put("subBass", subBass).put("eqOn", eqOn).put("voices", voices).put("balance", balance)
+            .put("subBass", subBass).put("eqOn", eqOn).put("voices", voices).put("balance", balance).put("layers", layers.toJson())
         prefs.edit().putString("sound.$place", json.toString()).apply()
     }
 
@@ -56,7 +58,8 @@ data class Sound(
                 val j = JSONObject(text)
                 Sound(eq = Eq.fromJson(j.getJSONArray("eq")), bass = j.getInt("bass"), surround = j.getInt("surround"),
                     subBass = j.optInt("subBass"), eqOn = j.optBoolean("eqOn", true), voices = j.optBoolean("voices"),
-                    balance = j.optInt("balance").coerceIn(-100, 100))
+                    balance = j.optInt("balance").coerceIn(-100, 100),
+                    layers = Layers.load(j.optJSONObject("layers"), own = prefs.contains("sound.$place")))
             } catch (e: JSONException) {
                 Sound()
             }
@@ -154,17 +157,21 @@ object Eq {
         }
     }
 
+    /** In steps of 0.1 dB, so that adding and taking away leaves no crumbs. */
+    fun tenth(db: Float) = Math.round(db * 10) / 10f
+
     /** Reads the "GraphicEQ: 20 -1.5; 21 -1.4; ..." format used by AutoEq and others. */
-    fun parse(text: String, bands: EqBands): List<Float>? {
-        val points = text.substringAfter("GraphicEQ:").split(";", "\n").mapNotNull { entry ->
+    fun parse(text: String, bands: EqBands): List<Float>? = points(text)?.let { fit(it, bands) }
+
+    /** The same with every point as (Hz, dB), or null when there are fewer than two. */
+    fun points(text: String): List<Pair<Float, Float>>? =
+        text.substringAfter("GraphicEQ:").split(";", "\n").mapNotNull { entry ->
             val parts = entry.trim().split(Regex("\\s+"))
             val hz = parts[0].toFloatOrNull()
             val db = parts.getOrNull(1)?.toFloatOrNull()
             if (parts.size == 2 && hz != null && db != null && hz > 0 && hz.isFinite() && db.isFinite()) hz to db
             else null
-        }.sortedBy { it.first }.distinctBy { it.first }
-        return if (points.size < 2) null else fit(points, bands)
-    }
+        }.sortedBy { it.first }.distinctBy { it.first }.takeIf { it.size >= 2 }
 
     fun format(eq: List<Float>, bands: EqBands) = "GraphicEQ: " + bands.hz.zip(eq).joinToString("; ") { (hz, db) ->
         String.format(Locale.US, "%.0f %.1f", hz, db)
