@@ -50,7 +50,7 @@ open class BoosterWidget : AppWidgetProvider() {
             button(R.id.widget_too_loud, BoosterService.TOO_LOUD)
             button(R.id.widget_cant_hear, BoosterService.CANT_HEAR)
             setTextViewText(R.id.widget_preset, QuickPresets.current(c))
-            if (Booster.on && Booster.sound.voices && Booster.sound.eqOn) {
+            if (Booster.on && Booster.sound.clearVoices && Booster.sound.eqOn) {
                 setTextColor(R.id.widget_cant_hear, Theme.exact(c, Part.WIDGET_LEVEL) ?: c.getColor(R.color.accent))
             }
         }

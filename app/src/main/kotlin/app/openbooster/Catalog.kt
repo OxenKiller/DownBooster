@@ -83,7 +83,7 @@ object Catalog {
         val now = listOf(
             R.string.boost to c.say(R.string.db, sound.boost), R.string.eq_switch to c.onOff(sound.eqOn),
             R.string.bass to percent(sound.bass), R.string.sub_bass to percent(sound.subBass), R.string.surround to percent(sound.surround),
-            R.string.clear_voices to c.onOff(sound.voices),
+            R.string.clear_voices to c.onOff(sound.clearVoices),
             R.string.balance to when {
                 sound.balance < 0 -> c.say(R.string.balance_left, -sound.balance)
                 sound.balance > 0 -> c.say(R.string.balance_right, sound.balance)

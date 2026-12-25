@@ -25,6 +25,12 @@ val Sound.leveling get() = if (shape.leveling != Leveling.OFF) shape.leveling el
 fun Sound.leveled(new: Leveling) =
     copy(voices = new == Leveling.VOICES, shape = shape.copy(leveling = if (new == Leveling.VOICES) Leveling.OFF else new))
 
+/** Whether voices are lifted in any of the ways to do that, for switches that only know on and off. */
+val Sound.clearVoices get() = leveling in setOf(Leveling.VOICES_LIGHT, Leveling.VOICES, Leveling.VOICES_STRONG, Leveling.SPEECH)
+
+/** Leaves another way of evening out alone when voices should not be lifted. */
+fun Sound.clearVoices(on: Boolean) = if (on == clearVoices) this else leveled(if (on) Leveling.VOICES else Leveling.OFF)
+
 enum class Cleanup(val label: Int) { OFF(R.string.off), RUMBLE(R.string.shape_cleanup_rumble), OLD(R.string.shape_cleanup_old) }
 
 /** How hard the limiter works, which keeps loud moments from crackling. [shiftDb] moves where it starts. */

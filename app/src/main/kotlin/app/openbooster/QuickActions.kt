@@ -84,9 +84,9 @@ enum class QuickAction(val label: Int) {
         /** Switches Clear voices on, or off again. */
         fun cantHear(c: Context) {
             if (!Effects.canClearVoices) return tell(c, R.string.cant_hear_missing)
-            val on = Booster.on && Booster.sound.run { voices && eqOn }
+            val on = Booster.on && Booster.sound.run { clearVoices && eqOn }
             val eqWasOff = !Booster.sound.eqOn
-            set(c, Booster.sound.copy(voices = !on, eqOn = true))
+            set(c, Booster.sound.clearVoices(!on).copy(eqOn = true))
             tell(c, if (on) R.string.voices_off else if (eqWasOff) R.string.voices_on_eq else R.string.voices_on)
         }
 

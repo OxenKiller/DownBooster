@@ -222,7 +222,7 @@ class Panel(private val base: Context, private val type: Int, private val onHide
             else movable(view, view, button, choices, { Options.buttons }) { Options.buttons = it }
         }
         choices.find { it.first == PanelButton.CANT_HEAR }?.second?.let { button ->
-            updates += { button.isSelected = Booster.on && Booster.sound.voices && Booster.sound.eqOn }
+            updates += { button.isSelected = Booster.on && Booster.sound.clearVoices && Booster.sound.eqOn }
         }
         all.addView(HorizontalScrollView(context).apply {
             isHorizontalScrollBarEnabled = false

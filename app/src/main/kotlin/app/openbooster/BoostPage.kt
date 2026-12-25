@@ -53,7 +53,7 @@ abstract class BoostPage : PageActivity() {
             }
         }
         Section.BALANCE -> balance(section.view)
-        Section.VOICES -> if (Effects.canClearVoices) toggle(section.view, R.string.clear_voices, { Booster.sound.voices }) { set(Booster.sound.copy(voices = it)) } else {
+        Section.VOICES -> if (Effects.canClearVoices) toggle(section.view, R.string.clear_voices, { Booster.sound.clearVoices }) { set(Booster.sound.clearVoices(it)) } else {
             note(section.view, R.string.voices_missing)
             Unit
         }

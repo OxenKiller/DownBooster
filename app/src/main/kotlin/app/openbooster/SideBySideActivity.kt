@@ -76,7 +76,7 @@ class SideBySideActivity : PageActivity() {
         value(R.string.bass, say(R.string.percent, sound.bass))
         value(R.string.sub_bass, say(R.string.percent, sound.subBass))
         value(R.string.surround, say(R.string.percent, sound.surround))
-        value(R.string.clear_voices, onOff(sound.voices))
+        value(R.string.clear_voices, onOff(sound.clearVoices))
         value(R.string.balance, when {
             sound.balance < 0 -> say(R.string.balance_left, -sound.balance)
             sound.balance > 0 -> say(R.string.balance_right, sound.balance)

@@ -147,7 +147,7 @@ class BoosterService : Service() {
                 if (minutes > 0) words.say(R.string.output_timer, output, minutes) else output,
                 Rules.why(words)?.takeIf { minutes == 0 },
                 QuickPresets.current(words).takeIf { detailed },
-                words.say(R.string.clear_voices).takeIf { detailed && Booster.sound.voices && Booster.sound.eqOn },
+                words.say(R.string.clear_voices).takeIf { detailed && Booster.sound.clearVoices && Booster.sound.eqOn },
             ).joinToString(" · ")
         }
     }

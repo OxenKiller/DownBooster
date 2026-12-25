@@ -62,7 +62,7 @@ class GuidedActivity : PageActivity() {
         button(help.id, { say(R.string.guided_more) }, { attempt?.canGrow == true }) { answer(more = true) }
         button(help.id, { say(R.string.guided_less) }, { attempt?.canShrink == true }) { answer(more = false) }
         button(help.id, { say(R.string.guided_wrong) }) { end(keep = false) }
-        val voices = button(help.id, { say(R.string.guided_clear_voices) }) { set(Booster.sound.copy(voices = true)) }
+        val voices = button(help.id, { say(R.string.guided_clear_voices) }) { set(Booster.sound.clearVoices(true)) }
 
         updates += update@{
             if (place != placeNow()) {
@@ -90,7 +90,7 @@ class GuidedActivity : PageActivity() {
             val lines = now.changes(after, bands).map { (zone, db) -> say(R.string.setting, say(zone.label), say(R.string.db, db)) } +
                 now.bassChange(after).map { (name, from, to) -> say(R.string.guided_bass, say(name), from, to) }
             changes.put(if (lines.isEmpty()) say(R.string.guided_nothing) else say(R.string.guided_changes) + "\n" + lines.joinToString("\n"))
-            voices.visibility = if (now.complaint == Complaint.QUIET_VOICES && Effects.canClearVoices && !Booster.sound.voices) View.VISIBLE else View.GONE
+            voices.visibility = if (now.complaint == Complaint.QUIET_VOICES && Effects.canClearVoices && !Booster.sound.clearVoices) View.VISIBLE else View.GONE
         }
     }
 
@@ -99,7 +99,7 @@ class GuidedActivity : PageActivity() {
     private fun box(parent: Int) = LinearLayout(this).apply {
         id = View.generateViewId()
         orientation = LinearLayout.VERTICAL
-        findViewById<ViewGroup>(parent).addView(this)
+        this@GuidedActivity.findViewById<ViewGroup>(parent).addView(this)
     }
 
     private fun heading(parent: Int): TextView = note(parent, R.string.guided_title).apply {

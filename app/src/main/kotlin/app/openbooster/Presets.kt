@@ -10,9 +10,9 @@ import org.json.JSONObject
 
 /** What a preset can set besides the curve. */
 data class Extras(val bass: Int, val subBass: Int, val surround: Int, val voices: Boolean) {
-    constructor(s: Sound) : this(s.bass, s.subBass, s.surround, s.voices)
+    constructor(s: Sound) : this(s.bass, s.subBass, s.surround, s.clearVoices)
 
-    fun on(s: Sound) = s.copy(bass = bass, subBass = subBass, surround = surround, voices = voices)
+    fun on(s: Sound) = s.copy(bass = bass, subBass = subBass, surround = surround).clearVoices(voices)
 }
 
 /** What a preset was made for. Only a label: it can be used everywhere. */
