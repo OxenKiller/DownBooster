@@ -54,8 +54,8 @@ data class Sound(
             val text = prefs.getString("sound.$place", null) ?: prefs.getString("sound.$output", null) ?: return Sound()
             return try {
                 val j = JSONObject(text)
-                Sound(eq = Eq.fromJson(j.getJSONArray("eq")), bass = j.getInt("bass"), surround = j.getInt("surround"),
-                    subBass = j.optInt("subBass"), eqOn = j.optBoolean("eqOn", true), voices = j.optBoolean("voices"),
+                Sound(eq = Eq.fromJson(j.getJSONArray("eq")), bass = j.getInt("bass").coerceIn(0, 100), surround = j.getInt("surround").coerceIn(0, 100),
+                    subBass = j.optInt("subBass").coerceIn(0, 100), eqOn = j.optBoolean("eqOn", true), voices = j.optBoolean("voices"),
                     balance = j.optInt("balance").coerceIn(-100, 100))
             } catch (e: JSONException) {
                 Sound()
@@ -127,7 +127,8 @@ object Eq {
 
     /** Changes a curve made with another number of bands to fit [bands]. */
     fun adapt(eq: List<Float>, bands: EqBands): List<Float> {
-        if (eq.isEmpty() || eq.size == bands.hz.size) return eq
+        if (eq.isEmpty()) return eq
+        if (eq.size == bands.hz.size) return eq.map { it.coerceIn(bands.minDb, bands.maxDb) } // A restored file can hold anything.
         val hz = Effects.bands?.hz?.takeIf { it.size == eq.size } ?: LAYOUTS[eq.size]?.hz ?: return emptyList()
         return fit(hz.zip(eq), bands)
     }
@@ -203,5 +204,5 @@ object Eq {
 
     fun toJson(eq: List<Float>) = JSONArray().apply { eq.forEach { put(it.toDouble()) } }
 
-    fun fromJson(json: JSONArray) = List(json.length()) { json.getDouble(it).toFloat() }
+    fun fromJson(json: JSONArray) = List(json.length()) { json.getDouble(it).toFloat().let { db -> if (db.isFinite()) db else 0f } }
 }

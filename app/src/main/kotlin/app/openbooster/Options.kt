@@ -77,6 +77,12 @@ object Options {
     /** The volume keys change the volume of the app on the screen, if we control it. */
     var keyApp by switch(true)
 
+    /** Only the boost and the switch on the main screen. */
+    var simple by switch(false)
+    /** No moving pictures, to save battery. */
+    var calm by switch(false)
+    var restReminder by switch(false)
+
     // Panel looks
     var panelColor by number(0)
     var panelLight by number(1)

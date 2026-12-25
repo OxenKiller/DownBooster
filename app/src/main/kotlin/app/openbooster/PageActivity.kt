@@ -63,6 +63,7 @@ abstract class PageActivity : Activity() {
         // Android 9 ignores a plain color as the window background of a theme.
         window.setBackgroundDrawable(ColorDrawable(themeColor(R.attr.obBackground)))
         Booster.init(this)
+        if (Options.calm) window.setWindowAnimations(R.style.StillMotion)
         volumeControlStream = AudioManager.STREAM_MUSIC
     }
 
@@ -133,6 +134,12 @@ abstract class PageActivity : Activity() {
     protected fun whenOpen(group: Int, add: () -> Unit) {
         waiting[group] = add
     }
+
+    /** Called after the card [group] was filled. */
+    protected open fun filled(group: Int) = Unit
+
+    /** All cards of the Settings page are open while the user looks for something in them. */
+    protected var searching = false
 
     /** Without the slide of a quarter second, so that it is where it belongs on the very next frame. */
     protected fun Switch.put(on: Boolean) {
@@ -258,8 +265,11 @@ abstract class PageActivity : Activity() {
             Options.openGroups = if (key in open) open - key else open + key
         }
         updates += {
-            val open = key in Options.openGroups
-            if (open) waiting.remove(id)?.invoke()
+            val open = key in Options.openGroups || (searching && parent == R.id.page_settings)
+            if (open) waiting.remove(id)?.let { fill ->
+                fill()
+                filled(id)
+            }
             body.visibility = if (open) View.VISIBLE else View.GONE
             card.findViewById<View>(R.id.group_arrow).rotation = if (open) 180f else 0f
             about.put(summary())
@@ -305,7 +315,7 @@ abstract class PageActivity : Activity() {
         countEveryTap()
     }
 
-    protected fun toast(text: Int) = Toast.makeText(this, say(text), Toast.LENGTH_LONG).show()
+    fun toast(text: Int) = Toast.makeText(this, say(text), Toast.LENGTH_LONG).show()
 
     protected fun avoidSystemBars() {
         if (Build.VERSION.SDK_INT < 30) return
@@ -316,7 +326,7 @@ abstract class PageActivity : Activity() {
         }
     }
 
-    protected fun message(title: Int, text: CharSequence) {
+    fun message(title: Int, text: CharSequence) {
         AlertDialog.Builder(this).setTitle(title).setMessage(text).setPositiveButton(android.R.string.ok, null).show()
     }
 
@@ -479,7 +489,8 @@ abstract class PageActivity : Activity() {
     }
 
     companion object {
-        private const val GROUP = "group"
+        /** The tag of the inside of a card. */
+        const val GROUP = "group"
         private var open = 0
         /** True while one of our own screens is showing, so the floating button can hide. */
         val visible get() = open > 0

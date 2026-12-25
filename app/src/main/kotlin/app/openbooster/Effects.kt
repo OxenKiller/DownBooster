@@ -132,6 +132,14 @@ class Effects(private val session: Int = 0, private val onProblem: () -> Unit) {
         problems.clear()
     }
 
+    /** Also forgets what the phone refused, so that everything is tried again. */
+    fun forget() {
+        release()
+        toneRefused = false
+        dynamicsRefused = false
+        givenSetup = null
+    }
+
     /** Applies one effect, or drops it when it isn't [wanted]. */
     private fun use(kind: Kind, wanted: Boolean, configure: () -> Unit) {
         if (!wanted) {
@@ -469,6 +477,8 @@ class Effects(private val session: Int = 0, private val onProblem: () -> Unit) {
         private const val FINE_BANDS = 31
         /** The frame length this phone really uses, and whether it has the separate ranges. */
         @Volatile private var givenSetup: Pair<Float, Boolean>? = null
+        /** The same for a report. */
+        val setup get() = givenSetup?.let { (ms, ranges) -> "$ms ms, ranges: $ranges" }
         /** Together they stay just below the limiter. Slow changes keep the sound clean. */
         private val RANGES = listOf(
             Range(160f, 8f, 300f, -10.5f), Range(800f, 6f, 250f, -14f), Range(3200f, 4f, 200f, -14f), Range(20000f, 2f, 150f, -12.5f),
