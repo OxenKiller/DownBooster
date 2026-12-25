@@ -47,6 +47,7 @@ class BoosterService : Service() {
                 .apply { setShowBadge(false) }
         )
         Manner.start(this)
+        Rules.start(this)
     }
 
     override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int {
@@ -87,6 +88,7 @@ class BoosterService : Service() {
         Booster.listeners -= listener
         floating.remove()
         Manner.stop()
+        Rules.stop()
         if (!stopping) Booster.turnOff(atOnce = true) // Stopped from outside: never leave effects behind.
         KeptAlive.running(this, false)
         super.onDestroy()
@@ -132,7 +134,7 @@ class BoosterService : Service() {
         return when {
             Booster.problems.isNotEmpty() -> problemText(words)
             minutes > 0 -> words.say(R.string.output_timer, output, minutes)
-            else -> output
+            else -> Rules.why(words)?.let { words.say(R.string.rules_output_why, output, it) } ?: output
         }
     }
 

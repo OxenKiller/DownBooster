@@ -97,6 +97,20 @@
             android:exported="false"
             android:grantUriPermissions="true" />
 
+        <activity android:name=".ScenesActivity" android:exported="false" android:label="@string/rules_title" />
+        <activity android:name=".RuleDevicesActivity" android:exported="false" android:label="@string/devices" />
+
+        <!-- Commands from apps such as Tasker. Off until the user turns it on, and then only with a key. -->
+        <receiver
+            android:name=".RuleCommands"
+            android:enabled="false"
+            android:exported="true"
+            tools:ignore="ExportedReceiver">
+            <intent-filter>
+                <action android:name="app.openbooster.COMMAND" />
+            </intent-filter>
+        </receiver>
+
         <activity android:name=".CustomizeActivity" android:exported="false" android:label="@string/customize" />
         <activity android:name=".TogetherActivity" android:exported="false" android:label="@string/together_title" />
 

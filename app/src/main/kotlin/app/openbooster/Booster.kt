@@ -44,12 +44,12 @@ object Booster {
         private set
     var output = Output.SPEAKER
         private set
-    /** The name of the Bluetooth or USB device that is playing, if Android tells it. */
-    var device: String? = null
-        private set
+    /** The Bluetooth or USB device that is playing, as Android names it, if it does. */
+    private var rawDevice: String? = null
+    /** Its name, or the one that the user gave it. */
+    val device get() = rawDevice?.let { RuleDevices.name(place) }
     /** What settings are saved under: each named device has its own. */
-    private val place get() = placeOf(output, device)
-    private fun placeOf(output: Output, device: String?) = if (device == null) output.name else "$output:$device"
+    val place get() = rawDevice?.let { RuleDevices.placeOf("$output:$it") } ?: output.name
     /** True while the effects are switched off but ready, to compare or to pause. */
     var bypassed = false
         private set
@@ -164,7 +164,7 @@ object Booster {
         sessions.listen()
         lookAtOutput().let { (now, name) ->
             output = now
-            device = name
+            rawDevice = name
         }
         loadSound()
         audio.registerAudioDeviceCallback(deviceCallback, handler)
@@ -177,10 +177,13 @@ object Booster {
     fun change(new: Sound) {
         val before = sound
         sound = limited(new)
+        if (sound != before) borrowed = false // From now on it is the user's own.
         if (sound.boost != before.boost) Vibes.turned(context, sound.boost / maxBoost) // However it was changed.
         if (on && new.boost > sound.boost && before.boost < sound.boost) Vibes.happened(context, Vibes.Event.LIMIT)
-        boosts[place] = sound.boost
-        if (sound != before) unsaved = true
+        if (!forNow) {
+            boosts[place] = sound.boost
+            if (sound != before) unsaved = true
+        }
         if (on) applySoon() else {
             on = true
             switched()
@@ -214,11 +217,98 @@ object Booster {
 
     /** Must run before [output] changes or the boost is reset. */
     private fun saveSound() {
-        if (!unsaved) return
+        if (!unsaved || forNow) return
         unsaved = false
         sound.save(prefs, place)
         if (memory) prefs.edit().putFloat("boost.$place", sound.boost).apply()
     }
+
+    // Slow changes, for scenes and rules
+
+    private const val BLEND_MS = 2000L
+    private const val BLEND_STEP_MS = 100L
+
+    /** A rule changed [sound] only for now. The user's own stays saved, and comes back with [giveBack]. */
+    var borrowed = false
+        private set
+    private val forNow get() = borrowed || RuleGuard.on
+    /** The sound that the user chose for this output, whatever a rule made of it. */
+    val own get() = if (borrowed) ownSound() else sound
+
+    /** What was heard before a slow change, until that is complete. */
+    private var blendFrom: Sound? = null
+    private var blendAt = 0L
+    private val blendTick = object : Runnable {
+        override fun run() {
+            if (!on || blendFrom == null) return
+            // While paused nothing is heard, and each change would let a moment of sound through.
+            if (bypassed || SystemClock.elapsedRealtime() - blendAt >= BLEND_MS) blendFrom = null else handler.postDelayed(this, BLEND_STEP_MS)
+            apply(stayPaused = true)
+        }
+    }
+
+    /** Changes to [new] over two seconds, turning the booster on if needed. With [borrow], only until [giveBack]. */
+    fun blendTo(new: Sound, borrow: Boolean) {
+        saveSound()
+        borrowed = borrow
+        blend { sound = limited(fitted(new)) }
+        if (!forNow) {
+            boosts[place] = sound.boost
+            unsaved = true
+        }
+        if (on) apply(stayPaused = true) else {
+            on = true
+            switched()
+        }
+        changed()
+    }
+
+    /** Back to the user's own sound, with the limits that count now. */
+    fun giveBack() {
+        saveSound()
+        borrowed = false
+        blend { loadSound() }
+        if (on) apply(stayPaused = true)
+        changed()
+    }
+
+    /** Ends a pause without the boost coming back all at once. */
+    fun resumeSlowly() {
+        if (!on || !bypassed) return
+        bypassed = false
+        blend { }
+        blendFrom = Sound(balance = sound.balance)
+        apply()
+        changed()
+    }
+
+    private fun blend(change: () -> Unit) {
+        val before = if (on) heard else Sound(balance = sound.balance)
+        change()
+        blendFrom = if (bypassed) null else before
+        blendAt = SystemClock.elapsedRealtime()
+        handler.removeCallbacks(blendTick)
+        handler.postDelayed(blendTick, BLEND_STEP_MS)
+    }
+
+    /** Whether [app] announced a player of its own that it hasn't closed yet. */
+    fun hasPlayer(app: String) = sessions.known.containsValue(app)
+
+    /** Gives the device [to] the sound of [from], but not its boost. */
+    fun copySound(from: String, to: String) {
+        saveSound()
+        Sound.load(prefs, from, Output.valueOf(from.substringBefore(':'))).save(prefs, to)
+        if (to == place) giveBack() else changed()
+    }
+
+    /** What devices never used before start with: 0 what their kind of output had, 1 a sound that the user chose, 2 no changes. */
+    var soundForNew: Int
+        get() = Options.text("soundForNew")?.toIntOrNull() ?: 0
+        set(value) {
+            if (value == 0) prefs.edit().remove("sound.${RuleDevices.NEW}").apply()
+            else (if (value == 1) own else Sound()).save(prefs, RuleDevices.NEW)
+            Options.setText("soundForNew", value.toString())
+        }
 
     /** Turns the booster on from outside the app's own screens. */
     fun start(c: Context) = setBoost(c, sound.boost)
@@ -235,6 +325,9 @@ object Booster {
         val was = on
         if (was && atOnce) Vibes.happened(context, Vibes.Event.OFF)
         saveSound()
+        if (borrowed) sound = ownSound()
+        borrowed = false
+        blendFrom = null
         on = false
         boosts.clear()
         sound = sound.copy(boost = remembered())
@@ -253,12 +346,13 @@ object Booster {
     }
 
     fun allowLoud(allow: Boolean = true) {
+        if (allow && RuleGuard.child) return changed()
         loudAllowed = allow
         prefs.edit().putBoolean("loudAllowed", allow).apply()
         val before = sound
         sound = limited(sound)
         if (sound != before) {
-            boosts[place] = sound.boost
+            if (!forNow) boosts[place] = sound.boost
             if (on) apply()
         }
         changed()
@@ -292,7 +386,7 @@ object Booster {
             .putInt("vibration", vibration).putBoolean("memory", memory)
             .putInt("bassDb", bassDb).putBoolean("spectrum", spectrum).putBoolean("floating", floating).apply()
         sound = limited(sound)
-        if (memory) prefs.edit().putFloat("boost.$place", sound.boost).apply()
+        if (memory && !forNow) prefs.edit().putFloat("boost.$place", sound.boost).apply()
         if (on) apply()
         changed()
     }
@@ -332,9 +426,10 @@ object Booster {
     /** [sound] as it is heard now: the boost fades away before the timer ends, so that nobody is woken by a sudden change. */
     private val heard: Sound
         get() {
-            if (timerEnd == 0L) return sound
+            val now = blendFrom?.let { sound.mixed(it, (SystemClock.elapsedRealtime() - blendAt).toFloat() / BLEND_MS) } ?: sound
+            if (timerEnd == 0L) return now
             val left = (timerEnd - SystemClock.elapsedRealtime()).toFloat() / FADE_MS
-            return sound.copy(boost = sound.boost * left.coerceIn(0f, 1f))
+            return now.copy(boost = now.boost * left.coerceIn(0f, 1f))
         }
 
     /** Whole minutes until the booster turns itself off, or 0 without a timer. */
@@ -421,10 +516,12 @@ object Booster {
 
     private fun switchOutput() {
         val (now, name) = lookAtOutput()
-        if (now == output && name == device) return
+        if (now == output && name == rawDevice) return
         saveSound()
+        borrowed = false
+        blendFrom = null
         output = now
-        device = name
+        rawDevice = name
         loadSound()
     }
 
@@ -477,8 +574,10 @@ object Booster {
     }
 
     private fun loadSound() {
-        sound = limited(fitted(Sound.load(prefs, place, output)).copy(boost = boosts[place] ?: remembered()))
+        sound = ownSound()
     }
+
+    private fun ownSound() = limited(fitted(Sound.load(prefs, place, output)).copy(boost = boosts[place] ?: remembered()))
 
     /** With the equalizer curve changed to the current bands. */
     private fun fitted(s: Sound) = eqBands?.let { s.copy(eq = Eq.adapt(s.eq, it)) } ?: s
@@ -486,7 +585,7 @@ object Booster {
     fun chooseBands(count: Int) {
         Options.bands = count
         sound = fitted(sound)
-        sound.save(prefs, place)
+        if (!forNow) sound.save(prefs, place)
         if (on) apply()
         changed()
     }
@@ -495,7 +594,7 @@ object Booster {
 
     private fun limited(s: Sound): Sound {
         val limit = if (loudAllowed) maxBoost.toFloat() else minOf(maxBoost.toFloat(), WARN_ABOVE_DB)
-        return s.copy(boost = s.boost.coerceIn(0f, limit))
+        return RuleGuard.calmed(s.copy(boost = s.boost.coerceIn(0f, minOf(limit, RuleGuard.limit))))
     }
 
     /** Tells every screen, notification and widget to show the current state. */

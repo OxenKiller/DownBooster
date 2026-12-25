@@ -45,10 +45,14 @@ class FrontApp(private val context: Context, private val onChange: () -> Unit) {
     fun start() {
         if (started || !allowed(context)) return
         started = true
+        prepare()
+        handler.post(look)
+    }
+
+    private fun prepare() {
         since = System.currentTimeMillis() - LOOK_BACK_MS
         homes = context.packageManager.queryIntentActivities(Intent(Intent.ACTION_MAIN).addCategory(Intent.CATEGORY_HOME), 0)
             .map { it.activityInfo.packageName }.toSet()
-        handler.post(look)
     }
 
     fun stop() {
@@ -61,6 +65,14 @@ class FrontApp(private val context: Context, private val onChange: () -> Unit) {
     /** Looks at once instead of at the next turn. */
     fun lookNow() {
         if (started) read()
+    }
+
+    /** Looks once, for [Rules], which don't need this to keep looking. Null without usage access. */
+    fun ask(): String? {
+        if (!allowed(context)) return null
+        if (since == 0L) prepare()
+        read()
+        return app
     }
 
     private fun read() {

@@ -15,7 +15,7 @@ object Backup {
     private val NAME = Regex("[A-Za-z0-9_]{1,40}")
 
     /** Only true for this phone since it started, or a safety question that has to be asked again. */
-    private val LEFT_OUT = Options.KEPT_BY_RESET + listOf("appEffectsSinceBoot", "loudAllowed", "mannerMuted")
+    private val LEFT_OUT = Options.KEPT_BY_RESET + listOf("appEffectsSinceBoot", "loudAllowed", "mannerMuted") + RuleGuard.KEYS + "commandKey"
 
     fun make(c: Context): String {
         val files = JSONObject()

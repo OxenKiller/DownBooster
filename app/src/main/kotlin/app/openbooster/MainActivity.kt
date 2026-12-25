@@ -212,6 +212,7 @@ class MainActivity : BoostPage() {
 
     private fun setBoost(db: Float, dragging: Boolean) {
         set(Booster.sound.copy(boost = db)) // Stops at the warning level until that is accepted.
+        if (RuleGuard.stops(this, db)) return
         if (db <= Booster.WARN_ABOVE_DB || Booster.loudAllowed || warning?.isShowing == true) return
         warning = AlertDialog.Builder(this)
             .setTitle(R.string.loud_title)
@@ -426,7 +427,7 @@ class MainActivity : BoostPage() {
                 } ?: hint)
             }
             note(boosting, R.string.outputs_hint)
-            button(boosting, { say(R.string.devices) }) { manageDevices() }
+            button(boosting, { say(R.string.devices) }) { RuleGuard.ask(this) { open(RuleDevicesActivity::class.java) } }
         }
 
         // Its heading shows both settings, so they can be found and read without opening it.
@@ -481,11 +482,12 @@ class MainActivity : BoostPage() {
 
         val tools = card("tools", R.string.group_tools, R.drawable.ic_apps, R.string.group_tools_about)
         whenOpen(tools) {
+            button(tools, { say(R.string.rules_title) }) { RuleGuard.ask(this) { open(ScenesActivity::class.java) } }
             button(tools, { say(R.string.together_title) }) { open(TogetherActivity::class.java) }
             button(tools, { say(R.string.apps_title) }) { open(AppsActivity::class.java) }
             button(tools, { say(R.string.voice_title) }) { open(VoiceActivity::class.java) }
             button(tools, { say(R.string.backup_save) }) { pickFile(Intent.ACTION_CREATE_DOCUMENT, "application/json", BACKUP) }
-            button(tools, { say(R.string.backup_restore) }) { pickFile(Intent.ACTION_OPEN_DOCUMENT, "*/*", RESTORE) }
+            button(tools, { say(R.string.backup_restore) }) { RuleGuard.ask(this) { pickFile(Intent.ACTION_OPEN_DOCUMENT, "*/*", RESTORE) } }
         }
 
         val help = card("help", R.string.group_help, R.drawable.ic_help, R.string.group_help_about)
@@ -500,14 +502,14 @@ class MainActivity : BoostPage() {
             }
         }
 
-        button(R.id.page_settings, { say(R.string.reset_app) }) {
+        button(R.id.page_settings, { say(R.string.reset_app) }) { RuleGuard.ask(this) {
             AlertDialog.Builder(this)
                 .setTitle(R.string.reset_app)
                 .setMessage(say(R.string.reset_message))
                 .setPositiveButton(R.string.reset_now) { _, _ -> Reset.now(this) }
                 .setNegativeButton(android.R.string.cancel, null)
                 .show()
-        }
+        } }
     }
 
     /** Phone makers add sound processing and battery limits that apps can neither see nor change. */
@@ -741,25 +743,6 @@ class MainActivity : BoostPage() {
             .setTitle(R.string.backup_restore)
             .setMessage(say(R.string.backup_warning))
             .setPositiveButton(R.string.backup_replace) { _, _ -> Backup.restore(this, files) }
-            .setNegativeButton(android.R.string.cancel, null)
-            .show()
-    }
-
-    /** Lists the devices with a sound of their own; tapping one offers to forget it. */
-    private fun manageDevices() {
-        val places = Booster.savedDevices
-        if (places.isEmpty()) return message(R.string.devices, say(R.string.devices_none))
-        val names = places.map { it.substringAfter(':') }
-        AlertDialog.Builder(this)
-            .setTitle(R.string.devices)
-            .setItems(names.toTypedArray()) { _, i ->
-                AlertDialog.Builder(this)
-                    .setTitle(names[i])
-                    .setMessage(say(R.string.device_forget))
-                    .setPositiveButton(R.string.delete) { _, _ -> Booster.forgetDevice(places[i]) }
-                    .setNegativeButton(android.R.string.cancel, null)
-                    .show()
-            }
             .setNegativeButton(android.R.string.cancel, null)
             .show()
     }
