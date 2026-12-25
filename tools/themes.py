@@ -2,6 +2,7 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
 """Writes res/values/themes.xml: the backgrounds, and the accents to combine with them. Development only."""
 import colorsys
+import re
 from pathlib import Path
 
 RES = Path(__file__).resolve().parent.parent / "app/src/main/res"
@@ -59,7 +60,13 @@ def background(name, back, card, track, line, text, dim, dark, accent="", on_acc
 def file(folder, body):
     path = RES / folder / "themes.xml"
     path.parent.mkdir(exist_ok=True)
-    path.write_text('<?xml version="1.0" encoding="utf-8"?>\n<!-- Written by tools/themes.py -->\n<resources>\n' + body + "</resources>\n")
+    text = '<?xml version="1.0" encoding="utf-8"?>\n<!-- Written by tools/themes.py -->\n<resources>\n' + body + "</resources>\n"
+    # Longer comments are written by hand: each stays below the line that it was below.
+    for above, comment in re.findall(r"(.*\n)( *<!--\n.*?-->\n)", path.read_text() if path.exists() else "", re.S):
+        above = above.splitlines(True)[-1]
+        assert text.count(above) == 1, "No place for a comment that was below: " + above
+        text = text.replace(above, above + comment)
+    path.write_text(text)
 
 
 for name, (back, card, track, line, text, dim, dark) in BACKGROUNDS.items():
