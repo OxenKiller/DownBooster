@@ -1,7 +1,6 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 package app.openbooster
 
-import android.app.Activity
 import android.content.Context
 import org.json.JSONArray
 import org.json.JSONException
@@ -14,11 +13,7 @@ object QuickPresets {
 
     private fun all(c: Context) = Presets.all(Language.wrap(c)).filter { it.curve.isNotEmpty() && !it.details.archived }
 
-    private fun chosen(all: List<Preset>): Set<String> = try {
-        Controls.text(CHOSEN)?.let { text -> JSONArray(text).let { json -> List(json.length()) { json.getString(it) } }.toSet() }
-    } catch (e: JSONException) {
-        null
-    } ?: (all.filter { it.own }.map { it.id } + FIRST).toSet()
+    private fun chosen(all: List<Preset>): Set<String> = saved() ?: (all.filter { it.own }.map { it.id } + FIRST).toSet()
 
     private fun curve() = Booster.sound.eq.ifEmpty { List(Booster.eqBands?.hz?.size ?: 0) { 0f } }
 
@@ -43,17 +38,31 @@ object QuickPresets {
     }
 
     /** Lets the user choose which ones take part. */
-    fun choose(screen: Activity) {
+    fun choose(screen: PageActivity) {
         val all = all(screen)
         if (all.isEmpty()) return QuickAction.tell(screen, R.string.eq_missing)
         val keys = chosen(all).toMutableSet()
-        Ask(screen)
+        val dialog = Ask(screen)
             .setTitle(R.string.preset_cycle)
             .setMultiChoiceItems(all.map { it.name }.toTypedArray(), BooleanArray(all.size) { all[it].id in keys }) { _, i, on ->
                 if (on) keys += all[i].id else keys -= all[i].id
             }
-            .setPositiveButton(R.string.save) { _, _ -> Controls.setText(CHOSEN, JSONArray(keys.toList()).toString()) }
+            .setPositiveButton(R.string.save) { _, _ -> save(keys) }
             .setNegativeButton(android.R.string.cancel, null)
-            .show()
+        with(screen) { dialog.showHere() }
     }
+
+    /** A preset that takes part goes on doing so under its new id. */
+    fun renamed(old: String, new: String) {
+        val ids = saved() ?: return
+        if (old in ids) save(ids - old + new)
+    }
+
+    private fun saved(): Set<String>? = try {
+        Controls.text(CHOSEN)?.let { text -> JSONArray(text).let { json -> List(json.length()) { json.getString(it) } }.toSet() }
+    } catch (e: JSONException) {
+        null
+    }
+
+    private fun save(ids: Set<String>) = Controls.setText(CHOSEN, JSONArray(ids.toList()).toString())
 }

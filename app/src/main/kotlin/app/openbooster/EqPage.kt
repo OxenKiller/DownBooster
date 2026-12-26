@@ -65,6 +65,7 @@ abstract class EqPage : BoostPage() {
     protected fun nudgeBand(steps: Int) {
         val eq = shownEq()
         val band = eqView.selected
+        if (band !in eq.indices) return // Another output, with other bands, just now.
         val locked = EqOptions.locked(eq.size)
         if (band in locked) return toast(R.string.band_locked)
         val its = EqOptions.together(eq.size).let { if (band in it) it - locked else setOf(band) }

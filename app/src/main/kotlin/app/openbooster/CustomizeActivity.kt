@@ -135,7 +135,7 @@ class CustomizeActivity : BoostPage() {
     }
 
     override fun onRequestPermissionsResult(code: Int, permissions: Array<out String>, results: IntArray) {
-        if (permissions.firstOrNull() != Manifest.permission.RECORD_AUDIO) return
+        if (permissions.firstOrNull() != Manifest.permission.RECORD_AUDIO || results.isEmpty()) return // Empty when the question was interrupted.
         if (results.firstOrNull() == PackageManager.PERMISSION_GRANTED) return useSpectrum(true)
         toast(R.string.spectrum_no_permission)
         show()

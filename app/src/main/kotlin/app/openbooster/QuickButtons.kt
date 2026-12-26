@@ -54,7 +54,7 @@ object QuickButtons {
         }
     }
 
-    fun edit(screen: Activity, id: Int) {
+    fun edit(screen: PageActivity, id: Int) {
         val now = percent(id)
         val percent = EditText(screen).apply {
             hint = screen.say(R.string.quick_percent)
@@ -69,7 +69,7 @@ object QuickButtons {
             setText(own[id]?.second)
         }
         val space = (20 * screen.resources.displayMetrics.density).toInt()
-        Ask(screen)
+        val dialog = Ask(screen)
             .setTitle(R.string.quick_edit)
             .setMessage(screen.say(R.string.quick_edit_hint))
             .setView(LinearLayout(screen).apply {
@@ -83,7 +83,7 @@ object QuickButtons {
             }
             .setNeutralButton(R.string.check_original) { _, _ -> save(id, null) }
             .setNegativeButton(android.R.string.cancel, null)
-            .show()
+        with(screen) { dialog.showHere() }
     }
 
     private fun save(id: Int, value: Pair<Int, String>?) {

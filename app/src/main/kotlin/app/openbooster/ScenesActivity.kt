@@ -115,7 +115,7 @@ class ScenesActivity : PageActivity() {
         R.string.rename to {
             askName(R.string.rename, null, scene.name(this)) { new ->
                 if (Scenes.all.any { it.id != scene.id && it.name(this).equals(new, ignoreCase = true) }) toast(R.string.scene_taken)
-                else Scenes.rename(this, scene, new)
+                else Scenes.rename(this, scene, new.take(Scenes.MAX_NAME))
             }
         },
         R.string.delete to {
@@ -133,7 +133,7 @@ class ScenesActivity : PageActivity() {
             .setPositiveButton(R.string.save) { _, _ ->
                 if (chosen.none { it }) toast(R.string.scene_empty)
                 else {
-                    Scenes.save(this, name.take(60), chosen[0], chosen[1], chosen[2], chosen[3], id)
+                    Scenes.save(this, name.take(Scenes.MAX_NAME), chosen[0], chosen[1], chosen[2], chosen[3], id)
                     toast(R.string.scene_saved)
                 }
             }
@@ -185,7 +185,10 @@ class ScenesActivity : PageActivity() {
     }
 
     private fun ruleMenu(rule: Rule, text: String) {
-        fun change(new: Rule) { Rules.all = Rules.all.map { if (it == rule) new else it } }
+        fun change(new: Rule) {
+            if (Rules.all.any { it != rule && it.same(new) }) toast(R.string.rule_same)
+            else Rules.all = Rules.all.map { if (it == rule) new else it }
+        }
         menu(text, listOf(
             R.string.rule_try to { Rules.tryOut(this, rule) },
             (if (rule.on) R.string.rule_off else R.string.rule_on) to { change(rule.copy(on = !rule.on)) },
@@ -194,9 +197,14 @@ class ScenesActivity : PageActivity() {
         ))
     }
 
+    /** Whether both do the same, no matter if they are on. */
+    private fun Rule.same(other: Rule) = copy(on = other.on) == other
+
     private fun add(rule: Rule) {
+        val twin = Rules.all.find { it.same(rule) }
         when {
-            rule in Rules.all -> toast(R.string.rule_same)
+            twin?.on == true -> toast(R.string.rule_same)
+            twin != null -> Rules.all = Rules.all.map { if (it == twin) rule else it } // It was only switched off.
             // First, because it is meant as "never".
             rule.act == Act.NO_BOOST -> Rules.all = listOf(rule) + Rules.all
             else -> Rules.all += rule
@@ -248,7 +256,7 @@ class ScenesActivity : PageActivity() {
 
     private fun askTime(title: Int, start: Int, action: (Int) -> Unit) =
         TimePickerDialog(this, { _, hour, minute -> action(hour * 60 + minute) }, start / 60, start % 60, DateFormat.is24HourFormat(this))
-            .apply { setTitle(say(title)) }.show()
+            .apply { setTitle(say(title)) }.showHere()
 
     private fun chooseDays(action: (Int) -> Unit) {
         val names = DateFormatSymbols.getInstance(resources.configuration.locales[0]).weekdays.drop(1).toTypedArray()

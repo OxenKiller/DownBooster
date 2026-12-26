@@ -59,6 +59,7 @@ open class MainActivity : ExtrasPage() {
         addBoost()
         val before = savedInstanceState?.getString("tab")?.let { name -> Tab.entries.find { it.name == name } }
         if (savedInstanceState?.getBoolean("visiting") == true) visited = before
+        waitingForOverlay = savedInstanceState?.getBoolean("waitingForOverlay") == true
         openTab((before ?: Looks.firstTab?.takeIf { it in wantedTabs } ?: wantedTabs.first()).button)
     }
 
@@ -82,6 +83,7 @@ open class MainActivity : ExtrasPage() {
         val open = Tab.entries.find { it.button == tab }
         out.putString("tab", open?.name) // Not its id, which another version of the app can give to something else.
         out.putBoolean("visiting", open == visited)
+        out.putBoolean("waitingForOverlay", waitingForOverlay)
     }
 
     override fun onStart() {
@@ -123,7 +125,8 @@ open class MainActivity : ExtrasPage() {
     }
 
     override fun onRequestPermissionsResult(code: Int, permissions: Array<out String>, results: IntArray) {
-        val granted = results.firstOrNull() == PackageManager.PERMISSION_GRANTED
+        if (results.isEmpty()) return // The question was interrupted, not answered.
+        val granted = results[0] == PackageManager.PERMISSION_GRANTED
         when (code) {
             ASK_MICROPHONE -> if (granted) meter.start() else toast(R.string.check_no_permission)
         }
@@ -655,14 +658,20 @@ open class MainActivity : ExtrasPage() {
 
     private fun typeGain() {
         val band = eqView.selected
+        val now = shownEq()
+        if (band !in now.indices) return
+        if (band in EqOptions.locked(now.size)) return toast(R.string.band_locked)
         val field = EditText(this).apply {
-            inputType = InputType.TYPE_CLASS_NUMBER or InputType.TYPE_NUMBER_FLAG_DECIMAL or InputType.TYPE_NUMBER_FLAG_SIGNED
-            setText(Curves.plain(shownEq()[band]))
+            // Only the keyboard: a full number field drops a comma, and "1,5" would become 15.
+            setRawInputType(InputType.TYPE_CLASS_NUMBER or InputType.TYPE_NUMBER_FLAG_DECIMAL or InputType.TYPE_NUMBER_FLAG_SIGNED)
+            setText(Curves.plain(now[band]))
             selectAll()
         }
         ask(R.string.type_gain, field) {
-            val db = field.text.toString().replace(',', '.').toFloatOrNull() ?: return@ask
-            if (db.isFinite()) setEq(shownEq().toMutableList().also { it[band] = db.coerceIn(eqView.bands.minDb, eqView.bands.maxDb) })
+            val db = Curves.typed(field.text.toString()) ?: return@ask
+            val eq = shownEq()
+            // Meanwhile another output, with other bands, may be in use.
+            if (eq.size == now.size) setEq(eq.toMutableList().also { it[band] = db.coerceIn(eqView.bands.minDb, eqView.bands.maxDb) })
         }
     }
 

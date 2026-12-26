@@ -217,6 +217,7 @@ object Presets {
         val its = details(OWN + old)
         Booster.savedCurves = Booster.savedCurves - old + (new to curve)
         CurveOrigin.renamed(old, new)
+        QuickPresets.renamed(OWN + old, OWN + new)
         change(OWN + new) { its }
         Booster.refresh()
         return true

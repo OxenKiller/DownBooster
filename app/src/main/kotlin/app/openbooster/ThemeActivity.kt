@@ -173,7 +173,7 @@ class ThemeActivity : BoostPage() {
         row = button(page, { setting(R.string.theme_ready, say(Theme.chosen(this).label)) }) {
             val menu = PopupMenu(this, row, Gravity.END)
             val themes = Theme.entries.filter { it.available && (it != Theme.OWN || Theme.hasOwn(this)) }
-            themes.forEachIndexed { i, theme -> menu.menu.add(1, i, i, theme.label).icon = dot(theme) }
+            themes.forEachIndexed { i, theme -> menu.menu.add(1, i, i, say(theme.label)).icon = dot(theme) }
             menu.menu.setGroupCheckable(1, true, true)
             menu.menu.getItem(themes.indexOf(Theme.chosen(this)).coerceAtLeast(0)).isChecked = true
             if (Build.VERSION.SDK_INT >= 29) menu.setForceShowIcon(true)

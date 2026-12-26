@@ -100,8 +100,8 @@ class TogetherActivity : PageActivity() {
         }) { before ->
             busy = false
             Together.record(buildMap { before.orEmpty().forEach { (app, old) -> if (old != null) put(app, old) } })
-            if (!on) Together.apps = emptySet()
             val worked = before != null && before.values.none { it == null }
+            if (!on && worked) Together.apps = emptySet() // Otherwise the list is still needed to try again.
             toast(if (worked) R.string.together_done else R.string.together_failed)
             show()
         }

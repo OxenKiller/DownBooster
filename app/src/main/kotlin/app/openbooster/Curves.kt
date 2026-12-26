@@ -99,6 +99,16 @@ object Curves {
     /** Without a needless ".0". */
     fun plain(value: Float) = if (value % 1 == 0f) value.toInt().toString() else value.toString()
 
+    /** A number as people type it, with a point or a comma and the digits of any language. */
+    fun typed(text: String): Float? = text.trim().map {
+        when {
+            it.isDigit() -> '0' + Character.digit(it, 10)
+            it == ',' || it == '٫' -> '.'
+            it == '−' -> '-'
+            else -> it
+        }
+    }.joinToString("").toFloatOrNull()?.takeIf { it.isFinite() }
+
     /** Such as "125 Hz, Punch". */
     fun band(c: Context, hz: Float): String {
         val place = if (hz >= 1000) c.say(R.string.khz, plain(hz / 1000)) else c.say(R.string.hz, plain(hz))

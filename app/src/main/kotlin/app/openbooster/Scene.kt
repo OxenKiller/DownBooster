@@ -108,6 +108,7 @@ object Scenes {
     private const val LIST = "list"
     private const val RECENT = "recent"
     private const val MOST_RECENT = 3
+    const val MAX_NAME = 60
 
     private var read: List<Scene>? = null
 

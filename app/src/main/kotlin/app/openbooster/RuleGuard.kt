@@ -136,7 +136,7 @@ object RuleGuard {
     private var waitUntil = -1L
 
     /** Does [action] at once, or after the right PIN while the child lock is on. */
-    fun ask(screen: Activity, action: () -> Unit) {
+    fun ask(screen: PageActivity, action: () -> Unit) {
         val saved = childPin ?: return action()
         val now = SystemClock.elapsedRealtime()
         if (waitUntil < 0) waitUntil = if (childTries >= FREE_TRIES) now + WAIT_MS else 0
@@ -161,7 +161,7 @@ object RuleGuard {
         }
     }
 
-    fun askPin(screen: Activity, title: Int, about: Int, action: (String) -> Unit) {
+    fun askPin(screen: PageActivity, title: Int, about: Int, action: (String) -> Unit) {
         val field = EditText(screen).apply {
             inputType = InputType.TYPE_CLASS_NUMBER or InputType.TYPE_NUMBER_VARIATION_PASSWORD
             hint = screen.say(R.string.pin)
@@ -171,12 +171,13 @@ object RuleGuard {
             setPadding(space, 0, space, 0)
             addView(field)
         }
-        Ask(screen).setTitle(title).setMessage(screen.say(about)).setView(box)
+        val dialog = Ask(screen).setTitle(title).setMessage(screen.say(about)).setView(box)
             .setPositiveButton(android.R.string.ok) { _, _ ->
                 val pin = field.text.toString()
                 if (pin.length >= SHORTEST_PIN) action(pin) else Toast.makeText(screen, screen.say(R.string.pin_short), Toast.LENGTH_SHORT).show()
             }
-            .setNegativeButton(android.R.string.cancel, null).show()
+            .setNegativeButton(android.R.string.cancel, null)
+        with(screen) { dialog.showHere() }
         field.requestFocus()
     }
 }

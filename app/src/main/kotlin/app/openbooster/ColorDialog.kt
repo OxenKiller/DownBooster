@@ -14,7 +14,7 @@ import android.widget.TextView
 import kotlin.math.roundToInt
 
 /** Asks for the exact color of [part], typed as hex or mixed with three bars. [done] gets null for automatic. */
-class ColorDialog(private val screen: Activity, private val part: Part, private val done: (Int?) -> Unit) {
+class ColorDialog(private val screen: PageActivity, private val part: Part, private val done: (Int?) -> Unit) {
     @SuppressLint("InflateParams") // A dialog has no parent for it yet.
     private val body = LayoutInflater.from(screen).inflate(R.layout.color, null)
     private val field = body.findViewById<EditText>(R.id.color_hex)
@@ -39,13 +39,13 @@ class ColorDialog(private val screen: Activity, private val part: Part, private 
             }
         }
         field.imeOptions = EditorInfo.IME_ACTION_DONE or EditorInfo.IME_FLAG_NO_EXTRACT_UI
-        dialog = Ask(screen)
+        val made = Ask(screen)
             .setTitle(part.label)
             .setView(body)
             .setPositiveButton(R.string.save) { _, _ -> parse(field.text.toString())?.let(done) }
             .setNeutralButton(R.string.color_auto) { _, _ -> done(null) }
             .setNegativeButton(android.R.string.cancel, null)
-            .show()
+        dialog = with(screen) { made.showHere() } ?: return
         field.addTextChangedListener(object : TextWatcher {
             override fun beforeTextChanged(s: CharSequence?, start: Int, count: Int, after: Int) = Unit
             override fun onTextChanged(s: CharSequence?, start: Int, before: Int, count: Int) = Unit

@@ -121,11 +121,15 @@ abstract class PageActivity : Activity() {
     /** Shows this dialog unless the screen is gone, and closes it together with the screen. */
     fun AlertDialog.Builder.showHere(prepare: AlertDialog.() -> Unit = {}): AlertDialog? {
         if (isFinishing || isDestroyed) return null
+        return create().apply(prepare).also { it.showHere() }
+    }
+
+    /** The same for a dialog that is made already. */
+    protected fun AlertDialog.showHere() {
+        if (isFinishing || isDestroyed) return
         dialogs.removeAll { !it.isShowing }
-        return create().apply(prepare).also {
-            dialogs += it
-            it.show()
-        }
+        dialogs += this
+        show()
     }
 
     override fun onDestroy() {
