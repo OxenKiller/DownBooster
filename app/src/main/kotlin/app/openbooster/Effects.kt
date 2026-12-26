@@ -69,7 +69,7 @@ class Effects(private val session: Int = 0, private val onProblem: () -> Unit) {
     private var bassDb = 12
     private var hz = emptyList<Float>()
     private var speaker = true
-    private var volumeDb = 0f
+    private var volume = Volume()
 
     /** Whether we use Android's separate equalizer or bass boost, and not only DynamicsProcessing. */
     val separateTone get() = active[Kind.EQUALIZER] is Equalizer || active[Kind.BASS] is BassBoost
@@ -87,11 +87,11 @@ class Effects(private val session: Int = 0, private val onProblem: () -> Unit) {
 
     /**
      * [bassDb] is how strong bass and sub-bass are at 100%. [hz] are the frequencies of the equalizer curve.
-     * [speaker] is whether the phone's own speaker plays it, and [volumeDb] what the phone's volume took away before.
+     * [speaker] is whether the phone's own speaker plays it.
      */
-    fun apply(wanted: Sound, engine: Engine, bassDb: Int, hz: List<Float>, speaker: Boolean, volumeDb: Float) {
+    fun apply(wanted: Sound, engine: Engine, bassDb: Int, hz: List<Float>, speaker: Boolean, volume: Volume) {
         this.speaker = speaker
-        this.volumeDb = volumeDb
+        this.volume = volume
         val sound = wanted.inUse
         this.bassDb = bassDb
         this.hz = hz
@@ -228,7 +228,7 @@ class Effects(private val session: Int = 0, private val onProblem: () -> Unit) {
 
     /** Boost, equalizer, bass and limiter in one effect. */
     private fun useDynamics(sound: Sound, kind: Kind) {
-        val hold = Holding.of(sound, speaker, volumeDb)
+        val hold = Holding.of(sound, speaker, volume)
         // The number of ranges is fixed for as long as the effect exists.
         if (active[kind] is DynamicsProcessing && hold.ranges.size != askedRanges) drop(kind)
         // There is never more than one, so its state isn't kept per kind.

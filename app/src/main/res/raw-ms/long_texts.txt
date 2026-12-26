@@ -365,6 +365,7 @@ Bes padat, kurang kertak, lebih penuh pada kelantangan rendah
 Mengekalkan pukulan dram dan memendekkan dentuman selepasnya.
 Lebih rendah hanya menjejaskan not dalam. Lebih tinggi sesuai untuk pembesar suara kecil. Anda dengar apabila Penguat bes dinaikkan.
 Membantu apabila pembesar suara berkertak atau berdengung pada penguatan tinggi.
+Dengan penguatan, ini mengangkat bunyi perlahan apabila kelantangan media rendah, supaya perkataan tidak hilang. Kesannya berkurang apabila anda menaikkan kelantangan. Muzik menjadi sedikit lebih sekata.
 Telinga terlepas bes apabila bunyi perlahan. Ini menambah sedikit apabila kelantangan media rendah, dan menguranginya apabila anda menaikkannya.
 Memilih di mana virtualizer berfungsi. Naikkan virtualizer di halaman Ekualiser dahulu. Not paling dalam sentiasa kekal di tengah.
 Penguatan naik dalam beberapa saat, bukan melompat, juga apabila muzik bermula semula selepas rehat. Menurunkannya sentiasa berlaku serta-merta.

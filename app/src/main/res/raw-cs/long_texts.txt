@@ -365,6 +365,7 @@ Pevné basy, méně praskání, plnější při nízké hlasitosti
 Zachová úder bubnu a zkrátí dunění po něm.
 Níž působí jen na hluboké tóny. Výš se hodí pro malé reproduktory. Slyšíte to, když přidáte „Zesílení basů“.
 Pomáhá, když reproduktor při velkém zesílení praská nebo bzučí.
+Při zesílení zvedne tiché zvuky, když je hlasitost médií nízká, aby se slova neztrácela. Se zvyšováním hlasitosti slábne. Hudba je o něco vyrovnanější.
 Uši při tichém zvuku špatně slyší basy. Tohle je přidá při nízké hlasitosti médií a s přidáváním je zase ubírá.
 Volí, kde virtualizér působí. Nejdřív ho přidejte na stránce Ekvalizér. Nejhlubší tóny vždy zůstávají uprostřed.
 Zesílení stoupá pár sekund místo skoku, i když se hudba po přestávce spustí znovu. Ubrání působí vždy hned.

@@ -881,6 +881,7 @@ Basdetaljer
 Stram bas
 Bassen når op til cirka
 Mindre bas, når forstærkningen stiger
+Tydeligere ved lav lydstyrke
 Fyldigere bas ved lav lydstyrke
 Bredde
 Til dybe toner, stemmer og høje toner

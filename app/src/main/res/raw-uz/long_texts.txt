@@ -365,6 +365,7 @@ Zich bas, kamroq shitirlash, past ovozda toʻlaroq
 Nogʻora zarbini saqlab, undan keyingi guvillashni qisqartiradi.
 Pastrogʻi faqat chuqur notalarga taʼsir qiladi. Yuqorirogʻi kichik karnaylarga mos. Bas kuchi oshirilganda eshitasiz.
 Karnay yuqori kuchaytirishda shitirlasa yoki vizillasa, yordam beradi.
+Kuchaytirish yoqilganda, media ovozi past bo‘lsa, sokin tovushlarni ko‘taradi, shunda so‘zlar yo‘qolmaydi. Ovozni balandlatganingizda ta’siri kamayadi. Musiqa biroz tekisroq bo‘ladi.
 Tovush past boʻlganda quloq basni ilgʻamaydi. Bu media tovushi past boʻlganda biroz bas qoʻshadi va balandlatganingizda olib tashlaydi.
 Virtualizator qayerda ishlashini tanlaydi. Avval Ekvalayzer sahifasida virtualizatorni oshiring. Eng chuqur notalar doim oʻrtada qoladi.
 Kuchaytirish sakrash oʻrniga bir necha soniyada koʻtariladi, tanaffusdan keyin musiqa qayta boshlanganda ham. Pasaytirish doim darhol ishlaydi.

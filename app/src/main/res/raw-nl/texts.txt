@@ -881,6 +881,7 @@ Basdetails
 Strakke bas
 Bas reikt tot ongeveer
 Minder bas bij meer versterking
+Helderder bij laag volume
 Vollere bas bij laag volume
 Breedte
 Voor lage tonen, stemmen en hoge tonen

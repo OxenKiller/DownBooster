@@ -365,6 +365,7 @@ Feszes basszus, kevesebb recsegés, teltebb kis hangerőn
 Megtartja a dob ütését, és lerövidíti az utána jövő döngést.
 Az alacsonyabb csak a mély hangokra hat. A magasabb a kis hangszórókhoz jó. Akkor hallod, ha a Basszuskiemelés fel van tekerve.
 Segít, ha egy hangszóró nagy erősítésnél recseg vagy berreg.
+Erősítéssel kiemeli a halk hangokat, amikor a média hangereje alacsony, hogy a szavak ne vesszenek el. Hangosításkor fokozatosan megszűnik. A zene kicsit egyenletesebb lesz.
 A fül halk hangnál nem hallja jól a basszust. Ez kis médiahangerőnél hozzáad egy keveset, és hangosításkor elveszi.
 Megadja, hol hasson a virtualizáló. Előbb tekerd fel a virtualizálót a Hangszínszabályzó oldalon. A legmélyebb hangok mindig középen maradnak.
 Az erősítés ugrás helyett néhány másodperc alatt emelkedik, akkor is, ha a zene szünet után újraindul. A csökkentés mindig azonnal működik.

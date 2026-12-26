@@ -36,11 +36,11 @@ object Comfort {
     private lateinit var context: Context
     private val audio by lazy { context.getSystemService(AudioManager::class.java) }
     private val handler = Handler(Looper.getMainLooper())
-    private val volume = VolumeObserver(handler) { if (filled() != fill || takenAway() != volumeDb) Booster.reapply() }
+    private val volume = VolumeObserver(handler) { if (filled() != fill || takenAway() != taken) Booster.reapply() }
     private var watching = false
 
-    /** What the phone's volume takes away before our effects hear the sound, in dB. 0 while nothing needs to know. */
-    var volumeDb = 0f
+    /** What the phone's volume takes away now. Nothing while nobody needs to know. */
+    var taken = Volume()
         private set
 
     var slowRise: Boolean
@@ -54,6 +54,14 @@ object Comfort {
         get() = Options.text("fuller") != null
         set(on) {
             Options.setText("fuller", if (on) "on" else null)
+            Booster.reapply()
+        }
+
+    /** Lifts soft sounds at a low volume, while there is a boost. */
+    var clearer: Boolean
+        get() = Options.text("clearer") == null
+        set(on) {
+            Options.setText("clearer", if (on) null else "off")
             Booster.reapply()
         }
 
@@ -170,7 +178,7 @@ object Comfort {
         rising = false
         rise()
         fill = filled()
-        volumeDb = takenAway()
+        taken = takenAway()
         return if (level == sound.boost && fill == 0) sound else sound.copy(boost = level, shape = sound.shape.copy(fill = fill))
     }
 
@@ -180,10 +188,11 @@ object Comfort {
         handler.postDelayed(step, STEP_MS)
     }
 
-    private fun takenAway(): Float {
-        // Bluetooth devices mostly turn it down themselves, after our effects.
-        if (Booster.sound.inUse.leveling == Leveling.OFF || Booster.output == Output.BLUETOOTH || audio.isVolumeFixed) return 0f
-        return audio.mediaDb().coerceIn(-60f, 0f)
+    private val needsVolume get() = Booster.sound.run { inUse.leveling != Leveling.OFF || clearer && boost > 0 }
+
+    private fun takenAway(): Volume {
+        if (!needsVolume || audio.isVolumeFixed) return Volume()
+        return Volume(audio.mediaDb().coerceIn(-60f, 0f), Booster.output == Output.BLUETOOTH, clearer && !RuleGuard.child)
     }
 
     private fun filled(): Int {
@@ -194,7 +203,7 @@ object Comfort {
 
     /** Called after every change of the booster. Must not cause one itself. */
     private fun look() {
-        val watch = Booster.on && (fuller || Booster.sound.inUse.leveling != Leveling.OFF)
+        val watch = Booster.on && (fuller || needsVolume)
         if (watch != watching) {
             watching = watch
             if (watch) context.contentResolver.registerContentObserver(Settings.System.CONTENT_URI, true, volume)
@@ -214,7 +223,7 @@ object Comfort {
             returning = false
         } else if (!Booster.bypassed) {
             rise() // It waited while the original was heard.
-            if (filled() != fill || takenAway() != volumeDb) Booster.reapply()
+            if (filled() != fill || takenAway() != taken) Booster.reapply()
         }
         val count = Booster.on && (restAfter > 0 || rested > 0)
         if (count == (minuteAt > 0)) return

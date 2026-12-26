@@ -33,7 +33,7 @@ object Report {
             |- Boost: ${sound.boost} dB of ${Booster.maxBoost} dB
             |- Equalizer: ${sound.eq.ifEmpty { "flat" }}, bands (Hz): ${Booster.eqBands?.hz ?: "none"}
             |- Equalizer page on: ${sound.eqOn}, bass: ${sound.bass}%, sub-bass: ${sound.subBass}%, virtualizer: ${sound.surround}%, quiet and loud: ${sound.leveling}
-            |- Shaping: ${sound.shape}, rests after: ${Comfort.restAfter} min, slow rise: ${Comfort.slowRise}, fuller: ${Comfort.fuller}
+            |- Shaping: ${sound.shape}, rests after: ${Comfort.restAfter} min, slow rise: ${Comfort.slowRise}, fuller: ${Comfort.fuller}, clearer: ${Comfort.clearer}, volume: ${Comfort.taken}
             |- Reported problems: $problems
             |- Loudness check: ${checkResult.ifEmpty { "not run" }}
             |- Method that worked before: ${Safety.workedMethod ?: "unknown"}

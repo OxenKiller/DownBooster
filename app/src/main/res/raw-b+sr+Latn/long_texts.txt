@@ -365,6 +365,7 @@ Podiže sasvim najviše note, za otvoreniji zvuk.
 Čuva udar bubnja i skraćuje tutnjavu posle njega.
 Niže deluje samo na duboke note. Više odgovara malim zvučnicima. Čuje se kad je „Pojačanje basa“ pojačano.
 Pomaže kad zvučnik krči ili zuji pri velikom pojačanju.
+Uz pojačanje, ovo podiže tihe zvukove kada je jačina medija niska, da se reči ne bi gubile. Slabi kako pojačavate zvuk. Muzika postaje malo ujednačenija.
 Uvo ne čuje dobro bas kad je zvuk tih. Ovo ga dodaje kad je jačina medija mala i uklanja ga kako je pojačavate.
 Bira gde radi virtuelizator. Prvo pojačajte virtuelizator na stranici „Ekvilajzer“. Najdublje note uvek ostaju u sredini.
 Pojačanje raste nekoliko sekundi umesto da skoči, i kad muzika krene ponovo posle pauze. Smanjivanje uvek deluje odmah.

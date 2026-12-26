@@ -365,6 +365,7 @@ Graves secos, menos estalos, mais cheio em volume baixo
 Mantém a batida do tambor e encurta o estrondo depois.
 Mais baixo afeta só notas graves. Mais alto serve para alto-falantes pequenos. Você ouve quando o reforço de graves é aumentado.
 Ajuda quando um alto-falante estala ou zumbe com reforço alto.
+Com reforço, isto realça os sons suaves quando o volume de mídia está baixo, para que as palavras não se percam. Vai sumindo conforme você aumenta o volume. A música fica um pouco mais uniforme.
 O ouvido perde graves quando o som é baixo. Isto adiciona alguns quando o volume de mídia está baixo e os tira conforme você aumenta.
 Escolhe onde o virtualizador atua. Aumente primeiro o virtualizador na página Equalizador. As notas mais graves sempre ficam no meio.
 O reforço sobe ao longo de alguns segundos em vez de saltar, também quando a música recomeça após uma pausa. Baixar funciona sempre na hora.

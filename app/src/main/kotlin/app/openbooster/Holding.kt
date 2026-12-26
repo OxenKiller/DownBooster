@@ -17,6 +17,12 @@ data class Range(
     )
 }
 
+/**
+ * What the phone's volume takes away, in dB. Mostly before our effects hear the sound, but [after] them for single apps
+ * and for Bluetooth devices, which turn it down themselves. [clearer] is whether soft sounds are lifted at a low volume.
+ */
+data class Volume(val db: Float = 0f, val after: Boolean = false, val clearer: Boolean = false)
+
 /** What reacts to loudness: the [ranges] and the limiter after them. */
 data class Holding(
     val on: Boolean, val ranges: List<Range>, val attack: Float, val release: Float, val ratio: Float, private val shiftDb: Float,
@@ -51,9 +57,22 @@ data class Holding(
         private val MOVIE_RANGES = listOf(
             Range(160f, 4f, 780f, -24.5f, 4f), Range(800f, 4f, 780f, -36.5f, 4.5f, 13.5f), Range(3200f, 4f, 780f, -41f, 5.5f, 14.5f), Range(20000f, 2f, 780f, -40f, 7f, 11.5f),
         )
-        /** Letting go this slowly evens out whole songs but leaves the beat alone. Alike everywhere, to keep the tone. */
-        private val STEADY_RANGES = listOf(160f, 800f, 3200f, 20000f).map { Range(it, 40f, 4000f, -32f, 3f, 7f) }
-        private val QUIET_RANGES = listOf(160f, 800f, 3200f, 20000f).map { Range(it, 15f, 700f, -34f, 2f, 9f) }
+        /** Letting go this slowly evens out whole songs but leaves the beat alone. Each starts where music usually is, to keep the tone. */
+        private val STEADY_RANGES = listOf(
+            Range(160f, 40f, 4000f, -26f, 3f, 4f), Range(800f, 40f, 4000f, -30f, 3f, 6f),
+            Range(3200f, 40f, 4000f, -35f, 3f, 8f), Range(20000f, 40f, 4000f, -42f, 3f, 10f),
+        )
+        private val QUIET_RANGES = listOf(
+            Range(160f, 15f, 700f, -28f, 2f, 6f), Range(800f, 15f, 700f, -32f, 2f, 8f),
+            Range(3200f, 15f, 700f, -36f, 2f, 9.5f), Range(20000f, 15f, 700f, -44f, 2f, 12f),
+        )
+        /** Without any evening out chosen, soft sounds still get lost at a low volume. Much gentler, as music comes through here too. */
+        private val SOFT_RANGES = listOf(
+            Range(160f, 12f, 450f, -24f, 1.6f, 10f), Range(800f, 10f, 450f, -30f, 2.2f, 11f),
+            Range(3200f, 8f, 450f, -32f, 2.5f, 12f), Range(20000f, 5f, 450f, -37f, 2.2f, 12f),
+        )
+        /** Where the volume comes after the effects, the lifted sound still has to fit below the limiter. */
+        private val SOFT_LIFTS_AFTER = listOf(5f, 6f, 6.5f, 7f)
 
         /**
          * The boost and the phone's volume come before the ranges, which start so early that they would take most of the
@@ -71,6 +90,8 @@ data class Holding(
             Leveling.QUIET to Moving(0f, 6f),
         )
         private const val LIFT_PER_DB = 0.45f
+        /** The part of it that still fits where the volume comes after the effects. */
+        private const val LIFT_AFTER = 0.2f
         /** Below this there is nothing left to tell apart. */
         private const val LOWEST_DB = -50f
 
@@ -79,8 +100,8 @@ data class Holding(
         private val SHARP_DB = listOf(-17f, -21f, -23f)
         private const val SHARPER_DB = 5f
 
-        /** [speaker] is whether the phone's own speaker plays it, and [volumeDb] what the phone's volume took away before. */
-        fun of(sound: Sound, speaker: Boolean, volumeDb: Float): Holding {
+        /** [speaker] is whether the phone's own speaker plays it. */
+        fun of(sound: Sound, speaker: Boolean, volume: Volume): Holding {
             // It reacts to average loudness, so it needs this much room to keep short peaks from
             // crackling. Untouched sound skips it.
             val on = sound.copy(boost = maxOf(0f, sound.boost), shape = sound.shape.audible) != Sound(eqOn = sound.eqOn)
@@ -91,9 +112,11 @@ data class Holding(
             val normal = Limiting.NORMAL
             // In steps, as each change is sent to the effect.
             val moving = MOVING[sound.leveling]
-            val later = if (moving == null) 0f else Math.round((volumeDb + minOf(sound.boost, moving.boost)).coerceAtLeast(LOWEST_DB) * 2) / 2f
-            val more = if (moving == null) 0f else minOf(moving.lift, Math.round(-volumeDb * LIFT_PER_DB * 2) / 2f)
-            val ranges = ranges(sound, speaker).map {
+            val before = if (volume.after) 0f else volume.db
+            val later = if (moving == null) 0f else halves((before + minOf(sound.boost, moving.boost)).coerceAtLeast(LOWEST_DB))
+            val fits = if (volume.after) LIFT_AFTER * ((12 - sound.boost) / 6).coerceIn(0f, 1f) else 1f
+            val more = if (moving == null) 0f else halves(minOf(moving.lift, -volume.db * LIFT_PER_DB) * fits)
+            val ranges = ranges(sound, speaker, volume).map {
                 // The limiter would hardly be heard, as these act before it.
                 val near = it.threshold > NEAR_LIMITER_DB
                 it.copy(
@@ -109,10 +132,10 @@ data class Holding(
         private const val NEAR_LIMITER_DB = -17f
         private const val SLOWEST_MS = 5000f
 
-        private fun ranges(sound: Sound, speaker: Boolean): List<Range> {
+        private fun ranges(sound: Sound, speaker: Boolean, volume: Volume): List<Range> {
             val shape = sound.shape
             val all = when (sound.leveling) {
-                Leveling.OFF -> if (speaker) SPEAKER_RANGES else withBass(sound.bass + sound.subBass)
+                Leveling.OFF -> clearer(if (speaker) SPEAKER_RANGES else withBass(sound.bass + sound.subBass), sound.boost, volume)
                 Leveling.VOICES, Leveling.SPEECH -> VOICE_RANGES
                 Leveling.VOICES_LIGHT -> LIGHT_RANGES
                 Leveling.VOICES_STRONG -> STRONG_RANGES
@@ -124,18 +147,40 @@ data class Holding(
             return listOf(bass) + all.subList(1, 3) + softer(all[3], shape.soften)
         }
 
+        private fun halves(db: Float) = Math.round(db * 2) / 2f
+
+        /** Moves [usual] towards [SOFT_RANGES] the lower the volume is. Without a boost the sound stays as it was made. */
+        private fun clearer(usual: List<Range>, boost: Float, volume: Volume): List<Range> {
+            if (!volume.clearer) return usual
+            val quiet = if (volume.after) volume.db else volume.db + boost
+            val fits = if (volume.after) ((15 - boost) / 9).coerceIn(0f, 1f) else 1f
+            // In steps, as each change is sent to the effect.
+            val much = Math.round(((-quiet - 6) / 25).coerceIn(0f, 1f) * (boost / 3).coerceIn(0f, 1f) * fits * 20) / 20f
+            if (much == 0f) return usual
+            val later = halves((if (volume.after) minOf(boost, 6f) else quiet).coerceAtLeast(LOWEST_DB))
+            fun towards(from: Float, to: Float) = from + (to - from) * much
+            return usual.mapIndexed { i, range ->
+                val soft = SOFT_RANGES[i]
+                range.copy(
+                    attack = towards(range.attack, soft.attack), release = towards(range.release, soft.release),
+                    threshold = towards(range.threshold, soft.threshold + later), ratio = towards(range.ratio, soft.ratio),
+                    lift = much * if (volume.after) SOFT_LIFTS_AFTER[i] else soft.lift, silence = soft.silence + later,
+                )
+            }
+        }
+
         /** Who turns up the bass gets more room for it, or much of it would be held back again. [percent] is of both kinds together. */
         private fun withBass(percent: Int) =
             RANGES.mapIndexed { i, range -> if (i == 0) range.copy(threshold = range.threshold + minOf(percent, 100) / 25 * 0.375f) else range }
 
-        /** Lets the hit through and then holds back the tail, which is what sounds boomy. */
+        /** Lets the hit through and then holds back the tail, which is what sounds boomy. The lift makes up for it, or there would just be less bass. */
         private fun tighter(bass: Range, much: Float): Range {
             if (much == 0f) return bass
             fun towards(from: Float, to: Float) = from + (to - from) * much
             val lower = if (bass.threshold > NEAR_LIMITER_DB) 14f else 6f
             return bass.copy(
-                attack = towards(bass.attack, maxOf(bass.attack, 35f)), release = towards(bass.release, minOf(bass.release, 110f)),
-                threshold = bass.threshold - lower * much, ratio = towards(bass.ratio, 3f),
+                attack = towards(bass.attack, maxOf(bass.attack, 50f)), release = towards(bass.release, minOf(bass.release, 110f)),
+                threshold = bass.threshold - lower * much, ratio = towards(bass.ratio, 4f), lift = bass.lift + lower / 3 * much,
             )
         }
 

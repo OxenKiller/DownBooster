@@ -881,6 +881,7 @@ Bassdetails
 Straffer Bass
 Bass reicht bis etwa
 Weniger Bass bei mehr Verstärkung
+Klarer bei leiser Lautstärke
 Vollerer Bass bei leiser Lautstärke
 Breite
 Für tiefe Töne, Stimmen und hohe Töne

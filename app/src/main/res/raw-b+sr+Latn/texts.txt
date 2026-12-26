@@ -881,6 +881,7 @@ Detalji basa
 Čvrst bas
 Bas doseže do oko
 Manje basa kako pojačanje raste
+Jasnije pri tihom zvuku
 Puniji bas na maloj jačini
 Širina
 Za duboke note, glasove i visoke note

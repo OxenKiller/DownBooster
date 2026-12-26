@@ -881,6 +881,7 @@ Dettagli dei bassi
 Bassi asciutti
 I bassi arrivano fino a circa
 Meno bassi quando l'amplificazione sale
+Più chiaro a basso volume
 Bassi più pieni a basso volume
 Ampiezza
 Per note basse, voci e note alte

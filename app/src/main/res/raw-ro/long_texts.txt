@@ -365,6 +365,7 @@ Bas strâns, mai puține pârâituri, mai plin la volum mic
 Păstrează lovitura tobei și scurtează bubuitul de după.
 Mai jos afectează doar notele joase. Mai sus se potrivește difuzoarelor mici. Se aude când amplificarea basului e ridicată.
 Ajută când un difuzor pârâie sau bâzâie la amplificare mare.
+Cu amplificare, ridică sunetele slabe când volumul media este mic, ca să nu se piardă cuvinte. Se estompează pe măsură ce dați volumul mai tare. Muzica devine puțin mai uniformă.
 Urechile percep slab basul când sunetul e încet. Asta adaugă puțin când volumul media e mic și îl ia înapoi pe măsură ce îl dai tare.
 Alege unde lucrează virtualizatorul. Ridică-l mai întâi pe pagina Egalizator. Notele cele mai joase rămân mereu în mijloc.
 Amplificarea urcă în câteva secunde în loc să sară, și când muzica repornește după o pauză. Coborârea ei merge mereu imediat.

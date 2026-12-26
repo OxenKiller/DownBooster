@@ -365,6 +365,7 @@ Graves secos, menos chasquidos, más llenos a bajo volumen
 Mantiene el golpe de un tambor y acorta el retumbo que sigue.
 Más bajo afecta solo a las notas graves. Más alto va bien con altavoces pequeños. Se oye al subir el refuerzo de graves.
 Ayuda cuando un altavoz chasquea o zumba con mucho refuerzo.
+Con refuerzo, realza los sonidos suaves cuando el volumen multimedia está bajo, para que no se pierdan palabras. Se desvanece al subir el volumen. La música suena un poco más uniforme.
 El oído pierde graves cuando el sonido es bajo. Esto añade algunos con poco volumen multimedia y los quita al subirlo.
 Elige dónde actúa el virtualizador. Sube antes el virtualizador en la página del ecualizador. Las notas más graves siempre quedan en el centro.
 El refuerzo sube en unos segundos en vez de saltar, también cuando la música vuelve tras una pausa. Bajarlo funciona siempre al instante.

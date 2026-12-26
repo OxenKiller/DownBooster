@@ -365,6 +365,7 @@ Zwarty bas, mniej trzasków, pełniej przy cichym
 Zachowuje uderzenie bębna i skraca dudnienie po nim.
 Niżej działa tylko na głębokie nuty. Wyżej pasuje do małych głośników. Słychać to, gdy wzmocnienie basów jest podkręcone.
 Pomaga, gdy głośnik trzeszczy lub brzęczy przy dużym wzmocnieniu.
+Przy wzmocnieniu podnosi ciche dźwięki, gdy głośność multimediów jest niska, żeby słowa nie ginęły. Słabnie, gdy zwiększasz głośność. Muzyka staje się trochę bardziej wyrównana.
 Uszy gubią bas, gdy jest cicho. To dodaje go przy małej głośności multimediów i odejmuje, gdy podgłaśniasz.
 Wybiera, gdzie działa wirtualizator. Najpierw zwiększ wirtualizator na stronie Korektor. Najniższe nuty zawsze zostają na środku.
 Wzmocnienie rośnie przez kilka sekund zamiast skakać, także gdy muzyka rusza po przerwie. Zmniejszanie działa zawsze od razu.

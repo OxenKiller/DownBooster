@@ -881,6 +881,7 @@ Detaily basů
 Pevné basy
 Basy sahají asi po
 Méně basů s rostoucím zesílením
+Jasnější při nízké hlasitosti
 Plnější basy při nízké hlasitosti
 Šířka
 Pro hluboké tóny, hlasy a vysoké tóny

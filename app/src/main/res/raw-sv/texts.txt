@@ -881,6 +881,7 @@ Basdetaljer
 Stram bas
 Basen når upp till cirka
 Mindre bas när förstärkningen ökar
+Tydligare vid låg volym
 Fylligare bas på låg volym
 Bredd
 För låga toner, röster och höga toner

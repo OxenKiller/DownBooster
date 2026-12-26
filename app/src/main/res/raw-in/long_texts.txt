@@ -365,6 +365,7 @@ Bass padat, kresek berkurang, lebih penuh di volume rendah
 Mempertahankan pukulan drum dan memendekkan dentum sesudahnya.
 Lebih rendah hanya memengaruhi nada dalam. Lebih tinggi cocok untuk speaker kecil. Terdengar saat Penguat bass dinaikkan.
 Membantu saat speaker berbunyi kresek atau berdengung pada penguatan tinggi.
+Dengan penguatan, ini mengangkat suara lembut saat volume media rendah, agar kata-kata tidak hilang. Efeknya memudar saat volume dinaikkan. Musik menjadi sedikit lebih rata.
 Telinga kurang menangkap bass saat suara pelan. Ini menambahnya saat volume media rendah, dan menguranginya saat Anda menaikkan volume.
 Memilih di mana virtualizer bekerja. Naikkan dulu virtualizer di halaman Ekualiser. Nada terdalam selalu tetap di tengah.
 Penguatan naik selama beberapa detik, tidak melompat, juga saat musik mulai lagi setelah jeda. Menurunkannya selalu langsung berlaku.

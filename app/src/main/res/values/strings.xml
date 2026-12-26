@@ -1135,6 +1135,7 @@
     <string name="shape_tight">Tight bass</string>
     <string name="shape_bass_hz">Bass reaches up to about</string>
     <string name="shape_ease_bass">Less bass as the boost rises</string>
+    <string name="shape_clearer">Clearer at low volume</string>
     <string name="shape_fuller">Fuller bass at low volume</string>
     <string name="shape_wide_title">Width</string>
     <string name="shape_wide_about">For low notes, voices and high notes</string>

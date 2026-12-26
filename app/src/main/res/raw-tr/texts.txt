@@ -881,6 +881,7 @@ Bas ayrıntıları
 Sıkı bas
 Basın çıktığı yaklaşık sınır
 Güçlendirme arttıkça daha az bas
+Düşük seste daha net
 Düşük seste daha dolgun bas
 Genişlik
 Kalın notalar, vokaller ve ince notalar için

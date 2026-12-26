@@ -369,6 +369,7 @@
     <string name="shape_tight_about">Keeps the hit of a drum and shortens the boom after it.</string>
     <string name="shape_bass_hz_about">Lower affects only deep notes. Higher suits small speakers. You hear it when Bass boost is turned up.</string>
     <string name="shape_ease_bass_about">Helps when a speaker crackles or buzzes at a high boost.</string>
+    <string name="shape_clearer_about">With a boost, this lifts soft sounds when the media volume is low, so that words don\'t get lost. It fades out as you turn the volume up. Music gets a little more even.</string>
     <string name="shape_fuller_about">Ears miss bass when the sound is quiet. This adds some when the media volume is low, and takes it away as you turn it up.</string>
     <string name="shape_wide_hint">Chooses where the virtualizer works. Turn up the virtualizer on the Equalizer page first. The deepest notes always stay in the middle.</string>
     <string name="shape_slow_rise_about">The boost climbs over a few seconds instead of jumping, also when music starts again after a break. Turning it down always works at once.</string>

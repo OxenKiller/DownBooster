@@ -881,6 +881,7 @@ Detalles de graves
 Graves secos
 Los graves llegan hasta unos
 Menos graves al subir el refuerzo
+Más claro a bajo volumen
 Graves más llenos a bajo volumen
 Amplitud
 Para notas graves, voces y notas agudas

@@ -365,6 +365,7 @@ Bassi asciutti, meno gracchiare, più pieno a basso volume
 Mantiene il colpo di un tamburo e accorcia il rimbombo dopo.
 Più basso agisce solo sulle note profonde. Più alto va bene per piccoli altoparlanti. Lo senti quando il potenziamento bassi è alzato.
 Aiuta se un altoparlante gracchia o ronza ad alta amplificazione.
+Con il potenziamento, alza i suoni deboli quando il volume dei contenuti multimediali è basso, così le parole non si perdono. Svanisce man mano che alzi il volume. La musica diventa un po' più uniforme.
 Le orecchie percepiscono poco i bassi quando il suono è piano. Questo ne aggiunge quando il volume è basso e li toglie man mano che lo alzi.
 Sceglie dove agisce il virtualizzatore. Prima alzalo nella pagina Equalizzatore. Le note più profonde restano sempre al centro.
 L'amplificazione sale in qualche secondo invece di saltare, anche quando la musica riparte dopo una pausa. Abbassarla funziona sempre subito.

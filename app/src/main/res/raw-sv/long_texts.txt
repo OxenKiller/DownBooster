@@ -365,6 +365,7 @@ Stram bas, mindre sprak, fylligare på låg volym
 Behåller trumslaget och kortar dunket efter det.
 Lägre påverkar bara djupa toner. Högre passar små högtalare. Du hör det när Basförstärkning är uppskruvad.
 Hjälper när en högtalare sprakar eller surrar vid hög förstärkning.
+Med förstärkning lyfter detta svaga ljud när medievolymen är låg, så att ord inte går förlorade. Det avtar när du höjer volymen. Musik blir lite jämnare.
 Öronen missar bas när ljudet är tyst. Det här lägger till lite när medievolymen är låg och tar bort det när du höjer.
 Väljer var virtualizern verkar. Höj först virtualizern på sidan Equalizer. De djupaste tonerna stannar alltid i mitten.
 Förstärkningen stiger under några sekunder i stället för att hoppa, även när musiken börjar igen efter en paus. Att sänka fungerar alltid direkt.

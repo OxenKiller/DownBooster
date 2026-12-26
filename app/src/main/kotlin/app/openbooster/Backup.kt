@@ -68,7 +68,7 @@ object Backup {
 
     private val PRESET_KEYS = setOf("curves", CurveOrigin.KEY)
     private val SOUND_KEYS = setOf(
-        "maxBoost", "engine", "memory", "bassDb", "bands", "slowRise", "fuller", "restAfter", "devices", "soundForNew", "boostByVolume",
+        "maxBoost", "engine", "memory", "bassDb", "bands", "slowRise", "fuller", "clearer", "restAfter", "devices", "soundForNew", "boostByVolume",
     )
     private val APP_KEYS = setOf("perApp", "boostOthers", "apps", "together")
     private val LOOK_KEYS = setOf(

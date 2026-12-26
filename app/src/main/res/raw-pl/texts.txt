@@ -881,6 +881,7 @@ Szczegóły basu
 Zwarty bas
 Bas sięga do około
 Mniej basu przy większym wzmocnieniu
+Wyraźniej przy małej głośności
 Pełniejszy bas przy cichym słuchaniu
 Szerokość
 Dla niskich nut, głosów i wysokich nut

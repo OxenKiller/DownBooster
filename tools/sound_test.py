@@ -37,6 +37,14 @@ LEVEL_DB = -40  # Per note. With +12 dB still too quiet for the limiter, which w
 SECONDS = 8
 MEASURE = 3  # Seconds, from the middle of the notes.
 CURVE = [6, 6, 6, 6, 0, 0, 0, -6, -6, -6]  # dB for the 10 bands from 31 Hz to 16 kHz.
+# At a low media volume: name, settings, least and most change of every note in dB
+LOW_VOLUME = 0.45
+LOW_CASES = [
+    ("Low volume, lift off", {"boost": 6}, False, 5.5, 6.5),
+    ("Low volume, soft sounds", {"boost": 6}, True, 8.5, 18),
+    ("Low volume, clear voices", {"boost": 6, "voices": True}, True, 10, 32),
+]
+TRIES = 3
 STEADY_DB = 0.3
 QUIETEST_DB = -70  # Below this the 16-bit recording is too coarse.
 
@@ -189,7 +197,16 @@ def loudest_part(data, rate):
 
 
 def measure(phone, recording):
-    """The level of each note on the left and on the right."""
+    """The level of each note on the left and on the right. A busy computer can disturb a recording, so it gets more tries."""
+    for _ in range(TRIES):
+        sides = measure_once(phone, recording)
+        if sides:
+            return sides
+    stop("the sound was not steady. The computer may be too busy; run it again")
+
+
+def measure_once(phone, recording):
+    """The same, or None when the sound was not steady."""
     rate, start = recording_format(recording)
     before = max(start, recording.stat().st_size)
     before += (start - before) % 4  # On a whole sample, or left and right are swapped.
@@ -205,12 +222,19 @@ def measure(phone, recording):
         half = len(samples) // 2
         first, second = ([level(part, rate, hz) for hz in NOTES] for part in (samples[:half], samples[half:]))
         if any(abs(a - b) > STEADY_DB for a, b in zip(first, second)):
-            stop("the sound was not steady. The computer may be too busy; run it again")
+            return None
         sides.append([(a + b) / 2 for a, b in zip(first, second)])
     return sides
 
 
-def set_up(phone, boost=0, eq=(), **more):
+def set_volume(phone, part):
+    """[part] of the full media volume. The command has another name before Android 11."""
+    newer = int(phone.shell("getprop ro.build.version.sdk")) >= 30
+    phone.shell(f"cmd audio set-volume 3 {round(15 * part)}" if newer else f"media volume --stream 3 --set {round(15 * part)}")
+    time.sleep(1)
+
+
+def set_up(phone, boost=0, eq=(), clearer=True, **more):
     """Stops the app, switched off so that it leaves no effect behind, and starts it with these settings."""
     phone.turn(False)
     phone.shell(f"am force-stop {APP}")
@@ -219,7 +243,7 @@ def set_up(phone, boost=0, eq=(), **more):
         "sound.SPEAKER": json.dumps(sound), "memory": True, "boost.SPEAKER": float(boost), "maxBoost": 12,
         "dynamicsConfirmed": True,  # Or it would ask whether the boost can be heard.
     }))
-    phone.write_settings("options", preferences({"bands": len(CURVE)}))
+    phone.write_settings("options", preferences({"bands": len(CURVE)} | ({} if clearer else {"clearer": "off"})))
 
 
 def main(recording, serial):
@@ -243,6 +267,7 @@ def main(recording, serial):
     old = {name: phone.settings(name) for name in ("booster", "options")}
     failed = 0
     try:
+        set_volume(phone, 1)  # Or loud sound would never reach the limiter.
         set_up(phone)
         off = measure(phone, recording)
         if min(map(min, off)) < QUIETEST_DB:
@@ -256,13 +281,24 @@ def main(recording, serial):
             failed += wrong
             text = "  ".join(f"{side} " + " ".join(f"{c:+5.1f}" for c in its) for side, its in zip(("left", "right"), changes))
             print(f"{'FAIL' if wrong else 'PASS'}  {name:24} {text}  (allowed error {allowed} dB)")
+        set_volume(phone, LOW_VOLUME)
+        set_up(phone)
+        off = measure(phone, recording)
+        for name, settings, clearer, least, most in LOW_CASES:
+            set_up(phone, clearer=clearer, **settings)
+            phone.turn(True)
+            changes = [a - b for pair in zip(measure(phone, recording), off) for a, b in zip(*pair)]
+            wrong = min(changes) < least or max(changes) > most
+            failed += wrong
+            print(f"{'FAIL' if wrong else 'PASS'}  {name:24} {' '.join(f'{c:+5.1f}' for c in changes)}  (from {least} to {most} dB)")
     finally:
+        set_volume(phone, 1)
         phone.turn(False)
         phone.shell(f"am force-stop {APP}")
         for name, text in old.items():
             phone.write_settings(name, text)
         phone.shell(f"rm -f {TONES} /sdcard/window.xml")
-    print(f"Changes in dB at {', '.join(map(str, NOTES))} Hz. {failed} of {len(CASES)} failed.")
+    print(f"Changes in dB at {', '.join(map(str, NOTES))} Hz. {failed} of {len(CASES) + len(LOW_CASES)} failed.")
     return failed > 0
 
 

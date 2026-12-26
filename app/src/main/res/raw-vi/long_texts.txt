@@ -365,6 +365,7 @@ Trầm gọn, bớt rè, đầy hơn khi âm lượng nhỏ
 Giữ cú đánh của trống và rút ngắn tiếng ngân sau đó.
 Thấp thì chỉ tác động nốt sâu. Cao thì hợp loa nhỏ. Bạn nghe thấy khi vặn tăng âm trầm.
 Giúp khi loa bị rè hoặc ù ở mức khuếch đại cao.
+Khi có tăng âm, tính năng này nâng các âm nhỏ lúc âm lượng phương tiện thấp để không bị mất lời. Hiệu ứng giảm dần khi bạn tăng âm lượng. Nhạc nghe đều hơn một chút.
 Tai dễ bỏ sót âm trầm khi âm nhỏ. Mục này thêm trầm khi âm lượng nội dung thấp, và giảm dần khi bạn vặn to.
 Chọn nơi bộ tạo âm vòm hoạt động. Hãy tăng bộ tạo âm vòm ở trang Bộ chỉnh âm trước. Các nốt sâu nhất luôn ở giữa.
 Khuếch đại tăng dần trong vài giây thay vì nhảy vọt, kể cả khi nhạc phát lại sau một lúc nghỉ. Giảm xuống thì luôn có tác dụng ngay.

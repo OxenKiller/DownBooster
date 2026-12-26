@@ -365,6 +365,7 @@ Basses fermes, moins de grésillements, plus plein à faible volume
 Garde la frappe de la grosse caisse et raccourcit la résonance qui suit.
 Plus bas n'agit que sur les notes graves. Plus haut convient aux petits haut-parleurs. On l'entend quand Basses + est monté.
 Aide quand un haut-parleur grésille ou bourdonne à forte amplification.
+Avec l'amplification, ceci relève les sons doux quand le volume multimédia est faible, pour ne pas perdre de mots. L'effet s'estompe quand vous montez le volume. La musique devient un peu plus uniforme.
 L'oreille perçoit mal les basses quand le son est faible. Ceci en ajoute quand le volume multimédia est bas, et les retire quand vous montez.
 Choisit où agit le virtualiseur. Montez d'abord le virtualiseur sur la page Égaliseur. Les notes les plus graves restent toujours au milieu.
 L'amplification monte en quelques secondes au lieu de sauter, aussi quand la musique reprend après une pause. La baisser agit toujours aussitôt.

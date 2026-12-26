@@ -365,6 +365,7 @@ Stram bas, mindre knitren, fyldigere ved lav lydstyrke
 Bevarer slaget fra en tromme og forkorter rungen efter det.
 Lavere påvirker kun dybe toner. Højere passer til små højttalere. Du hører det, når Basforstærkning er skruet op.
 Hjælper, når en højttaler knitrer eller summer ved høj forstærkning.
+Med forstærkning løfter dette svage lyde, når medielydstyrken er lav, så ord ikke går tabt. Det aftager, når du skruer op. Musik bliver lidt mere jævn.
 Ørerne mister bas, når lyden er svag. Det her lægger lidt til ved lav medielydstyrke og fjerner det igen, når du skruer op.
 Vælger, hvor virtualizeren virker. Skru først op for virtualizeren på siden Equalizer. De dybeste toner forbliver altid i midten.
 Forstærkningen stiger over nogle sekunder i stedet for at springe, også når musikken starter igen efter en pause. At skrue ned virker altid med det samme.

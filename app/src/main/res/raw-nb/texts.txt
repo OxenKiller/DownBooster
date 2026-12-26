@@ -881,6 +881,7 @@ Bassdetaljer
 Stram bass
 Bassen når opp til cirka
 Mindre bass når forsterkningen øker
+Klarere ved lavt volum
 Fyldigere bass på lavt volum
 Bredde
 For lave toner, stemmer og høye toner

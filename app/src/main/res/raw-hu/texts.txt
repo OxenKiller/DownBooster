@@ -881,6 +881,7 @@ Basszus részletei
 Feszes basszus
 A basszus kb. eddig ér fel
 Kevesebb basszus, ahogy nő az erősítés
+Tisztább halk hangerőn
 Teltebb basszus kis hangerőn
 Szélesség
 Mély hangokra, beszédre és magas hangokra

@@ -881,6 +881,7 @@ Détails des basses
 Basses fermes
 Les basses montent jusqu'à environ
 Moins de basses quand l'amplification monte
+Plus clair à faible volume
 Basses plus pleines à faible volume
 Largeur
 Pour les graves, les voix et les aigus

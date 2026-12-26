@@ -365,6 +365,7 @@ Stram bass, mindre spraking, fyldigere på lavt volum
 Beholder slaget i trommen og kutter drønnet etterpå.
 Lavere påvirker bare dype toner. Høyere passer små høyttalere. Du hører det når Bassforsterkning er skrudd opp.
 Hjelper når en høyttaler spraker eller surrer ved høy forsterkning.
+Med forsterkning løfter dette svake lyder når medievolumet er lavt, slik at ord ikke går tapt. Det avtar når du skrur opp. Musikk blir litt jevnere.
 Ørene går glipp av bass når lyden er lav. Dette legger til litt når medievolumet er lavt, og tar det bort når du skrur opp.
 Velger hvor virtualizeren virker. Skru først opp virtualizeren på siden Equalizer. De dypeste tonene blir alltid i midten.
 Forsterkningen stiger over noen sekunder i stedet for å hoppe, også når musikken starter igjen etter en pause. Å skru ned virker alltid med en gang.

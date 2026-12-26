@@ -365,6 +365,7 @@ Sıkı bas, daha az cızırtı, düşük seste daha dolgun
 Davulun vuruşunu korur, ardındaki uğultuyu kısaltır.
 Düşük değer yalnızca derin notaları etkiler. Yüksek değer küçük hoparlörlere uyar. Bas güçlendirme açıkken duyarsınız.
 Hoparlör yüksek güçlendirmede cızırdıyor veya vızıldıyorsa yardımcı olur.
+Güçlendirme açıkken, medya sesi düşük olduğunda hafif sesleri yükseltir, böylece sözler kaybolmaz. Sesi açtıkça etkisi azalır. Müzik biraz daha dengeli olur.
 Ses kısıkken kulak bası kaçırır. Bu, medya sesi düşükken biraz bas ekler, sesi açtıkça geri çeker.
 Sanallaştırıcının nerede çalışacağını seçer. Önce Ekolayzer sayfasında sanallaştırıcıyı açın. En derin notalar hep ortada kalır.
 Güçlendirme sıçramak yerine birkaç saniyede yükselir; bir aradan sonra müzik yeniden başladığında da. Kısmak her zaman hemen etki eder.

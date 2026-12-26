@@ -881,6 +881,7 @@ Detail bass
 Bass padat
 Bass menjangkau hingga sekitar
 Bass berkurang saat penguatan naik
+Lebih jelas pada volume rendah
 Bass lebih penuh di volume rendah
 Kelebaran
 Untuk nada rendah, vokal, dan nada tinggi

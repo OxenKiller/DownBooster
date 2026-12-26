@@ -881,6 +881,7 @@ Detalhes dos graves
 Graves secos
 Os graves chegam até cerca de
 Menos graves conforme o reforço sobe
+Mais claro em volume baixo
 Graves mais cheios em volume baixo
 Largura
 Para notas graves, vozes e notas agudas

@@ -365,6 +365,7 @@ Strakke bas, minder kraken, voller bij laag volume
 Houdt de klap van een trommel en verkort de dreun erna.
 Lager raakt alleen diepe tonen. Hoger past bij kleine luidsprekers. Je hoort het als basversterking hoger staat.
 Helpt als een luidspreker kraakt of zoemt bij hoge versterking.
+Met versterking tilt dit zachte geluiden op wanneer het mediavolume laag is, zodat er geen woorden verloren gaan. Het neemt af als je het volume verhoogt. Muziek wordt iets gelijkmatiger.
 Oren missen bas als het zacht is. Dit voegt wat toe bij laag mediavolume en haalt het weg als je harder zet.
 Kiest waar de virtualizer werkt. Zet eerst de virtualizer op de pagina Equalizer hoger. De diepste tonen blijven altijd in het midden.
 De versterking klimt in een paar seconden in plaats van te springen, ook als de muziek na een pauze weer begint. Zachter zetten werkt altijd meteen.

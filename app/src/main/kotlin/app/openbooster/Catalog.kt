@@ -104,6 +104,7 @@ object Catalog {
         level("look_size", R.string.look_size, R.string.help_panel_look, 1, { Options.panelSize }, { Options.panelSize = it }, oneOf(R.array.panel_sizes)),
         level("look_side", R.string.look_side, R.string.help_panel_look, 0, { Options.panelSide }, { Options.panelSide = it }, oneOf(R.array.panel_sides)),
         level("listen", R.string.listen, R.string.listen_hint, 0, { RuleHabits.listenMinutes }, { RuleHabits.listenMinutes = it }) { if (it > 0) say(R.string.minutes, it) else say(R.string.off) },
+        switch("shape_clearer", R.string.shape_clearer, R.string.shape_clearer_about, true, { Comfort.clearer }) { Comfort.clearer = it },
         switch("shape_fuller", R.string.shape_fuller, R.string.shape_fuller_about, false, { Comfort.fuller }) { Comfort.fuller = it },
         switch("call_pause", R.string.call_pause, R.string.call_pause_hint, false, { RuleHabits.pauseInCalls }) { RuleHabits.pauseInCalls = it },
         switch("volume_boost", R.string.volume_boost, R.string.volume_boost_hint, false, { RuleHabits.boostPerVolume }) { RuleHabits.boostPerVolume = it; if (!it) RuleHabits.forgetBoosts() },

@@ -881,6 +881,7 @@ Chi tiết âm trầm
 Trầm gọn
 Âm trầm lên tới khoảng
 Giảm trầm khi khuếch đại tăng
+Rõ hơn ở âm lượng thấp
 Trầm đầy hơn khi âm lượng nhỏ
 Độ rộng
 Cho nốt thấp, giọng và nốt cao

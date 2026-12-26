@@ -881,6 +881,7 @@ Detalii de bas
 Bas strâns
 Basul urcă până la circa
 Mai puțin bas când crește amplificarea
+Mai clar la volum mic
 Bas mai plin la volum mic
 Lățime
 Pentru note joase, voci și note înalte
