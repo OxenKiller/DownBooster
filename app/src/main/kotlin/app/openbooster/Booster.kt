@@ -173,6 +173,7 @@ object Booster {
         apps = loadApps()
         checkLeftovers()
         KeptAlive.look(context)
+        if (KeptAlive.wasOn) handler.post { if (!on) BoosterWidget.refresh(context) } // They still show the boost.
         sessions.listen()
         lookAtOutput().let { (now, name) ->
             output = now

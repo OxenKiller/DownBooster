@@ -1,6 +1,8 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 package app.openbooster
 
+import android.widget.Toast
+
 /** Asks once what a device is that was never used before, and suggests a sound for it. */
 object NewDevice {
     private const val ASKED = "askedDevices"
@@ -35,6 +37,9 @@ fun PageActivity.askAboutDevice(place: String) {
 /** Offers to start the booster with the car's scene whenever [place] is connected. */
 fun PageActivity.askCar(place: String) {
     Ask(this).setTitle(RuleDevices.name(place)).setMessage(R.string.car_hint)
-        .setPositiveButton(android.R.string.ok) { _, _ -> Rules.useInCar(place) }
+        .setPositiveButton(android.R.string.ok) { _, _ ->
+            Rules.useInCar(place)
+            if (Rules.rulesPaused) Toast.makeText(this, say(R.string.rules_paused), Toast.LENGTH_LONG).show()
+        }
         .setNegativeButton(android.R.string.cancel, null).showHere()
 }

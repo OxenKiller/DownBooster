@@ -110,8 +110,8 @@ class AppsActivity : PageActivity() {
     }
 
     private fun choosePreset(app: String, name: String) {
-        val presets = Presets.all(this).filter { it.curve.isNotEmpty() && !it.details.archived }
         val now = Booster.choiceFor(app).preset
+        val presets = Presets.all(this).filter { it.curve.isNotEmpty() && (!it.details.archived || it.id == now) }
         Ask(this).setTitle(name)
             .setSingleChoiceItems((listOf(say(R.string.app_preset_same)) + presets.map { it.name }).toTypedArray(), presets.indexOfFirst { it.id == now } + 1) { dialog, i ->
                 Booster.choose(app, Booster.choiceFor(app).copy(preset = presets.getOrNull(i - 1)?.id))
