@@ -851,6 +851,8 @@ Apakah lebih baik?
 Pertahankan
 Mendengar dengan satu telinga
 Ingatkan saya mengistirahatkan telinga
+Berisik di sini? Sesuaikan
+Sekitar %1$d dB di sekitar Anda
 Kembali normal
 Urungkan semua
 Ringan

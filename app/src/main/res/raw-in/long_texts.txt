@@ -41,7 +41,7 @@ Kode sumber belum diterbitkan secara online.
 Menerapkan penguatan dan ekualiser, serta mengubah volume media.
 Menjaga penguatan tetap aktif saat Anda memakai aplikasi lain.
 Opsional. Menampilkan kontrol penguatan di notifikasi.
-Opsional. Hanya untuk tes suara, bilah spektrum, dan pengubah suara. Hanya pengubah suara yang menyimpan suara, dan hanya saat Anda menekan Rekam.
+Opsional. Hanya untuk tes suara, bilah spektrum, kebisingan di sekitar Anda, dan pengubah suara. Hanya pengubah suara yang menyimpan suara, dan hanya saat Anda menekan Rekam.
 DownBooster tidak punya izin internet, jadi tidak bisa mengirim apa pun ke mana pun.
 Ponsel ini tidak mengizinkan aplikasi menampilkan tombol mengambang.
 Samsung: jika penguatan terdengar aneh atau tidak berpengaruh, buka Pengaturan > Suara dan getaran > Kualitas suara dan efek. Matikan Dolby Atmos, dan jika ada UHQ upscaler, setel hanya ke peningkatan bit. Aplikasi Sound Assistant juga bisa mengganggu.
@@ -366,6 +366,10 @@ Mempertahankan pukulan drum dan memendekkan dentum sesudahnya.
 Lebih rendah hanya memengaruhi nada dalam. Lebih tinggi cocok untuk speaker kecil. Terdengar saat Penguat bass dinaikkan.
 Membantu saat speaker berbunyi kresek atau berdengung pada penguatan tinggi.
 Dengan penguatan, ini mengangkat suara lembut saat volume media rendah, agar kata-kata tidak hilang. Efeknya memudar saat volume dinaikkan. Musik menjadi sedikit lebih rata.
+Mendengarkan ruangan selama 3 detik dan menyarankan apa yang menjaga kata-kata tetap jelas di tengah kebisingan ini. Musik dijeda sementara itu.
+Di sini kata-kata paling jelas dengan “%1$s” dan penguatan %2$s. Kebisingan ini perkiraan, karena mikrofon berbeda-beda.
+Di sini cukup tenang untuk mengikuti kata-kata tanpa bantuan lagi. Kebisingan ini perkiraan, karena mikrofon berbeda-beda.
+Kebisingan sebesar ini lama-lama dapat merusak telinga, dan suara yang lebih keras menambahnya. Jangan lama-lama, atau lindungi telinga Anda.
 Telinga kurang menangkap bass saat suara pelan. Ini menambahnya saat volume media rendah, dan menguranginya saat Anda menaikkan volume.
 Memilih di mana virtualizer bekerja. Naikkan dulu virtualizer di halaman Ekualiser. Nada terdalam selalu tetap di tengah.
 Penguatan naik selama beberapa detik, tidak melompat, juga saat musik mulai lagi setelah jeda. Menurunkannya selalu langsung berlaku.

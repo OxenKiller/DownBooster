@@ -41,7 +41,7 @@ Il codice sorgente non è ancora pubblicato online.
 Applica amplificazione ed equalizzatore e cambia il volume dei contenuti multimediali.
 Mantiene attiva l'amplificazione mentre usi altre app.
 Facoltativa. Mostra i comandi di amplificazione in una notifica.
-Facoltativa. Solo per il test audio, le barre dello spettro e il modificatore di voce. Solo il modificatore di voce salva audio, e solo quando tocchi Registra.
+Facoltativa. Solo per il test audio, le barre dello spettro, il rumore intorno a te e il modificatore di voce. Solo il modificatore di voce salva audio, e solo quando tocchi Registra.
 DownBooster non ha l'autorizzazione a Internet, quindi non può inviare nulla da nessuna parte.
 Questo telefono non consente alle app di mostrare pulsanti mobili.
 Samsung: se l'amplificazione suona male o non fa nulla, apri Impostazioni > Suoni e vibrazione > Qualità audio ed effetti. Disattiva Dolby Atmos e, se c'è un upscaler UHQ, impostalo solo sull'upscaling dei bit. Anche l'app Sound Assistant può interferire.
@@ -366,6 +366,10 @@ Mantiene il colpo di un tamburo e accorcia il rimbombo dopo.
 Più basso agisce solo sulle note profonde. Più alto va bene per piccoli altoparlanti. Lo senti quando il potenziamento bassi è alzato.
 Aiuta se un altoparlante gracchia o ronza ad alta amplificazione.
 Con il potenziamento, alza i suoni deboli quando il volume dei contenuti multimediali è basso, così le parole non si perdono. Svanisce man mano che alzi il volume. La musica diventa un po' più uniforme.
+Ascolta l'ambiente per 3 secondi e suggerisce cosa mantiene chiare le parole con tanto rumore. Intanto la musica va in pausa.
+Qui le parole restano più chiare con “%1$s” e un potenziamento di %2$s. Il rumore è una stima, perché i microfoni sono diversi.
+Qui c'è abbastanza silenzio per seguire le parole senza altro aiuto. Il rumore è una stima, perché i microfoni sono diversi.
+Tanto rumore può danneggiare l'udito nel tempo, e un suono più forte peggiora le cose. Resta poco o proteggi le orecchie.
 Le orecchie percepiscono poco i bassi quando il suono è piano. Questo ne aggiunge quando il volume è basso e li toglie man mano che lo alzi.
 Sceglie dove agisce il virtualizzatore. Prima alzalo nella pagina Equalizzatore. Le note più profonde restano sempre al centro.
 L'amplificazione sale in qualche secondo invece di saltare, anche quando la musica riparte dopo una pausa. Abbassarla funziona sempre subito.

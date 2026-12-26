@@ -851,6 +851,8 @@ Ficou melhor?
 Manter
 Ouvir com um só ouvido
 Lembrar de descansar os ouvidos
+Barulho aí? Adaptar o som
+Cerca de %1$d dB ao seu redor
 Voltar ao normal
 Desfazer tudo
 Leve

@@ -851,6 +851,8 @@ Då behöver inget ändras.
 Behåll
 Hörsel på ett öra
 Påminn mig om att vila öronen
+Bullrigt här? Anpassa ljudet
+Ungefär %1$d dB runt dig
 Tillbaka till normalt
 Ångra allt
 Lätt

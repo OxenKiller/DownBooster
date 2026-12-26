@@ -851,6 +851,8 @@ Er det bedre?
 Behold
 Hørelse på ét øre
 Mind mig om at hvile ørerne
+Larm her? Tilpas lyden
+Omkring %1$d dB omkring dig
 Tilbage til normal
 Fortryd det hele
 Let

@@ -1104,6 +1104,8 @@
     <string name="easy_keep">Keep it</string>
     <string name="one_side">Hearing with one ear</string>
     <string name="rest_reminder">Remind me to rest my ears</string>
+    <string name="noisy">Noisy here? Adjust to it</string>
+    <string name="noisy_level">About %1$d dB around you</string>
     <item type="fraction" format="string" name="shape_title">Fine-tune the sound</item>
     <string name="shape_reset">Back to normal</string>
     <string name="shape_reset_yes">Undo it all</string>

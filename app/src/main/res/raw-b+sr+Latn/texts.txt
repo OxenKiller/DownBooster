@@ -851,6 +851,8 @@ Da li je bolje?
 Zadrži
 Slušanje na jedno uvo
 Podseti me da odmorim uši
+Bučno je ovde? Prilagodi zvuk
+Oko %1$d dB oko vas
 Nazad na normalno
 Opozovi sve
 Slaba

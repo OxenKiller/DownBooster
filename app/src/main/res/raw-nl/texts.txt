@@ -851,6 +851,8 @@ Is het beter?
 Houden
 Horen met één oor
 Herinner me aan oorrust
+Lawaai hier? Pas je aan
+Ongeveer %1$d dB om je heen
 Terug naar normaal
 Alles ongedaan maken
 Licht

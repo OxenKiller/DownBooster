@@ -41,7 +41,7 @@ Kod sumber belum diterbitkan dalam talian.
 Menggunakan penguat dan ekualiser, serta mengubah kelantangan media.
 Mengekalkan penguat hidup semasa anda menggunakan apl lain.
 Pilihan. Memaparkan kawalan penguat dalam pemberitahuan.
-Pilihan. Hanya untuk ujian bunyi, bar spektrum dan penukar suara. Hanya penukar suara menyimpan bunyi, dan hanya apabila anda menekan Rakam.
+Pilihan. Hanya untuk ujian bunyi, bar spektrum, bising di sekeliling anda dan penukar suara. Hanya penukar suara menyimpan bunyi, dan hanya apabila anda menekan Rakam.
 DownBooster tiada kebenaran internet, jadi ia tidak boleh menghantar apa-apa ke mana-mana.
 Telefon ini tidak membenarkan apl memaparkan butang terapung.
 Samsung: jika penguatan berbunyi pelik atau tiada kesan, buka Tetapan > Bunyi dan getaran > Kualiti dan kesan bunyi. Matikan Dolby Atmos, dan jika ada peningkat UHQ, tetapkannya kepada peningkatan bit sahaja. Apl Sound Assistant juga boleh mengganggu.
@@ -366,6 +366,10 @@ Mengekalkan pukulan dram dan memendekkan dentuman selepasnya.
 Lebih rendah hanya menjejaskan not dalam. Lebih tinggi sesuai untuk pembesar suara kecil. Anda dengar apabila Penguat bes dinaikkan.
 Membantu apabila pembesar suara berkertak atau berdengung pada penguatan tinggi.
 Dengan penguatan, ini mengangkat bunyi perlahan apabila kelantangan media rendah, supaya perkataan tidak hilang. Kesannya berkurang apabila anda menaikkan kelantangan. Muzik menjadi sedikit lebih sekata.
+Mendengar bilik selama 3 saat dan mencadangkan apa yang mengekalkan kejelasan perkataan dalam bising sebegini. Muzik dijeda sementara itu.
+Di sini perkataan paling jelas dengan “%1$s” dan penguatan %2$s. Bising ini anggaran, kerana mikrofon berbeza-beza.
+Di sini cukup senyap untuk mengikuti perkataan tanpa bantuan lagi. Bising ini anggaran, kerana mikrofon berbeza-beza.
+Bising sebegini boleh merosakkan telinga lama-kelamaan, dan bunyi lebih kuat menambahnya. Jangan lama-lama, atau lindungi telinga anda.
 Telinga terlepas bes apabila bunyi perlahan. Ini menambah sedikit apabila kelantangan media rendah, dan menguranginya apabila anda menaikkannya.
 Memilih di mana virtualizer berfungsi. Naikkan virtualizer di halaman Ekualiser dahulu. Not paling dalam sentiasa kekal di tengah.
 Penguatan naik dalam beberapa saat, bukan melompat, juga apabila muzik bermula semula selepas rehat. Menurunkannya sentiasa berlaku serta-merta.

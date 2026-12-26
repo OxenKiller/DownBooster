@@ -851,6 +851,8 @@ Yaxshiroqmi?
 Shunday qolsin
 Bitta quloq bilan eshitish
 Quloqlarimni dam oldirishni eslatish
+Bu yer shovqinmi? Moslash
+Atrofingizda taxminan %1$d dB
 Odatdagiga qaytish
 Hammasini bekor qilish
 Yengil

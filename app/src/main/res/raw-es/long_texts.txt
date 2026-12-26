@@ -41,7 +41,7 @@ El código fuente todavía no está publicado en internet.
 Aplica el refuerzo y el ecualizador, y cambia el volumen multimedia.
 Mantiene el refuerzo mientras usas otras apps.
 Opcional. Muestra los controles del refuerzo en una notificación.
-Opcional. Solo para la prueba de sonido, las barras de espectro y el cambiador de voz. Solo el cambiador de voz guarda sonido, y solo cuando pulsas Grabar.
+Opcional. Solo para la prueba de sonido, las barras de espectro, el ruido a tu alrededor y el cambiador de voz. Solo el cambiador de voz guarda sonido, y solo cuando pulsas Grabar.
 DownBooster no tiene permiso de internet, así que no puede enviar nada a ningún sitio.
 Este teléfono no permite botones flotantes.
 Samsung: si el refuerzo suena mal o no hace nada, abre Ajustes > Sonidos y vibración > Calidad de sonido y efectos. Desactiva Dolby Atmos y, si hay un escalador UHQ, ponlo solo en escalado de bits. La app Sound Assistant también puede interferir.
@@ -366,6 +366,10 @@ Mantiene el golpe de un tambor y acorta el retumbo que sigue.
 Más bajo afecta solo a las notas graves. Más alto va bien con altavoces pequeños. Se oye al subir el refuerzo de graves.
 Ayuda cuando un altavoz chasquea o zumba con mucho refuerzo.
 Con refuerzo, realza los sonidos suaves cuando el volumen multimedia está bajo, para que no se pierdan palabras. Se desvanece al subir el volumen. La música suena un poco más uniforme.
+Escucha el lugar durante 3 segundos y sugiere qué mantiene claras las palabras con tanto ruido. Mientras tanto, la música se pausa.
+Aquí las palabras se oyen más claras con «%1$s» y un refuerzo de %2$s. El ruido es una estimación, porque los micrófonos varían.
+Hay bastante silencio para seguir las palabras sin más ayuda. El ruido es una estimación, porque los micrófonos varían.
+Tanto ruido puede dañar tus oídos con el tiempo, y un sonido más alto lo empeora. Quédate poco tiempo o protégelos.
 El oído pierde graves cuando el sonido es bajo. Esto añade algunos con poco volumen multimedia y los quita al subirlo.
 Elige dónde actúa el virtualizador. Sube antes el virtualizador en la página del ecualizador. Las notas más graves siempre quedan en el centro.
 El refuerzo sube en unos segundos en vez de saltar, también cuando la música vuelve tras una pausa. Bajarlo funciona siempre al instante.

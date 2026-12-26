@@ -41,7 +41,7 @@ Codul sursă nu este încă publicat online.
 Aplică amplificarea și egalizatorul și schimbă volumul media.
 Menține amplificarea pornită cât folosești alte aplicații.
 Opțional. Afișează comenzile de amplificare într-o notificare.
-Opțional. Doar pentru testul de sunet, barele de spectru și modificatorul de voce. Doar modificatorul de voce salvează sunet, și numai când apeși Înregistrează.
+Opțional. Doar pentru testul de sunet, barele de spectru, zgomotul din jurul tău și modificatorul de voce. Doar modificatorul de voce salvează sunet, și numai când apeși Înregistrează.
 DownBooster nu are permisiunea pentru internet, deci nu poate trimite nimic nicăieri.
 Acest telefon nu permite aplicațiilor să afișeze butoane flotante.
 Samsung: dacă amplificarea sună greșit sau nu face nimic, deschide Setări > Sunete și vibrații > Calitate sunet și efecte. Oprește Dolby Atmos, iar dacă există un upscaler UHQ, setează-l doar pe creșterea biților. Și aplicația Sound Assistant poate interfera.
@@ -366,6 +366,10 @@ Păstrează lovitura tobei și scurtează bubuitul de după.
 Mai jos afectează doar notele joase. Mai sus se potrivește difuzoarelor mici. Se aude când amplificarea basului e ridicată.
 Ajută când un difuzor pârâie sau bâzâie la amplificare mare.
 Cu amplificare, ridică sunetele slabe când volumul media este mic, ca să nu se piardă cuvinte. Se estompează pe măsură ce dați volumul mai tare. Muzica devine puțin mai uniformă.
+Ascultă încăperea timp de 3 secunde și sugerează ce păstrează cuvintele clare în atâta zgomot. Muzica e pusă pe pauză între timp.
+Aici cuvintele sunt cele mai clare cu „%1$s” și o amplificare de %2$s. Zgomotul este o estimare, fiindcă microfoanele diferă.
+Este destulă liniște aici ca să înțelegi cuvintele fără alt ajutor. Zgomotul este o estimare, fiindcă microfoanele diferă.
+Atâta zgomot îți poate afecta auzul în timp, iar sunetul mai tare agravează asta. Stai puțin sau protejează-ți urechile.
 Urechile percep slab basul când sunetul e încet. Asta adaugă puțin când volumul media e mic și îl ia înapoi pe măsură ce îl dai tare.
 Alege unde lucrează virtualizatorul. Ridică-l mai întâi pe pagina Egalizator. Notele cele mai joase rămân mereu în mijloc.
 Amplificarea urcă în câteva secunde în loc să sară, și când muzica repornește după o pauză. Coborârea ei merge mereu imediat.

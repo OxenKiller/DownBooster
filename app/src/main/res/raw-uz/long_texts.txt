@@ -41,7 +41,7 @@ Dastur kodi hali internetda eʼlon qilinmagan.
 Kuchaytirish va ekvalayzerni qoʻllaydi, media tovushini oʻzgartiradi.
 Boshqa ilovalardan foydalanayotganingizda kuchaytirishni yoniq saqlaydi.
 Ixtiyoriy. Kuchaytirish boshqaruvini bildirishnomada koʻrsatadi.
-Ixtiyoriy. Faqat tovush sinovi, spektr ustunlari va ovoz oʻzgartirgich uchun. Tovushni faqat ovoz oʻzgartirgich saqlaydi, u ham faqat “Yozib olish” bosilganda.
+Ixtiyoriy. Faqat tovush sinovi, spektr ustunlari, atrofingizdagi shovqin va ovoz oʻzgartirgich uchun. Tovushni faqat ovoz oʻzgartirgich saqlaydi, u ham faqat “Yozib olish” bosilganda.
 DownBoosterda internet ruxsati yoʻq, shuning uchun u hech qayerga hech narsa yubora olmaydi.
 Bu telefon ilovalarga suzuvchi tugma koʻrsatishga ruxsat bermaydi.
 Samsung: kuchaytirish notoʻgʻri eshitilsa yoki ishlamasa, Sozlamalar > Tovush va tebranish > Tovush sifati va effektlar boʻlimini oching. Dolby Atmos ni oʻchiring, UHQ yaxshilagich boʻlsa, uni faqat bit uchun sozlang. Sound Assistant ilovasi ham xalaqit berishi mumkin.
@@ -366,6 +366,10 @@ Nogʻora zarbini saqlab, undan keyingi guvillashni qisqartiradi.
 Pastrogʻi faqat chuqur notalarga taʼsir qiladi. Yuqorirogʻi kichik karnaylarga mos. Bas kuchi oshirilganda eshitasiz.
 Karnay yuqori kuchaytirishda shitirlasa yoki vizillasa, yordam beradi.
 Kuchaytirish yoqilganda, media ovozi past bo‘lsa, sokin tovushlarni ko‘taradi, shunda so‘zlar yo‘qolmaydi. Ovozni balandlatganingizda ta’siri kamayadi. Musiqa biroz tekisroq bo‘ladi.
+Xonani 3 soniya tinglaydi va shunday shovqinda so‘zlar aniq qolishi uchun nima kerakligini taklif qiladi. Bu vaqtda musiqa to‘xtab turadi.
+Bu yerda so‘zlar “%1$s” va %2$s kuchaytirish bilan eng aniq eshitiladi. Shovqin taxminiy, chunki mikrofonlar har xil.
+Bu yer yetarlicha sokin, so‘zlarni qo‘shimcha yordamsiz tushunsa bo‘ladi. Shovqin taxminiy, chunki mikrofonlar har xil.
+Bunday shovqin vaqt o‘tishi bilan quloqqa zarar yetkazishi mumkin, balandroq ovoz esa buni kuchaytiradi. Qisqa qoling yoki quloqlaringizni himoya qiling.
 Tovush past boʻlganda quloq basni ilgʻamaydi. Bu media tovushi past boʻlganda biroz bas qoʻshadi va balandlatganingizda olib tashlaydi.
 Virtualizator qayerda ishlashini tanlaydi. Avval Ekvalayzer sahifasida virtualizatorni oshiring. Eng chuqur notalar doim oʻrtada qoladi.
 Kuchaytirish sakrash oʻrniga bir necha soniyada koʻtariladi, tanaffusdan keyin musiqa qayta boshlanganda ham. Pasaytirish doim darhol ishlaydi.

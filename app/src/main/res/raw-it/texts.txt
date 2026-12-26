@@ -851,6 +851,8 @@ Va meglio?
 Tienilo
 Ascolto con un orecchio
 Ricordami di riposare le orecchie
+C'è rumore? Adatta il suono
+Circa %1$d dB intorno a te
 Torna alla normalità
 Annulla tutto
 Leggera

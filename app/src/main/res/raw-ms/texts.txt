@@ -851,6 +851,8 @@ Adakah lebih baik?
 Kekalkan
 Mendengar dengan satu telinga
 Ingatkan saya rehatkan telinga
+Bising di sini? Sesuaikan
+Kira-kira %1$d dB di sekeliling anda
 Kembali ke biasa
 Buat asal semua
 Ringan

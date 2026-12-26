@@ -851,6 +851,8 @@ Er det bedre?
 Behold
 Hørsel på ett øre
 Minn meg på å hvile ørene
+Bråk her? Tilpass lyden
+Omtrent %1$d dB rundt deg
 Tilbake til normalt
 Angre alt
 Lett

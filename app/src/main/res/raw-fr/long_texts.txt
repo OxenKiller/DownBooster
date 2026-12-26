@@ -41,7 +41,7 @@ Le code source n'est pas encore publié en ligne.
 Applique l'amplification et l'égaliseur, et change le volume multimédia.
 Garde l'amplification active pendant que vous utilisez d'autres applis.
 Facultatif. Affiche les commandes d'amplification dans une notification.
-Facultatif. Uniquement pour le test sonore, les barres de spectre et le modificateur de voix. Seul le modificateur de voix enregistre du son, et seulement quand vous touchez Enregistrer.
+Facultatif. Uniquement pour le test sonore, les barres de spectre, le bruit autour de vous et le modificateur de voix. Seul le modificateur de voix enregistre du son, et seulement quand vous touchez Enregistrer.
 DownBooster n'a pas l'autorisation d'accès à Internet et ne peut donc rien envoyer nulle part.
 Ce téléphone n'autorise pas les boutons flottants.
 Samsung : si l'amplification sonne mal ou ne fait rien, ouvrez Paramètres > Sons et vibrations > Qualité audio et effets. Désactivez Dolby Atmos et, s'il y a une conversion UHQ, réglez-la sur les bits uniquement. L'appli Sound Assistant peut aussi interférer.
@@ -366,6 +366,10 @@ Garde la frappe de la grosse caisse et raccourcit la résonance qui suit.
 Plus bas n'agit que sur les notes graves. Plus haut convient aux petits haut-parleurs. On l'entend quand Basses + est monté.
 Aide quand un haut-parleur grésille ou bourdonne à forte amplification.
 Avec l'amplification, ceci relève les sons doux quand le volume multimédia est faible, pour ne pas perdre de mots. L'effet s'estompe quand vous montez le volume. La musique devient un peu plus uniforme.
+Écoute la pièce pendant 3 secondes et propose de quoi garder les mots clairs dans autant de bruit. La musique est en pause pendant ce temps.
+Ici, les mots restent les plus clairs avec « %1$s » et une amplification de %2$s. Le bruit est une estimation, car les micros diffèrent.
+C'est assez calme ici pour suivre les mots sans plus d'aide. Le bruit est une estimation, car les micros diffèrent.
+Autant de bruit peut abîmer vos oreilles avec le temps, et un son plus fort s'y ajoute. Restez peu de temps ou protégez-les.
 L'oreille perçoit mal les basses quand le son est faible. Ceci en ajoute quand le volume multimédia est bas, et les retire quand vous montez.
 Choisit où agit le virtualiseur. Montez d'abord le virtualiseur sur la page Égaliseur. Les notes les plus graves restent toujours au milieu.
 L'amplification monte en quelques secondes au lieu de sauter, aussi quand la musique reprend après une pause. La baisser agit toujours aussitôt.

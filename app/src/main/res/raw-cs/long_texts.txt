@@ -41,7 +41,7 @@ Zdrojový kód zatím není zveřejněný na internetu.
 Používá zesílení a ekvalizér a mění hlasitost médií.
 Udržuje zesílení zapnuté, když používáte jiné aplikace.
 Volitelné. Zobrazuje ovládání zesílení v oznámení.
-Volitelné. Jen pro test zvuku, sloupce spektra a měnič hlasu. Zvuk ukládá jen měnič hlasu, a to jen když stisknete Nahrát.
+Volitelné. Jen pro test zvuku, sloupce spektra, hluk kolem vás a měnič hlasu. Zvuk ukládá jen měnič hlasu, a to jen když stisknete Nahrát.
 DownBooster nemá oprávnění k internetu, takže nemůže nikam nic odeslat.
 Tento telefon nedovoluje aplikacím zobrazovat plovoucí tlačítka.
 Samsung: pokud zesílení zní špatně nebo nic nedělá, otevřete Nastavení > Zvuky a vibrace > Kvalita zvuku a efekty. Vypněte Dolby Atmos, a pokud je tam převod UHQ, nastavte jen zvýšení bitů. Vadit může i aplikace Sound Assistant.
@@ -366,6 +366,10 @@ Zachová úder bubnu a zkrátí dunění po něm.
 Níž působí jen na hluboké tóny. Výš se hodí pro malé reproduktory. Slyšíte to, když přidáte „Zesílení basů“.
 Pomáhá, když reproduktor při velkém zesílení praská nebo bzučí.
 Při zesílení zvedne tiché zvuky, když je hlasitost médií nízká, aby se slova neztrácela. Se zvyšováním hlasitosti slábne. Hudba je o něco vyrovnanější.
+Poslouchá 3 sekundy okolí a navrhne, co v takovém hluku udrží slova srozumitelná. Hudba se mezitím pozastaví.
+Slova tu budou nejjasnější s volbou „%1$s“ a zesílením %2$s. Hluk je odhad, protože mikrofony se liší.
+Je tu dost ticho na to, abyste slovům rozuměli bez další pomoci. Hluk je odhad, protože mikrofony se liší.
+Takový hluk může časem poškodit sluch a hlasitější zvuk k tomu přispívá. Zdržte se jen krátce, nebo si chraňte uši.
 Uši při tichém zvuku špatně slyší basy. Tohle je přidá při nízké hlasitosti médií a s přidáváním je zase ubírá.
 Volí, kde virtualizér působí. Nejdřív ho přidejte na stránce Ekvalizér. Nejhlubší tóny vždy zůstávají uprostřed.
 Zesílení stoupá pár sekund místo skoku, i když se hudba po přestávce spustí znovu. Ubrání působí vždy hned.

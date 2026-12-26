@@ -41,7 +41,7 @@ Kaynak kodu henüz internette yayımlanmadı.
 Güçlendirmeyi ve ekolayzeri uygular, medya sesini değiştirir.
 Siz başka uygulamalar kullanırken güçlendirmeyi açık tutar.
 İsteğe bağlı. Güçlendirme denetimlerini bir bildirimde gösterir.
-İsteğe bağlı. Yalnızca ses testi, spektrum çubukları ve ses değiştirici için. Yalnızca ses değiştirici ses saklar, o da yalnızca Kaydet'e bastığınızda.
+İsteğe bağlı. Yalnızca ses testi, spektrum çubukları, çevrenizdeki gürültü ve ses değiştirici için. Yalnızca ses değiştirici ses saklar, o da yalnızca Kaydet'e bastığınızda.
 DownBooster'ın internet izni yoktur, bu yüzden hiçbir yere hiçbir şey gönderemez.
 Bu telefon uygulamaların kayan düğme göstermesine izin vermiyor.
 Samsung: güçlendirme bozuk geliyorsa veya hiçbir şey yapmıyorsa Ayarlar > Sesler ve titreşim > Ses kalitesi ve efektler bölümünü açın. Dolby Atmos'u kapatın; UHQ yükseltici varsa yalnızca bit yükseltmeye ayarlayın. Sound Assistant uygulaması da karışabilir.
@@ -366,6 +366,10 @@ Davulun vuruşunu korur, ardındaki uğultuyu kısaltır.
 Düşük değer yalnızca derin notaları etkiler. Yüksek değer küçük hoparlörlere uyar. Bas güçlendirme açıkken duyarsınız.
 Hoparlör yüksek güçlendirmede cızırdıyor veya vızıldıyorsa yardımcı olur.
 Güçlendirme açıkken, medya sesi düşük olduğunda hafif sesleri yükseltir, böylece sözler kaybolmaz. Sesi açtıkça etkisi azalır. Müzik biraz daha dengeli olur.
+Ortamı 3 saniye dinler ve bu kadar gürültüde sözleri anlaşılır tutacak ayarı önerir. Bu sırada müzik duraklatılır.
+Burada sözler en net “%1$s” ve %2$s güçlendirme ile duyulur. Mikrofonlar farklı olduğundan gürültü bir tahmindir.
+Burası, ek yardım olmadan sözleri anlayacak kadar sessiz. Mikrofonlar farklı olduğundan gürültü bir tahmindir.
+Bu kadar gürültü zamanla kulaklarınıza zarar verebilir, daha yüksek ses de bunu artırır. Kısa kalın ya da kulaklarınızı koruyun.
 Ses kısıkken kulak bası kaçırır. Bu, medya sesi düşükken biraz bas ekler, sesi açtıkça geri çeker.
 Sanallaştırıcının nerede çalışacağını seçer. Önce Ekolayzer sayfasında sanallaştırıcıyı açın. En derin notalar hep ortada kalır.
 Güçlendirme sıçramak yerine birkaç saniyede yükselir; bir aradan sonra müzik yeniden başladığında da. Kısmak her zaman hemen etki eder.

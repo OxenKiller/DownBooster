@@ -76,6 +76,23 @@ The scale is a simplified Speech Intelligibility Index. It is not the share of w
   sounds also crackle a little more often, in 2.4% of moments instead of 0.4%. This was not heard on real Bluetooth headphones yet.
 - At a normal volume nothing changes. **Clearer at low volume** on the Equalizer page switches it off for a plain boost.
 
+## Words in a noisy place
+
+**Noisy here? Adjust to it** on the Equalizer page measures the room and suggests one of these. Calculated, not tested with
+listeners, for normal speech from a phone speaker at full volume. The scale is the same as above:
+
+| Noise around you | No help | With the suggestion |
+|---|---|---|
+| 55 dB | 0.37 | 0.62 (Clear voices, medium, +6 dB) |
+| 62 dB | 0.23 | 0.45 (Clear voices, medium, +6 dB) |
+| 70 dB | 0.11 | 0.34 (Clear voices, strong, +12 dB) |
+| 78 dB | 0.04 | 0.17 (Clear voices, strong, +12 dB) |
+
+- Above about 0.75 speech is easy to follow. Below about 0.45 it takes effort, so from 70 dB on this helps but words still get lost.
+  A small speaker can't beat that much noise.
+- Phones' microphones differ, so the measured noise can be off by several dB.
+- With headphones the suggestion never goes above +6 dB.
+
 ## Tight bass
 
 Recorded from an Android 17 emulator at +6 dB: a 60 Hz drum hit twice a second, with **Tight bass** at 100% compared with 0%.

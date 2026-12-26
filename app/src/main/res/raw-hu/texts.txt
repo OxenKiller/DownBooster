@@ -851,6 +851,8 @@ Jobb így?
 Maradjon
 Hallás egy füllel
 Emlékeztessen a fülpihentetésre
+Zaj van? Igazítás hozzá
+Körülbelül %1$d dB van körülötted
 Vissza a megszokotthoz
 Mindent visszavonok
 Gyenge

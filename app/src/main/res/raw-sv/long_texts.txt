@@ -41,7 +41,7 @@ Källkoden är inte publicerad på nätet än.
 Använder förstärkningen och equalizern och ändrar medievolymen.
 Håller förstärkningen på medan du använder andra appar.
 Valfri. Visar förstärkningskontrollerna i en avisering.
-Valfri. Bara för ljudtestet, spektrumstaplarna och röstförvrängaren. Bara röstförvrängaren sparar ljud, och bara när du trycker på Spela in.
+Valfri. Bara för ljudtestet, spektrumstaplarna, bullret runt dig och röstförvrängaren. Bara röstförvrängaren sparar ljud, och bara när du trycker på Spela in.
 DownBooster har inte internetbehörighet och kan därför inte skicka något någonstans.
 Telefonen tillåter inte att appar visar flytande knappar.
 Samsung: om förstärkningen låter fel eller inte gör något öppnar du Inställningar > Ljud och vibration > Ljudkvalitet och effekter. Stäng av Dolby Atmos, och om det finns en UHQ-uppskalare ställer du den på enbart bituppskalning. Appen Sound Assistant kan också störa.
@@ -366,6 +366,10 @@ Behåller trumslaget och kortar dunket efter det.
 Lägre påverkar bara djupa toner. Högre passar små högtalare. Du hör det när Basförstärkning är uppskruvad.
 Hjälper när en högtalare sprakar eller surrar vid hög förstärkning.
 Med förstärkning lyfter detta svaga ljud när medievolymen är låg, så att ord inte går förlorade. Det avtar när du höjer volymen. Musik blir lite jämnare.
+Lyssnar på rummet i 3 sekunder och föreslår vad som håller ord tydliga i så mycket buller. Musiken pausas under tiden.
+Ord är tydligast här med ”%1$s” och en förstärkning på %2$s. Bullret är en uppskattning, eftersom mikrofoner skiljer sig åt.
+Det är tyst nog här för att uppfatta ord utan mer hjälp. Bullret är en uppskattning, eftersom mikrofoner skiljer sig åt.
+Så mycket buller kan skada öronen med tiden, och högre ljud gör det värre. Stanna kort eller skydda dem.
 Öronen missar bas när ljudet är tyst. Det här lägger till lite när medievolymen är låg och tar bort det när du höjer.
 Väljer var virtualizern verkar. Höj först virtualizern på sidan Equalizer. De djupaste tonerna stannar alltid i mitten.
 Förstärkningen stiger under några sekunder i stället för att hoppa, även när musiken börjar igen efter en paus. Att sänka fungerar alltid direkt.

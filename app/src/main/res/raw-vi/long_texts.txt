@@ -41,7 +41,7 @@ Mã nguồn chưa được đăng trên mạng.
 Áp dụng khuếch đại và bộ chỉnh âm, đồng thời đổi âm lượng nội dung.
 Giữ khuếch đại hoạt động khi bạn dùng ứng dụng khác.
 Không bắt buộc. Hiện điều khiển khuếch đại trong thông báo.
-Không bắt buộc. Chỉ dành cho kiểm tra âm thanh, thanh phổ âm và đổi giọng. Chỉ tính năng đổi giọng lưu âm thanh, và chỉ khi bạn nhấn Ghi âm.
+Không bắt buộc. Chỉ dành cho kiểm tra âm thanh, thanh phổ âm, đo tiếng ồn quanh bạn và đổi giọng. Chỉ tính năng đổi giọng lưu âm thanh, và chỉ khi bạn nhấn Ghi âm.
 DownBooster không có quyền internet nên không thể gửi gì đi đâu.
 Điện thoại này không cho ứng dụng hiện nút nổi.
 Samsung: nếu khuếch đại nghe không đúng hoặc không có tác dụng, mở Cài đặt > Âm thanh và rung > Chất lượng âm thanh và hiệu ứng. Tắt Dolby Atmos, và nếu có bộ nâng cấp UHQ thì chỉ đặt nâng cấp bit. Ứng dụng Sound Assistant cũng có thể gây ảnh hưởng.
@@ -366,6 +366,10 @@ Giữ cú đánh của trống và rút ngắn tiếng ngân sau đó.
 Thấp thì chỉ tác động nốt sâu. Cao thì hợp loa nhỏ. Bạn nghe thấy khi vặn tăng âm trầm.
 Giúp khi loa bị rè hoặc ù ở mức khuếch đại cao.
 Khi có tăng âm, tính năng này nâng các âm nhỏ lúc âm lượng phương tiện thấp để không bị mất lời. Hiệu ứng giảm dần khi bạn tăng âm lượng. Nhạc nghe đều hơn một chút.
+Nghe căn phòng trong 3 giây và gợi ý cách giữ lời nói rõ ràng trong mức ồn đó. Nhạc tạm dừng trong lúc này.
+Ở đây lời nói rõ nhất với “%1$s” và mức tăng âm %2$s. Độ ồn chỉ là ước tính vì các micrô khác nhau.
+Ở đây đủ yên tĩnh để nghe rõ lời mà không cần hỗ trợ thêm. Độ ồn chỉ là ước tính vì các micrô khác nhau.
+Ồn như vậy có thể hại tai theo thời gian, và âm thanh to hơn càng làm nặng thêm. Hãy ở lại ngắn thôi, hoặc bảo vệ tai.
 Tai dễ bỏ sót âm trầm khi âm nhỏ. Mục này thêm trầm khi âm lượng nội dung thấp, và giảm dần khi bạn vặn to.
 Chọn nơi bộ tạo âm vòm hoạt động. Hãy tăng bộ tạo âm vòm ở trang Bộ chỉnh âm trước. Các nốt sâu nhất luôn ở giữa.
 Khuếch đại tăng dần trong vài giây thay vì nhảy vọt, kể cả khi nhạc phát lại sau một lúc nghỉ. Giảm xuống thì luôn có tác dụng ngay.

@@ -41,7 +41,7 @@ Izvorni kod još nije objavljen na internetu.
 Primenjuje pojačanje i ekvilajzer i menja jačinu medija.
 Održava pojačanje uključenim dok koristite druge aplikacije.
 Opciono. Prikazuje kontrole pojačanja u obaveštenju.
-Opciono. Samo za test zvuka, trake spektra i menjač glasa. Samo menjač glasa čuva zvuk, i to samo kada pritisnete Snimi.
+Opciono. Samo za test zvuka, trake spektra, buku oko vas i menjač glasa. Samo menjač glasa čuva zvuk, i to samo kada pritisnete Snimi.
 DownBooster nema dozvolu za internet, pa ništa nigde ne može da pošalje.
 Ovaj telefon ne dozvoljava plutajuću dugmad.
 Samsung: ako pojačanje zvuči loše ili nema efekta, otvorite Podešavanja > Zvukovi i vibracija > Kvalitet zvuka i efekti. Isključite Dolby Atmos, a ako postoji UHQ poboljšanje, postavite ga samo na bitove. Smetnju može da pravi i aplikacija Sound Assistant.
@@ -366,6 +366,10 @@ Podiže sasvim najviše note, za otvoreniji zvuk.
 Niže deluje samo na duboke note. Više odgovara malim zvučnicima. Čuje se kad je „Pojačanje basa“ pojačano.
 Pomaže kad zvučnik krči ili zuji pri velikom pojačanju.
 Uz pojačanje, ovo podiže tihe zvukove kada je jačina medija niska, da se reči ne bi gubile. Slabi kako pojačavate zvuk. Muzika postaje malo ujednačenija.
+Sluša prostoriju 3 sekunde i predlaže šta održava reči jasnim u tolikoj buci. Muzika je za to vreme pauzirana.
+Reči su ovde najjasnije uz „%1$s“ i pojačanje od %2$s. Buka je procena, jer se mikrofoni razlikuju.
+Ovde je dovoljno tiho da razumete reči bez dodatne pomoći. Buka je procena, jer se mikrofoni razlikuju.
+Ovolika buka vremenom može da ošteti sluh, a glasniji zvuk to pogoršava. Zadržite se kratko ili zaštitite uši.
 Uvo ne čuje dobro bas kad je zvuk tih. Ovo ga dodaje kad je jačina medija mala i uklanja ga kako je pojačavate.
 Bira gde radi virtuelizator. Prvo pojačajte virtuelizator na stranici „Ekvilajzer“. Najdublje note uvek ostaju u sredini.
 Pojačanje raste nekoliko sekundi umesto da skoči, i kad muzika krene ponovo posle pauze. Smanjivanje uvek deluje odmah.

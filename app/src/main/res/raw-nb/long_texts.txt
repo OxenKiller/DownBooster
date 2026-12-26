@@ -41,7 +41,7 @@ Kildekoden er ikke publisert på nettet ennå.
 Bruker forsterkning og equalizer, og endrer medievolumet.
 Holder forsterkningen på mens du bruker andre apper.
 Valgfri. Viser styring av forsterkningen i et varsel.
-Valgfri. Bare for lydtesten, spektrumsøylene og stemmeforvrengeren. Bare stemmeforvrengeren lagrer lyd, og bare når du trykker på Ta opp.
+Valgfri. Bare for lydtesten, spektrumsøylene, støyen rundt deg og stemmeforvrengeren. Bare stemmeforvrengeren lagrer lyd, og bare når du trykker på Ta opp.
 DownBooster har ikke internettillatelsen, så den kan ikke sende noe noe sted.
 Denne telefonen lar ikke apper vise flytende knapper.
 Samsung: Hvis forsterkningen høres feil ut eller ikke gjør noe, åpner du Innstillinger > Lyder og vibrasjon > Lydkvalitet og effekter. Slå av Dolby Atmos, og hvis det finnes en UHQ-oppskalering, setter du den til bare bit. Appen Sound Assistant kan også forstyrre.
@@ -366,6 +366,10 @@ Beholder slaget i trommen og kutter drønnet etterpå.
 Lavere påvirker bare dype toner. Høyere passer små høyttalere. Du hører det når Bassforsterkning er skrudd opp.
 Hjelper når en høyttaler spraker eller surrer ved høy forsterkning.
 Med forsterkning løfter dette svake lyder når medievolumet er lavt, slik at ord ikke går tapt. Det avtar når du skrur opp. Musikk blir litt jevnere.
+Lytter til rommet i 3 sekunder og foreslår hva som holder ord tydelige i så mye støy. Musikken settes på pause imens.
+Ord er tydeligst her med «%1$s» og en forsterkning på %2$s. Støyen er et anslag, siden mikrofoner er forskjellige.
+Det er stille nok her til å følge ord uten mer hjelp. Støyen er et anslag, siden mikrofoner er forskjellige.
+Så mye støy kan skade ørene over tid, og høyere lyd gjør det verre. Hold det kort, eller beskytt dem.
 Ørene går glipp av bass når lyden er lav. Dette legger til litt når medievolumet er lavt, og tar det bort når du skrur opp.
 Velger hvor virtualizeren virker. Skru først opp virtualizeren på siden Equalizer. De dypeste tonene blir alltid i midten.
 Forsterkningen stiger over noen sekunder i stedet for å hoppe, også når musikken starter igjen etter en pause. Å skru ned virker alltid med en gang.

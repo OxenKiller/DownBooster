@@ -851,6 +851,8 @@ E mai bine?
 Păstrează
 Ascultare cu o ureche
 Amintește-mi să-mi odihnesc urechile
+E zgomot aici? Adaptează sunetul
+Circa %1$d dB în jurul tău
 Înapoi la normal
 Anulează tot
 Ușoară

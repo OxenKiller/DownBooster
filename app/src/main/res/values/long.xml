@@ -45,7 +45,7 @@
     <string name="why_audio">Applies the boost and equalizer, and changes the media volume.</string>
     <string name="why_service">Keeps the boost on while you use other apps.</string>
     <string name="why_notifications">Optional. Shows the boost controls in a notification.</string>
-    <string name="why_microphone">Optional. Only for the sound test, the spectrum bars and the voice changer. Only the voice changer saves sound, and only when you press Record.</string>
+    <string name="why_microphone">Optional. Only for the sound test, the spectrum bars, the noise around you and the voice changer. Only the voice changer saves sound, and only when you press Record.</string>
     <string name="no_internet">DownBooster doesn\'t have the internet permission, so it can\'t send anything anywhere.</string>
     <string name="floating_unavailable">This phone doesn\'t allow apps to show floating buttons.</string>
     <string name="tip_samsung">Samsung: if the boost sounds wrong or does nothing, open Settings &gt; Sounds and vibration &gt; Sound quality and effects. Turn off Dolby Atmos, and if there is a UHQ upscaler, set it to bit upscaling only. The Sound Assistant app can also interfere.</string>
@@ -370,6 +370,10 @@
     <string name="shape_bass_hz_about">Lower affects only deep notes. Higher suits small speakers. You hear it when Bass boost is turned up.</string>
     <string name="shape_ease_bass_about">Helps when a speaker crackles or buzzes at a high boost.</string>
     <string name="shape_clearer_about">With a boost, this lifts soft sounds when the media volume is low, so that words don\'t get lost. It fades out as you turn the volume up. Music gets a little more even.</string>
+    <string name="noisy_about">Listens to the room for 3 seconds and suggests what keeps words clear in that much noise. Music pauses meanwhile.</string>
+    <string name="noisy_suggest">Words stay clearest here with “%1$s” and a boost of %2$s. The noise is an estimate, as microphones differ.</string>
+    <string name="noisy_quiet">It is quiet enough here to follow words without more help. The noise is an estimate, as microphones differ.</string>
+    <string name="noisy_harmful">This much noise can harm your ears over time, and louder sound adds to it. Keep it short, or protect them.</string>
     <string name="shape_fuller_about">Ears miss bass when the sound is quiet. This adds some when the media volume is low, and takes it away as you turn it up.</string>
     <string name="shape_wide_hint">Chooses where the virtualizer works. Turn up the virtualizer on the Equalizer page first. The deepest notes always stay in the middle.</string>
     <string name="shape_slow_rise_about">The boost climbs over a few seconds instead of jumping, also when music starts again after a break. Turning it down always works at once.</string>

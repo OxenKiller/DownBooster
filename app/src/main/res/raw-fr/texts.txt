@@ -851,6 +851,8 @@ Est-ce mieux ?
 Garder
 Entendre d'une oreille
 Me rappeler de reposer mes oreilles
+Du bruit ici ? Adapter le son
+Environ %1$d dB autour de vous
 Retour à la normale
 Tout annuler
 Légères

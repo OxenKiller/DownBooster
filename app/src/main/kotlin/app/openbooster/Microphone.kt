@@ -16,8 +16,11 @@ import kotlin.concurrent.thread
 import kotlin.math.log10
 
 /** Listens during a test. Nothing is stored here. Main thread only. */
-class Microphone(private val context: Context) {
+class Microphone(context: Context) {
     private val handler = Handler(Looper.getMainLooper())
+    private val audio = context.getSystemService(AudioManager::class.java)
+    /** Whether the phone gives us the sound as it is, and not as speech recognition wants it. */
+    val raw = audio.getProperty(AudioManager.PROPERTY_SUPPORT_AUDIO_SOURCE_UNPROCESSED) == "true"
     @Volatile private var session = 0
 
     /**
@@ -48,8 +51,6 @@ class Microphone(private val context: Context) {
     @SuppressLint("MissingPermission") // The screen asks before starting; a refusal ends in an exception.
     private fun listen(id: Int, heard: (ShortArray, Long) -> Unit) {
         // Other sources adjust the volume automatically, which would hide the difference.
-        val audio = context.getSystemService(AudioManager::class.java)
-        val raw = audio.getProperty(AudioManager.PROPERTY_SUPPORT_AUDIO_SOURCE_UNPROCESSED) == "true"
         val source = if (raw) MediaRecorder.AudioSource.UNPROCESSED else MediaRecorder.AudioSource.VOICE_RECOGNITION
         val size = AudioRecord.getMinBufferSize(RATE, AudioFormat.CHANNEL_IN_MONO, AudioFormat.ENCODING_PCM_16BIT)
         val record = AudioRecord(source, RATE, AudioFormat.CHANNEL_IN_MONO, AudioFormat.ENCODING_PCM_16BIT, maxOf(size, RATE / 5 * 2))

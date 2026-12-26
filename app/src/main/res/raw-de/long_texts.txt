@@ -41,7 +41,7 @@ Der Quellcode ist noch nicht online veröffentlicht.
 Wendet Verstärkung und Equalizer an und ändert die Medienlautstärke.
 Hält die Verstärkung an, während du andere Apps nutzt.
 Optional. Zeigt die Verstärkungsregler in einer Benachrichtigung.
-Optional. Nur für Klangtest, Spektrumbalken und Stimmverzerrer. Nur der Stimmverzerrer speichert Ton, und nur wenn du auf Aufnehmen tippst.
+Optional. Nur für Klangtest, Spektrumbalken, Umgebungslärm und Stimmverzerrer. Nur der Stimmverzerrer speichert Ton, und nur wenn du auf Aufnehmen tippst.
 DownBooster hat keine Internetberechtigung und kann daher nichts irgendwohin senden.
 Dieses Handy erlaubt Apps keine schwebenden Tasten.
 Samsung: Wenn die Verstärkung falsch klingt oder nichts bewirkt, öffne Einstellungen > Töne und Vibration > Tonqualität und Effekte. Schalte Dolby Atmos aus und stelle einen UHQ-Upscaler, falls vorhanden, nur auf Bit-Hochskalierung. Auch die App Sound Assistant kann stören.
@@ -366,6 +366,10 @@ Behält den Anschlag einer Trommel und kürzt das Dröhnen danach.
 Niedriger betrifft nur tiefe Töne. Höher passt zu kleinen Lautsprechern. Du hörst es, wenn die Bassverstärkung aufgedreht ist.
 Hilft, wenn ein Lautsprecher bei hoher Verstärkung knistert oder summt.
 Mit Verstärkung hebt dies leise Töne an, wenn die Medienlautstärke niedrig ist, damit keine Wörter verloren gehen. Beim Lauterstellen lässt es nach. Musik wird etwas gleichmäßiger.
+Hört 3 Sekunden in den Raum und schlägt vor, was Worte bei so viel Lärm verständlich hält. Die Musik pausiert so lange.
+Worte bleiben hier am klarsten mit „%1$s“ und einer Verstärkung von %2$s. Der Lärm ist geschätzt, da Mikrofone verschieden sind.
+Hier ist es ruhig genug, um Worte ohne weitere Hilfe zu verstehen. Der Lärm ist geschätzt, da Mikrofone verschieden sind.
+So viel Lärm kann mit der Zeit den Ohren schaden, und lauterer Ton kommt noch dazu. Bleib nur kurz oder schütze sie.
 Ohren hören Bass schlecht, wenn es leise ist. Das gibt bei niedriger Medienlautstärke etwas dazu und nimmt es beim Lauterdrehen wieder weg.
 Wählt, wo der Virtualizer wirkt. Dreh zuerst den Virtualizer auf der Seite Equalizer auf. Die tiefsten Töne bleiben immer in der Mitte.
 Die Verstärkung steigt über ein paar Sekunden statt zu springen, auch wenn nach einer Pause wieder Musik beginnt. Leiser stellen wirkt immer sofort.

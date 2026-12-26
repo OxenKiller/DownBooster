@@ -851,6 +851,8 @@ Je to lepší?
 Ponechat
 Poslech jedním uchem
 Připomínat odpočinek uší
+Je tu hluk? Přizpůsobit
+Kolem vás asi %1$d dB
 Zpět do normálu
 Vše vrátit
 Slabé

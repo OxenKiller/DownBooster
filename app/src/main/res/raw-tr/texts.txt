@@ -851,6 +851,8 @@ Daha iyi mi?
 Böyle kalsın
 Tek kulakla duyma
 Kulaklarımı dinlendirmeyi hatırlat
+Burası gürültülü mü? Uyarla
+Çevrenizde yaklaşık %1$d dB
 Normale dön
 Hepsini geri al
 Hafif

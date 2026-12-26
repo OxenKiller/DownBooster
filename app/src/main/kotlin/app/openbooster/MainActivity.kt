@@ -131,6 +131,7 @@ open class MainActivity : ExtrasPage() {
         handler.removeCallbacks(askLaterAboutDevice)
         lastPlace = null
         meter.stop()
+        noise.stop()
         if (comparing) Booster.compare(false) // Don't leave the boost silently bypassed.
         comparing = false
         super.onStop()
@@ -148,6 +149,7 @@ open class MainActivity : ExtrasPage() {
         val granted = results[0] == PackageManager.PERMISSION_GRANTED
         when (code) {
             ASK_MICROPHONE -> if (granted) meter.start() else toast(R.string.check_no_permission)
+            ASK_FOR_NOISE -> if (granted) noise.listen() else toast(R.string.why_microphone)
         }
     }
 
@@ -431,6 +433,12 @@ open class MainActivity : ExtrasPage() {
             if (verdict.text.toString() != text) verdict.text = text // Announced only when it changes.
         }
         updates += { showMeter() }
+    }
+
+    private val noise by lazy { Surroundings(this) { set(it) } }
+
+    override fun measureNoise() {
+        if (canListen()) noise.listen() else requestPermissions(arrayOf(Manifest.permission.RECORD_AUDIO), ASK_FOR_NOISE)
     }
 
     private fun toggleMeter() {
@@ -783,6 +791,7 @@ open class MainActivity : ExtrasPage() {
 
     companion object {
         private const val ASK_MICROPHONE = 1
+        private const val ASK_FOR_NOISE = 7
         private const val EXPORT = 3
         private const val IMPORT = 4
         private const val MAX_FILE = 1_000_000

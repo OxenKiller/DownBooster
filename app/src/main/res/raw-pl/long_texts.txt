@@ -41,7 +41,7 @@ Kod źródłowy nie jest jeszcze opublikowany w internecie.
 Stosuje wzmocnienie i korektor oraz zmienia głośność multimediów.
 Utrzymuje wzmocnienie, gdy używasz innych aplikacji.
 Opcjonalne. Pokazuje sterowanie wzmocnieniem w powiadomieniu.
-Opcjonalne. Tylko do testu dźwięku, słupków widma i zmieniacza głosu. Dźwięk zapisuje tylko zmieniacz głosu i tylko wtedy, gdy naciśniesz Nagraj.
+Opcjonalne. Tylko do testu dźwięku, słupków widma, hałasu wokół ciebie i zmieniacza głosu. Dźwięk zapisuje tylko zmieniacz głosu i tylko wtedy, gdy naciśniesz Nagraj.
 DownBooster nie ma uprawnienia do internetu, więc nie może niczego nigdzie wysłać.
 Ten telefon nie pozwala aplikacjom na pływające przyciski.
 Samsung: jeśli wzmocnienie brzmi źle lub nic nie robi, otwórz Ustawienia > Dźwięk i wibracja > Jakość dźwięku i efekty. Wyłącz Dolby Atmos, a jeśli jest skalowanie UHQ, ustaw tylko skalowanie bitów. Aplikacja Sound Assistant też może przeszkadzać.
@@ -366,6 +366,10 @@ Zachowuje uderzenie bębna i skraca dudnienie po nim.
 Niżej działa tylko na głębokie nuty. Wyżej pasuje do małych głośników. Słychać to, gdy wzmocnienie basów jest podkręcone.
 Pomaga, gdy głośnik trzeszczy lub brzęczy przy dużym wzmocnieniu.
 Przy wzmocnieniu podnosi ciche dźwięki, gdy głośność multimediów jest niska, żeby słowa nie ginęły. Słabnie, gdy zwiększasz głośność. Muzyka staje się trochę bardziej wyrównana.
+Słucha otoczenia przez 3 sekundy i podpowiada, co utrzyma słowa wyraźne w takim hałasie. Muzyka jest w tym czasie wstrzymana.
+Słowa są tu najwyraźniejsze z opcją „%1$s” i wzmocnieniem %2$s. Hałas jest oszacowany, bo mikrofony się różnią.
+Jest tu dość cicho, by rozumieć słowa bez dodatkowej pomocy. Hałas jest oszacowany, bo mikrofony się różnią.
+Taki hałas może z czasem uszkodzić słuch, a głośniejszy dźwięk to pogarsza. Zostań krótko albo chroń uszy.
 Uszy gubią bas, gdy jest cicho. To dodaje go przy małej głośności multimediów i odejmuje, gdy podgłaśniasz.
 Wybiera, gdzie działa wirtualizator. Najpierw zwiększ wirtualizator na stronie Korektor. Najniższe nuty zawsze zostają na środku.
 Wzmocnienie rośnie przez kilka sekund zamiast skakać, także gdy muzyka rusza po przerwie. Zmniejszanie działa zawsze od razu.

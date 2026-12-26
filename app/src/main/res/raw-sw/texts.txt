@@ -851,6 +851,8 @@ Je, ni bora zaidi?
 Ibaki
 Kusikia kwa sikio moja
 Nikumbushe kupumzisha masikio
+Kuna kelele hapa? Rekebisha
+Takriban %1$d dB karibu nawe
 Rudi kawaida
 Tendua yote
 Nyepesi

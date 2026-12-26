@@ -41,7 +41,7 @@ A forráskód még nincs közzétéve az interneten.
 Alkalmazza az erősítést és a hangszínszabályzót, és módosítja a médiahangerőt.
 Bekapcsolva tartja az erősítést, amíg más alkalmazásokat használsz.
 Nem kötelező. Értesítésben mutatja az erősítés vezérlőit.
-Nem kötelező. Csak a hangteszthez, a spektrumsávokhoz és a hangváltoztatóhoz. Csak a hangváltoztató ment hangot, és csak akkor, ha megnyomod a Felvétel gombot.
+Nem kötelező. Csak a hangteszthez, a spektrumsávokhoz, a környezeti zajhoz és a hangváltoztatóhoz. Csak a hangváltoztató ment hangot, és csak akkor, ha megnyomod a Felvétel gombot.
 A DownBoosternek nincs internetengedélye, ezért sehová sem tud semmit küldeni.
 Ez a telefon nem engedi az alkalmazásoknak a lebegő gombokat.
 Samsung: ha az erősítés rosszul szól vagy nincs hatása, nyisd meg: Beállítások > Hangok és rezgés > Hangminőség és effektusok. Kapcsold ki a Dolby Atmost, és ha van UHQ felskálázó, állítsd csak bitfelskálázásra. A Sound Assistant alkalmazás is zavarhatja.
@@ -366,6 +366,10 @@ Megtartja a dob ütését, és lerövidíti az utána jövő döngést.
 Az alacsonyabb csak a mély hangokra hat. A magasabb a kis hangszórókhoz jó. Akkor hallod, ha a Basszuskiemelés fel van tekerve.
 Segít, ha egy hangszóró nagy erősítésnél recseg vagy berreg.
 Erősítéssel kiemeli a halk hangokat, amikor a média hangereje alacsony, hogy a szavak ne vesszenek el. Hangosításkor fokozatosan megszűnik. A zene kicsit egyenletesebb lesz.
+3 másodpercig figyeli a helyiséget, és javasolja, mitől maradnak érthetők a szavak ekkora zajban. A zene addig szünetel.
+A szavak itt ezzel a legtisztábbak: „%1$s” és %2$s erősítés. A zaj becslés, mert a mikrofonok különböznek.
+Itt elég csend van ahhoz, hogy további segítség nélkül értsd a szavakat. A zaj becslés, mert a mikrofonok különböznek.
+Ekkora zaj idővel károsíthatja a füledet, és a hangosabb hang csak ront rajta. Maradj rövid ideig, vagy védd a füled.
 A fül halk hangnál nem hallja jól a basszust. Ez kis médiahangerőnél hozzáad egy keveset, és hangosításkor elveszi.
 Megadja, hol hasson a virtualizáló. Előbb tekerd fel a virtualizálót a Hangszínszabályzó oldalon. A legmélyebb hangok mindig középen maradnak.
 Az erősítés ugrás helyett néhány másodperc alatt emelkedik, akkor is, ha a zene szünet után újraindul. A csökkentés mindig azonnal működik.

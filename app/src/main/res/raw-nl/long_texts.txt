@@ -41,7 +41,7 @@ De broncode staat nog niet online.
 Past de versterking en equalizer toe en verandert het mediavolume.
 Houdt de versterking aan terwijl je andere apps gebruikt.
 Optioneel. Toont de versterkingsknoppen in een melding.
-Optioneel. Alleen voor de geluidstest, de spectrumbalken en de stemvervormer. Alleen de stemvervormer slaat geluid op, en alleen als je op Opnemen drukt.
+Optioneel. Alleen voor de geluidstest, de spectrumbalken, het lawaai om je heen en de stemvervormer. Alleen de stemvervormer slaat geluid op, en alleen als je op Opnemen drukt.
 DownBooster heeft geen internetrechten en kan dus nergens iets naartoe sturen.
 Deze telefoon staat geen zwevende knoppen van apps toe.
 Samsung: klinkt de versterking verkeerd of doet hij niets, open dan Instellingen > Geluid en trillen > Geluidskwaliteit en effecten. Zet Dolby Atmos uit en zet een UHQ-upscaler, als die er is, alleen op bit-upscaling. De app Sound Assistant kan ook storen.
@@ -366,6 +366,10 @@ Houdt de klap van een trommel en verkort de dreun erna.
 Lager raakt alleen diepe tonen. Hoger past bij kleine luidsprekers. Je hoort het als basversterking hoger staat.
 Helpt als een luidspreker kraakt of zoemt bij hoge versterking.
 Met versterking tilt dit zachte geluiden op wanneer het mediavolume laag is, zodat er geen woorden verloren gaan. Het neemt af als je het volume verhoogt. Muziek wordt iets gelijkmatiger.
+Luistert 3 seconden naar de ruimte en stelt voor wat woorden duidelijk houdt bij zoveel lawaai. De muziek pauzeert intussen.
+Woorden blijven hier het duidelijkst met ‘%1$s’ en een versterking van %2$s. Het lawaai is een schatting, want microfoons verschillen.
+Het is hier stil genoeg om woorden zonder extra hulp te volgen. Het lawaai is een schatting, want microfoons verschillen.
+Zoveel lawaai kan op den duur je oren beschadigen, en harder geluid komt daar nog bij. Houd het kort of bescherm ze.
 Oren missen bas als het zacht is. Dit voegt wat toe bij laag mediavolume en haalt het weg als je harder zet.
 Kiest waar de virtualizer werkt. Zet eerst de virtualizer op de pagina Equalizer hoger. De diepste tonen blijven altijd in het midden.
 De versterking klimt in een paar seconden in plaats van te springen, ook als de muziek na een pauze weer begint. Zachter zetten werkt altijd meteen.

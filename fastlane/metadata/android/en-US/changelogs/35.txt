@@ -5,6 +5,7 @@ Clearer at a low volume.
 - Headphones: fuller bass with strong boosts
 - Phone speaker: a little louder, less crackle
 - Strong bass sounds tighter
+- New: "Noisy here?" suggests the clearest setting for the room
 - Fixed: an app with its own preset kept bass that you had switched off
 
 The voice modes are louder than before at the same setting, so start lower.

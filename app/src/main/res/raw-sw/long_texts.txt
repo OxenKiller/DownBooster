@@ -41,7 +41,7 @@ Msimbo wa programu bado haujachapishwa mtandaoni.
 Hutumia kiongeza sauti na kisawazishi, na hubadilisha sauti ya media.
 Huweka kiongeza sauti kikiwa kimewashwa unapotumia programu nyingine.
 Si lazima. Huonyesha vidhibiti vya sauti katika arifa.
-Si lazima. Kwa jaribio la sauti, pau za masafa na kibadilisha sauti pekee. Kibadilisha sauti pekee ndicho huhifadhi sauti, na ni pale tu unapobonyeza Rekodi.
+Si lazima. Kwa jaribio la sauti, pau za masafa, kelele zilizo karibu nawe na kibadilisha sauti pekee. Kibadilisha sauti pekee ndicho huhifadhi sauti, na ni pale tu unapobonyeza Rekodi.
 DownBooster haina ruhusa ya intaneti, kwa hivyo haiwezi kutuma chochote popote.
 Simu hii hairuhusu programu kuonyesha vitufe vinavyoelea.
 Samsung: kama sauti si nzuri au hakuna tofauti, fungua Mipangilio > Sauti na mtetemo > Ubora na madoido ya sauti. Zima Dolby Atmos, na kama kuna kiboreshaji cha UHQ, kiweke cha biti pekee. Programu ya Sound Assistant pia inaweza kuingilia.
@@ -366,6 +366,10 @@ Hubakisha pigo la ngoma na kufupisha mvumo unaofuata.
 Chini zaidi huathiri noti nzito tu. Juu zaidi inafaa spika ndogo. Unaisikia Kuongeza besi kunapopandishwa.
 Husaidia spika inapokwaruza au kuvuma kwenye ongezeko kubwa.
 Pamoja na uongezaji, hii huinua sauti hafifu wakati sauti ya media iko chini, ili maneno yasipotee. Hupungua unapoongeza sauti. Muziki huwa sawia zaidi kidogo.
+Husikiliza chumba kwa sekunde 3 na kupendekeza kinachofanya maneno yabaki wazi katika kelele kiasi hiki. Muziki husitishwa wakati huo.
+Hapa maneno huwa wazi zaidi kwa “%1$s” na uongezaji wa %2$s. Kelele ni makadirio, kwa kuwa maikrofoni hutofautiana.
+Hapa pametulia vya kutosha kuelewa maneno bila msaada zaidi. Kelele ni makadirio, kwa kuwa maikrofoni hutofautiana.
+Kelele kiasi hiki zinaweza kudhuru masikio yako baada ya muda, na sauti kubwa huongeza hilo. Kaa muda mfupi, au linda masikio.
 Masikio hukosa besi sauti ikiwa ndogo. Hii inaongeza kidogo sauti ya media ikiwa chini, na kuiondoa unapoipandisha.
 Huchagua pale virtualizer inapofanya kazi. Kwanza pandisha virtualizer kwenye ukurasa wa Kisawazishi. Noti nzito zaidi daima hubaki katikati.
 Ongezeko hupanda kwa sekunde chache badala ya kuruka, hata muziki unapoanza tena baada ya mapumziko. Kulipunguza hufanya kazi mara moja kila wakati.

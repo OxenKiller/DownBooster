@@ -851,6 +851,8 @@ Entonces no hace falta cambiar nada.
 Dejarlo así
 Oír con un solo oído
 Recordarme descansar los oídos
+¿Hay ruido? Adaptar el sonido
+Unos %1$d dB a tu alrededor
 Volver a lo normal
 Deshacerlo todo
 Suave

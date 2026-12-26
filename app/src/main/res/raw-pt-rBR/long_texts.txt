@@ -41,7 +41,7 @@ O código-fonte ainda não foi publicado na internet.
 Aplica o reforço e o equalizador e muda o volume de mídia.
 Mantém o reforço ligado enquanto você usa outros apps.
 Opcional. Mostra os controles de reforço em uma notificação.
-Opcional. Só para o teste de som, as barras de espectro e o modificador de voz. Só o modificador de voz salva som, e apenas quando você toca em Gravar.
+Opcional. Só para o teste de som, as barras de espectro, o ruído ao seu redor e o modificador de voz. Só o modificador de voz salva som, e apenas quando você toca em Gravar.
 O DownBooster não tem a permissão de internet, então não pode enviar nada a lugar nenhum.
 Este celular não deixa os apps mostrarem botões flutuantes.
 Samsung: se o reforço soar errado ou não fizer nada, abra Configurações > Sons e vibração > Qualidade de som e efeitos. Desligue o Dolby Atmos e, se houver um amplificador UHQ, deixe apenas a ampliação de bits. O app Sound Assistant também pode interferir.
@@ -366,6 +366,10 @@ Mantém a batida do tambor e encurta o estrondo depois.
 Mais baixo afeta só notas graves. Mais alto serve para alto-falantes pequenos. Você ouve quando o reforço de graves é aumentado.
 Ajuda quando um alto-falante estala ou zumbe com reforço alto.
 Com reforço, isto realça os sons suaves quando o volume de mídia está baixo, para que as palavras não se percam. Vai sumindo conforme você aumenta o volume. A música fica um pouco mais uniforme.
+Escuta o ambiente por 3 segundos e sugere o que mantém as palavras claras com tanto ruído. A música fica pausada enquanto isso.
+Aqui as palavras ficam mais claras com “%1$s” e um reforço de %2$s. O ruído é uma estimativa, pois os microfones variam.
+Está silencioso o bastante para entender as palavras sem mais ajuda. O ruído é uma estimativa, pois os microfones variam.
+Tanto ruído pode prejudicar seus ouvidos com o tempo, e um som mais alto piora isso. Fique pouco tempo ou proteja-os.
 O ouvido perde graves quando o som é baixo. Isto adiciona alguns quando o volume de mídia está baixo e os tira conforme você aumenta.
 Escolhe onde o virtualizador atua. Aumente primeiro o virtualizador na página Equalizador. As notas mais graves sempre ficam no meio.
 O reforço sobe ao longo de alguns segundos em vez de saltar, também quando a música recomeça após uma pausa. Baixar funciona sempre na hora.

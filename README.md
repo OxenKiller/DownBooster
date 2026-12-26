@@ -43,6 +43,7 @@ accounts, no paywalls, and no internet permission.
 - Fine-tuning: warmer or brighter, less hiss and rumble, softer sharp sounds, even loudness, width
 - **Clear voices**: lifts quiet speech and holds back sudden loud sounds, for films, podcasts and late evenings
 - **Clearer at low volume**: a boost lifts soft sounds more when the phone is turned down, so that words don't get lost
+- **Noisy here?** Listens to the room for 3 seconds and suggests what keeps words clear in that much noise
 - Bass boost, sub-bass, and a virtualizer without echo. Strong bass doesn't muffle the voices
 - Separate settings for the speaker, wired headphones and each Bluetooth or USB device that gives its name
 - Balance between left and right
@@ -162,7 +163,7 @@ permissions are asked for only when you turn on the feature that needs them.
 | `VIBRATE` | Vibration when you turn controls, and the pattern maker |
 | `POST_NOTIFICATIONS` | Show the boost controls (optional) |
 | `SYSTEM_ALERT_WINDOW` | Floating button and panel (optional) |
-| `RECORD_AUDIO` | Loudness check, spectrum bars and voice changer (optional) |
+| `RECORD_AUDIO` | Loudness check, noise around you, spectrum bars and voice changer (optional) |
 | `ACCESS_NOTIFICATION_POLICY` | Slide the ring or notification volume to silent (optional) |
 | `PACKAGE_USAGE_STATS` | See which app is in front, to boost single apps (optional) |
 | `DUMP` | Find the sound of every app, to boost single apps (optional, see below) |

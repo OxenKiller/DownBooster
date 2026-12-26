@@ -41,7 +41,7 @@ Kildekoden er ikke offentliggjort på nettet endnu.
 Anvender forstærkning og equalizer og ændrer medielydstyrken.
 Holder forstærkningen til, mens du bruger andre apps.
 Valgfri. Viser styring af forstærkningen i en notifikation.
-Valgfri. Kun til lydtesten, spektrumsøjlerne og stemmeforvrængeren. Kun stemmeforvrængeren gemmer lyd, og kun når du trykker på Optag.
+Valgfri. Kun til lydtesten, spektrumsøjlerne, støjen omkring dig og stemmeforvrængeren. Kun stemmeforvrængeren gemmer lyd, og kun når du trykker på Optag.
 DownBooster har ikke internettilladelsen, så den kan ikke sende noget nogen steder hen.
 Denne telefon tillader ikke, at apps viser flydende knapper.
 Samsung: Hvis forstærkningen lyder forkert eller ikke gør noget, så åbn Indstillinger > Lyde og vibration > Lydkvalitet og effekter. Slå Dolby Atmos fra, og hvis der er en UHQ-opskalering, så sæt den til kun bit. Appen Sound Assistant kan også forstyrre.
@@ -366,6 +366,10 @@ Bevarer slaget fra en tromme og forkorter rungen efter det.
 Lavere påvirker kun dybe toner. Højere passer til små højttalere. Du hører det, når Basforstærkning er skruet op.
 Hjælper, når en højttaler knitrer eller summer ved høj forstærkning.
 Med forstærkning løfter dette svage lyde, når medielydstyrken er lav, så ord ikke går tabt. Det aftager, når du skruer op. Musik bliver lidt mere jævn.
+Lytter til rummet i 3 sekunder og foreslår, hvad der holder ord tydelige i så meget støj. Musikken holder pause imens.
+Ord er tydeligst her med “%1$s” og en forstærkning på %2$s. Støjen er et skøn, da mikrofoner er forskellige.
+Her er stille nok til at følge ord uden mere hjælp. Støjen er et skøn, da mikrofoner er forskellige.
+Så meget støj kan med tiden skade dine ører, og højere lyd gør det værre. Hold det kort, eller beskyt dem.
 Ørerne mister bas, når lyden er svag. Det her lægger lidt til ved lav medielydstyrke og fjerner det igen, når du skruer op.
 Vælger, hvor virtualizeren virker. Skru først op for virtualizeren på siden Equalizer. De dybeste toner forbliver altid i midten.
 Forstærkningen stiger over nogle sekunder i stedet for at springe, også når musikken starter igen efter en pause. At skrue ned virker altid med det samme.

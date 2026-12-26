@@ -306,6 +306,9 @@ abstract class BoostPage : PageActivity() {
     protected val eqView by lazy { findViewById<EqView>(R.id.eq) }
     private val bandText by lazy { findViewById<TextView>(R.id.band) }
 
+    /** Suggests a setting for the noise around the phone. The preview has no microphone. */
+    protected open fun measureNoise() {}
+
     /** Fills the Equalizer page as far as its preview needs it. */
     protected open fun addEqualizer() {
         findViewById<ViewStub>(R.id.page_eq).inflate()
@@ -325,6 +328,8 @@ abstract class BoostPage : PageActivity() {
         val voices = findViewById<ViewGroup>(R.id.eq_voices)
         if (Effects.canClearVoices) {
             levelingChoice(voices.id)
+            button(voices.id, { say(R.string.noisy) }) { measureNoise() }
+            note(voices.id, R.string.noisy_about)
             button(voices.id, { say(R.fraction.shape_title) }) { open(ShapeActivity::class.java) }
         }
 

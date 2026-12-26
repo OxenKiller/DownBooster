@@ -851,6 +851,8 @@ Czy jest lepiej?
 Zostaw tak
 Słyszenie jednym uchem
 Przypominaj o odpoczynku dla uszu
+Głośno tu? Dopasuj dźwięk
+Około %1$d dB wokół ciebie
 Wróć do normy
 Cofnij wszystko
 Lekka

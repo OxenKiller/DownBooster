@@ -851,6 +851,8 @@ Có hay hơn không?
 Giữ lại
 Nghe bằng một tai
 Nhắc tôi cho tai nghỉ
+Ở đây ồn? Chỉnh cho hợp
+Khoảng %1$d dB quanh bạn
 Về bình thường
 Hoàn tác tất cả
 Nhẹ

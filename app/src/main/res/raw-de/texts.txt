@@ -851,6 +851,8 @@ Ist es besser?
 Behalten
 Hören mit einem Ohr
 An Ohrenpausen erinnern
+Laut hier? Klang anpassen
+Etwa %1$d dB um dich herum
 Zurück zu normal
 Alles rückgängig
 Leicht
