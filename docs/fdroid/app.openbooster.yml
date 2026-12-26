@@ -14,9 +14,9 @@ Repo: https://github.com/OxenKiller/DownBooster.git
 Binaries: https://github.com/OxenKiller/DownBooster/releases/download/v%v/DownBooster-%v.apk
 
 Builds:
-  - versionName: 4.6.1
-    versionCode: 32
-    commit: v4.6.1
+  - versionName: "4.8"
+    versionCode: 34
+    commit: v4.8
     subdir: app
     gradle:
       - yes
@@ -25,5 +25,5 @@ AllowedAPKSigningKeys: afcb0ddd2d5cf0d191d74621af8f915ef5473a70b6a4feddc69992ab2
 
 AutoUpdateMode: Version
 UpdateCheckMode: Tags ^v[0-9.]+$
-CurrentVersion: 4.6.1
-CurrentVersionCode: 32
+CurrentVersion: "4.8"
+CurrentVersionCode: 34

@@ -14,7 +14,7 @@ It was written from memory of F-Droid's rules, without looking them up or runnin
 | No downloads of code by the app | It has no internet permission |
 | No encrypted list of libraries in the app | Switched off in `app/build.gradle.kts` |
 | Description, pictures and changes | In `fastlane/metadata/android/en-US`, where F-Droid looks for them |
-| A tag for each version | `v4.6.1` and so on |
+| A tag for each version | `v4.8` and so on |
 | The same file from the same code | Yes, on [one computer](../REPRODUCIBLE.md) |
 
 Shizuku isn't needed for any feature, and is free itself, so it shouldn't count as a problem.
@@ -47,4 +47,4 @@ uninstalling first, which deletes all settings. Changing this later is hard, so 
 6. **Submitting** is a merge request to `fdroiddata` on GitLab, which needs an account there, and somebody who answers questions. The owner of the project decides
    about that.
 
-Beta versions stay out of F-Droid, because the draft only looks at tags such as `v4.7`. See [beta versions](../BETA.md).
+Beta versions stay out of F-Droid, because the draft only looks at tags such as `v4.8`. See [beta versions](../BETA.md).

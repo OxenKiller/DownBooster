@@ -5,13 +5,13 @@ added on the way. You don't need the project's signing key for it, and nobody wi
 
 ## What was tested
 
-On December 25, 2026, on one Linux computer:
+On December 26, 2026, on one Linux computer:
 
-- The unsigned release was built twice, everything from the start, in two different folders. Both files were identical.
-- The published **DownBooster 4.6.1** was compared with an unsigned build of the same code. Every byte was the same, except for the
+- An earlier version was built twice, everything from the start, in two different folders. Both files were identical.
+- The published **DownBooster 4.8** was compared with an unsigned build of the same code. Every byte was the same, except for the
   signature, which only the project can make.
 
-Not tested: another computer, Windows, macOS, another version of Java, or releases before 4.6.1. **If you try it, please
+Not tested: another computer, Windows, macOS, another version of Java. **If you try it, please
 [tell us](https://github.com/OxenKiller/DownBooster/issues) how it went.**
 
 ## Do it yourself
@@ -22,7 +22,7 @@ plugin 9.5.3 are set by the project and are downloaded by themselves, checked ag
 
 1. Get the code of the version you want to check, into a new folder:
 
-       git clone --branch v4.6.1 https://github.com/OxenKiller/DownBooster.git downbooster-check
+       git clone --branch v4.8 https://github.com/OxenKiller/DownBooster.git downbooster-check
        cd downbooster-check
 
 2. Build it. There must be no `keystore.properties` in the folder; a fresh copy has none:
@@ -34,20 +34,18 @@ plugin 9.5.3 are set by the project and are downloaded by themselves, checked ag
 3. Download the published `.apk` of the same version from the
    [releases](https://github.com/OxenKiller/DownBooster/releases) and compare:
 
-       python3 -I tools/same_app.py DownBooster-4.6.1.apk app/build/outputs/apk/release/app-release-unsigned.apk
-
-   Version 4.6.1 doesn't contain this script yet. For it, take `tools/same_app.py` from the newest code.
+       python3 -I tools/same_app.py DownBooster-4.8.apk app/build/outputs/apk/release/app-release-unsigned.apk
 
 4. Check who signed it, because the comparison leaves the signature out:
 
-       apksigner verify --print-certs DownBooster-4.6.1.apk
+       apksigner verify --print-certs DownBooster-4.8.apk
 
    The fingerprint must be the one in the [README](../README.md#check-your-download).
 
-**The same app.** means that the published file contains exactly what you built: the code, texts and pictures. For 4.6.1, both lines
+**The same app.** means that the published file contains exactly what you built: the code, texts and pictures. For 4.8, both lines
 start with
 
-    a58a291630ac94fb1081b91943b52ca0f85afab19c7427b49982a0d9236907cb
+    dde6472e53ab4f896e71d0a4f333e4e4c7b9b9a7535a40e3473df85d6cee20a5
 
 This proves that the app fits the code. It doesn't prove that the code is good; for that, somebody has to read it. And
 you still trust Google's and Gradle's build tools, which both sides used.

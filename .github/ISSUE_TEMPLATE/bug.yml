@@ -35,7 +35,7 @@ body:
     id: version
     attributes:
       label: DownBooster version
-      placeholder: "Example: 4.6.1"
+      placeholder: "Example: 4.8"
     validations:
       required: true
   - type: dropdown

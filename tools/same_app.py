@@ -2,7 +2,7 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
 """Compares a downloaded app with one you built yourself, byte by byte, apart from the signature.
 
-  same_app.py DownBooster-4.6.1.apk app-release-unsigned.apk
+  same_app.py DownBooster-4.8.apk app-release-unsigned.apk
 
 Only the project can sign the app, so a signed and an unsigned file always differ in that one block.
 It doesn't check who signed the app: use "apksigner verify --print-certs" for that. Nothing is unpacked or run.
