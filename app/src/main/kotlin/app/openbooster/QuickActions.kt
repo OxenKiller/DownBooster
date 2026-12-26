@@ -8,7 +8,6 @@ import android.content.Context
 import android.content.Intent
 import android.graphics.Color
 import android.graphics.drawable.ColorDrawable
-import android.media.AudioDeviceInfo
 import android.media.AudioManager
 import android.os.Bundle
 import android.service.quicksettings.TileService
@@ -70,12 +69,7 @@ enum class QuickAction(val label: Int) {
             val now = audio.getStreamVolume(stream)
             val least = audio.getStreamMinVolume(stream)
             if (now <= least) return
-            val device = when (Booster.output) {
-                Output.SPEAKER -> AudioDeviceInfo.TYPE_BUILTIN_SPEAKER
-                Output.WIRED -> AudioDeviceInfo.TYPE_WIRED_HEADPHONES
-                Output.BLUETOOTH -> AudioDeviceInfo.TYPE_BLUETOOTH_A2DP
-            }
-            fun db(step: Int) = audio.getStreamVolumeDb(stream, step, device)
+            fun db(step: Int) = audio.mediaDb(step)
             val wanted = db(now) - by
             val new = (now - 1 downTo least).firstOrNull { db(it) <= wanted } ?: least
             audio.setStreamVolume(stream, new, 0)

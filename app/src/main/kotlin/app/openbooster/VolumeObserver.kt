@@ -2,6 +2,8 @@
 package app.openbooster
 
 import android.database.ContentObserver
+import android.media.AudioDeviceInfo
+import android.media.AudioManager
 import android.net.Uri
 import android.os.Handler
 
@@ -33,3 +35,13 @@ class VolumeObserver(private val handler: Handler, private val onChange: () -> U
         const val WAIT_MS = 50L
     }
 }
+
+/** What this [step] of the media volume does on the output in use, in dB. */
+fun AudioManager.mediaDb(step: Int = getStreamVolume(AudioManager.STREAM_MUSIC)) = getStreamVolumeDb(
+    AudioManager.STREAM_MUSIC, step,
+    when (Booster.output) {
+        Output.SPEAKER -> AudioDeviceInfo.TYPE_BUILTIN_SPEAKER
+        Output.WIRED -> AudioDeviceInfo.TYPE_WIRED_HEADPHONES
+        Output.BLUETOOTH -> AudioDeviceInfo.TYPE_BLUETOOTH_A2DP
+    },
+)

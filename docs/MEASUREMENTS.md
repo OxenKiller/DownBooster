@@ -54,4 +54,19 @@ code for the effect; the loudness of recordings from an Android 17 emulator agre
 Music that is already loud can't become 12 dB louder, as there is no room for it. "Audible" is an estimate from how the ear hides
 soft sounds behind louder ones.
 
+## Speech at a very low volume
+
+Android turns the volume down before the app's effects. The voice modes used to mistake soft consonants for noise there. Since 4.9
+they follow the volume. Calculated for speech that is about 30 dB loud before a boost of 6 dB, in a bedroom with 25 dB of noise:
+
+| How much is understood, from 0 to 1 | Not following | Following |
+|---|---|---|
+| Boost only | 0.41 | 0.41 |
+| Clear voices | 0.45 | 0.71 |
+| Clear voices, strong | 0.41 | 0.72 |
+| Clear voices, light | 0.31 | 0.56 |
+| Movies | 0.49 | 0.71 |
+
+This doesn't apply to Bluetooth, where most devices turn the volume down themselves, nor to apps that are boosted one by one.
+
 [tools/sound_test.py](../tools/sound_test.py) repeats the main checks on an emulator: boost, equalizer and balance.

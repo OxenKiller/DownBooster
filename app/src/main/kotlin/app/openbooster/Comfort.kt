@@ -36,8 +36,12 @@ object Comfort {
     private lateinit var context: Context
     private val audio by lazy { context.getSystemService(AudioManager::class.java) }
     private val handler = Handler(Looper.getMainLooper())
-    private val volume = VolumeObserver(handler) { if (filled() != fill) Booster.reapply() }
+    private val volume = VolumeObserver(handler) { if (filled() != fill || takenAway() != volumeDb) Booster.reapply() }
     private var watching = false
+
+    /** What the phone's volume takes away before our effects hear the sound, in dB. 0 while nothing needs to know. */
+    var volumeDb = 0f
+        private set
 
     var slowRise: Boolean
         get() = Options.text("slowRise") != null
@@ -166,6 +170,7 @@ object Comfort {
         rising = false
         rise()
         fill = filled()
+        volumeDb = takenAway()
         return if (level == sound.boost && fill == 0) sound else sound.copy(boost = level, shape = sound.shape.copy(fill = fill))
     }
 
@@ -173,6 +178,12 @@ object Comfort {
         if (rising || idle || level >= maxOf(0f, chosen - rested)) return
         rising = true
         handler.postDelayed(step, STEP_MS)
+    }
+
+    private fun takenAway(): Float {
+        // Bluetooth devices mostly turn it down themselves, after our effects.
+        if (Booster.sound.inUse.leveling == Leveling.OFF || Booster.output == Output.BLUETOOTH || audio.isVolumeFixed) return 0f
+        return audio.mediaDb().coerceIn(-60f, 0f)
     }
 
     private fun filled(): Int {
@@ -183,7 +194,7 @@ object Comfort {
 
     /** Called after every change of the booster. Must not cause one itself. */
     private fun look() {
-        val watch = Booster.on && fuller
+        val watch = Booster.on && (fuller || Booster.sound.inUse.leveling != Leveling.OFF)
         if (watch != watching) {
             watching = watch
             if (watch) context.contentResolver.registerContentObserver(Settings.System.CONTENT_URI, true, volume)
@@ -203,7 +214,7 @@ object Comfort {
             returning = false
         } else if (!Booster.bypassed) {
             rise() // It waited while the original was heard.
-            if (filled() != fill) Booster.reapply()
+            if (filled() != fill || takenAway() != volumeDb) Booster.reapply()
         }
         val count = Booster.on && (restAfter > 0 || rested > 0)
         if (count == (minuteAt > 0)) return

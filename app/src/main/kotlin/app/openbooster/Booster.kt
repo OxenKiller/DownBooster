@@ -744,7 +744,7 @@ object Booster {
             applyToApps()
         } else {
             releaseApps()
-            effects.apply(heard, globalEngine, bassDb, hz, output == Output.SPEAKER)
+            effects.apply(heard, globalEngine, bassDb, hz, output == Output.SPEAKER, Comfort.volumeDb)
         }
         if (paused) {
             bypassed = true
@@ -820,7 +820,7 @@ object Booster {
             // DynamicsProcessing can also make sound quieter.
             appEffects.values.forEach { it.release() }
             appEffects.clear()
-            soundFor(whole)?.let { effects.apply(it, Engine.DYNAMICS, bassDb, hz, output == Output.SPEAKER) } ?: effects.release()
+            soundFor(whole)?.let { effects.apply(it, Engine.DYNAMICS, bassDb, hz, output == Output.SPEAKER, Comfort.volumeDb) } ?: effects.release()
             return noteAppEffects()
         }
         effects.release()
@@ -830,8 +830,8 @@ object Booster {
             val wanted = soundFor(app)
             if (wanted == null) appEffects.remove(session)?.release()
             // Players often have equalizers of their own in their session. Only DynamicsProcessing
-            // stays out of their way.
-            else appEffects.getOrPut(session) { Effects(session, ::changed) }.apply(wanted, Engine.DYNAMICS, bassDb, hz, output == Output.SPEAKER)
+            // stays out of their way. In a session, Android turns the volume down after the effects.
+            else appEffects.getOrPut(session) { Effects(session, ::changed) }.apply(wanted, Engine.DYNAMICS, bassDb, hz, output == Output.SPEAKER, volumeDb = 0f)
         }
         noteAppEffects()
     }

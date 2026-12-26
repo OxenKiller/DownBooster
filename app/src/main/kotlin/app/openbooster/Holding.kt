@@ -56,21 +56,31 @@ data class Holding(
         private val QUIET_RANGES = listOf(160f, 800f, 3200f, 20000f).map { Range(it, 15f, 700f, -34f, 2f, 9f) }
 
         /**
-         * The boost comes before the ranges, which would take most of it away again where they start this early.
-         * So they start later by as much as the boost, up to this many dB: beyond it, loud moments would crackle.
+         * The boost and the phone's volume come before the ranges, which start so early that they would take most of the
+         * boost away again, and mistake soft speech at a low volume for noise. So they move along with both.
          */
-        private val LET_THROUGH = mapOf(
-            Leveling.VOICES_LIGHT to 5f, Leveling.VOICES to 7f, Leveling.SPEECH to 7f, Leveling.VOICES_STRONG to 12f,
-            Leveling.MOVIE to 9f, Leveling.STEADY to 6f,
+        private class Moving(
+            /** By how much of the boost, in dB. Beyond it, loud moments would crackle. */
+            val boost: Float,
+            /** How much more is lifted at a low volume, in dB, where nothing can crackle and soft sounds are the first to get lost. */
+            val lift: Float,
         )
+        private val MOVING = mapOf(
+            Leveling.VOICES_LIGHT to Moving(5f, 4f), Leveling.VOICES to Moving(7f, 9f), Leveling.SPEECH to Moving(7f, 9f),
+            Leveling.VOICES_STRONG to Moving(12f, 12f), Leveling.MOVIE to Moving(9f, 11f), Leveling.STEADY to Moving(6f, 4f),
+            Leveling.QUIET to Moving(0f, 6f),
+        )
+        private const val LIFT_PER_DB = 0.45f
+        /** Below this there is nothing left to tell apart. */
+        private const val LOWEST_DB = -50f
 
         /** Where the highest range is divided to hold back sharp sounds: piercing notes, the letter S, and all above. */
         private val SHARP_ENDS = listOf(5000f, 9500f, 20000f)
         private val SHARP_DB = listOf(-17f, -21f, -23f)
         private const val SHARPER_DB = 5f
 
-        /** [speaker] is whether the phone's own speaker plays it. */
-        fun of(sound: Sound, speaker: Boolean): Holding {
+        /** [speaker] is whether the phone's own speaker plays it, and [volumeDb] what the phone's volume took away before. */
+        fun of(sound: Sound, speaker: Boolean, volumeDb: Float): Holding {
             // It reacts to average loudness, so it needs this much room to keep short peaks from
             // crackling. Untouched sound skips it.
             val on = sound.copy(boost = maxOf(0f, sound.boost), shape = sound.shape.audible) != Sound(eqOn = sound.eqOn)
@@ -80,7 +90,9 @@ data class Holding(
             val release = if (shape.release > 0) shape.release.toFloat() else limiting.release
             val normal = Limiting.NORMAL
             // In steps, as each change is sent to the effect.
-            val later = Math.round(sound.boost.coerceIn(0f, LET_THROUGH[sound.leveling] ?: 0f) * 2) / 2f
+            val moving = MOVING[sound.leveling]
+            val later = if (moving == null) 0f else Math.round((volumeDb + minOf(sound.boost, moving.boost)).coerceAtLeast(LOWEST_DB) * 2) / 2f
+            val more = if (moving == null) 0f else minOf(moving.lift, Math.round(-volumeDb * LIFT_PER_DB * 2) / 2f)
             val ranges = ranges(sound, speaker).map {
                 // The limiter would hardly be heard, as these act before it.
                 val near = it.threshold > NEAR_LIMITER_DB
@@ -88,6 +100,7 @@ data class Holding(
                     attack = it.attack * attack / normal.attack,
                     release = if (release == normal.release) it.release else (it.release * release / normal.release).coerceAtMost(SLOWEST_MS),
                     threshold = it.threshold + if (near) limiting.shiftDb else later, silence = it.silence + later,
+                    lift = it.lift + more,
                 )
             }
             return Holding(on, ranges, attack, release, limiting.ratio, limiting.shiftDb)
