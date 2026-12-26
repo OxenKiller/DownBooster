@@ -46,7 +46,10 @@ code for the effect; the loudness of recordings from an Android 17 emulator agre
 | Headphones: moments with audible crackle | 6.2% | 5.6% |
 | Phone speaker: how much louder (above about 350 Hz) | +8.3 dB | +8.7 dB |
 | Phone speaker: moments with audible crackle | 6.5% | 5.2% |
-| Speech with clear voices: how much louder | +3.7 dB | +7.6 dB |
+| Clear voices: how much louder speech gets | +3.7 dB | +8.5 dB |
+| Clear voices: warmth (200 to 630 Hz) compared with voices | -5.8 dB | -2.5 dB |
+| Movies: how much louder speech gets | +1.7 dB | +8.9 dB |
+| Movies: warmth compared with voices | -8.6 dB | -2.2 dB |
 
 Music that is already loud can't become 12 dB louder, as there is no room for it. "Audible" is an estimate from how the ear hides
 soft sounds behind louder ones.

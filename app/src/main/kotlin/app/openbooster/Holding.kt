@@ -33,12 +33,15 @@ data class Holding(
         private val SPEAKER_RANGES = listOf(
             Range(160f, 4f, 200f, -14f), Range(800f, 3f, 165f, -13f), Range(3200f, 2f, 130f, -12.5f, 8f), Range(20000f, 1f, 100f, -13.5f, 8f),
         )
-        /** The same for clear voices: quiet speech is lifted, and what is loud already is held back early. */
+        /**
+         * The same for clear voices: quiet speech is lifted, and what is loud already is held back early. The low middle is
+         * lifted as much as the rest: without it voices sound thin, and are no easier to follow.
+         */
         private val VOICE_RANGES = listOf(
-            Range(160f, 8f, 300f, -30f, 3f), Range(800f, 6f, 250f, -36f, 3f, 10f), Range(3200f, 5f, 250f, -40f, 3f, 14f), Range(20000f, 3f, 200f, -42f, 3f, 11f),
+            Range(160f, 11f, 540f, -30f, 2f), Range(800f, 8.5f, 450f, -36.5f, 5f, 14f), Range(3200f, 7f, 450f, -38.5f, 7.5f, 13.5f), Range(20000f, 4.5f, 360f, -40f, 3f, 11f),
         )
         private val LIGHT_RANGES = listOf(
-            Range(160f, 8f, 300f, -20f, 2.5f), Range(800f, 6f, 250f, -28f, 2.5f, 5f), Range(3200f, 5f, 250f, -30f, 2.5f, 7f), Range(20000f, 3f, 200f, -32f, 2.5f, 5.5f),
+            Range(160f, 10f, 400f, -19.5f, 2f), Range(800f, 8f, 340f, -29.5f, 3f, 7f), Range(3200f, 6.5f, 340f, -30.5f, 4f, 6f), Range(20000f, 4f, 270f, -35f, 3f, 7f),
         )
         /** Stronger by holding back more, not by lifting more. */
         private val STRONG_RANGES = listOf(
@@ -46,7 +49,7 @@ data class Holding(
         )
         /** Explosions are mostly bass. Slower to let go, so that the background doesn't rise between two of them. */
         private val MOVIE_RANGES = listOf(
-            Range(160f, 4f, 500f, -34f, 5f), Range(800f, 4f, 400f, -36f, 3.5f, 8f), Range(3200f, 4f, 350f, -40f, 3f, 14f), Range(20000f, 2f, 300f, -40f, 3.5f, 9f),
+            Range(160f, 4f, 780f, -24.5f, 4f), Range(800f, 4f, 780f, -36.5f, 4.5f, 13.5f), Range(3200f, 4f, 780f, -41f, 5.5f, 14.5f), Range(20000f, 2f, 780f, -40f, 7f, 11.5f),
         )
         /** Letting go this slowly evens out whole songs but leaves the beat alone. Alike everywhere, to keep the tone. */
         private val STEADY_RANGES = listOf(160f, 800f, 3200f, 20000f).map { Range(it, 40f, 4000f, -32f, 3f, 7f) }
@@ -57,8 +60,8 @@ data class Holding(
          * So they start later by as much as the boost, up to this many dB: beyond it, loud moments would crackle.
          */
         private val LET_THROUGH = mapOf(
-            Leveling.VOICES_LIGHT to 4f, Leveling.VOICES to 6f, Leveling.SPEECH to 6f, Leveling.VOICES_STRONG to 12f,
-            Leveling.MOVIE to 8f, Leveling.STEADY to 6f,
+            Leveling.VOICES_LIGHT to 5f, Leveling.VOICES to 7f, Leveling.SPEECH to 7f, Leveling.VOICES_STRONG to 12f,
+            Leveling.MOVIE to 9f, Leveling.STEADY to 6f,
         )
 
         /** Where the highest range is divided to hold back sharp sounds: piercing notes, the letter S, and all above. */
