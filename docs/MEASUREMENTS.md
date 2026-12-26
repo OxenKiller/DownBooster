@@ -41,15 +41,22 @@ code for the effect; the loudness of recordings from an Android 17 emulator agre
 
 | At +12 dB | 4.8 | 4.9 |
 |---|---|---|
-| Headphones: how much louder | +6.4 dB | +6.2 dB |
-| Headphones: bass compared with voices | -4.0 dB | -1.9 dB |
-| Headphones: moments with audible crackle | 6.2% | 5.6% |
-| Phone speaker: how much louder (above about 350 Hz) | +8.3 dB | +8.7 dB |
-| Phone speaker: moments with audible crackle | 6.5% | 5.2% |
-| Clear voices: how much louder speech gets | +3.7 dB | +8.5 dB |
-| Clear voices: warmth (200 to 630 Hz) compared with voices | -5.8 dB | -2.5 dB |
-| Movies: how much louder speech gets | +1.7 dB | +8.9 dB |
-| Movies: warmth compared with voices | -8.6 dB | -2.2 dB |
+| Headphones: how much louder | +6.4 dB | +5.8 dB |
+| Headphones: bass compared with voices | -4.0 dB | -2.0 dB |
+| Headphones: moments with audible crackle | 6.2% | 3.2% |
+| Phone speaker: how much louder (above about 350 Hz) | +8.3 dB | +8.1 dB |
+| Phone speaker: moments with audible crackle | 6.5% | 2.9% |
+| Clear voices: how much louder speech gets | +3.7 dB | +7.7 dB |
+| Clear voices: warmth (200 to 630 Hz) compared with voices | -5.4 dB | -2.3 dB |
+| Movies: how much louder speech gets | +1.7 dB | +8.0 dB |
+| Movies: warmth compared with voices | -8.3 dB | -1.9 dB |
+| Clear voices: moments with audible crackle | 0.0% | 2.6% |
+| Movies: moments with audible crackle | 0.0% | 3.4% |
+
+The limiter now reacts in 2 ms instead of 10 and starts lower, as the start of a beat or a word slipped past it and was cut off.
+That removed about half of the crackle and costs 0.4 to 1 dB on average, more with music that is loud already. The voice modes
+still crackle a little more than in 4.8 at +12 dB, because they are so much louder. In recordings from the emulator at +12 dB, the
+loudness and the number of samples that were cut off agreed with the calculation.
 
 Music that is already loud can't become 12 dB louder, as there is no room for it. "Audible" is an estimate from how the ear hides
 soft sounds behind louder ones.
@@ -72,10 +79,10 @@ The scale is a simplified Speech Intelligibility Index. It is not the share of w
 
 - Part of the gain with a plain boost is simply more loudness: at the lowest volumes, music gets about 7 dB louder than before.
 - The voice modes follow the volume only on the phone speaker and wired headphones. Most Bluetooth devices turn the volume down themselves, after the
-  effects, and so does Android for apps that are boosted one by one. A plain boost gains less there: 0.38 became 0.47. Strong
-  sounds also crackle a little more often, in 2.4% of moments instead of 0.4%. This was not heard on real Bluetooth headphones yet.
+  effects, and so does Android for apps that are boosted one by one. A plain boost gains less there: 0.38 became 0.47,
+  with crackle in music about as rare as before. This was not heard on real Bluetooth headphones yet.
 - With small boosts there is room for more, so the voice modes lift more on Bluetooth, too. For speech that is about 35 dB loud
-  before the boost: Clear voices, strong 0.55 became 0.63 at +3 dB, and without a boost it went from 0.47 to 0.56, medium from 0.53 to 0.59 and Movies
+  before the boost: Clear voices, strong 0.55 became 0.63 at +3 dB, and without a boost it went from 0.47 to 0.56, medium from 0.53 to 0.58 and Movies
   from 0.48 to 0.56, with crackle in fewer than 1% of moments. A recording from the emulator had the calculated loudness within 0.1 dB.
 - At a normal volume nothing changes. **Clearer at low volume** on the Equalizer page switches it off for a plain boost.
 
@@ -88,8 +95,8 @@ listeners, for normal speech from a phone speaker at full volume. The scale is t
 |---|---|---|
 | 55 dB | 0.37 | 0.62 (Clear voices, medium, +6 dB) |
 | 62 dB | 0.23 | 0.45 (Clear voices, medium, +6 dB) |
-| 70 dB | 0.11 | 0.34 (Clear voices, strong, +12 dB) |
-| 78 dB | 0.04 | 0.17 (Clear voices, strong, +12 dB) |
+| 70 dB | 0.11 | 0.31 (Clear voices, strong, +12 dB) |
+| 78 dB | 0.04 | 0.15 (Clear voices, strong, +12 dB) |
 
 - Above about 0.75 speech is easy to follow. Below about 0.45 it takes effort, so from 70 dB on this helps but words still get lost.
   A small speaker can't beat that much noise.

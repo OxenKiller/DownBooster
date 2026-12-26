@@ -25,10 +25,10 @@ data class Volume(val db: Float = 0f, val after: Boolean = false, val clearer: B
 
 /** What reacts to loudness: the [ranges] and the limiter after them. */
 data class Holding(
-    val on: Boolean, val ranges: List<Range>, val attack: Float, val release: Float, val ratio: Float, private val shiftDb: Float,
+    val on: Boolean, val ranges: List<Range>, val attack: Float, val release: Float, val ratio: Float, private val thresholdDb: Float,
 ) {
     fun limiter(frameMs: Float) =
-        DynamicsProcessing.Limiter(true, on, 0, attack, release, ratio, (if (frameMs > 10) -7f else -6f) + shiftDb, 0f)
+        DynamicsProcessing.Limiter(true, on, 0, attack, release, ratio, thresholdDb - if (frameMs > 10) 1 else 0, 0f)
 
     companion object {
         /** Together they stay just below the limiter. Bass may use the most room, so that a strong boost doesn't sound thin. */
@@ -91,6 +91,18 @@ data class Holding(
             Leveling.VOICES_STRONG to Moving(12f, 12f, 3f), Leveling.MOVIE to Moving(9f, 11f, 0f), Leveling.STEADY to Moving(6f, 4f),
             Leveling.QUIET to Moving(0f, 6f),
         )
+        /**
+         * Where the limiter starts. It sees average loudness, and peaks above it are cut off, which crackles. The peaks of
+         * speech stand out the most, and the more so the more it was lifted.
+         */
+        private val LIMIT_DB = mapOf(
+            Leveling.VOICES_LIGHT to -9.5f, Leveling.VOICES to -10.5f, Leveling.SPEECH to -10.5f, Leveling.VOICES_STRONG to -11.5f,
+            Leveling.MOVIE to -10f, Leveling.STEADY to -7.5f, Leveling.QUIET to -7f,
+        )
+        private const val LIMIT_SPEAKER_DB = -8f
+        private const val LIMIT_HEADPHONES_DB = -6.5f
+        /** The limiter has to be faster than the ranges, or the start of each beat and word slips through. */
+        private const val LIMITER_FASTER = 5
         private const val LIFT_PER_DB = 0.45f
         /** The part of it that still fits where the volume comes after the effects. */
         private const val LIFT_AFTER = 0.2f
@@ -128,7 +140,9 @@ data class Holding(
                     lift = it.lift + more,
                 )
             }
-            return Holding(on, ranges, attack, release, limiting.ratio, limiting.shiftDb)
+            val quick = if (shape.attack > 0) attack else attack / LIMITER_FASTER
+            val limit = LIMIT_DB[sound.leveling] ?: if (speaker) LIMIT_SPEAKER_DB else LIMIT_HEADPHONES_DB
+            return Holding(on, ranges, quick, release, limiting.ratio, limit + limiting.shiftDb)
         }
 
         /** Beyond it, each dB of boost takes a tenth away. More would crackle. */

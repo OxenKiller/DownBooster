@@ -1,11 +1,11 @@
 Clearer at a low volume.
 
-- A boost lifts soft sounds more when the media volume is low. Switch it off on the Equalizer page
-- Clear voices, Movies and the other voice modes: speech gets much louder and sounds fuller
-- Headphones: fuller bass with strong boosts
-- Phone speaker: a little louder, less crackle
-- Strong bass sounds tighter
+- A boost lifts soft sounds more when the media volume is low
+- Voice modes: speech gets much louder and sounds fuller
+- About half as much crackle at strong boosts
 - New: "Noisy here?" suggests the clearest setting for the room
+- Headphones: fuller bass with strong boosts
+- Smaller download
 - Fixed: an app with its own preset kept bass that you had switched off
 
 The voice modes are louder than before at the same setting, so start lower.
