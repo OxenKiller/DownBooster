@@ -1,74 +1,74 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="boost">Усиление</string>
-    <string name="equalizer">Эквалайзер</string>
-    <string name="settings">Настройки</string>
-    <string name="back">Назад</string>
-    <string name="off">Выкл.</string>
-    <string name="previous">Предыдущий трек</string>
-    <string name="play">Воспроизведение или пауза</string>
-    <string name="next">Следующий трек</string>
-    <string name="band_previous">Полоса ниже</string>
-    <string name="band_next">Полоса выше</string>
-    <string name="band_down">Уменьшить полосу</string>
-    <string name="band_up">Увеличить полосу</string>
-    <string name="presets">Пресеты</string>
-    <string name="save">Сохранить</string>
-    <string name="quieter">Тише</string>
-    <string name="louder">Громче</string>
-    <string name="widget_description">Меняйте усиление с главного экрана</string>
-    <string name="eq_missing">В этом телефоне нет эквалайзера, доступного для DownBooster.</string>
-    <string name="check">Проверка</string>
-    <string name="limit_note">Большая часть музыки уже близка к максимуму, поэтому усиление выше +12 dB помогает в основном тихому звуку.</string>
-    <string name="mute">Без звука</string>
-    <string name="max">Макс.</string>
-    <string name="eq_switch">Эквалайзер и басы</string>
-    <string name="delete">Удалить</string>
-    <string name="theme">Тема</string>
-    <string name="panel">Панель звука</string>
-    <string name="close">Закрыть</string>
-    <string name="keys_label">Кнопки громкости DownBooster</string>
-    <string name="keys_description">Позволяет кнопкам громкости открывать ползунки DownBooster и управлять музыкой. Обрабатывает только кнопки громкости. Не может читать экран и ничего никуда не отправляет.</string>
-    <string name="apps_title">Громкость и усиление по приложениям</string>
-    <string name="boost_others">Усиливать все остальные приложения</string>
-    <string name="panel_title">Панель звука и кнопки громкости</string>
-    <string name="vibe_title">Узоры вибрации</string>
-    <string name="voice_title">Изменение голоса</string>
-    <string name="voice_share">Поделиться</string>
-    <string name="customize">Настроить эту страницу</string>
-    <string name="together_title">Звук нескольких приложений сразу</string>
-    <string name="add_app_plus">+ Добавить приложение</string>
-    <string name="save_preset">Сохранить как пресет</string>
-    <string name="color_hint">#RRGGBB</string>
-    <string name="keep_both">Оставить оба</string>
-    <string name="devices">Мои устройства</string>
-    <string name="next_preset">Следующий пресет</string>
-    <string name="too_loud">Слишком громко</string>
-    <string name="cant_hear">Не слышно</string>
-    <string name="confirm_off_title">Выключить DownBooster?</string>
-    <string name="preset_tile">Пресет эквалайзера</string>
-    <string name="controls_title">Кнопки и жесты</string>
-    <string name="side_title">Сравнение динамика и наушников</string>
-    <string name="shortcut_toggle">Вкл. или выкл.</string>
-    <string name="widget_small">DownBooster, малый</string>
-    <string name="widget_small_about">Включает и выключает усиление</string>
-    <string name="widget_large">DownBooster, большой</string>
-    <string name="widget_large_about">Усиление, пресеты и быстрая помощь</string>
-    <string name="widget_light">DownBooster, индикатор лимитера</string>
-    <string name="widget_light_about">Зелёный, жёлтый или красный: насколько сильно работает лимитер</string>
-    <string name="song_access">DownBooster: когда кончится песня?</string>
-    <string name="undo">Отменить</string>
-    <string name="tool_points">Точные точки</string>
-    <string name="correction">Коррекция наушников</string>
-    <string name="guided_title">Улучшить звук шаг за шагом</string>
-    <string name="preset_search">Название или звук, например «тёплый»</string>
-    <string name="preset_more">Ещё</string>
-    <string name="preset_all">Все</string>
-    <string name="preset_move">Переместить</string>
-    <string name="preset_export">Экспортировать</string>
-    <string name="rules_title">Сцены, правила и детский замок</string>
-    <string name="changed_title">Изменённые настройки</string>
-    <string name="no_sound">Почему нет звука?</string>
-    <string name="shape_title">Тонкая настройка звука</string>
-    <string name="tools_title">Звуковые инструменты</string>
+    <item type="fraction" format="string" name="boost">Усиление</item>
+    <item type="fraction" format="string" name="equalizer">Эквалайзер</item>
+    <item type="fraction" format="string" name="settings">Настройки</item>
+    <item type="fraction" format="string" name="back">Назад</item>
+    <item type="fraction" format="string" name="off">Выкл.</item>
+    <item type="fraction" format="string" name="previous">Предыдущий трек</item>
+    <item type="fraction" format="string" name="play">Воспроизведение или пауза</item>
+    <item type="fraction" format="string" name="next">Следующий трек</item>
+    <item type="fraction" format="string" name="band_previous">Полоса ниже</item>
+    <item type="fraction" format="string" name="band_next">Полоса выше</item>
+    <item type="fraction" format="string" name="band_down">Уменьшить полосу</item>
+    <item type="fraction" format="string" name="band_up">Увеличить полосу</item>
+    <item type="fraction" format="string" name="presets">Пресеты</item>
+    <item type="fraction" format="string" name="save">Сохранить</item>
+    <item type="fraction" format="string" name="quieter">Тише</item>
+    <item type="fraction" format="string" name="louder">Громче</item>
+    <item type="fraction" format="string" name="widget_description">Меняйте усиление с главного экрана</item>
+    <item type="fraction" format="string" name="eq_missing">В этом телефоне нет эквалайзера, доступного для DownBooster.</item>
+    <item type="fraction" format="string" name="check">Проверка</item>
+    <item type="fraction" format="string" name="limit_note">Большая часть музыки уже близка к максимуму, поэтому усиление выше +12 dB помогает в основном тихому звуку.</item>
+    <item type="fraction" format="string" name="mute">Без звука</item>
+    <item type="fraction" format="string" name="max">Макс.</item>
+    <item type="fraction" format="string" name="eq_switch">Эквалайзер и басы</item>
+    <item type="fraction" format="string" name="delete">Удалить</item>
+    <item type="fraction" format="string" name="theme">Тема</item>
+    <item type="fraction" format="string" name="panel">Панель звука</item>
+    <item type="fraction" format="string" name="close">Закрыть</item>
+    <item type="fraction" format="string" name="keys_label">Кнопки громкости DownBooster</item>
+    <item type="fraction" format="string" name="keys_description">Позволяет кнопкам громкости открывать ползунки DownBooster и управлять музыкой. Обрабатывает только кнопки громкости. Не может читать экран и ничего никуда не отправляет.</item>
+    <item type="fraction" format="string" name="apps_title">Громкость и усиление по приложениям</item>
+    <item type="fraction" format="string" name="boost_others">Усиливать все остальные приложения</item>
+    <item type="fraction" format="string" name="panel_title">Панель звука и кнопки громкости</item>
+    <item type="fraction" format="string" name="vibe_title">Узоры вибрации</item>
+    <item type="fraction" format="string" name="voice_title">Изменение голоса</item>
+    <item type="fraction" format="string" name="voice_share">Поделиться</item>
+    <item type="fraction" format="string" name="customize">Настроить эту страницу</item>
+    <item type="fraction" format="string" name="together_title">Звук нескольких приложений сразу</item>
+    <item type="fraction" format="string" name="add_app_plus">+ Добавить приложение</item>
+    <item type="fraction" format="string" name="save_preset">Сохранить как пресет</item>
+    <item type="fraction" format="string" name="color_hint">#RRGGBB</item>
+    <item type="fraction" format="string" name="keep_both">Оставить оба</item>
+    <item type="fraction" format="string" name="devices">Мои устройства</item>
+    <item type="fraction" format="string" name="next_preset">Следующий пресет</item>
+    <item type="fraction" format="string" name="too_loud">Слишком громко</item>
+    <item type="fraction" format="string" name="cant_hear">Не слышно</item>
+    <item type="fraction" format="string" name="confirm_off_title">Выключить DownBooster?</item>
+    <item type="fraction" format="string" name="preset_tile">Пресет эквалайзера</item>
+    <item type="fraction" format="string" name="controls_title">Кнопки и жесты</item>
+    <item type="fraction" format="string" name="side_title">Сравнение динамика и наушников</item>
+    <item type="fraction" format="string" name="shortcut_toggle">Вкл. или выкл.</item>
+    <item type="fraction" format="string" name="widget_small">DownBooster, малый</item>
+    <item type="fraction" format="string" name="widget_small_about">Включает и выключает усиление</item>
+    <item type="fraction" format="string" name="widget_large">DownBooster, большой</item>
+    <item type="fraction" format="string" name="widget_large_about">Усиление, пресеты и быстрая помощь</item>
+    <item type="fraction" format="string" name="widget_light">DownBooster, индикатор лимитера</item>
+    <item type="fraction" format="string" name="widget_light_about">Зелёный, жёлтый или красный: насколько сильно работает лимитер</item>
+    <item type="fraction" format="string" name="song_access">DownBooster: когда кончится песня?</item>
+    <item type="fraction" format="string" name="undo">Отменить</item>
+    <item type="fraction" format="string" name="tool_points">Точные точки</item>
+    <item type="fraction" format="string" name="correction">Коррекция наушников</item>
+    <item type="fraction" format="string" name="guided_title">Улучшить звук шаг за шагом</item>
+    <item type="fraction" format="string" name="preset_search">Название или звук, например «тёплый»</item>
+    <item type="fraction" format="string" name="preset_more">Ещё</item>
+    <item type="fraction" format="string" name="preset_all">Все</item>
+    <item type="fraction" format="string" name="preset_move">Переместить</item>
+    <item type="fraction" format="string" name="preset_export">Экспортировать</item>
+    <item type="fraction" format="string" name="rules_title">Сцены, правила и детский замок</item>
+    <item type="fraction" format="string" name="changed_title">Изменённые настройки</item>
+    <item type="fraction" format="string" name="no_sound">Почему нет звука?</item>
+    <item type="fraction" format="string" name="shape_title">Тонкая настройка звука</item>
+    <item type="fraction" format="string" name="tools_title">Звуковые инструменты</item>
 </resources>

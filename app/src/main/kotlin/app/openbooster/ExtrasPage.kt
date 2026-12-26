@@ -157,7 +157,7 @@ abstract class ExtrasPage : SafetyPage() {
             choice(card, R.string.knob_sound, KnobSound.LABELS.indices.toList(), { Looks.knobSound }, {
                 Looks.knobSound = it
                 KnobSound.turned(this) // To try it.
-            }) { say(KnobSound.LABELS.getOrElse(it) { R.string.off }) }
+            }) { say(KnobSound.LABELS.getOrElse(it) { R.fraction.off }) }
             note(card, R.string.knob_sound_hint)
             toggle(card, R.string.stats, { Looks.stats }) {
                 if (it) Stats.start() else Stats.stop()

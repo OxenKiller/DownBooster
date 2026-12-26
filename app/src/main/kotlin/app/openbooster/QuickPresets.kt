@@ -20,7 +20,7 @@ object QuickPresets {
     /** The name of the preset in use. */
     fun current(c: Context): String {
         val words = Language.wrap(c)
-        if (!Booster.sound.eqOn) return words.say(R.string.off)
+        if (!Booster.sound.eqOn) return words.say(R.fraction.off)
         return Presets.now(words, curve())?.name ?: words.say(R.string.preset_custom)
     }
 
@@ -29,7 +29,7 @@ object QuickPresets {
         val all = all(c)
         val chosen = chosen(all)
         val cycle = all.filter { it.id in chosen }.distinctBy { it.applied } // Two alike would hold it up.
-        if (cycle.isEmpty()) return QuickAction.tell(c, if (all.isEmpty()) R.string.eq_missing else R.string.preset_none)
+        if (cycle.isEmpty()) return QuickAction.tell(c, if (all.isEmpty()) R.fraction.eq_missing else R.string.preset_none)
         val now = curve()
         val at = cycle.indexOfFirst { it.isNow(now) }
         val new = cycle[if (at >= 0) Math.floorMod(at + by, cycle.size) else if (by > 0) 0 else cycle.lastIndex]
@@ -40,14 +40,14 @@ object QuickPresets {
     /** Lets the user choose which ones take part. */
     fun choose(screen: PageActivity) {
         val all = all(screen)
-        if (all.isEmpty()) return QuickAction.tell(screen, R.string.eq_missing)
+        if (all.isEmpty()) return QuickAction.tell(screen, R.fraction.eq_missing)
         val keys = chosen(all).toMutableSet()
         val dialog = Ask(screen)
             .setTitle(R.string.preset_cycle)
             .setMultiChoiceItems(all.map { it.name }.toTypedArray(), BooleanArray(all.size) { all[it].id in keys }) { _, i, on ->
                 if (on) keys += all[i].id else keys -= all[i].id
             }
-            .setPositiveButton(R.string.save) { _, _ -> save(keys) }
+            .setPositiveButton(screen.say(R.fraction.save)) { _, _ -> save(keys) }
             .setNegativeButton(android.R.string.cancel, null)
         with(screen) { dialog.showHere() }
     }

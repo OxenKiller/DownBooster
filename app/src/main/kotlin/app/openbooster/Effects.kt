@@ -20,7 +20,7 @@ import kotlin.math.pow
 import kotlin.math.sqrt
 
 enum class Kind(val label: Int) {
-    BOOST(R.string.boost), EQUALIZER(R.string.equalizer), BASS(R.string.bass), SURROUND(R.string.surround)
+    BOOST(R.fraction.boost), EQUALIZER(R.fraction.equalizer), BASS(R.string.bass), SURROUND(R.string.surround)
 }
 
 enum class Problem(val text: Int) {
@@ -493,7 +493,7 @@ class Effects(private val session: Int = 0, private val onProblem: () -> Unit) {
 
         /** Why this phone can't do an effect, as a text to show, or null when it can. */
         fun missing(kind: Kind): Int? = when {
-            kind == Kind.EQUALIZER -> R.string.eq_missing.takeIf { bands == null }
+            kind == Kind.EQUALIZER -> R.fraction.eq_missing.takeIf { bands == null }
             AudioEffect.EFFECT_TYPE_DYNAMICS_PROCESSING in types -> null // It can do them all.
             kind == Kind.SURROUND && AudioEffect.EFFECT_TYPE_VIRTUALIZER !in types -> R.string.no_surround
             kind == Kind.BASS && AudioEffect.EFFECT_TYPE_BASS_BOOST !in types -> R.string.no_bass

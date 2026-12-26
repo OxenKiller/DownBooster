@@ -29,7 +29,7 @@ class Setting<T>(
 
 /** The settings that can be explained, compared with a new installation and put back one by one. */
 object Catalog {
-    private val onOff: Context.(Boolean) -> String = { say(if (it) R.string.yes_on else R.string.off) }
+    private val onOff: Context.(Boolean) -> String = { say(if (it) R.string.yes_on else R.fraction.off) }
     private val db: Context.(Int) -> String = { say(R.string.db, it.toFloat()) }
     private val number: Context.(Int) -> String = { it.toString() }
     private fun oneOf(names: Int): Context.(Int) -> String = { list(names).getOrNull(it) ?: it.toString() }
@@ -73,12 +73,12 @@ object Catalog {
         Setting("language", R.string.language, R.string.help_language, Language.SYSTEM, Language::chosen, { c, tag -> Language.choose(c, tag) }, {
             if (it == Language.SYSTEM) say(R.string.system_language) else Language.name(it)
         }),
-        Setting("theme", R.string.theme, R.string.help_theme, Theme.BLACK_RED, Theme::chosen, Theme::choose, { say(it.label) }, Theme.entries.filter { it.available && it != Theme.OWN }),
+        Setting("theme", R.fraction.theme, R.string.help_theme, Theme.BLACK_RED, Theme::chosen, Theme::choose, { say(it.label) }, Theme.entries.filter { it.available && it != Theme.OWN }),
         level("vibration", R.string.vibration, R.string.help_vibration, 2, { Booster.vibration }, { Booster.changeSettings(vibration = it) }, oneOf(R.array.vibration_levels)),
         switch("simple_mode", R.string.simple_mode, R.string.simple_hint, false, { Options.simple }) { Options.simple = it },
         switch("calm", R.string.calm, R.string.calm_hint, false, { Options.calm }) { Options.calm = it },
         level("shape_rest_after", R.string.shape_rest_after, R.string.shape_rest_about, 0, { Comfort.restAfter }, { Comfort.restAfter = it }) {
-            if (it > 0) say(R.string.shape_rest_minutes, it) else say(R.string.off)
+            if (it > 0) say(R.string.shape_rest_minutes, it) else say(R.fraction.off)
         },
         switch("shape_slow_rise", R.string.shape_slow_rise, R.string.shape_slow_rise_about, false, { Comfort.slowRise }) { Comfort.slowRise = it },
         switch("high_contrast", R.string.high_contrast, R.string.help_high_contrast, false, { Looks.sharp }) { Looks.sharp = it },
@@ -96,19 +96,19 @@ object Catalog {
         },
         level("eq_size", R.string.eq_size, R.string.help_eq_size, 1, { Options.eqSize }, { Options.eqSize = it }, oneOf(R.array.panel_sizes)),
         switch("per_app", R.string.per_app, R.string.per_app_hint, false, { Booster.perApp }) { Booster.changeApps(perApp = it) },
-        switch("boost_others", R.string.boost_others, R.string.boost_others_hint, true, { Booster.boostOthers }) { Booster.changeApps(boostOthers = it) },
+        switch("boost_others", R.fraction.boost_others, R.string.boost_others_hint, true, { Booster.boostOthers }) { Booster.changeApps(boostOthers = it) },
         switch("dual", R.string.dual, R.string.dual_hint, true, { Options.dualSlider }) { Options.dualSlider = it },
         level("look_color", R.string.look_color, R.string.help_panel_look, 0, { Options.panelColor }, { Options.panelColor = it }, oneOf(R.array.panel_colors)),
         level("look_light", R.string.look_light, R.string.help_panel_look, 1, { Options.panelLight }, { Options.panelLight = it }, oneOf(R.array.panel_lights)),
         level("look_texture", R.string.look_texture, R.string.help_panel_look, 0, { Options.panelTexture }, { Options.panelTexture = it }, oneOf(R.array.panel_textures)),
         level("look_size", R.string.look_size, R.string.help_panel_look, 1, { Options.panelSize }, { Options.panelSize = it }, oneOf(R.array.panel_sizes)),
         level("look_side", R.string.look_side, R.string.help_panel_look, 0, { Options.panelSide }, { Options.panelSide = it }, oneOf(R.array.panel_sides)),
-        level("listen", R.string.listen, R.string.listen_hint, 0, { RuleHabits.listenMinutes }, { RuleHabits.listenMinutes = it }) { if (it > 0) say(R.string.minutes, it) else say(R.string.off) },
+        level("listen", R.string.listen, R.string.listen_hint, 0, { RuleHabits.listenMinutes }, { RuleHabits.listenMinutes = it }) { if (it > 0) say(R.string.minutes, it) else say(R.fraction.off) },
         switch("shape_clearer", R.string.shape_clearer, R.string.shape_clearer_about, true, { Comfort.clearer }) { Comfort.clearer = it },
         switch("shape_fuller", R.string.shape_fuller, R.string.shape_fuller_about, false, { Comfort.fuller }) { Comfort.fuller = it },
         switch("call_pause", R.string.call_pause, R.string.call_pause_hint, false, { RuleHabits.pauseInCalls }) { RuleHabits.pauseInCalls = it },
         switch("volume_boost", R.string.volume_boost, R.string.volume_boost_hint, false, { RuleHabits.boostPerVolume }) { RuleHabits.boostPerVolume = it; if (!it) RuleHabits.forgetBoosts() },
-        level("idle", R.string.idle, null, 0, { RuleHabits.idleAction }, { RuleHabits.idleAction = it }) { say(listOf(R.string.off, R.string.idle_remind, R.string.idle_off).getOrElse(it) { R.string.off }) },
+        level("idle", R.string.idle, null, 0, { RuleHabits.idleAction }, { RuleHabits.idleAction = it }) { say(listOf(R.fraction.off, R.string.idle_remind, R.string.idle_off).getOrElse(it) { R.fraction.off }) },
         level("idle_after", R.string.idle_after, null, 30, { RuleHabits.idleMinutes }, { RuleHabits.idleMinutes = it }) { say(R.string.minutes, it) },
         Setting("knob_style", R.string.knob_style, null, KnobStyle.PLAIN, { Looks.knob }, { _, value -> Looks.knob = value }, { say(it.label) }, KnobStyle.entries),
         Setting("spectrum_style", R.string.spectrum_style, R.string.spectrum_style_hint, SpectrumStyle.BARS, { Looks.spectrum }, { _, value -> Looks.spectrum = value }, { say(it.label) }),
@@ -118,7 +118,7 @@ object Catalog {
         switch("seasons", R.string.seasons, R.string.seasons_hint, false, { Looks.seasons }) { Looks.seasons = it },
         switch("intro", R.string.intro, null, false, { Looks.intro }) { Looks.intro = it },
         Setting("eleven", R.string.eleven, R.string.eleven_hint, false, { Looks.eleven }, { c, on -> Looks.eleven = on; BoosterWidget.refresh(c) }, onOff, listOf(false, true)),
-        level("knob_sound", R.string.knob_sound, R.string.knob_sound_hint, 0, { Looks.knobSound }, { Looks.knobSound = it }) { say(KnobSound.LABELS.getOrElse(it) { R.string.off }) },
+        level("knob_sound", R.string.knob_sound, R.string.knob_sound_hint, 0, { Looks.knobSound }, { Looks.knobSound = it }) { say(KnobSound.LABELS.getOrElse(it) { R.fraction.off }) },
         switch("confetti", R.string.confetti, null, false, { Looks.confetti }) { Looks.confetti = it },
         switch("timer_song", R.string.timer_song, R.string.timer_song_hint, false, { Options.timerSong }) { Options.timerSong = it },
         switch("haiku", R.string.haiku, R.string.haiku_hint, false, { Looks.haiku }) { Looks.haiku = it },
@@ -157,7 +157,7 @@ object Catalog {
         val sound = Booster.sound
         fun percent(value: Int) = c.say(R.string.percent, value)
         val now = listOf(
-            R.string.boost to c.say(R.string.db, sound.boost), R.string.eq_switch to c.onOff(sound.eqOn),
+            R.fraction.boost to c.say(R.string.db, sound.boost), R.fraction.eq_switch to c.onOff(sound.eqOn),
             R.string.bass to percent(sound.bass), R.string.sub_bass to percent(sound.subBass), R.string.surround to percent(sound.surround),
             R.string.clear_voices to c.onOff(sound.clearVoices),
             R.string.balance to when {
@@ -171,7 +171,7 @@ object Catalog {
         val settings = ALL.map {
             c.say(R.string.setting, c.say(it.title), it.value(c)) + if (it.changed(c)) " " + c.say(R.string.normally, it.standard(c)) else ""
         }
-        return (listOf(c.say(R.string.sound_for, c.say(Booster.output.label))) + now + listOfNotNull(curve) + "" + c.say(R.string.settings) + settings).joinToString("\n")
+        return (listOf(c.say(R.string.sound_for, c.say(Booster.output.label))) + now + listOfNotNull(curve) + "" + c.say(R.fraction.settings) + settings).joinToString("\n")
     }
 }
 

@@ -1,74 +1,74 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="boost">增强</string>
-    <string name="equalizer">均衡器</string>
-    <string name="settings">设置</string>
-    <string name="back">返回</string>
-    <string name="off">关闭</string>
-    <string name="previous">上一首</string>
-    <string name="play">播放或暂停</string>
-    <string name="next">下一首</string>
-    <string name="band_previous">较低频段</string>
-    <string name="band_next">较高频段</string>
-    <string name="band_down">降低频段</string>
-    <string name="band_up">提高频段</string>
-    <string name="presets">预设</string>
-    <string name="save">保存</string>
-    <string name="quieter">调低</string>
-    <string name="louder">调高</string>
-    <string name="widget_description">在主屏幕上调整增强</string>
-    <string name="eq_missing">这部手机没有 DownBooster 可以使用的均衡器。</string>
-    <string name="check">测试</string>
-    <string name="limit_note">大多数音乐已接近最大响度，因此超过 +12 dB 的增强主要对音量小的内容有用。</string>
-    <string name="mute">静音</string>
-    <string name="max">最大</string>
-    <string name="eq_switch">均衡器和低音</string>
-    <string name="delete">删除</string>
-    <string name="theme">主题</string>
-    <string name="panel">声音面板</string>
-    <string name="close">关闭</string>
-    <string name="keys_label">DownBooster 音量键</string>
-    <string name="keys_description">让音量键打开 DownBooster 的滑块并控制音乐。只处理音量键，无法读取你的屏幕，也不会向任何地方发送内容。</string>
-    <string name="apps_title">各应用的音量和增强</string>
-    <string name="boost_others">增强所有其他应用</string>
-    <string name="panel_title">声音面板和音量键</string>
-    <string name="vibe_title">振动模式</string>
-    <string name="voice_title">变声器</string>
-    <string name="voice_share">分享</string>
-    <string name="customize">自定义此页面</string>
-    <string name="together_title">同时播放多个应用</string>
-    <string name="add_app_plus">+ 添加应用</string>
-    <string name="save_preset">另存为预设</string>
-    <string name="color_hint">#RRGGBB</string>
-    <string name="keep_both">两个都保留</string>
-    <string name="devices">我的设备</string>
-    <string name="next_preset">下一个预设</string>
-    <string name="too_loud">太响了</string>
-    <string name="cant_hear">听不清</string>
-    <string name="confirm_off_title">要关闭 DownBooster 吗？</string>
-    <string name="preset_tile">均衡器预设</string>
-    <string name="controls_title">按钮和手势</string>
-    <string name="side_title">扬声器和耳机对比</string>
-    <string name="shortcut_toggle">开或关</string>
-    <string name="widget_small">DownBooster（小）</string>
-    <string name="widget_small_about">开启和关闭增强</string>
-    <string name="widget_large">DownBooster（大）</string>
-    <string name="widget_large_about">增强、预设和快速帮助</string>
-    <string name="widget_light">DownBooster 限幅器指示灯</string>
-    <string name="widget_light_about">绿、黄或红：限幅器的工作强度</string>
-    <string name="song_access">DownBooster：歌曲何时结束？</string>
-    <string name="undo">撤消</string>
-    <string name="tool_points">精确控制点</string>
-    <string name="correction">耳机校正</string>
-    <string name="guided_title">一步步改善声音</string>
-    <string name="preset_search">搜索名称或音色，如“温暖”</string>
-    <string name="preset_more">更多</string>
-    <string name="preset_all">全部</string>
-    <string name="preset_move">移动</string>
-    <string name="preset_export">导出</string>
-    <string name="rules_title">场景、规则和儿童锁</string>
-    <string name="changed_title">已更改的设置</string>
-    <string name="no_sound">为什么没有声音？</string>
-    <string name="shape_title">微调声音</string>
-    <string name="tools_title">声音工具</string>
+    <item type="fraction" format="string" name="boost">增强</item>
+    <item type="fraction" format="string" name="equalizer">均衡器</item>
+    <item type="fraction" format="string" name="settings">设置</item>
+    <item type="fraction" format="string" name="back">返回</item>
+    <item type="fraction" format="string" name="off">关闭</item>
+    <item type="fraction" format="string" name="previous">上一首</item>
+    <item type="fraction" format="string" name="play">播放或暂停</item>
+    <item type="fraction" format="string" name="next">下一首</item>
+    <item type="fraction" format="string" name="band_previous">较低频段</item>
+    <item type="fraction" format="string" name="band_next">较高频段</item>
+    <item type="fraction" format="string" name="band_down">降低频段</item>
+    <item type="fraction" format="string" name="band_up">提高频段</item>
+    <item type="fraction" format="string" name="presets">预设</item>
+    <item type="fraction" format="string" name="save">保存</item>
+    <item type="fraction" format="string" name="quieter">调低</item>
+    <item type="fraction" format="string" name="louder">调高</item>
+    <item type="fraction" format="string" name="widget_description">在主屏幕上调整增强</item>
+    <item type="fraction" format="string" name="eq_missing">这部手机没有 DownBooster 可以使用的均衡器。</item>
+    <item type="fraction" format="string" name="check">测试</item>
+    <item type="fraction" format="string" name="limit_note">大多数音乐已接近最大响度，因此超过 +12 dB 的增强主要对音量小的内容有用。</item>
+    <item type="fraction" format="string" name="mute">静音</item>
+    <item type="fraction" format="string" name="max">最大</item>
+    <item type="fraction" format="string" name="eq_switch">均衡器和低音</item>
+    <item type="fraction" format="string" name="delete">删除</item>
+    <item type="fraction" format="string" name="theme">主题</item>
+    <item type="fraction" format="string" name="panel">声音面板</item>
+    <item type="fraction" format="string" name="close">关闭</item>
+    <item type="fraction" format="string" name="keys_label">DownBooster 音量键</item>
+    <item type="fraction" format="string" name="keys_description">让音量键打开 DownBooster 的滑块并控制音乐。只处理音量键，无法读取你的屏幕，也不会向任何地方发送内容。</item>
+    <item type="fraction" format="string" name="apps_title">各应用的音量和增强</item>
+    <item type="fraction" format="string" name="boost_others">增强所有其他应用</item>
+    <item type="fraction" format="string" name="panel_title">声音面板和音量键</item>
+    <item type="fraction" format="string" name="vibe_title">振动模式</item>
+    <item type="fraction" format="string" name="voice_title">变声器</item>
+    <item type="fraction" format="string" name="voice_share">分享</item>
+    <item type="fraction" format="string" name="customize">自定义此页面</item>
+    <item type="fraction" format="string" name="together_title">同时播放多个应用</item>
+    <item type="fraction" format="string" name="add_app_plus">+ 添加应用</item>
+    <item type="fraction" format="string" name="save_preset">另存为预设</item>
+    <item type="fraction" format="string" name="color_hint">#RRGGBB</item>
+    <item type="fraction" format="string" name="keep_both">两个都保留</item>
+    <item type="fraction" format="string" name="devices">我的设备</item>
+    <item type="fraction" format="string" name="next_preset">下一个预设</item>
+    <item type="fraction" format="string" name="too_loud">太响了</item>
+    <item type="fraction" format="string" name="cant_hear">听不清</item>
+    <item type="fraction" format="string" name="confirm_off_title">要关闭 DownBooster 吗？</item>
+    <item type="fraction" format="string" name="preset_tile">均衡器预设</item>
+    <item type="fraction" format="string" name="controls_title">按钮和手势</item>
+    <item type="fraction" format="string" name="side_title">扬声器和耳机对比</item>
+    <item type="fraction" format="string" name="shortcut_toggle">开或关</item>
+    <item type="fraction" format="string" name="widget_small">DownBooster（小）</item>
+    <item type="fraction" format="string" name="widget_small_about">开启和关闭增强</item>
+    <item type="fraction" format="string" name="widget_large">DownBooster（大）</item>
+    <item type="fraction" format="string" name="widget_large_about">增强、预设和快速帮助</item>
+    <item type="fraction" format="string" name="widget_light">DownBooster 限幅器指示灯</item>
+    <item type="fraction" format="string" name="widget_light_about">绿、黄或红：限幅器的工作强度</item>
+    <item type="fraction" format="string" name="song_access">DownBooster：歌曲何时结束？</item>
+    <item type="fraction" format="string" name="undo">撤消</item>
+    <item type="fraction" format="string" name="tool_points">精确控制点</item>
+    <item type="fraction" format="string" name="correction">耳机校正</item>
+    <item type="fraction" format="string" name="guided_title">一步步改善声音</item>
+    <item type="fraction" format="string" name="preset_search">搜索名称或音色，如“温暖”</item>
+    <item type="fraction" format="string" name="preset_more">更多</item>
+    <item type="fraction" format="string" name="preset_all">全部</item>
+    <item type="fraction" format="string" name="preset_move">移动</item>
+    <item type="fraction" format="string" name="preset_export">导出</item>
+    <item type="fraction" format="string" name="rules_title">场景、规则和儿童锁</item>
+    <item type="fraction" format="string" name="changed_title">已更改的设置</item>
+    <item type="fraction" format="string" name="no_sound">为什么没有声音？</item>
+    <item type="fraction" format="string" name="shape_title">微调声音</item>
+    <item type="fraction" format="string" name="tools_title">声音工具</item>
 </resources>

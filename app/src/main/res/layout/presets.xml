@@ -9,14 +9,14 @@
     <!-- Takes the first focus, or the keyboard would open for the search field. -->
     <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:focusableInTouchMode="true" android:gravity="center_vertical" android:minHeight="48dp" android:orientation="horizontal">
 
-        <TextView android:id="@+id/preset_title" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:accessibilityHeading="true" android:fontFamily="sans-serif-medium" android:paddingStart="8dp" android:text="@string/presets" android:textColor="?attr/obText" android:textSize="20sp" />
+        <TextView android:id="@+id/preset_title" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:accessibilityHeading="true" android:fontFamily="sans-serif-medium" android:paddingStart="8dp" android:text="@fraction/presets" android:textColor="?attr/obText" android:textSize="20sp" />
 
-        <Button android:id="@+id/preset_save" style="@style/Quick" android:layout_width="wrap_content" android:layout_weight="0" android:autoSizeTextType="none" android:background="?android:selectableItemBackgroundBorderless" android:paddingHorizontal="12dp" android:text="@string/save_preset" android:textColor="?attr/obAccent" />
+        <Button android:id="@+id/preset_save" style="@style/Quick" android:layout_width="wrap_content" android:layout_weight="0" android:autoSizeTextType="none" android:background="?android:selectableItemBackgroundBorderless" android:paddingHorizontal="12dp" android:text="@fraction/save_preset" android:textColor="?attr/obAccent" />
 
-        <ImageButton android:id="@+id/preset_menu" android:layout_width="48dp" android:layout_height="48dp" android:background="?android:selectableItemBackgroundBorderless" android:contentDescription="@string/preset_more" android:src="@drawable/ic_p_more" android:tint="?attr/obText" />
+        <ImageButton android:id="@+id/preset_menu" android:layout_width="48dp" android:layout_height="48dp" android:background="?android:selectableItemBackgroundBorderless" android:contentDescription="@fraction/preset_more" android:src="@drawable/ic_p_more" android:tint="?attr/obText" />
     </LinearLayout>
 
-    <EditText android:id="@+id/preset_search" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginHorizontal="4dp" android:hint="@string/preset_search" android:imeOptions="actionSearch|flagNoExtractUi" android:importantForAutofill="no" android:inputType="text" android:maxLength="60" android:minHeight="48dp" android:textColor="?attr/obText" android:textColorHint="?attr/obTextDim" android:textSize="15sp" />
+    <EditText android:id="@+id/preset_search" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginHorizontal="4dp" android:hint="@fraction/preset_search" android:imeOptions="actionSearch|flagNoExtractUi" android:importantForAutofill="no" android:inputType="text" android:maxLength="60" android:minHeight="48dp" android:textColor="?attr/obText" android:textColorHint="?attr/obTextDim" android:textSize="15sp" />
 
     <app.openbooster.PresetList android:id="@+id/preset_list" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:clipToPadding="false" android:divider="@null" android:dividerHeight="0dp" android:drawSelectorOnTop="true" android:listSelector="?android:selectableItemBackground" android:paddingVertical="4dp" />
 
@@ -24,15 +24,15 @@
 
         <TextView android:id="@+id/preset_undo_text" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:ellipsize="end" android:maxLines="2" android:paddingStart="8dp" android:textColor="?attr/obText" android:textSize="15sp" />
 
-        <Button android:id="@+id/preset_undo" style="@style/Quick" android:layout_width="wrap_content" android:layout_weight="0" android:autoSizeTextType="none" android:background="?android:selectableItemBackgroundBorderless" android:paddingHorizontal="12dp" android:text="@string/undo" android:textColor="?attr/obAccent" />
+        <Button android:id="@+id/preset_undo" style="@style/Quick" android:layout_width="wrap_content" android:layout_weight="0" android:autoSizeTextType="none" android:background="?android:selectableItemBackgroundBorderless" android:paddingHorizontal="12dp" android:text="@fraction/undo" android:textColor="?attr/obAccent" />
     </LinearLayout>
 
     <LinearLayout android:id="@+id/preset_actions" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:baselineAligned="false" android:orientation="horizontal" android:visibility="gone">
-        <Button android:id="@+id/preset_all" style="@style/Quick" android:text="@string/preset_all" />
-        <Button android:id="@+id/preset_move" style="@style/Quick" android:text="@string/preset_move" />
-        <Button android:id="@+id/preset_export" style="@style/Quick" android:text="@string/preset_export" />
-        <Button android:id="@+id/preset_delete" style="@style/Quick" android:text="@string/delete" />
+        <Button android:id="@+id/preset_all" style="@style/Quick" android:text="@fraction/preset_all" />
+        <Button android:id="@+id/preset_move" style="@style/Quick" android:text="@fraction/preset_move" />
+        <Button android:id="@+id/preset_export" style="@style/Quick" android:text="@fraction/preset_export" />
+        <Button android:id="@+id/preset_delete" style="@style/Quick" android:text="@fraction/delete" />
     </LinearLayout>
 
-    <Button android:id="@+id/preset_close" style="@style/Quick" android:layout_width="match_parent" android:layout_weight="0" android:layout_marginTop="12dp" android:text="@string/close" />
+    <Button android:id="@+id/preset_close" style="@style/Quick" android:layout_width="match_parent" android:layout_weight="0" android:layout_marginTop="12dp" android:text="@fraction/close" />
 </LinearLayout>

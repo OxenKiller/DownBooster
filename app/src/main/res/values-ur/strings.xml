@@ -1,74 +1,74 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="boost">بوسٹ</string>
-    <string name="equalizer">ایکولائزر</string>
-    <string name="settings">ترتیبات</string>
-    <string name="back">واپس</string>
-    <string name="off">آف</string>
-    <string name="previous">پچھلا گانا</string>
-    <string name="play">چلائیں یا روکیں</string>
-    <string name="next">اگلا گانا</string>
-    <string name="band_previous">نچلا بینڈ</string>
-    <string name="band_next">اونچا بینڈ</string>
-    <string name="band_down">بینڈ کم کریں</string>
-    <string name="band_up">بینڈ بڑھائیں</string>
-    <string name="presets">پری سیٹس</string>
-    <string name="save">محفوظ کریں</string>
-    <string name="quieter">آہستہ</string>
-    <string name="louder">تیز</string>
-    <string name="widget_description">ہوم اسکرین سے بوسٹ بدلیں</string>
-    <string name="eq_missing">اس فون میں ایسا ایکولائزر نہیں جسے DownBooster استعمال کر سکے۔</string>
-    <string name="check">جانچ</string>
-    <string name="limit_note">زیادہ تر موسیقی پہلے ہی حد کے قریب ہوتی ہے، اس لیے ⁦+12 dB⁩ سے زیادہ بوسٹ بنیادی طور پر دھیمی آواز میں مدد دیتا ہے۔</string>
-    <string name="mute">خاموش</string>
-    <string name="max">میکس</string>
-    <string name="eq_switch">ایکولائزر اور بیس</string>
-    <string name="delete">حذف کریں</string>
-    <string name="theme">تھیم</string>
-    <string name="panel">ساؤنڈ پینل</string>
-    <string name="close">بند کریں</string>
-    <string name="keys_label">‏DownBooster والیوم بٹن</string>
-    <string name="keys_description">والیوم بٹنوں کو DownBooster کے سلائیڈرز کھولنے اور موسیقی کنٹرول کرنے دیتا ہے۔ یہ صرف والیوم بٹن سنبھالتا ہے۔ یہ آپ کی اسکرین نہیں پڑھ سکتا اور کہیں کچھ نہیں بھیجتا۔</string>
-    <string name="apps_title">ہر ایپ کا والیوم اور بوسٹ</string>
-    <string name="boost_others">باقی تمام ایپس بوسٹ کریں</string>
-    <string name="panel_title">ساؤنڈ پینل اور والیوم بٹن</string>
-    <string name="vibe_title">تھرتھراہٹ کے نمونے</string>
-    <string name="voice_title">آواز بدلیں</string>
-    <string name="voice_share">شیئر کریں</string>
-    <string name="customize">یہ صفحہ اپنی مرضی سے بنائیں</string>
-    <string name="together_title">ایک ساتھ کئی ایپس چلائیں</string>
-    <string name="add_app_plus">+ ایپ شامل کریں</string>
-    <string name="save_preset">پری سیٹ کے طور پر محفوظ کریں</string>
-    <string name="color_hint">#RRGGBB</string>
-    <string name="keep_both">دونوں رکھیں</string>
-    <string name="devices">میرے آلات</string>
-    <string name="next_preset">اگلا پری سیٹ</string>
-    <string name="too_loud">بہت تیز ہے</string>
-    <string name="cant_hear">سنائی نہیں دیتا</string>
-    <string name="confirm_off_title">‏DownBooster آف کریں؟</string>
-    <string name="preset_tile">ایکولائزر پری سیٹ</string>
-    <string name="controls_title">بٹن اور اشارے</string>
-    <string name="side_title">اسپیکر اور ہیڈفون کا موازنہ</string>
-    <string name="shortcut_toggle">آن یا آف</string>
-    <string name="widget_small">‏DownBooster، چھوٹا</string>
-    <string name="widget_small_about">بوسٹ کو آن اور آف کرتا ہے</string>
-    <string name="widget_large">‏DownBooster، بڑا</string>
-    <string name="widget_large_about">بوسٹ، پری سیٹس اور فوری مدد</string>
-    <string name="widget_light">‏DownBooster، لمیٹر کی بتی</string>
-    <string name="widget_light_about">سبز، پیلا یا سرخ: لمیٹر کتنا کام کر رہا ہے</string>
-    <string name="song_access">‏DownBooster: گانا کب ختم ہو گا؟</string>
-    <string name="undo">کالعدم کریں</string>
-    <string name="tool_points">درست پوائنٹس</string>
-    <string name="correction">ہیڈفون کی اصلاح</string>
-    <string name="guided_title">آواز قدم بہ قدم بہتر بنائیں</string>
-    <string name="preset_search">نام یا آواز تلاش کریں، جیسے گرم</string>
-    <string name="preset_more">مزید</string>
-    <string name="preset_all">سب</string>
-    <string name="preset_move">منتقل کریں</string>
-    <string name="preset_export">برآمد کریں</string>
-    <string name="rules_title">سین، اصول اور چائلڈ لاک</string>
-    <string name="changed_title">بدلی ہوئی ترتیبات</string>
-    <string name="no_sound">آواز کیوں نہیں آ رہی؟</string>
-    <string name="shape_title">آواز باریکی سے سیٹ کریں</string>
-    <string name="tools_title">آواز کے ٹولز</string>
+    <item type="fraction" format="string" name="boost">بوسٹ</item>
+    <item type="fraction" format="string" name="equalizer">ایکولائزر</item>
+    <item type="fraction" format="string" name="settings">ترتیبات</item>
+    <item type="fraction" format="string" name="back">واپس</item>
+    <item type="fraction" format="string" name="off">آف</item>
+    <item type="fraction" format="string" name="previous">پچھلا گانا</item>
+    <item type="fraction" format="string" name="play">چلائیں یا روکیں</item>
+    <item type="fraction" format="string" name="next">اگلا گانا</item>
+    <item type="fraction" format="string" name="band_previous">نچلا بینڈ</item>
+    <item type="fraction" format="string" name="band_next">اونچا بینڈ</item>
+    <item type="fraction" format="string" name="band_down">بینڈ کم کریں</item>
+    <item type="fraction" format="string" name="band_up">بینڈ بڑھائیں</item>
+    <item type="fraction" format="string" name="presets">پری سیٹس</item>
+    <item type="fraction" format="string" name="save">محفوظ کریں</item>
+    <item type="fraction" format="string" name="quieter">آہستہ</item>
+    <item type="fraction" format="string" name="louder">تیز</item>
+    <item type="fraction" format="string" name="widget_description">ہوم اسکرین سے بوسٹ بدلیں</item>
+    <item type="fraction" format="string" name="eq_missing">اس فون میں ایسا ایکولائزر نہیں جسے DownBooster استعمال کر سکے۔</item>
+    <item type="fraction" format="string" name="check">جانچ</item>
+    <item type="fraction" format="string" name="limit_note">زیادہ تر موسیقی پہلے ہی حد کے قریب ہوتی ہے، اس لیے ⁦+12 dB⁩ سے زیادہ بوسٹ بنیادی طور پر دھیمی آواز میں مدد دیتا ہے۔</item>
+    <item type="fraction" format="string" name="mute">خاموش</item>
+    <item type="fraction" format="string" name="max">میکس</item>
+    <item type="fraction" format="string" name="eq_switch">ایکولائزر اور بیس</item>
+    <item type="fraction" format="string" name="delete">حذف کریں</item>
+    <item type="fraction" format="string" name="theme">تھیم</item>
+    <item type="fraction" format="string" name="panel">ساؤنڈ پینل</item>
+    <item type="fraction" format="string" name="close">بند کریں</item>
+    <item type="fraction" format="string" name="keys_label">‏DownBooster والیوم بٹن</item>
+    <item type="fraction" format="string" name="keys_description">والیوم بٹنوں کو DownBooster کے سلائیڈرز کھولنے اور موسیقی کنٹرول کرنے دیتا ہے۔ یہ صرف والیوم بٹن سنبھالتا ہے۔ یہ آپ کی اسکرین نہیں پڑھ سکتا اور کہیں کچھ نہیں بھیجتا۔</item>
+    <item type="fraction" format="string" name="apps_title">ہر ایپ کا والیوم اور بوسٹ</item>
+    <item type="fraction" format="string" name="boost_others">باقی تمام ایپس بوسٹ کریں</item>
+    <item type="fraction" format="string" name="panel_title">ساؤنڈ پینل اور والیوم بٹن</item>
+    <item type="fraction" format="string" name="vibe_title">تھرتھراہٹ کے نمونے</item>
+    <item type="fraction" format="string" name="voice_title">آواز بدلیں</item>
+    <item type="fraction" format="string" name="voice_share">شیئر کریں</item>
+    <item type="fraction" format="string" name="customize">یہ صفحہ اپنی مرضی سے بنائیں</item>
+    <item type="fraction" format="string" name="together_title">ایک ساتھ کئی ایپس چلائیں</item>
+    <item type="fraction" format="string" name="add_app_plus">+ ایپ شامل کریں</item>
+    <item type="fraction" format="string" name="save_preset">پری سیٹ کے طور پر محفوظ کریں</item>
+    <item type="fraction" format="string" name="color_hint">#RRGGBB</item>
+    <item type="fraction" format="string" name="keep_both">دونوں رکھیں</item>
+    <item type="fraction" format="string" name="devices">میرے آلات</item>
+    <item type="fraction" format="string" name="next_preset">اگلا پری سیٹ</item>
+    <item type="fraction" format="string" name="too_loud">بہت تیز ہے</item>
+    <item type="fraction" format="string" name="cant_hear">سنائی نہیں دیتا</item>
+    <item type="fraction" format="string" name="confirm_off_title">‏DownBooster آف کریں؟</item>
+    <item type="fraction" format="string" name="preset_tile">ایکولائزر پری سیٹ</item>
+    <item type="fraction" format="string" name="controls_title">بٹن اور اشارے</item>
+    <item type="fraction" format="string" name="side_title">اسپیکر اور ہیڈفون کا موازنہ</item>
+    <item type="fraction" format="string" name="shortcut_toggle">آن یا آف</item>
+    <item type="fraction" format="string" name="widget_small">‏DownBooster، چھوٹا</item>
+    <item type="fraction" format="string" name="widget_small_about">بوسٹ کو آن اور آف کرتا ہے</item>
+    <item type="fraction" format="string" name="widget_large">‏DownBooster، بڑا</item>
+    <item type="fraction" format="string" name="widget_large_about">بوسٹ، پری سیٹس اور فوری مدد</item>
+    <item type="fraction" format="string" name="widget_light">‏DownBooster، لمیٹر کی بتی</item>
+    <item type="fraction" format="string" name="widget_light_about">سبز، پیلا یا سرخ: لمیٹر کتنا کام کر رہا ہے</item>
+    <item type="fraction" format="string" name="song_access">‏DownBooster: گانا کب ختم ہو گا؟</item>
+    <item type="fraction" format="string" name="undo">کالعدم کریں</item>
+    <item type="fraction" format="string" name="tool_points">درست پوائنٹس</item>
+    <item type="fraction" format="string" name="correction">ہیڈفون کی اصلاح</item>
+    <item type="fraction" format="string" name="guided_title">آواز قدم بہ قدم بہتر بنائیں</item>
+    <item type="fraction" format="string" name="preset_search">نام یا آواز تلاش کریں، جیسے گرم</item>
+    <item type="fraction" format="string" name="preset_more">مزید</item>
+    <item type="fraction" format="string" name="preset_all">سب</item>
+    <item type="fraction" format="string" name="preset_move">منتقل کریں</item>
+    <item type="fraction" format="string" name="preset_export">برآمد کریں</item>
+    <item type="fraction" format="string" name="rules_title">سین، اصول اور چائلڈ لاک</item>
+    <item type="fraction" format="string" name="changed_title">بدلی ہوئی ترتیبات</item>
+    <item type="fraction" format="string" name="no_sound">آواز کیوں نہیں آ رہی؟</item>
+    <item type="fraction" format="string" name="shape_title">آواز باریکی سے سیٹ کریں</item>
+    <item type="fraction" format="string" name="tools_title">آواز کے ٹولز</item>
 </resources>

@@ -1,74 +1,74 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="boost">Kuchaytirish</string>
-    <string name="equalizer">Ekvalayzer</string>
-    <string name="settings">Sozlamalar</string>
-    <string name="back">Orqaga</string>
-    <string name="off">Oʻchiq</string>
-    <string name="previous">Oldingi trek</string>
-    <string name="play">Ijro yoki pauza</string>
-    <string name="next">Keyingi trek</string>
-    <string name="band_previous">Pastroq chastota</string>
-    <string name="band_next">Yuqoriroq chastota</string>
-    <string name="band_down">Chastotani pasaytirish</string>
-    <string name="band_up">Chastotani koʻtarish</string>
-    <string name="presets">Tayyor sozlamalar</string>
-    <string name="save">Saqlash</string>
-    <string name="quieter">Pastroq</string>
-    <string name="louder">Balandroq</string>
-    <string name="widget_description">Kuchaytirishni bosh ekrandan oʻzgartiring</string>
-    <string name="eq_missing">Bu telefonda DownBooster foydalana oladigan ekvalayzer yoʻq.</string>
-    <string name="check">Sinov</string>
-    <string name="limit_note">Koʻp musiqa allaqachon eng yuqori darajaga yaqin, shuning uchun +12 dB dan ortigʻi asosan past tovushlarga yordam beradi.</string>
-    <string name="mute">Ovozsiz</string>
-    <string name="max">Maks.</string>
-    <string name="eq_switch">Ekvalayzer va bas</string>
-    <string name="delete">Oʻchirib tashlash</string>
-    <string name="theme">Mavzu</string>
-    <string name="panel">Tovush paneli</string>
-    <string name="close">Yopish</string>
-    <string name="keys_label">DownBooster tovush tugmalari</string>
-    <string name="keys_description">Tovush tugmalari bilan DownBooster slayderlarini ochish va musiqani boshqarish imkonini beradi. Faqat tovush tugmalarini boshqaradi. Ekraningizni oʻqiy olmaydi va hech qayerga hech narsa yubormaydi.</string>
-    <string name="apps_title">Har bir ilova uchun tovush va kuchaytirish</string>
-    <string name="boost_others">Qolgan barcha ilovalarni kuchaytirish</string>
-    <string name="panel_title">Tovush paneli va tovush tugmalari</string>
-    <string name="vibe_title">Tebranish naqshlari</string>
-    <string name="voice_title">Ovoz oʻzgartirgich</string>
-    <string name="voice_share">Ulashish</string>
-    <string name="customize">Bu sahifani moslash</string>
-    <string name="together_title">Bir nechta ilovani birga ijro etish</string>
-    <string name="add_app_plus">+ Ilova qoʻshish</string>
-    <string name="save_preset">Sozlama sifatida saqlash</string>
-    <string name="color_hint">#RRGGBB</string>
-    <string name="keep_both">Ikkalasini qoldirish</string>
-    <string name="devices">Qurilmalarim</string>
-    <string name="next_preset">Keyingi sozlama</string>
-    <string name="too_loud">Juda baland</string>
-    <string name="cant_hear">Eshitilmayapti</string>
-    <string name="confirm_off_title">DownBooster oʻchirilsinmi?</string>
-    <string name="preset_tile">Ekvalayzer sozlamasi</string>
-    <string name="controls_title">Tugmalar va imo-ishoralar</string>
-    <string name="side_title">Karnay va quloqchin taqqoslanishi</string>
-    <string name="shortcut_toggle">Yoqiq yoki oʻchiq</string>
-    <string name="widget_small">DownBooster, kichik</string>
-    <string name="widget_small_about">Kuchaytirishni yoqadi va oʻchiradi</string>
-    <string name="widget_large">DownBooster, katta</string>
-    <string name="widget_large_about">Kuchaytirish, sozlamalar, tezkor yordam</string>
-    <string name="widget_light">DownBooster, cheklagich chirogʻi</string>
-    <string name="widget_light_about">Yashil, sariq yoki qizil: cheklagich qanchalik ishlayapti</string>
-    <string name="song_access">DownBooster: qoʻshiq qachon tugaydi?</string>
-    <string name="undo">Bekor qilish</string>
-    <string name="tool_points">Aniq nuqtalar</string>
-    <string name="correction">Quloqchin tuzatishi</string>
-    <string name="guided_title">Tovushni qadamma-qadam yaxshilash</string>
-    <string name="preset_search">Nom yoki tovushni qidiring, masalan iliq</string>
-    <string name="preset_more">Yana</string>
-    <string name="preset_all">Hammasi</string>
-    <string name="preset_move">Koʻchirish</string>
-    <string name="preset_export">Eksport qilish</string>
-    <string name="rules_title">Sahnalar, qoidalar va bolalar qulfi</string>
-    <string name="changed_title">Oʻzgartirilgan sozlamalar</string>
-    <string name="no_sound">Nega tovush yoʻq?</string>
-    <string name="shape_title">Tovushni nozik sozlash</string>
-    <string name="tools_title">Tovush vositalari</string>
+    <item type="fraction" format="string" name="boost">Kuchaytirish</item>
+    <item type="fraction" format="string" name="equalizer">Ekvalayzer</item>
+    <item type="fraction" format="string" name="settings">Sozlamalar</item>
+    <item type="fraction" format="string" name="back">Orqaga</item>
+    <item type="fraction" format="string" name="off">Oʻchiq</item>
+    <item type="fraction" format="string" name="previous">Oldingi trek</item>
+    <item type="fraction" format="string" name="play">Ijro yoki pauza</item>
+    <item type="fraction" format="string" name="next">Keyingi trek</item>
+    <item type="fraction" format="string" name="band_previous">Pastroq chastota</item>
+    <item type="fraction" format="string" name="band_next">Yuqoriroq chastota</item>
+    <item type="fraction" format="string" name="band_down">Chastotani pasaytirish</item>
+    <item type="fraction" format="string" name="band_up">Chastotani koʻtarish</item>
+    <item type="fraction" format="string" name="presets">Tayyor sozlamalar</item>
+    <item type="fraction" format="string" name="save">Saqlash</item>
+    <item type="fraction" format="string" name="quieter">Pastroq</item>
+    <item type="fraction" format="string" name="louder">Balandroq</item>
+    <item type="fraction" format="string" name="widget_description">Kuchaytirishni bosh ekrandan oʻzgartiring</item>
+    <item type="fraction" format="string" name="eq_missing">Bu telefonda DownBooster foydalana oladigan ekvalayzer yoʻq.</item>
+    <item type="fraction" format="string" name="check">Sinov</item>
+    <item type="fraction" format="string" name="limit_note">Koʻp musiqa allaqachon eng yuqori darajaga yaqin, shuning uchun +12 dB dan ortigʻi asosan past tovushlarga yordam beradi.</item>
+    <item type="fraction" format="string" name="mute">Ovozsiz</item>
+    <item type="fraction" format="string" name="max">Maks.</item>
+    <item type="fraction" format="string" name="eq_switch">Ekvalayzer va bas</item>
+    <item type="fraction" format="string" name="delete">Oʻchirib tashlash</item>
+    <item type="fraction" format="string" name="theme">Mavzu</item>
+    <item type="fraction" format="string" name="panel">Tovush paneli</item>
+    <item type="fraction" format="string" name="close">Yopish</item>
+    <item type="fraction" format="string" name="keys_label">DownBooster tovush tugmalari</item>
+    <item type="fraction" format="string" name="keys_description">Tovush tugmalari bilan DownBooster slayderlarini ochish va musiqani boshqarish imkonini beradi. Faqat tovush tugmalarini boshqaradi. Ekraningizni oʻqiy olmaydi va hech qayerga hech narsa yubormaydi.</item>
+    <item type="fraction" format="string" name="apps_title">Har bir ilova uchun tovush va kuchaytirish</item>
+    <item type="fraction" format="string" name="boost_others">Qolgan barcha ilovalarni kuchaytirish</item>
+    <item type="fraction" format="string" name="panel_title">Tovush paneli va tovush tugmalari</item>
+    <item type="fraction" format="string" name="vibe_title">Tebranish naqshlari</item>
+    <item type="fraction" format="string" name="voice_title">Ovoz oʻzgartirgich</item>
+    <item type="fraction" format="string" name="voice_share">Ulashish</item>
+    <item type="fraction" format="string" name="customize">Bu sahifani moslash</item>
+    <item type="fraction" format="string" name="together_title">Bir nechta ilovani birga ijro etish</item>
+    <item type="fraction" format="string" name="add_app_plus">+ Ilova qoʻshish</item>
+    <item type="fraction" format="string" name="save_preset">Sozlama sifatida saqlash</item>
+    <item type="fraction" format="string" name="color_hint">#RRGGBB</item>
+    <item type="fraction" format="string" name="keep_both">Ikkalasini qoldirish</item>
+    <item type="fraction" format="string" name="devices">Qurilmalarim</item>
+    <item type="fraction" format="string" name="next_preset">Keyingi sozlama</item>
+    <item type="fraction" format="string" name="too_loud">Juda baland</item>
+    <item type="fraction" format="string" name="cant_hear">Eshitilmayapti</item>
+    <item type="fraction" format="string" name="confirm_off_title">DownBooster oʻchirilsinmi?</item>
+    <item type="fraction" format="string" name="preset_tile">Ekvalayzer sozlamasi</item>
+    <item type="fraction" format="string" name="controls_title">Tugmalar va imo-ishoralar</item>
+    <item type="fraction" format="string" name="side_title">Karnay va quloqchin taqqoslanishi</item>
+    <item type="fraction" format="string" name="shortcut_toggle">Yoqiq yoki oʻchiq</item>
+    <item type="fraction" format="string" name="widget_small">DownBooster, kichik</item>
+    <item type="fraction" format="string" name="widget_small_about">Kuchaytirishni yoqadi va oʻchiradi</item>
+    <item type="fraction" format="string" name="widget_large">DownBooster, katta</item>
+    <item type="fraction" format="string" name="widget_large_about">Kuchaytirish, sozlamalar, tezkor yordam</item>
+    <item type="fraction" format="string" name="widget_light">DownBooster, cheklagich chirogʻi</item>
+    <item type="fraction" format="string" name="widget_light_about">Yashil, sariq yoki qizil: cheklagich qanchalik ishlayapti</item>
+    <item type="fraction" format="string" name="song_access">DownBooster: qoʻshiq qachon tugaydi?</item>
+    <item type="fraction" format="string" name="undo">Bekor qilish</item>
+    <item type="fraction" format="string" name="tool_points">Aniq nuqtalar</item>
+    <item type="fraction" format="string" name="correction">Quloqchin tuzatishi</item>
+    <item type="fraction" format="string" name="guided_title">Tovushni qadamma-qadam yaxshilash</item>
+    <item type="fraction" format="string" name="preset_search">Nom yoki tovushni qidiring, masalan iliq</item>
+    <item type="fraction" format="string" name="preset_more">Yana</item>
+    <item type="fraction" format="string" name="preset_all">Hammasi</item>
+    <item type="fraction" format="string" name="preset_move">Koʻchirish</item>
+    <item type="fraction" format="string" name="preset_export">Eksport qilish</item>
+    <item type="fraction" format="string" name="rules_title">Sahnalar, qoidalar va bolalar qulfi</item>
+    <item type="fraction" format="string" name="changed_title">Oʻzgartirilgan sozlamalar</item>
+    <item type="fraction" format="string" name="no_sound">Nega tovush yoʻq?</item>
+    <item type="fraction" format="string" name="shape_title">Tovushni nozik sozlash</item>
+    <item type="fraction" format="string" name="tools_title">Tovush vositalari</item>
 </resources>

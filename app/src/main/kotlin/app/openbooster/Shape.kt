@@ -9,7 +9,7 @@ import kotlin.math.pow
 
 /** What to do about the difference between quiet and loud. Only one makes sense at a time. */
 enum class Leveling(val label: Int, val about: Int) {
-    OFF(R.string.off, R.string.shape_level_off_about),
+    OFF(R.fraction.off, R.string.shape_level_off_about),
     VOICES_LIGHT(R.string.shape_level_voices_light, R.string.shape_level_voices_light_about),
     /** The only one until 4.6.1. Still saved as [Sound.voices]. */
     VOICES(R.string.shape_level_voices, R.string.clear_voices_about),
@@ -54,7 +54,7 @@ fun Sound.leapFrom(before: Sound): Float {
     return maxOf(0.0, lifts(inUse).zip(lifts(before.inUse)) { new, old -> new - old }.max()).toFloat()
 }
 
-enum class Cleanup(val label: Int) { OFF(R.string.off), RUMBLE(R.string.shape_cleanup_rumble), OLD(R.string.shape_cleanup_old) }
+enum class Cleanup(val label: Int) { OFF(R.fraction.off), RUMBLE(R.string.shape_cleanup_rumble), OLD(R.string.shape_cleanup_old) }
 
 /** How hard the limiter works, which keeps loud moments from crackling. [shiftDb] moves where it starts. */
 enum class Limiting(val label: Int, val shiftDb: Float, val ratio: Float, val attack: Float, val release: Float) {

@@ -72,7 +72,7 @@ class Panel(private val base: Context, private val type: Int, private val onHide
             PixelFormat.TRANSLUCENT,
         ).apply {
             gravity = Gravity.CENTER_VERTICAL or if (onLeft) Gravity.LEFT else Gravity.RIGHT
-            title = context.say(R.string.panel)
+            title = context.say(R.fraction.panel)
             windowAnimations = if (Stillness.wanted()) 0 else if (onLeft) R.style.PanelLeftMotion else R.style.PanelRightMotion
         }
         val frame = Frame(context)
@@ -262,11 +262,11 @@ class Panel(private val base: Context, private val type: Int, private val onHide
             curve.isEnabled = Booster.sound.eqOn
             curve.alpha = if (curve.isEnabled) 1f else 0.4f
         }
-        val preset = action(R.string.next_preset) { QuickPresets.step(base) }
+        val preset = action(R.fraction.next_preset) { QuickPresets.step(base) }
         preset.countEveryTap()
         updates += {
             preset.text = QuickPresets.current(context)
-            preset.contentDescription = context.say(R.string.setting, context.say(R.string.next_preset), preset.text)
+            preset.contentDescription = context.say(R.string.setting, context.say(R.fraction.next_preset), preset.text)
         }
         all.addView(curve, LinearLayout.LayoutParams(dp((220 * scale).toInt()), dp((110 * scale).toInt())).apply {
             topMargin = dp(8)
@@ -337,7 +337,7 @@ class Panel(private val base: Context, private val type: Int, private val onHide
         val max = Booster.maxBoost * 2
         var wanted = 0
         return column(
-            context.say(R.string.boost), context.getDrawable(R.drawable.ic_boost), true,
+            context.say(R.fraction.boost), context.getDrawable(R.drawable.ic_boost), true,
             iconHint = context.say(R.string.pause_boost),
             onIcon = { if (Booster.on) Booster.compare(!Booster.bypassed) else Booster.start(base) },
             onRelease = {

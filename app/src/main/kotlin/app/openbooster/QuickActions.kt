@@ -19,8 +19,8 @@ import android.widget.Toast
 
 /** Something done with one gesture: a double tap on the floating button or both volume keys. */
 enum class QuickAction(val label: Int) {
-    NONE(R.string.quick_none), PAUSE(R.string.pause_boost), PLAY(R.string.play), MUTE(R.string.quick_mute),
-    PRESET(R.string.next_preset), TOO_LOUD(R.string.too_loud), CANT_HEAR(R.string.cant_hear);
+    NONE(R.string.quick_none), PAUSE(R.string.pause_boost), PLAY(R.fraction.play), MUTE(R.string.quick_mute),
+    PRESET(R.fraction.next_preset), TOO_LOUD(R.fraction.too_loud), CANT_HEAR(R.fraction.cant_hear);
 
     fun run(c: Context) {
         when (this) {
@@ -146,7 +146,7 @@ class ConfirmOffActivity : SeeThroughActivity() {
             return finish()
         }
         dialog = Ask(this)
-            .setTitle(say(R.string.confirm_off_title))
+            .setTitle(say(R.fraction.confirm_off_title))
             .setMessage(say(R.string.confirm_off_message))
             .setPositiveButton(R.string.turn_off) { _, _ -> Booster.turnOff() }
             .setNegativeButton(android.R.string.cancel, null)

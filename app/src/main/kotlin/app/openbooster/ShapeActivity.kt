@@ -9,7 +9,7 @@ class ShapeActivity : PageActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        val page = openPage(R.string.shape_title)
+        val page = openPage(R.fraction.shape_title)
         if (!Effects.canClearVoices) {
             note(page, R.string.shape_missing)
             return
@@ -147,6 +147,6 @@ class ShapeActivity : PageActivity() {
     }
 
     private companion object {
-        val SOFTEN = listOf(R.string.off, R.string.shape_light, R.string.shape_medium, R.string.shape_strong)
+        val SOFTEN = listOf(R.fraction.off, R.string.shape_light, R.string.shape_medium, R.string.shape_strong)
     }
 }

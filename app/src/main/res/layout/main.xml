@@ -17,15 +17,15 @@
 
         <FrameLayout android:layout_width="84dp" android:layout_height="wrap_content">
 
-            <ImageButton android:id="@+id/tab_settings" android:layout_width="48dp" android:layout_height="48dp" android:layout_gravity="end" android:background="?android:selectableItemBackgroundBorderless" android:contentDescription="@string/settings" android:src="@drawable/ic_gear" android:tint="@color/on_tab" />
+            <ImageButton android:id="@+id/tab_settings" android:layout_width="48dp" android:layout_height="48dp" android:layout_gravity="end" android:background="?android:selectableItemBackgroundBorderless" android:contentDescription="@fraction/settings" android:src="@drawable/ic_gear" android:tint="@color/on_tab" />
         </FrameLayout>
     </LinearLayout>
 
     <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:baselineAligned="false" android:orientation="horizontal" android:paddingHorizontal="16dp">
 
-        <Button android:id="@+id/tab_boost" style="@style/Tab" android:text="@string/boost" />
-        <Button android:id="@+id/tab_eq" style="@style/Tab" android:text="@string/equalizer" />
-        <Button android:id="@+id/tab_check" style="@style/Tab" android:text="@string/check" />
+        <Button android:id="@+id/tab_boost" style="@style/Tab" android:text="@fraction/boost" />
+        <Button android:id="@+id/tab_eq" style="@style/Tab" android:text="@fraction/equalizer" />
+        <Button android:id="@+id/tab_check" style="@style/Tab" android:text="@fraction/check" />
     </LinearLayout>
 
     <TextView
@@ -49,15 +49,15 @@
 
             <LinearLayout android:id="@+id/page_boost" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
                 <LinearLayout android:id="@+id/section_knob" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
-                <app.openbooster.KnobView android:id="@+id/boost_dial" android:layout_width="match_parent" android:layout_height="@dimen/boost_height" android:layout_marginTop="8dp" android:contentDescription="@string/boost" />
-                <app.openbooster.LevelBar android:id="@+id/boost" android:layout_width="match_parent" android:layout_height="@dimen/boost_height" android:layout_marginTop="8dp" android:contentDescription="@string/boost" />
-                <TextView android:id="@+id/limit_note" style="@style/Note" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/limit_note" />
+                <app.openbooster.KnobView android:id="@+id/boost_dial" android:layout_width="match_parent" android:layout_height="@dimen/boost_height" android:layout_marginTop="8dp" android:contentDescription="@fraction/boost" />
+                <app.openbooster.LevelBar android:id="@+id/boost" android:layout_width="match_parent" android:layout_height="@dimen/boost_height" android:layout_marginTop="8dp" android:contentDescription="@fraction/boost" />
+                <TextView android:id="@+id/limit_note" style="@style/Note" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@fraction/limit_note" />
                 </LinearLayout>
                 <app.openbooster.SpectrumView android:id="@+id/spectrum" android:layout_width="match_parent" android:layout_height="64dp" android:importantForAccessibility="no" android:visibility="gone" />
                 <LinearLayout android:id="@+id/section_quick" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
                     <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:baselineAligned="false" android:orientation="horizontal">
                         <Space android:layout_width="0dp" android:layout_height="1dp" android:layout_weight="1" />
-                        <Button android:id="@+id/q0" style="@style/Round" android:text="@string/mute" />
+                        <Button android:id="@+id/q0" style="@style/Round" android:text="@fraction/mute" />
                         <Space android:layout_width="0dp" android:layout_height="1dp" android:layout_weight="1" />
                         <Button android:id="@+id/q30" style="@style/Round" android:text="30%" />
                         <Space android:layout_width="0dp" android:layout_height="1dp" android:layout_weight="1" />
@@ -74,7 +74,7 @@
                         <Space android:layout_width="0dp" android:layout_height="1dp" android:layout_weight="1" />
                         <Button android:id="@+id/q175" style="@style/Round" android:text="175%" />
                         <Space android:layout_width="0dp" android:layout_height="1dp" android:layout_weight="1" />
-                        <Button android:id="@+id/q200" style="@style/Round" android:text="@string/max" />
+                        <Button android:id="@+id/q200" style="@style/Round" android:text="@fraction/max" />
                         <Space android:layout_width="0dp" android:layout_height="1dp" android:layout_weight="1" />
                     </LinearLayout>
                 </LinearLayout>
@@ -86,7 +86,7 @@
                 <LinearLayout android:id="@+id/section_alarm" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
                 <LinearLayout android:id="@+id/section_presets" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
 
-                <Button android:id="@+id/customize" style="@style/Quick" android:layout_width="match_parent" android:layout_weight="0" android:layout_marginTop="24dp" android:background="?android:selectableItemBackground" android:text="@string/customize" android:textColor="?attr/obTextDim" />
+                <Button android:id="@+id/customize" style="@style/Quick" android:layout_width="match_parent" android:layout_weight="0" android:layout_marginTop="24dp" android:background="?android:selectableItemBackground" android:text="@fraction/customize" android:textColor="?attr/obTextDim" />
             </LinearLayout>
 
             <!-- Made when it is first opened, so that the app starts faster. -->
@@ -105,9 +105,9 @@
         <TextView android:id="@+id/player_text" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:ellipsize="end" android:gravity="center_vertical" android:maxLines="3" android:minHeight="48dp" android:textColor="?attr/obText" android:textSize="15sp" />
 
         <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:gravity="center_vertical" android:layoutDirection="ltr" android:orientation="horizontal">
-            <ImageButton android:id="@+id/previous" style="@style/PlayerButton" android:contentDescription="@string/previous" android:src="@drawable/ic_previous" />
-            <ImageButton android:id="@+id/play" style="@style/PlayerButton" android:background="@drawable/round" android:contentDescription="@string/play" android:src="@drawable/ic_play" />
-            <ImageButton android:id="@+id/next" style="@style/PlayerButton" android:contentDescription="@string/next" android:src="@drawable/ic_next" />
+            <ImageButton android:id="@+id/previous" style="@style/PlayerButton" android:contentDescription="@fraction/previous" android:src="@drawable/ic_previous" />
+            <ImageButton android:id="@+id/play" style="@style/PlayerButton" android:background="@drawable/round" android:contentDescription="@fraction/play" android:src="@drawable/ic_play" />
+            <ImageButton android:id="@+id/next" style="@style/PlayerButton" android:contentDescription="@fraction/next" android:src="@drawable/ic_next" />
         </LinearLayout>
     </LinearLayout>
 </LinearLayout>

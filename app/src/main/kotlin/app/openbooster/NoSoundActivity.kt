@@ -31,7 +31,7 @@ class NoSoundActivity : PageActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        val page = openPage(R.string.no_sound)
+        val page = openPage(R.fraction.no_sound)
         note(page, R.string.no_sound_hint)
         list = LinearLayout(this).apply {
             orientation = LinearLayout.VERTICAL
@@ -132,7 +132,7 @@ class NoSoundActivity : PageActivity() {
             this += Cause(say(R.string.ns_low), say(R.string.ns_volume_fix, SOME_PERCENT).takeIf { !audio.isVolumeFixed }) { setVolume(some) }
         }
         if (on && Booster.perApp) Booster.apps.filterValues { it.volume == 0 }.keys.forEach { app ->
-            this += Cause(say(R.string.ns_app, Apps.name(this@NoSoundActivity, app)), say(R.string.apps_title)) { open(AppsActivity::class.java) }
+            this += Cause(say(R.string.ns_app, Apps.name(this@NoSoundActivity, app)), say(R.fraction.apps_title)) { open(AppsActivity::class.java) }
         }
         if (on && sound.balance.let { it <= -ONE_SIDE || it >= ONE_SIDE }) {
             this += Cause(say(if (sound.balance < 0) R.string.ns_left_only else R.string.ns_right_only), say(R.string.ns_balance_fix)) { set(Booster.sound.copy(balance = 0)) }

@@ -1,74 +1,74 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="boost">Zesílení</string>
-    <string name="equalizer">Ekvalizér</string>
-    <string name="settings">Nastavení</string>
-    <string name="back">Zpět</string>
-    <string name="off">Vypnuto</string>
-    <string name="previous">Předchozí skladba</string>
-    <string name="play">Přehrát nebo pozastavit</string>
-    <string name="next">Další skladba</string>
-    <string name="band_previous">Nižší pásmo</string>
-    <string name="band_next">Vyšší pásmo</string>
-    <string name="band_down">Ubrat pásmo</string>
-    <string name="band_up">Přidat pásmo</string>
-    <string name="presets">Předvolby</string>
-    <string name="save">Uložit</string>
-    <string name="quieter">Tišeji</string>
-    <string name="louder">Hlasitěji</string>
-    <string name="widget_description">Měňte zesílení z domovské obrazovky</string>
-    <string name="eq_missing">Tento telefon nemá ekvalizér, který by DownBooster mohl použít.</string>
-    <string name="check">Test</string>
-    <string name="limit_note">Většina hudby je už blízko maxima, takže zesílení nad +12 dB pomáhá hlavně tichému zvuku.</string>
-    <string name="mute">Ztlumit</string>
-    <string name="max">Max.</string>
-    <string name="eq_switch">Ekvalizér a basy</string>
-    <string name="delete">Smazat</string>
-    <string name="theme">Motiv</string>
-    <string name="panel">Panel zvuku</string>
-    <string name="close">Zavřít</string>
-    <string name="keys_label">Tlačítka hlasitosti DownBooster</string>
-    <string name="keys_description">Umožní tlačítkům hlasitosti otevírat posuvníky DownBooster a ovládat hudbu. Zpracovává jen tlačítka hlasitosti. Nemůže číst obrazovku a nikam nic neposílá.</string>
-    <string name="apps_title">Hlasitost a zesílení podle aplikace</string>
-    <string name="boost_others">Zesilovat všechny ostatní aplikace</string>
-    <string name="panel_title">Panel zvuku a tlačítka hlasitosti</string>
-    <string name="vibe_title">Vzory vibrací</string>
-    <string name="voice_title">Měnič hlasu</string>
-    <string name="voice_share">Sdílet</string>
-    <string name="customize">Přizpůsobit tuto stránku</string>
-    <string name="together_title">Přehrávat více aplikací najednou</string>
-    <string name="add_app_plus">+ Přidat aplikaci</string>
-    <string name="save_preset">Uložit jako předvolbu</string>
-    <string name="color_hint">#RRGGBB</string>
-    <string name="keep_both">Nechat obojí</string>
-    <string name="devices">Moje zařízení</string>
-    <string name="next_preset">Další předvolba</string>
-    <string name="too_loud">Moc hlasité</string>
-    <string name="cant_hear">Neslyším</string>
-    <string name="confirm_off_title">Vypnout DownBooster?</string>
-    <string name="preset_tile">Předvolba ekvalizéru</string>
-    <string name="controls_title">Tlačítka a gesta</string>
-    <string name="side_title">Porovnání reproduktoru a sluchátek</string>
-    <string name="shortcut_toggle">Zapnout či vypnout</string>
-    <string name="widget_small">DownBooster, malý</string>
-    <string name="widget_small_about">Zapíná a vypíná zesílení</string>
-    <string name="widget_large">DownBooster, velký</string>
-    <string name="widget_large_about">Zesílení, předvolby a rychlá pomoc</string>
-    <string name="widget_light">DownBooster, kontrolka limiteru</string>
-    <string name="widget_light_about">Zelená, žlutá nebo červená: jak moc limiter pracuje</string>
-    <string name="song_access">DownBooster: kdy skladba skončí?</string>
-    <string name="undo">Zpět</string>
-    <string name="tool_points">Přesné body</string>
-    <string name="correction">Korekce sluchátek</string>
-    <string name="guided_title">Vylepšit zvuk krok za krokem</string>
-    <string name="preset_search">Hledat název nebo zvuk, třeba teplý</string>
-    <string name="preset_more">Více</string>
-    <string name="preset_all">Vše</string>
-    <string name="preset_move">Přesunout</string>
-    <string name="preset_export">Exportovat</string>
-    <string name="rules_title">Scény, pravidla a dětský zámek</string>
-    <string name="changed_title">Změněná nastavení</string>
-    <string name="no_sound">Proč není slyšet zvuk?</string>
-    <string name="shape_title">Doladit zvuk</string>
-    <string name="tools_title">Zvukové nástroje</string>
+    <item type="fraction" format="string" name="boost">Zesílení</item>
+    <item type="fraction" format="string" name="equalizer">Ekvalizér</item>
+    <item type="fraction" format="string" name="settings">Nastavení</item>
+    <item type="fraction" format="string" name="back">Zpět</item>
+    <item type="fraction" format="string" name="off">Vypnuto</item>
+    <item type="fraction" format="string" name="previous">Předchozí skladba</item>
+    <item type="fraction" format="string" name="play">Přehrát nebo pozastavit</item>
+    <item type="fraction" format="string" name="next">Další skladba</item>
+    <item type="fraction" format="string" name="band_previous">Nižší pásmo</item>
+    <item type="fraction" format="string" name="band_next">Vyšší pásmo</item>
+    <item type="fraction" format="string" name="band_down">Ubrat pásmo</item>
+    <item type="fraction" format="string" name="band_up">Přidat pásmo</item>
+    <item type="fraction" format="string" name="presets">Předvolby</item>
+    <item type="fraction" format="string" name="save">Uložit</item>
+    <item type="fraction" format="string" name="quieter">Tišeji</item>
+    <item type="fraction" format="string" name="louder">Hlasitěji</item>
+    <item type="fraction" format="string" name="widget_description">Měňte zesílení z domovské obrazovky</item>
+    <item type="fraction" format="string" name="eq_missing">Tento telefon nemá ekvalizér, který by DownBooster mohl použít.</item>
+    <item type="fraction" format="string" name="check">Test</item>
+    <item type="fraction" format="string" name="limit_note">Většina hudby je už blízko maxima, takže zesílení nad +12 dB pomáhá hlavně tichému zvuku.</item>
+    <item type="fraction" format="string" name="mute">Ztlumit</item>
+    <item type="fraction" format="string" name="max">Max.</item>
+    <item type="fraction" format="string" name="eq_switch">Ekvalizér a basy</item>
+    <item type="fraction" format="string" name="delete">Smazat</item>
+    <item type="fraction" format="string" name="theme">Motiv</item>
+    <item type="fraction" format="string" name="panel">Panel zvuku</item>
+    <item type="fraction" format="string" name="close">Zavřít</item>
+    <item type="fraction" format="string" name="keys_label">Tlačítka hlasitosti DownBooster</item>
+    <item type="fraction" format="string" name="keys_description">Umožní tlačítkům hlasitosti otevírat posuvníky DownBooster a ovládat hudbu. Zpracovává jen tlačítka hlasitosti. Nemůže číst obrazovku a nikam nic neposílá.</item>
+    <item type="fraction" format="string" name="apps_title">Hlasitost a zesílení podle aplikace</item>
+    <item type="fraction" format="string" name="boost_others">Zesilovat všechny ostatní aplikace</item>
+    <item type="fraction" format="string" name="panel_title">Panel zvuku a tlačítka hlasitosti</item>
+    <item type="fraction" format="string" name="vibe_title">Vzory vibrací</item>
+    <item type="fraction" format="string" name="voice_title">Měnič hlasu</item>
+    <item type="fraction" format="string" name="voice_share">Sdílet</item>
+    <item type="fraction" format="string" name="customize">Přizpůsobit tuto stránku</item>
+    <item type="fraction" format="string" name="together_title">Přehrávat více aplikací najednou</item>
+    <item type="fraction" format="string" name="add_app_plus">+ Přidat aplikaci</item>
+    <item type="fraction" format="string" name="save_preset">Uložit jako předvolbu</item>
+    <item type="fraction" format="string" name="color_hint">#RRGGBB</item>
+    <item type="fraction" format="string" name="keep_both">Nechat obojí</item>
+    <item type="fraction" format="string" name="devices">Moje zařízení</item>
+    <item type="fraction" format="string" name="next_preset">Další předvolba</item>
+    <item type="fraction" format="string" name="too_loud">Moc hlasité</item>
+    <item type="fraction" format="string" name="cant_hear">Neslyším</item>
+    <item type="fraction" format="string" name="confirm_off_title">Vypnout DownBooster?</item>
+    <item type="fraction" format="string" name="preset_tile">Předvolba ekvalizéru</item>
+    <item type="fraction" format="string" name="controls_title">Tlačítka a gesta</item>
+    <item type="fraction" format="string" name="side_title">Porovnání reproduktoru a sluchátek</item>
+    <item type="fraction" format="string" name="shortcut_toggle">Zapnout či vypnout</item>
+    <item type="fraction" format="string" name="widget_small">DownBooster, malý</item>
+    <item type="fraction" format="string" name="widget_small_about">Zapíná a vypíná zesílení</item>
+    <item type="fraction" format="string" name="widget_large">DownBooster, velký</item>
+    <item type="fraction" format="string" name="widget_large_about">Zesílení, předvolby a rychlá pomoc</item>
+    <item type="fraction" format="string" name="widget_light">DownBooster, kontrolka limiteru</item>
+    <item type="fraction" format="string" name="widget_light_about">Zelená, žlutá nebo červená: jak moc limiter pracuje</item>
+    <item type="fraction" format="string" name="song_access">DownBooster: kdy skladba skončí?</item>
+    <item type="fraction" format="string" name="undo">Zpět</item>
+    <item type="fraction" format="string" name="tool_points">Přesné body</item>
+    <item type="fraction" format="string" name="correction">Korekce sluchátek</item>
+    <item type="fraction" format="string" name="guided_title">Vylepšit zvuk krok za krokem</item>
+    <item type="fraction" format="string" name="preset_search">Hledat název nebo zvuk, třeba teplý</item>
+    <item type="fraction" format="string" name="preset_more">Více</item>
+    <item type="fraction" format="string" name="preset_all">Vše</item>
+    <item type="fraction" format="string" name="preset_move">Přesunout</item>
+    <item type="fraction" format="string" name="preset_export">Exportovat</item>
+    <item type="fraction" format="string" name="rules_title">Scény, pravidla a dětský zámek</item>
+    <item type="fraction" format="string" name="changed_title">Změněná nastavení</item>
+    <item type="fraction" format="string" name="no_sound">Proč není slyšet zvuk?</item>
+    <item type="fraction" format="string" name="shape_title">Doladit zvuk</item>
+    <item type="fraction" format="string" name="tools_title">Zvukové nástroje</item>
 </resources>

@@ -24,7 +24,7 @@
         android:layout_width="0dp"
         android:layout_height="match_parent"
         android:layout_weight="1"
-        android:contentDescription="@string/quieter"
+        android:contentDescription="@fraction/quieter"
         android:gravity="center"
         android:text="−"
         android:textColor="@color/text"
@@ -36,7 +36,7 @@
         android:layout_height="match_parent"
         android:layout_weight="1.4"
         android:gravity="center"
-        android:text="@string/off"
+        android:text="@fraction/off"
         android:textColor="@color/text"
         android:textSize="18sp" />
 
@@ -45,7 +45,7 @@
         android:layout_width="0dp"
         android:layout_height="match_parent"
         android:layout_weight="1"
-        android:contentDescription="@string/louder"
+        android:contentDescription="@fraction/louder"
         android:gravity="center"
         android:text="+"
         android:textColor="@color/text"

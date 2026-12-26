@@ -1,74 +1,74 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="boost">ブースト</string>
-    <string name="equalizer">イコライザー</string>
-    <string name="settings">設定</string>
-    <string name="back">戻る</string>
-    <string name="off">オフ</string>
-    <string name="previous">前の曲</string>
-    <string name="play">再生または一時停止</string>
-    <string name="next">次の曲</string>
-    <string name="band_previous">低い帯域</string>
-    <string name="band_next">高い帯域</string>
-    <string name="band_down">帯域を下げる</string>
-    <string name="band_up">帯域を上げる</string>
-    <string name="presets">プリセット</string>
-    <string name="save">保存</string>
-    <string name="quieter">小さく</string>
-    <string name="louder">大きく</string>
-    <string name="widget_description">ホーム画面からブーストを変更</string>
-    <string name="eq_missing">このスマートフォンには DownBooster が使えるイコライザーがありません。</string>
-    <string name="check">テスト</string>
-    <string name="limit_note">ほとんどの音楽はすでに最大に近いため、+12 dB を超えるブーストは主に小さい音に役立ちます。</string>
-    <string name="mute">ミュート</string>
-    <string name="max">最大</string>
-    <string name="eq_switch">イコライザーと低音</string>
-    <string name="delete">削除</string>
-    <string name="theme">テーマ</string>
-    <string name="panel">サウンドパネル</string>
-    <string name="close">閉じる</string>
-    <string name="keys_label">DownBooster 音量キー</string>
-    <string name="keys_description">音量キーで DownBooster のスライダーを開き、音楽を操作できるようにします。音量キーだけを扱います。画面を読み取ることはできず、どこにも何も送信しません。</string>
-    <string name="apps_title">アプリごとの音量とブースト</string>
-    <string name="boost_others">他のすべてのアプリをブースト</string>
-    <string name="panel_title">サウンドパネルと音量キー</string>
-    <string name="vibe_title">振動パターン</string>
-    <string name="voice_title">ボイスチェンジャー</string>
-    <string name="voice_share">共有</string>
-    <string name="customize">このページをカスタマイズ</string>
-    <string name="together_title">複数のアプリを同時に再生</string>
-    <string name="add_app_plus">+ アプリを追加</string>
-    <string name="save_preset">プリセットとして保存</string>
-    <string name="color_hint">#RRGGBB</string>
-    <string name="keep_both">両方使う</string>
-    <string name="devices">マイデバイス</string>
-    <string name="next_preset">次のプリセット</string>
-    <string name="too_loud">大きすぎ</string>
-    <string name="cant_hear">聞こえない</string>
-    <string name="confirm_off_title">DownBooster をオフにしますか？</string>
-    <string name="preset_tile">イコライザーのプリセット</string>
-    <string name="controls_title">ボタンとジェスチャー</string>
-    <string name="side_title">スピーカーとヘッドホンの比較</string>
-    <string name="shortcut_toggle">オン／オフ</string>
-    <string name="widget_small">DownBooster（小）</string>
-    <string name="widget_small_about">ブーストをオン／オフ</string>
-    <string name="widget_large">DownBooster（大）</string>
-    <string name="widget_large_about">ブースト、プリセット、クイックヘルプ</string>
-    <string name="widget_light">DownBooster リミッターランプ</string>
-    <string name="widget_light_about">緑・黄・赤：リミッターの働き具合</string>
-    <string name="song_access">DownBooster：曲はいつ終わる？</string>
-    <string name="undo">元に戻す</string>
-    <string name="tool_points">精密ポイント</string>
-    <string name="correction">ヘッドホン補正</string>
-    <string name="guided_title">音を少しずつ改善</string>
-    <string name="preset_search">名前や音の特徴で検索（例：温かい）</string>
-    <string name="preset_more">その他</string>
-    <string name="preset_all">すべて</string>
-    <string name="preset_move">移動</string>
-    <string name="preset_export">エクスポート</string>
-    <string name="rules_title">シーン、ルール、チャイルドロック</string>
-    <string name="changed_title">変更した設定</string>
-    <string name="no_sound">音が出ないのはなぜ？</string>
-    <string name="shape_title">音を微調整</string>
-    <string name="tools_title">サウンドツール</string>
+    <item type="fraction" format="string" name="boost">ブースト</item>
+    <item type="fraction" format="string" name="equalizer">イコライザー</item>
+    <item type="fraction" format="string" name="settings">設定</item>
+    <item type="fraction" format="string" name="back">戻る</item>
+    <item type="fraction" format="string" name="off">オフ</item>
+    <item type="fraction" format="string" name="previous">前の曲</item>
+    <item type="fraction" format="string" name="play">再生または一時停止</item>
+    <item type="fraction" format="string" name="next">次の曲</item>
+    <item type="fraction" format="string" name="band_previous">低い帯域</item>
+    <item type="fraction" format="string" name="band_next">高い帯域</item>
+    <item type="fraction" format="string" name="band_down">帯域を下げる</item>
+    <item type="fraction" format="string" name="band_up">帯域を上げる</item>
+    <item type="fraction" format="string" name="presets">プリセット</item>
+    <item type="fraction" format="string" name="save">保存</item>
+    <item type="fraction" format="string" name="quieter">小さく</item>
+    <item type="fraction" format="string" name="louder">大きく</item>
+    <item type="fraction" format="string" name="widget_description">ホーム画面からブーストを変更</item>
+    <item type="fraction" format="string" name="eq_missing">このスマートフォンには DownBooster が使えるイコライザーがありません。</item>
+    <item type="fraction" format="string" name="check">テスト</item>
+    <item type="fraction" format="string" name="limit_note">ほとんどの音楽はすでに最大に近いため、+12 dB を超えるブーストは主に小さい音に役立ちます。</item>
+    <item type="fraction" format="string" name="mute">ミュート</item>
+    <item type="fraction" format="string" name="max">最大</item>
+    <item type="fraction" format="string" name="eq_switch">イコライザーと低音</item>
+    <item type="fraction" format="string" name="delete">削除</item>
+    <item type="fraction" format="string" name="theme">テーマ</item>
+    <item type="fraction" format="string" name="panel">サウンドパネル</item>
+    <item type="fraction" format="string" name="close">閉じる</item>
+    <item type="fraction" format="string" name="keys_label">DownBooster 音量キー</item>
+    <item type="fraction" format="string" name="keys_description">音量キーで DownBooster のスライダーを開き、音楽を操作できるようにします。音量キーだけを扱います。画面を読み取ることはできず、どこにも何も送信しません。</item>
+    <item type="fraction" format="string" name="apps_title">アプリごとの音量とブースト</item>
+    <item type="fraction" format="string" name="boost_others">他のすべてのアプリをブースト</item>
+    <item type="fraction" format="string" name="panel_title">サウンドパネルと音量キー</item>
+    <item type="fraction" format="string" name="vibe_title">振動パターン</item>
+    <item type="fraction" format="string" name="voice_title">ボイスチェンジャー</item>
+    <item type="fraction" format="string" name="voice_share">共有</item>
+    <item type="fraction" format="string" name="customize">このページをカスタマイズ</item>
+    <item type="fraction" format="string" name="together_title">複数のアプリを同時に再生</item>
+    <item type="fraction" format="string" name="add_app_plus">+ アプリを追加</item>
+    <item type="fraction" format="string" name="save_preset">プリセットとして保存</item>
+    <item type="fraction" format="string" name="color_hint">#RRGGBB</item>
+    <item type="fraction" format="string" name="keep_both">両方使う</item>
+    <item type="fraction" format="string" name="devices">マイデバイス</item>
+    <item type="fraction" format="string" name="next_preset">次のプリセット</item>
+    <item type="fraction" format="string" name="too_loud">大きすぎ</item>
+    <item type="fraction" format="string" name="cant_hear">聞こえない</item>
+    <item type="fraction" format="string" name="confirm_off_title">DownBooster をオフにしますか？</item>
+    <item type="fraction" format="string" name="preset_tile">イコライザーのプリセット</item>
+    <item type="fraction" format="string" name="controls_title">ボタンとジェスチャー</item>
+    <item type="fraction" format="string" name="side_title">スピーカーとヘッドホンの比較</item>
+    <item type="fraction" format="string" name="shortcut_toggle">オン／オフ</item>
+    <item type="fraction" format="string" name="widget_small">DownBooster（小）</item>
+    <item type="fraction" format="string" name="widget_small_about">ブーストをオン／オフ</item>
+    <item type="fraction" format="string" name="widget_large">DownBooster（大）</item>
+    <item type="fraction" format="string" name="widget_large_about">ブースト、プリセット、クイックヘルプ</item>
+    <item type="fraction" format="string" name="widget_light">DownBooster リミッターランプ</item>
+    <item type="fraction" format="string" name="widget_light_about">緑・黄・赤：リミッターの働き具合</item>
+    <item type="fraction" format="string" name="song_access">DownBooster：曲はいつ終わる？</item>
+    <item type="fraction" format="string" name="undo">元に戻す</item>
+    <item type="fraction" format="string" name="tool_points">精密ポイント</item>
+    <item type="fraction" format="string" name="correction">ヘッドホン補正</item>
+    <item type="fraction" format="string" name="guided_title">音を少しずつ改善</item>
+    <item type="fraction" format="string" name="preset_search">名前や音の特徴で検索（例：温かい）</item>
+    <item type="fraction" format="string" name="preset_more">その他</item>
+    <item type="fraction" format="string" name="preset_all">すべて</item>
+    <item type="fraction" format="string" name="preset_move">移動</item>
+    <item type="fraction" format="string" name="preset_export">エクスポート</item>
+    <item type="fraction" format="string" name="rules_title">シーン、ルール、チャイルドロック</item>
+    <item type="fraction" format="string" name="changed_title">変更した設定</item>
+    <item type="fraction" format="string" name="no_sound">音が出ないのはなぜ？</item>
+    <item type="fraction" format="string" name="shape_title">音を微調整</item>
+    <item type="fraction" format="string" name="tools_title">サウンドツール</item>
 </resources>

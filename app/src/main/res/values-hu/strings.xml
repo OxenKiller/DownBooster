@@ -1,74 +1,74 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="boost">Erősítés</string>
-    <string name="equalizer">Hangszínszabályzó</string>
-    <string name="settings">Beállítások</string>
-    <string name="back">Vissza</string>
-    <string name="off">Ki</string>
-    <string name="previous">Előző szám</string>
-    <string name="play">Lejátszás vagy szünet</string>
-    <string name="next">Következő szám</string>
-    <string name="band_previous">Mélyebb sáv</string>
-    <string name="band_next">Magasabb sáv</string>
-    <string name="band_down">Sáv halkítása</string>
-    <string name="band_up">Sáv erősítése</string>
-    <string name="presets">Hangzások</string>
-    <string name="save">Mentés</string>
-    <string name="quieter">Halkabb</string>
-    <string name="louder">Hangosabb</string>
-    <string name="widget_description">Állítsd az erősítést a kezdőképernyőről</string>
-    <string name="eq_missing">Ezen a telefonon nincs olyan hangszínszabályzó, amelyet a DownBooster használni tud.</string>
-    <string name="check">Teszt</string>
-    <string name="limit_note">A legtöbb zene már a maximum közelében van, ezért +12 dB fölött az erősítés főleg a halk hangokon segít.</string>
-    <string name="mute">Némítás</string>
-    <string name="max">Max</string>
-    <string name="eq_switch">Hangszín és basszus</string>
-    <string name="delete">Törlés</string>
-    <string name="theme">Téma</string>
-    <string name="panel">Hangpanel</string>
-    <string name="close">Bezárás</string>
-    <string name="keys_label">DownBooster hangerőgombok</string>
-    <string name="keys_description">A hangerőgombokkal megnyithatod a DownBooster csúszkáit és vezérelheted a zenét. Csak a hangerőgombokat kezeli. Nem látja a képernyődet, és sehová sem küld semmit.</string>
-    <string name="apps_title">Hangerő és erősítés alkalmazásonként</string>
-    <string name="boost_others">Minden más alkalmazás erősítése</string>
-    <string name="panel_title">Hangpanel és hangerőgombok</string>
-    <string name="vibe_title">Rezgésminták</string>
-    <string name="voice_title">Hangváltoztató</string>
-    <string name="voice_share">Megosztás</string>
-    <string name="customize">Oldal testreszabása</string>
-    <string name="together_title">Több alkalmazás egyszerre</string>
-    <string name="add_app_plus">+ Alkalmazás hozzáadása</string>
-    <string name="save_preset">Mentés hangzásként</string>
-    <string name="color_hint">#RRGGBB</string>
-    <string name="keep_both">Maradjon mindkettő</string>
-    <string name="devices">Saját eszközök</string>
-    <string name="next_preset">Következő hangzás</string>
-    <string name="too_loud">Túl hangos</string>
-    <string name="cant_hear">Nem hallom</string>
-    <string name="confirm_off_title">Kikapcsolod a DownBoostert?</string>
-    <string name="preset_tile">Hangzás</string>
-    <string name="controls_title">Gombok és mozdulatok</string>
-    <string name="side_title">Hangszóró és fejhallgatók összevetve</string>
-    <string name="shortcut_toggle">Be vagy ki</string>
-    <string name="widget_small">DownBooster, kicsi</string>
-    <string name="widget_small_about">Be- és kikapcsolja az erősítést</string>
-    <string name="widget_large">DownBooster, nagy</string>
-    <string name="widget_large_about">Erősítés, hangzások és gyors segítség</string>
-    <string name="widget_light">DownBooster, limiterfény</string>
-    <string name="widget_light_about">Zöld, sárga vagy piros: mennyit dolgozik a limiter</string>
-    <string name="song_access">DownBooster: mikor ér véget a szám?</string>
-    <string name="undo">Visszavonás</string>
-    <string name="tool_points">Pontos pontok</string>
-    <string name="correction">Fejhallgató-korrekció</string>
-    <string name="guided_title">Jobb hangzás lépésről lépésre</string>
-    <string name="preset_search">Keress nevet vagy hangzást, pl. meleg</string>
-    <string name="preset_more">Több</string>
-    <string name="preset_all">Összes</string>
-    <string name="preset_move">Áthelyezés</string>
-    <string name="preset_export">Exportálás</string>
-    <string name="rules_title">Jelenetek, szabályok és gyerekzár</string>
-    <string name="changed_title">Módosított beállítások</string>
-    <string name="no_sound">Miért nincs hang?</string>
-    <string name="shape_title">Hang finomhangolása</string>
-    <string name="tools_title">Hangeszközök</string>
+    <item type="fraction" format="string" name="boost">Erősítés</item>
+    <item type="fraction" format="string" name="equalizer">Hangszínszabályzó</item>
+    <item type="fraction" format="string" name="settings">Beállítások</item>
+    <item type="fraction" format="string" name="back">Vissza</item>
+    <item type="fraction" format="string" name="off">Ki</item>
+    <item type="fraction" format="string" name="previous">Előző szám</item>
+    <item type="fraction" format="string" name="play">Lejátszás vagy szünet</item>
+    <item type="fraction" format="string" name="next">Következő szám</item>
+    <item type="fraction" format="string" name="band_previous">Mélyebb sáv</item>
+    <item type="fraction" format="string" name="band_next">Magasabb sáv</item>
+    <item type="fraction" format="string" name="band_down">Sáv halkítása</item>
+    <item type="fraction" format="string" name="band_up">Sáv erősítése</item>
+    <item type="fraction" format="string" name="presets">Hangzások</item>
+    <item type="fraction" format="string" name="save">Mentés</item>
+    <item type="fraction" format="string" name="quieter">Halkabb</item>
+    <item type="fraction" format="string" name="louder">Hangosabb</item>
+    <item type="fraction" format="string" name="widget_description">Állítsd az erősítést a kezdőképernyőről</item>
+    <item type="fraction" format="string" name="eq_missing">Ezen a telefonon nincs olyan hangszínszabályzó, amelyet a DownBooster használni tud.</item>
+    <item type="fraction" format="string" name="check">Teszt</item>
+    <item type="fraction" format="string" name="limit_note">A legtöbb zene már a maximum közelében van, ezért +12 dB fölött az erősítés főleg a halk hangokon segít.</item>
+    <item type="fraction" format="string" name="mute">Némítás</item>
+    <item type="fraction" format="string" name="max">Max</item>
+    <item type="fraction" format="string" name="eq_switch">Hangszín és basszus</item>
+    <item type="fraction" format="string" name="delete">Törlés</item>
+    <item type="fraction" format="string" name="theme">Téma</item>
+    <item type="fraction" format="string" name="panel">Hangpanel</item>
+    <item type="fraction" format="string" name="close">Bezárás</item>
+    <item type="fraction" format="string" name="keys_label">DownBooster hangerőgombok</item>
+    <item type="fraction" format="string" name="keys_description">A hangerőgombokkal megnyithatod a DownBooster csúszkáit és vezérelheted a zenét. Csak a hangerőgombokat kezeli. Nem látja a képernyődet, és sehová sem küld semmit.</item>
+    <item type="fraction" format="string" name="apps_title">Hangerő és erősítés alkalmazásonként</item>
+    <item type="fraction" format="string" name="boost_others">Minden más alkalmazás erősítése</item>
+    <item type="fraction" format="string" name="panel_title">Hangpanel és hangerőgombok</item>
+    <item type="fraction" format="string" name="vibe_title">Rezgésminták</item>
+    <item type="fraction" format="string" name="voice_title">Hangváltoztató</item>
+    <item type="fraction" format="string" name="voice_share">Megosztás</item>
+    <item type="fraction" format="string" name="customize">Oldal testreszabása</item>
+    <item type="fraction" format="string" name="together_title">Több alkalmazás egyszerre</item>
+    <item type="fraction" format="string" name="add_app_plus">+ Alkalmazás hozzáadása</item>
+    <item type="fraction" format="string" name="save_preset">Mentés hangzásként</item>
+    <item type="fraction" format="string" name="color_hint">#RRGGBB</item>
+    <item type="fraction" format="string" name="keep_both">Maradjon mindkettő</item>
+    <item type="fraction" format="string" name="devices">Saját eszközök</item>
+    <item type="fraction" format="string" name="next_preset">Következő hangzás</item>
+    <item type="fraction" format="string" name="too_loud">Túl hangos</item>
+    <item type="fraction" format="string" name="cant_hear">Nem hallom</item>
+    <item type="fraction" format="string" name="confirm_off_title">Kikapcsolod a DownBoostert?</item>
+    <item type="fraction" format="string" name="preset_tile">Hangzás</item>
+    <item type="fraction" format="string" name="controls_title">Gombok és mozdulatok</item>
+    <item type="fraction" format="string" name="side_title">Hangszóró és fejhallgatók összevetve</item>
+    <item type="fraction" format="string" name="shortcut_toggle">Be vagy ki</item>
+    <item type="fraction" format="string" name="widget_small">DownBooster, kicsi</item>
+    <item type="fraction" format="string" name="widget_small_about">Be- és kikapcsolja az erősítést</item>
+    <item type="fraction" format="string" name="widget_large">DownBooster, nagy</item>
+    <item type="fraction" format="string" name="widget_large_about">Erősítés, hangzások és gyors segítség</item>
+    <item type="fraction" format="string" name="widget_light">DownBooster, limiterfény</item>
+    <item type="fraction" format="string" name="widget_light_about">Zöld, sárga vagy piros: mennyit dolgozik a limiter</item>
+    <item type="fraction" format="string" name="song_access">DownBooster: mikor ér véget a szám?</item>
+    <item type="fraction" format="string" name="undo">Visszavonás</item>
+    <item type="fraction" format="string" name="tool_points">Pontos pontok</item>
+    <item type="fraction" format="string" name="correction">Fejhallgató-korrekció</item>
+    <item type="fraction" format="string" name="guided_title">Jobb hangzás lépésről lépésre</item>
+    <item type="fraction" format="string" name="preset_search">Keress nevet vagy hangzást, pl. meleg</item>
+    <item type="fraction" format="string" name="preset_more">Több</item>
+    <item type="fraction" format="string" name="preset_all">Összes</item>
+    <item type="fraction" format="string" name="preset_move">Áthelyezés</item>
+    <item type="fraction" format="string" name="preset_export">Exportálás</item>
+    <item type="fraction" format="string" name="rules_title">Jelenetek, szabályok és gyerekzár</item>
+    <item type="fraction" format="string" name="changed_title">Módosított beállítások</item>
+    <item type="fraction" format="string" name="no_sound">Miért nincs hang?</item>
+    <item type="fraction" format="string" name="shape_title">Hang finomhangolása</item>
+    <item type="fraction" format="string" name="tools_title">Hangeszközök</item>
 </resources>

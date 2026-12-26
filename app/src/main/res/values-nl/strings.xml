@@ -1,74 +1,74 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="boost">Versterking</string>
-    <string name="equalizer">Equalizer</string>
-    <string name="settings">Instellingen</string>
-    <string name="back">Terug</string>
-    <string name="off">Uit</string>
-    <string name="previous">Vorig nummer</string>
-    <string name="play">Afspelen of pauzeren</string>
-    <string name="next">Volgend nummer</string>
-    <string name="band_previous">Lagere band</string>
-    <string name="band_next">Hogere band</string>
-    <string name="band_down">Band zachter</string>
-    <string name="band_up">Band harder</string>
-    <string name="presets">Presets</string>
-    <string name="save">Opslaan</string>
-    <string name="quieter">Zachter</string>
-    <string name="louder">Harder</string>
-    <string name="widget_description">Verander de versterking vanaf je startscherm</string>
-    <string name="eq_missing">Deze telefoon heeft geen equalizer die DownBooster kan gebruiken.</string>
-    <string name="check">Test</string>
-    <string name="limit_note">De meeste muziek zit al dicht bij het maximum, dus meer dan +12 dB helpt vooral bij zacht geluid.</string>
-    <string name="mute">Dempen</string>
-    <string name="max">Max.</string>
-    <string name="eq_switch">Equalizer en bas</string>
-    <string name="delete">Verwijderen</string>
-    <string name="theme">Thema</string>
-    <string name="panel">Geluidspaneel</string>
-    <string name="close">Sluiten</string>
-    <string name="keys_label">DownBooster-volumeknoppen</string>
-    <string name="keys_description">Laat de volumeknoppen de schuifregelaars van DownBooster openen en je muziek bedienen. Verwerkt alleen de volumeknoppen. Kan je scherm niet lezen en stuurt nergens iets naartoe.</string>
-    <string name="apps_title">Volume en versterking per app</string>
-    <string name="boost_others">Alle andere apps versterken</string>
-    <string name="panel_title">Geluidspaneel en volumeknoppen</string>
-    <string name="vibe_title">Trilpatronen</string>
-    <string name="voice_title">Stemvervormer</string>
-    <string name="voice_share">Delen</string>
-    <string name="customize">Deze pagina aanpassen</string>
-    <string name="together_title">Meerdere apps tegelijk afspelen</string>
-    <string name="add_app_plus">+ App toevoegen</string>
-    <string name="save_preset">Opslaan als preset</string>
-    <string name="color_hint">#RRGGBB</string>
-    <string name="keep_both">Beide houden</string>
-    <string name="devices">Mijn apparaten</string>
-    <string name="next_preset">Volgende preset</string>
-    <string name="too_loud">Te hard</string>
-    <string name="cant_hear">Hoor niets</string>
-    <string name="confirm_off_title">DownBooster uitzetten?</string>
-    <string name="preset_tile">Equalizerpreset</string>
-    <string name="controls_title">Knoppen en gebaren</string>
-    <string name="side_title">Luidspreker en koptelefoon vergeleken</string>
-    <string name="shortcut_toggle">Aan of uit</string>
-    <string name="widget_small">DownBooster, klein</string>
-    <string name="widget_small_about">Zet de versterking aan en uit</string>
-    <string name="widget_large">DownBooster, groot</string>
-    <string name="widget_large_about">Versterking, presets en snelle hulp</string>
-    <string name="widget_light">DownBooster, limiterlampje</string>
-    <string name="widget_light_about">Groen, geel of rood: hoe hard de limiter werkt</string>
-    <string name="song_access">DownBooster: wanneer eindigt het nummer?</string>
-    <string name="undo">Ongedaan maken</string>
-    <string name="tool_points">Precieze punten</string>
-    <string name="correction">Koptelefooncorrectie</string>
-    <string name="guided_title">Het geluid stap voor stap verbeteren</string>
-    <string name="preset_search">Zoek een naam of klank, zoals warm</string>
-    <string name="preset_more">Meer</string>
-    <string name="preset_all">Alle</string>
-    <string name="preset_move">Verplaatsen</string>
-    <string name="preset_export">Exporteren</string>
-    <string name="rules_title">Scènes, regels en kinderslot</string>
-    <string name="changed_title">Gewijzigde instellingen</string>
-    <string name="no_sound">Waarom is er geen geluid?</string>
-    <string name="shape_title">Het geluid fijnafstellen</string>
-    <string name="tools_title">Geluidstools</string>
+    <item type="fraction" format="string" name="boost">Versterking</item>
+    <item type="fraction" format="string" name="equalizer">Equalizer</item>
+    <item type="fraction" format="string" name="settings">Instellingen</item>
+    <item type="fraction" format="string" name="back">Terug</item>
+    <item type="fraction" format="string" name="off">Uit</item>
+    <item type="fraction" format="string" name="previous">Vorig nummer</item>
+    <item type="fraction" format="string" name="play">Afspelen of pauzeren</item>
+    <item type="fraction" format="string" name="next">Volgend nummer</item>
+    <item type="fraction" format="string" name="band_previous">Lagere band</item>
+    <item type="fraction" format="string" name="band_next">Hogere band</item>
+    <item type="fraction" format="string" name="band_down">Band zachter</item>
+    <item type="fraction" format="string" name="band_up">Band harder</item>
+    <item type="fraction" format="string" name="presets">Presets</item>
+    <item type="fraction" format="string" name="save">Opslaan</item>
+    <item type="fraction" format="string" name="quieter">Zachter</item>
+    <item type="fraction" format="string" name="louder">Harder</item>
+    <item type="fraction" format="string" name="widget_description">Verander de versterking vanaf je startscherm</item>
+    <item type="fraction" format="string" name="eq_missing">Deze telefoon heeft geen equalizer die DownBooster kan gebruiken.</item>
+    <item type="fraction" format="string" name="check">Test</item>
+    <item type="fraction" format="string" name="limit_note">De meeste muziek zit al dicht bij het maximum, dus meer dan +12 dB helpt vooral bij zacht geluid.</item>
+    <item type="fraction" format="string" name="mute">Dempen</item>
+    <item type="fraction" format="string" name="max">Max.</item>
+    <item type="fraction" format="string" name="eq_switch">Equalizer en bas</item>
+    <item type="fraction" format="string" name="delete">Verwijderen</item>
+    <item type="fraction" format="string" name="theme">Thema</item>
+    <item type="fraction" format="string" name="panel">Geluidspaneel</item>
+    <item type="fraction" format="string" name="close">Sluiten</item>
+    <item type="fraction" format="string" name="keys_label">DownBooster-volumeknoppen</item>
+    <item type="fraction" format="string" name="keys_description">Laat de volumeknoppen de schuifregelaars van DownBooster openen en je muziek bedienen. Verwerkt alleen de volumeknoppen. Kan je scherm niet lezen en stuurt nergens iets naartoe.</item>
+    <item type="fraction" format="string" name="apps_title">Volume en versterking per app</item>
+    <item type="fraction" format="string" name="boost_others">Alle andere apps versterken</item>
+    <item type="fraction" format="string" name="panel_title">Geluidspaneel en volumeknoppen</item>
+    <item type="fraction" format="string" name="vibe_title">Trilpatronen</item>
+    <item type="fraction" format="string" name="voice_title">Stemvervormer</item>
+    <item type="fraction" format="string" name="voice_share">Delen</item>
+    <item type="fraction" format="string" name="customize">Deze pagina aanpassen</item>
+    <item type="fraction" format="string" name="together_title">Meerdere apps tegelijk afspelen</item>
+    <item type="fraction" format="string" name="add_app_plus">+ App toevoegen</item>
+    <item type="fraction" format="string" name="save_preset">Opslaan als preset</item>
+    <item type="fraction" format="string" name="color_hint">#RRGGBB</item>
+    <item type="fraction" format="string" name="keep_both">Beide houden</item>
+    <item type="fraction" format="string" name="devices">Mijn apparaten</item>
+    <item type="fraction" format="string" name="next_preset">Volgende preset</item>
+    <item type="fraction" format="string" name="too_loud">Te hard</item>
+    <item type="fraction" format="string" name="cant_hear">Hoor niets</item>
+    <item type="fraction" format="string" name="confirm_off_title">DownBooster uitzetten?</item>
+    <item type="fraction" format="string" name="preset_tile">Equalizerpreset</item>
+    <item type="fraction" format="string" name="controls_title">Knoppen en gebaren</item>
+    <item type="fraction" format="string" name="side_title">Luidspreker en koptelefoon vergeleken</item>
+    <item type="fraction" format="string" name="shortcut_toggle">Aan of uit</item>
+    <item type="fraction" format="string" name="widget_small">DownBooster, klein</item>
+    <item type="fraction" format="string" name="widget_small_about">Zet de versterking aan en uit</item>
+    <item type="fraction" format="string" name="widget_large">DownBooster, groot</item>
+    <item type="fraction" format="string" name="widget_large_about">Versterking, presets en snelle hulp</item>
+    <item type="fraction" format="string" name="widget_light">DownBooster, limiterlampje</item>
+    <item type="fraction" format="string" name="widget_light_about">Groen, geel of rood: hoe hard de limiter werkt</item>
+    <item type="fraction" format="string" name="song_access">DownBooster: wanneer eindigt het nummer?</item>
+    <item type="fraction" format="string" name="undo">Ongedaan maken</item>
+    <item type="fraction" format="string" name="tool_points">Precieze punten</item>
+    <item type="fraction" format="string" name="correction">Koptelefooncorrectie</item>
+    <item type="fraction" format="string" name="guided_title">Het geluid stap voor stap verbeteren</item>
+    <item type="fraction" format="string" name="preset_search">Zoek een naam of klank, zoals warm</item>
+    <item type="fraction" format="string" name="preset_more">Meer</item>
+    <item type="fraction" format="string" name="preset_all">Alle</item>
+    <item type="fraction" format="string" name="preset_move">Verplaatsen</item>
+    <item type="fraction" format="string" name="preset_export">Exporteren</item>
+    <item type="fraction" format="string" name="rules_title">Scènes, regels en kinderslot</item>
+    <item type="fraction" format="string" name="changed_title">Gewijzigde instellingen</item>
+    <item type="fraction" format="string" name="no_sound">Waarom is er geen geluid?</item>
+    <item type="fraction" format="string" name="shape_title">Het geluid fijnafstellen</item>
+    <item type="fraction" format="string" name="tools_title">Geluidstools</item>
 </resources>

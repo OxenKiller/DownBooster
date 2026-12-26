@@ -214,7 +214,7 @@ class KnobPainter(context: Context, private val style: KnobStyle) {
 
 /** The phone's own key sounds, for every step of a control. Quiet, and never when the phone is silent. */
 object KnobSound {
-    val LABELS = listOf(R.string.off, R.string.sound_click, R.string.sound_key, R.string.sound_soft, R.string.sound_squeak)
+    val LABELS = listOf(R.fraction.off, R.string.sound_click, R.string.sound_key, R.string.sound_soft, R.string.sound_squeak)
     private val EFFECTS = listOf(AudioManager.FX_KEY_CLICK, AudioManager.FX_KEYPRESS_STANDARD, AudioManager.FX_KEYPRESS_SPACEBAR)
     private const val EVERY_MS = 60L
     private const val VOLUME = 0.25f

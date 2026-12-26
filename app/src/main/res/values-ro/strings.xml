@@ -1,74 +1,74 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="boost">Amplificare</string>
-    <string name="equalizer">Egalizator</string>
-    <string name="settings">Setări</string>
-    <string name="back">Înapoi</string>
-    <string name="off">Oprit</string>
-    <string name="previous">Piesa anterioară</string>
-    <string name="play">Redare sau pauză</string>
-    <string name="next">Piesa următoare</string>
-    <string name="band_previous">Bandă mai joasă</string>
-    <string name="band_next">Bandă mai înaltă</string>
-    <string name="band_down">Coboară banda</string>
-    <string name="band_up">Ridică banda</string>
-    <string name="presets">Presetări</string>
-    <string name="save">Salvează</string>
-    <string name="quieter">Mai încet</string>
-    <string name="louder">Mai tare</string>
-    <string name="widget_description">Schimbă amplificarea din ecranul de pornire</string>
-    <string name="eq_missing">Acest telefon nu oferă un egalizator pe care DownBooster să îl poată folosi.</string>
-    <string name="check">Test</string>
-    <string name="limit_note">Majoritatea muzicii este deja aproape de maximum, deci peste +12 dB ajută mai ales sunetele slabe.</string>
-    <string name="mute">Fără sunet</string>
-    <string name="max">Max.</string>
-    <string name="eq_switch">Egalizator și bas</string>
-    <string name="delete">Șterge</string>
-    <string name="theme">Temă</string>
-    <string name="panel">Panou de sunet</string>
-    <string name="close">Închide</string>
-    <string name="keys_label">Butoanele de volum DownBooster</string>
-    <string name="keys_description">Permite butoanelor de volum să deschidă glisoarele DownBooster și să controleze muzica. Gestionează doar butoanele de volum. Nu poate citi ecranul și nu trimite nimic nicăieri.</string>
-    <string name="apps_title">Volum și amplificare pe aplicație</string>
-    <string name="boost_others">Amplifică toate celelalte aplicații</string>
-    <string name="panel_title">Panou de sunet și butoane de volum</string>
-    <string name="vibe_title">Modele de vibrație</string>
-    <string name="voice_title">Modificator de voce</string>
-    <string name="voice_share">Distribuie</string>
-    <string name="customize">Personalizează pagina</string>
-    <string name="together_title">Redă mai multe aplicații simultan</string>
-    <string name="add_app_plus">+ Adaugă o aplicație</string>
-    <string name="save_preset">Salvează ca presetare</string>
-    <string name="color_hint">#RRGGBB</string>
-    <string name="keep_both">Păstrează ambele</string>
-    <string name="devices">Dispozitivele mele</string>
-    <string name="next_preset">Presetarea următoare</string>
-    <string name="too_loud">Prea tare</string>
-    <string name="cant_hear">Nu aud</string>
-    <string name="confirm_off_title">Oprești DownBooster?</string>
-    <string name="preset_tile">Presetare de egalizator</string>
-    <string name="controls_title">Butoane și gesturi</string>
-    <string name="side_title">Difuzor și căști comparate</string>
-    <string name="shortcut_toggle">Pornit sau oprit</string>
-    <string name="widget_small">DownBooster, mic</string>
-    <string name="widget_small_about">Pornește și oprește amplificarea</string>
-    <string name="widget_large">DownBooster, mare</string>
-    <string name="widget_large_about">Amplificare, presetări și ajutor rapid</string>
-    <string name="widget_light">DownBooster, lumina limitatorului</string>
-    <string name="widget_light_about">Verde, galben sau roșu: cât de mult lucrează limitatorul</string>
-    <string name="song_access">DownBooster: când se termină piesa?</string>
-    <string name="undo">Anulează</string>
-    <string name="tool_points">Puncte precise</string>
-    <string name="correction">Corecție de căști</string>
-    <string name="guided_title">Îmbunătățește sunetul pas cu pas</string>
-    <string name="preset_search">Caută un nume sau un sunet, ca „cald”</string>
-    <string name="preset_more">Mai multe</string>
-    <string name="preset_all">Toate</string>
-    <string name="preset_move">Mută</string>
-    <string name="preset_export">Exportă</string>
-    <string name="rules_title">Scene, reguli și blocare pentru copii</string>
-    <string name="changed_title">Setări schimbate</string>
-    <string name="no_sound">De ce nu se aude nimic?</string>
-    <string name="shape_title">Reglează fin sunetul</string>
-    <string name="tools_title">Unelte de sunet</string>
+    <item type="fraction" format="string" name="boost">Amplificare</item>
+    <item type="fraction" format="string" name="equalizer">Egalizator</item>
+    <item type="fraction" format="string" name="settings">Setări</item>
+    <item type="fraction" format="string" name="back">Înapoi</item>
+    <item type="fraction" format="string" name="off">Oprit</item>
+    <item type="fraction" format="string" name="previous">Piesa anterioară</item>
+    <item type="fraction" format="string" name="play">Redare sau pauză</item>
+    <item type="fraction" format="string" name="next">Piesa următoare</item>
+    <item type="fraction" format="string" name="band_previous">Bandă mai joasă</item>
+    <item type="fraction" format="string" name="band_next">Bandă mai înaltă</item>
+    <item type="fraction" format="string" name="band_down">Coboară banda</item>
+    <item type="fraction" format="string" name="band_up">Ridică banda</item>
+    <item type="fraction" format="string" name="presets">Presetări</item>
+    <item type="fraction" format="string" name="save">Salvează</item>
+    <item type="fraction" format="string" name="quieter">Mai încet</item>
+    <item type="fraction" format="string" name="louder">Mai tare</item>
+    <item type="fraction" format="string" name="widget_description">Schimbă amplificarea din ecranul de pornire</item>
+    <item type="fraction" format="string" name="eq_missing">Acest telefon nu oferă un egalizator pe care DownBooster să îl poată folosi.</item>
+    <item type="fraction" format="string" name="check">Test</item>
+    <item type="fraction" format="string" name="limit_note">Majoritatea muzicii este deja aproape de maximum, deci peste +12 dB ajută mai ales sunetele slabe.</item>
+    <item type="fraction" format="string" name="mute">Fără sunet</item>
+    <item type="fraction" format="string" name="max">Max.</item>
+    <item type="fraction" format="string" name="eq_switch">Egalizator și bas</item>
+    <item type="fraction" format="string" name="delete">Șterge</item>
+    <item type="fraction" format="string" name="theme">Temă</item>
+    <item type="fraction" format="string" name="panel">Panou de sunet</item>
+    <item type="fraction" format="string" name="close">Închide</item>
+    <item type="fraction" format="string" name="keys_label">Butoanele de volum DownBooster</item>
+    <item type="fraction" format="string" name="keys_description">Permite butoanelor de volum să deschidă glisoarele DownBooster și să controleze muzica. Gestionează doar butoanele de volum. Nu poate citi ecranul și nu trimite nimic nicăieri.</item>
+    <item type="fraction" format="string" name="apps_title">Volum și amplificare pe aplicație</item>
+    <item type="fraction" format="string" name="boost_others">Amplifică toate celelalte aplicații</item>
+    <item type="fraction" format="string" name="panel_title">Panou de sunet și butoane de volum</item>
+    <item type="fraction" format="string" name="vibe_title">Modele de vibrație</item>
+    <item type="fraction" format="string" name="voice_title">Modificator de voce</item>
+    <item type="fraction" format="string" name="voice_share">Distribuie</item>
+    <item type="fraction" format="string" name="customize">Personalizează pagina</item>
+    <item type="fraction" format="string" name="together_title">Redă mai multe aplicații simultan</item>
+    <item type="fraction" format="string" name="add_app_plus">+ Adaugă o aplicație</item>
+    <item type="fraction" format="string" name="save_preset">Salvează ca presetare</item>
+    <item type="fraction" format="string" name="color_hint">#RRGGBB</item>
+    <item type="fraction" format="string" name="keep_both">Păstrează ambele</item>
+    <item type="fraction" format="string" name="devices">Dispozitivele mele</item>
+    <item type="fraction" format="string" name="next_preset">Presetarea următoare</item>
+    <item type="fraction" format="string" name="too_loud">Prea tare</item>
+    <item type="fraction" format="string" name="cant_hear">Nu aud</item>
+    <item type="fraction" format="string" name="confirm_off_title">Oprești DownBooster?</item>
+    <item type="fraction" format="string" name="preset_tile">Presetare de egalizator</item>
+    <item type="fraction" format="string" name="controls_title">Butoane și gesturi</item>
+    <item type="fraction" format="string" name="side_title">Difuzor și căști comparate</item>
+    <item type="fraction" format="string" name="shortcut_toggle">Pornit sau oprit</item>
+    <item type="fraction" format="string" name="widget_small">DownBooster, mic</item>
+    <item type="fraction" format="string" name="widget_small_about">Pornește și oprește amplificarea</item>
+    <item type="fraction" format="string" name="widget_large">DownBooster, mare</item>
+    <item type="fraction" format="string" name="widget_large_about">Amplificare, presetări și ajutor rapid</item>
+    <item type="fraction" format="string" name="widget_light">DownBooster, lumina limitatorului</item>
+    <item type="fraction" format="string" name="widget_light_about">Verde, galben sau roșu: cât de mult lucrează limitatorul</item>
+    <item type="fraction" format="string" name="song_access">DownBooster: când se termină piesa?</item>
+    <item type="fraction" format="string" name="undo">Anulează</item>
+    <item type="fraction" format="string" name="tool_points">Puncte precise</item>
+    <item type="fraction" format="string" name="correction">Corecție de căști</item>
+    <item type="fraction" format="string" name="guided_title">Îmbunătățește sunetul pas cu pas</item>
+    <item type="fraction" format="string" name="preset_search">Caută un nume sau un sunet, ca „cald”</item>
+    <item type="fraction" format="string" name="preset_more">Mai multe</item>
+    <item type="fraction" format="string" name="preset_all">Toate</item>
+    <item type="fraction" format="string" name="preset_move">Mută</item>
+    <item type="fraction" format="string" name="preset_export">Exportă</item>
+    <item type="fraction" format="string" name="rules_title">Scene, reguli și blocare pentru copii</item>
+    <item type="fraction" format="string" name="changed_title">Setări schimbate</item>
+    <item type="fraction" format="string" name="no_sound">De ce nu se aude nimic?</item>
+    <item type="fraction" format="string" name="shape_title">Reglează fin sunetul</item>
+    <item type="fraction" format="string" name="tools_title">Unelte de sunet</item>
 </resources>

@@ -14,8 +14,8 @@ enum class FloatShape(val label: Int) {
 
 /** A button of the notification. Android has room for [MOST]. */
 enum class NoteButton(val label: Int) {
-    PAUSE(R.string.note_pause), STOP(R.string.stop), PRESET(R.string.next_preset), TIMER(R.string.timer),
-    TOO_LOUD(R.string.too_loud), CANT_HEAR(R.string.cant_hear);
+    PAUSE(R.string.note_pause), STOP(R.string.stop), PRESET(R.fraction.next_preset), TIMER(R.string.timer),
+    TOO_LOUD(R.fraction.too_loud), CANT_HEAR(R.fraction.cant_hear);
 
     companion object { const val MOST = 3 }
 }

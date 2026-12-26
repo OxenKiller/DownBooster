@@ -10,7 +10,7 @@ import kotlin.reflect.KProperty
 
 /** One slider of the panel. */
 enum class Slot(val label: Int, val icon: Int, val stream: Int? = null) {
-    BOOST(R.string.boost, R.drawable.ic_boost),
+    BOOST(R.fraction.boost, R.drawable.ic_boost),
     MEDIA(R.string.slot_media, R.drawable.ic_media, AudioManager.STREAM_MUSIC),
     APPS(R.string.slot_apps, R.drawable.ic_apps),
     RING(R.string.slot_ring, R.drawable.ic_ring, AudioManager.STREAM_RING),
@@ -21,16 +21,16 @@ enum class Slot(val label: Int, val icon: Int, val stream: Int? = null) {
 
 /** A button at the bottom of the panel. */
 enum class PanelButton(val label: Int) {
-    APPS(R.string.apps_short), OPEN(R.string.open_short), CLOSE(R.string.close), OFF(R.string.turn_off),
-    PRESET(R.string.next_preset), TOO_LOUD(R.string.too_loud), CANT_HEAR(R.string.cant_hear), COMPARE(R.string.matched_short), THEME(R.string.theme),
+    APPS(R.string.apps_short), OPEN(R.string.open_short), CLOSE(R.fraction.close), OFF(R.string.turn_off),
+    PRESET(R.fraction.next_preset), TOO_LOUD(R.fraction.too_loud), CANT_HEAR(R.fraction.cant_hear), COMPARE(R.string.matched_short), THEME(R.fraction.theme),
 }
 
 /** The pages of the main screen. */
 enum class Tab(val label: Int, val button: Int, val page: Int, val canHide: Boolean) {
-    BOOST(R.string.boost, R.id.tab_boost, R.id.page_boost, false),
-    EQUALIZER(R.string.equalizer, R.id.tab_eq, R.id.page_eq, true),
-    CHECK(R.string.check, R.id.tab_check, R.id.page_check, true),
-    SETTINGS(R.string.settings, R.id.tab_settings, R.id.page_settings, false),
+    BOOST(R.fraction.boost, R.id.tab_boost, R.id.page_boost, false),
+    EQUALIZER(R.fraction.equalizer, R.id.tab_eq, R.id.page_eq, true),
+    CHECK(R.fraction.check, R.id.tab_check, R.id.page_check, true),
+    SETTINGS(R.fraction.settings, R.id.tab_settings, R.id.page_settings, false),
 }
 
 /** A part of the Boost page. */

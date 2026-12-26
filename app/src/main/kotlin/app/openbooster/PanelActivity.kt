@@ -18,10 +18,10 @@ class PanelActivity : PageActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        val page = openPage(R.string.panel_title)
+        val page = openPage(R.fraction.panel_title)
         note(page, R.string.panel_hint)
         button(page, { say(R.string.preview) }) { preview.show(left = false) }
-        button(page, { say(R.string.controls_title) }) { open(ControlsActivity::class.java) }
+        button(page, { say(R.fraction.controls_title) }) { open(ControlsActivity::class.java) }
 
         val keys = group(page, "keys", R.string.volume_keys, R.drawable.ic_volume) { say(R.string.group_keys_about) }
         toggle(keys, R.string.key_panel, { Options.keyPanel && KeyService.running != null }) { on ->

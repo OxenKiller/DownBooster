@@ -15,7 +15,7 @@ import android.widget.PopupMenu
 class ThemeActivity : BoostPage() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        val page = openPage(R.string.theme)
+        val page = openPage(R.fraction.theme)
         addThemes(page)
         addPair(page)
         addTouches(page)

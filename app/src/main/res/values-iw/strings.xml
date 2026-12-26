@@ -1,74 +1,74 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="boost">הגברה</string>
-    <string name="equalizer">אקולייזר</string>
-    <string name="settings">הגדרות</string>
-    <string name="back">חזרה</string>
-    <string name="off">כבוי</string>
-    <string name="previous">הרצועה הקודמת</string>
-    <string name="play">הפעלה או השהיה</string>
-    <string name="next">הרצועה הבאה</string>
-    <string name="band_previous">תחום נמוך יותר</string>
-    <string name="band_next">תחום גבוה יותר</string>
-    <string name="band_down">הנמכת התחום</string>
-    <string name="band_up">הגברת התחום</string>
-    <string name="presets">הגדרות מוכנות</string>
-    <string name="save">שמירה</string>
-    <string name="quieter">חלש יותר</string>
-    <string name="louder">חזק יותר</string>
-    <string name="widget_description">שינוי ההגברה ממסך הבית</string>
-    <string name="eq_missing">אין בטלפון הזה אקולייזר ש־DownBooster יכול להשתמש בו.</string>
-    <string name="check">בדיקה</string>
-    <string name="limit_note">רוב המוזיקה כבר קרובה למקסימום, ולכן הגברה מעל ⁦+12 dB⁩ עוזרת בעיקר לשמע חלש.</string>
-    <string name="mute">השתקה</string>
-    <string name="max">מרבי</string>
-    <string name="eq_switch">אקולייזר ובס</string>
-    <string name="delete">מחיקה</string>
-    <string name="theme">ערכת נושא</string>
-    <string name="panel">לוח צליל</string>
-    <string name="close">סגירה</string>
-    <string name="keys_label">לחצני העוצמה של DownBooster</string>
-    <string name="keys_description">מאפשר ללחצני העוצמה לפתוח את המחוונים של DownBooster ולשלוט במוזיקה. מטפל רק בלחצני העוצמה. לא יכול לקרוא את המסך ולא שולח דבר לשום מקום.</string>
-    <string name="apps_title">עוצמה והגברה לכל אפליקציה</string>
-    <string name="boost_others">הגברת כל שאר האפליקציות</string>
-    <string name="panel_title">לוח צליל ולחצני עוצמה</string>
-    <string name="vibe_title">דפוסי רטט</string>
-    <string name="voice_title">משנה קול</string>
-    <string name="voice_share">שיתוף</string>
-    <string name="customize">התאמה אישית של הדף</string>
-    <string name="together_title">ניגון כמה אפליקציות יחד</string>
-    <string name="add_app_plus">+ הוספת אפליקציה</string>
-    <string name="save_preset">שמירה כהגדרה מוכנה</string>
-    <string name="color_hint">#RRGGBB</string>
-    <string name="keep_both">להשאיר את שניהם</string>
-    <string name="devices">המכשירים שלי</string>
-    <string name="next_preset">ההגדרה הבאה</string>
-    <string name="too_loud">חזק מדי</string>
-    <string name="cant_hear">לא שומעים</string>
-    <string name="confirm_off_title">לכבות את DownBooster?</string>
-    <string name="preset_tile">הגדרת אקולייזר מוכנה</string>
-    <string name="controls_title">כפתורים ומחוות</string>
-    <string name="side_title">השוואת רמקול ואוזניות</string>
-    <string name="shortcut_toggle">הפעלה או כיבוי</string>
-    <string name="widget_small">‏DownBooster, קטן</string>
-    <string name="widget_small_about">מפעיל ומכבה את ההגברה</string>
-    <string name="widget_large">‏DownBooster, גדול</string>
-    <string name="widget_large_about">הגברה, הגדרות מוכנות ועזרה מהירה</string>
-    <string name="widget_light">‏DownBooster, נורית המגביל</string>
-    <string name="widget_light_about">ירוק, צהוב או אדום: כמה המגביל עובד</string>
-    <string name="song_access">‏DownBooster: מתי השיר נגמר?</string>
-    <string name="undo">ביטול</string>
-    <string name="tool_points">נקודות מדויקות</string>
-    <string name="correction">תיקון אוזניות</string>
-    <string name="guided_title">שיפור הצליל צעד אחר צעד</string>
-    <string name="preset_search">חיפוש שם או צליל, למשל חמים</string>
-    <string name="preset_more">עוד</string>
-    <string name="preset_all">הכול</string>
-    <string name="preset_move">העברה</string>
-    <string name="preset_export">ייצוא</string>
-    <string name="rules_title">סצנות, כללים ונעילת ילדים</string>
-    <string name="changed_title">הגדרות ששונו</string>
-    <string name="no_sound">למה אין צליל?</string>
-    <string name="shape_title">כוונון עדין של הצליל</string>
-    <string name="tools_title">כלי צליל</string>
+    <item type="fraction" format="string" name="boost">הגברה</item>
+    <item type="fraction" format="string" name="equalizer">אקולייזר</item>
+    <item type="fraction" format="string" name="settings">הגדרות</item>
+    <item type="fraction" format="string" name="back">חזרה</item>
+    <item type="fraction" format="string" name="off">כבוי</item>
+    <item type="fraction" format="string" name="previous">הרצועה הקודמת</item>
+    <item type="fraction" format="string" name="play">הפעלה או השהיה</item>
+    <item type="fraction" format="string" name="next">הרצועה הבאה</item>
+    <item type="fraction" format="string" name="band_previous">תחום נמוך יותר</item>
+    <item type="fraction" format="string" name="band_next">תחום גבוה יותר</item>
+    <item type="fraction" format="string" name="band_down">הנמכת התחום</item>
+    <item type="fraction" format="string" name="band_up">הגברת התחום</item>
+    <item type="fraction" format="string" name="presets">הגדרות מוכנות</item>
+    <item type="fraction" format="string" name="save">שמירה</item>
+    <item type="fraction" format="string" name="quieter">חלש יותר</item>
+    <item type="fraction" format="string" name="louder">חזק יותר</item>
+    <item type="fraction" format="string" name="widget_description">שינוי ההגברה ממסך הבית</item>
+    <item type="fraction" format="string" name="eq_missing">אין בטלפון הזה אקולייזר ש־DownBooster יכול להשתמש בו.</item>
+    <item type="fraction" format="string" name="check">בדיקה</item>
+    <item type="fraction" format="string" name="limit_note">רוב המוזיקה כבר קרובה למקסימום, ולכן הגברה מעל ⁦+12 dB⁩ עוזרת בעיקר לשמע חלש.</item>
+    <item type="fraction" format="string" name="mute">השתקה</item>
+    <item type="fraction" format="string" name="max">מרבי</item>
+    <item type="fraction" format="string" name="eq_switch">אקולייזר ובס</item>
+    <item type="fraction" format="string" name="delete">מחיקה</item>
+    <item type="fraction" format="string" name="theme">ערכת נושא</item>
+    <item type="fraction" format="string" name="panel">לוח צליל</item>
+    <item type="fraction" format="string" name="close">סגירה</item>
+    <item type="fraction" format="string" name="keys_label">לחצני העוצמה של DownBooster</item>
+    <item type="fraction" format="string" name="keys_description">מאפשר ללחצני העוצמה לפתוח את המחוונים של DownBooster ולשלוט במוזיקה. מטפל רק בלחצני העוצמה. לא יכול לקרוא את המסך ולא שולח דבר לשום מקום.</item>
+    <item type="fraction" format="string" name="apps_title">עוצמה והגברה לכל אפליקציה</item>
+    <item type="fraction" format="string" name="boost_others">הגברת כל שאר האפליקציות</item>
+    <item type="fraction" format="string" name="panel_title">לוח צליל ולחצני עוצמה</item>
+    <item type="fraction" format="string" name="vibe_title">דפוסי רטט</item>
+    <item type="fraction" format="string" name="voice_title">משנה קול</item>
+    <item type="fraction" format="string" name="voice_share">שיתוף</item>
+    <item type="fraction" format="string" name="customize">התאמה אישית של הדף</item>
+    <item type="fraction" format="string" name="together_title">ניגון כמה אפליקציות יחד</item>
+    <item type="fraction" format="string" name="add_app_plus">+ הוספת אפליקציה</item>
+    <item type="fraction" format="string" name="save_preset">שמירה כהגדרה מוכנה</item>
+    <item type="fraction" format="string" name="color_hint">#RRGGBB</item>
+    <item type="fraction" format="string" name="keep_both">להשאיר את שניהם</item>
+    <item type="fraction" format="string" name="devices">המכשירים שלי</item>
+    <item type="fraction" format="string" name="next_preset">ההגדרה הבאה</item>
+    <item type="fraction" format="string" name="too_loud">חזק מדי</item>
+    <item type="fraction" format="string" name="cant_hear">לא שומעים</item>
+    <item type="fraction" format="string" name="confirm_off_title">לכבות את DownBooster?</item>
+    <item type="fraction" format="string" name="preset_tile">הגדרת אקולייזר מוכנה</item>
+    <item type="fraction" format="string" name="controls_title">כפתורים ומחוות</item>
+    <item type="fraction" format="string" name="side_title">השוואת רמקול ואוזניות</item>
+    <item type="fraction" format="string" name="shortcut_toggle">הפעלה או כיבוי</item>
+    <item type="fraction" format="string" name="widget_small">‏DownBooster, קטן</item>
+    <item type="fraction" format="string" name="widget_small_about">מפעיל ומכבה את ההגברה</item>
+    <item type="fraction" format="string" name="widget_large">‏DownBooster, גדול</item>
+    <item type="fraction" format="string" name="widget_large_about">הגברה, הגדרות מוכנות ועזרה מהירה</item>
+    <item type="fraction" format="string" name="widget_light">‏DownBooster, נורית המגביל</item>
+    <item type="fraction" format="string" name="widget_light_about">ירוק, צהוב או אדום: כמה המגביל עובד</item>
+    <item type="fraction" format="string" name="song_access">‏DownBooster: מתי השיר נגמר?</item>
+    <item type="fraction" format="string" name="undo">ביטול</item>
+    <item type="fraction" format="string" name="tool_points">נקודות מדויקות</item>
+    <item type="fraction" format="string" name="correction">תיקון אוזניות</item>
+    <item type="fraction" format="string" name="guided_title">שיפור הצליל צעד אחר צעד</item>
+    <item type="fraction" format="string" name="preset_search">חיפוש שם או צליל, למשל חמים</item>
+    <item type="fraction" format="string" name="preset_more">עוד</item>
+    <item type="fraction" format="string" name="preset_all">הכול</item>
+    <item type="fraction" format="string" name="preset_move">העברה</item>
+    <item type="fraction" format="string" name="preset_export">ייצוא</item>
+    <item type="fraction" format="string" name="rules_title">סצנות, כללים ונעילת ילדים</item>
+    <item type="fraction" format="string" name="changed_title">הגדרות ששונו</item>
+    <item type="fraction" format="string" name="no_sound">למה אין צליל?</item>
+    <item type="fraction" format="string" name="shape_title">כוונון עדין של הצליל</item>
+    <item type="fraction" format="string" name="tools_title">כלי צליל</item>
 </resources>

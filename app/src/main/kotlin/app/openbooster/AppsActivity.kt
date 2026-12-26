@@ -20,7 +20,7 @@ class AppsActivity : PageActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        val page = openPage(R.string.apps_title)
+        val page = openPage(R.fraction.apps_title)
         toggle(page, R.string.per_app, { Booster.perApp }) { on ->
             Booster.changeApps(perApp = on)
             if (on && !AppSessions.seesAll(this) && !FrontApp.allowed(this)) access()
@@ -102,7 +102,7 @@ class AppsActivity : PageActivity() {
             bar.value = choice.volume
             bar.text = say(R.string.percent, choice.volume)
             val its = choice.preset?.let { id -> Presets.all(this).find { it.id == id } }
-            preset.put(setting(R.string.equalizer, its?.name ?: say(R.string.app_preset_same)))
+            preset.put(setting(R.fraction.equalizer, its?.name ?: say(R.string.app_preset_same)))
             state.text = say(R.string.app_playing)
             state.visibility = if (app in Booster.playing) View.VISIBLE else View.GONE
             remove.visibility = if (app in Booster.apps) View.VISIBLE else View.INVISIBLE

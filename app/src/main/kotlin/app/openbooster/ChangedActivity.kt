@@ -12,7 +12,7 @@ class ChangedActivity : PageActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        val page = openPage(R.string.changed_title)
+        val page = openPage(R.fraction.changed_title)
         val about = note(page, R.string.changed_hint)
         list = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
         findViewById<LinearLayout>(page).addView(list)
@@ -63,8 +63,8 @@ fun PageActivity.readText(title: Int, text: String) {
     Ask(this)
         .setTitle(title)
         .setMessage(text)
-        .setPositiveButton(R.string.voice_share) { _, _ -> if (!shareText(text)) message(R.string.voice_share, say(R.string.no_share)) }
-        .setNegativeButton(R.string.close, null)
+        .setPositiveButton(say(R.fraction.voice_share)) { _, _ -> if (!shareText(text)) message(R.fraction.voice_share, say(R.string.no_share)) }
+        .setNegativeButton(say(R.fraction.close), null)
         .showHere()
 }
 

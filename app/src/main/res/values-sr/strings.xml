@@ -1,74 +1,74 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="boost">Појачање</string>
-    <string name="equalizer">Еквилајзер</string>
-    <string name="settings">Подешавања</string>
-    <string name="back">Назад</string>
-    <string name="off">Искључено</string>
-    <string name="previous">Претходна песма</string>
-    <string name="play">Пусти или паузирај</string>
-    <string name="next">Следећа песма</string>
-    <string name="band_previous">Нижи опсег</string>
-    <string name="band_next">Виши опсег</string>
-    <string name="band_down">Смањи опсег</string>
-    <string name="band_up">Појачај опсег</string>
-    <string name="presets">Готова подешавања</string>
-    <string name="save">Сачувај</string>
-    <string name="quieter">Тише</string>
-    <string name="louder">Гласније</string>
-    <string name="widget_description">Мењајте појачање са почетног екрана</string>
-    <string name="eq_missing">Овај телефон нема еквилајзер који DownBooster може да користи.</string>
-    <string name="check">Тест</string>
-    <string name="limit_note">Већина музике је већ близу максимума, па појачање преко +12 dB углавном помаже код тихог звука.</string>
-    <string name="mute">Без звука</string>
-    <string name="max">Макс.</string>
-    <string name="eq_switch">Еквилајзер и бас</string>
-    <string name="delete">Избриши</string>
-    <string name="theme">Тема</string>
-    <string name="panel">Панел звука</string>
-    <string name="close">Затвори</string>
-    <string name="keys_label">DownBooster тастери за јачину</string>
-    <string name="keys_description">Омогућава да тастери за јачину отварају клизаче DownBooster-а и управљају музиком. Обрађује само те тастере. Не може да чита екран и ништа нигде не шаље.</string>
-    <string name="apps_title">Јачина и појачање по апликацији</string>
-    <string name="boost_others">Појачај све остале апликације</string>
-    <string name="panel_title">Панел звука и тастери за јачину</string>
-    <string name="vibe_title">Обрасци вибрације</string>
-    <string name="voice_title">Мењач гласа</string>
-    <string name="voice_share">Подели</string>
-    <string name="customize">Прилагоди ову страницу</string>
-    <string name="together_title">Више апликација истовремено</string>
-    <string name="add_app_plus">+ Додај апликацију</string>
-    <string name="save_preset">Сачувај као подешавање</string>
-    <string name="color_hint">#RRGGBB</string>
-    <string name="keep_both">Задржи оба</string>
-    <string name="devices">Моји уређаји</string>
-    <string name="next_preset">Следеће подешавање</string>
-    <string name="too_loud">Прегласно</string>
-    <string name="cant_hear">Не чујем</string>
-    <string name="confirm_off_title">Искључити DownBooster?</string>
-    <string name="preset_tile">Готово подешавање еквилајзера</string>
-    <string name="controls_title">Дугмад и покрети</string>
-    <string name="side_title">Поређење звучника и слушалица</string>
-    <string name="shortcut_toggle">Укљ. или искљ.</string>
-    <string name="widget_small">DownBooster, мали</string>
-    <string name="widget_small_about">Укључује и искључује појачање</string>
-    <string name="widget_large">DownBooster, велики</string>
-    <string name="widget_large_about">Појачање, готова подешавања и брза помоћ</string>
-    <string name="widget_light">DownBooster, светло лимитера</string>
-    <string name="widget_light_about">Зелено, жуто или црвено: колико лимитер ради</string>
-    <string name="song_access">DownBooster: када се песма завршава?</string>
-    <string name="undo">Опозови</string>
-    <string name="tool_points">Прецизне тачке</string>
-    <string name="correction">Корекција слушалица</string>
-    <string name="guided_title">Побољшај звук корак по корак</string>
-    <string name="preset_search">Тражи име или звук, нпр. топло</string>
-    <string name="preset_more">Још</string>
-    <string name="preset_all">Све</string>
-    <string name="preset_move">Премести</string>
-    <string name="preset_export">Извези</string>
-    <string name="rules_title">Сцене, правила и дечја брава</string>
-    <string name="changed_title">Промењена подешавања</string>
-    <string name="no_sound">Зашто нема звука?</string>
-    <string name="shape_title">Фино подеси звук</string>
-    <string name="tools_title">Алати за звук</string>
+    <item type="fraction" format="string" name="boost">Појачање</item>
+    <item type="fraction" format="string" name="equalizer">Еквилајзер</item>
+    <item type="fraction" format="string" name="settings">Подешавања</item>
+    <item type="fraction" format="string" name="back">Назад</item>
+    <item type="fraction" format="string" name="off">Искључено</item>
+    <item type="fraction" format="string" name="previous">Претходна песма</item>
+    <item type="fraction" format="string" name="play">Пусти или паузирај</item>
+    <item type="fraction" format="string" name="next">Следећа песма</item>
+    <item type="fraction" format="string" name="band_previous">Нижи опсег</item>
+    <item type="fraction" format="string" name="band_next">Виши опсег</item>
+    <item type="fraction" format="string" name="band_down">Смањи опсег</item>
+    <item type="fraction" format="string" name="band_up">Појачај опсег</item>
+    <item type="fraction" format="string" name="presets">Готова подешавања</item>
+    <item type="fraction" format="string" name="save">Сачувај</item>
+    <item type="fraction" format="string" name="quieter">Тише</item>
+    <item type="fraction" format="string" name="louder">Гласније</item>
+    <item type="fraction" format="string" name="widget_description">Мењајте појачање са почетног екрана</item>
+    <item type="fraction" format="string" name="eq_missing">Овај телефон нема еквилајзер који DownBooster може да користи.</item>
+    <item type="fraction" format="string" name="check">Тест</item>
+    <item type="fraction" format="string" name="limit_note">Већина музике је већ близу максимума, па појачање преко +12 dB углавном помаже код тихог звука.</item>
+    <item type="fraction" format="string" name="mute">Без звука</item>
+    <item type="fraction" format="string" name="max">Макс.</item>
+    <item type="fraction" format="string" name="eq_switch">Еквилајзер и бас</item>
+    <item type="fraction" format="string" name="delete">Избриши</item>
+    <item type="fraction" format="string" name="theme">Тема</item>
+    <item type="fraction" format="string" name="panel">Панел звука</item>
+    <item type="fraction" format="string" name="close">Затвори</item>
+    <item type="fraction" format="string" name="keys_label">DownBooster тастери за јачину</item>
+    <item type="fraction" format="string" name="keys_description">Омогућава да тастери за јачину отварају клизаче DownBooster-а и управљају музиком. Обрађује само те тастере. Не може да чита екран и ништа нигде не шаље.</item>
+    <item type="fraction" format="string" name="apps_title">Јачина и појачање по апликацији</item>
+    <item type="fraction" format="string" name="boost_others">Појачај све остале апликације</item>
+    <item type="fraction" format="string" name="panel_title">Панел звука и тастери за јачину</item>
+    <item type="fraction" format="string" name="vibe_title">Обрасци вибрације</item>
+    <item type="fraction" format="string" name="voice_title">Мењач гласа</item>
+    <item type="fraction" format="string" name="voice_share">Подели</item>
+    <item type="fraction" format="string" name="customize">Прилагоди ову страницу</item>
+    <item type="fraction" format="string" name="together_title">Више апликација истовремено</item>
+    <item type="fraction" format="string" name="add_app_plus">+ Додај апликацију</item>
+    <item type="fraction" format="string" name="save_preset">Сачувај као подешавање</item>
+    <item type="fraction" format="string" name="color_hint">#RRGGBB</item>
+    <item type="fraction" format="string" name="keep_both">Задржи оба</item>
+    <item type="fraction" format="string" name="devices">Моји уређаји</item>
+    <item type="fraction" format="string" name="next_preset">Следеће подешавање</item>
+    <item type="fraction" format="string" name="too_loud">Прегласно</item>
+    <item type="fraction" format="string" name="cant_hear">Не чујем</item>
+    <item type="fraction" format="string" name="confirm_off_title">Искључити DownBooster?</item>
+    <item type="fraction" format="string" name="preset_tile">Готово подешавање еквилајзера</item>
+    <item type="fraction" format="string" name="controls_title">Дугмад и покрети</item>
+    <item type="fraction" format="string" name="side_title">Поређење звучника и слушалица</item>
+    <item type="fraction" format="string" name="shortcut_toggle">Укљ. или искљ.</item>
+    <item type="fraction" format="string" name="widget_small">DownBooster, мали</item>
+    <item type="fraction" format="string" name="widget_small_about">Укључује и искључује појачање</item>
+    <item type="fraction" format="string" name="widget_large">DownBooster, велики</item>
+    <item type="fraction" format="string" name="widget_large_about">Појачање, готова подешавања и брза помоћ</item>
+    <item type="fraction" format="string" name="widget_light">DownBooster, светло лимитера</item>
+    <item type="fraction" format="string" name="widget_light_about">Зелено, жуто или црвено: колико лимитер ради</item>
+    <item type="fraction" format="string" name="song_access">DownBooster: када се песма завршава?</item>
+    <item type="fraction" format="string" name="undo">Опозови</item>
+    <item type="fraction" format="string" name="tool_points">Прецизне тачке</item>
+    <item type="fraction" format="string" name="correction">Корекција слушалица</item>
+    <item type="fraction" format="string" name="guided_title">Побољшај звук корак по корак</item>
+    <item type="fraction" format="string" name="preset_search">Тражи име или звук, нпр. топло</item>
+    <item type="fraction" format="string" name="preset_more">Још</item>
+    <item type="fraction" format="string" name="preset_all">Све</item>
+    <item type="fraction" format="string" name="preset_move">Премести</item>
+    <item type="fraction" format="string" name="preset_export">Извези</item>
+    <item type="fraction" format="string" name="rules_title">Сцене, правила и дечја брава</item>
+    <item type="fraction" format="string" name="changed_title">Промењена подешавања</item>
+    <item type="fraction" format="string" name="no_sound">Зашто нема звука?</item>
+    <item type="fraction" format="string" name="shape_title">Фино подеси звук</item>
+    <item type="fraction" format="string" name="tools_title">Алати за звук</item>
 </resources>

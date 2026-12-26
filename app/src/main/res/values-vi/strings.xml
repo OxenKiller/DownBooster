@@ -1,74 +1,74 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="boost">Khuếch đại</string>
-    <string name="equalizer">Bộ chỉnh âm</string>
-    <string name="settings">Cài đặt</string>
-    <string name="back">Quay lại</string>
-    <string name="off">Tắt</string>
-    <string name="previous">Bài trước</string>
-    <string name="play">Phát hoặc tạm dừng</string>
-    <string name="next">Bài tiếp theo</string>
-    <string name="band_previous">Dải thấp hơn</string>
-    <string name="band_next">Dải cao hơn</string>
-    <string name="band_down">Giảm dải</string>
-    <string name="band_up">Tăng dải</string>
-    <string name="presets">Mẫu có sẵn</string>
-    <string name="save">Lưu</string>
-    <string name="quieter">Nhỏ hơn</string>
-    <string name="louder">To hơn</string>
-    <string name="widget_description">Đổi mức khuếch đại ngay từ màn hình chính</string>
-    <string name="eq_missing">Điện thoại này không có bộ chỉnh âm mà DownBooster dùng được.</string>
-    <string name="check">Kiểm tra</string>
-    <string name="limit_note">Hầu hết nhạc đã gần mức tối đa, nên khuếch đại quá +12 dB chủ yếu giúp âm thanh nhỏ.</string>
-    <string name="mute">Tắt tiếng</string>
-    <string name="max">Tối đa</string>
-    <string name="eq_switch">Bộ chỉnh âm và âm trầm</string>
-    <string name="delete">Xóa</string>
-    <string name="theme">Giao diện</string>
-    <string name="panel">Bảng âm thanh</string>
-    <string name="close">Đóng</string>
-    <string name="keys_label">Phím âm lượng DownBooster</string>
-    <string name="keys_description">Cho phép phím âm lượng mở thanh trượt của DownBooster và điều khiển nhạc. Chỉ xử lý phím âm lượng. Không thể đọc màn hình và không gửi gì đi đâu.</string>
-    <string name="apps_title">Âm lượng và khuếch đại từng ứng dụng</string>
-    <string name="boost_others">Khuếch đại mọi ứng dụng khác</string>
-    <string name="panel_title">Bảng âm thanh và phím âm lượng</string>
-    <string name="vibe_title">Mẫu rung</string>
-    <string name="voice_title">Đổi giọng</string>
-    <string name="voice_share">Chia sẻ</string>
-    <string name="customize">Tùy chỉnh trang này</string>
-    <string name="together_title">Phát nhiều ứng dụng cùng lúc</string>
-    <string name="add_app_plus">+ Thêm ứng dụng</string>
-    <string name="save_preset">Lưu thành mẫu</string>
-    <string name="color_hint">#RRGGBB</string>
-    <string name="keep_both">Giữ cả hai</string>
-    <string name="devices">Thiết bị của tôi</string>
-    <string name="next_preset">Mẫu tiếp theo</string>
-    <string name="too_loud">To quá</string>
-    <string name="cant_hear">Nghe không rõ</string>
-    <string name="confirm_off_title">Tắt DownBooster?</string>
-    <string name="preset_tile">Mẫu bộ chỉnh âm</string>
-    <string name="controls_title">Nút và cử chỉ</string>
-    <string name="side_title">So sánh loa và tai nghe</string>
-    <string name="shortcut_toggle">Bật hoặc tắt</string>
-    <string name="widget_small">DownBooster, nhỏ</string>
-    <string name="widget_small_about">Bật và tắt khuếch đại</string>
-    <string name="widget_large">DownBooster, lớn</string>
-    <string name="widget_large_about">Khuếch đại, mẫu và trợ giúp nhanh</string>
-    <string name="widget_light">DownBooster, đèn bộ giới hạn</string>
-    <string name="widget_light_about">Xanh, vàng hoặc đỏ: bộ giới hạn hoạt động mạnh đến đâu</string>
-    <string name="song_access">DownBooster: khi nào hết bài?</string>
-    <string name="undo">Hoàn tác</string>
-    <string name="tool_points">Điểm chính xác</string>
-    <string name="correction">Hiệu chỉnh tai nghe</string>
-    <string name="guided_title">Cải thiện âm thanh từng bước</string>
-    <string name="preset_search">Tìm tên hoặc âm thanh, ví dụ ấm</string>
-    <string name="preset_more">Thêm</string>
-    <string name="preset_all">Tất cả</string>
-    <string name="preset_move">Chuyển</string>
-    <string name="preset_export">Xuất</string>
-    <string name="rules_title">Ngữ cảnh, quy tắc và khóa trẻ em</string>
-    <string name="changed_title">Cài đặt đã đổi</string>
-    <string name="no_sound">Sao không có tiếng?</string>
-    <string name="shape_title">Tinh chỉnh âm thanh</string>
-    <string name="tools_title">Công cụ âm thanh</string>
+    <item type="fraction" format="string" name="boost">Khuếch đại</item>
+    <item type="fraction" format="string" name="equalizer">Bộ chỉnh âm</item>
+    <item type="fraction" format="string" name="settings">Cài đặt</item>
+    <item type="fraction" format="string" name="back">Quay lại</item>
+    <item type="fraction" format="string" name="off">Tắt</item>
+    <item type="fraction" format="string" name="previous">Bài trước</item>
+    <item type="fraction" format="string" name="play">Phát hoặc tạm dừng</item>
+    <item type="fraction" format="string" name="next">Bài tiếp theo</item>
+    <item type="fraction" format="string" name="band_previous">Dải thấp hơn</item>
+    <item type="fraction" format="string" name="band_next">Dải cao hơn</item>
+    <item type="fraction" format="string" name="band_down">Giảm dải</item>
+    <item type="fraction" format="string" name="band_up">Tăng dải</item>
+    <item type="fraction" format="string" name="presets">Mẫu có sẵn</item>
+    <item type="fraction" format="string" name="save">Lưu</item>
+    <item type="fraction" format="string" name="quieter">Nhỏ hơn</item>
+    <item type="fraction" format="string" name="louder">To hơn</item>
+    <item type="fraction" format="string" name="widget_description">Đổi mức khuếch đại ngay từ màn hình chính</item>
+    <item type="fraction" format="string" name="eq_missing">Điện thoại này không có bộ chỉnh âm mà DownBooster dùng được.</item>
+    <item type="fraction" format="string" name="check">Kiểm tra</item>
+    <item type="fraction" format="string" name="limit_note">Hầu hết nhạc đã gần mức tối đa, nên khuếch đại quá +12 dB chủ yếu giúp âm thanh nhỏ.</item>
+    <item type="fraction" format="string" name="mute">Tắt tiếng</item>
+    <item type="fraction" format="string" name="max">Tối đa</item>
+    <item type="fraction" format="string" name="eq_switch">Bộ chỉnh âm và âm trầm</item>
+    <item type="fraction" format="string" name="delete">Xóa</item>
+    <item type="fraction" format="string" name="theme">Giao diện</item>
+    <item type="fraction" format="string" name="panel">Bảng âm thanh</item>
+    <item type="fraction" format="string" name="close">Đóng</item>
+    <item type="fraction" format="string" name="keys_label">Phím âm lượng DownBooster</item>
+    <item type="fraction" format="string" name="keys_description">Cho phép phím âm lượng mở thanh trượt của DownBooster và điều khiển nhạc. Chỉ xử lý phím âm lượng. Không thể đọc màn hình và không gửi gì đi đâu.</item>
+    <item type="fraction" format="string" name="apps_title">Âm lượng và khuếch đại từng ứng dụng</item>
+    <item type="fraction" format="string" name="boost_others">Khuếch đại mọi ứng dụng khác</item>
+    <item type="fraction" format="string" name="panel_title">Bảng âm thanh và phím âm lượng</item>
+    <item type="fraction" format="string" name="vibe_title">Mẫu rung</item>
+    <item type="fraction" format="string" name="voice_title">Đổi giọng</item>
+    <item type="fraction" format="string" name="voice_share">Chia sẻ</item>
+    <item type="fraction" format="string" name="customize">Tùy chỉnh trang này</item>
+    <item type="fraction" format="string" name="together_title">Phát nhiều ứng dụng cùng lúc</item>
+    <item type="fraction" format="string" name="add_app_plus">+ Thêm ứng dụng</item>
+    <item type="fraction" format="string" name="save_preset">Lưu thành mẫu</item>
+    <item type="fraction" format="string" name="color_hint">#RRGGBB</item>
+    <item type="fraction" format="string" name="keep_both">Giữ cả hai</item>
+    <item type="fraction" format="string" name="devices">Thiết bị của tôi</item>
+    <item type="fraction" format="string" name="next_preset">Mẫu tiếp theo</item>
+    <item type="fraction" format="string" name="too_loud">To quá</item>
+    <item type="fraction" format="string" name="cant_hear">Nghe không rõ</item>
+    <item type="fraction" format="string" name="confirm_off_title">Tắt DownBooster?</item>
+    <item type="fraction" format="string" name="preset_tile">Mẫu bộ chỉnh âm</item>
+    <item type="fraction" format="string" name="controls_title">Nút và cử chỉ</item>
+    <item type="fraction" format="string" name="side_title">So sánh loa và tai nghe</item>
+    <item type="fraction" format="string" name="shortcut_toggle">Bật hoặc tắt</item>
+    <item type="fraction" format="string" name="widget_small">DownBooster, nhỏ</item>
+    <item type="fraction" format="string" name="widget_small_about">Bật và tắt khuếch đại</item>
+    <item type="fraction" format="string" name="widget_large">DownBooster, lớn</item>
+    <item type="fraction" format="string" name="widget_large_about">Khuếch đại, mẫu và trợ giúp nhanh</item>
+    <item type="fraction" format="string" name="widget_light">DownBooster, đèn bộ giới hạn</item>
+    <item type="fraction" format="string" name="widget_light_about">Xanh, vàng hoặc đỏ: bộ giới hạn hoạt động mạnh đến đâu</item>
+    <item type="fraction" format="string" name="song_access">DownBooster: khi nào hết bài?</item>
+    <item type="fraction" format="string" name="undo">Hoàn tác</item>
+    <item type="fraction" format="string" name="tool_points">Điểm chính xác</item>
+    <item type="fraction" format="string" name="correction">Hiệu chỉnh tai nghe</item>
+    <item type="fraction" format="string" name="guided_title">Cải thiện âm thanh từng bước</item>
+    <item type="fraction" format="string" name="preset_search">Tìm tên hoặc âm thanh, ví dụ ấm</item>
+    <item type="fraction" format="string" name="preset_more">Thêm</item>
+    <item type="fraction" format="string" name="preset_all">Tất cả</item>
+    <item type="fraction" format="string" name="preset_move">Chuyển</item>
+    <item type="fraction" format="string" name="preset_export">Xuất</item>
+    <item type="fraction" format="string" name="rules_title">Ngữ cảnh, quy tắc và khóa trẻ em</item>
+    <item type="fraction" format="string" name="changed_title">Cài đặt đã đổi</item>
+    <item type="fraction" format="string" name="no_sound">Sao không có tiếng?</item>
+    <item type="fraction" format="string" name="shape_title">Tinh chỉnh âm thanh</item>
+    <item type="fraction" format="string" name="tools_title">Công cụ âm thanh</item>
 </resources>

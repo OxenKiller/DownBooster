@@ -1,74 +1,74 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="boost">বুস্ট</string>
-    <string name="equalizer">ইকুয়ালাইজার</string>
-    <string name="settings">সেটিংস</string>
-    <string name="back">ফিরে যান</string>
-    <string name="off">বন্ধ</string>
-    <string name="previous">আগের গান</string>
-    <string name="play">চালান বা থামান</string>
-    <string name="next">পরের গান</string>
-    <string name="band_previous">নিচের ব্যান্ড</string>
-    <string name="band_next">উপরের ব্যান্ড</string>
-    <string name="band_down">ব্যান্ড কমান</string>
-    <string name="band_up">ব্যান্ড বাড়ান</string>
-    <string name="presets">প্রিসেট</string>
-    <string name="save">সেভ করুন</string>
-    <string name="quieter">আস্তে</string>
-    <string name="louder">জোরে</string>
-    <string name="widget_description">হোম স্ক্রিন থেকেই বুস্ট বদলান</string>
-    <string name="eq_missing">এই ফোনে DownBooster ব্যবহার করতে পারে এমন ইকুয়ালাইজার নেই।</string>
-    <string name="check">পরীক্ষা</string>
-    <string name="limit_note">বেশিরভাগ গান আগে থেকেই সর্বোচ্চের কাছাকাছি, তাই +12 dB-এর বেশি বুস্ট মূলত আস্তে শব্দে কাজে লাগে।</string>
-    <string name="mute">মিউট</string>
-    <string name="max">সর্বোচ্চ</string>
-    <string name="eq_switch">ইকুয়ালাইজার ও বেস</string>
-    <string name="delete">মুছুন</string>
-    <string name="theme">থিম</string>
-    <string name="panel">সাউন্ড প্যানেল</string>
-    <string name="close">বন্ধ করুন</string>
-    <string name="keys_label">DownBooster ভলিউম বোতাম</string>
-    <string name="keys_description">ভলিউম বোতাম দিয়ে DownBooster-এর স্লাইডার খুলতে ও গান নিয়ন্ত্রণ করতে দেয়। এটি শুধু ভলিউম বোতাম সামলায়। আপনার স্ক্রিন পড়তে পারে না এবং কোথাও কিছু পাঠায় না।</string>
-    <string name="apps_title">অ্যাপ অনুযায়ী ভলিউম ও বুস্ট</string>
-    <string name="boost_others">বাকি সব অ্যাপ বুস্ট করুন</string>
-    <string name="panel_title">সাউন্ড প্যানেল ও ভলিউম বোতাম</string>
-    <string name="vibe_title">কম্পনের প্যাটার্ন</string>
-    <string name="voice_title">কণ্ঠ পরিবর্তক</string>
-    <string name="voice_share">শেয়ার করুন</string>
-    <string name="customize">এই পাতা সাজান</string>
-    <string name="together_title">একসঙ্গে কয়েকটি অ্যাপ চালান</string>
-    <string name="add_app_plus">+ অ্যাপ যোগ করুন</string>
-    <string name="save_preset">প্রিসেট হিসেবে সেভ করুন</string>
-    <string name="color_hint">#RRGGBB</string>
-    <string name="keep_both">দুটোই রাখুন</string>
-    <string name="devices">আমার ডিভাইস</string>
-    <string name="next_preset">পরের প্রিসেট</string>
-    <string name="too_loud">বেশি জোরে</string>
-    <string name="cant_hear">শোনা যাচ্ছে না</string>
-    <string name="confirm_off_title">DownBooster বন্ধ করবেন?</string>
-    <string name="preset_tile">ইকুয়ালাইজার প্রিসেট</string>
-    <string name="controls_title">বোতাম ও ইশারা</string>
-    <string name="side_title">স্পিকার ও হেডফোনের তুলনা</string>
-    <string name="shortcut_toggle">চালু বা বন্ধ</string>
-    <string name="widget_small">DownBooster, ছোট</string>
-    <string name="widget_small_about">বুস্ট চালু ও বন্ধ করে</string>
-    <string name="widget_large">DownBooster, বড়</string>
-    <string name="widget_large_about">বুস্ট, প্রিসেট ও চটজলদি সাহায্য</string>
-    <string name="widget_light">DownBooster, লিমিটারের আলো</string>
-    <string name="widget_light_about">সবুজ, হলুদ বা লাল: লিমিটার কতটা কাজ করছে</string>
-    <string name="song_access">DownBooster: গান কখন শেষ হয়?</string>
-    <string name="undo">আগের অবস্থা</string>
-    <string name="tool_points">নিখুঁত বিন্দু</string>
-    <string name="correction">হেডফোন সংশোধন</string>
-    <string name="guided_title">ধাপে ধাপে শব্দ ভালো করুন</string>
-    <string name="preset_search">নাম বা শব্দের ধরন খুঁজুন, যেমন উষ্ণ</string>
-    <string name="preset_more">আরও</string>
-    <string name="preset_all">সব</string>
-    <string name="preset_move">সরান</string>
-    <string name="preset_export">এক্সপোর্ট করুন</string>
-    <string name="rules_title">সিন, নিয়ম ও চাইল্ড লক</string>
-    <string name="changed_title">বদলানো সেটিংস</string>
-    <string name="no_sound">কোনো শব্দ নেই কেন?</string>
-    <string name="shape_title">শব্দ সূক্ষ্মভাবে ঠিক করুন</string>
-    <string name="tools_title">সাউন্ড টুল</string>
+    <item type="fraction" format="string" name="boost">বুস্ট</item>
+    <item type="fraction" format="string" name="equalizer">ইকুয়ালাইজার</item>
+    <item type="fraction" format="string" name="settings">সেটিংস</item>
+    <item type="fraction" format="string" name="back">ফিরে যান</item>
+    <item type="fraction" format="string" name="off">বন্ধ</item>
+    <item type="fraction" format="string" name="previous">আগের গান</item>
+    <item type="fraction" format="string" name="play">চালান বা থামান</item>
+    <item type="fraction" format="string" name="next">পরের গান</item>
+    <item type="fraction" format="string" name="band_previous">নিচের ব্যান্ড</item>
+    <item type="fraction" format="string" name="band_next">উপরের ব্যান্ড</item>
+    <item type="fraction" format="string" name="band_down">ব্যান্ড কমান</item>
+    <item type="fraction" format="string" name="band_up">ব্যান্ড বাড়ান</item>
+    <item type="fraction" format="string" name="presets">প্রিসেট</item>
+    <item type="fraction" format="string" name="save">সেভ করুন</item>
+    <item type="fraction" format="string" name="quieter">আস্তে</item>
+    <item type="fraction" format="string" name="louder">জোরে</item>
+    <item type="fraction" format="string" name="widget_description">হোম স্ক্রিন থেকেই বুস্ট বদলান</item>
+    <item type="fraction" format="string" name="eq_missing">এই ফোনে DownBooster ব্যবহার করতে পারে এমন ইকুয়ালাইজার নেই।</item>
+    <item type="fraction" format="string" name="check">পরীক্ষা</item>
+    <item type="fraction" format="string" name="limit_note">বেশিরভাগ গান আগে থেকেই সর্বোচ্চের কাছাকাছি, তাই +12 dB-এর বেশি বুস্ট মূলত আস্তে শব্দে কাজে লাগে।</item>
+    <item type="fraction" format="string" name="mute">মিউট</item>
+    <item type="fraction" format="string" name="max">সর্বোচ্চ</item>
+    <item type="fraction" format="string" name="eq_switch">ইকুয়ালাইজার ও বেস</item>
+    <item type="fraction" format="string" name="delete">মুছুন</item>
+    <item type="fraction" format="string" name="theme">থিম</item>
+    <item type="fraction" format="string" name="panel">সাউন্ড প্যানেল</item>
+    <item type="fraction" format="string" name="close">বন্ধ করুন</item>
+    <item type="fraction" format="string" name="keys_label">DownBooster ভলিউম বোতাম</item>
+    <item type="fraction" format="string" name="keys_description">ভলিউম বোতাম দিয়ে DownBooster-এর স্লাইডার খুলতে ও গান নিয়ন্ত্রণ করতে দেয়। এটি শুধু ভলিউম বোতাম সামলায়। আপনার স্ক্রিন পড়তে পারে না এবং কোথাও কিছু পাঠায় না।</item>
+    <item type="fraction" format="string" name="apps_title">অ্যাপ অনুযায়ী ভলিউম ও বুস্ট</item>
+    <item type="fraction" format="string" name="boost_others">বাকি সব অ্যাপ বুস্ট করুন</item>
+    <item type="fraction" format="string" name="panel_title">সাউন্ড প্যানেল ও ভলিউম বোতাম</item>
+    <item type="fraction" format="string" name="vibe_title">কম্পনের প্যাটার্ন</item>
+    <item type="fraction" format="string" name="voice_title">কণ্ঠ পরিবর্তক</item>
+    <item type="fraction" format="string" name="voice_share">শেয়ার করুন</item>
+    <item type="fraction" format="string" name="customize">এই পাতা সাজান</item>
+    <item type="fraction" format="string" name="together_title">একসঙ্গে কয়েকটি অ্যাপ চালান</item>
+    <item type="fraction" format="string" name="add_app_plus">+ অ্যাপ যোগ করুন</item>
+    <item type="fraction" format="string" name="save_preset">প্রিসেট হিসেবে সেভ করুন</item>
+    <item type="fraction" format="string" name="color_hint">#RRGGBB</item>
+    <item type="fraction" format="string" name="keep_both">দুটোই রাখুন</item>
+    <item type="fraction" format="string" name="devices">আমার ডিভাইস</item>
+    <item type="fraction" format="string" name="next_preset">পরের প্রিসেট</item>
+    <item type="fraction" format="string" name="too_loud">বেশি জোরে</item>
+    <item type="fraction" format="string" name="cant_hear">শোনা যাচ্ছে না</item>
+    <item type="fraction" format="string" name="confirm_off_title">DownBooster বন্ধ করবেন?</item>
+    <item type="fraction" format="string" name="preset_tile">ইকুয়ালাইজার প্রিসেট</item>
+    <item type="fraction" format="string" name="controls_title">বোতাম ও ইশারা</item>
+    <item type="fraction" format="string" name="side_title">স্পিকার ও হেডফোনের তুলনা</item>
+    <item type="fraction" format="string" name="shortcut_toggle">চালু বা বন্ধ</item>
+    <item type="fraction" format="string" name="widget_small">DownBooster, ছোট</item>
+    <item type="fraction" format="string" name="widget_small_about">বুস্ট চালু ও বন্ধ করে</item>
+    <item type="fraction" format="string" name="widget_large">DownBooster, বড়</item>
+    <item type="fraction" format="string" name="widget_large_about">বুস্ট, প্রিসেট ও চটজলদি সাহায্য</item>
+    <item type="fraction" format="string" name="widget_light">DownBooster, লিমিটারের আলো</item>
+    <item type="fraction" format="string" name="widget_light_about">সবুজ, হলুদ বা লাল: লিমিটার কতটা কাজ করছে</item>
+    <item type="fraction" format="string" name="song_access">DownBooster: গান কখন শেষ হয়?</item>
+    <item type="fraction" format="string" name="undo">আগের অবস্থা</item>
+    <item type="fraction" format="string" name="tool_points">নিখুঁত বিন্দু</item>
+    <item type="fraction" format="string" name="correction">হেডফোন সংশোধন</item>
+    <item type="fraction" format="string" name="guided_title">ধাপে ধাপে শব্দ ভালো করুন</item>
+    <item type="fraction" format="string" name="preset_search">নাম বা শব্দের ধরন খুঁজুন, যেমন উষ্ণ</item>
+    <item type="fraction" format="string" name="preset_more">আরও</item>
+    <item type="fraction" format="string" name="preset_all">সব</item>
+    <item type="fraction" format="string" name="preset_move">সরান</item>
+    <item type="fraction" format="string" name="preset_export">এক্সপোর্ট করুন</item>
+    <item type="fraction" format="string" name="rules_title">সিন, নিয়ম ও চাইল্ড লক</item>
+    <item type="fraction" format="string" name="changed_title">বদলানো সেটিংস</item>
+    <item type="fraction" format="string" name="no_sound">কোনো শব্দ নেই কেন?</item>
+    <item type="fraction" format="string" name="shape_title">শব্দ সূক্ষ্মভাবে ঠিক করুন</item>
+    <item type="fraction" format="string" name="tools_title">সাউন্ড টুল</item>
 </resources>

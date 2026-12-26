@@ -43,7 +43,7 @@ class VoiceActivity : PageActivity() {
         savedInstanceState?.getString("fx")?.let { first = effect(it) }
         savedInstanceState?.getString("fx2")?.let { second = effect(it) }
         savedInstanceState?.getString("saving")?.let { saving = File(voices.folder, File(it).name) }
-        val page = openPage(R.string.voice_title)
+        val page = openPage(R.fraction.voice_title)
         note(page, R.string.voice_hint)
         button(page, { say(if (voices.isRecording) R.string.voice_stop else R.string.voice_record) }) { toggleRecording() }
         effectChoice(page, R.string.voice_effect, { first }) { first = it }
@@ -220,10 +220,10 @@ class VoiceActivity : PageActivity() {
             action(R.id.voice_more, R.string.voice_more) { more(file) }
             action(R.id.voice_play, if (file == playing) R.string.stop else R.string.voice_play) { play(file) }
                 .text = say(if (file == playing) R.string.stop else R.string.voice_play)
-            action(R.id.voice_save, R.string.save) { save(file) }
-            action(R.id.voice_share, R.string.voice_share) { share(file) }
-            action(R.id.voice_delete, R.string.delete) {
-                confirm(R.string.delete) {
+            action(R.id.voice_save, R.fraction.save) { save(file) }
+            action(R.id.voice_share, R.fraction.voice_share) { share(file) }
+            action(R.id.voice_delete, R.fraction.delete) {
+                confirm(R.fraction.delete) {
                     if (file == playing) stopPlaying()
                     file.delete()
                     notes.rename(file, null)
@@ -283,7 +283,7 @@ class VoiceActivity : PageActivity() {
         bar(R.string.voice_trim_to, { to }) { to = it.coerceIn(from + 1, length) }
         shows.forEach { it() }
         val dialog = Ask(this).setTitle(R.string.voice_trim).setMessage(say(R.string.voice_trim_hint)).setView(box)
-            .setPositiveButton(R.string.save) { _, _ ->
+            .setPositiveButton(say(R.fraction.save)) { _, _ ->
                 val name = say(R.string.voice_trimmed, nameOf(file))
                 withFile({ voices.cut(file, from, to) }) {
                     notes.rename(it, name)
@@ -301,7 +301,7 @@ class VoiceActivity : PageActivity() {
 
     private fun confirm(title: Int, action: () -> Unit) {
         Ask(this).setTitle(title).setMessage(say(R.string.voice_delete_sure))
-            .setPositiveButton(R.string.delete) { _, _ ->
+            .setPositiveButton(say(R.fraction.delete)) { _, _ ->
                 action()
                 listVoices()
                 show()
@@ -360,7 +360,7 @@ class VoiceActivity : PageActivity() {
             val send = Intent(Intent.ACTION_SEND).setType("audio/wav").putExtra(Intent.EXTRA_STREAM, uri)
                 .addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
             send.clipData = ClipData.newRawUri(name, uri) // Carries the permission to the chosen app.
-            startActivity(Intent.createChooser(send, say(R.string.voice_share)))
+            startActivity(Intent.createChooser(send, say(R.fraction.voice_share)))
         }
     }
 

@@ -1,74 +1,74 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="boost">Penguat</string>
-    <string name="equalizer">Ekualiser</string>
-    <string name="settings">Tetapan</string>
-    <string name="back">Kembali</string>
-    <string name="off">Mati</string>
-    <string name="previous">Lagu sebelumnya</string>
-    <string name="play">Main atau jeda</string>
-    <string name="next">Lagu seterusnya</string>
-    <string name="band_previous">Jalur lebih rendah</string>
-    <string name="band_next">Jalur lebih tinggi</string>
-    <string name="band_down">Turunkan jalur</string>
-    <string name="band_up">Naikkan jalur</string>
-    <string name="presets">Pratetap</string>
-    <string name="save">Simpan</string>
-    <string name="quieter">Lebih perlahan</string>
-    <string name="louder">Lebih kuat</string>
-    <string name="widget_description">Ubah penguatan dari skrin utama anda</string>
-    <string name="eq_missing">Telefon ini tiada ekualiser yang boleh digunakan oleh DownBooster.</string>
-    <string name="check">Ujian</string>
-    <string name="limit_note">Kebanyakan muzik sudah hampir maksimum, jadi penguatan melebihi +12 dB terutamanya membantu audio yang perlahan.</string>
-    <string name="mute">Senyap</string>
-    <string name="max">Maks</string>
-    <string name="eq_switch">Ekualiser dan bes</string>
-    <string name="delete">Padam</string>
-    <string name="theme">Tema</string>
-    <string name="panel">Panel bunyi</string>
-    <string name="close">Tutup</string>
-    <string name="keys_label">Kekunci kelantangan DownBooster</string>
-    <string name="keys_description">Membolehkan kekunci kelantangan membuka peluncur DownBooster dan mengawal muzik anda. Ia hanya mengendalikan kekunci kelantangan. Ia tidak boleh membaca skrin anda dan tidak menghantar apa-apa ke mana-mana.</string>
-    <string name="apps_title">Kelantangan dan penguatan setiap apl</string>
-    <string name="boost_others">Kuatkan semua apl lain</string>
-    <string name="panel_title">Panel bunyi dan kekunci kelantangan</string>
-    <string name="vibe_title">Corak getaran</string>
-    <string name="voice_title">Penukar suara</string>
-    <string name="voice_share">Kongsi</string>
-    <string name="customize">Sesuaikan halaman ini</string>
-    <string name="together_title">Main beberapa apl serentak</string>
-    <string name="add_app_plus">+ Tambah apl</string>
-    <string name="save_preset">Simpan sebagai pratetap</string>
-    <string name="color_hint">#RRGGBB</string>
-    <string name="keep_both">Kekalkan kedua-duanya</string>
-    <string name="devices">Peranti saya</string>
-    <string name="next_preset">Pratetap seterusnya</string>
-    <string name="too_loud">Terlalu kuat</string>
-    <string name="cant_hear">Tak dengar</string>
-    <string name="confirm_off_title">Matikan DownBooster?</string>
-    <string name="preset_tile">Pratetap ekualiser</string>
-    <string name="controls_title">Butang dan gerak isyarat</string>
-    <string name="side_title">Perbandingan pembesar suara dan fon kepala</string>
-    <string name="shortcut_toggle">Hidup/mati</string>
-    <string name="widget_small">DownBooster, kecil</string>
-    <string name="widget_small_about">Menghidupkan dan mematikan penguatan</string>
-    <string name="widget_large">DownBooster, besar</string>
-    <string name="widget_large_about">Penguatan, pratetap dan bantuan pantas</string>
-    <string name="widget_light">DownBooster, lampu pengehad</string>
-    <string name="widget_light_about">Hijau, kuning atau merah: sekuat mana pengehad bekerja</string>
-    <string name="song_access">DownBooster: bila lagu habis?</string>
-    <string name="undo">Buat asal</string>
-    <string name="tool_points">Titik tepat</string>
-    <string name="correction">Pembetulan fon kepala</string>
-    <string name="guided_title">Baiki bunyi langkah demi langkah</string>
-    <string name="preset_search">Cari nama atau bunyi, cth. hangat</string>
-    <string name="preset_more">Lagi</string>
-    <string name="preset_all">Semua</string>
-    <string name="preset_move">Alih</string>
-    <string name="preset_export">Eksport</string>
-    <string name="rules_title">Senario, peraturan dan kunci kanak-kanak</string>
-    <string name="changed_title">Tetapan yang diubah</string>
-    <string name="no_sound">Kenapa tiada bunyi?</string>
-    <string name="shape_title">Laras halus bunyi</string>
-    <string name="tools_title">Alat bunyi</string>
+    <item type="fraction" format="string" name="boost">Penguat</item>
+    <item type="fraction" format="string" name="equalizer">Ekualiser</item>
+    <item type="fraction" format="string" name="settings">Tetapan</item>
+    <item type="fraction" format="string" name="back">Kembali</item>
+    <item type="fraction" format="string" name="off">Mati</item>
+    <item type="fraction" format="string" name="previous">Lagu sebelumnya</item>
+    <item type="fraction" format="string" name="play">Main atau jeda</item>
+    <item type="fraction" format="string" name="next">Lagu seterusnya</item>
+    <item type="fraction" format="string" name="band_previous">Jalur lebih rendah</item>
+    <item type="fraction" format="string" name="band_next">Jalur lebih tinggi</item>
+    <item type="fraction" format="string" name="band_down">Turunkan jalur</item>
+    <item type="fraction" format="string" name="band_up">Naikkan jalur</item>
+    <item type="fraction" format="string" name="presets">Pratetap</item>
+    <item type="fraction" format="string" name="save">Simpan</item>
+    <item type="fraction" format="string" name="quieter">Lebih perlahan</item>
+    <item type="fraction" format="string" name="louder">Lebih kuat</item>
+    <item type="fraction" format="string" name="widget_description">Ubah penguatan dari skrin utama anda</item>
+    <item type="fraction" format="string" name="eq_missing">Telefon ini tiada ekualiser yang boleh digunakan oleh DownBooster.</item>
+    <item type="fraction" format="string" name="check">Ujian</item>
+    <item type="fraction" format="string" name="limit_note">Kebanyakan muzik sudah hampir maksimum, jadi penguatan melebihi +12 dB terutamanya membantu audio yang perlahan.</item>
+    <item type="fraction" format="string" name="mute">Senyap</item>
+    <item type="fraction" format="string" name="max">Maks</item>
+    <item type="fraction" format="string" name="eq_switch">Ekualiser dan bes</item>
+    <item type="fraction" format="string" name="delete">Padam</item>
+    <item type="fraction" format="string" name="theme">Tema</item>
+    <item type="fraction" format="string" name="panel">Panel bunyi</item>
+    <item type="fraction" format="string" name="close">Tutup</item>
+    <item type="fraction" format="string" name="keys_label">Kekunci kelantangan DownBooster</item>
+    <item type="fraction" format="string" name="keys_description">Membolehkan kekunci kelantangan membuka peluncur DownBooster dan mengawal muzik anda. Ia hanya mengendalikan kekunci kelantangan. Ia tidak boleh membaca skrin anda dan tidak menghantar apa-apa ke mana-mana.</item>
+    <item type="fraction" format="string" name="apps_title">Kelantangan dan penguatan setiap apl</item>
+    <item type="fraction" format="string" name="boost_others">Kuatkan semua apl lain</item>
+    <item type="fraction" format="string" name="panel_title">Panel bunyi dan kekunci kelantangan</item>
+    <item type="fraction" format="string" name="vibe_title">Corak getaran</item>
+    <item type="fraction" format="string" name="voice_title">Penukar suara</item>
+    <item type="fraction" format="string" name="voice_share">Kongsi</item>
+    <item type="fraction" format="string" name="customize">Sesuaikan halaman ini</item>
+    <item type="fraction" format="string" name="together_title">Main beberapa apl serentak</item>
+    <item type="fraction" format="string" name="add_app_plus">+ Tambah apl</item>
+    <item type="fraction" format="string" name="save_preset">Simpan sebagai pratetap</item>
+    <item type="fraction" format="string" name="color_hint">#RRGGBB</item>
+    <item type="fraction" format="string" name="keep_both">Kekalkan kedua-duanya</item>
+    <item type="fraction" format="string" name="devices">Peranti saya</item>
+    <item type="fraction" format="string" name="next_preset">Pratetap seterusnya</item>
+    <item type="fraction" format="string" name="too_loud">Terlalu kuat</item>
+    <item type="fraction" format="string" name="cant_hear">Tak dengar</item>
+    <item type="fraction" format="string" name="confirm_off_title">Matikan DownBooster?</item>
+    <item type="fraction" format="string" name="preset_tile">Pratetap ekualiser</item>
+    <item type="fraction" format="string" name="controls_title">Butang dan gerak isyarat</item>
+    <item type="fraction" format="string" name="side_title">Perbandingan pembesar suara dan fon kepala</item>
+    <item type="fraction" format="string" name="shortcut_toggle">Hidup/mati</item>
+    <item type="fraction" format="string" name="widget_small">DownBooster, kecil</item>
+    <item type="fraction" format="string" name="widget_small_about">Menghidupkan dan mematikan penguatan</item>
+    <item type="fraction" format="string" name="widget_large">DownBooster, besar</item>
+    <item type="fraction" format="string" name="widget_large_about">Penguatan, pratetap dan bantuan pantas</item>
+    <item type="fraction" format="string" name="widget_light">DownBooster, lampu pengehad</item>
+    <item type="fraction" format="string" name="widget_light_about">Hijau, kuning atau merah: sekuat mana pengehad bekerja</item>
+    <item type="fraction" format="string" name="song_access">DownBooster: bila lagu habis?</item>
+    <item type="fraction" format="string" name="undo">Buat asal</item>
+    <item type="fraction" format="string" name="tool_points">Titik tepat</item>
+    <item type="fraction" format="string" name="correction">Pembetulan fon kepala</item>
+    <item type="fraction" format="string" name="guided_title">Baiki bunyi langkah demi langkah</item>
+    <item type="fraction" format="string" name="preset_search">Cari nama atau bunyi, cth. hangat</item>
+    <item type="fraction" format="string" name="preset_more">Lagi</item>
+    <item type="fraction" format="string" name="preset_all">Semua</item>
+    <item type="fraction" format="string" name="preset_move">Alih</item>
+    <item type="fraction" format="string" name="preset_export">Eksport</item>
+    <item type="fraction" format="string" name="rules_title">Senario, peraturan dan kunci kanak-kanak</item>
+    <item type="fraction" format="string" name="changed_title">Tetapan yang diubah</item>
+    <item type="fraction" format="string" name="no_sound">Kenapa tiada bunyi?</item>
+    <item type="fraction" format="string" name="shape_title">Laras halus bunyi</item>
+    <item type="fraction" format="string" name="tools_title">Alat bunyi</item>
 </resources>

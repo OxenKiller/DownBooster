@@ -48,7 +48,7 @@ object QuickButtons {
             val button = screen.findViewById<Button>(id) ?: continue // Left out of the page.
             val percent = percent(id)
             val name = own[id]?.second.orEmpty().ifEmpty {
-                screen.say(if (percent == 0) R.string.mute else if (percent == 200) R.string.max else R.string.percent, percent)
+                screen.say(if (percent == 0) R.fraction.mute else if (percent == 200) R.fraction.max else R.string.percent, percent)
             }
             if (button.text.toString() != name) button.text = name
         }
@@ -78,7 +78,7 @@ object QuickButtons {
                 addView(percent)
                 addView(name)
             })
-            .setPositiveButton(R.string.save) { _, _ ->
+            .setPositiveButton(screen.say(R.fraction.save)) { _, _ ->
                 save(id, (percent.text.toString().toIntOrNull() ?: now).coerceIn(0, 200) to name.text.toString().trim())
             }
             .setNeutralButton(R.string.check_original) { _, _ -> save(id, null) }

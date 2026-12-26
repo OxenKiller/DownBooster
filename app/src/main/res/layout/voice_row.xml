@@ -16,10 +16,10 @@
 
         <Button android:id="@+id/voice_play" style="@style/Quick" />
 
-        <Button android:id="@+id/voice_save" style="@style/Quick" android:text="@string/save" />
+        <Button android:id="@+id/voice_save" style="@style/Quick" android:text="@fraction/save" />
 
-        <Button android:id="@+id/voice_share" style="@style/Quick" android:text="@string/voice_share" />
+        <Button android:id="@+id/voice_share" style="@style/Quick" android:text="@fraction/voice_share" />
 
-        <Button android:id="@+id/voice_delete" style="@style/Quick" android:text="@string/delete" />
+        <Button android:id="@+id/voice_delete" style="@style/Quick" android:text="@fraction/delete" />
     </LinearLayout>
 </LinearLayout>

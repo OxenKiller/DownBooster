@@ -1,74 +1,74 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="boost">Forstærk</string>
-    <string name="equalizer">Equalizer</string>
-    <string name="settings">Indstillinger</string>
-    <string name="back">Tilbage</string>
-    <string name="off">Fra</string>
-    <string name="previous">Forrige nummer</string>
-    <string name="play">Afspil eller pause</string>
-    <string name="next">Næste nummer</string>
-    <string name="band_previous">Lavere bånd</string>
-    <string name="band_next">Højere bånd</string>
-    <string name="band_down">Skru bånd ned</string>
-    <string name="band_up">Skru bånd op</string>
-    <string name="presets">Forvalg</string>
-    <string name="save">Gem</string>
-    <string name="quieter">Lavere</string>
-    <string name="louder">Højere</string>
-    <string name="widget_description">Skift forstærkning fra startskærmen</string>
-    <string name="eq_missing">Denne telefon har ingen equalizer, som DownBooster kan bruge.</string>
-    <string name="check">Test</string>
-    <string name="limit_note">Det meste musik er allerede tæt på maksimum, så forstærkning over +12 dB hjælper mest på svag lyd.</string>
-    <string name="mute">Lydløs</string>
-    <string name="max">Maks.</string>
-    <string name="eq_switch">Equalizer og bas</string>
-    <string name="delete">Slet</string>
-    <string name="theme">Tema</string>
-    <string name="panel">Lydpanel</string>
-    <string name="close">Luk</string>
-    <string name="keys_label">DownBoosters lydstyrkeknapper</string>
-    <string name="keys_description">Lader lydstyrkeknapperne åbne DownBoosters skydere og styre din musik. Den håndterer kun lydstyrkeknapperne. Den kan ikke læse din skærm og sender intet nogen steder hen.</string>
-    <string name="apps_title">Lydstyrke og forstærkning pr. app</string>
-    <string name="boost_others">Forstærk alle andre apps</string>
-    <string name="panel_title">Lydpanel og lydstyrkeknapper</string>
-    <string name="vibe_title">Vibrationsmønstre</string>
-    <string name="voice_title">Stemmeforvrænger</string>
-    <string name="voice_share">Del</string>
-    <string name="customize">Tilpas denne side</string>
-    <string name="together_title">Afspil flere apps samtidig</string>
-    <string name="add_app_plus">+ Tilføj en app</string>
-    <string name="save_preset">Gem som forvalg</string>
-    <string name="color_hint">#RRGGBB</string>
-    <string name="keep_both">Behold begge</string>
-    <string name="devices">Mine enheder</string>
-    <string name="next_preset">Næste forvalg</string>
-    <string name="too_loud">For højt</string>
-    <string name="cant_hear">Kan ikke høre</string>
-    <string name="confirm_off_title">Slå DownBooster fra?</string>
-    <string name="preset_tile">Equalizer-forvalg</string>
-    <string name="controls_title">Knapper og bevægelser</string>
-    <string name="side_title">Højttaler og hovedtelefoner sammenlignet</string>
-    <string name="shortcut_toggle">Til eller fra</string>
-    <string name="widget_small">DownBooster, lille</string>
-    <string name="widget_small_about">Slår forstærkningen til og fra</string>
-    <string name="widget_large">DownBooster, stor</string>
-    <string name="widget_large_about">Forstærkning, forvalg og hurtig hjælp</string>
-    <string name="widget_light">DownBooster, limiterlys</string>
-    <string name="widget_light_about">Grøn, gul eller rød: hvor hårdt limiteren arbejder</string>
-    <string name="song_access">DownBooster: hvornår slutter sangen?</string>
-    <string name="undo">Fortryd</string>
-    <string name="tool_points">Præcise punkter</string>
-    <string name="correction">Hovedtelefonkorrektion</string>
-    <string name="guided_title">Forbedr lyden trin for trin</string>
-    <string name="preset_search">Søg på navn eller lyd, fx varm</string>
-    <string name="preset_more">Mere</string>
-    <string name="preset_all">Alle</string>
-    <string name="preset_move">Flyt</string>
-    <string name="preset_export">Eksportér</string>
-    <string name="rules_title">Scener, regler og børnelås</string>
-    <string name="changed_title">Ændrede indstillinger</string>
-    <string name="no_sound">Hvorfor er der ingen lyd?</string>
-    <string name="shape_title">Finjustér lyden</string>
-    <string name="tools_title">Lydværktøjer</string>
+    <item type="fraction" format="string" name="boost">Forstærk</item>
+    <item type="fraction" format="string" name="equalizer">Equalizer</item>
+    <item type="fraction" format="string" name="settings">Indstillinger</item>
+    <item type="fraction" format="string" name="back">Tilbage</item>
+    <item type="fraction" format="string" name="off">Fra</item>
+    <item type="fraction" format="string" name="previous">Forrige nummer</item>
+    <item type="fraction" format="string" name="play">Afspil eller pause</item>
+    <item type="fraction" format="string" name="next">Næste nummer</item>
+    <item type="fraction" format="string" name="band_previous">Lavere bånd</item>
+    <item type="fraction" format="string" name="band_next">Højere bånd</item>
+    <item type="fraction" format="string" name="band_down">Skru bånd ned</item>
+    <item type="fraction" format="string" name="band_up">Skru bånd op</item>
+    <item type="fraction" format="string" name="presets">Forvalg</item>
+    <item type="fraction" format="string" name="save">Gem</item>
+    <item type="fraction" format="string" name="quieter">Lavere</item>
+    <item type="fraction" format="string" name="louder">Højere</item>
+    <item type="fraction" format="string" name="widget_description">Skift forstærkning fra startskærmen</item>
+    <item type="fraction" format="string" name="eq_missing">Denne telefon har ingen equalizer, som DownBooster kan bruge.</item>
+    <item type="fraction" format="string" name="check">Test</item>
+    <item type="fraction" format="string" name="limit_note">Det meste musik er allerede tæt på maksimum, så forstærkning over +12 dB hjælper mest på svag lyd.</item>
+    <item type="fraction" format="string" name="mute">Lydløs</item>
+    <item type="fraction" format="string" name="max">Maks.</item>
+    <item type="fraction" format="string" name="eq_switch">Equalizer og bas</item>
+    <item type="fraction" format="string" name="delete">Slet</item>
+    <item type="fraction" format="string" name="theme">Tema</item>
+    <item type="fraction" format="string" name="panel">Lydpanel</item>
+    <item type="fraction" format="string" name="close">Luk</item>
+    <item type="fraction" format="string" name="keys_label">DownBoosters lydstyrkeknapper</item>
+    <item type="fraction" format="string" name="keys_description">Lader lydstyrkeknapperne åbne DownBoosters skydere og styre din musik. Den håndterer kun lydstyrkeknapperne. Den kan ikke læse din skærm og sender intet nogen steder hen.</item>
+    <item type="fraction" format="string" name="apps_title">Lydstyrke og forstærkning pr. app</item>
+    <item type="fraction" format="string" name="boost_others">Forstærk alle andre apps</item>
+    <item type="fraction" format="string" name="panel_title">Lydpanel og lydstyrkeknapper</item>
+    <item type="fraction" format="string" name="vibe_title">Vibrationsmønstre</item>
+    <item type="fraction" format="string" name="voice_title">Stemmeforvrænger</item>
+    <item type="fraction" format="string" name="voice_share">Del</item>
+    <item type="fraction" format="string" name="customize">Tilpas denne side</item>
+    <item type="fraction" format="string" name="together_title">Afspil flere apps samtidig</item>
+    <item type="fraction" format="string" name="add_app_plus">+ Tilføj en app</item>
+    <item type="fraction" format="string" name="save_preset">Gem som forvalg</item>
+    <item type="fraction" format="string" name="color_hint">#RRGGBB</item>
+    <item type="fraction" format="string" name="keep_both">Behold begge</item>
+    <item type="fraction" format="string" name="devices">Mine enheder</item>
+    <item type="fraction" format="string" name="next_preset">Næste forvalg</item>
+    <item type="fraction" format="string" name="too_loud">For højt</item>
+    <item type="fraction" format="string" name="cant_hear">Kan ikke høre</item>
+    <item type="fraction" format="string" name="confirm_off_title">Slå DownBooster fra?</item>
+    <item type="fraction" format="string" name="preset_tile">Equalizer-forvalg</item>
+    <item type="fraction" format="string" name="controls_title">Knapper og bevægelser</item>
+    <item type="fraction" format="string" name="side_title">Højttaler og hovedtelefoner sammenlignet</item>
+    <item type="fraction" format="string" name="shortcut_toggle">Til eller fra</item>
+    <item type="fraction" format="string" name="widget_small">DownBooster, lille</item>
+    <item type="fraction" format="string" name="widget_small_about">Slår forstærkningen til og fra</item>
+    <item type="fraction" format="string" name="widget_large">DownBooster, stor</item>
+    <item type="fraction" format="string" name="widget_large_about">Forstærkning, forvalg og hurtig hjælp</item>
+    <item type="fraction" format="string" name="widget_light">DownBooster, limiterlys</item>
+    <item type="fraction" format="string" name="widget_light_about">Grøn, gul eller rød: hvor hårdt limiteren arbejder</item>
+    <item type="fraction" format="string" name="song_access">DownBooster: hvornår slutter sangen?</item>
+    <item type="fraction" format="string" name="undo">Fortryd</item>
+    <item type="fraction" format="string" name="tool_points">Præcise punkter</item>
+    <item type="fraction" format="string" name="correction">Hovedtelefonkorrektion</item>
+    <item type="fraction" format="string" name="guided_title">Forbedr lyden trin for trin</item>
+    <item type="fraction" format="string" name="preset_search">Søg på navn eller lyd, fx varm</item>
+    <item type="fraction" format="string" name="preset_more">Mere</item>
+    <item type="fraction" format="string" name="preset_all">Alle</item>
+    <item type="fraction" format="string" name="preset_move">Flyt</item>
+    <item type="fraction" format="string" name="preset_export">Eksportér</item>
+    <item type="fraction" format="string" name="rules_title">Scener, regler og børnelås</item>
+    <item type="fraction" format="string" name="changed_title">Ændrede indstillinger</item>
+    <item type="fraction" format="string" name="no_sound">Hvorfor er der ingen lyd?</item>
+    <item type="fraction" format="string" name="shape_title">Finjustér lyden</item>
+    <item type="fraction" format="string" name="tools_title">Lydværktøjer</item>
 </resources>

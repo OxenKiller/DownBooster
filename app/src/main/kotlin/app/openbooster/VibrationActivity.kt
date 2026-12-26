@@ -14,7 +14,7 @@ class VibrationActivity : PageActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        val page = openPage(R.string.vibe_title)
+        val page = openPage(R.fraction.vibe_title)
         note(page, if (!Vibes.available(this)) R.string.vibe_missing else if (Vibes.hasStrengths(this)) R.string.vibe_hint else R.string.vibe_no_strength)
         val group = findViewById<ViewGroup>(page)
         val density = resources.displayMetrics.density
@@ -28,11 +28,11 @@ class VibrationActivity : PageActivity() {
         group.addView(canvas)
 
         buttons(group, R.string.vibe_none to { add('0') }, R.string.vibe_low to { add('1') }, R.string.vibe_mid to { add('2') }, R.string.vibe_high to { add('3') })
-        buttons(group, R.string.vibe_try to { Vibes.play(this, canvas.pattern) }, R.string.vibe_clear to ::clear, R.string.save to ::save)
+        buttons(group, R.string.vibe_try to { Vibes.play(this, canvas.pattern) }, R.string.vibe_clear to ::clear, R.fraction.save to ::save)
         button(page, { say(R.string.manage_vibes) }) { choose() }
 
         for (event in Vibes.Event.entries) button(page, {
-            say(R.string.setting, say(event.label), Vibes.chosen(event) ?: say(R.string.off))
+            say(R.string.setting, say(event.label), Vibes.chosen(event) ?: say(R.fraction.off))
         }) { assign(event) }
         note(page, R.string.vibe_scope)
     }
@@ -73,7 +73,7 @@ class VibrationActivity : PageActivity() {
 
     private fun save() {
         if (canvas.pattern.all { it == '0' }) return toast(R.string.vibe_empty)
-        askName(R.string.save, R.string.save_hint) { Vibes.saved += it to canvas.pattern }
+        askName(R.fraction.save, R.string.save_hint) { Vibes.saved += it to canvas.pattern }
     }
 
     private fun choose() {
@@ -94,7 +94,7 @@ class VibrationActivity : PageActivity() {
                     if (new != name && new in Vibes.saved) toast(R.string.name_taken) else if (new != name) Vibes.rename(name, new)
                 }
             },
-            R.string.delete to { Vibes.saved -= name },
+            R.fraction.delete to { Vibes.saved -= name },
         )
         Ask(this).setTitle(name).setItems(actions.map { say(it.first) }.toTypedArray()) { _, i -> actions[i].second() }
             .setNegativeButton(android.R.string.cancel, null).showHere()
@@ -103,7 +103,7 @@ class VibrationActivity : PageActivity() {
     private fun assign(event: Vibes.Event) {
         val names = Vibes.saved.keys.sorted()
         if (names.isEmpty()) return toast(R.string.vibe_nothing)
-        list(event.label, listOf(say(R.string.off)) + names) { Vibes.choose(event, names.getOrNull(it - 1)) }
+        list(event.label, listOf(say(R.fraction.off)) + names) { Vibes.choose(event, names.getOrNull(it - 1)) }
     }
 
     private fun list(title: Int, names: List<String>, action: (Int) -> Unit) {

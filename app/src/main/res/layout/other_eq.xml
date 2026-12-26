@@ -6,6 +6,6 @@
     <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:baselineAligned="false" android:orientation="horizontal">
 
         <Button android:id="@+id/other_eq_open" style="@style/Quick" />
-        <Button android:id="@+id/other_eq_keep" style="@style/Quick" android:text="@string/keep_both" />
+        <Button android:id="@+id/other_eq_keep" style="@style/Quick" android:text="@fraction/keep_both" />
     </LinearLayout>
 </LinearLayout>

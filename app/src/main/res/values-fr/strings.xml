@@ -1,74 +1,74 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="boost">Amplification</string>
-    <string name="equalizer">Égaliseur</string>
-    <string name="settings">Paramètres</string>
-    <string name="back">Retour</string>
-    <string name="off">Désactivé</string>
-    <string name="previous">Piste précédente</string>
-    <string name="play">Lecture ou pause</string>
-    <string name="next">Piste suivante</string>
-    <string name="band_previous">Bande plus grave</string>
-    <string name="band_next">Bande plus aiguë</string>
-    <string name="band_down">Baisser la bande</string>
-    <string name="band_up">Monter la bande</string>
-    <string name="presets">Préréglages</string>
-    <string name="save">Enregistrer</string>
-    <string name="quieter">Moins fort</string>
-    <string name="louder">Plus fort</string>
-    <string name="widget_description">Changez l\'amplification depuis l\'écran d\'accueil</string>
-    <string name="eq_missing">Ce téléphone n\'offre pas d\'égaliseur utilisable par DownBooster.</string>
-    <string name="check">Test</string>
-    <string name="limit_note">La plupart des musiques sont déjà proches du maximum : dépasser +12 dB aide surtout les sons faibles.</string>
-    <string name="mute">Muet</string>
-    <string name="max">Max</string>
-    <string name="eq_switch">Égaliseur et basses</string>
-    <string name="delete">Supprimer</string>
-    <string name="theme">Thème</string>
-    <string name="panel">Panneau de son</string>
-    <string name="close">Fermer</string>
-    <string name="keys_label">Touches de volume DownBooster</string>
-    <string name="keys_description">Permet aux touches de volume d\'ouvrir les curseurs de DownBooster et de contrôler votre musique. Ne gère que les touches de volume. Ne peut pas lire votre écran et n\'envoie rien nulle part.</string>
-    <string name="apps_title">Volume et amplification par appli</string>
-    <string name="boost_others">Amplifier toutes les autres applis</string>
-    <string name="panel_title">Panneau de son et touches de volume</string>
-    <string name="vibe_title">Motifs de vibration</string>
-    <string name="voice_title">Modificateur de voix</string>
-    <string name="voice_share">Partager</string>
-    <string name="customize">Personnaliser cette page</string>
-    <string name="together_title">Lire plusieurs applis à la fois</string>
-    <string name="add_app_plus">+ Ajouter une appli</string>
-    <string name="save_preset">Enregistrer comme préréglage</string>
-    <string name="color_hint">#RRGGBB</string>
-    <string name="keep_both">Garder les deux</string>
-    <string name="devices">Mes appareils</string>
-    <string name="next_preset">Préréglage suivant</string>
-    <string name="too_loud">Trop fort</string>
-    <string name="cant_hear">J\'entends mal</string>
-    <string name="confirm_off_title">Désactiver DownBooster ?</string>
-    <string name="preset_tile">Préréglage d\'égaliseur</string>
-    <string name="controls_title">Boutons et gestes</string>
-    <string name="side_title">Haut-parleur et casque comparés</string>
-    <string name="shortcut_toggle">Marche ou arrêt</string>
-    <string name="widget_small">DownBooster, petit</string>
-    <string name="widget_small_about">Active et désactive l\'amplification</string>
-    <string name="widget_large">DownBooster, grand</string>
-    <string name="widget_large_about">Amplification, préréglages et aide rapide</string>
-    <string name="widget_light">DownBooster, voyant du limiteur</string>
-    <string name="widget_light_about">Vert, jaune ou rouge : à quel point le limiteur travaille</string>
-    <string name="song_access">DownBooster : quand finit le morceau ?</string>
-    <string name="undo">Annuler</string>
-    <string name="tool_points">Points précis</string>
-    <string name="correction">Correction du casque</string>
-    <string name="guided_title">Améliorer le son pas à pas</string>
-    <string name="preset_search">Chercher un nom ou un son, comme chaud</string>
-    <string name="preset_more">Plus</string>
-    <string name="preset_all">Tous</string>
-    <string name="preset_move">Déplacer</string>
-    <string name="preset_export">Exporter</string>
-    <string name="rules_title">Scènes, règles et verrou enfant</string>
-    <string name="changed_title">Paramètres modifiés</string>
-    <string name="no_sound">Pourquoi aucun son ?</string>
-    <string name="shape_title">Affiner le son</string>
-    <string name="tools_title">Outils sonores</string>
+    <item type="fraction" format="string" name="boost">Amplification</item>
+    <item type="fraction" format="string" name="equalizer">Égaliseur</item>
+    <item type="fraction" format="string" name="settings">Paramètres</item>
+    <item type="fraction" format="string" name="back">Retour</item>
+    <item type="fraction" format="string" name="off">Désactivé</item>
+    <item type="fraction" format="string" name="previous">Piste précédente</item>
+    <item type="fraction" format="string" name="play">Lecture ou pause</item>
+    <item type="fraction" format="string" name="next">Piste suivante</item>
+    <item type="fraction" format="string" name="band_previous">Bande plus grave</item>
+    <item type="fraction" format="string" name="band_next">Bande plus aiguë</item>
+    <item type="fraction" format="string" name="band_down">Baisser la bande</item>
+    <item type="fraction" format="string" name="band_up">Monter la bande</item>
+    <item type="fraction" format="string" name="presets">Préréglages</item>
+    <item type="fraction" format="string" name="save">Enregistrer</item>
+    <item type="fraction" format="string" name="quieter">Moins fort</item>
+    <item type="fraction" format="string" name="louder">Plus fort</item>
+    <item type="fraction" format="string" name="widget_description">Changez l\'amplification depuis l\'écran d\'accueil</item>
+    <item type="fraction" format="string" name="eq_missing">Ce téléphone n\'offre pas d\'égaliseur utilisable par DownBooster.</item>
+    <item type="fraction" format="string" name="check">Test</item>
+    <item type="fraction" format="string" name="limit_note">La plupart des musiques sont déjà proches du maximum : dépasser +12 dB aide surtout les sons faibles.</item>
+    <item type="fraction" format="string" name="mute">Muet</item>
+    <item type="fraction" format="string" name="max">Max</item>
+    <item type="fraction" format="string" name="eq_switch">Égaliseur et basses</item>
+    <item type="fraction" format="string" name="delete">Supprimer</item>
+    <item type="fraction" format="string" name="theme">Thème</item>
+    <item type="fraction" format="string" name="panel">Panneau de son</item>
+    <item type="fraction" format="string" name="close">Fermer</item>
+    <item type="fraction" format="string" name="keys_label">Touches de volume DownBooster</item>
+    <item type="fraction" format="string" name="keys_description">Permet aux touches de volume d\'ouvrir les curseurs de DownBooster et de contrôler votre musique. Ne gère que les touches de volume. Ne peut pas lire votre écran et n\'envoie rien nulle part.</item>
+    <item type="fraction" format="string" name="apps_title">Volume et amplification par appli</item>
+    <item type="fraction" format="string" name="boost_others">Amplifier toutes les autres applis</item>
+    <item type="fraction" format="string" name="panel_title">Panneau de son et touches de volume</item>
+    <item type="fraction" format="string" name="vibe_title">Motifs de vibration</item>
+    <item type="fraction" format="string" name="voice_title">Modificateur de voix</item>
+    <item type="fraction" format="string" name="voice_share">Partager</item>
+    <item type="fraction" format="string" name="customize">Personnaliser cette page</item>
+    <item type="fraction" format="string" name="together_title">Lire plusieurs applis à la fois</item>
+    <item type="fraction" format="string" name="add_app_plus">+ Ajouter une appli</item>
+    <item type="fraction" format="string" name="save_preset">Enregistrer comme préréglage</item>
+    <item type="fraction" format="string" name="color_hint">#RRGGBB</item>
+    <item type="fraction" format="string" name="keep_both">Garder les deux</item>
+    <item type="fraction" format="string" name="devices">Mes appareils</item>
+    <item type="fraction" format="string" name="next_preset">Préréglage suivant</item>
+    <item type="fraction" format="string" name="too_loud">Trop fort</item>
+    <item type="fraction" format="string" name="cant_hear">J\'entends mal</item>
+    <item type="fraction" format="string" name="confirm_off_title">Désactiver DownBooster ?</item>
+    <item type="fraction" format="string" name="preset_tile">Préréglage d\'égaliseur</item>
+    <item type="fraction" format="string" name="controls_title">Boutons et gestes</item>
+    <item type="fraction" format="string" name="side_title">Haut-parleur et casque comparés</item>
+    <item type="fraction" format="string" name="shortcut_toggle">Marche ou arrêt</item>
+    <item type="fraction" format="string" name="widget_small">DownBooster, petit</item>
+    <item type="fraction" format="string" name="widget_small_about">Active et désactive l\'amplification</item>
+    <item type="fraction" format="string" name="widget_large">DownBooster, grand</item>
+    <item type="fraction" format="string" name="widget_large_about">Amplification, préréglages et aide rapide</item>
+    <item type="fraction" format="string" name="widget_light">DownBooster, voyant du limiteur</item>
+    <item type="fraction" format="string" name="widget_light_about">Vert, jaune ou rouge : à quel point le limiteur travaille</item>
+    <item type="fraction" format="string" name="song_access">DownBooster : quand finit le morceau ?</item>
+    <item type="fraction" format="string" name="undo">Annuler</item>
+    <item type="fraction" format="string" name="tool_points">Points précis</item>
+    <item type="fraction" format="string" name="correction">Correction du casque</item>
+    <item type="fraction" format="string" name="guided_title">Améliorer le son pas à pas</item>
+    <item type="fraction" format="string" name="preset_search">Chercher un nom ou un son, comme chaud</item>
+    <item type="fraction" format="string" name="preset_more">Plus</item>
+    <item type="fraction" format="string" name="preset_all">Tous</item>
+    <item type="fraction" format="string" name="preset_move">Déplacer</item>
+    <item type="fraction" format="string" name="preset_export">Exporter</item>
+    <item type="fraction" format="string" name="rules_title">Scènes, règles et verrou enfant</item>
+    <item type="fraction" format="string" name="changed_title">Paramètres modifiés</item>
+    <item type="fraction" format="string" name="no_sound">Pourquoi aucun son ?</item>
+    <item type="fraction" format="string" name="shape_title">Affiner le son</item>
+    <item type="fraction" format="string" name="tools_title">Outils sonores</item>
 </resources>

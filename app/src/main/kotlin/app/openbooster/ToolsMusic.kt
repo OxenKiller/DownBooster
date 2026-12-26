@@ -43,7 +43,7 @@ abstract class ToolsMusic : ToolsMeasure() {
             return if (curve == null) Eq.preset(preset.takeIf { it in made.indices } ?: 0, bands) else Eq.adapt(curve, bands)
         }
         fun playPreset() {
-            val bands = Booster.eqBands ?: return toast(R.string.eq_missing)
+            val bands = Booster.eqBands ?: return toast(R.fraction.eq_missing)
             music(Play.PRESET, follow(bands, gains(bands)))
         }
         button(card, {
@@ -60,7 +60,7 @@ abstract class ToolsMusic : ToolsMeasure() {
         playButton(card, Play.PLAIN, R.string.tools_play_plain) { music(Play.PLAIN) { 0f } }
         playButton(card, Play.PRESET, R.string.tools_play_preset) { playPreset() }
         button(card, { say(R.string.tools_preset_use) }) {
-            val bands = Booster.eqBands ?: return@button toast(R.string.eq_missing)
+            val bands = Booster.eqBands ?: return@button toast(R.fraction.eq_missing)
             set(Booster.sound.copy(eq = gains(bands), eqOn = true))
             toast(R.string.tools_curve_used)
         }
@@ -157,7 +157,7 @@ abstract class ToolsMusic : ToolsMeasure() {
     protected fun addPractice(card: Int) {
         note(card, R.string.tools_practice_hint)
         for (cut in Practice.Cut.entries) button(card, { say(cut.label) }) {
-            val sound = Practice.start(this, cut) ?: return@button toast(R.string.eq_missing)
+            val sound = Practice.start(this, cut) ?: return@button toast(R.fraction.eq_missing)
             set(sound)
             toast(R.string.tools_practice_on)
         }

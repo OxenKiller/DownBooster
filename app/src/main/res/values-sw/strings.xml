@@ -1,74 +1,74 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="boost">Kuongeza sauti</string>
-    <string name="equalizer">Kisawazishi</string>
-    <string name="settings">Mipangilio</string>
-    <string name="back">Rudi</string>
-    <string name="off">Imezimwa</string>
-    <string name="previous">Wimbo uliotangulia</string>
-    <string name="play">Cheza au sitisha</string>
-    <string name="next">Wimbo unaofuata</string>
-    <string name="band_previous">Bendi ya chini</string>
-    <string name="band_next">Bendi ya juu</string>
-    <string name="band_down">Punguza bendi</string>
-    <string name="band_up">Ongeza bendi</string>
-    <string name="presets">Mipangilio tayari</string>
-    <string name="save">Hifadhi</string>
-    <string name="quieter">Punguza sauti</string>
-    <string name="louder">Ongeza sauti</string>
-    <string name="widget_description">Badilisha kiwango kutoka skrini ya kwanza</string>
-    <string name="eq_missing">Simu hii haina kisawazishi ambacho DownBooster inaweza kutumia.</string>
-    <string name="check">Jaribio</string>
-    <string name="limit_note">Muziki mwingi tayari uko karibu na kiwango cha juu, kwa hivyo kupita +12 dB husaidia hasa sauti za chini.</string>
-    <string name="mute">Kimya</string>
-    <string name="max">Upeo</string>
-    <string name="eq_switch">Kisawazishi na besi</string>
-    <string name="delete">Futa</string>
-    <string name="theme">Mandhari</string>
-    <string name="panel">Paneli ya sauti</string>
-    <string name="close">Funga</string>
-    <string name="keys_label">Vitufe vya sauti vya DownBooster</string>
-    <string name="keys_description">Huruhusu vitufe vya sauti kufungua vitelezi vya DownBooster na kudhibiti muziki wako. Hushughulikia vitufe vya sauti pekee. Haiwezi kusoma skrini yako na haitumi chochote popote.</string>
-    <string name="apps_title">Sauti na ongezeko kwa kila programu</string>
-    <string name="boost_others">Ongeza sauti ya programu nyingine zote</string>
-    <string name="panel_title">Paneli ya sauti na vitufe vya sauti</string>
-    <string name="vibe_title">Mifumo ya mtetemo</string>
-    <string name="voice_title">Kibadilisha sauti</string>
-    <string name="voice_share">Shiriki</string>
-    <string name="customize">Badilisha ukurasa huu</string>
-    <string name="together_title">Cheza programu kadhaa pamoja</string>
-    <string name="add_app_plus">+ Ongeza programu</string>
-    <string name="save_preset">Hifadhi kama mpangilio</string>
-    <string name="color_hint">#RRGGBB</string>
-    <string name="keep_both">Acha vyote viwili</string>
-    <string name="devices">Vifaa vyangu</string>
-    <string name="next_preset">Mpangilio unaofuata</string>
-    <string name="too_loud">Kubwa mno</string>
-    <string name="cant_hear">Sisikii</string>
-    <string name="confirm_off_title">Zima DownBooster?</string>
-    <string name="preset_tile">Mpangilio wa kisawazishi</string>
-    <string name="controls_title">Vitufe na ishara</string>
-    <string name="side_title">Ulinganisho wa spika na vipokea sauti</string>
-    <string name="shortcut_toggle">Washa au zima</string>
-    <string name="widget_small">DownBooster, ndogo</string>
-    <string name="widget_small_about">Huwasha na kuzima ongezeko</string>
-    <string name="widget_large">DownBooster, kubwa</string>
-    <string name="widget_large_about">Ongezeko, mipangilio na msaada wa haraka</string>
-    <string name="widget_light">DownBooster, taa ya kidhibiti kikomo</string>
-    <string name="widget_light_about">Kijani, njano au nyekundu: kidhibiti kikomo kinafanya kazi kiasi gani</string>
-    <string name="song_access">DownBooster: wimbo unaisha lini?</string>
-    <string name="undo">Tendua</string>
-    <string name="tool_points">Nukta sahihi</string>
-    <string name="correction">Marekebisho ya vipokea sauti</string>
-    <string name="guided_title">Boresha sauti hatua kwa hatua</string>
-    <string name="preset_search">Tafuta jina au sauti, kama joto</string>
-    <string name="preset_more">Zaidi</string>
-    <string name="preset_all">Zote</string>
-    <string name="preset_move">Hamisha</string>
-    <string name="preset_export">Hamisha nje</string>
-    <string name="rules_title">Mazingira, kanuni na kufuli ya watoto</string>
-    <string name="changed_title">Mipangilio iliyobadilishwa</string>
-    <string name="no_sound">Kwa nini hakuna sauti?</string>
-    <string name="shape_title">Rekebisha sauti kwa makini</string>
-    <string name="tools_title">Zana za sauti</string>
+    <item type="fraction" format="string" name="boost">Kuongeza sauti</item>
+    <item type="fraction" format="string" name="equalizer">Kisawazishi</item>
+    <item type="fraction" format="string" name="settings">Mipangilio</item>
+    <item type="fraction" format="string" name="back">Rudi</item>
+    <item type="fraction" format="string" name="off">Imezimwa</item>
+    <item type="fraction" format="string" name="previous">Wimbo uliotangulia</item>
+    <item type="fraction" format="string" name="play">Cheza au sitisha</item>
+    <item type="fraction" format="string" name="next">Wimbo unaofuata</item>
+    <item type="fraction" format="string" name="band_previous">Bendi ya chini</item>
+    <item type="fraction" format="string" name="band_next">Bendi ya juu</item>
+    <item type="fraction" format="string" name="band_down">Punguza bendi</item>
+    <item type="fraction" format="string" name="band_up">Ongeza bendi</item>
+    <item type="fraction" format="string" name="presets">Mipangilio tayari</item>
+    <item type="fraction" format="string" name="save">Hifadhi</item>
+    <item type="fraction" format="string" name="quieter">Punguza sauti</item>
+    <item type="fraction" format="string" name="louder">Ongeza sauti</item>
+    <item type="fraction" format="string" name="widget_description">Badilisha kiwango kutoka skrini ya kwanza</item>
+    <item type="fraction" format="string" name="eq_missing">Simu hii haina kisawazishi ambacho DownBooster inaweza kutumia.</item>
+    <item type="fraction" format="string" name="check">Jaribio</item>
+    <item type="fraction" format="string" name="limit_note">Muziki mwingi tayari uko karibu na kiwango cha juu, kwa hivyo kupita +12 dB husaidia hasa sauti za chini.</item>
+    <item type="fraction" format="string" name="mute">Kimya</item>
+    <item type="fraction" format="string" name="max">Upeo</item>
+    <item type="fraction" format="string" name="eq_switch">Kisawazishi na besi</item>
+    <item type="fraction" format="string" name="delete">Futa</item>
+    <item type="fraction" format="string" name="theme">Mandhari</item>
+    <item type="fraction" format="string" name="panel">Paneli ya sauti</item>
+    <item type="fraction" format="string" name="close">Funga</item>
+    <item type="fraction" format="string" name="keys_label">Vitufe vya sauti vya DownBooster</item>
+    <item type="fraction" format="string" name="keys_description">Huruhusu vitufe vya sauti kufungua vitelezi vya DownBooster na kudhibiti muziki wako. Hushughulikia vitufe vya sauti pekee. Haiwezi kusoma skrini yako na haitumi chochote popote.</item>
+    <item type="fraction" format="string" name="apps_title">Sauti na ongezeko kwa kila programu</item>
+    <item type="fraction" format="string" name="boost_others">Ongeza sauti ya programu nyingine zote</item>
+    <item type="fraction" format="string" name="panel_title">Paneli ya sauti na vitufe vya sauti</item>
+    <item type="fraction" format="string" name="vibe_title">Mifumo ya mtetemo</item>
+    <item type="fraction" format="string" name="voice_title">Kibadilisha sauti</item>
+    <item type="fraction" format="string" name="voice_share">Shiriki</item>
+    <item type="fraction" format="string" name="customize">Badilisha ukurasa huu</item>
+    <item type="fraction" format="string" name="together_title">Cheza programu kadhaa pamoja</item>
+    <item type="fraction" format="string" name="add_app_plus">+ Ongeza programu</item>
+    <item type="fraction" format="string" name="save_preset">Hifadhi kama mpangilio</item>
+    <item type="fraction" format="string" name="color_hint">#RRGGBB</item>
+    <item type="fraction" format="string" name="keep_both">Acha vyote viwili</item>
+    <item type="fraction" format="string" name="devices">Vifaa vyangu</item>
+    <item type="fraction" format="string" name="next_preset">Mpangilio unaofuata</item>
+    <item type="fraction" format="string" name="too_loud">Kubwa mno</item>
+    <item type="fraction" format="string" name="cant_hear">Sisikii</item>
+    <item type="fraction" format="string" name="confirm_off_title">Zima DownBooster?</item>
+    <item type="fraction" format="string" name="preset_tile">Mpangilio wa kisawazishi</item>
+    <item type="fraction" format="string" name="controls_title">Vitufe na ishara</item>
+    <item type="fraction" format="string" name="side_title">Ulinganisho wa spika na vipokea sauti</item>
+    <item type="fraction" format="string" name="shortcut_toggle">Washa au zima</item>
+    <item type="fraction" format="string" name="widget_small">DownBooster, ndogo</item>
+    <item type="fraction" format="string" name="widget_small_about">Huwasha na kuzima ongezeko</item>
+    <item type="fraction" format="string" name="widget_large">DownBooster, kubwa</item>
+    <item type="fraction" format="string" name="widget_large_about">Ongezeko, mipangilio na msaada wa haraka</item>
+    <item type="fraction" format="string" name="widget_light">DownBooster, taa ya kidhibiti kikomo</item>
+    <item type="fraction" format="string" name="widget_light_about">Kijani, njano au nyekundu: kidhibiti kikomo kinafanya kazi kiasi gani</item>
+    <item type="fraction" format="string" name="song_access">DownBooster: wimbo unaisha lini?</item>
+    <item type="fraction" format="string" name="undo">Tendua</item>
+    <item type="fraction" format="string" name="tool_points">Nukta sahihi</item>
+    <item type="fraction" format="string" name="correction">Marekebisho ya vipokea sauti</item>
+    <item type="fraction" format="string" name="guided_title">Boresha sauti hatua kwa hatua</item>
+    <item type="fraction" format="string" name="preset_search">Tafuta jina au sauti, kama joto</item>
+    <item type="fraction" format="string" name="preset_more">Zaidi</item>
+    <item type="fraction" format="string" name="preset_all">Zote</item>
+    <item type="fraction" format="string" name="preset_move">Hamisha</item>
+    <item type="fraction" format="string" name="preset_export">Hamisha nje</item>
+    <item type="fraction" format="string" name="rules_title">Mazingira, kanuni na kufuli ya watoto</item>
+    <item type="fraction" format="string" name="changed_title">Mipangilio iliyobadilishwa</item>
+    <item type="fraction" format="string" name="no_sound">Kwa nini hakuna sauti?</item>
+    <item type="fraction" format="string" name="shape_title">Rekebisha sauti kwa makini</item>
+    <item type="fraction" format="string" name="tools_title">Zana za sauti</item>
 </resources>

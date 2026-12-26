@@ -13,7 +13,7 @@ class RuleDevicesActivity : PageActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        val page = openPage(R.string.devices)
+        val page = openPage(R.fraction.devices)
         note(page, R.string.devices_hint)
         list = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
         findViewById<ViewGroup>(page).addView(list)
@@ -67,7 +67,7 @@ class RuleDevicesActivity : PageActivity() {
                     else choose(R.string.device_merge, others) { other -> sure(place, R.string.device_merge_sure, R.string.device_merge) { RuleDevices.merge(place, other) } }
                 })
                 if (RuleDevices.sharing(place).isNotEmpty()) add(R.string.device_separate to { RuleDevices.separate(place) })
-                add(R.string.delete to { sure(place, R.string.device_forget, R.string.delete) { RuleDevices.forget(place) } })
+                add(R.fraction.delete to { sure(place, R.string.device_forget, R.fraction.delete) { RuleDevices.forget(place) } })
             }
         }
         Ask(this).setTitle(RuleDevices.title(this, place))

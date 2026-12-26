@@ -36,9 +36,13 @@ def long_names():
 
 @cache
 def in_layouts():
-    """The texts that Android reads by itself. Only their translations have to be in its own table."""
+    """
+    The texts that Android reads by itself. Only their translations have to be in its own table. There, each language has
+    an index of every text of the same type, so these have a type to themselves: "fraction", as nothing else uses it.
+    Among the others, 38 languages times 1500 empty places would take 220 kB.
+    """
     files = [RES.parent / "AndroidManifest.xml"] + [f for f in RES.glob("*/*.xml") if not f.parent.name.startswith("values-")]
-    return {name for file in files for name in re.findall(r"@string/(\w+)", file.read_text())}
+    return {name for file in files for name in re.findall(r"@(?:string|fraction)/(\w+)", file.read_text())}
 
 
 @cache
@@ -74,7 +78,7 @@ def parse(file):
             continue
         if node.get("formatted") == "false":
             plain.add(node.get("name"))
-        if node.tag == "string":
+        if node.tag in ("string", "item"):
             texts[node.get("name")] = unescape(node.text or "")
         else:
             texts |= {f"{node.get('name')}#{i}": unescape(item.text or "") for i, item in enumerate(node)}
@@ -133,7 +137,7 @@ def write(tag, texts):
     body = ""
     for name, text in parse(RES / "values/strings.xml")[0].items():
         if name in in_layouts():
-            body += f'    <string name="{name}">{escape(texts[name])}</string>\n'
+            body += f'    <item type="fraction" format="string" name="{name}">{escape(texts[name])}</item>\n'
     path = RES / f"values-{FOLDERS.get(tag, tag)}" / "strings.xml"
     path.parent.mkdir(exist_ok=True)
     path.write_text(f'<?xml version="1.0" encoding="utf-8"?>\n<resources>\n{body}</resources>\n')
@@ -197,7 +201,7 @@ def check():
         print("TextIds.kt is old: run tools/languages.py ids")
         bad += 1
     code = "".join(p.read_text() for p in CODE.glob("*.kt") if p.name != "TextIds.kt")
-    for name in sorted({n.split("#")[0] for n in english} - in_layouts() - set(re.findall(r"R\.(?:string|array)\.(\w+)", code))):
+    for name in sorted({n.split("#")[0] for n in english} - in_layouts() - set(re.findall(r"R\.(?:string|fraction|array)\.(\w+)", code))):
         print(f"{name} is not used")
         bad += 1
     print(f"{len(folders) + 1} languages, {len(english)} texts each, {bad} problems")

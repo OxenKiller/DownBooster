@@ -17,7 +17,7 @@ class TogetherActivity : PageActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        val page = openPage(R.string.together_title)
+        val page = openPage(R.fraction.together_title)
         note(page, R.string.together_hint)
         list = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
         findViewById<ViewGroup>(page).addView(list)

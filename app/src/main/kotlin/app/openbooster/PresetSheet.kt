@@ -168,11 +168,11 @@ class PresetSheet(
         showIf(R.id.preset_search, mode == Mode.USE)
         showIf(R.id.preset_actions, mode == Mode.SELECT)
         page.findViewById<TextView>(R.id.preset_title).text = when (mode) {
-            Mode.USE -> screen.say(if (ownOnly) R.string.manage else R.string.presets)
+            Mode.USE -> screen.say(if (ownOnly) R.string.manage else R.fraction.presets)
             Mode.ARRANGE -> screen.say(R.string.preset_arrange)
             Mode.SELECT -> screen.say(R.string.preset_selected, selected.size)
         }
-        page.findViewById<Button>(R.id.preset_close).text = page.context.say(if (mode == Mode.USE) R.string.close else R.string.together_done)
+        page.findViewById<Button>(R.id.preset_close).text = page.context.say(if (mode == Mode.USE) R.fraction.close else R.string.together_done)
         for (id in listOf(R.id.preset_move, R.id.preset_export, R.id.preset_delete)) page.findViewById<View>(id).run {
             isEnabled = selected.isNotEmpty()
             alpha = if (isEnabled) 1f else 0.4f
@@ -253,8 +253,8 @@ class PresetSheet(
             if (preset.own) R.string.rename to { dialogs.rename(preset) } else null,
             if (its.archived) R.string.preset_unarchive to { change { it.copy(archived = false) } }
             else R.string.preset_archive_it to { change { it.copy(archived = true) } },
-            if (preset.own) R.string.delete to { delete(setOf(preset.name)) } else null,
-            R.string.preset_more to { moreMenu(preset) },
+            if (preset.own) R.fraction.delete to { delete(setOf(preset.name)) } else null,
+            R.fraction.preset_more to { moreMenu(preset) },
         ))
     }
 

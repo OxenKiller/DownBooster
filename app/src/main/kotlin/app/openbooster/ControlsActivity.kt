@@ -14,7 +14,7 @@ class ControlsActivity : PageActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        val page = openPage(R.string.controls_title)
+        val page = openPage(R.fraction.controls_title)
         button(page, { say(R.string.preset_cycle) }, { Booster.eqBands != null }) { QuickPresets.choose(this) }
         note(page, R.string.preset_cycle_hint)
         toggle(page, R.string.confirm_off, { Controls.confirmOff }) { Controls.confirmOff = it }

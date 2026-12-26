@@ -90,7 +90,7 @@ abstract class EqPage : BoostPage() {
         part.addView(ears, 0)
 
         val tools = row(part)
-        val undo = small(tools, R.string.undo) { restore(EqHistory.undo()) }
+        val undo = small(tools, R.fraction.undo) { restore(EqHistory.undo()) }
         val redo = small(tools, R.string.redo) { restore(EqHistory.redo()) }
         small(tools, R.string.curve_tools) { openTools() }.apply { (layoutParams as LinearLayout.LayoutParams).weight = 1.8f }
         val comparing = button(part.id, { compared?.let { say(R.string.compared_with, it.first) }.orEmpty() }, { Booster.sound.eqOn }) { comparedMenu() }
@@ -142,7 +142,7 @@ abstract class EqPage : BoostPage() {
 
     protected fun correctionButton(parent: Int) = button(parent, {
         val fix = Booster.sound.layers.correction
-        setting(R.string.correction, if (fix == null) say(R.string.correction_none) else if (fix.on) fix.name else say(R.string.correction_off))
+        setting(R.fraction.correction, if (fix == null) say(R.string.correction_none) else if (fix.on) fix.name else say(R.string.correction_off))
     }) { open(CorrectionActivity::class.java) }
 
     override fun onStop() {
@@ -208,7 +208,7 @@ abstract class EqPage : BoostPage() {
         },
         // Only DynamicsProcessing can treat the ears differently.
         (if (split) R.string.tool_ears_end else R.string.tool_ears).takeIf { split || Effects.canClearVoices }?.let { it to ::switchEars },
-        R.string.tool_points to { open(PointsActivity::class.java) },
+        R.fraction.tool_points to { open(PointsActivity::class.java) },
         R.string.tool_view to ::chooseView,
     ))
 
@@ -225,7 +225,7 @@ abstract class EqPage : BoostPage() {
     /** For somebody who makes the same curve again and again. */
     private fun offerToSave(eq: List<Float>, bands: EqBands) {
         Ask(this).setTitle(R.string.curve_again).setMessage(say(R.string.curve_again_about))
-            .setPositiveButton(R.string.save_preset) { _, _ -> saveCurve(eq, bands) }
+            .setPositiveButton(say(R.fraction.save_preset)) { _, _ -> saveCurve(eq, bands) }
             .setNegativeButton(android.R.string.cancel, null).showHere()
     }
 

@@ -58,20 +58,20 @@ abstract class ToolsPage : SoundActivity() {
         /** The sound from before, and where. */
         var before: Pair<String, Sound>? = null
         val use = button(card, { say(R.string.tools_use_curve) }) {
-            val bands = Booster.eqBands ?: return@button toast(R.string.eq_missing)
+            val bands = Booster.eqBands ?: return@button toast(R.fraction.eq_missing)
             before = Booster.place to Booster.sound
             set(Booster.sound.copy(eq = gains(bands), eqOn = true))
             toast(R.string.tools_curve_used)
         }
-        val undo = button(card, { say(R.string.undo) }) {
+        val undo = button(card, { say(R.fraction.undo) }) {
             before?.let { (_, its) -> set(Booster.sound.copy(eq = its.eq, eqOn = its.eqOn)) }
             before = null
             show()
         }
-        val save = button(card, { say(R.string.save_preset) }) {
-            val bands = Booster.eqBands ?: return@button toast(R.string.eq_missing)
+        val save = button(card, { say(R.fraction.save_preset) }) {
+            val bands = Booster.eqBands ?: return@button toast(R.fraction.eq_missing)
             val gains = gains(bands)
-            askName(R.string.save, R.string.save_hint) {
+            askName(R.fraction.save, R.string.save_hint) {
                 val name = PresetText.clean(it)
                 Presets.init(this)
                 if (name.isNotEmpty()) Presets.put(name, gains, null)

@@ -22,7 +22,7 @@ class ScenesActivity : PageActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         Scenes.init(this)
-        val page = openPage(R.string.rules_title)
+        val page = openPage(R.fraction.rules_title)
         val now = note(page, R.string.rules_hint)
         updates += {
             val why = if (Booster.on) Rules.why(this) else null
@@ -118,19 +118,19 @@ class ScenesActivity : PageActivity() {
                 else Scenes.rename(this, scene, new.take(Scenes.MAX_NAME))
             }
         },
-        R.string.delete to {
+        R.fraction.delete to {
             Ask(this).setTitle(scene.name(this)).setMessage(say(R.string.scene_delete))
-                .setPositiveButton(R.string.delete) { _, _ -> Scenes.delete(this, scene) }
+                .setPositiveButton(say(R.fraction.delete)) { _, _ -> Scenes.delete(this, scene) }
                 .setNegativeButton(android.R.string.cancel, null).showHere()
         },
     ))
 
     private fun saveScene(name: String, id: String?) {
-        val parts = listOf(R.string.boost, R.string.scene_part_shape, R.string.media_volume, R.string.scene_part_others)
+        val parts = listOf(R.fraction.boost, R.string.scene_part_shape, R.string.media_volume, R.string.scene_part_others)
         val chosen = booleanArrayOf(true, true, true, false)
         Ask(this).setTitle(R.string.scene_parts)
             .setMultiChoiceItems(parts.map { say(it) }.toTypedArray(), chosen) { _, i, on -> chosen[i] = on }
-            .setPositiveButton(R.string.save) { _, _ ->
+            .setPositiveButton(say(R.fraction.save)) { _, _ ->
                 if (chosen.none { it }) toast(R.string.scene_empty)
                 else {
                     Scenes.save(this, name.take(Scenes.MAX_NAME), chosen[0], chosen[1], chosen[2], chosen[3], id)
@@ -172,7 +172,7 @@ class ScenesActivity : PageActivity() {
     }
 
     private fun describe(rule: Rule) =
-        say(R.string.rule_text, rule.because(this), rule.does(this)) + if (rule.on) "" else " (" + say(R.string.off) + ")"
+        say(R.string.rule_text, rule.because(this), rule.does(this)) + if (rule.on) "" else " (" + say(R.fraction.off) + ")"
 
     private fun addRule(list: LinearLayout, rule: Rule, text: String) {
         val row = layoutInflater.inflate(R.layout.slot_row, list, false)
@@ -204,7 +204,7 @@ class ScenesActivity : PageActivity() {
             R.string.rule_try to { Rules.tryOut(this, rule) },
             (if (rule.on) R.string.rule_off else R.string.rule_on) to { change(rule.copy(on = !rule.on)) },
             R.string.rule_change to { chooseAct(rule) { change(it) } },
-            R.string.delete to { Rules.all -= rule },
+            R.fraction.delete to { Rules.all -= rule },
         ))
     }
 
@@ -335,7 +335,7 @@ class ScenesActivity : PageActivity() {
     private fun addHabits(page: Int) {
         val card = group(page, "habits", R.string.habits, R.drawable.ic_call) { say(R.string.habits_about) }
         whenOpen(card) {
-            fun minutes(value: Int) = if (value > 0) say(R.string.minutes, value) else say(R.string.off)
+            fun minutes(value: Int) = if (value > 0) say(R.string.minutes, value) else say(R.fraction.off)
             toggle(card, R.string.call_pause, { RuleHabits.pauseInCalls }) { RuleHabits.pauseInCalls = it }
             note(card, R.string.call_pause_hint)
             toggle(card, R.string.volume_boost, { RuleHabits.boostPerVolume }) {
@@ -345,7 +345,7 @@ class ScenesActivity : PageActivity() {
             note(card, R.string.volume_boost_hint)
             choice(card, R.string.listen, listOf(0, 30, 60, 90, 120), { RuleHabits.listenMinutes }, { RuleHabits.listenMinutes = it }, format = ::minutes)
             note(card, R.string.listen_hint)
-            val actions = listOf(R.string.off, R.string.idle_remind, R.string.idle_off)
+            val actions = listOf(R.fraction.off, R.string.idle_remind, R.string.idle_off)
             choice(card, R.string.idle, actions.indices.toList(), { RuleHabits.idleAction.coerceIn(actions.indices) }, { RuleHabits.idleAction = it }) { say(actions[it]) }
             choice(card, R.string.idle_after, listOf(10, 20, 30, 60), { RuleHabits.idleMinutes }, { RuleHabits.idleMinutes = it }, { RuleHabits.idleAction > 0 }, ::minutes)
             val silent = note(card, R.string.no_notifications)
@@ -362,7 +362,7 @@ class ScenesActivity : PageActivity() {
     private fun addLock(page: Int) {
         val card = group(page, "childLock", R.string.child, R.drawable.ic_lock) { say(if (RuleGuard.child) R.string.child_on else R.string.child_about) }
         whenOpen(card) {
-            button(card, { say(R.string.devices) }) { open(RuleDevicesActivity::class.java) }
+            button(card, { say(R.fraction.devices) }) { open(RuleDevicesActivity::class.java) }
             note(card, R.string.limits_hint)
             button(card, { say(if (RuleGuard.child) R.string.child_end else R.string.child_start) }) {
                 if (RuleGuard.child) RuleGuard.unlock() else startLock()

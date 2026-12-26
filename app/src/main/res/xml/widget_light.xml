@@ -2,7 +2,7 @@
 <!-- SPDX-License-Identifier: AGPL-3.0-or-later -->
 <appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools"
-    android:description="@string/widget_light_about"
+    android:description="@fraction/widget_light_about"
     android:initialLayout="@layout/widget_light"
     android:minWidth="48dp"
     android:minHeight="48dp"

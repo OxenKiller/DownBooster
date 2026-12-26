@@ -49,7 +49,7 @@ abstract class BoostPage : PageActivity() {
         Section.MAX -> choice(R.id.section_max, R.string.max_boost, MAX_BOOSTS, { Booster.maxBoost }, { Booster.changeSettings(maxBoost = it) }) { db(it) }
         Section.TIMER -> {
             choice(section.view, R.string.timer, TIMERS, { Booster.timerMinutes }, Booster::setTimer, { Booster.on }) {
-                if (it > 0) say(R.string.minutes, it) else say(R.string.off)
+                if (it > 0) say(R.string.minutes, it) else say(R.fraction.off)
             }
         }
         Section.BALANCE -> balance(section.view)
@@ -325,7 +325,7 @@ abstract class BoostPage : PageActivity() {
         val voices = findViewById<ViewGroup>(R.id.eq_voices)
         if (Effects.canClearVoices) {
             levelingChoice(voices.id)
-            button(voices.id, { say(R.string.shape_title) }) { open(ShapeActivity::class.java) }
+            button(voices.id, { say(R.fraction.shape_title) }) { open(ShapeActivity::class.java) }
         }
 
         val name = findViewById<TextView>(R.id.eq_presets)

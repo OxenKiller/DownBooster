@@ -20,7 +20,7 @@ class CustomizeActivity : BoostPage() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        val page = openPage(R.string.customize)
+        val page = openPage(R.fraction.customize)
         if (intent.getStringExtra(TAB) == Tab.EQUALIZER.name) return arrangeEqualizer(page)
         note(page, R.string.customize_hint)
         val tabs = group(page, "tabs", R.string.tabs, R.drawable.ic_tabs) { say(R.string.tabs_about) }

@@ -29,7 +29,7 @@ class GuidedActivity : PageActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        val page = openPage(R.string.guided_title)
+        val page = openPage(R.fraction.guided_title)
         place = placeNow()
         start = Booster.sound
         (lastNonConfigurationInstance as? Before)?.let {
@@ -117,14 +117,14 @@ class GuidedActivity : PageActivity() {
         this@GuidedActivity.findViewById<ViewGroup>(parent).addView(this)
     }
 
-    private fun heading(parent: Int): TextView = note(parent, R.string.guided_title).apply {
+    private fun heading(parent: Int): TextView = note(parent, R.fraction.guided_title).apply {
         textSize = 20f
         setTextColor(themeColor(R.attr.obText))
         isAccessibilityHeading = true
     }
 
     private fun begin(complaint: Complaint) {
-        val bands = Booster.eqBands ?: return toast(R.string.eq_missing)
+        val bands = Booster.eqBands ?: return toast(R.fraction.eq_missing)
         val sound = Booster.sound
         val eq = sound.eq.takeIf { it.size == bands.hz.size } ?: bands.hz.map { 0f }
         attempt = Attempt(complaint, eq, sound.bass, sound.subBass, Booster.output == Output.SPEAKER)

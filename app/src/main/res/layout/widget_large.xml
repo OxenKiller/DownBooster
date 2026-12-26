@@ -32,7 +32,7 @@
                 android:layout_weight="1"
                 android:gravity="center"
                 android:textColor="@color/text"
-                android:contentDescription="@string/quieter"
+                android:contentDescription="@fraction/quieter"
                 android:text="−"
                 android:textSize="28sp" />
 
@@ -43,7 +43,7 @@
                 android:layout_weight="1.4"
                 android:gravity="center"
                 android:textColor="@color/text"
-                android:text="@string/off"
+                android:text="@fraction/off"
                 android:textSize="22sp" />
 
             <TextView
@@ -53,7 +53,7 @@
                 android:layout_weight="1"
                 android:gravity="center"
                 android:textColor="@color/text"
-                android:contentDescription="@string/louder"
+                android:contentDescription="@fraction/louder"
                 android:text="+"
                 android:textSize="28sp" />
         </LinearLayout>
@@ -74,7 +74,7 @@
                 android:ellipsize="end"
                 android:maxLines="2"
                 android:padding="4dp"
-                android:text="@string/too_loud"
+                android:text="@fraction/too_loud"
                 android:textSize="14sp" />
 
             <TextView
@@ -87,7 +87,7 @@
                 android:ellipsize="end"
                 android:maxLines="2"
                 android:padding="4dp"
-                android:text="@string/next_preset"
+                android:text="@fraction/next_preset"
                 android:textSize="14sp" />
 
             <TextView
@@ -100,7 +100,7 @@
                 android:ellipsize="end"
                 android:maxLines="2"
                 android:padding="4dp"
-                android:text="@string/cant_hear"
+                android:text="@fraction/cant_hear"
                 android:textSize="14sp" />
         </LinearLayout>
     </LinearLayout>

@@ -81,11 +81,11 @@ class PresetDialogs(private val screen: Activity, private val set: (Sound) -> Un
         setSelection(length())
     }
 
-    private fun type(title: Int, content: View, field: EditText, message: Int? = null, ok: Int = R.string.save, action: () -> Unit) {
+    private fun type(title: Int, content: View, field: EditText, message: Int? = null, ok: Int = R.fraction.save, action: () -> Unit) {
         ask(screen.say(title)) {
             setView(ScrollView(screen).apply { addView(content) })
             if (message != null) setMessage(screen.say(message))
-            setPositiveButton(ok) { _, _ -> action() }
+            setPositiveButton(screen.say(ok)) { _, _ -> action() }
             setNegativeButton(android.R.string.cancel, null)
         }.apply { window?.setSoftInputMode(WindowManager.LayoutParams.SOFT_INPUT_STATE_ALWAYS_VISIBLE) }.show()
         field.requestFocus()
@@ -107,7 +107,7 @@ class PresetDialogs(private val screen: Activity, private val set: (Sound) -> Un
             text = screen.say(R.string.preset_save_extras)
             minHeight = dp(48)
         }
-        type(R.string.save, column(name, row, more), name, R.string.save_hint) {
+        type(R.fraction.save, column(name, row, more), name, R.string.save_hint) {
             val chosen = PresetText.clean(name.text.toString())
             if (chosen.isNotEmpty()) Presets.put(chosen, curve, if (more.isChecked) Extras(Booster.sound) else null)
             changed()
@@ -212,7 +212,7 @@ class PresetDialogs(private val screen: Activity, private val set: (Sound) -> Un
         mark()
         ask(preset.name) {
             setView(ScrollView(screen).apply { addView(column(*(rows(iconCells, 4) + space + rows(colorCells, 4)).toTypedArray())) })
-            setPositiveButton(R.string.close, null)
+            setPositiveButton(screen.say(R.fraction.close), null)
         }.show()
     }
 
@@ -247,7 +247,7 @@ class PresetDialogs(private val screen: Activity, private val set: (Sound) -> Un
         show()
         ask(screen.say(R.string.preset_blend_title, a.name, b.name)) {
             setView(column(picture, bar))
-            setPositiveButton(R.string.save_preset) { _, _ ->
+            setPositiveButton(screen.say(R.fraction.save_preset)) { _, _ ->
                 PresetPlayer.use({ it.with(picture.gains) }, set)
                 save(picture.gains, bands)
             }
@@ -281,7 +281,7 @@ class PresetDialogs(private val screen: Activity, private val set: (Sound) -> Un
                 screen.getSystemService(ClipboardManager::class.java).setPrimaryClip(ClipData.newPlainText("DownBooster preset", text))
                 toast(R.string.preset_text_copied)
             }
-            setNegativeButton(R.string.close, null)
+            setNegativeButton(screen.say(R.fraction.close), null)
         }.show()
     }
 

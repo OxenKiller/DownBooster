@@ -1,74 +1,74 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="boost">증폭</string>
-    <string name="equalizer">이퀄라이저</string>
-    <string name="settings">설정</string>
-    <string name="back">뒤로</string>
-    <string name="off">꺼짐</string>
-    <string name="previous">이전 곡</string>
-    <string name="play">재생 또는 일시중지</string>
-    <string name="next">다음 곡</string>
-    <string name="band_previous">낮은 대역</string>
-    <string name="band_next">높은 대역</string>
-    <string name="band_down">대역 낮추기</string>
-    <string name="band_up">대역 높이기</string>
-    <string name="presets">프리셋</string>
-    <string name="save">저장</string>
-    <string name="quieter">작게</string>
-    <string name="louder">크게</string>
-    <string name="widget_description">홈 화면에서 증폭을 변경하세요</string>
-    <string name="eq_missing">이 휴대전화에는 DownBooster가 사용할 수 있는 이퀄라이저가 없습니다.</string>
-    <string name="check">테스트</string>
-    <string name="limit_note">대부분의 음악은 이미 최대에 가까워서 +12 dB를 넘는 증폭은 주로 작은 소리에 도움이 됩니다.</string>
-    <string name="mute">음소거</string>
-    <string name="max">최대</string>
-    <string name="eq_switch">이퀄라이저와 저음</string>
-    <string name="delete">삭제</string>
-    <string name="theme">테마</string>
-    <string name="panel">사운드 패널</string>
-    <string name="close">닫기</string>
-    <string name="keys_label">DownBooster 음량 버튼</string>
-    <string name="keys_description">음량 버튼으로 DownBooster 슬라이더를 열고 음악을 제어하게 합니다. 음량 버튼만 처리합니다. 화면을 읽을 수 없고 어디에도 아무것도 보내지 않습니다.</string>
-    <string name="apps_title">앱별 음량과 증폭</string>
-    <string name="boost_others">다른 모든 앱 증폭</string>
-    <string name="panel_title">사운드 패널 및 음량 버튼</string>
-    <string name="vibe_title">진동 패턴</string>
-    <string name="voice_title">음성 변조</string>
-    <string name="voice_share">공유</string>
-    <string name="customize">이 페이지 맞춤설정</string>
-    <string name="together_title">여러 앱 동시 재생</string>
-    <string name="add_app_plus">+ 앱 추가</string>
-    <string name="save_preset">프리셋으로 저장</string>
-    <string name="color_hint">#RRGGBB</string>
-    <string name="keep_both">둘 다 유지</string>
-    <string name="devices">내 기기</string>
-    <string name="next_preset">다음 프리셋</string>
-    <string name="too_loud">너무 커요</string>
-    <string name="cant_hear">안 들려요</string>
-    <string name="confirm_off_title">DownBooster를 끌까요?</string>
-    <string name="preset_tile">이퀄라이저 프리셋</string>
-    <string name="controls_title">버튼과 제스처</string>
-    <string name="side_title">스피커와 헤드폰 비교</string>
-    <string name="shortcut_toggle">켜기/끄기</string>
-    <string name="widget_small">DownBooster, 작게</string>
-    <string name="widget_small_about">증폭을 켜고 끕니다</string>
-    <string name="widget_large">DownBooster, 크게</string>
-    <string name="widget_large_about">증폭, 프리셋, 빠른 도움말</string>
-    <string name="widget_light">DownBooster 리미터 표시등</string>
-    <string name="widget_light_about">초록, 노랑, 빨강: 리미터가 얼마나 작동하는지</string>
-    <string name="song_access">DownBooster: 곡이 언제 끝나나요?</string>
-    <string name="undo">실행 취소</string>
-    <string name="tool_points">정밀 지점</string>
-    <string name="correction">헤드폰 보정</string>
-    <string name="guided_title">단계별로 소리 개선</string>
-    <string name="preset_search">이름이나 소리로 검색 (예: 따뜻한)</string>
-    <string name="preset_more">더보기</string>
-    <string name="preset_all">전체</string>
-    <string name="preset_move">이동</string>
-    <string name="preset_export">내보내기</string>
-    <string name="rules_title">장면, 규칙, 자녀 보호 잠금</string>
-    <string name="changed_title">바꾼 설정</string>
-    <string name="no_sound">소리가 왜 안 나나요?</string>
-    <string name="shape_title">소리 미세 조정</string>
-    <string name="tools_title">소리 도구</string>
+    <item type="fraction" format="string" name="boost">증폭</item>
+    <item type="fraction" format="string" name="equalizer">이퀄라이저</item>
+    <item type="fraction" format="string" name="settings">설정</item>
+    <item type="fraction" format="string" name="back">뒤로</item>
+    <item type="fraction" format="string" name="off">꺼짐</item>
+    <item type="fraction" format="string" name="previous">이전 곡</item>
+    <item type="fraction" format="string" name="play">재생 또는 일시중지</item>
+    <item type="fraction" format="string" name="next">다음 곡</item>
+    <item type="fraction" format="string" name="band_previous">낮은 대역</item>
+    <item type="fraction" format="string" name="band_next">높은 대역</item>
+    <item type="fraction" format="string" name="band_down">대역 낮추기</item>
+    <item type="fraction" format="string" name="band_up">대역 높이기</item>
+    <item type="fraction" format="string" name="presets">프리셋</item>
+    <item type="fraction" format="string" name="save">저장</item>
+    <item type="fraction" format="string" name="quieter">작게</item>
+    <item type="fraction" format="string" name="louder">크게</item>
+    <item type="fraction" format="string" name="widget_description">홈 화면에서 증폭을 변경하세요</item>
+    <item type="fraction" format="string" name="eq_missing">이 휴대전화에는 DownBooster가 사용할 수 있는 이퀄라이저가 없습니다.</item>
+    <item type="fraction" format="string" name="check">테스트</item>
+    <item type="fraction" format="string" name="limit_note">대부분의 음악은 이미 최대에 가까워서 +12 dB를 넘는 증폭은 주로 작은 소리에 도움이 됩니다.</item>
+    <item type="fraction" format="string" name="mute">음소거</item>
+    <item type="fraction" format="string" name="max">최대</item>
+    <item type="fraction" format="string" name="eq_switch">이퀄라이저와 저음</item>
+    <item type="fraction" format="string" name="delete">삭제</item>
+    <item type="fraction" format="string" name="theme">테마</item>
+    <item type="fraction" format="string" name="panel">사운드 패널</item>
+    <item type="fraction" format="string" name="close">닫기</item>
+    <item type="fraction" format="string" name="keys_label">DownBooster 음량 버튼</item>
+    <item type="fraction" format="string" name="keys_description">음량 버튼으로 DownBooster 슬라이더를 열고 음악을 제어하게 합니다. 음량 버튼만 처리합니다. 화면을 읽을 수 없고 어디에도 아무것도 보내지 않습니다.</item>
+    <item type="fraction" format="string" name="apps_title">앱별 음량과 증폭</item>
+    <item type="fraction" format="string" name="boost_others">다른 모든 앱 증폭</item>
+    <item type="fraction" format="string" name="panel_title">사운드 패널 및 음량 버튼</item>
+    <item type="fraction" format="string" name="vibe_title">진동 패턴</item>
+    <item type="fraction" format="string" name="voice_title">음성 변조</item>
+    <item type="fraction" format="string" name="voice_share">공유</item>
+    <item type="fraction" format="string" name="customize">이 페이지 맞춤설정</item>
+    <item type="fraction" format="string" name="together_title">여러 앱 동시 재생</item>
+    <item type="fraction" format="string" name="add_app_plus">+ 앱 추가</item>
+    <item type="fraction" format="string" name="save_preset">프리셋으로 저장</item>
+    <item type="fraction" format="string" name="color_hint">#RRGGBB</item>
+    <item type="fraction" format="string" name="keep_both">둘 다 유지</item>
+    <item type="fraction" format="string" name="devices">내 기기</item>
+    <item type="fraction" format="string" name="next_preset">다음 프리셋</item>
+    <item type="fraction" format="string" name="too_loud">너무 커요</item>
+    <item type="fraction" format="string" name="cant_hear">안 들려요</item>
+    <item type="fraction" format="string" name="confirm_off_title">DownBooster를 끌까요?</item>
+    <item type="fraction" format="string" name="preset_tile">이퀄라이저 프리셋</item>
+    <item type="fraction" format="string" name="controls_title">버튼과 제스처</item>
+    <item type="fraction" format="string" name="side_title">스피커와 헤드폰 비교</item>
+    <item type="fraction" format="string" name="shortcut_toggle">켜기/끄기</item>
+    <item type="fraction" format="string" name="widget_small">DownBooster, 작게</item>
+    <item type="fraction" format="string" name="widget_small_about">증폭을 켜고 끕니다</item>
+    <item type="fraction" format="string" name="widget_large">DownBooster, 크게</item>
+    <item type="fraction" format="string" name="widget_large_about">증폭, 프리셋, 빠른 도움말</item>
+    <item type="fraction" format="string" name="widget_light">DownBooster 리미터 표시등</item>
+    <item type="fraction" format="string" name="widget_light_about">초록, 노랑, 빨강: 리미터가 얼마나 작동하는지</item>
+    <item type="fraction" format="string" name="song_access">DownBooster: 곡이 언제 끝나나요?</item>
+    <item type="fraction" format="string" name="undo">실행 취소</item>
+    <item type="fraction" format="string" name="tool_points">정밀 지점</item>
+    <item type="fraction" format="string" name="correction">헤드폰 보정</item>
+    <item type="fraction" format="string" name="guided_title">단계별로 소리 개선</item>
+    <item type="fraction" format="string" name="preset_search">이름이나 소리로 검색 (예: 따뜻한)</item>
+    <item type="fraction" format="string" name="preset_more">더보기</item>
+    <item type="fraction" format="string" name="preset_all">전체</item>
+    <item type="fraction" format="string" name="preset_move">이동</item>
+    <item type="fraction" format="string" name="preset_export">내보내기</item>
+    <item type="fraction" format="string" name="rules_title">장면, 규칙, 자녀 보호 잠금</item>
+    <item type="fraction" format="string" name="changed_title">바꾼 설정</item>
+    <item type="fraction" format="string" name="no_sound">소리가 왜 안 나나요?</item>
+    <item type="fraction" format="string" name="shape_title">소리 미세 조정</item>
+    <item type="fraction" format="string" name="tools_title">소리 도구</item>
 </resources>

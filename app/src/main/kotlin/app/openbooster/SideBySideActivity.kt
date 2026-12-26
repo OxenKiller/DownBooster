@@ -19,7 +19,7 @@ class SideBySideActivity : PageActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        val page = openPage(R.string.side_title)
+        val page = openPage(R.fraction.side_title)
         note(page, R.string.side_hint)
         row = LinearLayout(this).apply {
             isBaselineAligned = false
@@ -83,8 +83,8 @@ class SideBySideActivity : PageActivity() {
         val name = (Booster.device.takeIf { now } ?: say(output.label)).replaceFirstChar { it.titlecase(resources.configuration.locales[0]) }
         names += line(name, 16f, if (now) R.attr.obAccent else R.attr.obText)
         if (now || !stacked) line(say(R.string.side_now), 12f, R.attr.obAccent).visibility = if (now) View.VISIBLE else View.INVISIBLE
-        fun onOff(on: Boolean) = say(if (on) R.string.yes_on else R.string.off)
-        value(R.string.equalizer, onOff(sound.eqOn))
+        fun onOff(on: Boolean) = say(if (on) R.string.yes_on else R.fraction.off)
+        value(R.fraction.equalizer, onOff(sound.eqOn))
         Booster.eqBands?.let { bands ->
             column.addView(EqView(this, null).apply {
                 this.bands = bands

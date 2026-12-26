@@ -23,6 +23,6 @@
         android:gravity="center"
         android:maxLines="1"
         android:padding="4dp"
-        android:text="@string/off"
+        android:text="@fraction/off"
         android:textColor="@color/text" />
 </FrameLayout>

@@ -1,74 +1,74 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="boost">Güçlendirme</string>
-    <string name="equalizer">Ekolayzer</string>
-    <string name="settings">Ayarlar</string>
-    <string name="back">Geri</string>
-    <string name="off">Kapalı</string>
-    <string name="previous">Önceki parça</string>
-    <string name="play">Oynat veya duraklat</string>
-    <string name="next">Sonraki parça</string>
-    <string name="band_previous">Daha düşük bant</string>
-    <string name="band_next">Daha yüksek bant</string>
-    <string name="band_down">Bandı kıs</string>
-    <string name="band_up">Bandı aç</string>
-    <string name="presets">Hazır ayarlar</string>
-    <string name="save">Kaydet</string>
-    <string name="quieter">Daha sessiz</string>
-    <string name="louder">Daha yüksek</string>
-    <string name="widget_description">Güçlendirmeyi ana ekrandan değiştirin</string>
-    <string name="eq_missing">Bu telefonda DownBooster\'ın kullanabileceği bir ekolayzer yok.</string>
-    <string name="check">Test</string>
-    <string name="limit_note">Çoğu müzik zaten en yüksek düzeye yakındır, bu yüzden +12 dB üzeri daha çok sessiz seslere yarar.</string>
-    <string name="mute">Sessiz</string>
-    <string name="max">En yüksek</string>
-    <string name="eq_switch">Ekolayzer ve bas</string>
-    <string name="delete">Sil</string>
-    <string name="theme">Tema</string>
-    <string name="panel">Ses paneli</string>
-    <string name="close">Kapat</string>
-    <string name="keys_label">DownBooster ses tuşları</string>
-    <string name="keys_description">Ses tuşlarının DownBooster kaydırıcılarını açmasını ve müziğinizi yönetmesini sağlar. Yalnızca ses tuşlarını işler. Ekranınızı okuyamaz ve hiçbir yere hiçbir şey göndermez.</string>
-    <string name="apps_title">Uygulama başına ses ve güçlendirme</string>
-    <string name="boost_others">Diğer tüm uygulamaları güçlendir</string>
-    <string name="panel_title">Ses paneli ve ses tuşları</string>
-    <string name="vibe_title">Titreşim desenleri</string>
-    <string name="voice_title">Ses değiştirici</string>
-    <string name="voice_share">Paylaş</string>
-    <string name="customize">Bu sayfayı özelleştir</string>
-    <string name="together_title">Birden çok uygulamayı aynı anda çal</string>
-    <string name="add_app_plus">+ Uygulama ekle</string>
-    <string name="save_preset">Hazır ayar olarak kaydet</string>
-    <string name="color_hint">#RRGGBB</string>
-    <string name="keep_both">İkisini de tut</string>
-    <string name="devices">Cihazlarım</string>
-    <string name="next_preset">Sonraki hazır ayar</string>
-    <string name="too_loud">Çok yüksek</string>
-    <string name="cant_hear">Duyamıyorum</string>
-    <string name="confirm_off_title">DownBooster kapatılsın mı?</string>
-    <string name="preset_tile">Ekolayzer hazır ayarı</string>
-    <string name="controls_title">Düğmeler ve hareketler</string>
-    <string name="side_title">Hoparlör ve kulaklık karşılaştırması</string>
-    <string name="shortcut_toggle">Açık veya kapalı</string>
-    <string name="widget_small">DownBooster, küçük</string>
-    <string name="widget_small_about">Güçlendirmeyi açıp kapatır</string>
-    <string name="widget_large">DownBooster, büyük</string>
-    <string name="widget_large_about">Güçlendirme, hazır ayarlar, hızlı yardım</string>
-    <string name="widget_light">DownBooster, sınırlayıcı ışığı</string>
-    <string name="widget_light_about">Yeşil, sarı veya kırmızı: sınırlayıcı ne kadar çalışıyor</string>
-    <string name="song_access">DownBooster: şarkı ne zaman bitiyor?</string>
-    <string name="undo">Geri al</string>
-    <string name="tool_points">Hassas noktalar</string>
-    <string name="correction">Kulaklık düzeltmesi</string>
-    <string name="guided_title">Sesi adım adım iyileştir</string>
-    <string name="preset_search">Ad veya ses arayın, örneğin sıcak</string>
-    <string name="preset_more">Daha fazla</string>
-    <string name="preset_all">Tümü</string>
-    <string name="preset_move">Taşı</string>
-    <string name="preset_export">Dışa aktar</string>
-    <string name="rules_title">Sahneler, kurallar ve çocuk kilidi</string>
-    <string name="changed_title">Değiştirilen ayarlar</string>
-    <string name="no_sound">Neden ses yok?</string>
-    <string name="shape_title">Sese ince ayar</string>
-    <string name="tools_title">Ses araçları</string>
+    <item type="fraction" format="string" name="boost">Güçlendirme</item>
+    <item type="fraction" format="string" name="equalizer">Ekolayzer</item>
+    <item type="fraction" format="string" name="settings">Ayarlar</item>
+    <item type="fraction" format="string" name="back">Geri</item>
+    <item type="fraction" format="string" name="off">Kapalı</item>
+    <item type="fraction" format="string" name="previous">Önceki parça</item>
+    <item type="fraction" format="string" name="play">Oynat veya duraklat</item>
+    <item type="fraction" format="string" name="next">Sonraki parça</item>
+    <item type="fraction" format="string" name="band_previous">Daha düşük bant</item>
+    <item type="fraction" format="string" name="band_next">Daha yüksek bant</item>
+    <item type="fraction" format="string" name="band_down">Bandı kıs</item>
+    <item type="fraction" format="string" name="band_up">Bandı aç</item>
+    <item type="fraction" format="string" name="presets">Hazır ayarlar</item>
+    <item type="fraction" format="string" name="save">Kaydet</item>
+    <item type="fraction" format="string" name="quieter">Daha sessiz</item>
+    <item type="fraction" format="string" name="louder">Daha yüksek</item>
+    <item type="fraction" format="string" name="widget_description">Güçlendirmeyi ana ekrandan değiştirin</item>
+    <item type="fraction" format="string" name="eq_missing">Bu telefonda DownBooster\'ın kullanabileceği bir ekolayzer yok.</item>
+    <item type="fraction" format="string" name="check">Test</item>
+    <item type="fraction" format="string" name="limit_note">Çoğu müzik zaten en yüksek düzeye yakındır, bu yüzden +12 dB üzeri daha çok sessiz seslere yarar.</item>
+    <item type="fraction" format="string" name="mute">Sessiz</item>
+    <item type="fraction" format="string" name="max">En yüksek</item>
+    <item type="fraction" format="string" name="eq_switch">Ekolayzer ve bas</item>
+    <item type="fraction" format="string" name="delete">Sil</item>
+    <item type="fraction" format="string" name="theme">Tema</item>
+    <item type="fraction" format="string" name="panel">Ses paneli</item>
+    <item type="fraction" format="string" name="close">Kapat</item>
+    <item type="fraction" format="string" name="keys_label">DownBooster ses tuşları</item>
+    <item type="fraction" format="string" name="keys_description">Ses tuşlarının DownBooster kaydırıcılarını açmasını ve müziğinizi yönetmesini sağlar. Yalnızca ses tuşlarını işler. Ekranınızı okuyamaz ve hiçbir yere hiçbir şey göndermez.</item>
+    <item type="fraction" format="string" name="apps_title">Uygulama başına ses ve güçlendirme</item>
+    <item type="fraction" format="string" name="boost_others">Diğer tüm uygulamaları güçlendir</item>
+    <item type="fraction" format="string" name="panel_title">Ses paneli ve ses tuşları</item>
+    <item type="fraction" format="string" name="vibe_title">Titreşim desenleri</item>
+    <item type="fraction" format="string" name="voice_title">Ses değiştirici</item>
+    <item type="fraction" format="string" name="voice_share">Paylaş</item>
+    <item type="fraction" format="string" name="customize">Bu sayfayı özelleştir</item>
+    <item type="fraction" format="string" name="together_title">Birden çok uygulamayı aynı anda çal</item>
+    <item type="fraction" format="string" name="add_app_plus">+ Uygulama ekle</item>
+    <item type="fraction" format="string" name="save_preset">Hazır ayar olarak kaydet</item>
+    <item type="fraction" format="string" name="color_hint">#RRGGBB</item>
+    <item type="fraction" format="string" name="keep_both">İkisini de tut</item>
+    <item type="fraction" format="string" name="devices">Cihazlarım</item>
+    <item type="fraction" format="string" name="next_preset">Sonraki hazır ayar</item>
+    <item type="fraction" format="string" name="too_loud">Çok yüksek</item>
+    <item type="fraction" format="string" name="cant_hear">Duyamıyorum</item>
+    <item type="fraction" format="string" name="confirm_off_title">DownBooster kapatılsın mı?</item>
+    <item type="fraction" format="string" name="preset_tile">Ekolayzer hazır ayarı</item>
+    <item type="fraction" format="string" name="controls_title">Düğmeler ve hareketler</item>
+    <item type="fraction" format="string" name="side_title">Hoparlör ve kulaklık karşılaştırması</item>
+    <item type="fraction" format="string" name="shortcut_toggle">Açık veya kapalı</item>
+    <item type="fraction" format="string" name="widget_small">DownBooster, küçük</item>
+    <item type="fraction" format="string" name="widget_small_about">Güçlendirmeyi açıp kapatır</item>
+    <item type="fraction" format="string" name="widget_large">DownBooster, büyük</item>
+    <item type="fraction" format="string" name="widget_large_about">Güçlendirme, hazır ayarlar, hızlı yardım</item>
+    <item type="fraction" format="string" name="widget_light">DownBooster, sınırlayıcı ışığı</item>
+    <item type="fraction" format="string" name="widget_light_about">Yeşil, sarı veya kırmızı: sınırlayıcı ne kadar çalışıyor</item>
+    <item type="fraction" format="string" name="song_access">DownBooster: şarkı ne zaman bitiyor?</item>
+    <item type="fraction" format="string" name="undo">Geri al</item>
+    <item type="fraction" format="string" name="tool_points">Hassas noktalar</item>
+    <item type="fraction" format="string" name="correction">Kulaklık düzeltmesi</item>
+    <item type="fraction" format="string" name="guided_title">Sesi adım adım iyileştir</item>
+    <item type="fraction" format="string" name="preset_search">Ad veya ses arayın, örneğin sıcak</item>
+    <item type="fraction" format="string" name="preset_more">Daha fazla</item>
+    <item type="fraction" format="string" name="preset_all">Tümü</item>
+    <item type="fraction" format="string" name="preset_move">Taşı</item>
+    <item type="fraction" format="string" name="preset_export">Dışa aktar</item>
+    <item type="fraction" format="string" name="rules_title">Sahneler, kurallar ve çocuk kilidi</item>
+    <item type="fraction" format="string" name="changed_title">Değiştirilen ayarlar</item>
+    <item type="fraction" format="string" name="no_sound">Neden ses yok?</item>
+    <item type="fraction" format="string" name="shape_title">Sese ince ayar</item>
+    <item type="fraction" format="string" name="tools_title">Ses araçları</item>
 </resources>

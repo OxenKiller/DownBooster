@@ -1,74 +1,74 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="boost">เร่งเสียง</string>
-    <string name="equalizer">อีควอไลเซอร์</string>
-    <string name="settings">การตั้งค่า</string>
-    <string name="back">กลับ</string>
-    <string name="off">ปิด</string>
-    <string name="previous">เพลงก่อนหน้า</string>
-    <string name="play">เล่นหรือหยุดชั่วคราว</string>
-    <string name="next">เพลงถัดไป</string>
-    <string name="band_previous">ย่านที่ต่ำกว่า</string>
-    <string name="band_next">ย่านที่สูงกว่า</string>
-    <string name="band_down">ลดย่านเสียง</string>
-    <string name="band_up">เพิ่มย่านเสียง</string>
-    <string name="presets">ค่าสำเร็จรูป</string>
-    <string name="save">บันทึก</string>
-    <string name="quieter">เบาลง</string>
-    <string name="louder">ดังขึ้น</string>
-    <string name="widget_description">เปลี่ยนการเร่งเสียงจากหน้าจอหลัก</string>
-    <string name="eq_missing">โทรศัพท์นี้ไม่มีอีควอไลเซอร์ที่ DownBooster ใช้ได้</string>
-    <string name="check">ทดสอบ</string>
-    <string name="limit_note">เพลงส่วนใหญ่ใกล้ระดับสูงสุดอยู่แล้ว การเร่งเกิน +12 dB จึงช่วยเสียงที่เบาเป็นหลัก</string>
-    <string name="mute">ปิดเสียง</string>
-    <string name="max">สูงสุด</string>
-    <string name="eq_switch">อีควอไลเซอร์และเบส</string>
-    <string name="delete">ลบ</string>
-    <string name="theme">ธีม</string>
-    <string name="panel">แผงเสียง</string>
-    <string name="close">ปิด</string>
-    <string name="keys_label">ปุ่มปรับระดับเสียง DownBooster</string>
-    <string name="keys_description">ให้ปุ่มปรับระดับเสียงเปิดแถบเลื่อนของ DownBooster และควบคุมเพลง จัดการเฉพาะปุ่มปรับระดับเสียง อ่านหน้าจอของคุณไม่ได้ และไม่ส่งอะไรไปที่ใด</string>
-    <string name="apps_title">ระดับเสียงและการเร่งแยกตามแอป</string>
-    <string name="boost_others">เร่งเสียงแอปอื่นทั้งหมด</string>
-    <string name="panel_title">แผงเสียงและปุ่มปรับระดับเสียง</string>
-    <string name="vibe_title">รูปแบบการสั่น</string>
-    <string name="voice_title">ตัวเปลี่ยนเสียงพูด</string>
-    <string name="voice_share">แชร์</string>
-    <string name="customize">ปรับแต่งหน้านี้</string>
-    <string name="together_title">เล่นหลายแอปพร้อมกัน</string>
-    <string name="add_app_plus">+ เพิ่มแอป</string>
-    <string name="save_preset">บันทึกเป็นค่าสำเร็จรูป</string>
-    <string name="color_hint">#RRGGBB</string>
-    <string name="keep_both">เก็บไว้ทั้งคู่</string>
-    <string name="devices">อุปกรณ์ของฉัน</string>
-    <string name="next_preset">ค่าถัดไป</string>
-    <string name="too_loud">ดังไป</string>
-    <string name="cant_hear">ไม่ได้ยิน</string>
-    <string name="confirm_off_title">ปิด DownBooster ไหม</string>
-    <string name="preset_tile">ค่าอีควอไลเซอร์</string>
-    <string name="controls_title">ปุ่มและท่าทาง</string>
-    <string name="side_title">เทียบลำโพงกับหูฟัง</string>
-    <string name="shortcut_toggle">เปิดหรือปิด</string>
-    <string name="widget_small">DownBooster ขนาดเล็ก</string>
-    <string name="widget_small_about">เปิดและปิดการเร่งเสียง</string>
-    <string name="widget_large">DownBooster ขนาดใหญ่</string>
-    <string name="widget_large_about">เร่งเสียง ค่าสำเร็จรูป และตัวช่วยด่วน</string>
-    <string name="widget_light">DownBooster ไฟลิมิตเตอร์</string>
-    <string name="widget_light_about">เขียว เหลือง หรือแดง: ลิมิตเตอร์ทำงานหนักแค่ไหน</string>
-    <string name="song_access">DownBooster: เพลงจบเมื่อไร</string>
-    <string name="undo">เลิกทำ</string>
-    <string name="tool_points">จุดแบบละเอียด</string>
-    <string name="correction">แก้เสียงหูฟัง</string>
-    <string name="guided_title">ปรับเสียงให้ดีขึ้นทีละขั้น</string>
-    <string name="preset_search">ค้นหาชื่อหรือลักษณะเสียง เช่น อบอุ่น</string>
-    <string name="preset_more">เพิ่มเติม</string>
-    <string name="preset_all">ทั้งหมด</string>
-    <string name="preset_move">ย้าย</string>
-    <string name="preset_export">ส่งออก</string>
-    <string name="rules_title">ฉาก กฎ และล็อกสำหรับเด็ก</string>
-    <string name="changed_title">การตั้งค่าที่เปลี่ยน</string>
-    <string name="no_sound">ทำไมไม่มีเสียง</string>
-    <string name="shape_title">ปรับเสียงอย่างละเอียด</string>
-    <string name="tools_title">เครื่องมือเสียง</string>
+    <item type="fraction" format="string" name="boost">เร่งเสียง</item>
+    <item type="fraction" format="string" name="equalizer">อีควอไลเซอร์</item>
+    <item type="fraction" format="string" name="settings">การตั้งค่า</item>
+    <item type="fraction" format="string" name="back">กลับ</item>
+    <item type="fraction" format="string" name="off">ปิด</item>
+    <item type="fraction" format="string" name="previous">เพลงก่อนหน้า</item>
+    <item type="fraction" format="string" name="play">เล่นหรือหยุดชั่วคราว</item>
+    <item type="fraction" format="string" name="next">เพลงถัดไป</item>
+    <item type="fraction" format="string" name="band_previous">ย่านที่ต่ำกว่า</item>
+    <item type="fraction" format="string" name="band_next">ย่านที่สูงกว่า</item>
+    <item type="fraction" format="string" name="band_down">ลดย่านเสียง</item>
+    <item type="fraction" format="string" name="band_up">เพิ่มย่านเสียง</item>
+    <item type="fraction" format="string" name="presets">ค่าสำเร็จรูป</item>
+    <item type="fraction" format="string" name="save">บันทึก</item>
+    <item type="fraction" format="string" name="quieter">เบาลง</item>
+    <item type="fraction" format="string" name="louder">ดังขึ้น</item>
+    <item type="fraction" format="string" name="widget_description">เปลี่ยนการเร่งเสียงจากหน้าจอหลัก</item>
+    <item type="fraction" format="string" name="eq_missing">โทรศัพท์นี้ไม่มีอีควอไลเซอร์ที่ DownBooster ใช้ได้</item>
+    <item type="fraction" format="string" name="check">ทดสอบ</item>
+    <item type="fraction" format="string" name="limit_note">เพลงส่วนใหญ่ใกล้ระดับสูงสุดอยู่แล้ว การเร่งเกิน +12 dB จึงช่วยเสียงที่เบาเป็นหลัก</item>
+    <item type="fraction" format="string" name="mute">ปิดเสียง</item>
+    <item type="fraction" format="string" name="max">สูงสุด</item>
+    <item type="fraction" format="string" name="eq_switch">อีควอไลเซอร์และเบส</item>
+    <item type="fraction" format="string" name="delete">ลบ</item>
+    <item type="fraction" format="string" name="theme">ธีม</item>
+    <item type="fraction" format="string" name="panel">แผงเสียง</item>
+    <item type="fraction" format="string" name="close">ปิด</item>
+    <item type="fraction" format="string" name="keys_label">ปุ่มปรับระดับเสียง DownBooster</item>
+    <item type="fraction" format="string" name="keys_description">ให้ปุ่มปรับระดับเสียงเปิดแถบเลื่อนของ DownBooster และควบคุมเพลง จัดการเฉพาะปุ่มปรับระดับเสียง อ่านหน้าจอของคุณไม่ได้ และไม่ส่งอะไรไปที่ใด</item>
+    <item type="fraction" format="string" name="apps_title">ระดับเสียงและการเร่งแยกตามแอป</item>
+    <item type="fraction" format="string" name="boost_others">เร่งเสียงแอปอื่นทั้งหมด</item>
+    <item type="fraction" format="string" name="panel_title">แผงเสียงและปุ่มปรับระดับเสียง</item>
+    <item type="fraction" format="string" name="vibe_title">รูปแบบการสั่น</item>
+    <item type="fraction" format="string" name="voice_title">ตัวเปลี่ยนเสียงพูด</item>
+    <item type="fraction" format="string" name="voice_share">แชร์</item>
+    <item type="fraction" format="string" name="customize">ปรับแต่งหน้านี้</item>
+    <item type="fraction" format="string" name="together_title">เล่นหลายแอปพร้อมกัน</item>
+    <item type="fraction" format="string" name="add_app_plus">+ เพิ่มแอป</item>
+    <item type="fraction" format="string" name="save_preset">บันทึกเป็นค่าสำเร็จรูป</item>
+    <item type="fraction" format="string" name="color_hint">#RRGGBB</item>
+    <item type="fraction" format="string" name="keep_both">เก็บไว้ทั้งคู่</item>
+    <item type="fraction" format="string" name="devices">อุปกรณ์ของฉัน</item>
+    <item type="fraction" format="string" name="next_preset">ค่าถัดไป</item>
+    <item type="fraction" format="string" name="too_loud">ดังไป</item>
+    <item type="fraction" format="string" name="cant_hear">ไม่ได้ยิน</item>
+    <item type="fraction" format="string" name="confirm_off_title">ปิด DownBooster ไหม</item>
+    <item type="fraction" format="string" name="preset_tile">ค่าอีควอไลเซอร์</item>
+    <item type="fraction" format="string" name="controls_title">ปุ่มและท่าทาง</item>
+    <item type="fraction" format="string" name="side_title">เทียบลำโพงกับหูฟัง</item>
+    <item type="fraction" format="string" name="shortcut_toggle">เปิดหรือปิด</item>
+    <item type="fraction" format="string" name="widget_small">DownBooster ขนาดเล็ก</item>
+    <item type="fraction" format="string" name="widget_small_about">เปิดและปิดการเร่งเสียง</item>
+    <item type="fraction" format="string" name="widget_large">DownBooster ขนาดใหญ่</item>
+    <item type="fraction" format="string" name="widget_large_about">เร่งเสียง ค่าสำเร็จรูป และตัวช่วยด่วน</item>
+    <item type="fraction" format="string" name="widget_light">DownBooster ไฟลิมิตเตอร์</item>
+    <item type="fraction" format="string" name="widget_light_about">เขียว เหลือง หรือแดง: ลิมิตเตอร์ทำงานหนักแค่ไหน</item>
+    <item type="fraction" format="string" name="song_access">DownBooster: เพลงจบเมื่อไร</item>
+    <item type="fraction" format="string" name="undo">เลิกทำ</item>
+    <item type="fraction" format="string" name="tool_points">จุดแบบละเอียด</item>
+    <item type="fraction" format="string" name="correction">แก้เสียงหูฟัง</item>
+    <item type="fraction" format="string" name="guided_title">ปรับเสียงให้ดีขึ้นทีละขั้น</item>
+    <item type="fraction" format="string" name="preset_search">ค้นหาชื่อหรือลักษณะเสียง เช่น อบอุ่น</item>
+    <item type="fraction" format="string" name="preset_more">เพิ่มเติม</item>
+    <item type="fraction" format="string" name="preset_all">ทั้งหมด</item>
+    <item type="fraction" format="string" name="preset_move">ย้าย</item>
+    <item type="fraction" format="string" name="preset_export">ส่งออก</item>
+    <item type="fraction" format="string" name="rules_title">ฉาก กฎ และล็อกสำหรับเด็ก</item>
+    <item type="fraction" format="string" name="changed_title">การตั้งค่าที่เปลี่ยน</item>
+    <item type="fraction" format="string" name="no_sound">ทำไมไม่มีเสียง</item>
+    <item type="fraction" format="string" name="shape_title">ปรับเสียงอย่างละเอียด</item>
+    <item type="fraction" format="string" name="tools_title">เครื่องมือเสียง</item>
 </resources>

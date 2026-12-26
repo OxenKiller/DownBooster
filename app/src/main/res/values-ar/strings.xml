@@ -1,74 +1,74 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="boost">التعزيز</string>
-    <string name="equalizer">المعادل</string>
-    <string name="settings">الإعدادات</string>
-    <string name="back">رجوع</string>
-    <string name="off">متوقف</string>
-    <string name="previous">المقطع السابق</string>
-    <string name="play">تشغيل أو إيقاف مؤقت</string>
-    <string name="next">المقطع التالي</string>
-    <string name="band_previous">نطاق أدنى</string>
-    <string name="band_next">نطاق أعلى</string>
-    <string name="band_down">خفض النطاق</string>
-    <string name="band_up">رفع النطاق</string>
-    <string name="presets">الإعدادات المسبقة</string>
-    <string name="save">حفظ</string>
-    <string name="quieter">أهدأ</string>
-    <string name="louder">أعلى</string>
-    <string name="widget_description">غيّر التعزيز من الشاشة الرئيسية</string>
-    <string name="eq_missing">لا يوفر هذا الهاتف معادلًا يمكن لـ DownBooster استخدامه.</string>
-    <string name="check">الاختبار</string>
-    <string name="limit_note">معظم الموسيقى قريبة من الحد الأقصى أصلًا، لذا يفيد التعزيز فوق ⁦+12 dB⁩ الأصوات الهادئة غالبًا.</string>
-    <string name="mute">كتم</string>
-    <string name="max">أقصى</string>
-    <string name="eq_switch">المعادل والجهير</string>
-    <string name="delete">حذف</string>
-    <string name="theme">المظهر</string>
-    <string name="panel">لوحة الصوت</string>
-    <string name="close">إغلاق</string>
-    <string name="keys_label">أزرار الصوت في DownBooster</string>
-    <string name="keys_description">يتيح لأزرار الصوت فتح أشرطة DownBooster والتحكم في موسيقاك. يتعامل مع أزرار الصوت فقط. لا يمكنه قراءة شاشتك ولا يرسل شيئًا إلى أي مكان.</string>
-    <string name="apps_title">الصوت والتعزيز لكل تطبيق</string>
-    <string name="boost_others">تعزيز كل التطبيقات الأخرى</string>
-    <string name="panel_title">لوحة الصوت وأزرار الصوت</string>
-    <string name="vibe_title">أنماط الاهتزاز</string>
-    <string name="voice_title">مغيّر الصوت</string>
-    <string name="voice_share">مشاركة</string>
-    <string name="customize">تخصيص هذه الصفحة</string>
-    <string name="together_title">تشغيل عدة تطبيقات معًا</string>
-    <string name="add_app_plus">+ إضافة تطبيق</string>
-    <string name="save_preset">حفظ كإعداد مسبق</string>
-    <string name="color_hint">#RRGGBB</string>
-    <string name="keep_both">الإبقاء على كليهما</string>
-    <string name="devices">أجهزتي</string>
-    <string name="next_preset">الإعداد التالي</string>
-    <string name="too_loud">عالٍ جدًا</string>
-    <string name="cant_hear">لا أسمع</string>
-    <string name="confirm_off_title">إيقاف DownBooster؟</string>
-    <string name="preset_tile">إعداد المعادل المسبق</string>
-    <string name="controls_title">الأزرار والإيماءات</string>
-    <string name="side_title">مقارنة بين مكبر الصوت والسماعات</string>
-    <string name="shortcut_toggle">تشغيل أو إيقاف</string>
-    <string name="widget_small">‏DownBooster، صغير</string>
-    <string name="widget_small_about">يشغّل التعزيز ويوقفه</string>
-    <string name="widget_large">‏DownBooster، كبير</string>
-    <string name="widget_large_about">التعزيز والإعدادات المسبقة ومساعدة سريعة</string>
-    <string name="widget_light">‏DownBooster، ضوء المحدِّد</string>
-    <string name="widget_light_about">أخضر أو أصفر أو أحمر: مدى إجهاد المحدِّد</string>
-    <string name="song_access">‏DownBooster: متى تنتهي الأغنية؟</string>
-    <string name="undo">تراجع</string>
-    <string name="tool_points">نقاط دقيقة</string>
-    <string name="correction">تصحيح السماعة</string>
-    <string name="guided_title">حسّن الصوت خطوة بخطوة</string>
-    <string name="preset_search">ابحث عن اسم أو صوت، مثل دافئ</string>
-    <string name="preset_more">المزيد</string>
-    <string name="preset_all">الكل</string>
-    <string name="preset_move">نقل</string>
-    <string name="preset_export">تصدير</string>
-    <string name="rules_title">المشاهد والقواعد وقفل الأطفال</string>
-    <string name="changed_title">الإعدادات المتغيرة</string>
-    <string name="no_sound">لماذا لا يوجد صوت؟</string>
-    <string name="shape_title">ضبط دقيق للصوت</string>
-    <string name="tools_title">أدوات الصوت</string>
+    <item type="fraction" format="string" name="boost">التعزيز</item>
+    <item type="fraction" format="string" name="equalizer">المعادل</item>
+    <item type="fraction" format="string" name="settings">الإعدادات</item>
+    <item type="fraction" format="string" name="back">رجوع</item>
+    <item type="fraction" format="string" name="off">متوقف</item>
+    <item type="fraction" format="string" name="previous">المقطع السابق</item>
+    <item type="fraction" format="string" name="play">تشغيل أو إيقاف مؤقت</item>
+    <item type="fraction" format="string" name="next">المقطع التالي</item>
+    <item type="fraction" format="string" name="band_previous">نطاق أدنى</item>
+    <item type="fraction" format="string" name="band_next">نطاق أعلى</item>
+    <item type="fraction" format="string" name="band_down">خفض النطاق</item>
+    <item type="fraction" format="string" name="band_up">رفع النطاق</item>
+    <item type="fraction" format="string" name="presets">الإعدادات المسبقة</item>
+    <item type="fraction" format="string" name="save">حفظ</item>
+    <item type="fraction" format="string" name="quieter">أهدأ</item>
+    <item type="fraction" format="string" name="louder">أعلى</item>
+    <item type="fraction" format="string" name="widget_description">غيّر التعزيز من الشاشة الرئيسية</item>
+    <item type="fraction" format="string" name="eq_missing">لا يوفر هذا الهاتف معادلًا يمكن لـ DownBooster استخدامه.</item>
+    <item type="fraction" format="string" name="check">الاختبار</item>
+    <item type="fraction" format="string" name="limit_note">معظم الموسيقى قريبة من الحد الأقصى أصلًا، لذا يفيد التعزيز فوق ⁦+12 dB⁩ الأصوات الهادئة غالبًا.</item>
+    <item type="fraction" format="string" name="mute">كتم</item>
+    <item type="fraction" format="string" name="max">أقصى</item>
+    <item type="fraction" format="string" name="eq_switch">المعادل والجهير</item>
+    <item type="fraction" format="string" name="delete">حذف</item>
+    <item type="fraction" format="string" name="theme">المظهر</item>
+    <item type="fraction" format="string" name="panel">لوحة الصوت</item>
+    <item type="fraction" format="string" name="close">إغلاق</item>
+    <item type="fraction" format="string" name="keys_label">أزرار الصوت في DownBooster</item>
+    <item type="fraction" format="string" name="keys_description">يتيح لأزرار الصوت فتح أشرطة DownBooster والتحكم في موسيقاك. يتعامل مع أزرار الصوت فقط. لا يمكنه قراءة شاشتك ولا يرسل شيئًا إلى أي مكان.</item>
+    <item type="fraction" format="string" name="apps_title">الصوت والتعزيز لكل تطبيق</item>
+    <item type="fraction" format="string" name="boost_others">تعزيز كل التطبيقات الأخرى</item>
+    <item type="fraction" format="string" name="panel_title">لوحة الصوت وأزرار الصوت</item>
+    <item type="fraction" format="string" name="vibe_title">أنماط الاهتزاز</item>
+    <item type="fraction" format="string" name="voice_title">مغيّر الصوت</item>
+    <item type="fraction" format="string" name="voice_share">مشاركة</item>
+    <item type="fraction" format="string" name="customize">تخصيص هذه الصفحة</item>
+    <item type="fraction" format="string" name="together_title">تشغيل عدة تطبيقات معًا</item>
+    <item type="fraction" format="string" name="add_app_plus">+ إضافة تطبيق</item>
+    <item type="fraction" format="string" name="save_preset">حفظ كإعداد مسبق</item>
+    <item type="fraction" format="string" name="color_hint">#RRGGBB</item>
+    <item type="fraction" format="string" name="keep_both">الإبقاء على كليهما</item>
+    <item type="fraction" format="string" name="devices">أجهزتي</item>
+    <item type="fraction" format="string" name="next_preset">الإعداد التالي</item>
+    <item type="fraction" format="string" name="too_loud">عالٍ جدًا</item>
+    <item type="fraction" format="string" name="cant_hear">لا أسمع</item>
+    <item type="fraction" format="string" name="confirm_off_title">إيقاف DownBooster؟</item>
+    <item type="fraction" format="string" name="preset_tile">إعداد المعادل المسبق</item>
+    <item type="fraction" format="string" name="controls_title">الأزرار والإيماءات</item>
+    <item type="fraction" format="string" name="side_title">مقارنة بين مكبر الصوت والسماعات</item>
+    <item type="fraction" format="string" name="shortcut_toggle">تشغيل أو إيقاف</item>
+    <item type="fraction" format="string" name="widget_small">‏DownBooster، صغير</item>
+    <item type="fraction" format="string" name="widget_small_about">يشغّل التعزيز ويوقفه</item>
+    <item type="fraction" format="string" name="widget_large">‏DownBooster، كبير</item>
+    <item type="fraction" format="string" name="widget_large_about">التعزيز والإعدادات المسبقة ومساعدة سريعة</item>
+    <item type="fraction" format="string" name="widget_light">‏DownBooster، ضوء المحدِّد</item>
+    <item type="fraction" format="string" name="widget_light_about">أخضر أو أصفر أو أحمر: مدى إجهاد المحدِّد</item>
+    <item type="fraction" format="string" name="song_access">‏DownBooster: متى تنتهي الأغنية؟</item>
+    <item type="fraction" format="string" name="undo">تراجع</item>
+    <item type="fraction" format="string" name="tool_points">نقاط دقيقة</item>
+    <item type="fraction" format="string" name="correction">تصحيح السماعة</item>
+    <item type="fraction" format="string" name="guided_title">حسّن الصوت خطوة بخطوة</item>
+    <item type="fraction" format="string" name="preset_search">ابحث عن اسم أو صوت، مثل دافئ</item>
+    <item type="fraction" format="string" name="preset_more">المزيد</item>
+    <item type="fraction" format="string" name="preset_all">الكل</item>
+    <item type="fraction" format="string" name="preset_move">نقل</item>
+    <item type="fraction" format="string" name="preset_export">تصدير</item>
+    <item type="fraction" format="string" name="rules_title">المشاهد والقواعد وقفل الأطفال</item>
+    <item type="fraction" format="string" name="changed_title">الإعدادات المتغيرة</item>
+    <item type="fraction" format="string" name="no_sound">لماذا لا يوجد صوت؟</item>
+    <item type="fraction" format="string" name="shape_title">ضبط دقيق للصوت</item>
+    <item type="fraction" format="string" name="tools_title">أدوات الصوت</item>
 </resources>

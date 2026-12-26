@@ -4,16 +4,16 @@
      texts with say() and list(). After a change here, run tools/languages.py ids. -->
 <resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
     <string name="app_name" translatable="false">DownBooster</string>
-    <string name="boost">Boost</string>
-    <string name="equalizer">Equalizer</string>
-    <string name="settings">Settings</string>
-    <string name="back">Back</string>
+    <item type="fraction" format="string" name="boost">Boost</item>
+    <item type="fraction" format="string" name="equalizer">Equalizer</item>
+    <item type="fraction" format="string" name="settings">Settings</item>
+    <item type="fraction" format="string" name="back">Back</item>
     <string name="speaker">speaker</string>
     <string name="wired">wired headphones</string>
     <string name="bluetooth">Bluetooth</string>
     <string name="on_for">On for %1$s</string>
     <string name="off_for">Off for %1$s</string>
-    <string name="off">Off</string>
+    <item type="fraction" format="string" name="off">Off</item>
     <string name="hear_original">Hear original</string>
     <string name="hear_boosted">Hear boosted</string>
     <string name="db">%1$+.1f dB</string>
@@ -21,17 +21,17 @@
     <string name="hz">%1$s Hz</string>
     <string name="khz">%1$s kHz</string>
     <string name="media_volume">Media volume</string>
-    <string name="previous">Previous track</string>
-    <string name="play">Play or pause</string>
-    <string name="next">Next track</string>
+    <item type="fraction" format="string" name="previous">Previous track</item>
+    <item type="fraction" format="string" name="play">Play or pause</item>
+    <item type="fraction" format="string" name="next">Next track</item>
     <string name="less">Less %1$s</string>
     <string name="more">More %1$s</string>
-    <string name="band_previous">Lower band</string>
-    <string name="band_next">Higher band</string>
-    <string name="band_down">Turn band down</string>
-    <string name="band_up">Turn band up</string>
-    <string name="presets">Presets</string>
-    <string name="save">Save</string>
+    <item type="fraction" format="string" name="band_previous">Lower band</item>
+    <item type="fraction" format="string" name="band_next">Higher band</item>
+    <item type="fraction" format="string" name="band_down">Turn band down</item>
+    <item type="fraction" format="string" name="band_up">Turn band up</item>
+    <item type="fraction" format="string" name="presets">Presets</item>
+    <item type="fraction" format="string" name="save">Save</item>
     <string name="name">Name</string>
     <string name="copy">Copy curve</string>
     <string name="paste">Paste curve</string>
@@ -46,11 +46,11 @@
     <string name="boost_off">Boost off</string>
     <string name="boost_level">Boost %1$+.1f dB</string>
     <string name="output_timer">%1$s, off in %2$d min</string>
-    <string name="quieter">Quieter</string>
-    <string name="louder">Louder</string>
+    <item type="fraction" format="string" name="quieter">Quieter</item>
+    <item type="fraction" format="string" name="louder">Louder</item>
     <string name="turn_off">Turn off</string>
     <string name="channel">Boost controls</string>
-    <string name="widget_description">Change the boost from your home screen</string>
+    <item type="fraction" format="string" name="widget_description">Change the boost from your home screen</item>
     <string-array name="eq_presets">
         <item>Flat</item>
         <item>Bass</item>
@@ -78,7 +78,7 @@
         <item>Hall</item>
         <item>Night</item>
     </string-array>
-    <string name="eq_missing">This phone doesn\'t offer an equalizer that DownBooster can use.</string>
+    <item type="fraction" format="string" name="eq_missing">This phone doesn\'t offer an equalizer that DownBooster can use.</item>
     <string name="engine">Boost method</string>
     <string name="automatic">Automatic</string>
     <string name="loudness_enhancer">Standard (LoudnessEnhancer)</string>
@@ -87,7 +87,7 @@
     <string name="audible_title">Can you hear the boost?</string>
     <string name="audible_yes">Yes</string>
     <string name="audible_no">No, switch method</string>
-    <string name="check">Test</string>
+    <item type="fraction" format="string" name="check">Test</item>
     <string name="check_start">Start the sound test</string>
     <string name="check_stop">Stop</string>
     <string name="check_now">Live level</string>
@@ -111,21 +111,21 @@
     <string name="report_copied">Report copied</string>
     <string name="open_for_more">Open the app to go above +12 dB.</string>
     <string name="floating">Floating button</string>
-    <string name="limit_note">Most music is already near the maximum, so boosting past +12 dB mainly helps quiet audio.</string>
+    <item type="fraction" format="string" name="limit_note">Most music is already near the maximum, so boosting past +12 dB mainly helps quiet audio.</item>
     <string name="loud_title">Go above +12 dB?</string>
     <string name="loud_accept">Allow</string>
     <string name="loud_decline">Stay at +12 dB</string>
 
-    <string name="mute">Mute</string>
-    <string name="max">Max</string>
-    <string name="eq_switch">Equalizer and bass</string>
+    <item type="fraction" format="string" name="mute">Mute</item>
+    <item type="fraction" format="string" name="max">Max</item>
+    <item type="fraction" format="string" name="eq_switch">Equalizer and bass</item>
     <string name="manage">My saved presets</string>
     <string name="import_file">Import presets</string>
     <string name="export_file">Export presets</string>
     <string name="use_preset">Use</string>
     <string name="replace_preset">Replace with the current curve</string>
     <string name="rename">Rename</string>
-    <string name="delete">Delete</string>
+    <item type="fraction" format="string" name="delete">Delete</item>
     <string name="no_saved">You have no saved presets yet.</string>
     <string name="name_taken">Another preset already has that name.</string>
     <string name="file_failed">That file couldn\'t be used.</string>
@@ -143,7 +143,7 @@
     <string name="pin_remove">Unpin</string>
     <string name="bass_intensity">Bass intensity</string>
     <string name="vibration">Vibration strength</string>
-    <string name="theme">Theme</string>
+    <item type="fraction" format="string" name="theme">Theme</item>
     <string name="theme_black_red">Black and red</string>
     <string name="theme_light">Light</string>
     <string name="theme_dark">Dark</string>
@@ -167,7 +167,7 @@
     <string name="tips">Tips for this phone</string>
     <string name="app_settings">App settings</string>
     <string name="background_start">Background start</string>
-    <string name="panel">Sound panel</string>
+    <item type="fraction" format="string" name="panel">Sound panel</item>
     <string name="floating_button">Floating button</string>
     <string name="slot_media">Media</string>
     <string name="slot_apps">Playing apps</string>
@@ -177,25 +177,25 @@
     <string name="slot_call">Call</string>
     <string name="apps_short">Apps</string>
     <string name="open_short">Open</string>
-    <string name="close">Close</string>
+    <item type="fraction" format="string" name="close">Close</item>
     <string name="pause_boost">Pause or continue the boost</string>
     <string name="boost_app">Boost %1$s</string>
     <string name="volume_of">Volume of %1$s</string>
     <string name="remove_app">Remove %1$s</string>
-    <string name="keys_label">DownBooster volume keys</string>
-    <string name="keys_description">Lets the volume keys open DownBooster\'s sliders and control your music. It handles only the volume keys. It can\'t read your screen and sends nothing anywhere.</string>
-    <string name="apps_title">Volume and boost per app</string>
+    <item type="fraction" format="string" name="keys_label">DownBooster volume keys</item>
+    <item type="fraction" format="string" name="keys_description">Lets the volume keys open DownBooster\'s sliders and control your music. It handles only the volume keys. It can\'t read your screen and sends nothing anywhere.</item>
+    <item type="fraction" format="string" name="apps_title">Volume and boost per app</item>
     <string name="per_app">Choose apps to boost</string>
     <string name="access">Reach more apps</string>
     <string name="usage_access">Usage access</string>
     <string name="copy_command">Copy command</string>
     <string name="command_copied">Command copied</string>
-    <string name="boost_others">Boost all other apps</string>
+    <item type="fraction" format="string" name="boost_others">Boost all other apps</item>
     <string name="boost_others_hint">For apps without a choice of their own.</string>
     <string name="add_app">Add an app</string>
     <string name="app_playing">Playing now</string>
     <string name="app_preset_same">As everywhere</string>
-    <string name="panel_title">Sound panel and volume keys</string>
+    <item type="fraction" format="string" name="panel_title">Sound panel and volume keys</item>
     <string name="preview">Show the panel</string>
     <string name="volume_keys">Volume keys</string>
     <string name="key_panel">Open this panel with the volume keys</string>
@@ -249,7 +249,7 @@
         <item>Left</item>
         <item>Right</item>
     </string-array>
-    <string name="vibe_title">Vibration patterns</string>
+    <item type="fraction" format="string" name="vibe_title">Vibration patterns</item>
     <string name="vibe_timeline">Vibration timeline</string>
     <string name="vibe_none">Pause</string>
     <string name="vibe_low">Low</string>
@@ -263,7 +263,7 @@
     <string name="when_on">When the booster turns on</string>
     <string name="when_off">When the booster turns off</string>
     <string name="when_limit">When the boost reaches its limit</string>
-    <string name="voice_title">Voice changer</string>
+    <item type="fraction" format="string" name="voice_title">Voice changer</item>
     <string name="voice_record">Record</string>
     <string name="voice_stop">Stop recording</string>
     <string name="voice_effect">Effect</string>
@@ -275,13 +275,13 @@
     <string name="voice_lofi">Lo-fi</string>
     <string name="voice_name">%1$s (%2$d:%3$02d)</string>
     <string name="voice_play">Play</string>
-    <string name="voice_share">Share</string>
+    <item type="fraction" format="string" name="voice_share">Share</item>
     <string name="voice_saved">Recording saved</string>
     <string name="voice_no_microphone">The voice changer needs the microphone.</string>
     <string name="voice_delete_all">Delete all recordings</string>
     <string name="voice_delete_sure">This can\'t be undone.</string>
     <string name="why_vibrate">Plays the vibration patterns you make.</string>
-    <string name="customize">Customize this page</string>
+    <item type="fraction" format="string" name="customize">Customize this page</item>
     <string name="customize_reset">Back to the original layout</string>
     <string name="section_knob">Boost control</string>
     <string name="section_quick">Quick volume buttons</string>
@@ -289,7 +289,7 @@
     <string name="section_bass">Bass and virtualizer</string>
     <string name="section_presets">Equalizer presets</string>
     <string name="panel_buttons">Panel buttons</string>
-    <string name="together_title">Play several apps at once</string>
+    <item type="fraction" format="string" name="together_title">Play several apps at once</item>
     <string name="together_all">Choose all apps</string>
     <string name="together_apply">Apply</string>
     <string name="together_off">Turn off and restore everything</string>
@@ -315,7 +315,7 @@
     <string name="group_keys_about">Open the panel, skip tracks</string>
     <string name="expanded">Expanded</string>
     <string name="collapsed">Collapsed</string>
-    <string name="add_app_plus">+ Add an app</string>
+    <item type="fraction" format="string" name="add_app_plus">+ Add an app</item>
     <string name="access_ways">Ways to reach more apps</string>
     <string name="customize_boost">Arrange the tabs and the Boost page</string>
     <string name="key_app">Volume keys control the open app</string>
@@ -353,7 +353,7 @@
         <item>Dials</item>
         <item>Bars</item>
     </string-array>
-    <string name="save_preset">Save as preset</string>
+    <item type="fraction" format="string" name="save_preset">Save as preset</item>
     <string name="preset_custom">Custom</string>
     <string name="eq_part_bands">Band sliders</string>
     <string name="eq_part_fine">Fine-tune one band</string>
@@ -382,7 +382,7 @@
     <string name="exact_windows">Floating and widget colors (hex)</string>
     <string name="exact_reset">All colors back to automatic</string>
     <string name="color_auto">Automatic</string>
-    <string name="color_hint">#RRGGBB</string>
+    <item type="fraction" format="string" name="color_hint">#RRGGBB</item>
     <string name="color_hue">Hue</string>
     <string name="color_strength">Strength</string>
     <string name="color_light">Brightness</string>
@@ -401,7 +401,7 @@
     <string name="floating_hide">Hide for now</string>
     <string name="floating_off">Turn off</string>
     <string name="open_app">Open %1$s</string>
-    <string name="keep_both">Keep both</string>
+    <item type="fraction" format="string" name="keep_both">Keep both</item>
     <string name="manage_vibes">My saved patterns</string>
     <string name="phone_language">Use the phone\'s language</string>
     <string name="reset_app">Reset the app</string>
@@ -410,7 +410,7 @@
     <string name="balance_left">Left %1$d%%</string>
     <string name="balance_right">Right %1$d%%</string>
     <string name="balance_center">Center</string>
-    <string name="devices">My devices</string>
+    <item type="fraction" format="string" name="devices">My devices</item>
     <string name="backup_save">Save all settings</string>
     <string name="backup_restore">Restore settings</string>
     <string name="backup_saved">Settings saved</string>
@@ -421,9 +421,9 @@
     <string name="shape_square">Square</string>
     <string name="shape_drop">Drop</string>
     <string name="note_pause">Pause the boost</string>
-    <string name="next_preset">Next preset</string>
-    <string name="too_loud">Too loud</string>
-    <string name="cant_hear">Can\'t hear</string>
+    <item type="fraction" format="string" name="next_preset">Next preset</item>
+    <item type="fraction" format="string" name="too_loud">Too loud</item>
+    <item type="fraction" format="string" name="cant_hear">Can\'t hear</item>
     <string name="note_compact">Small</string>
     <string name="note_normal">Normal</string>
     <string name="note_detailed">Detailed</string>
@@ -439,15 +439,15 @@
     <string name="cant_hear_missing">This phone can\'t make voices clearer.</string>
     <string name="voices_on">Clear voices is on</string>
     <string name="voices_off">Clear voices is off</string>
-    <string name="confirm_off_title">Turn off DownBooster?</string>
+    <item type="fraction" format="string" name="confirm_off_title">Turn off DownBooster?</item>
     <string name="confirm_off_message">The boost and the equalizer stop.</string>
     <string name="preset_cycle">Presets to switch through</string>
-    <string name="preset_tile">Equalizer preset</string>
+    <item type="fraction" format="string" name="preset_tile">Equalizer preset</item>
     <string name="matched_short">Hold: original</string>
     <string name="matched_needs">Turn on the boost first.</string>
     <string name="quick_edit">Change this button</string>
     <string name="quick_percent">Value from 0 to 200</string>
-    <string name="controls_title">Buttons and gestures</string>
+    <item type="fraction" format="string" name="controls_title">Buttons and gestures</item>
     <string name="confirm_off">Ask before turning off</string>
     <string name="controls_floating_about">Shape, taps, swipes, place</string>
     <string name="float_shape">Shape</string>
@@ -475,19 +475,19 @@
     <string name="panel_lock">Lock the layout</string>
     <string name="panel_time">Stays open</string>
     <string name="seconds">%1$d s</string>
-    <string name="side_title">Speaker and headphones compared</string>
+    <item type="fraction" format="string" name="side_title">Speaker and headphones compared</item>
     <string name="side_now">in use</string>
     <string name="side_copy">Copy here</string>
-    <string name="shortcut_toggle">On or off</string>
-    <string name="widget_small">DownBooster, small</string>
-    <string name="widget_small_about">Turns the boost on and off</string>
-    <string name="widget_large">DownBooster, large</string>
-    <string name="widget_large_about">Boost, presets and quick help</string>
-    <string name="widget_light">DownBooster, limiter light</string>
-    <string name="widget_light_about">Green, yellow or red: how hard the limiter works</string>
+    <item type="fraction" format="string" name="shortcut_toggle">On or off</item>
+    <item type="fraction" format="string" name="widget_small">DownBooster, small</item>
+    <item type="fraction" format="string" name="widget_small_about">Turns the boost on and off</item>
+    <item type="fraction" format="string" name="widget_large">DownBooster, large</item>
+    <item type="fraction" format="string" name="widget_large_about">Boost, presets and quick help</item>
+    <item type="fraction" format="string" name="widget_light">DownBooster, limiter light</item>
+    <item type="fraction" format="string" name="widget_light_about">Green, yellow or red: how hard the limiter works</item>
     <!-- Sleep timer -->
     <string name="timer_song">Sleep timer lets the song finish</string>
-    <string name="song_access">DownBooster: when does the song end?</string>
+    <item type="fraction" format="string" name="song_access">DownBooster: when does the song end?</item>
     <string name="region_bass">Bass</string>
     <string name="region_voices">Voices and instruments</string>
     <string name="region_treble">Treble</string>
@@ -506,7 +506,7 @@
     <string name="explain_line">%1$s, %2$s: %3$s</string>
     <string name="curve_flat">Flat</string>
     <string name="graph_shows">Equalizer curve: %1$s</string>
-    <string name="undo">Undo</string>
+    <item type="fraction" format="string" name="undo">Undo</item>
     <string name="redo">Redo</string>
     <string name="left_ear">Left ear</string>
     <string name="right_ear">Right ear</string>
@@ -520,7 +520,7 @@
     <string name="tool_together">Move bands together</string>
     <string name="tool_ears">Separate curves for left and right</string>
     <string name="tool_ears_end">One curve for both ears</string>
-    <string name="tool_points">Precise points</string>
+    <item type="fraction" format="string" name="tool_points">Precise points</item>
     <string name="tool_view">Display and step size</string>
     <string name="compared_with">Dashed line: %1$s</string>
     <string name="compare_title">Compare</string>
@@ -542,7 +542,7 @@
     <string name="filters_as_correction">Use as headphone correction</string>
     <string name="filters_as_points">Use as precise points (replaces yours)</string>
     <string name="filters_as_bands">Fit to my equalizer bands (less exact)</string>
-    <string name="correction">Headphone correction</string>
+    <item type="fraction" format="string" name="correction">Headphone correction</item>
     <string name="correction_none">none</string>
     <string name="correction_off">off</string>
     <string name="correction_use">Use the correction</string>
@@ -569,7 +569,7 @@
     <string name="width_wide">Wide (Q %1$.1f)</string>
     <string name="points_notes">Keep points on musical notes</string>
     <string name="points_level">Level of everything</string>
-    <string name="guided_title">Improve the sound step by step</string>
+    <item type="fraction" format="string" name="guided_title">Improve the sound step by step</item>
     <string name="guided_question">What bothers you most?</string>
     <string name="guided_question_again">Is there anything else?</string>
     <string name="guided_turn_on">The equalizer is off. Turn it on</string>
@@ -834,8 +834,8 @@
     <string name="preset_daily">Preset of the day</string>
     <string name="preset_mine">My presets</string>
     <string name="preset_archive">Archive</string>
-    <string name="preset_search">Search a name or a sound, like warm</string>
-    <string name="preset_more">More</string>
+    <item type="fraction" format="string" name="preset_search">Search a name or a sound, like warm</item>
+    <item type="fraction" format="string" name="preset_more">More</item>
     <string name="preset_more_for">More for %1$s</string>
     <string name="preset_favorite">Add to favorites</string>
     <string name="preset_unfavorite">Remove from favorites</string>
@@ -866,9 +866,9 @@
     <string name="preset_select">Select several</string>
     <string name="preset_selected">Selected: %1$d</string>
     <string name="preset_arrange">Change the order</string>
-    <string name="preset_all">All</string>
-    <string name="preset_move">Move</string>
-    <string name="preset_export">Export</string>
+    <item type="fraction" format="string" name="preset_all">All</item>
+    <item type="fraction" format="string" name="preset_move">Move</item>
+    <item type="fraction" format="string" name="preset_export">Export</item>
     <string name="preset_match">Similar loudness (estimate)</string>
     <string name="preset_fade">Change gradually</string>
     <string name="preset_deleted">Deleted: %1$s</string>
@@ -888,7 +888,7 @@
         <item>Quiet|calm|low volume</item>
         <item>Even|flat|neutral|plain|natural</item>
     </string-array>
-    <string name="rules_title">Scenes, rules and child lock</string>
+    <item type="fraction" format="string" name="rules_title">Scenes, rules and child lock</item>
     <!-- Why the sound changed -->
     <string name="why_title">Why did the sound change?</string>
     <string name="why_scene">You chose the scene “%1$s”</string>
@@ -1021,7 +1021,7 @@
     <string name="group_hearing">Hearing help</string>
     <string name="group_hearing_about">Easy setup, one ear, rest for the ears</string>
     <string name="group_safe">Backup and changes</string>
-    <string name="changed_title">Changed settings</string>
+    <item type="fraction" format="string" name="changed_title">Changed settings</item>
     <string name="standard_is">Normally: %1$s\nNow: %2$s</string>
     <string name="normally">(normally %1$s)</string>
     <string name="put_back">Put back</string>
@@ -1037,7 +1037,7 @@
     <string name="simple_leave">Show everything</string>
     <string name="calm">Fewer moving pictures</string>
     <!-- Why is there no sound? -->
-    <string name="no_sound">Why is there no sound?</string>
+    <item type="fraction" format="string" name="no_sound">Why is there no sound?</item>
     <string name="no_sound_more">Still nothing?</string>
     <string name="ns_volume">The media volume is at zero.</string>
     <string name="ns_volume_fix">Set the media volume to %1$d%%</string>
@@ -1104,7 +1104,7 @@
     <string name="easy_keep">Keep it</string>
     <string name="one_side">Hearing with one ear</string>
     <string name="rest_reminder">Remind me to rest my ears</string>
-    <string name="shape_title">Fine-tune the sound</string>
+    <item type="fraction" format="string" name="shape_title">Fine-tune the sound</item>
     <string name="shape_reset">Back to normal</string>
     <string name="shape_reset_yes">Undo it all</string>
     <string name="shape_light">Light</string>
@@ -1158,7 +1158,7 @@
     <string name="shape_ms">%1$.0f ms</string>
     <string name="shape_values_range">%1$.0f to %2$.0f Hz</string>
     <string name="shape_values_idle">%1$s: resting, as nothing is boosted</string>
-    <string name="tools_title">Sound tools</string>
+    <item type="fraction" format="string" name="tools_title">Sound tools</item>
     <string name="tools_stop">Stop all sounds</string>
     <string name="tools_start">Start</string>
     <string name="tools_loudness">Loudness</string>

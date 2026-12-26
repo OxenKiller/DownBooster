@@ -420,7 +420,7 @@ open class MainActivity : ExtrasPage() {
         verdict.setTextColor(themeColor(R.attr.obText))
         verdict.accessibilityLiveRegion = View.ACCESSIBILITY_LIVE_REGION_POLITE
         note(page, R.string.check_privacy)
-        button(page, { say(R.string.tools_title) }) { open(ToolsActivity::class.java) }
+        button(page, { say(R.fraction.tools_title) }) { open(ToolsActivity::class.java) }
         showMeter = {
             if (!Booster.on && meter.running) meter.stop()
             now(meter.now)
@@ -478,8 +478,8 @@ open class MainActivity : ExtrasPage() {
             choice(boosting, R.string.max_boost, MAX_BOOSTS, { Booster.maxBoost }, { Booster.changeSettings(maxBoost = it) }, format = ::db)
             choice(boosting, R.string.bass_intensity, BASS_LEVELS, { Booster.bassDb }, { Booster.changeSettings(bassDb = it) }, format = ::db)
             toggle(boosting, R.string.loud_ask, { !Booster.loudAllowed }) { Booster.allowLoud(!it) }
-            button(boosting, { say(R.string.devices) }) { RuleGuard.ask(this) { open(RuleDevicesActivity::class.java) } }
-            button(boosting, { say(R.string.side_title) }) { open(SideBySideActivity::class.java) }
+            button(boosting, { say(R.fraction.devices) }) { RuleGuard.ask(this) { open(RuleDevicesActivity::class.java) } }
+            button(boosting, { say(R.fraction.side_title) }) { open(SideBySideActivity::class.java) }
             note(boosting, R.string.outputs_hint)
             choice(
                 boosting, R.string.engine, Engine.entries.indices.toList(),
@@ -506,9 +506,9 @@ open class MainActivity : ExtrasPage() {
         }
 
         // Its heading shows both settings, so they can be found and read without opening it.
-        fun timer(minutes: Int) = if (minutes > 0) say(R.string.minutes, minutes) else say(R.string.off)
+        fun timer(minutes: Int) = if (minutes > 0) say(R.string.minutes, minutes) else say(R.fraction.off)
         val saving = group(R.id.page_settings, "timer", R.string.group_timer, R.drawable.ic_timer) {
-            say(R.string.group_timer_about, timer(Booster.timerMinutes), say(if (Booster.memory) R.string.yes_on else R.string.off))
+            say(R.string.group_timer_about, timer(Booster.timerMinutes), say(if (Booster.memory) R.string.yes_on else R.fraction.off))
         }
         whenOpen(saving) {
             choice(saving, R.string.timer, TIMERS, { Booster.timerMinutes }, Booster::setTimer, { Booster.on }, ::timer)
@@ -522,12 +522,12 @@ open class MainActivity : ExtrasPage() {
 
         val tools = card("tools", R.string.group_tools, R.drawable.ic_apps, R.string.group_tools_about)
         whenOpen(tools) {
-            button(tools, { say(R.string.apps_title) }) { open(AppsActivity::class.java) }
-            button(tools, { say(R.string.together_title) }) { open(TogetherActivity::class.java) }
-            button(tools, { say(R.string.rules_title) }) { RuleGuard.ask(this) { open(ScenesActivity::class.java) } }
-            button(tools, { say(R.string.voice_title) }) { open(VoiceActivity::class.java) }
+            button(tools, { say(R.fraction.apps_title) }) { open(AppsActivity::class.java) }
+            button(tools, { say(R.fraction.together_title) }) { open(TogetherActivity::class.java) }
+            button(tools, { say(R.fraction.rules_title) }) { RuleGuard.ask(this) { open(ScenesActivity::class.java) } }
+            button(tools, { say(R.fraction.voice_title) }) { open(VoiceActivity::class.java) }
             // Usually they are on the Test page.
-            val sounds = button(tools, { say(R.string.tools_title) }) { open(ToolsActivity::class.java) }
+            val sounds = button(tools, { say(R.fraction.tools_title) }) { open(ToolsActivity::class.java) }
             update(tools) { sounds.visibility = if (Tab.CHECK in wantedTabs) View.GONE else View.VISIBLE }
         }
 
@@ -535,8 +535,8 @@ open class MainActivity : ExtrasPage() {
         whenOpen(panel) {
             toggle(panel, R.string.floating, { Booster.floating && FloatingButton.allowed(this) }, ::setFloating)
             note(panel, R.string.floating_hint)
-            button(panel, { say(R.string.panel_title) }) { open(PanelActivity::class.java) }
-            button(panel, { say(R.string.controls_title) }) { open(ControlsActivity::class.java) }
+            button(panel, { say(R.fraction.panel_title) }) { open(PanelActivity::class.java) }
+            button(panel, { say(R.fraction.controls_title) }) { open(ControlsActivity::class.java) }
         }
 
         val look = card("look", R.string.group_look, R.drawable.ic_look, R.string.group_look_about)
@@ -549,7 +549,7 @@ open class MainActivity : ExtrasPage() {
                 if (Language.choose(this, Language.SYSTEM)) recreate() else show()
             }
             update(look) { phoneLanguage.visibility = if (Language.chosen(this) == Language.SYSTEM) View.GONE else View.VISIBLE }
-            button(look, { setting(R.string.theme, say(Theme.chosen(this).label)) }) { open(ThemeActivity::class.java) }
+            button(look, { setting(R.fraction.theme, say(Theme.chosen(this).label)) }) { open(ThemeActivity::class.java) }
             button(look, { say(R.string.customize_boost) }) { openCustomize(Tab.BOOST) }
             button(look, { say(R.string.customize_eq) }) { openCustomize(Tab.EQUALIZER) }
             addNumbers(look)
@@ -558,7 +558,7 @@ open class MainActivity : ExtrasPage() {
                 Booster.changeSettings(vibration = it)
                 Vibes.turned(this, 1f) // To try it.
             }) { strengths[it] }
-            button(look, { say(R.string.vibe_title) }) { open(VibrationActivity::class.java) }
+            button(look, { say(R.fraction.vibe_title) }) { open(VibrationActivity::class.java) }
         }
 
         addEasier()
@@ -709,7 +709,7 @@ open class MainActivity : ExtrasPage() {
     }
 
     private fun choosePreset(ownOnly: Boolean = false) {
-        val bands = Booster.eqBands ?: return toast(R.string.eq_missing)
+        val bands = Booster.eqBands ?: return toast(R.fraction.eq_missing)
         presetSheet?.dismiss()
         presetSheet = PresetSheet(this, bands, ::shownEq, ::set, ::exportPresets, ownOnly).also { it.show() }
     }

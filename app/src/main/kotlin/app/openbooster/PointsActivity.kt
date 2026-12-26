@@ -18,9 +18,9 @@ class PointsActivity : PageActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         selected = savedInstanceState?.getInt("point") ?: 0
-        val page = openPage(R.string.tool_points)
+        val page = openPage(R.fraction.tool_points)
         note(page, R.string.points_about)
-        toggle(page, R.string.eq_switch, { Booster.sound.eqOn }) { set(Booster.sound.copy(eqOn = it)) }
+        toggle(page, R.fraction.eq_switch, { Booster.sound.eqOn }) { set(Booster.sound.copy(eqOn = it)) }
         val graph = PointsView(this).apply {
             layoutParams = LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, (260 * resources.displayMetrics.density).toInt())
         }

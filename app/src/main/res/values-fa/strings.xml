@@ -1,74 +1,74 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="boost">تقویت</string>
-    <string name="equalizer">اکولایزر</string>
-    <string name="settings">تنظیمات</string>
-    <string name="back">برگشت</string>
-    <string name="off">خاموش</string>
-    <string name="previous">آهنگ قبلی</string>
-    <string name="play">پخش یا مکث</string>
-    <string name="next">آهنگ بعدی</string>
-    <string name="band_previous">باند پایین‌تر</string>
-    <string name="band_next">باند بالاتر</string>
-    <string name="band_down">کم کردن باند</string>
-    <string name="band_up">زیاد کردن باند</string>
-    <string name="presets">پیش‌تنظیم‌ها</string>
-    <string name="save">ذخیره</string>
-    <string name="quieter">آرام‌تر</string>
-    <string name="louder">بلندتر</string>
-    <string name="widget_description">تقویت را از صفحهٔ اصلی تغییر دهید</string>
-    <string name="eq_missing">این گوشی اکولایزری ندارد که DownBooster بتواند از آن استفاده کند.</string>
-    <string name="check">آزمایش</string>
-    <string name="limit_note">بیشتر موسیقی‌ها از قبل نزدیک حداکثرند، پس تقویت بیش از ⁦+12 dB⁩ بیشتر به صداهای آرام کمک می‌کند.</string>
-    <string name="mute">بی‌صدا</string>
-    <string name="max">حداکثر</string>
-    <string name="eq_switch">اکولایزر و بم</string>
-    <string name="delete">حذف</string>
-    <string name="theme">پوسته</string>
-    <string name="panel">پنل صدا</string>
-    <string name="close">بستن</string>
-    <string name="keys_label">دکمه‌های صدای DownBooster</string>
-    <string name="keys_description">به دکمه‌های صدا اجازه می‌دهد لغزنده‌های DownBooster را باز کنند و موسیقی را کنترل کنند. فقط دکمه‌های صدا را مدیریت می‌کند. نمی‌تواند صفحهٔ شما را بخواند و چیزی به جایی نمی‌فرستد.</string>
-    <string name="apps_title">صدا و تقویت هر برنامه</string>
-    <string name="boost_others">تقویت همهٔ برنامه‌های دیگر</string>
-    <string name="panel_title">پنل صدا و دکمه‌های صدا</string>
-    <string name="vibe_title">الگوهای لرزش</string>
-    <string name="voice_title">تغییر صدا</string>
-    <string name="voice_share">هم‌رسانی</string>
-    <string name="customize">شخصی‌سازی این صفحه</string>
-    <string name="together_title">پخش هم‌زمان چند برنامه</string>
-    <string name="add_app_plus">+ افزودن برنامه</string>
-    <string name="save_preset">ذخیره به‌عنوان پیش‌تنظیم</string>
-    <string name="color_hint">#RRGGBB</string>
-    <string name="keep_both">نگه داشتن هر دو</string>
-    <string name="devices">دستگاه‌های من</string>
-    <string name="next_preset">پیش‌تنظیم بعدی</string>
-    <string name="too_loud">خیلی بلند</string>
-    <string name="cant_hear">نمی‌شنوم</string>
-    <string name="confirm_off_title">‏DownBooster خاموش شود؟</string>
-    <string name="preset_tile">پیش‌تنظیم اکولایزر</string>
-    <string name="controls_title">دکمه‌ها و حرکت‌ها</string>
-    <string name="side_title">مقایسهٔ بلندگو و هدفون</string>
-    <string name="shortcut_toggle">روشن یا خاموش</string>
-    <string name="widget_small">‏DownBooster، کوچک</string>
-    <string name="widget_small_about">تقویت را روشن و خاموش می‌کند</string>
-    <string name="widget_large">‏DownBooster، بزرگ</string>
-    <string name="widget_large_about">تقویت، پیش‌تنظیم‌ها و کمک سریع</string>
-    <string name="widget_light">‏DownBooster، چراغ محدودکننده</string>
-    <string name="widget_light_about">سبز، زرد یا قرمز: محدودکننده چقدر کار می‌کند</string>
-    <string name="song_access">‏DownBooster: آهنگ کی تمام می‌شود؟</string>
-    <string name="undo">واگرد</string>
-    <string name="tool_points">نقطه‌های دقیق</string>
-    <string name="correction">اصلاح هدفون</string>
-    <string name="guided_title">بهبود گام‌به‌گام صدا</string>
-    <string name="preset_search">جست‌وجوی نام یا نوع صدا، مثل گرم</string>
-    <string name="preset_more">بیشتر</string>
-    <string name="preset_all">همه</string>
-    <string name="preset_move">انتقال</string>
-    <string name="preset_export">صدور</string>
-    <string name="rules_title">صحنه‌ها، قانون‌ها و قفل کودک</string>
-    <string name="changed_title">تنظیمات تغییرکرده</string>
-    <string name="no_sound">چرا صدایی نیست؟</string>
-    <string name="shape_title">تنظیم دقیق صدا</string>
-    <string name="tools_title">ابزارهای صدا</string>
+    <item type="fraction" format="string" name="boost">تقویت</item>
+    <item type="fraction" format="string" name="equalizer">اکولایزر</item>
+    <item type="fraction" format="string" name="settings">تنظیمات</item>
+    <item type="fraction" format="string" name="back">برگشت</item>
+    <item type="fraction" format="string" name="off">خاموش</item>
+    <item type="fraction" format="string" name="previous">آهنگ قبلی</item>
+    <item type="fraction" format="string" name="play">پخش یا مکث</item>
+    <item type="fraction" format="string" name="next">آهنگ بعدی</item>
+    <item type="fraction" format="string" name="band_previous">باند پایین‌تر</item>
+    <item type="fraction" format="string" name="band_next">باند بالاتر</item>
+    <item type="fraction" format="string" name="band_down">کم کردن باند</item>
+    <item type="fraction" format="string" name="band_up">زیاد کردن باند</item>
+    <item type="fraction" format="string" name="presets">پیش‌تنظیم‌ها</item>
+    <item type="fraction" format="string" name="save">ذخیره</item>
+    <item type="fraction" format="string" name="quieter">آرام‌تر</item>
+    <item type="fraction" format="string" name="louder">بلندتر</item>
+    <item type="fraction" format="string" name="widget_description">تقویت را از صفحهٔ اصلی تغییر دهید</item>
+    <item type="fraction" format="string" name="eq_missing">این گوشی اکولایزری ندارد که DownBooster بتواند از آن استفاده کند.</item>
+    <item type="fraction" format="string" name="check">آزمایش</item>
+    <item type="fraction" format="string" name="limit_note">بیشتر موسیقی‌ها از قبل نزدیک حداکثرند، پس تقویت بیش از ⁦+12 dB⁩ بیشتر به صداهای آرام کمک می‌کند.</item>
+    <item type="fraction" format="string" name="mute">بی‌صدا</item>
+    <item type="fraction" format="string" name="max">حداکثر</item>
+    <item type="fraction" format="string" name="eq_switch">اکولایزر و بم</item>
+    <item type="fraction" format="string" name="delete">حذف</item>
+    <item type="fraction" format="string" name="theme">پوسته</item>
+    <item type="fraction" format="string" name="panel">پنل صدا</item>
+    <item type="fraction" format="string" name="close">بستن</item>
+    <item type="fraction" format="string" name="keys_label">دکمه‌های صدای DownBooster</item>
+    <item type="fraction" format="string" name="keys_description">به دکمه‌های صدا اجازه می‌دهد لغزنده‌های DownBooster را باز کنند و موسیقی را کنترل کنند. فقط دکمه‌های صدا را مدیریت می‌کند. نمی‌تواند صفحهٔ شما را بخواند و چیزی به جایی نمی‌فرستد.</item>
+    <item type="fraction" format="string" name="apps_title">صدا و تقویت هر برنامه</item>
+    <item type="fraction" format="string" name="boost_others">تقویت همهٔ برنامه‌های دیگر</item>
+    <item type="fraction" format="string" name="panel_title">پنل صدا و دکمه‌های صدا</item>
+    <item type="fraction" format="string" name="vibe_title">الگوهای لرزش</item>
+    <item type="fraction" format="string" name="voice_title">تغییر صدا</item>
+    <item type="fraction" format="string" name="voice_share">هم‌رسانی</item>
+    <item type="fraction" format="string" name="customize">شخصی‌سازی این صفحه</item>
+    <item type="fraction" format="string" name="together_title">پخش هم‌زمان چند برنامه</item>
+    <item type="fraction" format="string" name="add_app_plus">+ افزودن برنامه</item>
+    <item type="fraction" format="string" name="save_preset">ذخیره به‌عنوان پیش‌تنظیم</item>
+    <item type="fraction" format="string" name="color_hint">#RRGGBB</item>
+    <item type="fraction" format="string" name="keep_both">نگه داشتن هر دو</item>
+    <item type="fraction" format="string" name="devices">دستگاه‌های من</item>
+    <item type="fraction" format="string" name="next_preset">پیش‌تنظیم بعدی</item>
+    <item type="fraction" format="string" name="too_loud">خیلی بلند</item>
+    <item type="fraction" format="string" name="cant_hear">نمی‌شنوم</item>
+    <item type="fraction" format="string" name="confirm_off_title">‏DownBooster خاموش شود؟</item>
+    <item type="fraction" format="string" name="preset_tile">پیش‌تنظیم اکولایزر</item>
+    <item type="fraction" format="string" name="controls_title">دکمه‌ها و حرکت‌ها</item>
+    <item type="fraction" format="string" name="side_title">مقایسهٔ بلندگو و هدفون</item>
+    <item type="fraction" format="string" name="shortcut_toggle">روشن یا خاموش</item>
+    <item type="fraction" format="string" name="widget_small">‏DownBooster، کوچک</item>
+    <item type="fraction" format="string" name="widget_small_about">تقویت را روشن و خاموش می‌کند</item>
+    <item type="fraction" format="string" name="widget_large">‏DownBooster، بزرگ</item>
+    <item type="fraction" format="string" name="widget_large_about">تقویت، پیش‌تنظیم‌ها و کمک سریع</item>
+    <item type="fraction" format="string" name="widget_light">‏DownBooster، چراغ محدودکننده</item>
+    <item type="fraction" format="string" name="widget_light_about">سبز، زرد یا قرمز: محدودکننده چقدر کار می‌کند</item>
+    <item type="fraction" format="string" name="song_access">‏DownBooster: آهنگ کی تمام می‌شود؟</item>
+    <item type="fraction" format="string" name="undo">واگرد</item>
+    <item type="fraction" format="string" name="tool_points">نقطه‌های دقیق</item>
+    <item type="fraction" format="string" name="correction">اصلاح هدفون</item>
+    <item type="fraction" format="string" name="guided_title">بهبود گام‌به‌گام صدا</item>
+    <item type="fraction" format="string" name="preset_search">جست‌وجوی نام یا نوع صدا، مثل گرم</item>
+    <item type="fraction" format="string" name="preset_more">بیشتر</item>
+    <item type="fraction" format="string" name="preset_all">همه</item>
+    <item type="fraction" format="string" name="preset_move">انتقال</item>
+    <item type="fraction" format="string" name="preset_export">صدور</item>
+    <item type="fraction" format="string" name="rules_title">صحنه‌ها، قانون‌ها و قفل کودک</item>
+    <item type="fraction" format="string" name="changed_title">تنظیمات تغییرکرده</item>
+    <item type="fraction" format="string" name="no_sound">چرا صدایی نیست؟</item>
+    <item type="fraction" format="string" name="shape_title">تنظیم دقیق صدا</item>
+    <item type="fraction" format="string" name="tools_title">ابزارهای صدا</item>
 </resources>

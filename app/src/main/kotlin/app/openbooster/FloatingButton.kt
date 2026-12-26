@@ -95,7 +95,7 @@ class FloatingButton(private val base: Context) {
 
     private fun showLevel(shown: TextView) {
         val boost = Booster.sound.boost
-        shown.text = if (Booster.bypassed) context.say(R.string.off)
+        shown.text = if (Booster.bypassed) context.say(R.fraction.off)
         else if (boost % 1 == 0f) "+${boost.toInt()}" else "+%.1f".format(context.resources.configuration.locales[0], boost)
         shown.contentDescription = context.say(R.string.floating_button) + ", " + BoosterService.levelText(context)
         guide?.let(::update)
@@ -186,8 +186,8 @@ class FloatingButton(private val base: Context) {
     private val actions = object : View.AccessibilityDelegate() {
         override fun onInitializeAccessibilityNodeInfo(host: View, info: AccessibilityNodeInfo) {
             super.onInitializeAccessibilityNodeInfo(host, info)
-            info.addAction(AccessibilityNodeInfo.AccessibilityAction(R.id.louder, context.say(R.string.louder)))
-            info.addAction(AccessibilityNodeInfo.AccessibilityAction(R.id.quieter, context.say(R.string.quieter)))
+            info.addAction(AccessibilityNodeInfo.AccessibilityAction(R.id.louder, context.say(R.fraction.louder)))
+            info.addAction(AccessibilityNodeInfo.AccessibilityAction(R.id.quieter, context.say(R.fraction.quieter)))
             info.addAction(AccessibilityNodeInfo.AccessibilityAction(R.id.hide, context.say(R.string.floating_hide)))
             info.addAction(AccessibilityNodeInfo.AccessibilityAction(R.id.remove, context.say(R.string.floating_off)))
         }

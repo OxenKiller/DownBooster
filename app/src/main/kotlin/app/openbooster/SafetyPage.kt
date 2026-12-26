@@ -44,7 +44,7 @@ abstract class SafetyPage : EqPage() {
             Safety.News.WHATS_NEW -> message(R.string.whats_new, say(R.string.whats_new_text))
             Safety.News.PHONE_UPDATED -> notice(R.string.phone_updated) {
                 setMessage(say(R.string.phone_updated_text))
-                setPositiveButton(R.string.check) { _, _ -> openTest() }
+                setPositiveButton(say(R.fraction.check)) { _, _ -> openTest() }
                 setNegativeButton(R.string.not_now, null)
             }
             Safety.News.COPY_FAILED -> message(R.string.copies, say(R.string.copy_failed))
@@ -69,7 +69,7 @@ abstract class SafetyPage : EqPage() {
                 setPositiveButton(R.string.go_on) { _, _ -> firstSteps(at + 1) }
                 setNegativeButton(R.string.skip, null)
             } else {
-                setPositiveButton(R.string.close, null)
+                setPositiveButton(say(R.fraction.close), null)
                 setNeutralButton(R.string.easy_setup) { _, _ -> easySetup() }
             }
         }
@@ -97,7 +97,7 @@ abstract class SafetyPage : EqPage() {
         nothing = note(page, R.string.search_nothing).apply { visibility = View.GONE }
         note(page, R.string.hold_hint)
         if (SafeStart.active) button(page, { say(R.string.safe_start_leave) }) { safeStart() }
-        button(page, { say(R.string.no_sound) }) { open(NoSoundActivity::class.java) }
+        button(page, { say(R.fraction.no_sound) }) { open(NoSoundActivity::class.java) }
     }
 
     /** Everything about ears in one place. It is the same for the speaker and all headphones. */
@@ -112,7 +112,7 @@ abstract class SafetyPage : EqPage() {
             toggle(hearing, R.string.rest_reminder, { RuleHabits.listenMinutes > 0 }) { RuleHabits.listenMinutes = if (it) 60 else 0 }
             note(hearing, R.string.rest_hint)
             choice(hearing, R.string.shape_rest_after, Comfort.REST_AFTER, { Comfort.restAfter }, { Comfort.restAfter = it }) {
-                if (it > 0) say(R.string.shape_rest_minutes, it) else say(R.string.off)
+                if (it > 0) say(R.string.shape_rest_minutes, it) else say(R.fraction.off)
             }
             val rest = note(hearing, R.string.shape_rest_about)
             update(hearing) {
@@ -132,7 +132,7 @@ abstract class SafetyPage : EqPage() {
             button(safe, { say(R.string.move_phone) }) { withFile({ Backup.small(applicationContext) }, ::moveByCode) }
             button(safe, { say(R.string.move_paste) }) { RuleGuard.ask(this) { pasteSettings() } }
             note(safe, R.string.move_hint)
-            button(safe, { say(R.string.changed_title) }) { open(ChangedActivity::class.java) }
+            button(safe, { say(R.fraction.changed_title) }) { open(ChangedActivity::class.java) }
             button(safe, { say(R.string.settings_text) }) { readSettings() }
             button(safe, { say(R.string.reset_app) }, action = reset)
         }
@@ -169,9 +169,9 @@ abstract class SafetyPage : EqPage() {
         val text = Report.withoutNames(crashes.joinToString("\n\n"))
         notice(R.string.crash_log) {
             setMessage(say(R.string.crash_hint) + "\n\n" + text)
-            setPositiveButton(R.string.voice_share) { _, _ -> if (!shareText(text)) toast(R.string.no_share) }
-            setNeutralButton(R.string.delete) { _, _ -> Crashes.delete(this@SafetyPage) }
-            setNegativeButton(R.string.close, null)
+            setPositiveButton(say(R.fraction.voice_share)) { _, _ -> if (!shareText(text)) toast(R.string.no_share) }
+            setNeutralButton(say(R.fraction.delete)) { _, _ -> Crashes.delete(this@SafetyPage) }
+            setNegativeButton(say(R.fraction.close), null)
         }
     }
 
@@ -278,7 +278,7 @@ abstract class SafetyPage : EqPage() {
         }
         // On the Settings page it is the way back.
         (findViewById<View>(R.id.tab_boost).parent as View).visibility = if (simple && onBoost) View.GONE else View.VISIBLE
-        findViewById<Button>(R.id.customize).put(say(if (simple) R.string.simple_leave else R.string.customize))
+        findViewById<Button>(R.id.customize).put(say(if (simple) R.string.simple_leave else R.fraction.customize))
     }
 
     // Hearing
@@ -329,7 +329,7 @@ abstract class SafetyPage : EqPage() {
     private fun oneSide() = notice(R.string.one_side) {
         setMessage(say(R.string.one_side_text))
         setPositiveButton(R.string.tools_accessibility) { _, _ -> openSetting(Settings.ACTION_ACCESSIBILITY_SETTINGS) }
-        setNegativeButton(R.string.close, null)
+        setNegativeButton(say(R.fraction.close), null)
     }
 
     // Backup
@@ -409,7 +409,7 @@ abstract class SafetyPage : EqPage() {
             setMessage(say(if (code == null) R.string.move_long else R.string.move_scan))
             if (code != null) setView(box(QrView(context, code)))
             setPositiveButton(R.string.preset_share_text) { _, _ -> if (!shareText(text)) toast(R.string.no_share) }
-            setNegativeButton(R.string.close, null)
+            setNegativeButton(say(R.fraction.close), null)
         }
     }
 

@@ -41,7 +41,7 @@ open class BoosterWidget : AppWidgetProvider() {
             }
             setTextViewText(
                 R.id.widget_level,
-                if (Booster.on) c.boostTexts(Booster.sound.boost).first else c.say(R.string.off)
+                if (Booster.on) c.boostTexts(Booster.sound.boost).first else c.say(R.fraction.off)
             )
             setTextColor(R.id.widget_level, if (Booster.on) Theme.exact(c, Part.WIDGET_LEVEL) ?: c.getColor(R.color.accent) else text)
             if (layout == R.layout.widget_light) return@apply showLight(c)
@@ -73,8 +73,8 @@ private fun RemoteViews.showLight(c: Context) {
     val strain = Strain.now(c)
     setInt(R.id.widget_back, "setColorFilter", strain.color)
     setTextColor(R.id.widget_level, if (strain == Strain.OFF) Color.WHITE else Color.BLACK)
-    val level = if (Booster.on) c.boostTexts(Booster.sound.boost).first else c.say(R.string.off)
-    setContentDescription(R.id.widget_level, if (strain == Strain.HARD) level + ". " + c.say(R.string.limit_note) else level)
+    val level = if (Booster.on) c.boostTexts(Booster.sound.boost).first else c.say(R.fraction.off)
+    setContentDescription(R.id.widget_level, if (strain == Strain.HARD) level + ". " + c.say(R.fraction.limit_note) else level)
     setOnClickPendingIntent(R.id.widget_level, PendingIntent.getActivity(c, 0, Intent(c, HomeActivity::class.java), PendingIntent.FLAG_IMMUTABLE))
 }
 

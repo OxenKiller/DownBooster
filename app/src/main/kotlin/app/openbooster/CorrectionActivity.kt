@@ -18,7 +18,7 @@ class CorrectionActivity : PageActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        val page = openPage(R.string.correction)
+        val page = openPage(R.fraction.correction)
         note(page, R.string.correction_about)
         val device = note(page, R.string.correction_about)
         val state = note(page, R.string.correction_about)
@@ -71,7 +71,7 @@ class CorrectionActivity : PageActivity() {
     private fun use(text: String, name: String) {
         val (fix, unread) = Correction.read(text, name) ?: return toast(R.string.correction_unreadable)
         put(fix)
-        if (unread > 0) message(R.string.correction, say(R.string.filters_unread, unread))
+        if (unread > 0) message(R.fraction.correction, say(R.string.filters_unread, unread))
     }
 
     @Deprecated("The framework has no other way")

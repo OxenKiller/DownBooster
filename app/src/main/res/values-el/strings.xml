@@ -1,74 +1,74 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="boost">Ενίσχυση</string>
-    <string name="equalizer">Ισοσταθμιστής</string>
-    <string name="settings">Ρυθμίσεις</string>
-    <string name="back">Πίσω</string>
-    <string name="off">Ανενεργό</string>
-    <string name="previous">Προηγούμενο κομμάτι</string>
-    <string name="play">Αναπαραγωγή ή παύση</string>
-    <string name="next">Επόμενο κομμάτι</string>
-    <string name="band_previous">Χαμηλότερη ζώνη</string>
-    <string name="band_next">Υψηλότερη ζώνη</string>
-    <string name="band_down">Μείωση ζώνης</string>
-    <string name="band_up">Αύξηση ζώνης</string>
-    <string name="presets">Προεπιλογές</string>
-    <string name="save">Αποθήκευση</string>
-    <string name="quieter">Πιο σιγά</string>
-    <string name="louder">Πιο δυνατά</string>
-    <string name="widget_description">Άλλαξε την ενίσχυση από την αρχική οθόνη</string>
-    <string name="eq_missing">Αυτό το τηλέφωνο δεν διαθέτει ισοσταθμιστή που να μπορεί να χρησιμοποιήσει το DownBooster.</string>
-    <string name="check">Δοκιμή</string>
-    <string name="limit_note">Η περισσότερη μουσική είναι ήδη κοντά στο μέγιστο, οπότε πάνω από +12 dB βοηθά κυρίως τον χαμηλό ήχο.</string>
-    <string name="mute">Σίγαση</string>
-    <string name="max">Μέγ.</string>
-    <string name="eq_switch">Ισοσταθμιστής και μπάσα</string>
-    <string name="delete">Διαγραφή</string>
-    <string name="theme">Θέμα</string>
-    <string name="panel">Πίνακας ήχου</string>
-    <string name="close">Κλείσιμο</string>
-    <string name="keys_label">Πλήκτρα έντασης DownBooster</string>
-    <string name="keys_description">Επιτρέπει στα πλήκτρα έντασης να ανοίγουν τα ρυθμιστικά του DownBooster και να ελέγχουν τη μουσική. Χειρίζεται μόνο τα πλήκτρα έντασης. Δεν μπορεί να διαβάσει την οθόνη σου και δεν στέλνει τίποτα πουθενά.</string>
-    <string name="apps_title">Ένταση και ενίσχυση ανά εφαρμογή</string>
-    <string name="boost_others">Ενίσχυση όλων των άλλων εφαρμογών</string>
-    <string name="panel_title">Πίνακας ήχου και πλήκτρα έντασης</string>
-    <string name="vibe_title">Μοτίβα δόνησης</string>
-    <string name="voice_title">Αλλαγή φωνής</string>
-    <string name="voice_share">Κοινοποίηση</string>
-    <string name="customize">Προσαρμογή αυτής της σελίδας</string>
-    <string name="together_title">Αναπαραγωγή πολλών εφαρμογών μαζί</string>
-    <string name="add_app_plus">+ Προσθήκη εφαρμογής</string>
-    <string name="save_preset">Αποθήκευση ως προεπιλογή</string>
-    <string name="color_hint">#RRGGBB</string>
-    <string name="keep_both">Διατήρηση και των δύο</string>
-    <string name="devices">Οι συσκευές μου</string>
-    <string name="next_preset">Επόμενη προεπιλογή</string>
-    <string name="too_loud">Πολύ δυνατά</string>
-    <string name="cant_hear">Δεν ακούω</string>
-    <string name="confirm_off_title">Απενεργοποίηση του DownBooster;</string>
-    <string name="preset_tile">Προεπιλογή ισοσταθμιστή</string>
-    <string name="controls_title">Κουμπιά και χειρονομίες</string>
-    <string name="side_title">Σύγκριση ηχείου και ακουστικών</string>
-    <string name="shortcut_toggle">Ενεργό ή ανενεργό</string>
-    <string name="widget_small">DownBooster, μικρό</string>
-    <string name="widget_small_about">Ενεργοποιεί και απενεργοποιεί την ενίσχυση</string>
-    <string name="widget_large">DownBooster, μεγάλο</string>
-    <string name="widget_large_about">Ενίσχυση, προεπιλογές και γρήγορη βοήθεια</string>
-    <string name="widget_light">DownBooster, φως περιοριστή</string>
-    <string name="widget_light_about">Πράσινο, κίτρινο ή κόκκινο: πόσο δουλεύει ο περιοριστής</string>
-    <string name="song_access">DownBooster: πότε τελειώνει το τραγούδι;</string>
-    <string name="undo">Αναίρεση</string>
-    <string name="tool_points">Σημεία ακριβείας</string>
-    <string name="correction">Διόρθωση ακουστικών</string>
-    <string name="guided_title">Βελτίωσε τον ήχο βήμα βήμα</string>
-    <string name="preset_search">Αναζήτηση ονόματος ή ήχου, π.χ. ζεστό</string>
-    <string name="preset_more">Περισσότερα</string>
-    <string name="preset_all">Όλες</string>
-    <string name="preset_move">Μετακίνηση</string>
-    <string name="preset_export">Εξαγωγή</string>
-    <string name="rules_title">Σκηνές, κανόνες και παιδικό κλείδωμα</string>
-    <string name="changed_title">Αλλαγμένες ρυθμίσεις</string>
-    <string name="no_sound">Γιατί δεν υπάρχει ήχος;</string>
-    <string name="shape_title">Λεπτή ρύθμιση του ήχου</string>
-    <string name="tools_title">Εργαλεία ήχου</string>
+    <item type="fraction" format="string" name="boost">Ενίσχυση</item>
+    <item type="fraction" format="string" name="equalizer">Ισοσταθμιστής</item>
+    <item type="fraction" format="string" name="settings">Ρυθμίσεις</item>
+    <item type="fraction" format="string" name="back">Πίσω</item>
+    <item type="fraction" format="string" name="off">Ανενεργό</item>
+    <item type="fraction" format="string" name="previous">Προηγούμενο κομμάτι</item>
+    <item type="fraction" format="string" name="play">Αναπαραγωγή ή παύση</item>
+    <item type="fraction" format="string" name="next">Επόμενο κομμάτι</item>
+    <item type="fraction" format="string" name="band_previous">Χαμηλότερη ζώνη</item>
+    <item type="fraction" format="string" name="band_next">Υψηλότερη ζώνη</item>
+    <item type="fraction" format="string" name="band_down">Μείωση ζώνης</item>
+    <item type="fraction" format="string" name="band_up">Αύξηση ζώνης</item>
+    <item type="fraction" format="string" name="presets">Προεπιλογές</item>
+    <item type="fraction" format="string" name="save">Αποθήκευση</item>
+    <item type="fraction" format="string" name="quieter">Πιο σιγά</item>
+    <item type="fraction" format="string" name="louder">Πιο δυνατά</item>
+    <item type="fraction" format="string" name="widget_description">Άλλαξε την ενίσχυση από την αρχική οθόνη</item>
+    <item type="fraction" format="string" name="eq_missing">Αυτό το τηλέφωνο δεν διαθέτει ισοσταθμιστή που να μπορεί να χρησιμοποιήσει το DownBooster.</item>
+    <item type="fraction" format="string" name="check">Δοκιμή</item>
+    <item type="fraction" format="string" name="limit_note">Η περισσότερη μουσική είναι ήδη κοντά στο μέγιστο, οπότε πάνω από +12 dB βοηθά κυρίως τον χαμηλό ήχο.</item>
+    <item type="fraction" format="string" name="mute">Σίγαση</item>
+    <item type="fraction" format="string" name="max">Μέγ.</item>
+    <item type="fraction" format="string" name="eq_switch">Ισοσταθμιστής και μπάσα</item>
+    <item type="fraction" format="string" name="delete">Διαγραφή</item>
+    <item type="fraction" format="string" name="theme">Θέμα</item>
+    <item type="fraction" format="string" name="panel">Πίνακας ήχου</item>
+    <item type="fraction" format="string" name="close">Κλείσιμο</item>
+    <item type="fraction" format="string" name="keys_label">Πλήκτρα έντασης DownBooster</item>
+    <item type="fraction" format="string" name="keys_description">Επιτρέπει στα πλήκτρα έντασης να ανοίγουν τα ρυθμιστικά του DownBooster και να ελέγχουν τη μουσική. Χειρίζεται μόνο τα πλήκτρα έντασης. Δεν μπορεί να διαβάσει την οθόνη σου και δεν στέλνει τίποτα πουθενά.</item>
+    <item type="fraction" format="string" name="apps_title">Ένταση και ενίσχυση ανά εφαρμογή</item>
+    <item type="fraction" format="string" name="boost_others">Ενίσχυση όλων των άλλων εφαρμογών</item>
+    <item type="fraction" format="string" name="panel_title">Πίνακας ήχου και πλήκτρα έντασης</item>
+    <item type="fraction" format="string" name="vibe_title">Μοτίβα δόνησης</item>
+    <item type="fraction" format="string" name="voice_title">Αλλαγή φωνής</item>
+    <item type="fraction" format="string" name="voice_share">Κοινοποίηση</item>
+    <item type="fraction" format="string" name="customize">Προσαρμογή αυτής της σελίδας</item>
+    <item type="fraction" format="string" name="together_title">Αναπαραγωγή πολλών εφαρμογών μαζί</item>
+    <item type="fraction" format="string" name="add_app_plus">+ Προσθήκη εφαρμογής</item>
+    <item type="fraction" format="string" name="save_preset">Αποθήκευση ως προεπιλογή</item>
+    <item type="fraction" format="string" name="color_hint">#RRGGBB</item>
+    <item type="fraction" format="string" name="keep_both">Διατήρηση και των δύο</item>
+    <item type="fraction" format="string" name="devices">Οι συσκευές μου</item>
+    <item type="fraction" format="string" name="next_preset">Επόμενη προεπιλογή</item>
+    <item type="fraction" format="string" name="too_loud">Πολύ δυνατά</item>
+    <item type="fraction" format="string" name="cant_hear">Δεν ακούω</item>
+    <item type="fraction" format="string" name="confirm_off_title">Απενεργοποίηση του DownBooster;</item>
+    <item type="fraction" format="string" name="preset_tile">Προεπιλογή ισοσταθμιστή</item>
+    <item type="fraction" format="string" name="controls_title">Κουμπιά και χειρονομίες</item>
+    <item type="fraction" format="string" name="side_title">Σύγκριση ηχείου και ακουστικών</item>
+    <item type="fraction" format="string" name="shortcut_toggle">Ενεργό ή ανενεργό</item>
+    <item type="fraction" format="string" name="widget_small">DownBooster, μικρό</item>
+    <item type="fraction" format="string" name="widget_small_about">Ενεργοποιεί και απενεργοποιεί την ενίσχυση</item>
+    <item type="fraction" format="string" name="widget_large">DownBooster, μεγάλο</item>
+    <item type="fraction" format="string" name="widget_large_about">Ενίσχυση, προεπιλογές και γρήγορη βοήθεια</item>
+    <item type="fraction" format="string" name="widget_light">DownBooster, φως περιοριστή</item>
+    <item type="fraction" format="string" name="widget_light_about">Πράσινο, κίτρινο ή κόκκινο: πόσο δουλεύει ο περιοριστής</item>
+    <item type="fraction" format="string" name="song_access">DownBooster: πότε τελειώνει το τραγούδι;</item>
+    <item type="fraction" format="string" name="undo">Αναίρεση</item>
+    <item type="fraction" format="string" name="tool_points">Σημεία ακριβείας</item>
+    <item type="fraction" format="string" name="correction">Διόρθωση ακουστικών</item>
+    <item type="fraction" format="string" name="guided_title">Βελτίωσε τον ήχο βήμα βήμα</item>
+    <item type="fraction" format="string" name="preset_search">Αναζήτηση ονόματος ή ήχου, π.χ. ζεστό</item>
+    <item type="fraction" format="string" name="preset_more">Περισσότερα</item>
+    <item type="fraction" format="string" name="preset_all">Όλες</item>
+    <item type="fraction" format="string" name="preset_move">Μετακίνηση</item>
+    <item type="fraction" format="string" name="preset_export">Εξαγωγή</item>
+    <item type="fraction" format="string" name="rules_title">Σκηνές, κανόνες και παιδικό κλείδωμα</item>
+    <item type="fraction" format="string" name="changed_title">Αλλαγμένες ρυθμίσεις</item>
+    <item type="fraction" format="string" name="no_sound">Γιατί δεν υπάρχει ήχος;</item>
+    <item type="fraction" format="string" name="shape_title">Λεπτή ρύθμιση του ήχου</item>
+    <item type="fraction" format="string" name="tools_title">Εργαλεία ήχου</item>
 </resources>

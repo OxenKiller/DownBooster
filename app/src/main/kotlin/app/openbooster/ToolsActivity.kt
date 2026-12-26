@@ -26,7 +26,7 @@ class ToolsActivity : ToolsMusic() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        val page = openPage(R.string.tools_title)
+        val page = openPage(R.fraction.tools_title)
         note(page, R.string.tools_hint)
         button(page, { say(R.string.tools_stop) }, { sounding != null || testing }) { stopSound() }
         fun card(key: String, title: Int, icon: Int, about: Int, fill: (Int) -> Unit) {
@@ -139,7 +139,7 @@ class ToolsActivity : ToolsMusic() {
             minutes = it
             noise?.left = if (it > 0) it * 60L * SoundOut.RATE else null
             show()
-        }) { if (it > 0) say(R.string.minutes, it) else say(R.string.off) }
+        }) { if (it > 0) say(R.string.minutes, it) else say(R.fraction.off) }
         loudness(card)
     }
 
