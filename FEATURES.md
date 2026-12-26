@@ -35,7 +35,8 @@ Status: **DONE** works, with a test or real-phone check as proof. **PARTLY** som
 | E7 | Short help notes | DONE | Emulator |
 | E8 | Unsupported effects disabled, with the reason | PARTLY | Idle virtualizer message seen on phone; no phone that lacks an effect was tested |
 | E9 | More control: 10-band equalizer and other band counts | DONE | Emulator, measured: 5, 10, 15, 31 and the phone's own bands; the curve is kept when switching to finer bands |
-| E10 | Clear voices | DONE | Emulator 17, measured with speech and loud bursts: speech +8 dB, bursts -4.5 dB; accepted on 9 and 13; kept after restart. Not yet heard on a phone |
+| E10 | Clear voices | DONE | Emulator 17, measured: loud speech +8.5 dB, and soft sounds follow the media volume; accepted on 9 and 13; kept after restart. Not yet heard on a phone |
+| E11 | Clearer at low volume, on by default | DONE | Emulator 9 and 17, measured: with +6 dB at 45% volume, soft sounds get +11 to +12 dB, or the plain +6 with the switch off. On Bluetooth only calculated |
 
 ## 3. Presets
 

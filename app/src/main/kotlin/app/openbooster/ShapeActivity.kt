@@ -91,8 +91,6 @@ class ShapeActivity : PageActivity() {
             note(card, R.string.shape_bass_hz_about)
             toggle(card, R.string.shape_ease_bass, { shape.easeBass }) { change(shape.copy(easeBass = it)) }
             note(card, R.string.shape_ease_bass_about)
-            toggle(card, R.string.shape_clearer, { Comfort.clearer }) { Comfort.clearer = it }
-            note(card, R.string.shape_clearer_about)
             toggle(card, R.string.shape_fuller, { Comfort.fuller }) { Comfort.fuller = it }
             note(card, R.string.shape_fuller_about)
         }

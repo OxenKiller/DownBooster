@@ -15,7 +15,6 @@ Ideas and gaps, not promises. Nothing here has a date, the order means nothing, 
 
 - Beta versions for those who like to try things early: [how that would work](docs/BETA.md)
 - F-Droid: [what it still needs](docs/fdroid/README.md)
-- Automatic sound measurements before each release
 
 ## Not possible without root
 

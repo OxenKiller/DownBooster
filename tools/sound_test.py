@@ -228,10 +228,23 @@ def measure_once(phone, recording):
 
 
 def set_volume(phone, part):
-    """[part] of the full media volume. The command has another name before Android 11."""
-    newer = int(phone.shell("getprop ro.build.version.sdk")) >= 30
-    phone.shell(f"cmd audio set-volume 3 {round(15 * part)}" if newer else f"media volume --stream 3 --set {round(15 * part)}")
+    """[part] of the full media volume. Android 10 and older have another command, and the one of Android 14 is broken."""
+    old = int(phone.shell("getprop ro.build.version.sdk")) < 30
+    tool = "media" if old else "cmd media_session"
+
+    def now():
+        found = re.search(r"volume is (\d+)", phone.shell(f"{tool} volume --stream 3 --get"))
+        return int(found[1]) if found else stop("the media volume can't be read")
+
+    wanted = round(15 * part)
+    phone.shell(f"{tool} volume --stream 3 --set {wanted}")
     time.sleep(1)
+    for _ in range(20):
+        if now() == wanted:
+            return
+        phone.shell(f"input keyevent {'VOLUME_UP' if now() < wanted else 'VOLUME_DOWN'}")
+        time.sleep(0.5)
+    stop("the media volume can't be changed")
 
 
 def set_up(phone, boost=0, eq=(), clearer=True, **more):

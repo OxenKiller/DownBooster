@@ -42,6 +42,7 @@ accounts, no paywalls, and no internet permission.
 - "Too boomy" or "too sharp"? The app fixes it with you step by step
 - Fine-tuning: warmer or brighter, less hiss and rumble, softer sharp sounds, even loudness, width
 - **Clear voices**: lifts quiet speech and holds back sudden loud sounds, for films, podcasts and late evenings
+- **Clearer at low volume**: a boost lifts soft sounds more when the phone is turned down, so that words don't get lost
 - Bass boost, sub-bass, and a virtualizer without echo. Strong bass doesn't muffle the voices
 - Separate settings for the speaker, wired headphones and each Bluetooth or USB device that gives its name
 - Balance between left and right

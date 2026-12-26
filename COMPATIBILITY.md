@@ -26,10 +26,11 @@ makers add, or about real speakers.
 | 17 | Nearly every feature, most sound effects by measurement |
 | 15 | The app was tried, and tells you after the phone closed it |
 | 13 | The same, and that Clear voices is accepted and the boost method can be switched |
+| 10, 12, 14, 16 | Boost, equalizer, balance and clear sound at a low volume by measurement, and 400 random taps |
 | 11 | The app was tried, and tells you after the phone closed it |
 | 9 | Many features, including bass and sub-bass by measurement, every language, moving parts of the pages, and the reset |
 
-Android 10, 12, 14 and 16 were not tested. The app is made for Android 9 and later.
+The app is made for Android 9 and later.
 Small screens, foldables and text up to 200% were checked on an emulator.
 
 ## Known on some phones

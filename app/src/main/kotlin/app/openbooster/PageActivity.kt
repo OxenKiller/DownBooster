@@ -240,13 +240,14 @@ abstract class PageActivity : Activity() {
         }
     }
 
-    protected fun toggle(parent: Int, label: Int, get: () -> Boolean, set: (Boolean) -> Unit) {
+    protected fun toggle(parent: Int, label: Int, get: () -> Boolean, set: (Boolean) -> Unit): Switch {
         val switch = add(parent, R.layout.toggle) as Switch
         switch.isSaveEnabled = false
         switch.text = say(label)
         switch.setOnClickListener { set(switch.isChecked) }
         switch.countEveryTap()
         update(parent) { switch.put(get()) }
+        return switch
     }
 
     /** "Name: value", with the value in color. */
@@ -356,7 +357,12 @@ abstract class PageActivity : Activity() {
         choice(parent, R.string.shape_level_title, Leveling.entries.indices.toList(), { Booster.sound.leveling.ordinal },
             { set(Booster.sound.leveled(Leveling.entries[it])) }) { say(Leveling.entries[it].label) }
         val about = note(parent, Booster.sound.leveling.about)
-        update(parent) { about.put(say(Booster.sound.leveling.about)) }
+        val clearer = listOf(toggle(parent, R.string.shape_clearer, { Comfort.clearer }) { Comfort.clearer = it }, note(parent, R.string.shape_clearer_about))
+        update(parent) {
+            val leveling = Booster.sound.leveling
+            about.put(say(leveling.about))
+            for (view in clearer) view.visibility = if (leveling == Leveling.OFF) View.VISIBLE else View.GONE // The others do it anyway.
+        }
     }
 
     protected fun note(parent: Int, text: Int) = (add(parent, R.layout.note) as TextView).apply { setText(say(text)) }

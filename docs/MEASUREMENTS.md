@@ -57,16 +57,23 @@ soft sounds behind louder ones.
 ## Speech at a very low volume
 
 Android turns the volume down before the app's effects. The voice modes used to mistake soft consonants for noise there. Since 4.9
-they follow the volume. Calculated for speech that is about 30 dB loud before a boost of 6 dB, in a bedroom with 25 dB of noise:
+they follow the volume, and a plain boost lifts soft sounds more than loud ones. Calculated for speech that is about 30 dB loud
+before a boost of 6 dB, in a bedroom with 25 dB of noise:
 
-| How much is understood, from 0 to 1 | Not following | Following |
+| How much of the speech stands out from the noise, from 0 to 1 | Before | 4.9 |
 |---|---|---|
-| Boost only | 0.41 | 0.41 |
+| Boost only | 0.41 | 0.59 |
 | Clear voices | 0.45 | 0.71 |
 | Clear voices, strong | 0.41 | 0.72 |
 | Clear voices, light | 0.31 | 0.56 |
 | Movies | 0.49 | 0.71 |
 
-This doesn't apply to Bluetooth, where most devices turn the volume down themselves, nor to apps that are boosted one by one.
+The scale is a simplified Speech Intelligibility Index. It is not the share of words that people understand, which is usually higher.
 
-[tools/sound_test.py](../tools/sound_test.py) repeats the main checks on an emulator: boost, equalizer and balance.
+- Part of the gain with a plain boost is simply more loudness: at the lowest volumes, music gets about 7 dB louder than before.
+- The voice modes follow the volume only on the phone speaker and wired headphones. Most Bluetooth devices turn the volume down themselves, after the
+  effects, and so does Android for apps that are boosted one by one. A plain boost gains less there: 0.38 became 0.47. Strong
+  sounds also crackle a little more often, in 2.4% of moments instead of 0.4%. This was not heard on real Bluetooth headphones yet.
+- At a normal volume nothing changes. **Clearer at low volume** on the Equalizer page switches it off for a plain boost.
+
+[tools/sound_test.py](../tools/sound_test.py) repeats the main checks on an emulator: boost, equalizer, balance and low volume.
