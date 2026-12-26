@@ -35,9 +35,14 @@ object KeptAlive {
         Options.setText(RUNNING, if (on) era(c) else null)
     }
 
+    /** The boost was on when the app ended the last time, and not by the user. */
+    var wasOn = false
+        private set
+
     /** Call once when the app starts. */
     fun look(c: Context) {
         val since = Options.text(RUNNING) ?: return
+        wasOn = true
         Options.setText(RUNNING, null)
         if (Options.text(CLOSED) == null && since == era(c) && closedFromOutside(c)) Options.setText(CLOSED, PENDING)
     }

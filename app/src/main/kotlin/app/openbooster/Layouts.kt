@@ -22,7 +22,7 @@ object Layouts {
     fun wrap(c: Context): Context {
         val now = c.resources.configuration
         if (now.screenWidthDp == Configuration.SCREEN_WIDTH_DP_UNDEFINED) return c
-        val wanted = SIZES[lookPrefs(c).getInt("size", 0).coerceIn(SIZES.indices)]
+        val wanted = if (Rules.inCar) SIZES.last() else SIZES[lookPrefs(c).getInt("size", 0).coerceIn(SIZES.indices)]
         val factor = minOf(wanted, now.screenWidthDp / LEAST_WIDTH).coerceAtLeast(0.75f)
         if (abs(factor - 1) < 0.01f) return c
         return c.createConfigurationContext(Configuration().apply {

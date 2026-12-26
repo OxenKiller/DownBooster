@@ -111,7 +111,7 @@ abstract class SafetyPage : EqPage() {
             note(hearing, R.string.shape_slow_rise_about)
             toggle(hearing, R.string.rest_reminder, { RuleHabits.listenMinutes > 0 }) { RuleHabits.listenMinutes = if (it) 60 else 0 }
             note(hearing, R.string.rest_hint)
-            choice(hearing, R.string.shape_rest_after, REST_AFTER, { Comfort.restAfter }, { Comfort.restAfter = it }) {
+            choice(hearing, R.string.shape_rest_after, Comfort.REST_AFTER, { Comfort.restAfter }, { Comfort.restAfter = it }) {
                 if (it > 0) say(R.string.shape_rest_minutes, it) else say(R.string.off)
             }
             val rest = note(hearing, R.string.shape_rest_about)
@@ -471,7 +471,5 @@ abstract class SafetyPage : EqPage() {
         const val RESTORE = 6
         /** In R.array.hearing_sides. */
         const val ONE_SIDE_ONLY = 3
-        /** In minutes. */
-        val REST_AFTER = listOf(0, 30, 45, 60, 90, 120)
     }
 }

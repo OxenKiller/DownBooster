@@ -16,6 +16,9 @@ import android.provider.Settings
  */
 @SuppressLint("StaticFieldLeak") // Only the application context is kept.
 object Comfort {
+    /** Choices for [restAfter], in minutes. */
+    val REST_AFTER = listOf(0, 30, 45, 60, 90, 120)
+
     private const val RISE_DB_PER_S = 2f
     private const val STEP_MS = 100L
     private const val MINUTE_MS = 60_000L

@@ -26,6 +26,8 @@ class BoosterService : Service() {
     private val floating by lazy { FloatingButton(this) }
     private var lastStartId = 0
     private var stopping = false
+    /** Whether the booster was on before the system restarted this, and not only waiting for a rule. */
+    private var again = true
     /** Has the texts in the language that is chosen now, which can change while this runs. */
     private val words get() = Language.wrap(this)
     /** What the notification, widget and tile show now. */
@@ -45,6 +47,7 @@ class BoosterService : Service() {
         Booster.init(this)
         nameChannel()
         Manner.start(this)
+        again = !Rules.waits || (KeptAlive.wasOn && !Rules.startedByRule)
         Rules.start(this)
     }
 
@@ -78,7 +81,7 @@ class BoosterService : Service() {
             CANT_HEAR -> QuickAction.cantHear(this)
             SOFTER -> RuleHabits.softer()
             RESUME -> if (Booster.on) Booster.compare(false) else Booster.turnOn()
-            else -> Booster.turnOn() // Restarted by the system.
+            else -> if (again) Booster.turnOn() // Restarted by the system.
         }
         Booster.listeners += listener
         // Must always follow startForegroundService(), even when about to stop.
@@ -131,13 +134,15 @@ class BoosterService : Service() {
         Motion.follow(this)
         KeptAlive.running(this, Booster.on)
         val new = listOf(
-            Booster.on, Booster.sound.boost, levelText(words), statusText(), Booster.bypassed, Theme.key(this),
+            Booster.on, Rules.waits, Booster.sound.boost, levelText(words), statusText(), Booster.bypassed, Theme.key(this),
             resources.configuration.uiMode, manager.areNotificationsEnabled(),
-            Controls.changes, Booster.sound.copy(boost = 0f),
+            Controls.changes, Booster.sound.copy(boost = 0f), Strain.now(this),
         )
-        if (Booster.on && new == shown) return
+        val stays = Booster.on || Rules.waits
+        StartAgain.follow(this)
+        if (stays && new == shown) return
         shown = new
-        if (Booster.on) {
+        if (stays) {
             manager.notify(ID, notification())
         } else {
             stopping = true
@@ -176,7 +181,8 @@ class BoosterService : Service() {
             NoteTap.PANEL -> screen(PanelNowActivity.intent(this))
             NoteTap.PAUSE -> pause
         }
-        val text = statusText()
+        val waiting = !Booster.on && Rules.waits
+        val text = if (waiting) words.say(R.string.rules_waiting) else statusText()
         val builder = Notification.Builder(this, CHANNEL)
             .setSmallIcon(R.drawable.ic_boost)
             .setContentTitle(levelText(words))
@@ -186,7 +192,7 @@ class BoosterService : Service() {
             .setOngoing(true)
             .setOnlyAlertOnce(true)
             .setShowWhen(false)
-        if (Controls.noteStyle != NoteStyle.COMPACT) {
+        if (Controls.noteStyle != NoteStyle.COMPACT && !waiting) {
             val views = RemoteViews(packageName, R.layout.notification).apply {
                 setTextViewText(R.id.note_title, levelText(words))
                 setTextViewText(R.id.note_text, text)
@@ -204,7 +210,8 @@ class BoosterService : Service() {
             )
             LockScreen.NOTHING -> builder.setVisibility(Notification.VISIBILITY_SECRET)
         }
-        for (button in Controls.noteButtons) {
+        if (waiting) builder.addAction(Notification.Action.Builder(null as Icon?, words.say(R.string.turn_on), pending(this, RESUME)).build())
+        else for (button in Controls.noteButtons) {
             val (label, action) = when (button) {
                 NoteButton.PAUSE -> (if (Booster.bypassed) R.string.turn_on else R.string.turn_off) to pause
                 NoteButton.STOP -> R.string.stop to TurnOff.pending(this, OFF)
@@ -248,6 +255,16 @@ class BoosterService : Service() {
             } catch (e: IllegalStateException) { // Android refuses this in the background, such as for a tap just before leaving.
                 Log.w("OpenBooster", "Can't start in the background", e)
                 Booster.turnOff()
+            }
+        }
+
+        /** Starts the service, if needed, to wait for a rule that switches the booster on. */
+        fun standBy(c: Context) {
+            if (alive || Booster.on || !Rules.waits) return
+            try {
+                send(c, KEEP_ALIVE)
+            } catch (e: IllegalStateException) { // The next time that the app is opened it works.
+                Log.w("OpenBooster", "Can't wait in the background", e)
             }
         }
 

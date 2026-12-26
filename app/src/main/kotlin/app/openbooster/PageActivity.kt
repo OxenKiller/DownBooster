@@ -150,6 +150,7 @@ abstract class PageActivity : Activity() {
 
     /** Called whenever anything may have changed. */
     protected open fun show() {
+        if (started) BoosterService.standBy(this)
         var i = 0
         while (i < updates.size) updates[i++]() // Opening a card for the first time adds more.
     }

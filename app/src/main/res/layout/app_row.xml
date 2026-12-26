@@ -21,5 +21,7 @@
         <app.openbooster.LevelBar android:id="@+id/app_volume" android:layout_width="match_parent" android:layout_height="52dp" />
     </LinearLayout>
 
+    <Button android:id="@+id/app_preset" style="@style/Quick" android:layout_width="match_parent" android:layout_weight="0" android:layout_marginTop="4dp" android:background="?android:selectableItemBackground" />
+
     <TextView android:id="@+id/app_state" style="@style/Note" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="0dp" />
 </LinearLayout>

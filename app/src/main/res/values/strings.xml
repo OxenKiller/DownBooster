@@ -138,6 +138,9 @@
     <string name="turn_on">Turn on</string>
     <string name="stop">Stop</string>
     <string name="memory">Remember my boost</string>
+    <string name="section_pinned">Pinned settings</string>
+    <string name="pin_add">Pin to Boost page</string>
+    <string name="pin_remove">Unpin</string>
     <string name="bass_intensity">Bass intensity</string>
     <string name="vibration">Vibration strength</string>
     <string name="theme">Theme</string>
@@ -191,6 +194,7 @@
     <string name="boost_others_hint">For apps without a choice of their own.</string>
     <string name="add_app">Add an app</string>
     <string name="app_playing">Playing now</string>
+    <string name="app_preset_same">As everywhere</string>
     <string name="panel_title">Sound panel and volume keys</string>
     <string name="preview">Show the panel</string>
     <string name="volume_keys">Volume keys</string>
@@ -479,6 +483,8 @@
     <string name="widget_small_about">Turns the boost on and off</string>
     <string name="widget_large">DownBooster, large</string>
     <string name="widget_large_about">Boost, presets and quick help</string>
+    <string name="widget_light">DownBooster, limiter light</string>
+    <string name="widget_light_about">Green, yellow or red: how hard the limiter works</string>
     <!-- Sleep timer -->
     <string name="timer_song">Sleep timer lets the song finish</string>
     <string name="song_access">DownBooster: when does the song end?</string>
@@ -919,6 +925,10 @@
     <!-- Rules -->
     <string name="rules">Rules</string>
     <string name="rules_about">Change the sound by app, device or time</string>
+    <string name="rules_waiting">Waiting for a rule</string>
+    <string name="rules_start">Rules may switch the booster on</string>
+    <string name="car_setup">Set up car mode</string>
+    <string name="device_new">What is %1$s?</string>
     <string name="rules_paused">All rules are paused</string>
     <string name="rules_now">Now: %1$s</string>
     <string name="rules_pause">Pause all rules</string>

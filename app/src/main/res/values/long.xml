@@ -85,6 +85,7 @@
     <string name="voice_failed">Recording failed. Another app or a call may be using the microphone.</string>
     <string name="voice_privacy">Recordings stay in this app, up to 3 minutes each, until you delete them or remove the app. The microphone is on only while you record.</string>
     <string name="customize_hint">The small copy shows how it will look. The on/off switch always stays at the top.</string>
+    <string name="pin_hint">Hold a setting on the Settings page to pin it here.</string>
     <string name="together_hint">Normally one app pauses when another starts. Apps chosen here no longer interrupt the others, so both keep playing.</string>
     <string name="together_all_sure">This chooses all %1$d apps. Some may refuse to play. You can undo it.</string>
     <string name="together_needs">A normal app isn\'t allowed to change this. It takes a computer connected once by USB, or the free Shizuku app if you prefer. Apply shows the command.</string>
@@ -133,7 +134,7 @@
     <string name="note_buttons_hint">Choose up to three buttons. Stop turns DownBooster off. The sleep timer starts with 30 minutes, and each further tap adds 10. Too loud makes it 6 dB quieter at once. Can\'t hear turns Clear voices on or off.</string>
     <string name="note_full">There is only room for three. Remove one first.</string>
     <string name="tile_hint">Otherwise it opens the sound panel. There are two tiles: one turns the boost on and off, the other goes to the next preset. Add them by editing your phone\'s quick settings.</string>
-    <string name="widget_hint">At 0% the widgets have no background. There are three sizes.</string>
+    <string name="widget_hint">At 0% the widgets have no background. There are three sizes, and a light. The light estimates from your settings how hard the limiter works, it doesn\'t listen.</string>
     <string name="shake_hint">Shake the phone firmly a few times. To hear it again, turn the volume up. This and the next one work only while the booster is on, use a little battery, and on some phones stop while the screen is off.</string>
     <string name="face_hint">Lay the phone on its screen for a second. Picking it up doesn\'t start the sound again, so that nothing is suddenly loud.</string>
     <string name="key_both_hint">Press both keys together for a moment. This replaces play or pause of the shortcuts above. Holding them longer stays with Android.</string>
@@ -235,7 +236,10 @@
     <string name="preset_share_long">This preset is too long for a QR code. You can share it as text.</string>
     <string name="preset_import_hint">Import reads files from DownBooster, GraphicEQ curves, and filter lists from Equalizer APO and AutoEq.</string>
     <string name="preset_help_text">Tap a preset to use it.\n\nHold it to hear it. Let go and your own sound is back.\n\nThe three dots beside a preset have everything else, such as favorites, sharing and folders.\n\nSearch finds names, notes and folders, and also words for the sound: bass, deep, warm, clear, bright, soft, thin or quiet.\n\nPresets for places and situations are starting points. They aren\'t measured on your phone.</string>
-    <string name="rules_hint">A scene is a sound with a name. Rules can change the sound by themselves, but only while the booster is on. When it is off, nothing here does anything.</string>
+    <string name="rules_hint">A scene is a sound with a name. Rules can change the sound by themselves while the booster is on. If you allow it below, they also switch it on.</string>
+    <string name="rules_start_hint">The booster starts when a rule with a scene begins, and stops when that rule ends. While it waits, a notification stays. If you turn the booster off yourself, the same rule starts it again only the next time.</string>
+    <string name="car_none">Connect your phone to the car first. Then it can be chosen here.</string>
+    <string name="car_hint">Whenever this device connects, the booster starts with the scene for the car and larger controls. It stops when the device is gone.</string>
     <string name="why_nothing">Nothing changed the sound by itself since the app started.</string>
     <string name="why_yourself">You changed the sound yourself, so it stays that way</string>
     <string name="why_volume">The boost you used last time at this volume</string>
@@ -246,7 +250,7 @@
     <string name="volume_refused">Android did not allow one of the volumes to change. Do Not Disturb can be the reason.</string>
     <string name="scene_car_about">A little louder, with clearer bass and voices above the noise of the road. Choose it before you drive.</string>
     <string name="scene_lecture_about">Lifts quiet speech and turns down rumble, for talks and lessons recorded from far away.</string>
-    <string name="scene_audiobook_about">Evens out the reader\'s voice and softens sharp sounds, for long listening.</string>
+    <string name="scene_audiobook_about">Evens out the reader\'s voice and softens sharp sounds, for long listening. Also starts a sleep timer of 30 minutes, unless one is running.</string>
     <string name="scene_classical_about">No boost, so quiet and loud parts stay as different as they were recorded.</string>
     <string name="scene_party_about">More bass and a little boost. The boost can\'t go above +6 dB until you choose another scene or turn the booster off. How loud that is still depends on your speaker, so keep some distance from it.</string>
     <string name="scene_whisper_about">Makes very quiet voices easier to hear. Sudden loud sounds are held back, but not completely, so start with a low volume.</string>

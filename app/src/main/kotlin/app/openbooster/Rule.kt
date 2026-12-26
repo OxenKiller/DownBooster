@@ -132,7 +132,8 @@ class Later(c: Context, private val handler: Handler, private val action: () -> 
 
 /**
  * Changes the sound by itself, for now, while the booster is on. The first rule in the list that fits
- * counts. Everything here follows what Android tells; nothing asks again and again.
+ * counts. Everything here follows what Android tells; nothing asks again and again. If the user allows it,
+ * a rule also switches the booster on, and off again when it ends.
  */
 @SuppressLint("StaticFieldLeak") // Only the application context is kept.
 object Rules {
@@ -141,9 +142,23 @@ object Rules {
     private const val LOOK_AGAIN_MS = 3000L
     private const val TRY_MS = 10_000L
     private const val MOST_NOTES = 12
+    /** In silence a player still counts for this long, before a rule for it switches the booster off again. */
+    private const val SILENCE_MS = 300_000L
+    /** Whatever started the service, such as a tap on the tile, comes first. */
+    private const val FIRST_LOOK_MS = 500L
 
     /** The user paused every rule. */
     var rulesPaused by Saved.switch()
+    /** A rule may switch the booster on. */
+    var mayStart by Saved.switch()
+    /** A rule switched the booster on, so its end switches it off, unless the user changed something. */
+    var startedByRule by Saved.switch()
+        private set
+
+    /** Whether the service stays while the booster is off, because a rule can switch it on. */
+    val waits get() = mayStart && !rulesPaused && all.any(::starts)
+
+    private fun starts(rule: Rule) = rule.on && rule.act == Act.SCENE && Scenes.find(rule.scene)?.hasSound == true
 
     private var readFrom: String? = null
     private var read = emptyList<Rule>()
@@ -204,6 +219,14 @@ object Rules {
     private val front by lazy { FrontApp(context) {} }
     private val holdEnd by lazy { Later(context, handler, ::endHold) }
     private val nextTime by lazy { Later(context, handler) { scheduled = 0; look() } }
+    private val silence by lazy {
+        Later(context, handler) {
+            app = null
+            kind = null
+            look()
+        }
+    }
+    private var silent = false
     /** When the next rule for a time starts or ends, as in [System.currentTimeMillis], or 0. */
     private var scheduled = 0L
 
@@ -220,6 +243,12 @@ object Rules {
     private var yielding = false
     /** [active] or [hold] changed the sound, not only a volume. */
     private var lent = false
+    /** The user turned the booster off during this rule, so it doesn't switch it on again until it has ended. */
+    private var refused: Rule? = null
+    /** Where a rule started the scene for the car. */
+    private var carPlace: String? = null
+    /** The controls are larger then. */
+    val inCar get() = Booster.on && carPlace == Booster.place
     /** Highest boost while [active] counts. */
     var cap: Float? = null
         private set
@@ -266,11 +295,17 @@ object Rules {
 
     fun start(c: Context) {
         prepare(c)
+        handler.removeCallbacks(firstLook)
         if (started) return
         started = true
+        if (startedByRule) startedByRule = false // From before the app was closed.
         if (hold == null) place = null
         context.registerReceiver(clock, IntentFilter(Intent.ACTION_TIME_CHANGED).apply { addAction(Intent.ACTION_TIMEZONE_CHANGED) })
         RuleHabits.start(context)
+        handler.postDelayed(firstLook, FIRST_LOOK_MS)
+    }
+
+    private val firstLook = Runnable {
         Booster.listeners += listener
         look()
     }
@@ -278,6 +313,7 @@ object Rules {
     fun stop() {
         if (!started) return
         started = false
+        handler.removeCallbacks(firstLook)
         Booster.listeners -= listener
         context.unregisterReceiver(clock)
         nextTime.cancel()
@@ -285,6 +321,9 @@ object Rules {
         RuleHabits.stop()
         forget()
         watch(false)
+        silence.cancel()
+        silent = false
+        refused = null
     }
 
     private var watching = false
@@ -358,14 +397,44 @@ object Rules {
         if (busy || !::context.isInitialized) return
         busy = true
         try {
-            if (!Booster.on) return forget()
-            if (started) watch(RuleHabits.needsPlayers || !rulesPaused && all.any { it.on && (it.trigger == Trigger.APP || it.trigger == Trigger.KIND) })
+            if (!Booster.on) {
+                forget()
+                return standBy()
+            }
+            refused = null
+            if (started) watch(RuleHabits.needsPlayers || followsPlayers)
             notice()
             choose()
-            RuleHabits.look()
+            if (Booster.on) RuleHabits.look()
         } finally {
             busy = false
         }
+    }
+
+    private val followsPlayers get() = !rulesPaused && all.any { it.on && (it.trigger == Trigger.APP || it.trigger == Trigger.KIND) }
+
+    /** While the booster is off: switches it on when a rule wants that. */
+    private fun standBy() {
+        if (!started || !waits) return
+        watch(followsPlayers)
+        scheduleTime()
+        noteSilence()
+        val best = if (RuleGuard.on) null else all.firstOrNull { it.on && fits(it) }
+        if (best != refused) refused = null
+        if (best == null || best == refused || !starts(best)) return
+        place = Booster.place
+        active = best
+        startedByRule = true
+        apply(best)
+        note { it.say(R.string.why_rule, best.does(it), best.because(it)) }
+    }
+
+    /** What played last can't count forever, or a rule for it would never end. */
+    private fun noteSilence() {
+        val now = watching && !playing && (app != null || kind != null)
+        if (now == silent) return
+        silent = now
+        if (now) silence.start(SILENCE_MS) else silence.cancel()
     }
 
     /** Finds out whether the user, or another output, ended what counted. */
@@ -378,6 +447,7 @@ object Rules {
         } else if (lent && !Booster.borrowed) {
             val its = active
             endedBy(its)
+            if (startedByRule) startedByRule = false // From now on it is the user's own.
             note { it.say(R.string.why_yourself) }
         }
     }
@@ -393,6 +463,7 @@ object Rules {
 
     private fun choose() {
         scheduleTime()
+        if (startedByRule) noteSilence()
         if (hold != null) return
         val best = if (rulesPaused || RuleGuard.on) null else all.firstOrNull { it.on && fits(it) }
         if (yielding) {
@@ -402,6 +473,7 @@ object Rules {
         if (best != overruled) overruled = null
         // Another output, or a change by the user, can have ended the last rule without this.
         if (best == null && active == null) SceneVolumes.giveBack()
+        if (best == null && startedByRule) return switchOff()
         if (best == active || (best != null && best == overruled)) return
         active = best
         if (best == null) {
@@ -413,7 +485,15 @@ object Rules {
         }
     }
 
+    /** The rule that had switched the booster on has ended. */
+    private fun switchOff() {
+        Booster.turnOff()
+        forget()
+        note { it.say(R.string.why_back) }
+    }
+
     private fun apply(rule: Rule) {
+        if (rule.scene == ReadyScene.CAR.id && rule.trigger == Trigger.DEVICE && rule.value == Booster.place) carPlace = rule.value
         val scene = if (rule.act == Act.SCENE) Scenes.find(rule.scene) else null
         cap = scene?.cap
         val own = Booster.own
@@ -442,8 +522,12 @@ object Rules {
         Scenes.ended()
         yielding = false
         if (place == null) return
+        // Nothing fits when a rule ended by itself, so then none has to wait.
+        refused = if (RuleGuard.on || rulesPaused) null else all.firstOrNull { it.on && fits(it) }
         endedBy(null)
         place = null
+        carPlace = null
+        if (startedByRule) startedByRule = false
         SceneVolumes.giveBack()
         nextTime.cancel()
         scheduled = 0
@@ -479,6 +563,13 @@ object Rules {
             setTime()
         }
         timeInMillis
+    }
+
+    /** Starts the booster with the scene for the car whenever [place] is connected. */
+    fun useInCar(place: String) {
+        val rule = Rule(Trigger.DEVICE, place, scene = ReadyScene.CAR.id)
+        all = listOf(rule) + all.filterNot { it.trigger == Trigger.DEVICE && it.value == place && it.scene == rule.scene }
+        mayStart = true
     }
 
     // For a while
@@ -558,6 +649,7 @@ object Rules {
         if (!::context.isInitialized) return
         busy = true
         endedBy(null)
+        if (startedByRule) startedByRule = false
         back()
         busy = false
     }

@@ -41,14 +41,21 @@ fun PageActivity.explain(setting: Setting<*>) {
         .setMessage(listOf(setting.help(this), say(R.string.standard_is, setting.standard(this), setting.value(this))).filter { it.isNotEmpty() }.joinToString("\n\n"))
         .setPositiveButton(android.R.string.ok, null)
         .apply {
-            if (setting.changed(this@explain)) setNeutralButton(R.string.put_back) { _, _ ->
-                val look = Theme.key(this@explain)
-                setting.reset(this@explain)
-                Booster.refresh()
-                if (Theme.key(this@explain) != look) recreate()
+            if (setting.changed(this@explain)) setNeutralButton(R.string.put_back) { _, _ -> changeSetting { setting.reset(this@explain) } }
+            if (setting.canPin) {
+                val pinned = Options.isPinned(setting.key)
+                setNegativeButton(if (pinned) R.string.pin_remove else R.string.pin_add) { _, _ -> Options.pin(setting.key, !pinned) }
             }
         }
         .showHere()
+}
+
+/** Does [change] and builds the screen again if that changed how it looks. */
+fun PageActivity.changeSetting(change: () -> Unit) {
+    val look = Theme.key(this)
+    change()
+    Booster.refresh()
+    if (Theme.key(this) != look) recreate()
 }
 
 /** Shows [text] with a way to share it. */

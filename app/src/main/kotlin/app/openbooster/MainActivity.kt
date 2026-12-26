@@ -95,6 +95,23 @@ open class MainActivity : ExtrasPage() {
         handler.postDelayed(tellLater, 300) // Looking for something to tell is slow, so the page comes first.
     }
 
+    private val inCar = Rules.inCar
+    private var lastPlace: String? = null
+
+    /** After something in the car or a new device was connected. */
+    private fun showDevice() {
+        if (!started) return
+        if (inCar != Rules.inCar) return recreate() // The controls get larger, or normal again.
+        if (Booster.place == lastPlace) return
+        lastPlace = Booster.place
+        handler.removeCallbacks(askLaterAboutDevice)
+        handler.postDelayed(askLaterAboutDevice, DEVICE_SETTLES_MS)
+    }
+
+    private val askLaterAboutDevice = Runnable {
+        if (started && !asking && !simple && !SafeStart.active) NewDevice.next()?.let(::askAboutDevice)
+    }
+
     private val tellLater = Runnable {
         when {
             asking -> Unit
@@ -111,6 +128,8 @@ open class MainActivity : ExtrasPage() {
     override fun onStop() {
         handler.removeCallbacks(askLater)
         handler.removeCallbacks(tellLater)
+        handler.removeCallbacks(askLaterAboutDevice)
+        lastPlace = null
         meter.stop()
         if (comparing) Booster.compare(false) // Don't leave the boost silently bypassed.
         comparing = false
@@ -191,6 +210,7 @@ open class MainActivity : ExtrasPage() {
             R.id.next to KeyEvent.KEYCODE_MEDIA_NEXT,
         ).forEach { (id, key) -> click(id) { pressMediaKey(key) } }
 
+        addMute()
         addSections { choosePreset() }
         updates += {
             val volume = audio.getStreamVolume(AudioManager.STREAM_MUSIC)
@@ -198,6 +218,18 @@ open class MainActivity : ExtrasPage() {
             for (id in QuickButtons.IDS) findViewById<View>(id)?.isSelected = loudnessIs(QuickButtons.percent(id), volume, full)
         }
         findViewById<View>(R.id.customize).setOnClickListener { if (simple) Options.simple = false else openCustomize(Tab.BOOST) }
+    }
+
+    /** A big button to silence the party at once. */
+    private fun addMute() {
+        val mute = button(R.id.section_knob, { say(R.string.quick_mute) }) { QuickAction.MUTE.run(this) }
+        mute.minimumHeight = (MUTE_HEIGHT * resources.displayMetrics.density).toInt()
+        updates += {
+            mute.visibility = if (Scenes.party) View.VISIBLE else View.GONE
+            val muted = audio.isStreamMute(AudioManager.STREAM_MUSIC)
+            mute.isSelected = muted
+            if (Build.VERSION.SDK_INT >= 30) mute.stateDescription = if (muted) say(R.string.yes_on) else null
+        }
     }
 
     /** 0 to 100% is the media volume without boost; 200% is full volume with the highest boost. */
@@ -731,6 +763,7 @@ open class MainActivity : ExtrasPage() {
     // Display
 
     override fun show() {
+        showDevice()
         if (wantedTabs.none { it.button == tab } && visited?.button != tab) openTab(wantedTabs.first().button) // Hidden just now.
         findViewById<TextView>(R.id.problems).apply {
             put(problemInWords())
@@ -753,7 +786,11 @@ open class MainActivity : ExtrasPage() {
         private const val EXPORT = 3
         private const val IMPORT = 4
         private const val MAX_FILE = 1_000_000
+        /** Also long enough for news to be told first. */
+        private const val DEVICE_SETTLES_MS = 1500L
         private val BOOST_STEPS = listOf(5, 10, 20, 30, 50)
+        /** In dp. */
+        private const val MUTE_HEIGHT = 96
         private val VOLUME_STEPS = listOf(1, 2, 3, 5)
         private val BASS_LEVELS = listOf(6, 12, 18, 24)
     }

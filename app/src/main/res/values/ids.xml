@@ -8,4 +8,5 @@
     <item name="section_balance" type="id" />
     <item name="section_voices" type="id" />
     <item name="section_memory" type="id" />
+    <item name="section_pinned" type="id" />
 </resources>

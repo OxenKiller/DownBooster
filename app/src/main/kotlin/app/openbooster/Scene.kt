@@ -85,7 +85,9 @@ enum class ReadyScene(
     WHISPER(R.string.scene_whisper, R.string.scene_whisper_about, 8f, true, null, 60 to -8f, 200 to -3f, 1000 to 1f, 3000 to 4f, 7000 to 3f, 12000 to 0f),
     HEARING(R.string.scene_hearing, R.string.scene_hearing_about, 0f, true, null, 60 to 0f, 10000 to 0f);
 
-    val scene get() = Scene("$PREFIX$name", { it.say(label) }, boost, cap = cap) { base ->
+    val id get() = PREFIX + name
+
+    val scene get() = Scene(id, { it.say(label) }, boost, cap = cap) { base ->
         val curve = points.map { (hz, db) -> hz.toFloat() to db }
         val eq = Booster.eqBands?.let { bands ->
             Eq.interpolate(curve, bands.hz).map { (Math.round(it * 2) / 2f).coerceIn(bands.minDb, bands.maxDb) }
@@ -109,12 +111,17 @@ object Scenes {
     private const val RECENT = "recent"
     private const val MOST_RECENT = 3
     const val MAX_NAME = 60
+    /** The text about the audiobook scene says the same. */
+    private const val SLEEP_MINUTES = 30
 
     private var read: List<Scene>? = null
 
     /** Highest boost that the scene chosen last allows, until another one is chosen or the booster is turned off. */
     var cap: Float? = null
         private set
+
+    /** Only the party has a cap, and it goes on while its sound is adjusted. */
+    val party get() = Booster.on && (cap != null || Rules.cap != null)
 
     fun init(c: Context) {
         if (!::prefs.isInitialized) prefs = c.applicationContext.getSharedPreferences("scenes", Context.MODE_PRIVATE)
@@ -160,6 +167,7 @@ object Scenes {
             val sound = scene.on(Booster.own)
             Rules.giveWay()
             Booster.blendTo(sound.copy(boost = minOf(sound.boost, most)), borrow = false)
+            if (scene.id == ReadyScene.AUDIOBOOK.id && Booster.timerMinutes == 0) Booster.setTimer(SLEEP_MINUTES)
         }
         prefs.edit().putString(RECENT, (listOf(scene.id) + recent.map { it.id }).distinct().take(MOST_RECENT).joinToString(",")).apply()
         val id = scene.id

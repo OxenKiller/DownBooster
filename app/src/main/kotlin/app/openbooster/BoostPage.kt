@@ -58,7 +58,51 @@ abstract class BoostPage : PageActivity() {
             Unit
         }
         Section.MEMORY -> toggle(section.view, R.string.memory, { Booster.memory }) { Booster.changeSettings(memory = it) }
+        Section.PINNED -> fillPinned(findViewById(section.view))
         Section.KNOB, Section.SPECTRUM, Section.QUICK -> Unit
+    }
+
+    /** The settings that the user pinned. Holding one explains it, and there it can be taken away again. */
+    private fun fillPinned(list: ViewGroup) {
+        var shown: List<Setting<*>>? = null
+        var rows = emptyList<() -> Unit>()
+        updates += {
+            // With the child lock they need the PIN, as on the Settings page.
+            val now = if (RuleGuard.child) emptyList() else Options.pins.mapNotNull { key -> Catalog.ALL.find { it.key == key && it.canPin } }
+            if (now != shown) {
+                shown = now
+                list.removeAllViews()
+                rows = now.map { pinnedRow(list, it) }
+                if (now.isEmpty()) (layoutInflater.inflate(R.layout.note, list, false) as TextView).let {
+                    it.text = say(R.string.pin_hint)
+                    list.addView(it)
+                }
+            }
+            rows.forEach { it() }
+        }
+    }
+
+    /** Returns what brings the row up to date. */
+    private fun pinnedRow(list: ViewGroup, setting: Setting<*>): () -> Unit {
+        val row = layoutInflater.inflate(if (setting.isSwitch) R.layout.toggle else R.layout.setting, list, false) as Button
+        list.addView(row)
+        row.setOnLongClickListener { explain(setting); true }
+        if (row is Switch) {
+            row.isSaveEnabled = false
+            row.text = say(setting.title)
+            row.setOnClickListener { changeSetting { setting.choose(this, if (row.isChecked) 1 else 0) } }
+            row.countEveryTap()
+            return { row.put(setting.isOn(this)) }
+        }
+        row.setOnClickListener {
+            Ask(this).setTitle(setting.title)
+                .setSingleChoiceItems(setting.names(this).toTypedArray(), setting.chosen(this)) { dialog, i ->
+                    dialog.dismiss()
+                    changeSetting { setting.choose(this, i) }
+                }
+                .setNegativeButton(android.R.string.cancel, null).showHere()
+        }
+        return { row.put(setting(setting.title, setting.value(this))) }
     }
 
     /** The place for a setting that is also on another page. Made here, as few people want one. */

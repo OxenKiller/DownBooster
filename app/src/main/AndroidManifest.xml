@@ -14,6 +14,8 @@
     <!-- Optional, to find the audio session of every app. Android lets only a computer grant it. -->
     <uses-permission android:name="android.permission.DUMP" tools:ignore="ProtectedPermissions" />
     <uses-permission android:name="android.permission.VIBRATE" />
+    <!-- Only used while rules may switch the booster on; see StartAgain.kt. -->
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
     <!-- Optional, only for the ring and notification sliders: Android protects silence with it. -->
     <uses-permission android:name="android.permission.ACCESS_NOTIFICATION_POLICY" />
     <!-- Optional, to boost the app in front when it can't be controlled by itself. -->
@@ -161,6 +163,17 @@
             </intent-filter>
         </receiver>
 
+        <!-- Off unless rules may switch the booster on. -->
+        <receiver
+            android:name=".StartAgain"
+            android:enabled="false"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+            </intent-filter>
+        </receiver>
+
         <activity android:name=".CustomizeActivity" android:exported="false" android:label="@string/customize" />
         <activity android:name=".TogetherActivity" android:exported="false" android:label="@string/together_title" />
 
@@ -249,6 +262,18 @@
             <meta-data
                 android:name="android.appwidget.provider"
                 android:resource="@xml/widget_small" />
+        </receiver>
+
+        <receiver
+            android:name=".LightWidget"
+            android:exported="false"
+            android:label="@string/widget_light">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_light" />
         </receiver>
 
         <receiver

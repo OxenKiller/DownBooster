@@ -74,7 +74,11 @@ data class Sound(
 }
 
 /** What the user wants for one app. [volume] is in percent of the phone's media volume. */
-data class AppChoice(val boost: Boolean, val volume: Int = 100) {
+data class AppChoice(
+    val boost: Boolean, val volume: Int = 100,
+    /** The [Preset.id] of its own equalizer curve, or null for the one that everything has. */
+    val preset: String? = null,
+) {
     /** The volume as a change in dB. Squared, so that half way sounds about half as loud. */
     val volumeDb get() = if (volume <= 0) SILENT_DB else maxOf(SILENT_DB, 40 * log10(volume / 100f))
 
@@ -143,6 +147,8 @@ object Eq {
     }
 
     private const val RANGE_DB = 15f
+
+    val presets get() = PRESETS.size
 
     fun preset(index: Int, bands: EqBands) = fit(PRESET_HZ.zip(PRESETS[index].map { it.toFloat() }), bands)
 

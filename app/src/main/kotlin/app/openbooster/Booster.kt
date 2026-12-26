@@ -154,6 +154,7 @@ object Booster {
         Safety.start(context) // Before anything is read or changed.
         prefs = context.getSharedPreferences("booster", Context.MODE_PRIVATE)
         Options.init(context)
+        Scenes.init(context)
         Comfort.init(context)
         Controls.init(context)
         Looks.init(context)
@@ -319,6 +320,9 @@ object Booster {
 
     /** Whether [app] announced a player of its own that it hasn't closed yet. */
     fun hasPlayer(app: String) = sessions.known.containsValue(app)
+
+    /** Whether [place] has a sound of its own already. */
+    fun knows(place: String) = prefs.contains("sound.$place")
 
     /** What is saved for [place]. Its name can come from a file that somebody else made. */
     fun soundOf(place: String) =
@@ -757,7 +761,7 @@ object Booster {
         this.boostOthers = boostOthers
         this.apps = apps
         val json = JSONObject()
-        apps.forEach { (app, c) -> json.put(app, JSONObject().put("boost", c.boost).put("volume", c.volume)) }
+        apps.forEach { (app, c) -> json.put(app, JSONObject().put("boost", c.boost).put("volume", c.volume).putOpt("preset", c.preset)) }
         prefs.edit().putBoolean("perApp", perApp).putBoolean("boostOthers", boostOthers).putString("apps", json.toString()).apply()
         if (on) applySoon()
         changed()
@@ -793,7 +797,7 @@ object Booster {
     private fun loadApps(): Map<String, AppChoice> = try {
         val json = JSONObject(prefs.getString("apps", null) ?: "{}")
         json.keys().asSequence().associateWith { app ->
-            json.getJSONObject(app).let { AppChoice(it.getBoolean("boost"), it.getInt("volume").coerceIn(0, 100)) }
+            json.getJSONObject(app).let { AppChoice(it.getBoolean("boost"), it.getInt("volume").coerceIn(0, 100), it.optString("preset").ifEmpty { null }) }
         }
     } catch (e: JSONException) {
         emptyMap()
@@ -835,9 +839,12 @@ object Booster {
     private fun soundFor(app: String): Sound? {
         if (app == context.packageName) return heard // Our test sound, to check the boost.
         val choice = choiceFor(app)
+        // While comparing with the original, that has no preset either.
+        val eq = if (matched) null else choice.preset?.let(Presets::curve)
+        fun Sound.with(eq: List<Float>?) = if (eq == null) this else copy(eq = eq, eqOn = true)
         return when {
-            choice.boost -> heard.run { copy(boost = boost + choice.volumeDb) }
-            choice.volume < 100 -> Sound(boost = choice.volumeDb, balance = heard.balance)
+            choice.boost -> heard.run { copy(boost = boost + choice.volumeDb) }.with(eq)
+            choice.volume < 100 || eq != null -> Sound(boost = choice.volumeDb, balance = heard.balance).with(eq)
             else -> null
         }
     }

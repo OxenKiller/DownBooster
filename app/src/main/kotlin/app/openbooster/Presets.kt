@@ -145,6 +145,15 @@ object Presets {
 
     fun details(id: String) = details[id] ?: Details()
 
+    /** What the preset [id] sets the equalizer to, or null if it doesn't exist any more. */
+    fun curve(id: String): List<Float>? {
+        val bands = Booster.eqBands ?: return null
+        val key = id.substringAfter(':')
+        val plain = if (id.startsWith(OWN)) Booster.savedCurves[key]?.let { Eq.adapt(it, bands) }
+        else Ready.ALL.find { it.key == key }?.curve(bands) ?: key.removePrefix("eq").toIntOrNull()?.takeIf { it in 0 until Eq.presets }?.let { Eq.preset(it, bands) }
+        return plain?.takeIf { it.isNotEmpty() }?.let { if (match) PresetMath.matched(it, bands) else it }
+    }
+
     fun change(id: String, how: (Details) -> Details) = changeAll(listOf(id)) { _, it -> how(it) }
 
     fun changeAll(ids: List<String>, how: (String, Details) -> Details) {
@@ -218,6 +227,9 @@ object Presets {
         Booster.savedCurves = Booster.savedCurves - old + (new to curve)
         CurveOrigin.renamed(old, new)
         QuickPresets.renamed(OWN + old, OWN + new)
+        if (Booster.apps.values.any { it.preset == OWN + old }) {
+            Booster.changeApps(apps = Booster.apps.mapValues { (_, its) -> if (its.preset == OWN + old) its.copy(preset = OWN + new) else its })
+        }
         change(OWN + new) { its }
         Booster.refresh()
         return true

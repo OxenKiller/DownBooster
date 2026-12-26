@@ -58,7 +58,7 @@ object Looks {
         set(value) = save { if (value == null) remove("firstTab") else putString("firstTab", value.name) }
 
     /** What a screen is built with, so that it notices when it has to be built again. */
-    fun key(c: Context) = lookPrefs(c).all.let { all -> BUILT_WITH.joinToString { all[it].toString() } } + Options.calm
+    fun key(c: Context) = lookPrefs(c).all.let { all -> BUILT_WITH.joinToString { all[it].toString() } } + Options.calm + Rules.inCar
 
     private val BUILT_WITH = listOf("sharp", "safeMeters", "oneHanded", "size", "columns", "knob", "spectrum", "lizard")
 

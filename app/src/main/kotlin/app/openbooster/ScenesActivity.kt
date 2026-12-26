@@ -153,11 +153,22 @@ class ScenesActivity : PageActivity() {
         }
         whenOpen(card) {
             toggle(card, R.string.rules_pause, { Rules.rulesPaused }) { Rules.rulesPaused = it }
+            toggle(card, R.string.rules_start, { Rules.mayStart }) { Rules.mayStart = it }
+            note(card, R.string.rules_start_hint)
             rows(card, { Rules.all.map { it to describe(it) } }) { list, (rule, text) -> addRule(list, rule, text) }
             button(card, { say(R.string.rule_add) }) { chooseTrigger() }
+            button(card, { say(R.string.car_setup) }) { setUpCar() }
             note(card, R.string.rules_order)
             note(card, R.string.rules_limits)
         }
+    }
+
+    private fun setUpCar() {
+        val places = RuleDevices.all.filter { ':' in it }
+        if (places.isEmpty()) return message(R.string.car_setup, say(R.string.car_none))
+        Ask(this).setTitle(R.string.car_setup)
+            .setItems(places.map { RuleDevices.title(this, it) }.toTypedArray()) { _, i -> askCar(places[i]) }
+            .setNegativeButton(android.R.string.cancel, null).showHere()
     }
 
     private fun describe(rule: Rule) =

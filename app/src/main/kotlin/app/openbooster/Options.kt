@@ -49,6 +49,7 @@ enum class Section(val label: Int, val view: Int) {
     BALANCE(R.string.balance, R.id.section_balance),
     VOICES(R.string.clear_voices, R.id.section_voices),
     MEMORY(R.string.memory, R.id.section_memory),
+    PINNED(R.string.section_pinned, R.id.section_pinned),
 }
 
 /** A part of the Equalizer page, below its presets and switch. */
@@ -124,6 +125,19 @@ object Options {
         get() = prefs.getString("sections", null)?.split(",")?.mapNotNull { name -> if (name == "PLAYER") Section.MAX else Section.entries.find { it.name == name } }?.distinct()
             ?: DEFAULT_SECTIONS
         set(value) = save { putString("sections", value.joinToString(",") { it.name }) }
+
+    /** The [Setting.key] of each setting that the user wants on the Boost page, in order. */
+    var pins: List<String>
+        get() = prefs.getString("pins", null)?.split(",")?.filter { it.isNotEmpty() }?.distinct().orEmpty()
+        set(value) = save { putString("pins", value.joinToString(",")) }
+
+    fun isPinned(key: String) = key in pins && Section.PINNED in sections
+
+    /** Puts a setting on the Boost page, or takes it away. */
+    fun pin(key: String, on: Boolean) {
+        pins = if (on) pins - key + key else pins - key
+        if (on != Section.PINNED in sections && (on || pins.isEmpty())) sections = if (on) sections + Section.PINNED else sections - Section.PINNED
+    }
 
     /** Parts of the Equalizer page, in order. */
     var eqParts: List<EqPart>

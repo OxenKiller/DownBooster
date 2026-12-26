@@ -6,6 +6,7 @@ import android.os.Bundle
 import android.provider.Settings
 import android.view.View
 import android.view.ViewGroup
+import android.widget.Button
 import android.widget.ImageView
 import android.widget.LinearLayout
 import android.widget.Switch
@@ -82,6 +83,8 @@ class AppsActivity : PageActivity() {
         bar.name = say(R.string.volume)
         val state = row.findViewById<TextView>(R.id.app_state)
         val remove = row.findViewById<View>(R.id.app_remove)
+        val preset = row.findViewById<Button>(R.id.app_preset)
+        preset.setOnClickListener { choosePreset(app, name) }
         switch.isSaveEnabled = false
         switch.text = name
         switch.contentDescription = say(R.string.boost_app, name)
@@ -98,10 +101,23 @@ class AppsActivity : PageActivity() {
             switch.put(choice.boost)
             bar.value = choice.volume
             bar.text = say(R.string.percent, choice.volume)
+            val its = choice.preset?.let { id -> Presets.all(this).find { it.id == id } }
+            preset.put(setting(R.string.equalizer, its?.name ?: say(R.string.app_preset_same)))
             state.text = say(R.string.app_playing)
             state.visibility = if (app in Booster.playing) View.VISIBLE else View.GONE
             remove.visibility = if (app in Booster.apps) View.VISIBLE else View.INVISIBLE
         }
+    }
+
+    private fun choosePreset(app: String, name: String) {
+        val presets = Presets.all(this).filter { it.curve.isNotEmpty() && !it.details.archived }
+        val now = Booster.choiceFor(app).preset
+        Ask(this).setTitle(name)
+            .setSingleChoiceItems((listOf(say(R.string.app_preset_same)) + presets.map { it.name }).toTypedArray(), presets.indexOfFirst { it.id == now } + 1) { dialog, i ->
+                Booster.choose(app, Booster.choiceFor(app).copy(preset = presets.getOrNull(i - 1)?.id))
+                dialog.dismiss()
+            }
+            .setNegativeButton(android.R.string.cancel, null).showHere()
     }
 
     private fun addApp() = thread {
