@@ -61,6 +61,19 @@ loudness and the number of samples that were cut off agreed with the calculation
 Music that is already loud can't become 12 dB louder, as there is no room for it. "Audible" is an estimate from how the ear hides
 soft sounds behind louder ones.
 
+## The limiter: Gentle, Normal or Loud
+
+Recorded from an Android 14 emulator at +12 dB, as if for the phone speaker, with three 8 second clips: speech, a very loud beat and a song.
+
+| Limiter | Louder by (speech / beat / song) | Samples cut off (speech / beat / song) |
+|---|---|---|
+| Gentle | 7.6 / -3.5 / 3.7 dB | 0.002% / 0.000% / 0.001% |
+| Normal | 8.5 / -1.1 / 5.8 dB | 0.247% / 0.021% / 0.062% |
+| Loud | 10.9 / 0.1 / 7.2 dB | 0.650% / 0.027% / 0.164% |
+
+Gentle and Loud lift soft moments, so the loudness of speech moves about more than with Normal. A clip that is as loud as it can be
+gets quieter, because its peaks are held back. This was not judged by listeners yet.
+
 ## Speech at a very low volume
 
 Android turns the volume down before the app's effects. The voice modes used to mistake soft consonants for noise there. Since 4.9

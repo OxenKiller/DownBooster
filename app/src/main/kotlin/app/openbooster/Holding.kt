@@ -71,6 +71,24 @@ data class Holding(
             Range(160f, 12f, 450f, -24f, 1.6f, 10f), Range(800f, 10f, 450f, -30f, 2.2f, 11f),
             Range(3200f, 8f, 450f, -32f, 2.5f, 12f), Range(20000f, 5f, 450f, -37f, 2.2f, 12f),
         )
+        /**
+         * What [Limiting.GENTLE] and [Limiting.LOUD] do to a plain boost. Soft moments are lifted, so that the limiter can start low
+         * and cut off next to nothing, or high to be loud. They let go fast, so the loudness moves a little more than usual.
+         */
+        private val GENTLE_RANGES = listOf(
+            Range(160f, 6.8f, 24f, -10f, 2.4f, 7f), Range(800f, 5.1f, 20f, -9.4f, 2.4f, 5.6f),
+            Range(3200f, 3.4f, 15.5f, -7.7f, 2.4f, 5.6f), Range(20000f, 1.7f, 12f, -13.5f, 2.4f, 5.6f),
+        )
+        private val LOUD_RANGES = listOf(
+            Range(160f, 6.8f, 24f, -9f, 2f, 7f), Range(800f, 5.1f, 20f, -7.5f, 2f, 8f),
+            Range(3200f, 3.4f, 15.5f, -9.2f, 2f, 8f), Range(20000f, 1.7f, 12f, -7.3f, 2f, 8f),
+        )
+        private const val STYLED_RELEASE_MS = 25f
+        private const val GENTLE_LIMIT_DB = -11.5f
+        private const val LOUD_LIMIT_DB = -8f
+        /** From this boost on they work fully. Without a boost, nothing may get louder. */
+        private const val WHOLE_FROM_DB = 6f
+
         /** Where the volume comes after the effects, the lifted sound still has to fit below the limiter. */
         private val SOFT_LIFTS_AFTER = listOf(5f, 6f, 6.5f, 7f)
 
@@ -124,6 +142,7 @@ data class Holding(
             val attack = if (shape.attack > 0) shape.attack.toFloat() else limiting.attack
             val release = if (shape.release > 0) shape.release.toFloat() else limiting.release
             val normal = Limiting.NORMAL
+            val plain = styled(sound)
             // In steps, as each change is sent to the effect.
             val moving = MOVING[sound.leveling]
             val before = if (volume.after) 0f else volume.db
@@ -133,7 +152,7 @@ data class Holding(
             val ranges = ranges(sound, speaker, volume).map {
                 // The limiter would hardly be heard, as these act before it.
                 val near = it.threshold > NEAR_LIMITER_DB
-                it.copy(
+                if (plain) it.copy(silence = it.silence + later) else it.copy(
                     attack = it.attack * attack / normal.attack,
                     release = if (release == normal.release) it.release else (it.release * release / normal.release).coerceAtMost(SLOWEST_MS),
                     threshold = it.threshold + if (near) limiting.shiftDb else later, silence = it.silence + later,
@@ -142,11 +161,20 @@ data class Holding(
             }
             val quick = if (shape.attack > 0) attack else attack / LIMITER_FASTER
             val limit = LIMIT_DB[sound.leveling] ?: if (speaker) LIMIT_SPEAKER_DB else LIMIT_HEADPHONES_DB
+            if (plain) return Holding(on, ranges, normal.attack / LIMITER_FASTER, towards(release, STYLED_RELEASE_MS, whole(sound.boost)), normal.ratio, towards(limit, if (limiting == Limiting.LOUD) LOUD_LIMIT_DB else GENTLE_LIMIT_DB, whole(sound.boost)))
             return Holding(on, ranges, quick, release, limiting.ratio, limit + limiting.shiftDb)
         }
 
         /** Beyond it, each dB of boost takes a tenth away. More would crackle. */
         private fun roomFor(moving: Moving?, boost: Float) = moving?.room?.let { 0.5f - 0.1f * maxOf(0f, boost - it) } ?: 0f
+
+        /** Whether [GENTLE_RANGES] or [LOUD_RANGES] are used. Who sets the times by hand gets those instead. */
+        private fun styled(sound: Sound) = sound.leveling == Leveling.OFF && sound.boost > 0 &&
+            sound.shape.run { limiting != Limiting.NORMAL && attack == 0 && release == 0 }
+
+        private fun whole(boost: Float) = (boost / WHOLE_FROM_DB).coerceIn(0f, 1f)
+
+        private fun towards(from: Float, to: Float, much: Float) = from + (to - from) * much
 
         private const val NEAR_LIMITER_DB = -17f
         private const val SLOWEST_MS = 5000f
@@ -154,7 +182,7 @@ data class Holding(
         private fun ranges(sound: Sound, speaker: Boolean, volume: Volume): List<Range> {
             val shape = sound.shape
             val all = when (sound.leveling) {
-                Leveling.OFF -> clearer(if (speaker) SPEAKER_RANGES else withBass(sound.bass + sound.subBass), sound.boost, volume)
+                Leveling.OFF -> clearer(style(sound, if (speaker) SPEAKER_RANGES else withBass(sound.bass + sound.subBass)), sound.boost, volume)
                 Leveling.VOICES, Leveling.SPEECH -> VOICE_RANGES
                 Leveling.VOICES_LIGHT -> LIGHT_RANGES
                 Leveling.VOICES_STRONG -> STRONG_RANGES
@@ -164,6 +192,17 @@ data class Holding(
             }
             val bass = tighter(all[0].copy(end = shape.bassHz * 4 / 3f), shape.tight / 100f)
             return listOf(bass) + all.subList(1, 3) + softer(all[3], shape.soften)
+        }
+
+        private fun style(sound: Sound, usual: List<Range>): List<Range> {
+            if (!styled(sound)) return usual
+            val much = whole(sound.boost)
+            return usual.zip(if (sound.shape.limiting == Limiting.LOUD) LOUD_RANGES else GENTLE_RANGES) { a, b ->
+                a.copy(
+                    attack = towards(a.attack, b.attack, much), release = towards(a.release, b.release, much),
+                    threshold = towards(a.threshold, b.threshold, much), ratio = towards(a.ratio, b.ratio, much), lift = b.lift * much,
+                )
+            }
         }
 
         private fun halves(db: Float) = Math.round(db * 2) / 2f
@@ -183,7 +222,7 @@ data class Holding(
                 range.copy(
                     attack = towards(range.attack, soft.attack), release = towards(range.release, soft.release),
                     threshold = towards(range.threshold, soft.threshold + later), ratio = towards(range.ratio, soft.ratio),
-                    lift = much * if (volume.after) SOFT_LIFTS_AFTER[i] else soft.lift, silence = soft.silence + later,
+                    lift = towards(range.lift, if (volume.after) SOFT_LIFTS_AFTER[i] else soft.lift), silence = soft.silence + later,
                 )
             }
         }
