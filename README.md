@@ -237,6 +237,7 @@ After updating a library on purpose, look at what changed and refresh the checks
 
 Copyright (C) 2026 the DownBooster authors. AGPL-3.0-or-later; see [LICENSE](LICENSE). You may use, change and share it, and shared
 versions must stay open under the same license. It comes without any warranty.
+That also counts for changed versions that people use over a network. This license covers every version of DownBooster.
 
 Outside code in the app: the optional-use Shizuku client (MIT), and the Kotlin and AndroidX annotation
 libraries (Apache-2.0); see [THIRD_PARTY.md](THIRD_PARTY.md). This is an independent project, not

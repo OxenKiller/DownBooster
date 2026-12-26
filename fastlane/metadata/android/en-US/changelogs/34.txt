@@ -8,3 +8,4 @@ Rules can now switch the booster on, if you allow it.
 - Audiobook scene with a sleep timer
 - New widget: limiter light
 - Fixed: widgets still showed the boost after the phone closed the app
+- New license: AGPL-3.0-or-later
