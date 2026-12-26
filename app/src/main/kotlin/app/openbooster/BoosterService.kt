@@ -9,6 +9,7 @@ import android.app.Service
 import android.content.Context
 import android.content.Intent
 import android.content.pm.ServiceInfo
+import android.content.res.Configuration
 import android.graphics.drawable.Icon
 import android.os.Build
 import android.os.Handler
@@ -42,12 +43,22 @@ class BoosterService : Service() {
     override fun onCreate() {
         super.onCreate()
         Booster.init(this)
-        getSystemService(NotificationManager::class.java).createNotificationChannel(
-            NotificationChannel(CHANNEL, words.say(R.string.channel), NotificationManager.IMPORTANCE_LOW)
-                .apply { setShowBadge(false) }
-        )
+        nameChannel()
         Manner.start(this)
         Rules.start(this)
+    }
+
+    private fun nameChannel() = getSystemService(NotificationManager::class.java).createNotificationChannel(
+        NotificationChannel(CHANNEL, words.say(R.string.channel), NotificationManager.IMPORTANCE_LOW).apply { setShowBadge(false) }
+    )
+
+    /** The phone was turned, or its language or colors changed. */
+    override fun onConfigurationChanged(new: Configuration) {
+        super.onConfigurationChanged(new)
+        nameChannel()
+        floating.turned()
+        shown = null
+        listener()
     }
 
     override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int {
@@ -108,6 +119,7 @@ class BoosterService : Service() {
     private fun step(by: Float) {
         val from = if (Booster.on) Booster.sound.boost else 0f
         Booster.change(Booster.sound.copy(boost = from + by))
+        if (RuleGuard.stops(words, from + by)) return
         if (from + by > Booster.WARN_ABOVE_DB && !Booster.loudAllowed && Booster.maxBoost > Booster.WARN_ABOVE_DB) {
             Toast.makeText(this, words.say(R.string.open_for_more), Toast.LENGTH_SHORT).show()
         }

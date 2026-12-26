@@ -55,8 +55,20 @@ class FloatingButton(private val base: Context) {
     @SuppressLint("RtlHardcoded") // Places are counted from the left, whatever the language.
     private val place = params(WindowManager.LayoutParams.FLAG_NOT_FOCUSABLE).apply {
         gravity = Gravity.TOP or Gravity.LEFT
-        x = places.x
-        y = places.y
+        x = homeX
+        y = homeY
+    }
+
+    /** Of the screen as it is turned now, which [context] may not know. */
+    private val screen get() = base.resources.displayMetrics
+    /** It always rests at a side, and the right one is somewhere else after the phone was turned. */
+    private val homeX get() = if (places.x > 0) maxOf(0, screen.widthPixels - dp(SIZE)) else 0
+    private val homeY get() = places.y.coerceIn(0, maxOf(0, screen.heightPixels - dp(SIZE)))
+
+    /** After the screen changed its shape. */
+    fun turned() {
+        panel.hide()
+        goHome()
     }
 
     private fun params(flags: Int) = WindowManager.LayoutParams(
@@ -129,7 +141,7 @@ class FloatingButton(private val base: Context) {
                 setStroke(dp(2), edge)
             }
             setOnClickListener {
-                panel.show(left = place.x < resources.displayMetrics.widthPixels / 2 - size / 2)
+                panel.show(left = place.x < screen.widthPixels / 2 - size / 2)
                 refresh()
             }
             setOnTouchListener(Touch())
@@ -137,6 +149,8 @@ class FloatingButton(private val base: Context) {
             // Otherwise a drag from the edge of the screen can turn into Android's back gesture.
             if (Build.VERSION.SDK_INT >= 29) systemGestureExclusionRects = listOf(Rect(0, 0, size, size))
         }
+        place.x = homeX
+        place.y = homeY
         place.windowAnimations = if (Stillness.wanted()) 0 else R.style.PopMotion // It may have changed since the last time.
         return try {
             windows.addView(new, place)
@@ -157,12 +171,11 @@ class FloatingButton(private val base: Context) {
     private fun goHome() {
         if (view == null || touched) return
         glide?.cancel()
-        moveTo(places.x, places.y)
+        moveTo(homeX, homeY)
     }
 
     private fun moveTo(x: Int, y: Int) {
         val window = view ?: return
-        val screen = context.resources.displayMetrics
         // Without its real size, which it only has after the first layout, it could end up outside.
         place.x = x.coerceIn(0, maxOf(0, screen.widthPixels - maxOf(window.width, dp(SIZE))))
         place.y = y.coerceIn(0, maxOf(0, screen.heightPixels - maxOf(window.height, dp(SIZE))))
@@ -207,7 +220,6 @@ class FloatingButton(private val base: Context) {
         }
         val button = view ?: return
         val new = LevelBar(context, Theme.exact(context, Part.FLOAT_EDGE) ?: PanelLook.accent(context))
-        val screen = context.resources.displayMetrics
         val at = params(WindowManager.LayoutParams.FLAG_NOT_FOCUSABLE or WindowManager.LayoutParams.FLAG_NOT_TOUCHABLE).apply {
             gravity = place.gravity
             width = dp(60)
@@ -427,7 +439,7 @@ class FloatingButton(private val base: Context) {
         private fun flicked(event: MotionEvent, dx: Float, dy: Float): Int {
             if (!Controls.floatSwipe || event.actionMasked != MotionEvent.ACTION_UP) return 0
             if (event.eventTime - downAt > FLICK_MS || abs(dx) < dp(FLICK_DP) || abs(dx) < abs(dy) * 2) return 0
-            val onLeft = fromX < context.resources.displayMetrics.widthPixels / 2
+            val onLeft = fromX < screen.widthPixels / 2
             return if (onLeft == dx > 0) 1 else -1
         }
 
@@ -448,7 +460,7 @@ class FloatingButton(private val base: Context) {
 
         /** Rests at the nearer side, out of the way. */
         private fun settle(glides: Boolean) {
-            val width = context.resources.displayMetrics.widthPixels
+            val width = screen.widthPixels
             val button = view?.width ?: return
             val from = place.x
             val to = if (from + button / 2 < width / 2) 0 else maxOf(0, width - button)

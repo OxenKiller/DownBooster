@@ -73,7 +73,10 @@ abstract class PageActivity : Activity() {
         setContentView(R.layout.page)
         avoidSystemBars()
         setTitle(say(heading))
-        findViewById<TextView>(R.id.heading).text = say(heading)
+        findViewById<TextView>(R.id.heading).run {
+            text = say(heading)
+            keepWordsWhole(HEADING_LINES)
+        }
         click(R.id.back) { finish() }
         return R.id.page
     }
@@ -528,6 +531,7 @@ abstract class PageActivity : Activity() {
     companion object {
         /** The tag of the inside of a card. */
         const val GROUP = "group"
+        private const val HEADING_LINES = 3
         private var open = 0
         /** True while one of our own screens is showing, so the floating button can hide. */
         val visible get() = open > 0

@@ -4,6 +4,7 @@ package app.openbooster
 import android.accessibilityservice.AccessibilityService
 import android.app.KeyguardManager
 import android.content.Context
+import android.content.res.Configuration
 import android.hardware.camera2.CameraManager
 import android.media.AudioManager
 import android.os.Handler
@@ -65,6 +66,11 @@ class KeyService : AccessibilityService() {
     override fun onAccessibilityEvent(event: AccessibilityEvent?) = Unit
 
     override fun onInterrupt() = Unit
+
+    override fun onConfigurationChanged(new: Configuration) {
+        super.onConfigurationChanged(new)
+        panel.hide() // It was made for the screen as it was.
+    }
 
     override fun onDestroy() {
         if (running === this) {

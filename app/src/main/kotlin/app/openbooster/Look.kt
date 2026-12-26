@@ -62,6 +62,11 @@ object Language {
         val now = c.resources.configuration.locales[0]
         val chosen = if (Build.VERSION.SDK_INT >= 33) SYSTEM else chosen(c)
         val wanted = withPlainDigits(if (chosen == SYSTEM) now else Locale.forLanguageTag(chosen))
+        if (Build.VERSION.SDK_INT < 33) {
+            // Decides where words are hyphenated, and the shapes of Chinese and Japanese characters.
+            val all = if (chosen == SYSTEM) Resources.getSystem().configuration.locales else LocaleList(wanted)
+            if (LocaleList.getDefault() != all) LocaleList.setDefault(all)
+        }
         if (wanted == now) return c
         return c.createConfigurationContext(Configuration().apply { setLocale(wanted) })
     }

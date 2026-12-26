@@ -101,6 +101,7 @@ object RuleHabits {
             idle.cancel()
             pausedForCall = false
             settings = null
+            boost = null // Starting at 0 dB again is not a choice.
             return
         }
         noteBoost()
