@@ -21,10 +21,10 @@ in other versions of Obtainium. Before the first one, use **Save all settings** 
 
 | | Finished | Beta |
 | --- | --- | --- |
-| `versionName` | `4.7` | `4.7-beta1` |
-| Tag | `v4.7` | `v4.7-beta1` |
+| `versionName` | `4.9` | `4.9-beta1` |
+| Tag | `v4.9` | `v4.9-beta1` |
 | `versionCode` | One more than any version before it | The same |
-| File | `DownBooster-4.7.apk` | `DownBooster-4.7-beta1.apk` |
+| File | `DownBooster-4.9.apk` | `DownBooster-4.9-beta1.apk` |
 | On GitHub | Latest release | Pre-release, never "latest" |
 
 - The `versionCode` always rises, betas included. If 33 and 34 were betas, the finished version is 35 or higher. Otherwise
@@ -37,7 +37,7 @@ in other versions of Obtainium. Before the first one, use **Save all settings** 
 
 With GitHub's command line tool, the difference is `--prerelease` instead of `--latest`:
 
-    gh release create v4.7-beta1 DownBooster-4.7-beta1.apk SHA256SUMS --prerelease --title "DownBooster 4.7 beta 1" --notes-file notes.md
+    gh release create v4.9-beta1 DownBooster-4.9-beta1.apk SHA256SUMS --prerelease --title "DownBooster 4.9 beta 1" --notes-file notes.md
 
 Try it first with a phone or emulator that has the last finished version: install the beta over it, then the next finished version over
 the beta, and check that the settings survive both.

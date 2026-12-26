@@ -31,7 +31,7 @@ accounts, no paywalls, and no internet permission.
 
 **Louder**
 - Boost by up to +30 dB. It starts at 0 dB and asks before the first time above +12 dB
-- Boost only the apps you choose, and give each app a volume of its own
+- Boost only the apps you choose, and give each app a volume and an equalizer preset of its own
 - A test that measures your speaker with and without the boost, so you can see whether it works
 - [Measured before and after](docs/MEASUREMENTS.md): +6 dB really is +6 dB, from the lowest note to the highest
 
@@ -49,6 +49,8 @@ accounts, no paywalls, and no internet permission.
 **Scenes and rules**
 - A scene saves boost, equalizer and volumes together, such as Car, Lecture, Party or Whisper
 - Rules change the sound by app, device, time of day or kind of sound, and the app tells you which rule did it
+- If you allow it, rules also switch the booster on and off again
+- Car mode: connect to the car, and the booster starts with larger controls
 - Child lock with a PIN, a limit for each device, guest mode, and breaks for your ears
 - Commands for Tasker and similar apps, off until you allow them
 
@@ -57,12 +59,12 @@ accounts, no paywalls, and no internet permission.
   on one circle to hide it for now, or on the other to turn it off
 - Sound panel with sliders for the boost, volumes and single apps
 - Volume keys can open the panel, skip tracks when held, or change only the app you are using
-- Notification, home screen widgets and Quick Settings tiles
+- Notification, home screen widgets, a limiter light and Quick Settings tiles
 - Optional gestures: shake to mute, or turn the phone over to pause
 
 **Make it yours**
 - 16 ready-made themes, 7 dials, 15 pictures of the music, 5 app icons, and any hex color for every part, the panel and the widget included
-- Move, add or remove tabs, parts of the Boost and Equalizer pages, sliders and buttons, with a live preview
+- Move, add or remove tabs, parts of the Boost and Equalizer pages, sliders and buttons, with a live preview. Pin the settings you use most to the Boost page
 - Simple mode with one dial and one switch, large controls, high contrast and less movement
 
 **Extras**
@@ -155,6 +157,7 @@ permissions are asked for only when you turn on the feature that needs them.
 | --- | --- |
 | `MODIFY_AUDIO_SETTINGS` | Apply the effects and change the volume |
 | `FOREGROUND_SERVICE`, `FOREGROUND_SERVICE_SPECIAL_USE` | Keep the boost on while you use other apps |
+| `RECEIVE_BOOT_COMPLETED` | Wait for your rules again after a restart. Only while you let rules switch the booster on (optional) |
 | `VIBRATE` | Vibration when you turn controls, and the pattern maker |
 | `POST_NOTIFICATIONS` | Show the boost controls (optional) |
 | `SYSTEM_ALERT_WINDOW` | Floating button and panel (optional) |

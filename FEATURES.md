@@ -143,3 +143,10 @@ All of these are new. "Emulator" is Android 17 and 9 where both are named; nothi
 | X11 | Speaker tuning, rattle finder, Bluetooth delay, before and after | PARTLY | Open and run on an emulator, which has no real speaker or microphone. The results were not checked on a phone |
 | X12 | Hearing comparison and hearing aid scene | PARTLY | Work on an emulator; not tried by people with hearing loss. Not medical |
 | X13 | Update from 4.6.1 keeps the settings | DONE | Emulator 9, with the release build |
+| X14 | Rules that switch the booster on and off | DONE | Emulator 17 and 9: by device, time and music, after being closed, and after a real restart of 17 |
+| X15 | Car mode | DONE | Emulator 9 with a made-up wired device, 17 with the speaker: starts, larger controls, ends. Not tried in a real car |
+| X16 | Question about a new device | DONE | Emulator 9 with made-up wired devices: asks once for each. Emulator 17 accepts no made-up device, so not tried there |
+| X17 | Party mute button, audiobook sleep timer | DONE | Emulator 17 and 9 |
+| X18 | Pinned settings | DONE | Emulator 17 and 9: by touch, on and off again |
+| X19 | Limiter light widget | DONE | Emulator 17 and 9: grey, green, yellow, red. An estimate from the settings, not a measurement |
+| X20 | Equalizer preset for one app | DONE | Emulator 17 and 9: chosen, saved, removed. Its sound was not measured |

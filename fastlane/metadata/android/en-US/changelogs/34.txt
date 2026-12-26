@@ -1,0 +1,10 @@
+Rules can now switch the booster on, if you allow it.
+
+- Car mode: connect to the car, and the booster starts with larger controls
+- Asks once what a new device is and suggests a sound for it
+- An equalizer preset for each app
+- Pin settings to the Boost page
+- Party scene with a big mute button
+- Audiobook scene with a sleep timer
+- New widget: limiter light
+- Fixed: widgets still showed the boost after the phone closed the app

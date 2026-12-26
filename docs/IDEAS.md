@@ -1,6 +1,6 @@
 # The 325 ideas
 
-What became of each idea collected for version 4.7: **302 built**, 14 partly, 2 prepared but not started, 7 not possible or not sensible.
+What became of each idea collected for version 4.7: **313 built** by version 4.8, 3 partly, 2 prepared but not started, 7 not possible or not sensible.
 
 **Built** means that it is in the app or in this repository. It doesn't mean that it was tried on many phones:
 [FEATURES.md](../FEATURES.md) says how things were tested.
@@ -21,22 +21,11 @@ What became of each idea collected for version 4.7: **302 built**, 14 partly, 2 
 
 | | Idea | What there is |
 |---|---|---|
-| 13 | EQ per app | As a rule for an app. All sound changes, not only that of the app. |
-| 14 | Turn on when a chosen device connects | Rules act while the booster is on. They do not switch it on. |
-| 15 | Turn on when a chosen app opens | Rules act while the booster is on. They do not switch it on. |
-| 16 | Schedules, such as Night preset after 22:00 | Rules act while the booster is on. They do not switch it on. |
-| 71 | Car mode: large buttons, starts with the car's Bluetooth | As a scene, a rule for the device and large controls. It does not start by itself. |
-| 75 | Suggest a preset for a newly connected device | As "best for" in the preset list and a sound of your choice for new devices. |
 | 83 | Reproducible builds, so anyone can verify the APK | Two builds on one computer were compared. Nobody else has tried yet. |
 | 84 | F-Droid release | Prepared in docs/fdroid. Needs a submission. |
 | 86 | Compatibility list made from user reports | The list exists and waits for reports. |
-| 88 | Automated sound tests before every release | The tests run on a computer by hand before a release, not automatically. |
 | 196 | Beta releases for Obtainium users | Prepared in docs/BETA.md. Not started. |
 | 197 | Public roadmap with voting by reactions | The roadmap exists. Reactions work on GitHub issues. |
-| 208 | Party scene with safe limits and a big mute button | The scene and its limit are there. Mute is the normal quick button. |
-| 221 | Pin any setting to the Boost page | The settings used most can be added, not every one. |
-| 288 | Widget showing only the limiter light | The small widget shows the boost. A widget cannot follow the limiter live without using much battery. |
-| 304 | Audiobook scene: speech focus, narrow stereo and sleep timer together | The scene is there. The sleep timer is set separately. |
 
 ## Built
 
@@ -52,6 +41,10 @@ What became of each idea collected for version 4.7: **302 built**, 14 partly, 2 
 - 10: Limiter choice: gentle, normal or loud
 - 11: "Working too hard" light when the limiter is squashing the sound
 - 12: Loudness compensation: fuller bass at low volume
+- 13: EQ per app
+- 14: Turn on when a chosen device connects
+- 15: Turn on when a chosen app opens
+- 16: Schedules, such as Night preset after 22:00
 - 17: Commands for Tasker and similar apps, off by default
 - 18: Boost limit per device
 - 19: Full settings backup and restore
@@ -104,9 +97,11 @@ What became of each idea collected for version 4.7: **302 built**, 14 partly, 2 
 - 68: Pause the boost during calls
 - 69: Lower the boost when headphones are unplugged, before the speaker plays
 - 70: Different boost for music, videos and games
+- 71: Car mode: large buttons, starts with the car's Bluetooth
 - 72: Remember the boost for each media volume level
 - 73: Boost for a set time, then return to normal
 - 74: Battery saver mode: no meters or animations
+- 75: Suggest a preset for a newly connected device
 - 76: Full TalkBack pass, with spoken dB values
 - 77: High-contrast theme
 - 78: Color-blind-safe meters
@@ -116,6 +111,7 @@ What became of each idea collected for version 4.7: **302 built**, 14 partly, 2 
 - 82: Full keyboard and D-pad control, also useful on Android TV
 - 85: In-app "What's new" page
 - 87: Translation guide for native speakers
+- 88: Automated sound tests before every release
 - 89: First-start guide in three short steps
 - 90: Search in Settings
 - 91: Tap any setting's name for a plain explanation
@@ -228,6 +224,7 @@ What became of each idea collected for version 4.7: **302 built**, 14 partly, 2 
 - 205: Tiny lizard that falls asleep with the sleep timer
 - 206: Boost weather: calm, breezy, stormy, matching limiter strain
 - 207: "Grandpa's radio" scene
+- 208: Party scene with safe limits and a big mute button
 - 209: Birthday theme once a year
 - 210: An empty page that just says "It sounds good. Go listen."
 - 211: Preview a preset on a built-in sample, with no music app needed
@@ -240,6 +237,7 @@ What became of each idea collected for version 4.7: **302 built**, 14 partly, 2 
 - 218: Show which app is making sound right now
 - 219: Mark settings that differ from their defaults, with a reset for each
 - 220: Warn when Android's battery settings may close the app, before it happens
+- 221: Pin any setting to the Boost page (all except those that need a permission or a warning first)
 - 222: Choose which tab opens first
 - 223: Tap the level meter to see peak and average
 - 224: Peak hold line on the meters
@@ -306,6 +304,7 @@ What became of each idea collected for version 4.7: **302 built**, 14 partly, 2 
 - 285: Color bands by bass, voices and treble
 - 286: Frequency names in plain words: rumble, punch, body, clarity, sparkle
 - 287: Adjustable widget transparency
+- 288: Widget showing only the limiter light (an estimate from the settings)
 - 289: Compact notification with a preset name
 - 290: Copy current settings as readable text
 - 291: "Recently used" row for scenes
@@ -321,6 +320,7 @@ What became of each idea collected for version 4.7: **302 built**, 14 partly, 2 
 - 301: Quiet-passage boost: lifts soft music while leaving loud parts alone
 - 302: Bass follows volume: a little more when quiet, less when loud
 - 303: Fatigue check: suggests softer treble after long listening
+- 304: Audiobook scene: speech focus, narrow stereo and sleep timer together
 - 305: Classical scene that keeps quiet and loud parts natural
 - 306: Test which boost level your phone's speaker handles before it distorts, using the mic
 - 307: Save that result as the speaker's suggested maximum
