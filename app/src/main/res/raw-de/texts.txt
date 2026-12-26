@@ -38,7 +38,6 @@ Hörst du die Verstärkung?
 Ja
 Nein, Methode wechseln
 Klangtest starten
-Stopp
 Live-Pegel
 Original
 Verstärkt
@@ -101,7 +100,6 @@ Von Android hinzugefügt, von dieser App nicht genutzt.
 Tipps für dieses Handy
 App-Einstellungen
 Hintergrundstart
-Schwebende Taste
 Medien
 Aktive Apps
 Klingelton
@@ -121,7 +119,6 @@ Befehl kopieren
 Befehl kopiert
 Für Apps ohne eigene Auswahl.
 App hinzufügen
-Läuft gerade
 Wie überall
 Klangleiste zeigen
 Lautstärketasten
@@ -161,7 +158,6 @@ Wenn die Verstärkung ihr Limit erreicht
 Aufnehmen
 Aufnahme beenden
 Effekt
-Keiner
 Roboter
 Tief
 Hoch
@@ -188,12 +184,10 @@ spielt mit
 noch nicht angewendet
 wird wiederhergestellt
 Fertig
-Fertig
 Shizuku verwenden
 Vor mehr als +12 dB fragen
 Verstärkung
 Maximum, Bass, Methode
-Lautstärke
 Lautlosmodus, Größe der Schritte
 Apps und Werkzeuge
 Schwebende Bedienung
@@ -227,15 +221,11 @@ Creme
 Mein Design
 Hintergrund und Hauptfarbe
 Hintergrund
-AMOLED-Schwarz
 Schwarz mit grauen Karten
 Dunkelgrau
 Mitternachtsblau
 Waldgrün
-Pflaume
 Kaffee
-Hell
-Creme
 Hintergrundbildfarben, dunkel
 Hintergrundbildfarben, hell
 Hauptfarbe
@@ -267,7 +257,6 @@ Farben von Klangleiste und Taste (Hex)
 Farben von Drehreglern und Balken (Hex)
 Schwebende und Widget-Farben (Hex)
 Alle Farben wieder automatisch
-Automatisch
 Farbton
 Sättigung
 Helligkeit
@@ -306,7 +295,6 @@ Ausführlich
 Öffnet die Klangleiste
 Nichts
 Medien stumm oder laut
-Alles anzeigen
 Details ausblenden
 Nicht anzeigen
 DownBooster ist an
@@ -330,7 +318,6 @@ Wischen für Voreinstellungen
 Eigener Platz für jede App
 Benachrichtigung
 Größe, Tasten, Sperrbildschirm
-Größe
 Ein Tipp darauf
 Auf dem Sperrbildschirm
 Aus in 30 Min.
@@ -411,12 +398,10 @@ Datei wählen
 Korrektur entfernen
 Meine Kopfhörer
 Punkt
-keine
 %1$d, bei %2$s, %3$s
 %1$s, Ton %2$s
 Punkt hinzufügen
 Diesen Punkt entfernen
-Form
 Hügel
 Alles darunter
 Alles darüber
@@ -458,8 +443,6 @@ Zwei Spalten auf breiten Bildschirmen
 Zwischen Tabs wischen
 Verstärkung zuerst in Prozent zeigen
 Dezimalstellen der Verstärkung immer zeigen
-Alle Karten öffnen
-Alle Karten schließen
 Öffnet zuerst
 Der erste Tab
 Grau
@@ -494,7 +477,6 @@ Stil der Drehregler
 Standard
 Dünner Ring
 Neon
-Schallplatte
 Käse
 Eingerollte Echse
 Leuchtröhre
@@ -651,7 +633,6 @@ Mit anderer Voreinstellung mischen
 %1$s und %2$s
 Nur die Equalizer-Kurve setzen
 Setzt auch Bass und Stimmen
-%1$s und %2$s
 Nach oben
 Nach unten
 Überrasch mich
@@ -672,7 +653,6 @@ QR-Code von %1$s
 So funktionieren Voreinstellungen
 Warum hat sich der Klang geändert?
 Du hast die Szene „%1$s“ gewählt
-%1$s, %2$s
 Zurück zu deinem eigenen Klang
 Verstärken bis %1$s
 Test läuft: %1$s
@@ -722,7 +702,6 @@ Wenn eine App abspielt
 Für eine Art von Klang
 Wenn ein Gerät verbunden ist
 Zu einer Uhrzeit
-Musik
 Filme und Videos
 Sprache
 Spiele
@@ -763,7 +742,6 @@ Die Kindersicherung ist an. Regeln warten.
 PIN
 PIN wählen
 PIN erneut eingeben
-Die Kindersicherung ist an
 Gib die PIN ein, um weiterzumachen.
 Eine PIN hat mindestens 4 Ziffern.
 Das ist nicht die PIN.
@@ -879,7 +857,6 @@ Weniger matschig %1$d%%
 Voller %1$d%%
 Luftigkeit
 Aufräumen
-Grollen
 Alte Aufnahme
 Bassdetails
 Straffer Bass
@@ -899,7 +876,6 @@ Die Verstärkung ist jetzt %1$s.
 Schutz vor Knistern
 Limiter
 Sanft
-Normal
 Laut
 Platz für den Equalizer lassen
 Für Profis
@@ -989,7 +965,6 @@ Kleine Tastatur
 Spiel ein paar Töne
 Klang
 Oktave
-Sanft
 Orgel
 Gezupft
 Sanftes Rauschen

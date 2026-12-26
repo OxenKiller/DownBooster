@@ -38,7 +38,6 @@ Hører du forsterkningen?
 Ja
 Nei, bytt metode
 Start lydtesten
-Stopp
 Nivå nå
 Original
 Forsterket
@@ -101,7 +100,6 @@ Lagt til av Android, brukes ikke av denne appen.
 Tips for denne telefonen
 Appinnstillinger
 Start i bakgrunnen
-Flytende knapp
 Medier
 Apper som spiller
 Ringelyd
@@ -121,7 +119,6 @@ Kopier kommando
 Kommandoen er kopiert
 For apper uten et eget valg.
 Legg til en app
-Spiller nå
 Som overalt ellers
 Vis panelet
 Volumknapper
@@ -161,7 +158,6 @@ Når forsterkningen når grensen
 Ta opp
 Stopp opptak
 Effekt
-Ingen
 Robot
 Dyp
 Lys
@@ -188,12 +184,10 @@ spiller med
 ikke tatt i bruk ennå
 blir gjenopprettet
 Ferdig
-Ferdig
 Bruk Shizuku
 Spør før den går over +12 dB
 Forsterk
 Maksimum, bass, metode
-Volum
 Lydløs modus, størrelse på hvert trinn
 Apper og verktøy
 Flytende kontroller
@@ -227,15 +221,11 @@ Krem
 Mitt tema
 Bakgrunn og hovedfarge
 Bakgrunn
-AMOLED-svart
 Svart med grå kort
 Mørkegrå
 Midnattsblå
 Skoggrønn
-Plomme
 Kaffe
-Lyst
-Krem
 Bakgrunnsbildets farger, mørk
 Bakgrunnsbildets farger, lys
 Hovedfarge
@@ -267,7 +257,6 @@ Farger på panel og knapp (hex)
 Farger på dreieknapper og søyler (hex)
 Farger på flytende knapp og modul (hex)
 Alle farger tilbake til automatisk
-Automatisk
 Fargetone
 Styrke
 Lysstyrke
@@ -306,7 +295,6 @@ Detaljert
 Åpner lydpanelet
 Ingenting
 Demp medier eller slå på lyden
-Vis alt
 Skjul detaljene
 Ikke vis den
 DownBooster er på
@@ -330,7 +318,6 @@ Sveip for forvalg
 Egen plass for hver app
 Varsel
 Størrelse, knapper, låseskjerm
-Størrelse
 Et trykk på det
 På låseskjermen
 Av om 30 min
@@ -411,12 +398,10 @@ Velg en fil
 Fjern korreksjonen
 Mine hodetelefoner
 Punkt
-ingen
 %1$d, ved %2$s, %3$s
 %1$s, tone %2$s
 Legg til et punkt
 Fjern dette punktet
-Form
 Bakke
 Alt under
 Alt over
@@ -458,8 +443,6 @@ To kolonner på brede skjermer
 Sveip mellom fanene
 Vis forsterkningen i prosent først
 Vis alltid desimaler for forsterkningen
-Åpne alle kort
-Lukk alle kort
 Åpnes først
 Den første fanen
 Grå
@@ -494,7 +477,6 @@ Stil på dreieknappene
 Standard
 Tynn ring
 Neon
-Vinylplate
 Ost
 Sammenkrøllet øgle
 Glødende rør
@@ -651,7 +633,6 @@ Bland %1$s med
 %1$s og %2$s
 Stiller bare inn equalizerkurven
 Stiller også inn bass og stemmer
-%1$s og %2$s
 Flytt opp
 Flytt ned
 Overrask meg
@@ -672,7 +653,6 @@ QR-kode for %1$s
 Slik virker forvalg
 Hvorfor endret lyden seg?
 Du valgte scenen «%1$s»
-%1$s, %2$s
 Tilbake til din egen lyd
 Forsterkning til %1$s
 Prøver: %1$s
@@ -722,7 +702,6 @@ Når en app spiller
 For en type lyd
 Når en enhet er koblet til
 På en tid av døgnet
-Musikk
 Filmer og videoer
 Tale
 Spill
@@ -763,7 +742,6 @@ Barnesikringen er på. Reglene venter.
 PIN
 Velg en PIN
 Skriv PIN-koden en gang til
-Barnesikringen er på
 Skriv PIN-koden for å fortsette.
 En PIN har minst 4 sifre.
 Det er ikke riktig PIN.
@@ -879,7 +857,6 @@ Mindre grumsete %1$d%%
 Fyldigere %1$d%%
 Luft
 Rydd opp
-Rumling
 Gammelt opptak
 Bassdetaljer
 Stram bass
@@ -899,7 +876,6 @@ Forsterkningen er nå %1$s.
 Vern mot spraking
 Limiter
 Mild
-Normal
 Kraftig
 Gi plass til equalizeren
 For eksperter
@@ -989,7 +965,6 @@ Lite klaviatur
 Spill noen toner
 Klang
 Oktav
-Myk
 Orgel
 Klimpret
 Mykt sus

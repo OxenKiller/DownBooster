@@ -133,7 +133,7 @@ object Catalog {
         Setting("float_double", R.string.float_double, R.string.float_double_hint, QuickAction.NONE, { Controls.floatDouble }, { _, value -> Controls.floatDouble = value }, { say(it.label) }, QuickAction.entries),
         switch("float_swipe", R.string.float_swipe, R.string.float_swipe_hint, false, { Controls.floatSwipe }) { Controls.floatSwipe = it },
         switch("float_per_app", R.string.float_per_app, R.string.float_per_app_hint, false, { Controls.floatPerApp }) { Controls.floatPerApp = it },
-        Setting("note_style", R.string.note_style, null, NoteStyle.NORMAL, { Controls.noteStyle }, { _, value -> Controls.noteStyle = value }, { say(it.label) }, NoteStyle.entries),
+        Setting("note_style", R.string.look_size, null, NoteStyle.NORMAL, { Controls.noteStyle }, { _, value -> Controls.noteStyle = value }, { say(it.label) }, NoteStyle.entries),
         Setting("note_tap", R.string.note_tap, null, NoteTap.APP, { Controls.noteTap }, { _, value -> Controls.noteTap = value }, { say(it.label) }, NoteTap.entries),
         Setting("note_lock", R.string.note_lock, R.string.note_lock_hint, LockScreen.ALL, { Controls.lockScreen }, { _, value -> Controls.lockScreen = value }, { say(it.label) }, LockScreen.entries),
         switch("tile_app", R.string.tile_app, R.string.tile_hint, false, { Controls.tileOpensApp }) { Controls.tileOpensApp = it },

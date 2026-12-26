@@ -420,7 +420,7 @@ open class MainActivity : ExtrasPage() {
     private fun addCheck() {
         val page = R.id.page_check
         note(page, R.string.check_hint)
-        button(page, { say(if (meter.running) R.string.check_stop else R.string.check_start) }) { toggleMeter() }
+        button(page, { say(if (meter.running) R.string.stop else R.string.check_start) }) { toggleMeter() }
         val levels = LinearLayout(this).apply { id = View.generateViewId(); orientation = LinearLayout.VERTICAL }
         findViewById<ViewGroup>(page).addView(levels)
         val now = level(levels.id, R.string.check_now)
@@ -493,7 +493,9 @@ open class MainActivity : ExtrasPage() {
         addSafetyTop(R.id.page_settings)
         val boosting = card("boost", R.string.group_boost, R.drawable.ic_boost, R.string.group_boost_about)
         whenOpen(boosting) {
-            choice(boosting, R.string.max_boost, MAX_BOOSTS, { Booster.maxBoost }, { Booster.changeSettings(maxBoost = it) }, format = ::db)
+            val most = choice(boosting, R.string.max_boost, MAX_BOOSTS, { Booster.maxBoost }, { Booster.changeSettings(maxBoost = it) }, format = ::db)
+            // Usually it is on the Boost page.
+            update(boosting) { most.visibility = if (Section.MAX in wantedSections && !searching) View.GONE else View.VISIBLE }
             choice(boosting, R.string.bass_intensity, BASS_LEVELS, { Booster.bassDb }, { Booster.changeSettings(bassDb = it) }, format = ::db)
             toggle(boosting, R.string.loud_ask, { !Booster.loudAllowed }) { Booster.allowLoud(!it) }
             button(boosting, { say(R.fraction.devices) }) { RuleGuard.ask(this) { open(RuleDevicesActivity::class.java) } }
@@ -503,7 +505,7 @@ open class MainActivity : ExtrasPage() {
                 boosting, R.string.engine, Engine.entries.indices.toList(),
                 { Booster.engine.ordinal }, { Booster.changeSettings(engine = Engine.entries[it]) },
             ) { say(Engine.entries[it].label) }
-            val engineNote = note(boosting, R.string.engine_hint)
+            val engineNote = status(boosting, R.string.engine_hint)
             update(boosting) {
                 val hint = say(if (Booster.engine == Engine.BOTH) R.string.engine_both_hint else R.string.engine_hint)
                 engineNote.put(Booster.activeEngine?.let {
@@ -512,7 +514,7 @@ open class MainActivity : ExtrasPage() {
             }
         }
 
-        val volume = card("volume", R.string.group_volume, R.drawable.ic_volume, R.string.group_volume_about)
+        val volume = card("volume", R.string.volume, R.drawable.ic_volume, R.string.group_volume_about)
         whenOpen(volume) {
             toggle(volume, R.string.manner, { Options.manner }) { Options.manner = it }
             note(volume, R.string.manner_hint)
@@ -546,7 +548,7 @@ open class MainActivity : ExtrasPage() {
             button(tools, { say(R.fraction.voice_title) }) { open(VoiceActivity::class.java) }
             // Usually they are on the Test page.
             val sounds = button(tools, { say(R.fraction.tools_title) }) { open(ToolsActivity::class.java) }
-            update(tools) { sounds.visibility = if (Tab.CHECK in wantedTabs) View.GONE else View.VISIBLE }
+            update(tools) { sounds.visibility = if (Tab.CHECK in wantedTabs && !searching) View.GONE else View.VISIBLE }
         }
 
         val panel = card("panel", R.string.group_panel, R.drawable.ic_panel, R.string.group_panel_about)
@@ -597,7 +599,6 @@ open class MainActivity : ExtrasPage() {
         }
 
         addFun()
-        addOpenAll()
     }
 
     private fun askReset() = RuleGuard.ask(this) {

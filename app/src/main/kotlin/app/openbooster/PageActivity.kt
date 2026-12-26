@@ -171,8 +171,6 @@ abstract class PageActivity : Activity() {
      */
     private fun opened(card: View) = generateSequence(card) { it.parent as? View }.none { it.visibility == View.GONE }
 
-    /** The keys of all cards on the Settings page. */
-    protected val cards = mutableSetOf<String>()
 
     /** What to put in each card once it is opened. */
     private val waiting = mutableMapOf<Int, () -> Unit>()
@@ -267,7 +265,7 @@ abstract class PageActivity : Activity() {
     protected fun choice(
         parent: Int, title: Int, options: List<Int>,
         get: () -> Int, set: (Int) -> Unit, enabled: () -> Boolean = { true }, format: (Int) -> String,
-    ) {
+    ): Button {
         lateinit var row: Button
         val text = {
             setting(title, format(get()))
@@ -283,6 +281,7 @@ abstract class PageActivity : Activity() {
             }
             menu.showHere()
         }
+        return row
     }
 
     protected fun button(parent: Int, text: () -> CharSequence, enabled: () -> Boolean = { true }, action: () -> Unit): Button {
@@ -302,7 +301,6 @@ abstract class PageActivity : Activity() {
      * [key] is how its state is saved.
      */
     protected fun group(parent: Int, key: String, title: Int, icon: Int, summary: () -> String): Int {
-        if (parent == R.id.page_settings) cards += key
         val card = add(parent, R.layout.group)
         val head = card.findViewById<View>(R.id.group_head)
         val about = card.findViewById<TextView>(R.id.group_summary)
@@ -345,7 +343,7 @@ abstract class PageActivity : Activity() {
                 setBounds(0, 0, size, size)
             }
             row.setCompoundDrawablesRelative(null, null, dot, null)
-            setting(part.label, Theme.exact(this, part)?.let(ColorDialog::hex) ?: say(R.string.color_auto))
+            setting(part.label, Theme.exact(this, part)?.let(ColorDialog::hex) ?: say(R.string.automatic))
         }) {
             ColorDialog(this, part) { color ->
                 Theme.paint(this, part, color)
@@ -375,6 +373,9 @@ abstract class PageActivity : Activity() {
             for (view in clearer) view.visibility = if (Booster.sound.inUse.leveling == Leveling.OFF) View.VISIBLE else View.GONE
         }
     }
+
+    /** A text that is always shown, as it says how things are now or belongs to no control. See [filled]. */
+    protected fun status(parent: Int, text: Int) = note(parent, text).apply { tag = STATUS }
 
     protected fun note(parent: Int, text: Int) = (add(parent, R.layout.note) as TextView).apply { setText(say(text)) }
 
@@ -563,6 +564,7 @@ abstract class PageActivity : Activity() {
     companion object {
         /** The tag of the inside of a card. */
         const val GROUP = "group"
+        const val STATUS = "status"
         private const val HEADING_LINES = 3
         private var open = 0
         /** True while one of our own screens is showing, so the floating button can hide. */

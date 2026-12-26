@@ -38,7 +38,6 @@ Senti l'amplificazione?
 Sì
 No, cambia metodo
 Avvia il test audio
-Ferma
 Livello in tempo reale
 Originale
 Amplificato
@@ -101,7 +100,6 @@ Aggiunta da Android, non usata da questa app.
 Consigli per questo telefono
 Impostazioni dell'app
 Avvio in background
-Pulsante mobile
 Multimedia
 App in riproduzione
 Suoneria
@@ -121,7 +119,6 @@ Copia comando
 Comando copiato
 Per le app senza una scelta propria.
 Aggiungi un'app
-In riproduzione
 Come ovunque
 Mostra il pannello
 Tasti volume
@@ -161,7 +158,6 @@ Quando l'amplificazione arriva al limite
 Registra
 Ferma registrazione
 Effetto
-Nessuno
 Robot
 Profonda
 Acuta
@@ -188,12 +184,10 @@ suona insieme
 non ancora applicato
 verrà ripristinata
 Fatto
-Fatto
 Usa Shizuku
 Chiedi prima di superare +12 dB
 Amplifica
 Massimo, bassi, metodo
-Volume
 Modalità silenziosa, ampiezza dei passi
 App e strumenti
 Comandi mobili
@@ -227,15 +221,11 @@ Crema
 Il mio tema
 Sfondo e colore principale
 Sfondo
-Nero AMOLED
 Nero con schede grigie
 Grigio scuro
 Blu notte
 Verde foresta
-Prugna
 Caffè
-Chiaro
-Crema
 Colori dello sfondo, scuro
 Colori dello sfondo, chiaro
 Colore principale
@@ -267,7 +257,6 @@ Colori di pannello e pulsante (hex)
 Colori di manopole e barre (hex)
 Colori mobili e del widget (hex)
 Riporta tutti i colori ad automatico
-Automatico
 Tinta
 Intensità
 Luminosità
@@ -306,7 +295,6 @@ Apre l'app
 Apre il pannello audio
 Niente
 Silenzia o riattiva
-Mostra tutto
 Nascondi i dettagli
 Non mostrarla
 DownBooster è attivo
@@ -330,7 +318,6 @@ Scorri per i preset
 Un posto per ogni app
 Notifica
 Dimensione, pulsanti, blocco schermo
-Dimensione
 Un tocco su di essa
 Sulla schermata di blocco
 Spegni tra 30 min
@@ -411,12 +398,10 @@ Scegli un file
 Rimuovi la correzione
 Le mie cuffie
 Punto
-nessuna
 %1$d, a %2$s, %3$s
 %1$s, nota %2$s
 Aggiungi un punto
 Rimuovi questo punto
-Forma
 Campana
 Tutto ciò che è sotto
 Tutto ciò che è sopra
@@ -458,8 +443,6 @@ Due colonne su schermi larghi
 Scorri tra le schede
 Mostra prima la percentuale
 Mostra sempre i decimali
-Apri tutte le schede
-Chiudi tutte le schede
 Si apre per primo
 La prima scheda
 Grigio
@@ -494,7 +477,6 @@ Stile delle manopole
 Standard
 Anello sottile
 Neon
-Vinile
 Formaggio
 Lucertola arrotolata
 Tubo luminoso
@@ -651,7 +633,6 @@ Unisci %1$s con
 %1$s e %2$s
 Imposta solo la curva
 Imposta anche bassi e voci
-%1$s e %2$s
 Sposta su
 Sposta giù
 Sorprendimi
@@ -672,7 +653,6 @@ Codice QR di %1$s
 Come funzionano i preset
 Perché il suono è cambiato?
 Hai scelto la scena “%1$s”
-%1$s, %2$s
 Ritorno al tuo suono
 Amplificazione fino a %1$s
 Prova: %1$s
@@ -722,7 +702,6 @@ Quando un'app riproduce
 Per un tipo di suono
 Quando si collega un dispositivo
 A un'ora del giorno
-Musica
 Film e video
 Parlato
 Giochi
@@ -763,7 +742,6 @@ Il blocco bambini è attivo. Le regole aspettano.
 PIN
 Scegli un PIN
 Digita di nuovo il PIN
-Il blocco bambini è attivo
 Digita il PIN per continuare.
 Un PIN ha almeno 4 cifre.
 Il PIN non è quello.
@@ -879,7 +857,6 @@ Meno impastato %1$d%%
 Più pieno %1$d%%
 Aria
 Pulizia
-Rombo
 Registrazione vecchia
 Dettagli dei bassi
 Bassi asciutti
@@ -899,7 +876,6 @@ L'amplificazione ora è %1$s.
 Protezione dal gracchiare
 Limitatore
 Delicato
-Normale
 Forte
 Lascia spazio all'equalizzatore
 Per esperti
@@ -989,7 +965,6 @@ Piccola tastiera
 Suona qualche nota
 Suono
 Ottava
-Morbido
 Organo
 Pizzicato
 Rumore morbido

@@ -122,7 +122,7 @@ abstract class ExtrasPage : SafetyPage() {
             note(card, R.string.columns_hint)
             rebuilding(R.string.safe_meters, { Looks.safeMeters }) { Looks.safeMeters = it }
             note(card, R.string.safe_meters_hint)
-            note(card, R.string.keyboard_hint)
+            status(card, R.string.keyboard_hint)
         }
     }
 
@@ -135,14 +135,6 @@ abstract class ExtrasPage : SafetyPage() {
         toggle(look, R.string.decimals, { Looks.decimals }) {
             Looks.decimals = it
             BoosterWidget.refresh(this)
-        }
-    }
-
-    /** One button for all cards of the settings. */
-    protected fun addOpenAll() {
-        fun allOpen() = Options.openGroups.containsAll(cards)
-        button(R.id.page_settings, { say(if (allOpen()) R.string.close_all else R.string.open_all) }) {
-            Options.openGroups = if (allOpen()) Options.openGroups - cards else Options.openGroups + cards
         }
     }
 

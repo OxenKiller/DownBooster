@@ -117,7 +117,7 @@ class TogetherActivity : PageActivity() {
                 clipboard().setPrimaryClip(ClipData.newPlainText("adb", text))
                 toast(R.string.command_copied)
             }
-            .setNeutralButton(R.string.together_did_it) { _, _ ->
+            .setNeutralButton(R.string.together_done) { _, _ ->
                 // Trust Android rather than the button where it can tell us.
                 val done = changes.filter { (app, mode) -> Together.mode(this, app)?.let { it == mode } ?: true }
                 Together.record(before.filterKeys(done::containsKey))

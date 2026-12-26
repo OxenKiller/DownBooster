@@ -38,7 +38,6 @@ Je, unasikia ongezeko la sauti?
 Ndiyo
 Hapana, badilisha njia
 Anza jaribio la sauti
-Simamisha
 Kiwango cha sasa
 Asili
 Imeongezwa
@@ -101,7 +100,6 @@ Imeongezwa na Android, haitumiwi na programu hii.
 Vidokezo vya simu hii
 Mipangilio ya programu
 Kuanza chinichini
-Kitufe kinachoelea
 Media
 Programu zinazocheza
 Mlio
@@ -121,7 +119,6 @@ Nakili amri
 Amri imenakiliwa
 Kwa programu zisizo na chaguo lake.
 Ongeza programu
-Inacheza sasa
 Kama kila mahali
 Onyesha paneli
 Vitufe vya sauti
@@ -161,7 +158,6 @@ Kiwango kinapofika kikomo
 Rekodi
 Acha kurekodi
 Madoido
-Hakuna
 Roboti
 Nzito
 Nyembamba
@@ -188,12 +184,10 @@ hucheza pamoja
 bado haijatekelezwa
 itarejeshwa
 Imekamilika
-Imekamilika
 Tumia Shizuku
 Uliza kabla ya kupita +12 dB
 Kuongeza sauti
 Kiwango cha juu, besi, njia
-Sauti
 Hali ya kimya, ukubwa wa kila hatua
 Programu na zana
 Vidhibiti vinavyoelea
@@ -227,15 +221,11 @@ Krimu
 Mandhari yangu
 Mandharinyuma na rangi kuu
 Mandharinyuma
-Nyeusi ya AMOLED
 Nyeusi yenye kadi za kijivu
 Kijivu iliyokolea
 Bluu ya usiku
 Kijani ya msitu
-Plamu
 Kahawa
-Nyeupe
-Krimu
 Rangi za mandhari ya simu, nyeusi
 Rangi za mandhari ya simu, nyeupe
 Rangi kuu
@@ -267,7 +257,6 @@ Rangi za paneli na kitufe (hex)
 Rangi za vidhibiti na pau (hex)
 Rangi za kitufe na wijeti (hex)
 Rudisha rangi zote kuwa otomatiki
-Otomatiki
 Aina ya rangi
 Ukolezi
 Mwangaza
@@ -306,7 +295,6 @@ Hufungua programu
 Hufungua paneli ya sauti
 Hakuna
 Nyamazisha au rudisha media
-Onyesha kila kitu
 Ficha maelezo
 Usiionyeshe
 DownBooster imewashwa
@@ -330,7 +318,6 @@ Telezesha kubadili mpangilio
 Mahali pake kwa kila programu
 Arifa
 Ukubwa, vitufe, skrini iliyofungwa
-Ukubwa
 Ukiigusa
 Kwenye skrini iliyofungwa
 Zima baada ya dk 30
@@ -411,12 +398,10 @@ Chagua faili
 Ondoa marekebisho
 Vipokea sauti vyangu
 Nukta
-hakuna
 %1$d, kwenye %2$s, %3$s
 %1$s, noti %2$s
 Ongeza nukta
 Ondoa nukta hii
-Umbo
 Kilima
 Kila kitu chini
 Kila kitu juu
@@ -458,8 +443,6 @@ Safu mbili kwenye skrini pana
 Telezesha kati ya vichupo
 Onyesha ongezeko kwa asilimia kwanza
 Onyesha desimali za ongezeko kila wakati
-Fungua kadi zote
-Funga kadi zote
 Hufunguka kwanza
 Kichupo cha kwanza
 Kijivu
@@ -494,7 +477,6 @@ Mtindo wa vidhibiti vya duara
 Kawaida
 Pete nyembamba
 Neon
-Santuri
 Jibini
 Mjusi aliyejikunja
 Mrija unaong'aa
@@ -651,7 +633,6 @@ Changanya %1$s na
 %1$s na %2$s
 Weka mchoro wa kisawazishi tu
 Huweka pia besi na maneno
-%1$s na %2$s
 Sogeza juu
 Sogeza chini
 Nishangaze
@@ -672,7 +653,6 @@ Msimbo wa QR wa %1$s
 Jinsi mipangilio inavyofanya kazi
 Kwa nini sauti ilibadilika?
 Umechagua mazingira “%1$s”
-%1$s, %2$s
 Umerudi kwenye sauti yako
 Ongezeko hadi %1$s
 Inajaribu: %1$s
@@ -722,7 +702,6 @@ Programu inapocheza
 Kwa aina ya sauti
 Kifaa kinapounganishwa
 Saa fulani ya siku
-Muziki
 Filamu na video
 Maongezi
 Michezo
@@ -763,7 +742,6 @@ Kufuli ya watoto imewashwa. Kanuni zinasubiri.
 PIN
 Chagua PIN
 Andika PIN tena
-Kufuli ya watoto imewashwa
 Andika PIN ili kuendelea.
 PIN ina angalau tarakimu 4.
 Hiyo si PIN sahihi.
@@ -879,7 +857,6 @@ Punguza matope %1$d%%
 Jaza zaidi %1$d%%
 Hewa
 Safisha
-Ngurumo
 Rekodi ya zamani
 Maelezo ya besi
 Besi iliyobana
@@ -899,7 +876,6 @@ Ongezeko sasa ni %1$s.
 Kinga dhidi ya mikwaruzo ya sauti
 Kidhibiti kikomo
 Pole
-Kawaida
 Kubwa
 Acha nafasi ya kisawazishi
 Kwa wataalamu
@@ -989,7 +965,6 @@ Kinanda kidogo
 Cheza noti chache
 Sauti
 Oktavu
-Laini
 Ogani
 Uzi uliopigwa
 Sauti laini ya mvumo

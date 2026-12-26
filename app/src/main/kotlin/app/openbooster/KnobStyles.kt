@@ -15,7 +15,7 @@ import kotlin.math.sin
 /** How a dial is drawn. The names are saved, so keep them. */
 enum class KnobStyle(val label: Int) {
     PLAIN(R.string.knob_plain), VINTAGE(R.string.preset_old_radio), MINIMAL(R.string.knob_minimal),
-    NEON(R.string.knob_neon), RECORD(R.string.knob_record), CHEESE(R.string.knob_cheese), TUBE(R.string.knob_tube), LIZARD(R.string.knob_lizard),
+    NEON(R.string.knob_neon), RECORD(R.string.icon_record), CHEESE(R.string.knob_cheese), TUBE(R.string.knob_tube), LIZARD(R.string.knob_lizard),
 }
 
 /** Draws every [KnobStyle] but the plain one, which [KnobView] does itself. */

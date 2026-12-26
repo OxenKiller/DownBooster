@@ -38,7 +38,6 @@ Tovush kuchayganini eshityapsizmi?
 Ha
 Yoʻq, usulni almashtirish
 Tovush sinovini boshlash
-Toʻxtatish
 Hozirgi daraja
 Asl
 Kuchaytirilgan
@@ -101,7 +100,6 @@ Android qoʻshgan, bu ilova undan foydalanmaydi.
 Bu telefon uchun maslahatlar
 Ilova sozlamalari
 Fonda ishga tushish
-Suzuvchi tugma
 Media
 Ijro etayotgan ilovalar
 Jiringlash
@@ -121,7 +119,6 @@ Buyruqni nusxalash
 Buyruq nusxalandi
 Oʻz tanlovi yoʻq ilovalar uchun.
 Ilova qoʻshish
-Hozir ijro etilmoqda
 Hamma joydagidek
 Panelni koʻrsatish
 Tovush tugmalari
@@ -161,7 +158,6 @@ Kuchaytirish chegaraga yetganda
 Yozib olish
 Yozishni toʻxtatish
 Effekt
-Yoʻq
 Robot
 Yoʻgʻon
 Ingichka
@@ -188,12 +184,10 @@ birga ijro etiladi
 hali qoʻllanmagan
 tiklanadi
 Tayyor
-Tayyor
 Shizuku orqali
 +12 dB dan oshishdan oldin soʻrash
 Kuchaytirish
 Eng yuqori daraja, bas, usul
-Tovush balandligi
 Ovozsiz rejim, har bir qadam oʻlchami
 Ilovalar va vositalar
 Suzuvchi boshqaruv
@@ -227,15 +221,11 @@ Krem
 Mening mavzuim
 Fon va asosiy rang
 Fon
-AMOLED qora
 Qora, kulrang kartalar bilan
 Toʻq kulrang
 Tungi koʻk
 Oʻrmon yashili
-Olxoʻri
 Qahva
-Yorugʻ
-Krem
 Fon rasmi ranglari, qorongʻi
 Fon rasmi ranglari, yorugʻ
 Asosiy rang
@@ -267,7 +257,6 @@ Panel va tugma ranglari (hex)
 Regulyator va ustun ranglari (hex)
 Suzuvchi tugma va vidjet ranglari (hex)
 Barcha ranglarni avtomatikka qaytarish
-Avtomatik
 Rang tusi
 Toʻyinganlik
 Yorqinlik
@@ -306,7 +295,6 @@ Ilovani ochadi
 Tovush panelini ochadi
 Hech narsa
 Mediani oʻchirish yoki yoqish
-Hammasini koʻrsatish
 Tafsilotlarni yashirish
 Umuman koʻrsatmaslik
 DownBooster yoqilgan
@@ -330,7 +318,6 @@ Sozlama uchun surish
 Har ilovada oʻz joyi
 Bildirishnoma
 Oʻlcham, tugmalar, qulf ekrani
-Oʻlcham
 Unga bosilganda
 Qulf ekranida
 30 daq keyin oʻchish
@@ -411,12 +398,10 @@ Fayl tanlash
 Tuzatishni olib tashlash
 Quloqchinim
 Nuqta
-yoʻq
 %1$d, joyi %2$s, %3$s
 %1$s, %2$s notasi
 Nuqta qoʻshish
 Bu nuqtani olib tashlash
-Shakl
 Tepalik
 Pastidagi hammasi
 Ustidagi hammasi
@@ -458,8 +443,6 @@ Keng ekranda ikki ustun
 Surib varaq almashtirish
 Kuchaytirishni avval foizda koʻrsatish
 Kuchaytirish kasrlarini doim koʻrsatish
-Barcha kartalarni ochish
-Barcha kartalarni yopish
 Birinchi ochiladi
 Birinchi varaq
 Kulrang
@@ -494,7 +477,6 @@ Regulyatorlar uslubi
 Oddiy
 Ingichka halqa
 Neon
-Plastinka
 Pishloq
 Gʻujanak kaltakesak
 Yonuvchi naycha
@@ -651,7 +633,6 @@ Boshqa sozlama bilan aralashtirish
 %1$s va %2$s
 Faqat ekvalayzer chizigʻini sozlash
 Bas va ovozlarni ham sozlaydi
-%1$s va %2$s
 Yuqoriga surish
 Pastga surish
 Ajablantiring
@@ -672,7 +653,6 @@ Matnni ulashish
 Sozlamalar qanday ishlaydi
 Tovush nega oʻzgardi?
 Siz “%1$s” sahnasini tanladingiz
-%1$s, %2$s
 Oʻz tovushingizga qaytildi
 %1$s gacha kuchaytirish
 Sinab koʻrilmoqda: %1$s
@@ -722,7 +702,6 @@ Ilova ijro etganda
 Tovush turi uchun
 Qurilma ulanganda
 Kunning maʼlum vaqtida
-Musiqa
 Film va videolar
 Nutq
 Oʻyinlar
@@ -763,7 +742,6 @@ Bolalar qulfi yoqiq. Qoidalar kutadi.
 PIN
 PIN tanlang
 PINni qayta kiriting
-Bolalar qulfi yoqilgan
 Davom etish uchun PINni kiriting.
 PIN kamida 4 ta raqamdan iborat.
 PIN notoʻgʻri.
@@ -879,7 +857,6 @@ Boʻgʻiqlik %1$d%% kamroq
 %1$d%% toʻlaroq
 Havo
 Tozalash
-Guvillash
 Eski yozuv
 Bas tafsilotlari
 Zich bas
@@ -899,7 +876,6 @@ Kuchaytirish hozir %1$s.
 Shitirlashdan himoya
 Cheklagich
 Mayin
-Oddiy
 Baland
 Ekvalayzerga joy ochish
 Mutaxassislar uchun
@@ -989,7 +965,6 @@ Kichik klaviatura
 Bir necha nota chaling
 Tovush
 Oktava
-Mayin
 Organ
 Chertma tor
 Mayin shovqin

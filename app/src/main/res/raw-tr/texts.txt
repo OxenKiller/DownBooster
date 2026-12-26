@@ -38,7 +38,6 @@ Güçlendirmeyi duyabiliyor musunuz?
 Evet
 Hayır, yöntemi değiştir
 Ses testini başlat
-Durdur
 Anlık düzey
 Orijinal
 Güçlendirilmiş
@@ -101,7 +100,6 @@ Android tarafından eklenir, bu uygulama kullanmaz.
 Bu telefon için ipuçları
 Uygulama ayarları
 Arka planda başlatma
-Kayan düğme
 Medya
 Çalan uygulamalar
 Zil sesi
@@ -121,7 +119,6 @@ Komutu kopyala
 Komut kopyalandı
 Kendi seçimi olmayan uygulamalar için.
 Uygulama ekle
-Şimdi çalıyor
 Her yerdeki gibi
 Paneli göster
 Ses tuşları
@@ -161,7 +158,6 @@ Güçlendirme sınırına ulaştığında
 Ses kaydet
 Kaydı durdur
 Efekt
-Yok
 Robot
 Kalın
 İnce
@@ -188,12 +184,10 @@ birlikte çalıyor
 henüz uygulanmadı
 geri yüklenecek
 Bitti
-Bitti
 Shizuku'yu kullan
 +12 dB üzerine çıkmadan önce sor
 Güçlendirme
 Sınır, bas, yöntem
-Ses düzeyi
 Sessiz mod, her adımın boyutu
 Uygulamalar ve araçlar
 Kayan denetimler
@@ -227,15 +221,11 @@ Krem
 Temam
 Arka plan ve ana renk
 Arka plan
-AMOLED siyahı
 Gri kartlı siyah
 Koyu gri
 Gece mavisi
 Orman yeşili
-Erik
 Kahve
-Açık renk
-Krem
 Duvar kâğıdı renkleri, koyu
 Duvar kâğıdı renkleri, açık
 Ana renk
@@ -267,7 +257,6 @@ Panel ve düğme renkleri (hex)
 Kadran ve çubuk renkleri (hex)
 Kayan düğme ve widget renkleri (hex)
 Tüm renkleri otomatiğe döndür
-Otomatik
 Renk tonu
 Yoğunluk
 Parlaklık
@@ -306,7 +295,6 @@ Uygulamayı açar
 Ses panelini açar
 Hiçbir şey
 Medyayı sustur veya aç
-Her şeyi göster
 Ayrıntıları gizle
 Hiç gösterme
 DownBooster açık
@@ -330,7 +318,6 @@ Hazır ayar için kaydır
 Her uygulamada ayrı yer
 Bildirim
 Boyut, düğmeler, kilit ekranı
-Boyut
 Üzerine dokununca
 Kilit ekranında
 30 dk sonra kapan
@@ -411,12 +398,10 @@ Dosya seç
 Düzeltmeyi kaldır
 Kulaklığım
 Nokta
-yok
 %1$d, konum %2$s, %3$s
 %1$s, %2$s notası
 Nokta ekle
 Bu noktayı kaldır
-Şekil
 Tepe
 Altındaki her şey
 Üstündeki her şey
@@ -458,8 +443,6 @@ Geniş ekranda iki sütun
 Kaydırarak sekme değiştir
 Güçlendirmeyi önce yüzde olarak göster
 Güçlendirmede ondalıkları hep göster
-Tüm kartları aç
-Tüm kartları kapat
 İlk açılan
 İlk sekme
 Gri
@@ -494,7 +477,6 @@ Kadran stili
 Standart
 İnce halka
 Neon
-Plak
 Peynir
 Kıvrılmış kertenkele
 Parlayan tüp
@@ -651,7 +633,6 @@ Başka hazır ayarla karıştır
 %1$s ve %2$s
 Yalnızca ekolayzer eğrisini ayarla
 Bas ve sesleri de ayarlar
-%1$s ve %2$s
 Yukarı taşı
 Aşağı taşı
 Şaşırt beni
@@ -672,7 +653,6 @@ Metni paylaş
 Hazır ayarlar nasıl çalışır
 Ses neden değişti?
 “%1$s” sahnesini seçtiniz
-%1$s, %2$s
 Kendi sesinize dönüldü
 Güçlendirme %1$s zamanına kadar
 Deneniyor: %1$s
@@ -722,7 +702,6 @@ Bir uygulama çalarken
 Bir ses türü için
 Bir cihaz bağlanınca
 Günün belli bir saatinde
-Müzik
 Film ve video
 Konuşma
 Oyunlar
@@ -763,7 +742,6 @@ Güçlendirmeyi sınırla, isterseniz PIN ile
 PIN
 PIN belirleyin
 PIN'i tekrar yazın
-Çocuk kilidi açık
 Devam etmek için PIN'i yazın.
 PIN en az 4 rakamdır.
 PIN yanlış.
@@ -879,7 +857,6 @@ Dolgunluk
 %%%1$d daha dolgun
 Hava
 Temizle
-Gümbürtü
 Eski kayıt
 Bas ayrıntıları
 Sıkı bas
@@ -899,7 +876,6 @@ Güçlendirme şimdi %1$s.
 Cızırtıya karşı koruma
 Sınırlayıcı
 Yumuşak
-Normal
 Yüksek
 Ekolayzere yer aç
 Uzmanlar için
@@ -989,7 +965,6 @@ Küçük klavye
 Birkaç nota çalın
 Ses
 Oktav
-Yumuşak
 Org
 Tel çekme
 Yumuşak gürültü

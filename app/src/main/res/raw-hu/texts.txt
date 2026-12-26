@@ -38,7 +38,6 @@ Hallod az erősítést?
 Igen
 Nem, legyen más mód
 Hangteszt indítása
-Leállítás
 Élő szint
 Eredeti
 Erősített
@@ -101,7 +100,6 @@ Az Android adta hozzá, ez az alkalmazás nem használja.
 Tippek ehhez a telefonhoz
 Alkalmazásbeállítások
 Indítás háttérben
-Lebegő gomb
 Média
 Lejátszó alkalmazások
 Csengő
@@ -121,7 +119,6 @@ Parancs másolása
 Parancs másolva
 Azokhoz, amelyekhez nem választottál semmit.
 Alkalmazás hozzáadása
-Most szól
 Mint mindenhol
 Panel megjelenítése
 Hangerőgombok
@@ -161,7 +158,6 @@ Amikor az erősítés eléri a határát
 Felvétel
 Felvétel leállítása
 Effekt
-Nincs
 Robot
 Mély
 Magas
@@ -188,12 +184,10 @@ együtt szól
 még nincs alkalmazva
 visszaáll
 Kész
-Kész
 Shizuku használata
 Kérdezzen +12 dB fölött
 Erősítés
 Maximum, basszus, mód
-Hangerő
 Néma mód, lépések mérete
 Alkalmazások és eszközök
 Lebegő vezérlők
@@ -227,15 +221,11 @@ Krém
 Saját témám
 Háttér és fő szín
 Háttér
-AMOLED fekete
 Fekete szürke kártyákkal
 Sötétszürke
 Éjkék
 Erdőzöld
-Szilva
 Kávé
-Világos
-Krém
 Háttérkép színei, sötét
 Háttérkép színei, világos
 Fő szín
@@ -267,7 +257,6 @@ Panel és gomb színei (hex)
 Tárcsák és sávok színei (hex)
 Lebegő elemek és modul színei (hex)
 Minden szín vissza automatikusra
-Automatikus
 Színárnyalat
 Telítettség
 Fényerő
@@ -306,7 +295,6 @@ Megnyitja az appot
 Megnyitja a hangpanelt
 Semmi
 Média némítása vagy visszakapcsolása
-Minden megjelenítése
 Részletek elrejtése
 Ne jelenjen meg
 A DownBooster be van kapcsolva
@@ -330,7 +318,6 @@ Húzás a hangzásokhoz
 Saját hely minden appban
 Értesítés
 Méret, gombok, zárképernyő
-Méret
 Koppintás rá
 A zárképernyőn
 Ki 30 perc múlva
@@ -411,12 +398,10 @@ Fájl választása
 Korrekció eltávolítása
 Saját fejhallgatóm
 Pont
-nincs
 %1$d, itt: %2$s, %3$s
 %1$s, hang: %2$s
 Pont hozzáadása
 Pont eltávolítása
-Forma
 Domb
 Minden ez alatt
 Minden e fölött
@@ -458,8 +443,6 @@ Két oszlop széles képernyőn
 Lapváltás húzással
 Az erősítés először százalékban
 Az erősítés mindig tizedesekkel
-Minden kártya kinyitása
-Minden kártya becsukása
 Ezzel indul
 Az első lap
 Szürke
@@ -494,7 +477,6 @@ Tárcsák stílusa
 Normál
 Vékony gyűrű
 Neon
-Bakelitlemez
 Sajt
 Összekunkorodott gyík
 Izzó cső
@@ -651,7 +633,6 @@ Keverés: %1$s és…
 %1$s és %2$s
 Csak a hangszíngörbét állítja
 Basszust és beszédet is állít
-%1$s és %2$s
 Feljebb
 Lejjebb
 Lepj meg
@@ -672,7 +653,6 @@ QR-kód: %1$s
 Így működnek a hangzások
 Miért változott a hang?
 A(z) „%1$s” jelenetet választottad
-%1$s, %2$s
 Vissza a saját hangodra
 Erősítés eddig: %1$s
 Kipróbálás: %1$s
@@ -722,7 +702,6 @@ Amikor egy app szól
 Egy hangfajtánál
 Amikor csatlakozik egy eszköz
 A nap egy adott idejében
-Zene
 Filmek és videók
 Beszéd
 Játékok
@@ -763,7 +742,6 @@ A gyerekzár be van kapcsolva. A szabályok várnak.
 PIN
 Válassz PIN-kódot
 Írd be újra a PIN-kódot
-A gyerekzár be van kapcsolva
 A folytatáshoz írd be a PIN-kódot.
 A PIN legalább 4 számjegyű.
 Ez nem a jó PIN.
@@ -879,7 +857,6 @@ Kevésbé tompa %1$d%%
 Teltebb %1$d%%
 Levegő
 Tisztítás
-Dübörgés
 Régi felvétel
 Basszus részletei
 Feszes basszus
@@ -899,7 +876,6 @@ Az erősítés most %1$s.
 Védelem a recsegés ellen
 Limiter
 Enyhe
-Normál
 Hangos
 Hely a hangszínszabályzónak
 Haladóknak
@@ -989,7 +965,6 @@ Kis billentyűzet
 Játssz néhány hangot
 Hangzás
 Oktáv
-Lágy
 Orgona
 Pengetett
 Lágy zaj

@@ -38,7 +38,6 @@ Slyšíte zesílení?
 Ano
 Ne, změnit metodu
 Spustit test zvuku
-Zastavit
 Aktuální úroveň
 Originál
 Zesílené
@@ -101,7 +100,6 @@ Přidal Android, aplikace ho nepoužívá.
 Tipy pro tento telefon
 Nastavení aplikace
 Spouštění na pozadí
-Plovoucí tlačítko
 Média
 Hrající aplikace
 Vyzvánění
@@ -121,7 +119,6 @@ Kopírovat příkaz
 Příkaz zkopírován
 Pro aplikace bez vlastní volby.
 Přidat aplikaci
-Právě hraje
 Jako všude
 Zobrazit panel
 Tlačítka hlasitosti
@@ -161,7 +158,6 @@ Když zesílení dosáhne limitu
 Nahrát
 Zastavit nahrávání
 Efekt
-Žádný
 Robot
 Hluboký
 Vysoký
@@ -188,12 +184,10 @@ hraje souběžně
 zatím nepoužito
 bude obnoveno
 Hotovo
-Hotovo
 Použít Shizuku
 Ptát se před překročením +12 dB
 Zesílení
 Maximum, basy, metoda
-Hlasitost
 Tichý režim, velikost kroků
 Aplikace a nástroje
 Plovoucí ovládání
@@ -227,15 +221,11 @@ Krémová
 Můj motiv
 Pozadí a hlavní barva
 Pozadí
-Černá AMOLED
 Černé se šedými kartami
 Tmavě šedé
 Půlnoční modrá
 Lesní zelená
-Švestka
 Káva
-Světlý
-Krémová
 Barvy tapety, tmavé
 Barvy tapety, světlé
 Hlavní barva
@@ -267,7 +257,6 @@ Barvy panelu a tlačítka (hex)
 Barvy ovladačů a lišt (hex)
 Barvy tlačítka a widgetu (hex)
 Vrátit všechny barvy na automatické
-Automatická
 Tón
 Sytost
 Jas
@@ -306,7 +295,6 @@ Otevře aplikaci
 Otevře panel zvuku
 Nic
 Ztlumit nebo zapnout média
-Zobrazit vše
 Skrýt podrobnosti
 Nezobrazovat
 DownBooster je zapnutý
@@ -330,7 +318,6 @@ Přejetí pro předvolby
 Vlastní místo v každé aplikaci
 Oznámení
 Velikost, tlačítka, zamykací obrazovka
-Velikost
 Klepnutí na něj
 Na zamykací obrazovce
 Vypnout za 30 min
@@ -411,12 +398,10 @@ Vybrat soubor
 Odstranit korekci
 Moje sluchátka
 Bod
-žádná
 %1$d, na %2$s, %3$s
 %1$s, tón %2$s
 Přidat bod
 Odstranit tento bod
-Tvar
 Kopec
 Vše pod
 Vše nad
@@ -458,8 +443,6 @@ Dva sloupce na širokých displejích
 Přejíždět mezi kartami
 Nejdřív zesílení v procentech
 Vždy ukazovat desetiny zesílení
-Rozbalit všechny karty
-Sbalit všechny karty
 Otevře se první
 První karta
 Šedá
@@ -494,7 +477,6 @@ Styl ovladačů
 Standardní
 Tenký prstenec
 Neon
-Deska
 Sýr
 Stočený ještěr
 Zářící trubice
@@ -651,7 +633,6 @@ Smíchat %1$s s
 %1$s a %2$s
 Nastavit jen křivku ekvalizéru
 Nastaví i basy a hlasy
-%1$s a %2$s
 Posunout nahoru
 Posunout dolů
 Překvapte mě
@@ -672,7 +653,6 @@ QR kód: %1$s
 Jak fungují předvolby
 Proč se zvuk změnil?
 Zvolili jste scénu „%1$s“
-%1$s, %2$s
 Zpět na váš zvuk
 Zesílení do %1$s
 Zkouší se: %1$s
@@ -722,7 +702,6 @@ Když hraje aplikace
 Pro druh zvuku
 Když se připojí zařízení
 V určitou denní dobu
-Hudba
 Filmy a videa
 Řeč
 Hry
@@ -763,7 +742,6 @@ Dětský zámek je zapnutý. Pravidla čekají.
 PIN
 Zvolte PIN
 Zadejte PIN znovu
-Dětský zámek je zapnutý
 Pro pokračování zadejte PIN.
 PIN má aspoň 4 číslice.
 To není správný PIN.
@@ -879,7 +857,6 @@ Méně zahuhlané %1$d %%
 Plnější %1$d %%
 Vzdušnost
 Vyčistit
-Dunění
 Stará nahrávka
 Detaily basů
 Pevné basy
@@ -899,7 +876,6 @@ Zesílení je teď %1$s.
 Ochrana proti praskání
 Limiter
 Jemný
-Normální
 Hlasitý
 Udělat místo pro ekvalizér
 Pro odborníky
@@ -989,7 +965,6 @@ Malá klaviatura
 Zahrajte si pár tónů
 Zvuk
 Oktáva
-Jemný
 Varhany
 Drnkaná struna
 Jemný šum

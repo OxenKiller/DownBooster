@@ -38,7 +38,6 @@ Hoor je de versterking?
 Ja
 Nee, andere methode
 Geluidstest starten
-Stoppen
 Live niveau
 Origineel
 Versterkt
@@ -101,7 +100,6 @@ Toegevoegd door Android, niet gebruikt door deze app.
 Tips voor deze telefoon
 App-instellingen
 Starten op achtergrond
-Zwevende knop
 Media
 Spelende apps
 Beltoon
@@ -121,7 +119,6 @@ Opdracht kopiëren
 Opdracht gekopieerd
 Voor apps zonder eigen keuze.
 App toevoegen
-Speelt nu
 Zoals overal
 Paneel tonen
 Volumeknoppen
@@ -161,7 +158,6 @@ Als de versterking de grens bereikt
 Opnemen
 Opname stoppen
 Effect
-Geen
 Robot
 Laag
 Hoog
@@ -188,12 +184,10 @@ speelt mee
 nog niet toegepast
 wordt hersteld
 Klaar
-Klaar
 Shizuku gebruiken
 Vragen voordat je boven +12 dB gaat
 Versterking
 Maximum, bas, methode
-Volume
 Stille modus, grootte van elke stap
 Apps en hulpmiddelen
 Zwevende bediening
@@ -227,15 +221,11 @@ Crème
 Mijn thema
 Achtergrond en hoofdkleur
 Achtergrond
-AMOLED-zwart
 Zwart met grijze kaarten
 Donkergrijs
 Middernachtblauw
 Bosgroen
-Pruim
 Koffie
-Licht
-Crème
 Achtergrondkleuren, donker
 Achtergrondkleuren, licht
 Hoofdkleur
@@ -267,7 +257,6 @@ Kleuren van paneel en knop (hex)
 Kleuren van draaiknoppen en balken (hex)
 Zwevende en widgetkleuren (hex)
 Alle kleuren weer automatisch
-Automatisch
 Kleurtoon
 Verzadiging
 Helderheid
@@ -306,7 +295,6 @@ Opent de app
 Opent het geluidspaneel
 Niets
 Media dempen of niet
-Alles tonen
 Details verbergen
 Niet tonen
 DownBooster staat aan
@@ -330,7 +318,6 @@ Vegen voor presets
 Eigen plek per app
 Melding
 Grootte, knoppen, vergrendelscherm
-Grootte
 Een tik erop
 Op het vergrendelscherm
 Uit over 30 min
@@ -411,12 +398,10 @@ Bestand kiezen
 Correctie verwijderen
 Mijn koptelefoon
 Punt
-geen
 %1$d, op %2$s, %3$s
 %1$s, noot %2$s
 Punt toevoegen
 Dit punt verwijderen
-Vorm
 Heuvel
 Alles eronder
 Alles erboven
@@ -458,8 +443,6 @@ Twee kolommen op brede schermen
 Vegen tussen tabbladen
 Versterking eerst in procenten tonen
 Altijd decimalen van de versterking tonen
-Alle kaarten openen
-Alle kaarten sluiten
 Opent eerst
 Het eerste tabblad
 Grijs
@@ -494,7 +477,6 @@ Stijl van de draaiknoppen
 Standaard
 Dunne ring
 Neon
-Vinylplaat
 Kaas
 Opgerolde hagedis
 Lichtbuis
@@ -651,7 +633,6 @@ Mengen met een andere preset
 %1$s en %2$s
 Alleen de equalizercurve instellen
 Stelt ook bas en stemmen in
-%1$s en %2$s
 Omhoog
 Omlaag
 Verras me
@@ -672,7 +653,6 @@ QR-code van %1$s
 Hoe presets werken
 Waarom is het geluid veranderd?
 Je koos de scène “%1$s”
-%1$s, %2$s
 Terug naar je eigen geluid
 Versterken tot %1$s
 Uitproberen: %1$s
@@ -722,7 +702,6 @@ Als een app speelt
 Voor een soort geluid
 Als een apparaat verbonden is
 Op een tijdstip
-Muziek
 Films en video's
 Spraak
 Spellen
@@ -763,7 +742,6 @@ Het kinderslot staat aan. Regels wachten.
 PIN
 Kies een PIN
 Typ de PIN nog eens
-Het kinderslot staat aan
 Typ de PIN om door te gaan.
 Een PIN heeft minstens 4 cijfers.
 Dat is niet de PIN.
@@ -879,7 +857,6 @@ Minder modderig %1$d%%
 Voller %1$d%%
 Lucht
 Opschonen
-Gerommel
 Oude opname
 Basdetails
 Strakke bas
@@ -899,7 +876,6 @@ De versterking is nu %1$s.
 Bescherming tegen kraken
 Limiter
 Mild
-Normaal
 Luid
 Ruimte maken voor de equalizer
 Voor experts
@@ -989,7 +965,6 @@ Klein klavier
 Speel een paar noten
 Klank
 Octaaf
-Zacht
 Orgel
 Getokkeld
 Zachte ruis

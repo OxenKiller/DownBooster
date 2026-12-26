@@ -38,7 +38,6 @@ Hör du förstärkningen?
 Ja
 Nej, byt metod
 Starta ljudtestet
-Stoppa
 Nivå just nu
 Original
 Förstärkt
@@ -101,7 +100,6 @@ Tillagd av Android, används inte av appen.
 Tips för den här telefonen
 Appinställningar
 Bakgrundsstart
-Flytande knapp
 Media
 Appar som spelar
 Ringsignal
@@ -121,7 +119,6 @@ Kopiera kommando
 Kommandot har kopierats
 För appar utan eget val.
 Lägg till en app
-Spelas nu
 Som överallt
 Visa panelen
 Volymknappar
@@ -161,7 +158,6 @@ När förstärkningen når sin gräns
 Spela in
 Stoppa inspelningen
 Effekt
-Ingen
 Robot
 Mörk
 Ljus
@@ -188,12 +184,10 @@ spelar samtidigt
 inte verkställt än
 kommer att återställas
 Klar
-Klar
 Använd Shizuku
 Fråga innan +12 dB överskrids
 Förstärkning
 Max, bas, metod
-Volym
 Tyst läge, stegens storlek
 Appar och verktyg
 Flytande kontroller
@@ -227,15 +221,11 @@ Kräm
 Mitt tema
 Bakgrund och huvudfärg
 Bakgrund
-AMOLED-svart
 Svart med grå kort
 Mörkgrå
 Midnattsblå
 Skogsgrön
-Plommon
 Kaffe
-Ljust
-Kräm
 Bakgrundsbildens färger, mörkt
 Bakgrundsbildens färger, ljust
 Huvudfärg
@@ -267,7 +257,6 @@ Färger för panel och knapp (hex)
 Färger för rattar och staplar (hex)
 Färger för flytande knapp och widget (hex)
 Återställ alla färger till automatiska
-Automatisk
 Kulör
 Mättnad
 Ljusstyrka
@@ -306,7 +295,6 @@ Detaljerad
 Öppnar ljudpanelen
 Ingenting
 Ljud av eller på för media
-Visa allt
 Dölj detaljerna
 Visa den inte
 DownBooster är på
@@ -330,7 +318,6 @@ Svep för förinställningar
 Egen plats för varje app
 Avisering
 Storlek, knappar, låsskärm
-Storlek
 Ett tryck på den
 På låsskärmen
 Av om 30 min
@@ -411,12 +398,10 @@ Välj en fil
 Ta bort korrigeringen
 Mina hörlurar
 Punkt
-ingen
 %1$d, vid %2$s, %3$s
 %1$s, ton %2$s
 Lägg till en punkt
 Ta bort den här punkten
-Form
 Kulle
 Allt under
 Allt över
@@ -458,8 +443,6 @@ Två kolumner på breda skärmar
 Svep mellan flikar
 Visa förstärkningen i procent först
 Visa alltid decimaler för förstärkningen
-Öppna alla kort
-Stäng alla kort
 Öppnas först
 Den första fliken
 Grått
@@ -494,7 +477,6 @@ Rattarnas stil
 Standard
 Tunn ring
 Neon
-Vinylskiva
 Ost
 Hoprullad ödla
 Glödande rör
@@ -651,7 +633,6 @@ Blanda %1$s med
 %1$s och %2$s
 Ställer bara in equalizerkurvan
 Ställer även in bas och röster
-%1$s och %2$s
 Flytta upp
 Flytta ned
 Överraska mig
@@ -672,7 +653,6 @@ QR-kod för %1$s
 Så fungerar förinställningar
 Varför ändrades ljudet?
 Du valde scenen ”%1$s”
-%1$s, %2$s
 Tillbaka till ditt eget ljud
 Förstärkning till %1$s
 Provar: %1$s
@@ -722,7 +702,6 @@ När en app spelar
 För en typ av ljud
 När en enhet är ansluten
 Vid en tid på dygnet
-Musik
 Filmer och videor
 Tal
 Spel
@@ -763,7 +742,6 @@ Barnlåset är på. Reglerna väntar.
 PIN
 Välj en PIN
 Skriv PIN-koden igen
-Barnlåset är på
 Skriv PIN-koden för att fortsätta.
 En PIN har minst 4 siffror.
 Det är inte rätt PIN.
@@ -879,7 +857,6 @@ Mindre grumlig %1$d%%
 Fylligare %1$d%%
 Luft
 Rensa upp
-Muller
 Gammal inspelning
 Basdetaljer
 Stram bas
@@ -899,7 +876,6 @@ Förstärkningen är nu %1$s.
 Skydd mot sprakande
 Limiter
 Mild
-Normal
 Stark
 Ge plats åt equalizern
 För experter
@@ -989,7 +965,6 @@ Litet klaviatur
 Spela några toner
 Klang
 Oktav
-Mjukt
 Orgel
 Knäppt
 Mjukt brus

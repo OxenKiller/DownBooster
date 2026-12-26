@@ -38,7 +38,6 @@ Entendez-vous l'amplification ?
 Oui
 Non, changer de méthode
 Lancer le test sonore
-Arrêter
 Niveau en direct
 Original
 Amplifié
@@ -101,7 +100,6 @@ Ajoutée par Android, non utilisée par cette appli.
 Conseils pour ce téléphone
 Paramètres de l'appli
 Démarrage en arrière-plan
-Bouton flottant
 Multimédia
 Applis en lecture
 Sonnerie
@@ -121,7 +119,6 @@ Copier la commande
 Commande copiée
 Pour les applis sans choix propre.
 Ajouter une appli
-En cours de lecture
 Comme partout
 Afficher le panneau
 Touches de volume
@@ -161,7 +158,6 @@ Quand l'amplification atteint sa limite
 Enregistrer le son
 Arrêter l'enregistrement
 Effet
-Aucun
 Robot
 Grave
 Aiguë
@@ -188,12 +184,10 @@ joue en même temps
 pas encore appliqué
 sera rétabli
 Terminé
-Terminé
 Utiliser Shizuku
 Demander avant de dépasser +12 dB
 Amplification
 Maximum, basses, méthode
-Volume
 Mode silencieux, taille de chaque pas
 Applis et outils
 Commandes flottantes
@@ -227,15 +221,11 @@ Crème
 Mon thème
 Fond et couleur principale
 Fond
-Noir AMOLED
 Noir avec cartes grises
 Gris foncé
 Bleu nuit
 Vert forêt
-Prune
 Café
-Clair
-Crème
 Couleurs du fond d'écran, sombre
 Couleurs du fond d'écran, clair
 Couleur principale
@@ -267,7 +257,6 @@ Couleurs du panneau et du bouton (hex)
 Couleurs des cadrans et barres (hex)
 Couleurs flottantes et du widget (hex)
 Remettre toutes les couleurs en automatique
-Automatique
 Teinte
 Intensité
 Luminosité
@@ -306,7 +295,6 @@ Ouvre l'appli
 Ouvre le panneau de son
 Rien
 Couper ou rétablir le son
-Tout afficher
 Masquer les détails
 Ne pas afficher
 DownBooster est activé
@@ -330,7 +318,6 @@ Glisser pour les préréglages
 Une place pour chaque appli
 Notification
 Taille, boutons, écran verrouillé
-Taille
 Une touche dessus
 Sur l'écran verrouillé
 Arrêt dans 30 min
@@ -411,12 +398,10 @@ Choisir un fichier
 Retirer la correction
 Mon casque
 Point
-aucune
 %1$d, à %2$s, %3$s
 %1$s, note %2$s
 Ajouter un point
 Retirer ce point
-Forme
 Cloche
 Tout ce qui est en dessous
 Tout ce qui est au-dessus
@@ -458,8 +443,6 @@ Deux colonnes sur écran large
 Glisser entre les onglets
 Amplification d'abord en pourcentage
 Toujours afficher les décimales
-Ouvrir toutes les cartes
-Fermer toutes les cartes
 S'ouvre en premier
 Le premier onglet
 Gris
@@ -494,7 +477,6 @@ Style des cadrans
 Standard
 Anneau fin
 Néon
-Vinyle
 Fromage
 Lézard enroulé
 Tube lumineux
@@ -651,7 +633,6 @@ Mélanger %1$s avec
 %1$s et %2$s
 Régler seulement la courbe
 Règle aussi basses et voix
-%1$s et %2$s
 Monter
 Descendre
 Surprenez-moi
@@ -672,7 +653,6 @@ Code QR de %1$s
 Comment marchent les préréglages
 Pourquoi le son a-t-il changé ?
 Vous avez choisi la scène « %1$s »
-%1$s, %2$s
 Retour à votre propre son
 Amplification jusqu'à %1$s
 Essai : %1$s
@@ -722,7 +702,6 @@ Quand une appli joue
 Pour un type de son
 Quand un appareil est connecté
 À une heure de la journée
-Musique
 Films et vidéos
 Paroles
 Jeux
@@ -763,7 +742,6 @@ Le verrou enfant est activé. Les règles attendent.
 PIN
 Choisissez un PIN
 Saisissez à nouveau le PIN
-Le verrou enfant est activé
 Saisissez le PIN pour continuer.
 Un PIN comporte au moins 4 chiffres.
 Ce n'est pas le PIN.
@@ -879,7 +857,6 @@ Moins brouillé %1$d%%
 Plus plein %1$d%%
 Air
 Nettoyage
-Grondement
 Vieil enregistrement
 Détails des basses
 Basses fermes
@@ -899,7 +876,6 @@ L'amplification est maintenant de %1$s.
 Protection contre les grésillements
 Limiteur
 Doux
-Normal
 Fort
 Faire de la place pour l'égaliseur
 Pour les experts
@@ -989,7 +965,6 @@ Petit clavier
 Jouer quelques notes
 Son
 Octave
-Doux
 Orgue
 Corde pincée
 Bruit doux

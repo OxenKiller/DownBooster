@@ -36,7 +36,7 @@ class ControlsActivity : PageActivity() {
 
         val notes = group(page, "note", R.string.controls_note, R.drawable.ic_notification) { say(R.string.controls_note_about) }
         whenOpen(notes) {
-            pick(notes, R.string.note_style, NoteStyle.entries, { Controls.noteStyle }, { Controls.noteStyle = it }) { it.label }
+            pick(notes, R.string.look_size, NoteStyle.entries, { Controls.noteStyle }, { Controls.noteStyle = it }) { it.label }
             pick(notes, R.string.note_tap, NoteTap.entries, { Controls.noteTap }, { Controls.noteTap = it }) { it.label }
             pick(notes, R.string.note_lock, LockScreen.entries, { Controls.lockScreen }, { Controls.lockScreen = it }) { it.label }
             note(notes, R.string.note_lock_hint)

@@ -144,7 +144,7 @@ object RuleGuard {
             val seconds = (waitUntil - now + 999) / 1000
             return Toast.makeText(screen, screen.say(R.string.pin_wait, seconds.toInt()), Toast.LENGTH_LONG).show()
         }
-        askPin(screen, R.string.pin_enter, R.string.pin_enter_about) { pin ->
+        askPin(screen, R.string.child_on, R.string.pin_enter_about) { pin ->
             childTries += 1 // First, so that closing the app doesn't make it free.
             if (childTries >= FREE_TRIES) waitUntil = SystemClock.elapsedRealtime() + WAIT_MS
             thread {

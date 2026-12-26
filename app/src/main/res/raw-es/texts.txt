@@ -38,7 +38,6 @@ En uso: %1$s.
 Sí
 No, cambiar de método
 Iniciar la prueba de sonido
-Detener
 Nivel actual
 Original
 Reforzado
@@ -101,7 +100,6 @@ Añadido por Android; esta app no lo usa.
 Consejos para este teléfono
 Ajustes de la app
 Inicio en segundo plano
-Botón flotante
 Multimedia
 Apps sonando
 Tono
@@ -121,7 +119,6 @@ Copiar comando
 Comando copiado
 Para las apps sin una elección propia.
 Añadir una app
-Sonando ahora
 Como en todo
 Mostrar el panel
 Teclas de volumen
@@ -161,7 +158,6 @@ Al llegar al límite del refuerzo
 Grabar
 Detener la grabación
 Efecto
-Ninguno
 Robot
 Grave
 Agudo
@@ -188,12 +184,10 @@ suena a la vez
 sin aplicar
 se restaurará
 Hecho
-Hecho
 Usar Shizuku
 Preguntar antes de pasar de +12 dB
 Refuerzo
 Máximo, graves, método
-Volumen
 Modo silencio, tamaño de cada paso
 Apps y herramientas
 Controles flotantes
@@ -227,15 +221,11 @@ Crema
 Mi tema
 Fondo y color principal
 Fondo
-Negro AMOLED
 Negro con tarjetas grises
 Gris oscuro
 Azul medianoche
 Verde bosque
-Ciruela
 Café
-Claro
-Crema
 Colores del fondo de pantalla, oscuro
 Colores del fondo de pantalla, claro
 Color principal
@@ -267,7 +257,6 @@ Colores del panel y del botón (hex)
 Colores de diales y barras (hex)
 Colores flotantes y del widget (hex)
 Todos los colores en automático
-Automático
 Tono
 Intensidad
 Brillo
@@ -306,7 +295,6 @@ Abre la app
 Abre el panel de sonido
 Nada
 Silenciar o no multimedia
-Mostrar todo
 Ocultar los detalles
 No mostrarla
 DownBooster está activado
@@ -330,7 +318,6 @@ Deslizar para preajustes
 Un sitio propio en cada app
 Notificación
 Tamaño, botones, pantalla de bloqueo
-Tamaño
 Al tocarla
 En la pantalla de bloqueo
 Apagar en 30 min
@@ -411,12 +398,10 @@ Elegir un archivo
 Quitar la corrección
 Mis auriculares
 Punto
-ninguna
 %1$d, en %2$s, %3$s
 %1$s, nota %2$s
 Añadir un punto
 Quitar este punto
-Forma
 Loma
 Todo lo de abajo
 Todo lo de arriba
@@ -458,8 +443,6 @@ Dos columnas en pantallas anchas
 Deslizar entre pestañas
 Mostrar primero el refuerzo en porcentaje
 Mostrar siempre los decimales del refuerzo
-Abrir todas las tarjetas
-Cerrar todas las tarjetas
 Se abre primero
 La primera pestaña
 Gris
@@ -494,7 +477,6 @@ Estilo de los diales
 Estándar
 Anillo fino
 Neón
-Disco
 Queso
 Lagarto enroscado
 Tubo luminoso
@@ -651,7 +633,6 @@ Mezclar %1$s con
 %1$s y %2$s
 Cambiar solo la curva
 También cambia graves y voces
-%1$s y %2$s
 Subir
 Bajar
 Sorpréndeme
@@ -672,7 +653,6 @@ Código QR de %1$s
 Cómo funcionan los preajustes
 ¿Por qué cambió el sonido?
 Elegiste la escena «%1$s»
-%1$s, %2$s
 De vuelta a tu sonido
 Reforzar hasta %1$s
 Probando: %1$s
@@ -722,7 +702,6 @@ Cuando suena una app
 Para un tipo de sonido
 Al conectar un dispositivo
 A una hora del día
-Música
 Películas y vídeos
 Voz
 Juegos
@@ -763,7 +742,6 @@ El bloqueo infantil está activado. Las reglas esperan.
 PIN
 Elige un PIN
 Escribe el PIN otra vez
-El bloqueo infantil está activado
 Escribe el PIN para continuar.
 Un PIN tiene al menos 4 dígitos.
 Ese no es el PIN.
@@ -879,7 +857,6 @@ Menos turbio %1$d%%
 Más lleno %1$d%%
 Aire
 Limpieza
-Retumbo
 Grabación antigua
 Detalles de graves
 Graves secos
@@ -899,7 +876,6 @@ El refuerzo ahora es %1$s.
 Protección contra chasquidos
 Limitador
 Suave
-Normal
 Fuerte
 Dejar margen para el ecualizador
 Para expertos
@@ -989,7 +965,6 @@ Teclado pequeño
 Toca unas notas
 Sonido
 Octava
-Suave
 Órgano
 Pulsada
 Ruido suave

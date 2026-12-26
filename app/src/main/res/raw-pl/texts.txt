@@ -38,7 +38,6 @@ Czy słyszysz wzmocnienie?
 Tak
 Nie, zmień metodę
 Rozpocznij test dźwięku
-Zatrzymaj
 Poziom na żywo
 Oryginał
 Wzmocniony
@@ -101,7 +100,6 @@ Dodane przez Androida, nieużywane przez tę aplikację.
 Wskazówki dla tego telefonu
 Ustawienia aplikacji
 Start w tle
-Pływający przycisk
 Multimedia
 Odtwarzające aplikacje
 Dzwonek
@@ -121,7 +119,6 @@ Kopiuj polecenie
 Skopiowano polecenie
 Dla aplikacji bez własnego wyboru.
 Dodaj aplikację
-Teraz odtwarzane
 Jak wszędzie
 Pokaż panel
 Przyciski głośności
@@ -161,7 +158,6 @@ Gdy wzmocnienie osiąga limit
 Nagraj
 Zatrzymaj nagrywanie
 Efekt
-Brak
 Robot
 Niski
 Wysoki
@@ -188,12 +184,10 @@ gra razem
 jeszcze nie zastosowano
 zostanie przywrócone
 Gotowe
-Gotowe
 Użyj Shizuku
 Pytaj przed przekroczeniem +12 dB
 Wzmocnienie
 Maksimum, basy, metoda
-Głośność
 Tryb cichy, wielkość kroków
 Aplikacje i narzędzia
 Pływające sterowanie
@@ -227,15 +221,11 @@ Kremowy
 Mój motyw
 Tło i główny kolor
 Tło
-Czerń AMOLED
 Czarne z szarymi kartami
 Ciemnoszare
 Granatowe
 Leśna zieleń
-Śliwka
 Kawa
-Jasny
-Kremowy
 Kolory tapety, ciemne
 Kolory tapety, jasne
 Główny kolor
@@ -267,7 +257,6 @@ Kolory panelu i przycisku (hex)
 Kolory pokręteł i pasków (hex)
 Kolory przycisku i widżetu (hex)
 Przywróć automatyczne kolory
-Automatyczna
 Barwa
 Nasycenie
 Jasność
@@ -306,7 +295,6 @@ Otwiera aplikację
 Otwiera panel dźwięku
 Nic
 Wycisz lub włącz multimedia
-Pokaż wszystko
 Ukryj szczegóły
 Nie pokazuj
 DownBooster jest włączony
@@ -330,7 +318,6 @@ Przesuń, by zmienić preset
 Osobne miejsce w każdej aplikacji
 Powiadomienie
 Rozmiar, przyciski, ekran blokady
-Rozmiar
 Dotknięcie go
 Na ekranie blokady
 Wyłącz za 30 min
@@ -411,12 +398,10 @@ Wybierz plik
 Usuń korekcję
 Moje słuchawki
 Punkt
-brak
 %1$d, przy %2$s, %3$s
 %1$s, dźwięk %2$s
 Dodaj punkt
 Usuń ten punkt
-Kształt
 Górka
 Wszystko poniżej
 Wszystko powyżej
@@ -458,8 +443,6 @@ Dwie kolumny na szerokich ekranach
 Przesuwaj między kartami
 Pokazuj wzmocnienie najpierw w procentach
 Zawsze pokazuj ułamki wzmocnienia
-Rozwiń wszystkie sekcje
-Zwiń wszystkie sekcje
 Otwiera się najpierw
 Pierwsza karta
 Szary
@@ -494,7 +477,6 @@ Styl pokręteł
 Standardowy
 Cienki pierścień
 Neon
-Płyta
 Ser
 Zwinięta jaszczurka
 Świecąca rurka
@@ -651,7 +633,6 @@ Zmieszaj %1$s z
 %1$s i %2$s
 Ustaw tylko krzywą
 Ustawia też basy i głosy
-%1$s i %2$s
 W górę
 W dół
 Zaskocz mnie
@@ -672,7 +653,6 @@ Kod QR: %1$s
 Jak działają presety
 Dlaczego dźwięk się zmienił?
 Wybrana scena: „%1$s”
-%1$s, %2$s
 Znów twój dźwięk
 Wzmocnienie do %1$s
 Sprawdzanie: %1$s
@@ -722,7 +702,6 @@ Gdy gra aplikacja
 Dla rodzaju dźwięku
 Po podłączeniu urządzenia
 O porze dnia
-Muzyka
 Filmy i wideo
 Mowa
 Gry
@@ -763,7 +742,6 @@ Blokada rodzicielska włączona. Reguły czekają.
 PIN
 Wybierz PIN
 Wpisz PIN jeszcze raz
-Blokada rodzicielska jest włączona
 Wpisz PIN, aby przejść dalej.
 PIN ma co najmniej 4 cyfry.
 To nie jest ten PIN.
@@ -879,7 +857,6 @@ Mniej mętnie %1$d%%
 Pełniej %1$d%%
 Powietrze
 Czyszczenie
-Dudnienie
 Stare nagranie
 Szczegóły basu
 Zwarty bas
@@ -899,7 +876,6 @@ Wzmocnienie wynosi teraz %1$s.
 Ochrona przed trzaskami
 Limiter
 Łagodny
-Normalny
 Głośny
 Zostaw zapas dla korektora
 Dla zaawansowanych
@@ -989,7 +965,6 @@ Mała klawiatura
 Zagraj kilka nut
 Brzmienie
 Oktawa
-Miękki
 Organy
 Szarpane
 Miękki szum

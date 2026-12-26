@@ -207,7 +207,7 @@ class MetronomeWave(@Volatile var tempo: Int, @Volatile var beats: Int, @Volatil
 }
 
 enum class Voicing(val label: Int) {
-    SOFT(R.string.tools_synth_soft), ORGAN(R.string.tools_synth_organ), PLUCK(R.string.tools_synth_pluck)
+    SOFT(R.string.sound_soft), ORGAN(R.string.tools_synth_organ), PLUCK(R.string.tools_synth_pluck)
 }
 
 /** A small instrument. [press] and [release] may be called at any time. */

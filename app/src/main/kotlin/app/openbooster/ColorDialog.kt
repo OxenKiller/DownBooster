@@ -43,7 +43,7 @@ class ColorDialog(private val screen: PageActivity, private val part: Part, priv
             .setTitle(part.label)
             .setView(body)
             .setPositiveButton(screen.say(R.fraction.save)) { _, _ -> parse(field.text.toString())?.let(done) }
-            .setNeutralButton(R.string.color_auto) { _, _ -> done(null) }
+            .setNeutralButton(R.string.automatic) { _, _ -> done(null) }
             .setNegativeButton(android.R.string.cancel, null)
         dialog = with(screen) { made.showHere() } ?: return
         field.addTextChangedListener(object : TextWatcher {

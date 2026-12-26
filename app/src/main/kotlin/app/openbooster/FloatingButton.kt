@@ -97,7 +97,7 @@ class FloatingButton(private val base: Context) {
         val boost = Booster.sound.boost
         shown.text = if (Booster.bypassed) context.say(R.fraction.off)
         else if (boost % 1 == 0f) "+${boost.toInt()}" else "+%.1f".format(context.resources.configuration.locales[0], boost)
-        shown.contentDescription = context.say(R.string.floating_button) + ", " + BoosterService.levelText(context)
+        shown.contentDescription = context.say(R.string.floating) + ", " + BoosterService.levelText(context)
         guide?.let(::update)
     }
 

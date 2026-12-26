@@ -38,7 +38,6 @@ Bolehkah anda mendengar penguatannya?
 Ya
 Tidak, tukar kaedah
 Mulakan ujian bunyi
-Henti
 Aras langsung
 Asal
 Dikuatkan
@@ -101,7 +100,6 @@ Ditambah oleh Android, tidak digunakan oleh apl ini.
 Petua untuk telefon ini
 Tetapan apl
 Mula di latar belakang
-Butang terapung
 Media
 Apl yang bermain
 Deringan
@@ -121,7 +119,6 @@ Salin perintah
 Perintah disalin
 Untuk apl tanpa pilihan sendiri.
 Tambah apl
-Sedang dimainkan
 Seperti di semua tempat
 Tunjukkan panel
 Kekunci kelantangan
@@ -161,7 +158,6 @@ Apabila penguatan mencapai hadnya
 Rakam
 Henti merakam
 Kesan
-Tiada
 Robot
 Garau
 Nyaring
@@ -188,12 +184,10 @@ bermain bersama
 belum digunakan
 akan dipulihkan
 Selesai
-Selesai
 Guna Shizuku
 Tanya sebelum melebihi +12 dB
 Penguat
 Maksimum, bes, kaedah
-Kelantangan
 Mod senyap, saiz setiap langkah
 Apl dan alat
 Kawalan terapung
@@ -227,15 +221,11 @@ Krim
 Tema saya
 Latar belakang dan warna utama
 Latar belakang
-Hitam AMOLED
 Hitam dengan kad kelabu
 Kelabu gelap
 Biru tengah malam
 Hijau hutan
-Plum
 Kopi
-Cerah
-Krim
 Warna kertas dinding, gelap
 Warna kertas dinding, cerah
 Warna utama
@@ -267,7 +257,6 @@ Warna panel dan butang (heks)
 Warna dail dan bar (heks)
 Warna terapung dan widget (heks)
 Semua warna kembali ke automatik
-Automatik
 Rona
 Kekuatan
 Kecerahan
@@ -306,7 +295,6 @@ Membuka apl
 Membuka panel bunyi
 Tiada apa
 Senyap/bunyikan media
-Tunjukkan semua
 Sembunyikan butiran
 Jangan tunjukkan
 DownBooster hidup
@@ -330,7 +318,6 @@ Leret untuk pratetap
 Tempat sendiri setiap apl
 Pemberitahuan
 Saiz, butang, skrin kunci
-Saiz
 Bila diketik
 Pada skrin kunci
 Mati dalam 30 min
@@ -411,12 +398,10 @@ Pilih fail
 Buang pembetulan
 Fon kepala saya
 Titik
-tiada
 %1$d, pada %2$s, %3$s
 %1$s, not %2$s
 Tambah titik
 Buang titik ini
-Bentuk
 Bukit
 Semua di bawah
 Semua di atas
@@ -458,8 +443,6 @@ Dua lajur pada skrin lebar
 Leret antara tab
 Tunjukkan penguatan dalam peratus dahulu
 Sentiasa tunjukkan perpuluhan penguatan
-Buka semua kad
-Tutup semua kad
 Dibuka dahulu
 Tab pertama
 Kelabu
@@ -494,7 +477,6 @@ Gaya dail
 Standard
 Gelang nipis
 Neon
-Piring hitam
 Keju
 Cicak bergelung
 Tiub bercahaya
@@ -651,7 +633,6 @@ Adun %1$s dengan
 %1$s dan %2$s
 Tetapkan lengkung ekualiser sahaja
 Turut menetapkan bes dan vokal
-%1$s dan %2$s
 Alih ke atas
 Alih ke bawah
 Kejutkan saya
@@ -672,7 +653,6 @@ Kod QR untuk %1$s
 Cara pratetap berfungsi
 Kenapa bunyi berubah?
 Anda memilih senario “%1$s”
-%1$s, %2$s
 Kembali kepada bunyi anda sendiri
 Penguatan hingga %1$s
 Sedang mencuba: %1$s
@@ -722,7 +702,6 @@ Apabila apl bermain
 Untuk sejenis bunyi
 Apabila peranti disambungkan
 Pada waktu tertentu
-Muzik
 Filem dan video
 Pertuturan
 Permainan
@@ -763,7 +742,6 @@ Kunci kanak-kanak hidup. Peraturan menunggu.
 PIN
 Pilih PIN
 Taip PIN sekali lagi
-Kunci kanak-kanak hidup
 Taip PIN untuk teruskan.
 PIN mesti sekurang-kurangnya 4 digit.
 Itu bukan PIN yang betul.
@@ -879,7 +857,6 @@ Kurang keruh %1$d%%
 Lebih penuh %1$d%%
 Udara
 Bersihkan
-Gemuruh
 Rakaman lama
 Butiran bes
 Bes padat
@@ -899,7 +876,6 @@ Penguatan kini %1$s.
 Perlindungan daripada bunyi kertak
 Pengehad
 Lembut
-Biasa
 Kuat
 Beri ruang untuk ekualiser
 Untuk pakar
@@ -989,7 +965,6 @@ Papan kekunci kecil
 Mainkan beberapa not
 Bunyi
 Oktaf
-Lembut
 Organ
 Petikan
 Desir lembut

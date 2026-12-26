@@ -90,7 +90,6 @@
     <string name="voice_stop">Hush the parrot</string>
     <string name="voice_play">Speak, parrot</string>
     <string name="voice_effect">Kind o\' parrot</string>
-    <string name="voice_none">Plain</string>
     <string name="voice_deep">Old sea dog</string>
     <string name="voice_high">Cabin boy</string>
     <string name="voice_echo">Sea cave</string>
@@ -101,7 +100,7 @@
     <item type="fraction" format="string" name="together_title">Let the whole crew sing at once</item>
     <string name="together_done">Done, cap\'n</string>
     <string name="group_boost">Wind</string>
-    <string name="group_volume">Loudness</string>
+    <string name="volume">Loudness</string>
     <string name="group_tools">Apps and tools below deck</string>
     <string name="group_look">Paint and polish</string>
     <string name="group_help">Help! Man overboard</string>

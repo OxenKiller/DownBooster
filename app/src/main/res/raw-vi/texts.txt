@@ -38,7 +38,6 @@ Bạn có nghe thấy khuếch đại không?
 Có
 Không, đổi phương thức
 Bắt đầu kiểm tra âm thanh
-Dừng
 Mức trực tiếp
 Gốc
 Khuếch đại
@@ -101,7 +100,6 @@ Do Android thêm vào, ứng dụng này không dùng.
 Mẹo cho điện thoại này
 Cài đặt ứng dụng
 Khởi động nền
-Nút nổi
 Nội dung
 Ứng dụng đang phát
 Chuông
@@ -121,7 +119,6 @@ Sao chép lệnh
 Đã sao chép lệnh
 Cho các ứng dụng chưa có lựa chọn riêng.
 Thêm ứng dụng
-Đang phát
 Như mọi nơi
 Hiện bảng
 Phím âm lượng
@@ -161,7 +158,6 @@ Khi khuếch đại chạm giới hạn
 Ghi âm
 Dừng ghi
 Hiệu ứng
-Không có
 Robot
 Trầm
 Cao
@@ -188,12 +184,10 @@ phát cùng
 chưa áp dụng
 sẽ được khôi phục
 Xong
-Xong
 Dùng Shizuku
 Hỏi trước khi vượt quá +12 dB
 Khuếch đại
 Tối đa, âm trầm, phương thức
-Âm lượng
 Chế độ im lặng, độ lớn mỗi bước
 Ứng dụng và công cụ
 Điều khiển nổi
@@ -227,15 +221,11 @@ Kem
 Giao diện của tôi
 Nền và màu chính
 Nền
-Đen AMOLED
 Đen với thẻ xám
 Xám đậm
 Xanh nửa đêm
 Xanh rừng
-Mận
 Cà phê
-Sáng
-Kem
 Màu hình nền, tối
 Màu hình nền, sáng
 Màu chính
@@ -267,7 +257,6 @@ Màu bảng và nút (hex)
 Màu núm và thanh (hex)
 Màu nút nổi và tiện ích (hex)
 Đưa mọi màu về tự động
-Tự động
 Tông màu
 Độ đậm
 Độ sáng
@@ -306,7 +295,6 @@ Mở ứng dụng
 Mở bảng âm thanh
 Không làm gì
 Tắt hoặc bật tiếng nội dung
-Hiện tất cả
 Ẩn chi tiết
 Không hiện
 DownBooster đang bật
@@ -330,7 +318,6 @@ Vuốt để đổi mẫu
 Vị trí riêng cho mỗi ứng dụng
 Thông báo
 Kích thước, nút, màn hình khóa
-Kích thước
 Khi chạm vào thông báo
 Trên màn hình khóa
 Tắt sau 30 phút
@@ -411,12 +398,10 @@ Chọn tệp
 Bỏ hiệu chỉnh
 Tai nghe của tôi
 Điểm
-không có
 %1$d, tại %2$s, %3$s
 %1$s, nốt %2$s
 Thêm điểm
 Xóa điểm này
-Hình dạng
 Đồi
 Mọi thứ bên dưới
 Mọi thứ bên trên
@@ -458,8 +443,6 @@ Hai cột trên màn hình rộng
 Vuốt để chuyển thẻ
 Hiện khuếch đại theo phần trăm trước
 Luôn hiện số thập phân của khuếch đại
-Mở mọi thẻ
-Đóng mọi thẻ
 Mở đầu tiên
 Thẻ đầu
 Xám
@@ -494,7 +477,6 @@ Kiểu núm xoay
 Tiêu chuẩn
 Vòng mảnh
 Neon
-Đĩa than
 Phô mai
 Thằn lằn cuộn tròn
 Ống phát sáng
@@ -651,7 +633,6 @@ Trộn %1$s với
 %1$s và %2$s
 Chỉ đặt đường cong chỉnh âm
 Đặt cả âm trầm và giọng nói
-%1$s và %2$s
 Chuyển lên
 Chuyển xuống
 Chọn ngẫu nhiên
@@ -672,7 +653,6 @@ Mã QR của %1$s
 Cách dùng mẫu
 Sao âm thanh thay đổi?
 Bạn đã chọn ngữ cảnh “%1$s”
-%1$s, %2$s
 Đã về âm thanh riêng của bạn
 Khuếch đại đến %1$s
 Đang thử: %1$s
@@ -722,7 +702,6 @@ Khi một ứng dụng phát
 Cho một loại âm thanh
 Khi một thiết bị được kết nối
 Vào một giờ trong ngày
-Âm nhạc
 Phim và video
 Lời nói
 Game
@@ -763,7 +742,6 @@ Khóa trẻ em đang bật. Quy tắc tạm chờ.
 PIN
 Chọn mã PIN
 Nhập lại PIN
-Khóa trẻ em đang bật
 Nhập PIN để tiếp tục.
 PIN có ít nhất 4 chữ số.
 PIN không đúng.
@@ -879,7 +857,6 @@ Bớt đục %1$d%%
 Đầy hơn %1$d%%
 Độ thoáng
 Làm sạch
-Tiếng rền
 Bản ghi cũ
 Chi tiết âm trầm
 Trầm gọn
@@ -899,7 +876,6 @@ Khuếch đại hiện là %1$s.
 Chống rè
 Bộ giới hạn
 Nhẹ
-Bình thường
 To
 Chừa chỗ cho bộ chỉnh âm
 Cho người rành
@@ -989,7 +965,6 @@ Bàn phím nhỏ
 Chơi vài nốt
 Âm thanh
 Quãng tám
-Êm
 Organ
 Gảy
 Tiếng ồn êm

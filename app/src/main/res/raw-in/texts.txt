@@ -38,7 +38,6 @@ Apakah penguatannya terdengar?
 Ya
 Tidak, ganti metode
 Mulai tes suara
-Berhenti
 Level langsung
 Asli
 Dikuatkan
@@ -101,7 +100,6 @@ Ditambahkan oleh Android, tidak dipakai aplikasi ini.
 Tips untuk ponsel ini
 Setelan aplikasi
 Mulai di latar belakang
-Tombol mengambang
 Media
 Aplikasi yang memutar
 Dering
@@ -121,7 +119,6 @@ Salin perintah
 Perintah disalin
 Untuk aplikasi tanpa pilihan sendiri.
 Tambah aplikasi
-Sedang diputar
 Seperti di semua tempat
 Tampilkan panel
 Tombol volume
@@ -161,7 +158,6 @@ Saat penguatan mencapai batasnya
 Rekam
 Hentikan rekaman
 Efek
-Tidak ada
 Robot
 Berat
 Tinggi
@@ -188,12 +184,10 @@ ikut memutar
 belum diterapkan
 akan dipulihkan
 Selesai
-Selesai
 Pakai Shizuku
 Tanya sebelum melewati +12 dB
 Penguat
 Maksimum, bass, metode
-Volume
 Mode senyap, besar tiap langkah
 Aplikasi dan alat
 Kontrol mengambang
@@ -227,15 +221,11 @@ Krem
 Tema saya
 Latar dan warna utama
 Latar
-Hitam AMOLED
 Hitam dengan kartu abu-abu
 Abu-abu tua
 Biru malam
 Hijau hutan
-Plum
 Kopi
-Terang
-Krem
 Warna wallpaper, gelap
 Warna wallpaper, terang
 Warna utama
@@ -267,7 +257,6 @@ Warna panel dan tombol (hex)
 Warna putaran dan bilah (hex)
 Warna mengambang dan widget (hex)
 Kembalikan semua warna ke otomatis
-Otomatis
 Rona
 Kekuatan
 Kecerahan
@@ -306,7 +295,6 @@ Membuka aplikasi
 Membuka panel suara
 Tidak ada
 Bisukan atau bunyikan media
-Tampilkan semua
 Sembunyikan detail
 Jangan tampilkan
 DownBooster aktif
@@ -330,7 +318,6 @@ Usap untuk preset
 Tempat sendiri tiap aplikasi
 Notifikasi
 Ukuran, tombol, layar kunci
-Ukuran
 Saat diketuk
 Di layar kunci
 Mati 30 mnt lagi
@@ -411,12 +398,10 @@ Pilih file
 Hapus koreksi
 Headphone saya
 Titik
-tidak ada
 %1$d, di %2$s, %3$s
 %1$s, nada %2$s
 Tambah titik
 Hapus titik ini
-Bentuk
 Bukit
 Semua di bawahnya
 Semua di atasnya
@@ -458,8 +443,6 @@ Dua kolom di layar lebar
 Usap antar tab
 Tampilkan penguatan dalam persen dulu
 Selalu tampilkan desimal penguatan
-Buka semua kartu
-Tutup semua kartu
 Dibuka pertama
 Tab pertama
 Abu-abu
@@ -494,7 +477,6 @@ Gaya putaran
 Standar
 Cincin tipis
 Neon
-Piringan hitam
 Keju
 Kadal melingkar
 Tabung menyala
@@ -651,7 +633,6 @@ Campur %1$s dengan
 %1$s dan %2$s
 Atur kurva ekualiser saja
 Juga mengatur bass dan vokal
-%1$s dan %2$s
 Naikkan
 Turunkan
 Kejutkan saya
@@ -672,7 +653,6 @@ Kode QR untuk %1$s
 Cara kerja preset
 Mengapa suaranya berubah?
 Anda memilih skenario “%1$s”
-%1$s, %2$s
 Kembali ke suara Anda sendiri
 Penguatan sampai %1$s
 Mencoba: %1$s
@@ -722,7 +702,6 @@ Saat aplikasi memutar
 Untuk satu jenis suara
 Saat perangkat tersambung
 Pada jam tertentu
-Musik
 Film dan video
 Ucapan
 Gim
@@ -763,7 +742,6 @@ Kunci anak aktif. Aturan menunggu.
 PIN
 Pilih PIN
 Ketik PIN sekali lagi
-Kunci anak aktif
 Ketik PIN untuk lanjut.
 PIN minimal 4 angka.
 PIN salah.
@@ -879,7 +857,6 @@ Kurangi keruh %1$d%%
 Lebih penuh %1$d%%
 Udara
 Bersihkan
-Gemuruh
 Rekaman lama
 Detail bass
 Bass padat
@@ -899,7 +876,6 @@ Penguatan sekarang %1$s.
 Perlindungan dari bunyi kresek
 Limiter
 Lembut
-Normal
 Keras
 Beri ruang untuk ekualiser
 Untuk ahli
@@ -989,7 +965,6 @@ Keyboard kecil
 Mainkan beberapa nada
 Suara
 Oktaf
-Lembut
 Organ
 Petikan
 Desau lembut

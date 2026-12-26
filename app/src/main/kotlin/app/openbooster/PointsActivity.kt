@@ -29,14 +29,14 @@ class PointsActivity : PageActivity() {
         graph.onReset = { change { it.copy(gain = 0f) } }
         findViewById<ViewGroup>(page).addView(graph)
 
-        button(page, { setting(R.string.point, point?.let { name(selected, it) } ?: say(R.string.point_none)) }, { point != null }) { choosePoint() }
+        button(page, { setting(R.string.point, point?.let { name(selected, it) } ?: say(R.string.correction_none)) }, { point != null }) { choosePoint() }
         button(page, { say(R.string.point_add) }, { filters.list.size < MOST_POINTS }) { add() }
         button(page, { say(R.string.point_remove) }, { point != null }) {
             put(filters.list.filterIndexed { i, _ -> i != selected })
             selected = selected.coerceIn(0, maxOf(0, filters.list.lastIndex))
             show()
         }
-        choice(page, R.string.point_shape, FilterShape.entries.indices.toList(), { point?.shape?.ordinal ?: 0 }, { i -> change { it.copy(shape = FilterShape.entries[i]) } }, { point != null }) {
+        choice(page, R.string.float_shape, FilterShape.entries.indices.toList(), { point?.shape?.ordinal ?: 0 }, { i -> change { it.copy(shape = FilterShape.entries[i]) } }, { point != null }) {
             say(SHAPES[it])
         }
         slider(page, R.string.point_hz, 62..540, 1, { point?.let { quarters(it.hz) } ?: 276 }, { q -> change { it.copy(hz = if (EqOptions.notes) note(hz(q)) else hz(q)) } },

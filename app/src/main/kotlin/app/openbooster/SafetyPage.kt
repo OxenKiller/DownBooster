@@ -114,7 +114,7 @@ abstract class SafetyPage : EqPage() {
             choice(hearing, R.string.shape_rest_after, Comfort.REST_AFTER, { Comfort.restAfter }, { Comfort.restAfter = it }) {
                 if (it > 0) say(R.string.shape_rest_minutes, it) else say(R.fraction.off)
             }
-            val rest = note(hearing, R.string.shape_rest_about)
+            val rest = status(hearing, R.string.shape_rest_about)
             update(hearing) {
                 val now = Comfort.resting()?.let { " " + say(R.string.shape_rest_now, say(R.string.db, it)) }.orEmpty()
                 rest.put(say(R.string.shape_rest_about) + now)
@@ -142,7 +142,6 @@ abstract class SafetyPage : EqPage() {
     protected fun addSafetyHelp(help: Int) {
         button(help, { say(R.string.fix_sound) }) { fixSound() }
         note(help, R.string.fix_hint)
-        button(help, { say(R.string.first_steps) }) { firstSteps() }
         button(help, { say(R.string.guide) }) { readText(R.string.guide, say(R.string.guide_text)) }
     }
 
@@ -237,6 +236,8 @@ abstract class SafetyPage : EqPage() {
         if ((body.parent as? View)?.parent !== findViewById(R.id.page_settings)) return
         val rows = body.all()
         for (row in rows.filterIsInstance<Button>()) row.setOnLongClickListener { explainRow(rows, row) }
+        // Holding the row shows them, and the search still reads them. All at once they would bury the settings.
+        rows.zipWithNext { row, below -> if ((row is Button || row.visibility == View.GONE && isNote(row)) && isNote(below) && below.tag != STATUS) below.visibility = View.GONE }
         update(group) {
             for (row in rows.filterIsInstance<Button>()) {
                 val changed = Catalog.find(this, row.text)?.changed(this) == true

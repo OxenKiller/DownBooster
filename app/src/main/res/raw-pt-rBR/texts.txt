@@ -38,7 +38,6 @@ Você consegue ouvir o reforço?
 Sim
 Não, trocar de método
 Iniciar o teste de som
-Parar
 Nível ao vivo
 Original
 Com reforço
@@ -101,7 +100,6 @@ Adicionada pelo Android, não usada por este app.
 Dicas para este celular
 Configurações do app
 Início em segundo plano
-Botão flutuante
 Mídia
 Apps tocando
 Toque
@@ -121,7 +119,6 @@ Copiar comando
 Comando copiado
 Para apps sem uma escolha própria.
 Adicionar um app
-Tocando agora
 Como em tudo
 Mostrar o painel
 Teclas de volume
@@ -161,7 +158,6 @@ Quando o reforço chega ao limite
 Gravar
 Parar gravação
 Efeito
-Nenhum
 Robô
 Grave
 Aguda
@@ -188,12 +184,10 @@ toca junto
 ainda não aplicado
 será restaurado
 Pronto
-Pronto
 Usar o Shizuku
 Perguntar antes de passar de +12 dB
 Reforço
 Máximo, graves, método
-Volume
 Modo silencioso, tamanho de cada passo
 Apps e ferramentas
 Controles flutuantes
@@ -227,15 +221,11 @@ Creme
 Meu tema
 Fundo e cor principal
 Fundo
-Preto AMOLED
 Preto com cartões cinza
 Cinza-escuro
 Azul meia-noite
 Verde floresta
-Ameixa
 Café
-Claro
-Creme
 Cores do papel de parede, escuro
 Cores do papel de parede, claro
 Cor principal
@@ -267,7 +257,6 @@ Cores do painel e do botão (hex)
 Cores de dials e barras (hex)
 Cores flutuantes e do widget (hex)
 Todas as cores de volta ao automático
-Automático
 Matiz
 Intensidade
 Brilho
@@ -306,7 +295,6 @@ Abre o app
 Abre o painel de som
 Nada
 Silenciar ou não a mídia
-Mostrar tudo
 Ocultar os detalhes
 Não mostrar
 O DownBooster está ligado
@@ -330,7 +318,6 @@ Deslizar para predefinições
 Lugar próprio em cada app
 Notificação
 Tamanho, botões, tela de bloqueio
-Tamanho
 Um toque nela
 Na tela de bloqueio
 Desligar em 30 min
@@ -411,12 +398,10 @@ Escolher um arquivo
 Remover a correção
 Meus fones
 Ponto
-nenhuma
 %1$d, em %2$s, %3$s
 %1$s, nota %2$s
 Adicionar um ponto
 Remover este ponto
-Forma
 Morro
 Tudo abaixo
 Tudo acima
@@ -458,8 +443,6 @@ Duas colunas em telas largas
 Deslizar entre abas
 Mostrar o reforço em porcentagem primeiro
 Sempre mostrar os decimais do reforço
-Abrir todos os cartões
-Fechar todos os cartões
 Abre primeiro
 A primeira aba
 Cinza
@@ -494,7 +477,6 @@ Estilo dos dials
 Padrão
 Anel fino
 Néon
-Vinil
 Queijo
 Lagarto enrolado
 Tubo brilhante
@@ -651,7 +633,6 @@ Misturar %1$s com
 %1$s e %2$s
 Ajustar só a curva
 Também ajusta graves e vozes
-%1$s e %2$s
 Subir
 Descer
 Surpreenda-me
@@ -672,7 +653,6 @@ QR code de %1$s
 Como funcionam as predefinições
 Por que o som mudou?
 Você escolheu a cena “%1$s”
-%1$s, %2$s
 De volta ao seu som
 Reforço até %1$s
 Testando: %1$s
@@ -722,7 +702,6 @@ Quando um app toca
 Para um tipo de som
 Quando um dispositivo é conectado
 Num horário do dia
-Música
 Filmes e vídeos
 Fala
 Jogos
@@ -763,7 +742,6 @@ O bloqueio infantil está ligado. As regras esperam.
 PIN
 Escolha um PIN
 Digite o PIN de novo
-O bloqueio infantil está ligado
 Digite o PIN para continuar.
 Um PIN tem pelo menos 4 dígitos.
 Esse não é o PIN.
@@ -879,7 +857,6 @@ Menos abafado %1$d%%
 Mais cheio %1$d%%
 Ar
 Limpeza
-Ronco
 Gravação antiga
 Detalhes dos graves
 Graves secos
@@ -899,7 +876,6 @@ O reforço agora é %1$s.
 Proteção contra estalos
 Limitador
 Suave
-Normal
 Alto
 Abrir espaço para o equalizador
 Para especialistas
@@ -989,7 +965,6 @@ Teclado pequeno
 Toque algumas notas
 Som
 Oitava
-Suave
 Órgão
 Dedilhado
 Ruído suave

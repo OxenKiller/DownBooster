@@ -32,7 +32,7 @@ enum class Act { SCENE, VOLUME, NO_BOOST }
 
 /** What a player says about its sound. */
 enum class SoundKind(val label: Int) {
-    MUSIC(R.string.kind_music), VIDEO(R.string.kind_video), SPEECH(R.string.kind_speech), GAME(R.string.kind_game)
+    MUSIC(R.string.preset_shelf_music), VIDEO(R.string.kind_video), SPEECH(R.string.kind_speech), GAME(R.string.kind_game)
 }
 
 data class Rule(
@@ -208,7 +208,7 @@ object Rules {
         RuleGuard.child -> c.say(R.string.why_child)
         RuleGuard.guest -> c.say(R.string.guest_on)
         hold != null -> hold?.why?.invoke(c)
-        else -> active?.let { c.say(R.string.why_rule, it.does(c), it.because(c)) }
+        else -> active?.let { c.say(R.string.band_name, it.does(c), it.because(c)) }
     }
 
     // What counts now
@@ -426,7 +426,7 @@ object Rules {
         active = best
         startedByRule = true
         apply(best)
-        note { it.say(R.string.why_rule, best.does(it), best.because(it)) }
+        note { it.say(R.string.band_name, best.does(it), best.because(it)) }
     }
 
     /** What played last can't count forever, or a rule for it would never end. */
@@ -481,7 +481,7 @@ object Rules {
             note { it.say(R.string.why_back) }
         } else {
             apply(best)
-            note { it.say(R.string.why_rule, best.does(it), best.because(it)) }
+            note { it.say(R.string.band_name, best.does(it), best.because(it)) }
         }
     }
 

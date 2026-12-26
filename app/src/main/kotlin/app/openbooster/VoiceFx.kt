@@ -17,7 +17,7 @@ interface VoiceEffect {
 
 /** Voice effects for recordings, computed here without any library. */
 enum class VoiceFx(val label: Int) : VoiceEffect {
-    NONE(R.string.voice_none), ROBOT(R.string.voice_robot), DEEP(R.string.voice_deep),
+    NONE(R.string.bands_none), ROBOT(R.string.voice_robot), DEEP(R.string.voice_deep),
     HIGH(R.string.voice_high), ECHO(R.string.voice_echo), LOFI(R.string.voice_lofi),
     BACKWARDS(R.string.voice_backwards);
 

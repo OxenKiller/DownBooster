@@ -103,7 +103,7 @@ class AppsActivity : PageActivity() {
             bar.text = say(R.string.percent, choice.volume)
             val its = choice.preset?.let { id -> Presets.all(this).find { it.id == id } }
             preset.put(setting(R.fraction.equalizer, its?.name ?: say(R.string.app_preset_same)))
-            state.text = say(R.string.app_playing)
+            state.text = say(R.string.playing)
             state.visibility = if (app in Booster.playing) View.VISIBLE else View.GONE
             remove.visibility = if (app in Booster.apps) View.VISIBLE else View.INVISIBLE
         }

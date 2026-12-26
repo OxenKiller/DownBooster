@@ -87,11 +87,11 @@ data class Colors(
 
 /** The color of the page with everything on it that isn't an accent. */
 enum class Background(val label: Int, val style: Int) {
-    AMOLED(R.string.back_amoled, R.style.AmoledTheme), BLACK(R.string.back_black, R.style.BlackTheme),
+    AMOLED(R.string.theme_amoled, R.style.AmoledTheme), BLACK(R.string.back_black, R.style.BlackTheme),
     DARK(R.string.back_dark, R.style.DarkTheme), MIDNIGHT(R.string.back_midnight, R.style.MidnightTheme),
-    FOREST(R.string.back_forest, R.style.ForestTheme), PLUM(R.string.back_plum, R.style.PlumTheme),
-    COFFEE(R.string.back_coffee, R.style.CoffeeTheme), LIGHT(R.string.back_light, R.style.LightTheme),
-    CREAM(R.string.back_cream, R.style.CreamTheme),
+    FOREST(R.string.back_forest, R.style.ForestTheme), PLUM(R.string.theme_plum, R.style.PlumTheme),
+    COFFEE(R.string.back_coffee, R.style.CoffeeTheme), LIGHT(R.string.theme_light, R.style.LightTheme),
+    CREAM(R.string.theme_cream, R.style.CreamTheme),
     LIZARD(R.string.back_lizard, R.style.LizardTheme), TERMINAL(R.string.theme_terminal, R.style.TerminalTheme),
     AMBER(R.string.theme_amber, R.style.AmberTheme), POCKET(R.string.theme_pocket, R.style.PocketTheme), SYNTH(R.string.theme_synth, R.style.SynthTheme),
     PHONE_DARK(R.string.back_phone_dark, R.style.PhoneDarkTheme), PHONE_LIGHT(R.string.back_phone_light, R.style.PhoneLightTheme);

@@ -54,12 +54,12 @@ fun Sound.leapFrom(before: Sound): Float {
     return maxOf(0.0, lifts(inUse).zip(lifts(before.inUse)) { new, old -> new - old }.max()).toFloat()
 }
 
-enum class Cleanup(val label: Int) { OFF(R.fraction.off), RUMBLE(R.string.shape_cleanup_rumble), OLD(R.string.shape_cleanup_old) }
+enum class Cleanup(val label: Int) { OFF(R.fraction.off), RUMBLE(R.string.zone_rumble), OLD(R.string.shape_cleanup_old) }
 
 /** How hard the limiter works, which keeps loud moments from crackling. [shiftDb] moves where it starts. */
 enum class Limiting(val label: Int, val shiftDb: Float, val ratio: Float, val attack: Float, val release: Float) {
     GENTLE(R.string.shape_limiter_gentle, -3f, 10f, 10f, 250f),
-    NORMAL(R.string.shape_limiter_normal, 0f, 20f, 10f, 120f),
+    NORMAL(R.string.note_normal, 0f, 20f, 10f, 120f),
     LOUD(R.string.shape_limiter_loud, 2f, 20f, 5f, 80f),
 }
 

@@ -117,7 +117,7 @@ class PresetDialogs(private val screen: Activity, private val set: (Sound) -> Un
     /** Names that describe the curve and aren't taken yet. */
     private fun ideas(curve: List<Float>, bands: EqBands): List<String> {
         val words = PresetMath.feels(curve, bands.hz).take(3).map { feelWords(screen)[it.ordinal].first() }
-        val pairs = words.zipWithNext { a, b -> screen.say(R.string.preset_idea_two, a, b.lowercase()) }
+        val pairs = words.zipWithNext { a, b -> screen.say(R.string.preset_blend_title, a, b.lowercase()) }
         return (words.take(1) + pairs).filter { it !in Booster.savedCurves }
     }
 

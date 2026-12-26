@@ -336,7 +336,7 @@ What became of each idea collected for version 4.7: **313 built** by version 4.8
 - 317: Jump from a warning straight to the setting that fixes it
 - 318: Choose decimal places for dB values
 - 319: Quick theme switch from the panel
-- 320: Collapse or expand all cards at once
+- 320: Collapse or expand all cards at once (removed in 4.9, as the search opens them all)
 - 321: Lizard orchestra, one per EQ band
 - 322: Knob made of cheese
 - 323: "Elevator" preset

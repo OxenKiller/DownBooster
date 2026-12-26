@@ -38,7 +38,6 @@ Da li čujete pojačanje?
 Da
 Ne, promeni način
 Započni test zvuka
-Zaustavi
 Trenutni nivo
 Original
 Pojačano
@@ -101,7 +100,6 @@ Dodao Android, ova aplikacija to ne koristi.
 Saveti za ovaj telefon
 Podešavanja aplikacije
 Rad u pozadini
-Plutajuće dugme
 Mediji
 Aplikacije koje sviraju
 Zvono
@@ -121,7 +119,6 @@ Kopiraj komandu
 Komanda je kopirana
 Za aplikacije bez sopstvenog izbora.
 Dodaj aplikaciju
-Sada svira
 Kao svuda
 Prikaži panel
 Tasteri za jačinu
@@ -161,7 +158,6 @@ Kada pojačanje dostigne granicu
 Snimi
 Zaustavi snimanje
 Efekat
-Bez efekta
 Robot
 Dubok
 Visok
@@ -188,12 +184,10 @@ svira zajedno
 još nije primenjeno
 biće vraćeno
 Gotovo
-Gotovo
 Koristi Shizuku
 Pitaj pre prelaska +12 dB
 Pojačanje
 Maksimum, bas, način
-Jačina zvuka
 Nečujni režim, veličina koraka
 Aplikacije i alati
 Plutajuće kontrole
@@ -227,15 +221,11 @@ Krem
 Moja tema
 Pozadina i glavna boja
 Pozadina
-AMOLED crna
 Crna sa sivim karticama
 Tamnosiva
 Ponoćno plava
 Šumsko zelena
-Šljiva
 Kafa
-Svetla
-Krem
 Boje pozadine telefona, tamne
 Boje pozadine telefona, svetle
 Glavna boja
@@ -267,7 +257,6 @@ Boje panela i dugmeta (hex)
 Boje točkića i traka (hex)
 Boje dugmeta i vidžeta (hex)
 Sve boje ponovo automatski
-Automatski
 Ton
 Zasićenost
 Osvetljenost
@@ -306,7 +295,6 @@ Otvara aplikaciju
 Otvara panel zvuka
 Ništa
 Isključi ili vrati zvuk medija
-Prikaži sve
 Sakrij detalje
 Ne prikazuj
 DownBooster je uključen
@@ -330,7 +318,6 @@ Prevlačenje za gotova podešavanja
 Posebno mesto za svaku aplikaciju
 Obaveštenje
 Veličina, dugmad, zaključan ekran
-Veličina
 Dodir na njega
 Na zaključanom ekranu
 Isklj. za 30 min
@@ -411,12 +398,10 @@ Izaberi datoteku
 Ukloni korekciju
 Moje slušalice
 Tačka
-nema
 %1$d, na %2$s, %3$s
 %1$s, nota %2$s
 Dodaj tačku
 Ukloni ovu tačku
-Oblik
 Brdo
 Sve ispod
 Sve iznad
@@ -458,8 +443,6 @@ Dve kolone na širokim ekranima
 Prevlačenje između kartica
 Prvo prikaži pojačanje u procentima
 Uvek prikaži decimale pojačanja
-Otvori sve kartice sadržaja
-Zatvori sve kartice sadržaja
 Otvara se prva
 Prva kartica
 Siva
@@ -494,7 +477,6 @@ Stil točkića
 Standardni
 Tanak prsten
 Neon
-Ploča
 Sir
 Sklupčani gušter
 Svetleća cev
@@ -651,7 +633,6 @@ Pomešaj %1$s sa
 %1$s i %2$s
 Postavi samo krivu ekvilajzera
 Postavlja i bas i glasove
-%1$s i %2$s
 Pomeri nagore
 Pomeri nadole
 Iznenadi me
@@ -672,7 +653,6 @@ QR kod: %1$s
 Kako rade gotova podešavanja
 Zašto se zvuk promenio?
 Izabrali ste scenu „%1$s“
-%1$s, %2$s
 Nazad na vaš zvuk
 Pojačanje do %1$s
 Proba: %1$s
@@ -722,7 +702,6 @@ Kad aplikacija svira
 Za vrstu zvuka
 Kad se uređaj poveže
 U određeno doba dana
-Muzika
 Filmovi i video
 Govor
 Igre
@@ -763,7 +742,6 @@ Dečja brava je uključena. Pravila čekaju.
 PIN
 Izaberite PIN
 Unesite PIN ponovo
-Dečja brava je uključena
 Unesite PIN za nastavak.
 PIN ima najmanje 4 cifre.
 To nije taj PIN.
@@ -879,7 +857,6 @@ Manje mutno %1$d%%
 Punije %1$d%%
 Vazduh
 Čišćenje
-Tutnjava
 Stari snimak
 Detalji basa
 Čvrst bas
@@ -899,7 +876,6 @@ Pojačanje je sada %1$s.
 Zaštita od krčanja
 Limiter
 Nežno
-Normalno
 Glasno
 Napravi mesta za ekvilajzer
 Za stručnjake
@@ -989,7 +965,6 @@ Mala klavijatura
 Odsvirajte par nota
 Zvuk
 Oktava
-Meko
 Orgulje
 Trzana žica
 Mek šum

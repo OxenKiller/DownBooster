@@ -24,7 +24,7 @@ enum class NoteStyle(val label: Int) { COMPACT(R.string.note_compact), NORMAL(R.
 
 enum class NoteTap(val label: Int) { APP(R.string.opens_app), PANEL(R.string.opens_panel), PAUSE(R.string.pause_boost) }
 
-enum class LockScreen(val label: Int) { ALL(R.string.lock_all), LESS(R.string.lock_less), NOTHING(R.string.lock_nothing) }
+enum class LockScreen(val label: Int) { ALL(R.string.simple_leave), LESS(R.string.lock_less), NOTHING(R.string.lock_nothing) }
 
 enum class FaceDown(val label: Int) { NOTHING(R.string.quick_none), MUSIC(R.string.face_music), BOOST(R.string.note_pause) }
 

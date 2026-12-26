@@ -38,7 +38,6 @@ Auzi amplificarea?
 Da
 Nu, schimbă metoda
 Începe testul de sunet
-Oprește
 Nivel în timp real
 Original
 Amplificat
@@ -101,7 +100,6 @@ Adăugată de Android, nefolosită de această aplicație.
 Sfaturi pentru acest telefon
 Setările aplicației
 Pornire în fundal
-Buton flotant
 Media
 Aplicații care redau
 Sonerie
@@ -121,7 +119,6 @@ Copiază comanda
 Comandă copiată
 Pentru aplicațiile fără o alegere proprie.
 Adaugă o aplicație
-Se redă acum
 Ca peste tot
 Arată panoul
 Butoane de volum
@@ -161,7 +158,6 @@ Când amplificarea ajunge la limită
 Înregistrează
 Oprește înregistrarea
 Efect
-Niciunul
 Robot
 Gros
 Subțire
@@ -188,12 +184,10 @@ redă împreună
 încă neaplicat
 va fi restabilită
 Gata
-Gata
 Folosește Shizuku
 Întreabă înainte de a trece de +12 dB
 Amplificare
 Maximum, bas, metodă
-Volum
 Mod silențios, mărimea pașilor
 Aplicații și instrumente
 Comenzi flotante
@@ -227,15 +221,11 @@ Crem
 Tema mea
 Fundal și culoare principală
 Fundal
-Negru AMOLED
 Negru cu carduri gri
 Gri închis
 Albastru de noapte
 Verde de pădure
-Prună
 Cafea
-Luminoasă
-Crem
 Culorile imaginii de fundal, întunecat
 Culorile imaginii de fundal, luminos
 Culoare principală
@@ -267,7 +257,6 @@ Culorile panoului și ale butonului (hex)
 Culorile cadranelor și barelor (hex)
 Culorile flotante și ale widgetului (hex)
 Toate culorile înapoi la automat
-Automată
 Ton
 Intensitate
 Luminozitate
@@ -306,7 +295,6 @@ Deschide aplicația
 Deschide panoul de sunet
 Nimic
 Oprește sau pornește sunetul
-Arată tot
 Ascunde detaliile
 Nu o arăta
 DownBooster este pornit
@@ -330,7 +318,6 @@ Glisează pentru presetări
 Loc propriu pentru fiecare aplicație
 Notificare
 Mărime, butoane, ecran blocat
-Mărime
 O atingere pe ea
 Pe ecranul de blocare
 Oprire în 30 min
@@ -411,12 +398,10 @@ Alege un fișier
 Elimină corecția
 Căștile mele
 Punct
-niciuna
 %1$d, la %2$s, %3$s
 %1$s, nota %2$s
 Adaugă un punct
 Elimină acest punct
-Formă
 Clopot
 Tot ce e dedesubt
 Tot ce e deasupra
@@ -458,8 +443,6 @@ Două coloane pe ecrane late
 Glisează între file
 Arată întâi amplificarea în procente
 Arată mereu zecimalele amplificării
-Deschide toate cardurile
-Închide toate cardurile
 Se deschide prima
 Prima filă
 Gri
@@ -494,7 +477,6 @@ Stilul cadranelor
 Standard
 Inel subțire
 Neon
-Disc vinil
 Brânză
 Șopârlă încolăcită
 Tub luminos
@@ -651,7 +633,6 @@ Amestecă %1$s cu
 %1$s și %2$s
 Setează doar curba egalizatorului
 Setează și basul și vocile
-%1$s și %2$s
 Mută în sus
 Mută în jos
 Surprinde-mă
@@ -672,7 +653,6 @@ Cod QR pentru %1$s
 Cum funcționează presetările
 De ce s-a schimbat sunetul?
 Ai ales scena „%1$s”
-%1$s, %2$s
 Înapoi la sunetul tău
 Amplificare până la %1$s
 Se încearcă: %1$s
@@ -722,7 +702,6 @@ Când redă o aplicație
 Pentru un tip de sunet
 Când e conectat un dispozitiv
 La o oră din zi
-Muzică
 Filme și video
 Vorbire
 Jocuri
@@ -763,7 +742,6 @@ Blocarea pentru copii e pornită. Regulile așteaptă.
 PIN
 Alege un PIN
 Scrie din nou PIN-ul
-Blocarea pentru copii e pornită
 Scrie PIN-ul ca să continui.
 Un PIN are cel puțin 4 cifre.
 Acesta nu e PIN-ul.
@@ -879,7 +857,6 @@ Mai puțin încărcat %1$d%%
 Mai plin %1$d%%
 Aer
 Curățare
-Huruit
 Înregistrare veche
 Detalii de bas
 Bas strâns
@@ -899,7 +876,6 @@ Amplificarea e acum %1$s.
 Protecție contra pârâiturilor
 Limitator
 Blând
-Normal
 Tare
 Fă loc pentru egalizator
 Pentru experți
@@ -989,7 +965,6 @@ Claviatură mică
 Cântă câteva note
 Sunet
 Octavă
-Moale
 Orgă
 Coardă ciupită
 Zgomot moale
