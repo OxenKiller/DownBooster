@@ -158,7 +158,7 @@ class Lizard(context: Context, skin: Int? = null) {
  * ear protection above the warning level, and likes to be tapped.
  */
 @SuppressLint("ViewConstructor") // Made in code only.
-class LizardView(context: Context, private val high: Int = 64) : View(context) {
+class LizardView(context: Context) : View(context) {
     private val lizard = Lizard(context)
     private val mood = Lizard.Mood(asleep = true)
     /** What it leaves behind after the theme was changed. */
@@ -230,7 +230,7 @@ class LizardView(context: Context, private val high: Int = 64) : View(context) {
         }
     }
 
-    override fun onMeasure(widthSpec: Int, heightSpec: Int) = setMeasuredDimension(MeasureSpec.getSize(widthSpec), (high * density).toInt())
+    override fun onMeasure(widthSpec: Int, heightSpec: Int) = setMeasuredDimension(MeasureSpec.getSize(widthSpec), (64 * density).toInt())
 
     override fun onDraw(canvas: Canvas) {
         val size = height * 0.9f / Lizard.HIGH * Lizard.WIDE

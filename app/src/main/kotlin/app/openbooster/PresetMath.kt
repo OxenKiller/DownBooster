@@ -45,8 +45,8 @@ object PresetMath {
         a.zip(b) { from, to -> Math.round((from + (to - from) * percent / 100) * 2) / 2f }
 
     /** A gentle random curve that isn't louder than none. */
-    fun surprise(bands: EqBands, random: Random = Random): List<Float> {
-        val points = listOf(40f, 120f, 400f, 1300f, 4000f, 12000f).map { it to random.nextInt(-5, 6).toFloat() }
+    fun surprise(bands: EqBands): List<Float> {
+        val points = listOf(40f, 120f, 400f, 1300f, 4000f, 12000f).map { it to Random.nextInt(-5, 6).toFloat() }
         return matched(Eq.fit(points, bands), bands)
     }
 

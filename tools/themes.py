@@ -44,7 +44,7 @@ def background(name, back, card, track, line, text, dim, dark, accent="", on_acc
     flag = str(not dark).lower()
     items = {
         "obBackground": back, "obSurface": card, "obTrack": track, "obLine": line, "obText": text, "obTextDim": dim,
-        "obDark": str(dark).lower(), "android:windowBackground": back, "android:statusBarColor": back,
+        "android:windowBackground": back, "android:statusBarColor": back,
         "android:navigationBarColor": back, "android:windowLightStatusBar": flag, "android:windowLightNavigationBar": flag,
         "android:textColorPrimary": text, "android:textColorSecondary": dim, "android:switchStyle": "@style/ThickSwitch",
         "android:windowAnimationStyle": "@style/PageMotion",
@@ -101,6 +101,6 @@ def phone(name):
 
 
 file("values-v31", "".join(
-    background(n, *(phone(c) for c in b[:3]), "#00000000", phone(b[4]), phone(b[5]), b[6], phone(b[7]), phone(b[8])).replace('floating">@android:color/system_', 'floating">@android:color/system_')
+    background(n, *(phone(c) for c in b[:3]), "#00000000", phone(b[4]), phone(b[5]), b[6], phone(b[7]), phone(b[8]))
     for n, b in PHONE.items()))
 print(len(accents), "accents,", len(BACKGROUNDS), "backgrounds")

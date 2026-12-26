@@ -6,7 +6,6 @@ import android.content.Context
 import android.graphics.Canvas
 import android.graphics.Paint
 import android.graphics.Path
-import android.util.AttributeSet
 import android.view.MotionEvent
 import android.view.View
 import android.view.ViewConfiguration
@@ -16,7 +15,7 @@ import kotlin.math.ln
 import kotlin.math.pow
 
 /** A curve over the whole range of the sound, with points to drag. Screen readers use the controls below it. */
-class PointsView(context: Context, attrs: AttributeSet? = null) : View(context, attrs) {
+class PointsView(context: Context) : View(context) {
     /** The curve in dB at any frequency. */
     var curve: (Float) -> Double = { 0.0 }
         set(value) { field = value; invalidate() }
