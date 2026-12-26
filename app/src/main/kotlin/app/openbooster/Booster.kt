@@ -744,7 +744,7 @@ object Booster {
             applyToApps()
         } else {
             releaseApps()
-            effects.apply(heard, globalEngine, bassDb, hz)
+            effects.apply(heard, globalEngine, bassDb, hz, output == Output.SPEAKER)
         }
         if (paused) {
             bypassed = true
@@ -820,7 +820,7 @@ object Booster {
             // DynamicsProcessing can also make sound quieter.
             appEffects.values.forEach { it.release() }
             appEffects.clear()
-            soundFor(whole)?.let { effects.apply(it, Engine.DYNAMICS, bassDb, hz) } ?: effects.release()
+            soundFor(whole)?.let { effects.apply(it, Engine.DYNAMICS, bassDb, hz, output == Output.SPEAKER) } ?: effects.release()
             return noteAppEffects()
         }
         effects.release()
@@ -831,7 +831,7 @@ object Booster {
             if (wanted == null) appEffects.remove(session)?.release()
             // Players often have equalizers of their own in their session. Only DynamicsProcessing
             // stays out of their way.
-            else appEffects.getOrPut(session) { Effects(session, ::changed) }.apply(wanted, Engine.DYNAMICS, bassDb, hz)
+            else appEffects.getOrPut(session) { Effects(session, ::changed) }.apply(wanted, Engine.DYNAMICS, bassDb, hz, output == Output.SPEAKER)
         }
         noteAppEffects()
     }

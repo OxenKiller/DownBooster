@@ -28,9 +28,13 @@ data class Holding(
         DynamicsProcessing.Limiter(true, on, 0, attack, release, ratio, (if (frameMs > 10) -7f else -6f) + shiftDb, 0f)
 
     companion object {
-        /** Together they stay just below the limiter. Slow changes keep the sound clean. */
+        /** Together they stay just below the limiter. Bass may use the most room, so that a strong boost doesn't sound thin. */
         private val RANGES = listOf(
-            Range(160f, 8f, 300f, -10.5f), Range(800f, 6f, 250f, -14f), Range(3200f, 4f, 200f, -14f), Range(20000f, 2f, 150f, -12.5f),
+            Range(160f, 6f, 200f, -8.5f), Range(800f, 4.5f, 165f, -14f), Range(3200f, 3f, 130f, -16f, 8f), Range(20000f, 1.5f, 100f, -16f, 8f),
+        )
+        /** The same for the phone's own speaker, which can't play deep bass: its room is of more use to everything else. */
+        private val SPEAKER_RANGES = listOf(
+            Range(160f, 4f, 200f, -14f), Range(800f, 3f, 165f, -13f), Range(3200f, 2f, 130f, -12.5f, 8f), Range(20000f, 1f, 100f, -13.5f, 8f),
         )
         /** The same for clear voices: quiet speech is lifted, and what is loud already is held back early. */
         private val VOICE_RANGES = listOf(
@@ -51,12 +55,22 @@ data class Holding(
         private val STEADY_RANGES = listOf(160f, 800f, 3200f, 20000f).map { Range(it, 40f, 4000f, -32f, 3f, 7f) }
         private val QUIET_RANGES = listOf(160f, 800f, 3200f, 20000f).map { Range(it, 15f, 700f, -34f, 2f, 9f) }
 
+        /**
+         * The boost comes before the ranges, which would take most of it away again where they start this early.
+         * So they start later by as much as the boost, up to this many dB: beyond it, loud moments would crackle.
+         */
+        private val LET_THROUGH = mapOf(
+            Leveling.VOICES_LIGHT to 4f, Leveling.VOICES to 6f, Leveling.SPEECH to 6f, Leveling.VOICES_STRONG to 12f,
+            Leveling.MOVIE to 8f, Leveling.STEADY to 6f,
+        )
+
         /** Where the highest range is divided to hold back sharp sounds: piercing notes, the letter S, and all above. */
         private val SHARP_ENDS = listOf(5000f, 9500f, 20000f)
         private val SHARP_DB = listOf(-17f, -21f, -23f)
         private const val SHARPER_DB = 5f
 
-        fun of(sound: Sound): Holding {
+        /** [speaker] is whether the phone's own speaker plays it. */
+        fun of(sound: Sound, speaker: Boolean): Holding {
             // It reacts to average loudness, so it needs this much room to keep short peaks from
             // crackling. Untouched sound skips it.
             val on = sound.copy(boost = maxOf(0f, sound.boost), shape = sound.shape.audible) != Sound(eqOn = sound.eqOn)
@@ -65,24 +79,26 @@ data class Holding(
             val attack = if (shape.attack > 0) shape.attack.toFloat() else limiting.attack
             val release = if (shape.release > 0) shape.release.toFloat() else limiting.release
             val normal = Limiting.NORMAL
-            val ranges = ranges(sound.leveling, shape).map {
+            // In steps, as each change is sent to the effect.
+            val later = Math.round(sound.boost.coerceIn(0f, LET_THROUGH[sound.leveling] ?: 0f) * 2) / 2f
+            val ranges = ranges(sound.leveling, shape, speaker).map {
                 // The limiter would hardly be heard, as these act before it.
                 val near = it.threshold > NEAR_LIMITER_DB
                 it.copy(
                     attack = it.attack * attack / normal.attack,
                     release = if (release == normal.release) it.release else (it.release * release / normal.release).coerceAtMost(SLOWEST_MS),
-                    threshold = if (near) it.threshold + limiting.shiftDb else it.threshold,
+                    threshold = it.threshold + if (near) limiting.shiftDb else later,
                 )
             }
             return Holding(on, ranges, attack, release, limiting.ratio, limiting.shiftDb)
         }
 
-        private const val NEAR_LIMITER_DB = -16f
+        private const val NEAR_LIMITER_DB = -17f
         private const val SLOWEST_MS = 5000f
 
-        private fun ranges(leveling: Leveling, shape: Shape): List<Range> {
+        private fun ranges(leveling: Leveling, shape: Shape, speaker: Boolean): List<Range> {
             val all = when (leveling) {
-                Leveling.OFF -> RANGES
+                Leveling.OFF -> if (speaker) SPEAKER_RANGES else RANGES
                 Leveling.VOICES, Leveling.SPEECH -> VOICE_RANGES
                 Leveling.VOICES_LIGHT -> LIGHT_RANGES
                 Leveling.VOICES_STRONG -> STRONG_RANGES
