@@ -78,6 +78,9 @@ Penguat dijeda
 Hidupkan
 Henti
 Ingat penguatan saya
+Tetapan yang disemat
+Semat pada halaman Penguat
+Nyahsemat
 Keamatan bes
 Kekuatan getaran
 Hitam dan merah
@@ -118,6 +121,7 @@ Perintah disalin
 Untuk apl tanpa pilihan sendiri.
 Tambah apl
 Sedang dimainkan
+Seperti di semua tempat
 Tunjukkan panel
 Kekunci kelantangan
 Buka panel ini dengan kekunci kelantangan
@@ -697,6 +701,10 @@ Bisikan
 Alat bantu dengar
 Peraturan
 Tukar bunyi mengikut apl, peranti atau masa
+Menunggu peraturan
+Peraturan boleh menghidupkan penguat
+Sediakan mod kereta
+Apakah %1$s?
 Semua peraturan dijeda
 Sekarang: %1$s
 Jeda semua peraturan

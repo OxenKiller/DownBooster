@@ -54,6 +54,8 @@
     <string name="widget_small_about">يشغّل التعزيز ويوقفه</string>
     <string name="widget_large">‏DownBooster، كبير</string>
     <string name="widget_large_about">التعزيز والإعدادات المسبقة ومساعدة سريعة</string>
+    <string name="widget_light">‏DownBooster، ضوء المحدِّد</string>
+    <string name="widget_light_about">أخضر أو أصفر أو أحمر: مدى إجهاد المحدِّد</string>
     <string name="song_access">‏DownBooster: متى تنتهي الأغنية؟</string>
     <string name="undo">تراجع</string>
     <string name="tool_points">نقاط دقيقة</string>

@@ -81,6 +81,7 @@ Nahrajte svůj hlas, vyberte efekt a pak ho přehrajte, uložte nebo sdílejte. 
 Nahrávání selhalo. Mikrofon možná používá jiná aplikace nebo hovor.
 Nahrávky zůstávají v této aplikaci, každá až 3 minuty, dokud je nesmažete nebo aplikaci neodeberete. Mikrofon je zapnutý jen při nahrávání.
 Malá kopie ukazuje, jak to bude vypadat. Vypínač zůstává vždy nahoře.
+Podržte nastavení na stránce Nastavení a připněte ho sem.
 Obvykle se jedna aplikace pozastaví, když začne hrát druhá. Zde vybrané aplikace už ostatní nepřerušují, takže obě hrají dál.
 Vybere všechny aplikace: %1$d. Některé mohou odmítnout hrát. Můžete to vrátit.
 Běžná aplikace to nesmí měnit. Je potřeba jednou připojit počítač přes USB, nebo použít bezplatnou aplikaci Shizuku. Tlačítko Použít změny zobrazí příkaz.
@@ -129,7 +130,7 @@ Nepovinné. Jen aby bylo vidět, která aplikace je otevřená, když vybíráte
 Vyberte až tři tlačítka. „Zastavit“ vypne DownBooster. Časovač vypnutí začíná na 30 minutách a každé další klepnutí přidá 10. „Moc hlasité“ hned ztiší o 6 dB. „Neslyším“ zapne nebo vypne „Jasné hlasy“.
 Místo je jen pro tři. Nejdřív jedno odeberte.
 Jinak otevře panel zvuku. Dlaždice jsou dvě: jedna zapíná a vypíná zesílení, druhá přepne na další předvolbu. Přidáte je úpravou rychlého nastavení telefonu.
-Při 0 % widgety nemají pozadí. Velikosti jsou tři.
+Při 0 % widgety nemají pozadí. Velikosti jsou tři. Je tu i kontrolka: podle vašich nastavení odhaduje, jak moc limiter pracuje, a nic neposlouchá.
 Několikrát telefonem pevně zatřeste. Zvuk se vrátí, když přidáte hlasitost. Toto i další funguje, jen když je zesílení zapnuté, trochu to spotřebovává baterii a na některých telefonech to nefunguje s vypnutou obrazovkou.
 Položte telefon na vteřinu displejem dolů. Zvednutí zvuk znovu nespustí, aby nic náhle nezařvalo.
 Stiskněte na chvilku obě tlačítka najednou. Nahradí to přehrát či pozastavit ze zkratek výše. Delší podržení zůstává Androidu.
@@ -231,7 +232,10 @@ Naskenujte fotoaparátem jiného telefonu a zkopírujte text. V tamním DownBoos
 Tato předvolba je na QR kód příliš dlouhá. Můžete ji sdílet jako text.
 Import čte soubory z DownBooster, křivky GraphicEQ a seznamy filtrů z Equalizer APO a AutoEq.
 Klepnutím předvolbu použijete.\n\nPodržením si ji poslechnete. Pusťte a váš zvuk je zpět.\n\nTři tečky vedle předvolby skrývají vše ostatní, třeba oblíbené, sdílení a složky.\n\nHledání najde názvy, poznámky a složky i slova pro zvuk: bas, hluboké, teplé, čisté, jasné, měkké, tenké nebo tiché.\n\nPředvolby pro místa a situace jsou jen výchozí body. Nejsou změřené na vašem telefonu.
-Scéna je zvuk se jménem. Pravidla mohou zvuk měnit sama, ale jen když je zesílení zapnuté. Když je vypnuté, nic tady nic nedělá.
+Scéna je zvuk se jménem. Pravidla mohou zvuk sama měnit, když je zesílení zapnuté. Pokud to níže povolíte, mohou ho i zapnout.
+Zesílení se zapne, když začne pravidlo se scénou, a vypne se, když toto pravidlo skončí. Během čekání zůstává oznámení. Pokud zesílení vypnete sami, stejné pravidlo ho zapne až příště.
+Nejdřív připojte telefon k autu. Pak ho tu půjde vybrat.
+Kdykoli se toto zařízení připojí, zesílení se zapne se scénou do auta a s většími ovládacími prvky. Vypne se, když se zařízení odpojí.
 Od spuštění aplikace se zvuk sám nezměnil.
 Zvuk jste změnili sami, takže tak zůstává
 Zesílení, které jste při této hlasitosti použili naposledy
@@ -242,7 +246,7 @@ Zesílení je nižší než ve scéně kvůli nejvyššímu zesílení, které t
 Android nedovolil změnit jednu z hlasitostí. Důvodem může být režim Nerušit.
 O něco hlasitější, s jasnějšími basy a hlasy nad hlukem silnice. Zvolte před jízdou.
 Zdvihne tichou řeč a ztiší dunění, pro přednášky a hodiny nahrané zdálky.
-Vyrovná hlas předčítajícího a změkčí ostré zvuky, pro dlouhý poslech.
+Vyrovná hlas předčítajícího a změkčí ostré zvuky, pro dlouhý poslech. Spustí také časovač spánku na 30 minut, pokud už nějaký neběží.
 Bez zesílení, takže tichá a hlasitá místa zůstanou tak odlišná, jak byla nahrána.
 Víc basů a trochu zesílení. Zesílení nepřekročí +6 dB, dokud nezvolíte jinou scénu nebo zesílení nevypnete. Jak hlasité to je, stále záleží na reproduktoru, držte si od něj proto trochu odstup.
 Velmi tiché hlasy je lépe slyšet. Náhlé hlasité zvuky se brzdí, ale ne úplně, začněte proto s nízkou hlasitostí.

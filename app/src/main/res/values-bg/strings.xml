@@ -54,6 +54,8 @@
     <string name="widget_small_about">Включва и изключва усилването</string>
     <string name="widget_large">DownBooster, голям</string>
     <string name="widget_large_about">Усилване, настройки и бърза помощ</string>
+    <string name="widget_light">DownBooster, светлина на лимитера</string>
+    <string name="widget_light_about">Зелено, жълто или червено: колко работи лимитерът</string>
     <string name="song_access">DownBooster: кога свършва песента?</string>
     <string name="undo">Отмяна</string>
     <string name="tool_points">Точни точки</string>

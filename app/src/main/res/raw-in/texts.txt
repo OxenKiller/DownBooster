@@ -78,6 +78,9 @@ Penguatan dijeda
 Aktifkan
 Berhenti
 Ingat penguatan saya
+Pengaturan yang disematkan
+Sematkan ke halaman Penguat
+Lepas sematan
 Intensitas bass
 Kekuatan getaran
 Hitam dan merah
@@ -118,6 +121,7 @@ Perintah disalin
 Untuk aplikasi tanpa pilihan sendiri.
 Tambah aplikasi
 Sedang diputar
+Seperti di semua tempat
 Tampilkan panel
 Tombol volume
 Buka panel ini dengan tombol volume
@@ -697,6 +701,10 @@ Bisikan
 Alat bantu dengar
 Aturan
 Ubah suara menurut aplikasi, perangkat, atau waktu
+Menunggu aturan
+Aturan boleh mengaktifkan penguat
+Siapkan mode mobil
+Apa itu %1$s?
 Semua aturan dijeda
 Sekarang: %1$s
 Jeda semua aturan

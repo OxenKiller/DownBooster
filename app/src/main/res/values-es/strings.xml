@@ -54,6 +54,8 @@
     <string name="widget_small_about">Activa y desactiva el refuerzo</string>
     <string name="widget_large">DownBooster, grande</string>
     <string name="widget_large_about">Refuerzo, preajustes y ayuda rápida</string>
+    <string name="widget_light">DownBooster, luz del limitador</string>
+    <string name="widget_light_about">Verde, amarillo o rojo: cuánto trabaja el limitador</string>
     <string name="song_access">DownBooster: ¿cuándo acaba la canción?</string>
     <string name="undo">Deshacer</string>
     <string name="tool_points">Puntos precisos</string>

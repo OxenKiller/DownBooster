@@ -54,6 +54,8 @@
     <string name="widget_small_about">Укључује и искључује појачање</string>
     <string name="widget_large">DownBooster, велики</string>
     <string name="widget_large_about">Појачање, готова подешавања и брза помоћ</string>
+    <string name="widget_light">DownBooster, светло лимитера</string>
+    <string name="widget_light_about">Зелено, жуто или црвено: колико лимитер ради</string>
     <string name="song_access">DownBooster: када се песма завршава?</string>
     <string name="undo">Опозови</string>
     <string name="tool_points">Прецизне тачке</string>

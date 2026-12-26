@@ -54,6 +54,8 @@
     <string name="widget_small_about">تقویت را روشن و خاموش می‌کند</string>
     <string name="widget_large">‏DownBooster، بزرگ</string>
     <string name="widget_large_about">تقویت، پیش‌تنظیم‌ها و کمک سریع</string>
+    <string name="widget_light">‏DownBooster، چراغ محدودکننده</string>
+    <string name="widget_light_about">سبز، زرد یا قرمز: محدودکننده چقدر کار می‌کند</string>
     <string name="song_access">‏DownBooster: آهنگ کی تمام می‌شود؟</string>
     <string name="undo">واگرد</string>
     <string name="tool_points">نقطه‌های دقیق</string>

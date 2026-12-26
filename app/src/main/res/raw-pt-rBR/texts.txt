@@ -78,6 +78,9 @@ Reforço pausado
 Ligar
 Parar
 Lembrar meu reforço
+Ajustes fixados
+Fixar na página Reforço
+Desafixar
 Intensidade dos graves
 Força da vibração
 Preto e vermelho
@@ -118,6 +121,7 @@ Comando copiado
 Para apps sem uma escolha própria.
 Adicionar um app
 Tocando agora
+Como em tudo
 Mostrar o painel
 Teclas de volume
 Abrir este painel com as teclas de volume
@@ -697,6 +701,10 @@ Sussurro
 Aparelhos auditivos
 Regras
 Mudar o som por app, dispositivo ou hora
+Aguardando uma regra
+As regras podem ligar o reforço
+Configurar o modo carro
+O que é %1$s?
 Todas as regras estão pausadas
 Agora: %1$s
 Pausar todas as regras

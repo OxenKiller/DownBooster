@@ -81,6 +81,7 @@ Spela in din röst, välj en effekt och spela, spara eller dela den. Fungerar me
 Inspelningen misslyckades. En annan app eller ett samtal kan använda mikrofonen.
 Inspelningar stannar i appen, högst 3 minuter var, tills du tar bort dem eller appen. Mikrofonen är bara på medan du spelar in.
 Den lilla kopian visar hur det kommer att se ut. Av/på-knappen är alltid överst.
+Håll in en inställning på sidan Inställningar för att fästa den här.
 Normalt pausas en app när en annan startar. Appar som väljs här avbryter inte längre de andra, så båda fortsätter spela.
 Det här väljer alla %1$d appar. Vissa kan vägra spela. Du kan ångra det.
 En vanlig app får inte ändra detta. Det krävs en dator ansluten med USB en gång, eller gratisappen Shizuku om du hellre vill det. Verkställ visar kommandot.
@@ -129,7 +130,7 @@ Dölj detaljerna fungerar bara om telefonen döljer privata aviseringar på lås
 Välj upp till tre knappar. Stoppa stänger av DownBooster. Insomningstimern börjar på 30 minuter, och varje nytt tryck lägger till 10. För högt gör det direkt 6 dB tystare. Hörs inte slår på eller av Tydliga röster.
 Det finns bara plats för tre. Ta bort en först.
 Annars öppnas ljudpanelen. Det finns två snabbrutor: en slår på och av förstärkningen, den andra går till nästa förinställning. Lägg till dem genom att redigera telefonens snabbinställningar.
-Vid 0 % har widgetarna ingen bakgrund. Det finns tre storlekar.
+Vid 0 % har widgetarna ingen bakgrund. Det finns tre storlekar. Det finns också en lampa: den uppskattar utifrån dina inställningar hur hårt limitern arbetar och lyssnar inte.
 Skaka telefonen bestämt några gånger. Höj volymen för att höra ljudet igen. Den här och nästa fungerar bara när förstärkaren är på, drar lite batteri och slutar på vissa telefoner när skärmen är av.
 Lägg telefonen med skärmen ned en sekund. Ljudet startar inte igen när du lyfter den, så att inget plötsligt låter högt.
 Tryck på båda knapparna samtidigt en kort stund. Det ersätter spela eller pausa i genvägarna ovan. Att hålla dem längre hör fortfarande till Android.
@@ -231,7 +232,10 @@ Skanna den här med kameran på en annan telefon och kopiera texten. Öppna För
 Förinställningen är för lång för en QR-kod. Du kan dela den som text.
 Import läser filer från DownBooster, GraphicEQ-kurvor och filterlistor från Equalizer APO och AutoEq.
 Tryck på en förinställning för att använda den.\n\nHåll inne för att höra den. Släpp så är ditt eget ljud tillbaka.\n\nDe tre prickarna bredvid en förinställning har allt annat, som favoriter, delning och mappar.\n\nSökningen hittar namn, anteckningar och mappar, och även ord för klangen: bas, djup, varm, tydlig, ljus, mjuk, tunn eller tyst.\n\nFörinställningar för platser och situationer är utgångspunkter. De är inte uppmätta på din telefon.
-En scen är ett ljud med ett namn. Regler kan ändra ljudet av sig själva, men bara när förstärkaren är på. När den är av gör inget här någonting.
+En scen är ett ljud med ett namn. Regler kan ändra ljudet av sig själva medan förstärkaren är på. Om du tillåter det nedan slår de också på den.
+Förstärkaren startar när en regel med en scen börjar och stannar när den regeln slutar. Medan den väntar ligger en avisering kvar. Om du själv stänger av förstärkaren startar samma regel den igen först nästa gång.
+Anslut först telefonen till bilen. Sedan kan den väljas här.
+Varje gång den här enheten ansluts startar förstärkaren med scenen för bilen och större reglage. Den stannar när enheten är borta.
 Inget har ändrat ljudet av sig självt sedan appen startade.
 Du ändrade ljudet själv, så det får vara så
 Förstärkningen du använde senast vid den här volymen
@@ -242,7 +246,7 @@ Förstärkningen är lägre än i scenen, på grund av den högsta förstärknin
 Android tillät inte att en av volymerna ändrades. Stör ej kan vara orsaken.
 Lite starkare, med tydligare bas och röster över vägbullret. Välj den innan du kör.
 Lyfter tyst tal och sänker muller, för föredrag och lektioner inspelade på långt håll.
-Jämnar ut uppläsarens röst och mildrar vassa ljud, för lång lyssning.
+Jämnar ut uppläsarens röst och mildrar vassa ljud, för lång lyssning. Startar också en insomningstimer på 30 minuter, om ingen redan är igång.
 Ingen förstärkning, så tysta och starka partier förblir så olika som de spelades in.
 Mer bas och lite förstärkning. Förstärkningen kan inte gå över +6 dB förrän du väljer en annan scen eller stänger av förstärkaren. Hur starkt det är beror ändå på högtalaren, så håll lite avstånd till den.
 Gör mycket svaga röster lättare att höra. Plötsliga starka ljud hålls tillbaka, men inte helt, så börja med låg volym.

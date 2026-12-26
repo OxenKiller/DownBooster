@@ -81,6 +81,7 @@ Registra la tua voce, scegli un effetto, poi ascoltala, salvala o condividila. F
 Registrazione non riuscita. Forse un'altra app o una chiamata sta usando il microfono.
 Le registrazioni restano in questa app, fino a 3 minuti ciascuna, finché non le elimini o rimuovi l'app. Il microfono è attivo solo mentre registri.
 La piccola copia mostra come sarà. L'interruttore resta sempre in alto.
+Tieni premuta un'impostazione nella pagina Impostazioni per fissarla qui.
 Di solito un'app si mette in pausa quando ne parte un'altra. Le app scelte qui non interrompono più le altre, così continuano entrambe.
 Verranno scelte tutte le %1$d app. Alcune potrebbero rifiutarsi di riprodurre. Puoi annullare.
 Un'app normale non può cambiare questa impostazione. Serve un computer collegato una volta via USB, o l'app gratuita Shizuku se preferisci. Applica mostra il comando.
@@ -129,7 +130,7 @@ Nascondi i dettagli funziona solo se il telefono nasconde le notifiche private s
 Scegli fino a tre pulsanti. Ferma disattiva DownBooster. Il timer di spegnimento parte da 30 minuti e ogni altro tocco ne aggiunge 10. Troppo forte abbassa subito di 6 dB. Non sento attiva o disattiva Voci chiare.
 C'è posto solo per tre. Rimuovine prima uno.
 Altrimenti apre il pannello audio. Ci sono due riquadri: uno attiva e disattiva l'amplificazione, l'altro passa al preset successivo. Aggiungili modificando le impostazioni rapide del telefono.
-A 0% i widget non hanno sfondo. Ci sono tre dimensioni.
+A 0% i widget non hanno sfondo. Ci sono tre dimensioni. C'è anche una luce: stima dalle tue impostazioni quanto lavora il limitatore e non ascolta nulla.
 Scuoti con decisione il telefono alcune volte. Per risentire, alza il volume. Questo e il prossimo funzionano solo con l'amplificazione attiva, usano un po' di batteria e su alcuni telefoni si fermano a schermo spento.
 Appoggia il telefono sullo schermo per un secondo. Sollevandolo il suono non riparte, così nulla è forte all'improvviso.
 Premi insieme i due tasti per un momento. Sostituisce riproduci o pausa delle scorciatoie qui sopra. Tenerli più a lungo resta una funzione di Android.
@@ -231,7 +232,10 @@ Inquadra questo con la fotocamera di un altro telefono e copia il testo. In Down
 Questo preset è troppo lungo per un codice QR. Puoi condividerlo come testo.
 L'importazione legge file di DownBooster, curve GraphicEQ e liste di filtri di Equalizer APO e AutoEq.
 Tocca un preset per usarlo.\n\nTienilo premuto per ascoltarlo. Lascia e torna il tuo suono.\n\nI tre puntini accanto a un preset hanno tutto il resto, come preferiti, condivisione e cartelle.\n\nLa ricerca trova nomi, note e cartelle, e anche parole per il suono: bassi, profondo, caldo, chiaro, brillante, morbido, leggero o quieto.\n\nI preset per luoghi e situazioni sono punti di partenza. Non sono misurati sul tuo telefono.
-Una scena è un suono con un nome. Le regole possono cambiare il suono da sole, ma solo con l'amplificazione attiva. Quando è spenta, qui nulla fa niente.
+Una scena è un suono con un nome. Le regole possono cambiare il suono da sole mentre l'amplificazione è attiva. Se lo consenti qui sotto, possono anche attivarla.
+L'amplificazione parte quando inizia una regola con una scena e si ferma quando quella regola finisce. Durante l'attesa resta una notifica. Se spegni tu l'amplificazione, la stessa regola la riattiva solo la volta successiva.
+Prima collega il telefono all'auto. Poi potrai sceglierla qui.
+Ogni volta che questo dispositivo si collega, l'amplificazione parte con la scena per l'auto e controlli più grandi. Si ferma quando il dispositivo si scollega.
 Nulla ha cambiato il suono da solo dall'avvio dell'app.
 Hai cambiato tu il suono, quindi resta così
 L'amplificazione usata l'ultima volta a questo volume
@@ -242,7 +246,7 @@ L'amplificazione è più bassa che nella scena, per il massimo che consenti ora.
 Android non ha permesso di cambiare uno dei volumi. Il motivo può essere Non disturbare.
 Un po' più forte, con bassi e voci più chiari sopra il rumore della strada. Sceglila prima di guidare.
 Alza il parlato debole e abbassa il rombo, per conferenze e lezioni registrate da lontano.
-Uniforma la voce di chi legge e addolcisce i suoni pungenti, per ascolti lunghi.
+Uniforma la voce di chi legge e addolcisce i suoni pungenti, per ascolti lunghi. Avvia anche un timer di spegnimento di 30 minuti, se non ce n'è già uno attivo.
 Senza amplificazione, così le parti piano e forti restano diverse come sono state registrate.
 Più bassi e un po' di amplificazione. L'amplificazione non può superare +6 dB finché non scegli un'altra scena o spegni l'amplificazione. Quanto sia forte dipende comunque dall'altoparlante, quindi tienilo a una certa distanza.
 Rende più udibili le voci molto deboli. I suoni forti improvvisi vengono frenati, ma non del tutto, quindi inizia a volume basso.

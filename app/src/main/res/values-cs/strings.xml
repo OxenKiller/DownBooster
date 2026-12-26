@@ -54,6 +54,8 @@
     <string name="widget_small_about">Zapíná a vypíná zesílení</string>
     <string name="widget_large">DownBooster, velký</string>
     <string name="widget_large_about">Zesílení, předvolby a rychlá pomoc</string>
+    <string name="widget_light">DownBooster, kontrolka limiteru</string>
+    <string name="widget_light_about">Zelená, žlutá nebo červená: jak moc limiter pracuje</string>
     <string name="song_access">DownBooster: kdy skladba skončí?</string>
     <string name="undo">Zpět</string>
     <string name="tool_points">Přesné body</string>

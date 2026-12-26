@@ -81,6 +81,7 @@ Grave sua voz, escolha um efeito e depois ouça, salve ou compartilhe. Funciona 
 A gravação falhou. Outro app ou uma ligação pode estar usando o microfone.
 As gravações ficam neste app, com até 3 minutos cada, até você excluí-las ou remover o app. O microfone só fica ligado enquanto você grava.
 A cópia pequena mostra como vai ficar. O botão de ligar sempre fica no topo.
+Segure um ajuste na página de ajustes para fixá-lo aqui.
 Normalmente um app pausa quando outro começa. Os apps escolhidos aqui não interrompem mais os outros, então ambos continuam tocando.
 Isto escolhe todos os %1$d apps. Alguns podem se recusar a tocar. Você pode desfazer.
 Um app comum não tem permissão para mudar isto. É preciso conectar um computador por USB uma vez ou, se preferir, usar o app gratuito Shizuku. Aplicar mostra o comando.
@@ -129,7 +130,7 @@ Opcional. Só para ver qual app está aberto quando você escolhe apps para refo
 Escolha até três botões. Parar desliga o DownBooster. O timer de desligamento começa com 30 minutos, e cada toque a mais soma 10. "Muito alto" baixa 6 dB na hora. "Não ouço" liga ou desliga Vozes claras.
 Só cabem três. Remova um primeiro.
 Senão, abre o painel de som. Há dois blocos: um liga e desliga o reforço, o outro passa para a próxima predefinição. Adicione-os editando as configurações rápidas do celular.
-Em 0% os widgets não têm fundo. Há três tamanhos.
+Em 0% os widgets não têm fundo. Há três tamanhos. Há também uma luz: ela estima pelos seus ajustes quanto o limitador trabalha e não escuta nada.
 Sacuda o celular com firmeza algumas vezes. Para ouvir de novo, aumente o volume. Esta opção e a próxima só funcionam com o reforço ligado, gastam um pouco de bateria e em alguns celulares param com a tela apagada.
 Deite o celular sobre a tela por um segundo. Ao pegá-lo, o som não volta sozinho, para nada ficar alto de repente.
 Aperte as duas teclas juntas por um momento. Isto substitui o reproduzir ou pausar dos atalhos acima. Segurando por mais tempo, vale o do Android.
@@ -231,7 +232,10 @@ Escaneie isto com a câmera de outro celular e copie o texto. No DownBooster des
 Esta predefinição é longa demais para um QR code. Você pode compartilhá-la como texto.
 Importar lê arquivos do DownBooster, curvas GraphicEQ e listas de filtros do Equalizer APO e AutoEq.
 Toque numa predefinição para usá-la.\n\nSegure para ouvi-la. Solte e seu som volta.\n\nOs três pontos ao lado de uma predefinição têm todo o resto, como favoritas, compartilhar e pastas.\n\nA busca acha nomes, notas e pastas, e também palavras para o som: graves, profundo, quente, claro, brilhante, suave, fino ou baixinho.\n\nAs predefinições de lugares e situações são pontos de partida. Não foram medidas no seu celular.
-Uma cena é um som com nome. As regras podem mudar o som sozinhas, mas só com o reforço ligado. Com ele desligado, nada aqui faz nada.
+Uma cena é um som com nome. As regras podem mudar o som sozinhas enquanto o reforço está ligado. Se você permitir abaixo, elas também o ligam.
+O reforço liga quando começa uma regra com uma cena e desliga quando essa regra termina. Enquanto espera, uma notificação permanece. Se você desligar o reforço, a mesma regra só volta a ligá-lo na próxima vez.
+Primeiro conecte o celular ao carro. Depois será possível escolhê-lo aqui.
+Sempre que este dispositivo se conecta, o reforço liga com a cena para o carro e controles maiores. Ele desliga quando o dispositivo se desconecta.
 Nada mudou o som sozinho desde que o app iniciou.
 Você mesmo mudou o som, então ele fica assim
 O reforço que você usou da última vez neste volume
@@ -242,7 +246,7 @@ O reforço está menor que na cena por causa do reforço máximo que você permi
 O Android não deixou mudar um dos volumes. O motivo pode ser o Não perturbe.
 Um pouco mais alto, com graves e vozes mais claros acima do barulho da estrada. Escolha antes de dirigir.
 Levanta a fala baixa e reduz o ronco, para palestras e aulas gravadas de longe.
-Equilibra a voz do narrador e suaviza sons agudos, para ouvir por muito tempo.
+Equilibra a voz do narrador e suaviza sons agudos, para ouvir por muito tempo. Também inicia um timer de 30 minutos para dormir, a menos que já haja um em andamento.
 Sem reforço, para que partes baixas e altas continuem tão diferentes quanto foram gravadas.
 Mais graves e um pouco de reforço. O reforço não passa de +6 dB até você escolher outra cena ou desligar o reforço. O quão alto isso é ainda depende do seu alto-falante, então mantenha certa distância.
 Deixa vozes muito baixas mais fáceis de ouvir. Sons altos repentinos são contidos, mas não totalmente, então comece com volume baixo.

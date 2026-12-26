@@ -54,6 +54,8 @@
     <string name="widget_small_about">Slår forsterkningen av og på</string>
     <string name="widget_large">DownBooster, stor</string>
     <string name="widget_large_about">Forsterkning, forvalg og rask hjelp</string>
+    <string name="widget_light">DownBooster, limiterlys</string>
+    <string name="widget_light_about">Grønt, gult eller rødt: hvor hardt limiteren jobber</string>
     <string name="song_access">DownBooster: når slutter sangen?</string>
     <string name="undo">Angre</string>
     <string name="tool_points">Presise punkter</string>

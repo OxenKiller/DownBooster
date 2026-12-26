@@ -81,6 +81,7 @@ Vedd fel a hangod, válassz effektet, majd játszd le, mentsd vagy oszd meg. Az 
 A felvétel nem sikerült. Lehet, hogy egy másik alkalmazás vagy hívás használja a mikrofont.
 A felvételek ebben az alkalmazásban maradnak, egyenként legfeljebb 3 percesek, amíg nem törlöd őket vagy az alkalmazást. A mikrofon csak felvétel közben van bekapcsolva.
 A kis másolat mutatja, hogyan fog kinézni. A be- és kikapcsoló mindig felül marad.
+Tarts nyomva egy beállítást a Beállítások oldalon, hogy ide kitűzd.
 Általában az egyik alkalmazás szünetel, ha elindul egy másik. Az itt kiválasztottak nem szakítják meg a többit, így mindkettő szól tovább.
 Ez mind a(z) %1$d alkalmazást kiválasztja. Egyesek nem fognak lejátszani. Visszavonhatod.
 Egy átlagos alkalmazás ezt nem módosíthatja. Egyszer USB-n csatlakoztatott számítógép kell hozzá, vagy ha jobban tetszik, az ingyenes Shizuku alkalmazás. Az Alkalmaz gomb megmutatja a parancsot.
@@ -129,7 +130,7 @@ A „Részletek elrejtése” csak akkor működik, ha a telefonod elrejti a pri
 Válassz legfeljebb három gombot. A „Leállítás” kikapcsolja a DownBoostert. Az elalvási időzítő 30 perccel indul, és minden további koppintás 10-et ad hozzá. A „Túl hangos” azonnal 6 dB-lel halkít. A „Nem hallom” be- vagy kikapcsolja a Tiszta beszédet.
 Csak háromnak van hely. Előbb vegyél ki egyet.
 Egyébként a hangpanelt nyitja meg. Két csempe van: az egyik be- és kikapcsolja az erősítést, a másik a következő hangzásra lép. A telefon gyorsbeállításainak szerkesztésével adhatod hozzá őket.
-Ha az érték 0%, a moduloknak nincs hátterük. Három méret van.
+Ha az érték 0%, a moduloknak nincs hátterük. Három méret van. Van egy fény is: a beállításaidból becsüli meg, mennyit dolgozik a limiter, és semmit sem hallgat.
 Rázd meg határozottan néhányszor a telefont. Ha újra hallani akarod, hangosítsd fel. Ez és a következő csak bekapcsolt erősítőnél működik, kicsit fogyasztja az akkumulátort, és egyes telefonokon leáll, ha a képernyő ki van kapcsolva.
 Fektesd a telefont a képernyőjére egy másodpercre. Felemeléskor a hang nem indul újra, hogy semmi ne szólaljon meg hirtelen hangosan.
 Nyomd meg egyszerre mindkét gombot egy pillanatra. Ez a fenti parancsok „lejátszás vagy szünet” műveletét váltja fel. A hosszabb nyomás továbbra is az Androidé.
@@ -231,7 +232,10 @@ Olvasd be egy másik telefon kamerájával, és másold ki a szöveget. Az ottan
 Ez a hangzás túl hosszú QR-kódhoz. Megoszthatod szövegként.
 Az importálás beolvassa a DownBooster fájljait, a GraphicEQ-görbéket, valamint az Equalizer APO és az AutoEq szűrőlistáit.
 Koppints egy hangzásra a használatához.\n\nTartsd nyomva a meghallgatásához. Engedd el, és visszatér a saját hangod.\n\nA hangzás melletti három pont alatt van minden más, például kedvencek, megosztás és mappák.\n\nA keresés megtalálja a neveket, jegyzeteket és mappákat, valamint a hangzást leíró szavakat: basszus, mély, meleg, tiszta, fényes, lágy, vékony vagy halk.\n\nA helyekhez és helyzetekhez tartozó hangzások kiindulópontok. Nem a te telefonodon mérték őket.
-A jelenet egy névvel ellátott hang. A szabályok maguktól is módosíthatják a hangot, de csak bekapcsolt erősítőnél. Ha ki van kapcsolva, itt semmi nem csinál semmit.
+A jelenet egy névvel ellátott hang. A szabályok maguktól is módosíthatják a hangot, amíg az erősítő be van kapcsolva. Ha lent engedélyezed, be is kapcsolják.
+Az erősítő bekapcsol, amikor egy jelenetes szabály elkezdődik, és kikapcsol, amikor az a szabály véget ér. Amíg vár, egy értesítés látható. Ha te kapcsolod ki az erősítőt, ugyanaz a szabály csak legközelebb kapcsolja be újra.
+Először csatlakoztasd a telefont az autóhoz. Utána itt kiválaszthatod.
+Amikor ez az eszköz csatlakozik, az erősítő az autós jelenettel és nagyobb kezelőszervekkel indul. Leáll, amikor az eszköz már nincs csatlakoztatva.
 Az app indulása óta semmi nem módosította magától a hangot.
 Magad módosítottad a hangot, ezért így marad
 Az ennél a hangerőnél legutóbb használt erősítés
@@ -242,7 +246,7 @@ Az erősítés alacsonyabb, mint a jelenetben, a most megengedett legnagyobb er�
 Az Android nem engedte az egyik hangerő módosítását. Lehet, hogy a Ne zavarjanak az oka.
 Kicsit hangosabb, tisztább basszussal és beszéddel az útzaj fölött. Vezetés előtt válaszd ki.
 Kiemeli a halk beszédet és csökkenti a dübörgést, messziről felvett előadásokhoz és órákhoz.
-Kiegyenlíti a felolvasó hangját és tompítja az éles hangokat, hosszú hallgatáshoz.
+Kiegyenlíti a felolvasó hangját és tompítja az éles hangokat, hosszú hallgatáshoz. Egy 30 perces elalvási időzítőt is elindít, ha még nem fut egy sem.
 Nincs erősítés, így a halk és hangos részek olyan különbözőek maradnak, ahogy felvették őket.
 Több basszus és kis erősítés. Az erősítés nem mehet +6 dB fölé, amíg másik jelenetet nem választasz, vagy ki nem kapcsolod az erősítőt. Hogy ez mennyire hangos, az így is a hangszórótól függ, ezért tarts tőle egy kis távolságot.
 Könnyebben hallhatóvá teszi a nagyon halk beszédet. A hirtelen hangos zajokat visszafogja, de nem teljesen, ezért kis hangerővel kezdj.

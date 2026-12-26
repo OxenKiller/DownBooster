@@ -54,6 +54,8 @@
     <string name="widget_small_about">Be- és kikapcsolja az erősítést</string>
     <string name="widget_large">DownBooster, nagy</string>
     <string name="widget_large_about">Erősítés, hangzások és gyors segítség</string>
+    <string name="widget_light">DownBooster, limiterfény</string>
+    <string name="widget_light_about">Zöld, sárga vagy piros: mennyit dolgozik a limiter</string>
     <string name="song_access">DownBooster: mikor ér véget a szám?</string>
     <string name="undo">Visszavonás</string>
     <string name="tool_points">Pontos pontok</string>

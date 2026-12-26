@@ -54,6 +54,8 @@
     <string name="widget_small_about">बूस्ट खोल्ने र बन्द गर्ने</string>
     <string name="widget_large">DownBooster, ठूलो</string>
     <string name="widget_large_about">बूस्ट, प्रिसेट र छिटो मद्दत</string>
+    <string name="widget_light">DownBooster, लिमिटर बत्ती</string>
+    <string name="widget_light_about">हरियो, पहेँलो वा रातो: लिमिटरले कति काम गर्दै छ</string>
     <string name="song_access">DownBooster: गीत कहिले सकिन्छ?</string>
     <string name="undo">अनडु</string>
     <string name="tool_points">सटीक बिन्दु</string>

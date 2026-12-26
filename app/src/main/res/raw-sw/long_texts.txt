@@ -81,6 +81,7 @@ Rekodi sauti yako, chagua madoido, kisha uicheze, uihifadhi au uishiriki. Hufany
 Kurekodi kumeshindikana. Huenda programu nyingine au simu inatumia maikrofoni.
 Rekodi hubaki katika programu hii, hadi dakika 3 kila moja, mpaka uzifute au uondoe programu. Maikrofoni huwashwa tu unaporekodi.
 Nakala ndogo huonyesha utakavyoonekana. Swichi ya kuwasha na kuzima hubaki juu daima.
+Shikilia mpangilio kwenye ukurasa wa Mipangilio ili kuubandika hapa.
 Kwa kawaida programu moja husitishwa nyingine inapoanza. Programu zilizochaguliwa hapa hazikatizi nyingine tena, kwa hivyo zote huendelea kucheza.
 Hii huchagua programu zote %1$d. Baadhi zinaweza kukataa kucheza. Unaweza kutendua.
 Programu ya kawaida hairuhusiwi kubadilisha hii. Inahitaji kompyuta iliyounganishwa mara moja kwa USB, au programu ya bure ya Shizuku ukipenda. Tekeleza huonyesha amri.
@@ -129,7 +130,7 @@ Ficha maelezo hufanya kazi tu ikiwa simu yako inaficha arifa za faragha kwenye s
 Chagua hadi vitufe vitatu. Simamisha huzima DownBooster. Kipima muda cha kulala huanza na dakika 30, na kila mguso zaidi huongeza 10. Kubwa mno hupunguza dB 6 mara moja. Sisikii huwasha au kuzima Maneno wazi.
 Kuna nafasi ya vitatu tu. Ondoa kimoja kwanza.
 Vinginevyo hufungua paneli ya sauti. Kuna vigae viwili: kimoja huwasha na kuzima ongezeko, kingine huenda kwenye mpangilio unaofuata. Viongeze kwa kuhariri mipangilio ya haraka ya simu yako.
-Kwa 0% wijeti hazina mandharinyuma. Kuna ukubwa tatu.
+Kwa 0% wijeti hazina mandharinyuma. Kuna ukubwa tatu. Pia kuna taa: hukadiria kutoka kwa mipangilio yako jinsi kidhibiti kikomo kinavyofanya kazi, na haisikilizi chochote.
 Tikisa simu kwa nguvu mara kadhaa. Ili uisikie tena, ongeza sauti. Hii na inayofuata hufanya kazi tu kiongeza sauti kikiwa kimewashwa, hutumia betri kidogo, na kwenye baadhi ya simu huacha skrini ikiwa imezimwa.
 Laza simu juu ya skrini yake kwa sekunde moja. Kuiinua hakuanzishi sauti tena, ili kusiwe na sauti kubwa ya ghafla.
 Bonyeza vitufe vyote viwili pamoja kwa muda mfupi. Hii inachukua nafasi ya cheza au sitisha ya njia za mkato zilizo juu. Kuvishikilia muda mrefu zaidi kunabaki kwa Android.
@@ -231,7 +232,10 @@ Changanua hii kwa kamera ya simu nyingine na unakili maandishi. Katika DownBoost
 Mpangilio huu ni mrefu mno kwa msimbo wa QR. Unaweza kuushiriki kama maandishi.
 Kuingiza husoma faili za DownBooster, michoro ya GraphicEQ, na orodha za vichujio za Equalizer APO na AutoEq.
 Gusa mpangilio ili uutumie.\n\nUshikilie ili uusikie. Achilia na sauti yako mwenyewe inarudi.\n\nNukta tatu kando ya mpangilio zina kila kitu kingine, kama vipendwa, kushiriki na folda.\n\nUtafutaji hupata majina, maelezo na folda, na pia maneno ya sauti: besi, nzito, joto, wazi, angavu, laini, nyembamba au kimya.\n\nMipangilio ya mahali na hali ni pa kuanzia tu. Haikupimwa kwenye simu yako.
-Mazingira ni sauti yenye jina. Kanuni zinaweza kubadilisha sauti zenyewe, lakini tu kiongeza sauti kikiwa kimewashwa. Kikiwa kimezimwa, hakuna kitu hapa kinachofanya lolote.
+Mazingira ni sauti yenye jina. Kanuni zinaweza kubadilisha sauti zenyewe kiongeza sauti kikiwa kimewashwa. Ukiruhusu hapa chini, pia hukiwasha.
+Kiongeza sauti huwaka kanuni yenye mazingira inapoanza, na huzimika kanuni hiyo inapoisha. Kinaposubiri, arifa hubaki. Ukizima kiongeza sauti mwenyewe, kanuni hiyo hiyo itakiwasha tena mara ijayo tu.
+Unganisha simu na gari kwanza. Kisha unaweza kulichagua hapa.
+Kila kifaa hiki kinapounganishwa, kiongeza sauti huwaka kwa mazingira ya gari na vidhibiti vikubwa zaidi. Huzimika kifaa kinapoondoka.
 Hakuna kilichobadilisha sauti chenyewe tangu programu ilipoanza.
 Ulibadilisha sauti mwenyewe, hivyo inabaki hivyo
 Ongezeko ulilotumia mara ya mwisho kwa kiwango hiki cha sauti
@@ -242,7 +246,7 @@ Ongezeko ni dogo kuliko lililo kwenye mazingira, kwa sababu ya ongezeko la juu u
 Android haikuruhusu kiwango kimoja cha sauti kubadilika. Usinisumbue inaweza kuwa sababu.
 Sauti kubwa kidogo, na besi na maneno wazi zaidi juu ya kelele za barabara. Yachague kabla ya kuendesha.
 Huinua maongezi ya sauti ndogo na kupunguza ngurumo, kwa mihadhara na masomo yaliyorekodiwa kwa mbali.
-Husawazisha sauti ya msomaji na kulainisha sauti kali, kwa kusikiliza muda mrefu.
+Husawazisha sauti ya msomaji na kulainisha sauti kali, kwa kusikiliza muda mrefu. Pia huanzisha kipima muda cha kulala cha dakika 30, isipokuwa kama kingine kinaendelea.
 Bila ongezeko, hivyo sehemu ndogo na kubwa zinabaki tofauti kama zilivyorekodiwa.
 Besi zaidi na ongezeko kidogo. Ongezeko haliwezi kupita +6 dB hadi uchague mazingira mengine au uzime kiongeza sauti. Ukubwa wake bado unategemea spika yako, hivyo kaa mbali nayo kiasi.
 Hufanya sauti ndogo sana ziwe rahisi kusikia. Sauti kubwa za ghafla zinazuiwa, lakini si kabisa, hivyo anza na sauti ndogo.

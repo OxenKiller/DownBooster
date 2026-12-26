@@ -54,6 +54,8 @@
     <string name="widget_small_about">Bật và tắt khuếch đại</string>
     <string name="widget_large">DownBooster, lớn</string>
     <string name="widget_large_about">Khuếch đại, mẫu và trợ giúp nhanh</string>
+    <string name="widget_light">DownBooster, đèn bộ giới hạn</string>
+    <string name="widget_light_about">Xanh, vàng hoặc đỏ: bộ giới hạn hoạt động mạnh đến đâu</string>
     <string name="song_access">DownBooster: khi nào hết bài?</string>
     <string name="undo">Hoàn tác</string>
     <string name="tool_points">Điểm chính xác</string>

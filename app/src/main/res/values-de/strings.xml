@@ -54,6 +54,8 @@
     <string name="widget_small_about">Schaltet die Verstärkung an und aus</string>
     <string name="widget_large">DownBooster, groß</string>
     <string name="widget_large_about">Verstärkung, Voreinstellungen und schnelle Hilfe</string>
+    <string name="widget_light">DownBooster, Limiter-Licht</string>
+    <string name="widget_light_about">Grün, gelb oder rot: wie stark der Limiter arbeitet</string>
     <string name="song_access">DownBooster: Wann endet das Lied?</string>
     <string name="undo">Rückgängig</string>
     <string name="tool_points">Genaue Punkte</string>

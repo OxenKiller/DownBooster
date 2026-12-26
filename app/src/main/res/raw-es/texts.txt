@@ -78,6 +78,9 @@ Refuerzo en pausa
 Activar
 Detener
 Recordar mi refuerzo
+Ajustes fijados
+Fijar en la página Refuerzo
+Quitar de la página
 Intensidad de los graves
 Intensidad de la vibración
 Negro y rojo
@@ -118,6 +121,7 @@ Comando copiado
 Para las apps sin una elección propia.
 Añadir una app
 Sonando ahora
+Como en todo
 Mostrar el panel
 Teclas de volumen
 Abrir este panel con las teclas de volumen
@@ -697,6 +701,10 @@ Susurro
 Audífonos
 Reglas
 Cambiar el sonido según app, dispositivo u hora
+Esperando una regla
+Las reglas pueden activar el refuerzo
+Configurar el modo coche
+¿Qué es %1$s?
 Todas las reglas están en pausa
 Ahora: %1$s
 Pausar todas las reglas

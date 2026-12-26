@@ -78,6 +78,9 @@ Giọng nói rõ
 Bật
 Dừng
 Nhớ mức khuếch đại
+Cài đặt đã ghim
+Ghim vào trang Khuếch đại
+Bỏ ghim
 Cường độ âm trầm
 Độ mạnh của rung
 Đen và đỏ
@@ -118,6 +121,7 @@ Sao chép lệnh
 Cho các ứng dụng chưa có lựa chọn riêng.
 Thêm ứng dụng
 Đang phát
+Như mọi nơi
 Hiện bảng
 Phím âm lượng
 Mở bảng này bằng phím âm lượng
@@ -697,6 +701,10 @@ Thì thầm
 Máy trợ thính
 Quy tắc
 Đổi âm thanh theo ứng dụng, thiết bị hoặc giờ
+Đang chờ quy tắc
+Quy tắc được phép bật khuếch đại
+Thiết lập chế độ ô tô
+%1$s là gì?
 Mọi quy tắc đang tạm dừng
 Hiện tại: %1$s
 Tạm dừng mọi quy tắc

@@ -54,6 +54,8 @@
     <string name="widget_small_about">Güçlendirmeyi açıp kapatır</string>
     <string name="widget_large">DownBooster, büyük</string>
     <string name="widget_large_about">Güçlendirme, hazır ayarlar, hızlı yardım</string>
+    <string name="widget_light">DownBooster, sınırlayıcı ışığı</string>
+    <string name="widget_light_about">Yeşil, sarı veya kırmızı: sınırlayıcı ne kadar çalışıyor</string>
     <string name="song_access">DownBooster: şarkı ne zaman bitiyor?</string>
     <string name="undo">Geri al</string>
     <string name="tool_points">Hassas noktalar</string>

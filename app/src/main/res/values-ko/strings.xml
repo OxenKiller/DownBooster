@@ -54,6 +54,8 @@
     <string name="widget_small_about">증폭을 켜고 끕니다</string>
     <string name="widget_large">DownBooster, 크게</string>
     <string name="widget_large_about">증폭, 프리셋, 빠른 도움말</string>
+    <string name="widget_light">DownBooster 리미터 표시등</string>
+    <string name="widget_light_about">초록, 노랑, 빨강: 리미터가 얼마나 작동하는지</string>
     <string name="song_access">DownBooster: 곡이 언제 끝나나요?</string>
     <string name="undo">실행 취소</string>
     <string name="tool_points">정밀 지점</string>

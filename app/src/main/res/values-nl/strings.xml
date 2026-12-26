@@ -54,6 +54,8 @@
     <string name="widget_small_about">Zet de versterking aan en uit</string>
     <string name="widget_large">DownBooster, groot</string>
     <string name="widget_large_about">Versterking, presets en snelle hulp</string>
+    <string name="widget_light">DownBooster, limiterlampje</string>
+    <string name="widget_light_about">Groen, geel of rood: hoe hard de limiter werkt</string>
     <string name="song_access">DownBooster: wanneer eindigt het nummer?</string>
     <string name="undo">Ongedaan maken</string>
     <string name="tool_points">Precieze punten</string>

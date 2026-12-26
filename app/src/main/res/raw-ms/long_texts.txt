@@ -81,6 +81,7 @@ Rakam suara anda, pilih kesan, kemudian main, simpan atau kongsi. Ia berfungsi p
 Rakaman gagal. Apl lain atau panggilan mungkin sedang menggunakan mikrofon.
 Rakaman kekal dalam apl ini, sehingga 3 minit setiap satu, sehingga anda memadamnya atau membuang apl. Mikrofon hanya hidup semasa anda merakam.
 Salinan kecil menunjukkan rupanya nanti. Suis hidup/mati sentiasa kekal di atas.
+Tahan satu tetapan pada halaman Tetapan untuk menyematnya di sini.
 Biasanya satu apl berhenti seketika apabila apl lain bermula. Apl yang dipilih di sini tidak lagi mengganggu yang lain, jadi kedua-duanya terus bermain.
 Ini memilih kesemua %1$d apl. Sesetengahnya mungkin enggan bermain. Anda boleh membuat asalnya.
 Apl biasa tidak dibenarkan mengubah ini. Ia memerlukan komputer yang disambungkan sekali melalui USB, atau apl Shizuku percuma jika anda mahu. Gunakan akan memaparkan perintahnya.
@@ -129,7 +130,7 @@ Sembunyikan butiran hanya berfungsi jika telefon anda menyembunyikan pemberitahu
 Pilih sehingga tiga butang. Henti mematikan DownBooster. Pemasa tidur bermula dengan 30 minit, dan setiap ketikan seterusnya menambah 10. Terlalu kuat terus memperlahankan 6 dB. Tak dengar menghidupkan atau mematikan Suara jelas.
 Hanya muat tiga. Buang satu dahulu.
 Jika tidak, ia membuka panel bunyi. Ada dua jubin: satu menghidupkan dan mematikan penguatan, satu lagi ke pratetap seterusnya. Tambahkannya dengan mengedit tetapan pantas telefon anda.
-Pada 0% widget tiada latar belakang. Ada tiga saiz.
+Pada 0% widget tiada latar belakang. Ada tiga saiz. Ada juga lampu: lampu ini menganggar daripada tetapan anda sekuat mana pengehad bekerja, dan tidak mendengar apa-apa.
 Goncang telefon dengan kuat beberapa kali. Untuk dengar semula, naikkan kelantangan. Ini dan yang berikutnya hanya berfungsi semasa penguat hidup, guna sedikit bateri, dan pada sesetengah telefon berhenti semasa skrin mati.
 Letakkan telefon dengan skrin ke bawah selama sesaat. Mengangkatnya tidak memulakan bunyi semula, supaya tiada apa tiba-tiba kuat.
 Tekan kedua-dua kekunci serentak sekejap. Ini menggantikan main atau jeda daripada pintasan di atas. Menahannya lebih lama kekal untuk Android.
@@ -231,7 +232,10 @@ Imbas ini dengan kamera telefon lain dan salin teksnya. Dalam DownBooster di san
 Pratetap ini terlalu panjang untuk kod QR. Anda boleh kongsi sebagai teks.
 Import membaca fail daripada DownBooster, lengkung GraphicEQ, dan senarai penapis daripada Equalizer APO dan AutoEq.
 Ketik pratetap untuk menggunakannya.\n\nTahan untuk mendengarnya. Lepaskan dan bunyi anda sendiri kembali.\n\nTiga titik di sebelah pratetap mengandungi yang lain, seperti kegemaran, perkongsian dan folder.\n\nCarian menemui nama, catatan dan folder, dan juga perkataan untuk bunyi: bes, dalam, hangat, jelas, cerah, lembut, nipis atau perlahan.\n\nPratetap untuk tempat dan situasi ialah titik permulaan. Ia tidak diukur pada telefon anda.
-Senario ialah bunyi yang diberi nama. Peraturan boleh menukar bunyi dengan sendirinya, tetapi hanya semasa penguat hidup. Apabila mati, tiada apa di sini berbuat apa-apa.
+Senario ialah bunyi yang diberi nama. Peraturan boleh menukar bunyi dengan sendirinya semasa penguat hidup. Jika anda benarkan di bawah, peraturan juga menghidupkannya.
+Penguat hidup apabila peraturan dengan senario bermula, dan mati apabila peraturan itu tamat. Semasa menunggu, satu pemberitahuan kekal dipaparkan. Jika anda sendiri mematikan penguat, peraturan yang sama hanya menghidupkannya semula pada kali berikutnya.
+Sambungkan telefon ke kereta dahulu. Selepas itu kereta boleh dipilih di sini.
+Setiap kali peranti ini disambungkan, penguat hidup dengan senario untuk kereta dan kawalan yang lebih besar. Penguat mati apabila peranti diputuskan.
 Tiada apa menukar bunyi dengan sendirinya sejak apl dimulakan.
 Anda menukar bunyi sendiri, jadi ia kekal begitu
 Penguatan yang anda guna kali terakhir pada kelantangan ini
@@ -242,7 +246,7 @@ Penguatan lebih rendah daripada dalam senario, kerana penguatan tertinggi yang a
 Android tidak membenarkan salah satu kelantangan diubah. Jangan Ganggu boleh jadi sebabnya.
 Sedikit lebih kuat, dengan bes dan vokal lebih jelas mengatasi bising jalan. Pilih sebelum anda memandu.
 Mengangkat pertuturan perlahan dan menurunkan gemuruh, untuk ceramah dan pelajaran yang dirakam dari jauh.
-Menyekatakan suara pembaca dan melembutkan bunyi tajam, untuk dengar lama.
+Menyekatakan suara pembaca dan melembutkan bunyi tajam, untuk dengar lama. Turut memulakan pemasa tidur 30 minit, kecuali sudah ada yang berjalan.
 Tanpa penguatan, jadi bahagian perlahan dan kuat kekal berbeza seperti dirakam.
 Lebih bes dan sedikit penguatan. Penguatan tidak boleh melebihi +6 dB sehingga anda pilih senario lain atau matikan penguat. Sekuat mana bunyinya masih bergantung pada pembesar suara anda, jadi jarakkan diri daripadanya.
 Menjadikan suara yang sangat perlahan lebih mudah didengar. Bunyi kuat mengejut ditahan, tetapi tidak sepenuhnya, jadi mulakan dengan kelantangan rendah.

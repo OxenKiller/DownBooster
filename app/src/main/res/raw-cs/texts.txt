@@ -78,6 +78,9 @@ Zesílení pozastaveno
 Zapnout
 Zastavit
 Pamatovat si zesílení
+Připnutá nastavení
+Připnout na stránku Zesílení
+Odepnout
 Síla basů
 Síla vibrací
 Černá a červená
@@ -118,6 +121,7 @@ Příkaz zkopírován
 Pro aplikace bez vlastní volby.
 Přidat aplikaci
 Právě hraje
+Jako všude
 Zobrazit panel
 Tlačítka hlasitosti
 Otevírat tento panel tlačítky hlasitosti
@@ -697,6 +701,10 @@ Večírek
 Naslouchadla
 Pravidla
 Měnit zvuk podle aplikace, zařízení či času
+Čeká na pravidlo
+Pravidla smějí zapnout zesílení
+Nastavit režim do auta
+Co je %1$s?
 Všechna pravidla jsou pozastavena
 Teď: %1$s
 Pozastavit všechna pravidla

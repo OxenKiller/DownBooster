@@ -81,6 +81,7 @@ Ovozingizni yozib oling, effekt tanlang, keyin ijro eting, saqlang yoki ulashing
 Yozib olish amalga oshmadi. Mikrofondan boshqa ilova yoki qoʻngʻiroq foydalanayotgan boʻlishi mumkin.
 Yozuvlar, har biri 3 daqiqagacha, siz ularni yoki ilovani oʻchirib tashlaguningizcha shu ilovada qoladi. Mikrofon faqat yozib olayotganda yoniq.
 Kichik nusxa qanday koʻrinishini koʻrsatadi. Yoqish tugmasi doim yuqorida qoladi.
+Bu yerga qadash uchun Sozlamalar sahifasida sozlamani bosib turing.
 Odatda biri boshlansa, boshqa ilova pauza boʻladi. Bu yerda tanlangan ilovalar boshqalarni toʻxtatmaydi, shuning uchun ikkalasi ham ijroni davom ettiradi.
 Bu barcha %1$d ta ilovani tanlaydi. Baʼzilari ijro etmasligi mumkin. Buni bekor qila olasiz.
 Oddiy ilovaga buni oʻzgartirish taqiqlangan. Buning uchun USB orqali bir marta ulangan kompyuter yoki xohlasangiz, bepul Shizuku ilovasi kerak. Qoʻllash tugmasi buyruqni koʻrsatadi.
@@ -129,7 +130,7 @@ Ixtiyoriy. Faqat kuchaytiriladigan ilovalarni tanlayotganda yoki suzuvchi tugman
 Uchtagacha tugma tanlang. “Toʻxtatish” DownBooster-ni oʻchiradi. Uyqu taymeri 30 daqiqadan boshlanadi, har bosishda yana 10 daqiqa qoʻshiladi. “Juda baland” darhol 6 dB pasaytiradi. “Eshitilmayapti” Aniq ovozlarni yoqadi yoki oʻchiradi.
 Faqat uchtasiga joy bor. Avval bittasini olib tashlang.
 Aks holda tovush panelini ochadi. Ikkita plitka bor: biri kuchaytirishni yoqadi va oʻchiradi, ikkinchisi keyingi sozlamaga oʻtadi. Ularni telefonning tezkor sozlamalarini tahrirlab qoʻshing.
-0% da vidjetlarning foni boʻlmaydi. Uchta oʻlcham bor.
+0% da vidjetlarning foni boʻlmaydi. Uchta oʻlcham bor. Chiroq ham bor: u sozlamalaringizga qarab cheklagich qanchalik ishlayotganini taxmin qiladi va hech narsani tinglamaydi.
 Telefonni bir necha marta qattiq silkiting. Yana eshitish uchun tovushni balandlating. Bu va keyingisi faqat kuchaytirgich yoqiqligida ishlaydi, batareyani biroz sarflaydi va baʼzi telefonlarda ekran oʻchiqligida toʻxtaydi.
 Telefonni bir soniyaga ekrani bilan pastga qoʻying. Koʻtarganda tovush qayta boshlanmaydi, shunda hech narsa toʻsatdan baland chiqmaydi.
 Ikkala tugmani birga qisqa bosing. Bu yuqoridagi yorliqlardagi ijro yoki pauza oʻrnini egallaydi. Uzoqroq bosib turish Androidga qoladi.
@@ -231,7 +232,10 @@ Buni boshqa telefon kamerasi bilan skanerlab, matnni nusxalang. U yerdagi DownBo
 Bu sozlama QR kod uchun juda uzun. Uni matn qilib ulashishingiz mumkin.
 Import DownBooster fayllarini, GraphicEQ egri chiziqlarini hamda Equalizer APO va AutoEq filtr roʻyxatlarini oʻqiydi.
 Ishlatish uchun sozlamani bosing.\n\nTinglash uchun bosib turing. Qoʻyib yuborsangiz, oʻz tovushingiz qaytadi.\n\nSozlama yonidagi uch nuqtada qolgan hammasi bor: sevimlilar, ulashish va jildlar.\n\nQidiruv nomlar, izohlar va jildlarni hamda tovushni tasvirlovchi soʻzlarni topadi: bas, chuqur, iliq, aniq, jarangdor, mayin, ingichka yoki sokin.\n\nJoylar va vaziyatlar uchun sozlamalar boshlangʻich nuqtadir. Ular telefoningizda oʻlchanmagan.
-Sahna bu nomli tovush. Qoidalar tovushni oʻzi oʻzgartirishi mumkin, lekin faqat kuchaytirgich yoqiqligida. U oʻchiqligida bu yerdagi hech narsa hech nima qilmaydi.
+Sahna bu nomli tovush. Kuchaytirgich yoqiqligida qoidalar tovushni oʻzi oʻzgartirishi mumkin. Quyida ruxsat bersangiz, ular uni yoqadi ham.
+Sahnali qoida boshlanganda kuchaytirgich yoqiladi va oʻsha qoida tugaganda oʻchadi. Kutish paytida bildirishnoma turadi. Kuchaytirgichni oʻzingiz oʻchirsangiz, oʻsha qoida uni faqat keyingi safar yana yoqadi.
+Avval telefonni avtomobilga ulang. Shundan keyin uni shu yerda tanlash mumkin.
+Bu qurilma har safar ulanganda kuchaytirgich avtomobil sahnasi va kattaroq tugmalar bilan yoqiladi. Qurilma uzilganda oʻchadi.
 Ilova ishga tushgandan beri tovushni hech narsa oʻzicha oʻzgartirmadi.
 Tovushni oʻzingiz oʻzgartirdingiz, shuning uchun shunday qoladi
 Shu balandlikda oxirgi marta ishlatgan kuchaytirishingiz
@@ -242,7 +246,7 @@ Hozir ruxsat bergan eng yuqori kuchaytirishingiz sababli kuchaytirish sahnadagid
 Android tovushlardan birini oʻzgartirishga ruxsat bermadi. Bunga “Bezovta qilinmasin” sabab boʻlishi mumkin.
 Biroz balandroq, yoʻl shovqini ustida aniqroq bas va ovozlar. Haydashdan oldin tanlang.
 Uzoqdan yozilgan maʼruza va darslar uchun past nutqni koʻtarib, guvillashni pasaytiradi.
-Uzoq tinglash uchun oʻquvchi ovozini tekislab, keskin tovushlarni yumshatadi.
+Uzoq tinglash uchun oʻquvchi ovozini tekislab, keskin tovushlarni yumshatadi. Uyqu taymeri ishlamayotgan boʻlsa, 30 daqiqalik taymerni ham ishga tushiradi.
 Kuchaytirishsiz, shunda past va baland joylar qanday yozilgan boʻlsa, shunday farq qiladi.
 Koʻproq bas va biroz kuchaytirish. Boshqa sahna tanlamaguningizcha yoki kuchaytirgichni oʻchirmaguningizcha kuchaytirish +6 dB dan oshmaydi. Bu qanchalik balandligi baribir karnayingizga bogʻliq, shuning uchun undan biroz uzoqroq turing.
 Juda past ovozlarni eshitishni osonlashtiradi. Toʻsatdan baland tovushlar ushlab qolinadi, lekin toʻliq emas, shuning uchun past ovozdan boshlang.

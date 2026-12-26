@@ -81,6 +81,7 @@ Sunt doar pentru DownBooster. Nu schimbă soneria sau alte aplicații.
 Înregistrarea a eșuat. Poate altă aplicație sau un apel folosește microfonul.
 Înregistrările rămân în această aplicație, până la 3 minute fiecare, până le ștergi sau elimini aplicația. Microfonul e pornit doar cât înregistrezi.
 Copia mică arată cum va fi. Comutatorul rămâne mereu sus.
+Ține apăsată o setare pe pagina de setări ca să o fixezi aici.
 De obicei o aplicație intră în pauză când pornește alta. Aplicațiile alese aici nu le mai întrerup pe celelalte, deci ambele continuă.
 Se aleg toate cele %1$d aplicații. Unele pot refuza să redea. Poți anula.
 O aplicație obișnuită nu are voie să schimbe asta. E nevoie de un computer conectat o dată prin USB sau, dacă preferi, de aplicația gratuită Shizuku. Aplică arată comanda.
@@ -129,7 +130,7 @@ Ascunde detaliile funcționează doar dacă telefonul ascunde notificările priv
 Alege până la trei butoane. Oprește închide DownBooster. Temporizatorul de somn pornește cu 30 de minute și fiecare atingere în plus adaugă 10. Prea tare scade imediat cu 6 dB. Nu aud pornește sau oprește Voci clare.
 E loc doar pentru trei. Elimină mai întâi unul.
 Altfel deschide panoul de sunet. Există două casete: una pornește și oprește amplificarea, cealaltă trece la presetarea următoare. Adaugă-le editând setările rapide ale telefonului.
-La 0% widgeturile nu au fundal. Există trei mărimi.
+La 0% widgeturile nu au fundal. Există trei mărimi. Există și o lumină: estimează din setările tale cât de mult lucrează limitatorul și nu ascultă nimic.
 Scutură telefonul ferm de câteva ori. Ca să auzi din nou, dă volumul mai tare. Acesta și următorul funcționează doar cât amplificarea e pornită, consumă puțină baterie, iar pe unele telefoane se opresc când ecranul e stins.
 Așază telefonul cu ecranul în jos o secundă. Când îl ridici, sunetul nu repornește, ca nimic să nu fie brusc tare.
 Apasă ambele butoane împreună un moment. Asta înlocuiește redarea sau pauza din comenzile rapide de mai sus. Ținerea lor mai mult rămâne a Android.
@@ -231,7 +232,10 @@ Scanează asta cu camera altui telefon și copiază textul. În DownBooster de a
 Presetarea e prea lungă pentru un cod QR. O poți distribui ca text.
 Importul citește fișiere DownBooster, curbe GraphicEQ și liste de filtre din Equalizer APO și AutoEq.
 Atinge o presetare ca să o folosești.\n\nȚine-o apăsat ca să o auzi. Dă drumul și sunetul tău revine.\n\nCele trei puncte de lângă o presetare au tot restul, ca favorite, distribuire și dosare.\n\nCăutarea găsește nume, note și dosare, și cuvinte pentru sunet: bas, profund, cald, clar, luminos, moale, subțire sau liniștit.\n\nPresetările pentru locuri și situații sunt puncte de plecare. Nu sunt măsurate pe telefonul tău.
-O scenă e un sunet cu nume. Regulile pot schimba sunetul singure, dar doar cât amplificarea e pornită. Când e oprită, nimic de aici nu face nimic.
+O scenă e un sunet cu nume. Regulile pot schimba sunetul singure cât amplificarea e pornită. Dacă permiți mai jos, o și pornesc.
+Amplificarea pornește când începe o regulă cu o scenă și se oprește când acea regulă se încheie. Cât așteaptă, rămâne o notificare. Dacă oprești chiar tu amplificarea, aceeași regulă o pornește din nou abia data viitoare.
+Conectează mai întâi telefonul la mașină. Apoi o poți alege aici.
+De fiecare dată când se conectează acest dispozitiv, amplificarea pornește cu scena pentru mașină și comenzi mai mari. Se oprește când dispozitivul se deconectează.
 Nimic nu a schimbat sunetul singur de la pornirea aplicației.
 Ai schimbat tu sunetul, așa că rămâne așa
 Amplificarea folosită data trecută la acest volum
@@ -242,7 +246,7 @@ Amplificarea e mai mică decât în scenă, din cauza maximului pe care îl perm
 Android nu a permis schimbarea unuia dintre volume. Motivul poate fi Nu deranja.
 Puțin mai tare, cu bas și voci mai clare peste zgomotul drumului. Alege-o înainte să conduci.
 Ridică vorbirea înceată și coboară huruitul, pentru prelegeri și lecții înregistrate de departe.
-Egalizează vocea cititorului și îndulcește sunetele ascuțite, pentru ascultare lungă.
+Egalizează vocea cititorului și îndulcește sunetele ascuțite, pentru ascultare lungă. Pornește și un temporizator de somn de 30 de minute, dacă nu rulează deja unul.
 Fără amplificare, ca părțile încete și tari să rămână la fel de diferite ca în înregistrare.
 Mai mult bas și puțină amplificare. Amplificarea nu poate trece de +6 dB până nu alegi altă scenă sau oprești amplificarea. Cât de tare e depinde totuși de difuzor, așa că păstrează distanța.
 Face vocile foarte slabe mai ușor de auzit. Sunetele tari bruște sunt ținute în frâu, dar nu complet, deci începe cu volum mic.

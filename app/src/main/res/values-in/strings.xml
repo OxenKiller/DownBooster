@@ -54,6 +54,8 @@
     <string name="widget_small_about">Mengaktifkan dan mematikan penguatan</string>
     <string name="widget_large">DownBooster, besar</string>
     <string name="widget_large_about">Penguatan, preset, dan bantuan cepat</string>
+    <string name="widget_light">DownBooster, lampu limiter</string>
+    <string name="widget_light_about">Hijau, kuning, atau merah: seberapa keras limiter bekerja</string>
     <string name="song_access">DownBooster: kapan lagunya selesai?</string>
     <string name="undo">Urungkan</string>
     <string name="tool_points">Titik presisi</string>

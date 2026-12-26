@@ -78,6 +78,9 @@ Amplificazione in pausa
 Attiva
 Ferma
 Ricorda la mia amplificazione
+Impostazioni fissate
+Fissa alla pagina Amplifica
+Non fissare più
 Intensità dei bassi
 Forza della vibrazione
 Nero e rosso
@@ -118,6 +121,7 @@ Comando copiato
 Per le app senza una scelta propria.
 Aggiungi un'app
 In riproduzione
+Come ovunque
 Mostra il pannello
 Tasti volume
 Apri questo pannello con i tasti volume
@@ -697,6 +701,10 @@ Sussurro
 Apparecchi acustici
 Regole
 Cambia il suono in base ad app, dispositivo o ora
+In attesa di una regola
+Le regole possono attivare l'amplificazione
+Configura la modalità auto
+Che cos'è %1$s?
 Tutte le regole sono in pausa
 Ora: %1$s
 Metti in pausa tutte le regole

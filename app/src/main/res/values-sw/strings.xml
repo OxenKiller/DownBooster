@@ -54,6 +54,8 @@
     <string name="widget_small_about">Huwasha na kuzima ongezeko</string>
     <string name="widget_large">DownBooster, kubwa</string>
     <string name="widget_large_about">Ongezeko, mipangilio na msaada wa haraka</string>
+    <string name="widget_light">DownBooster, taa ya kidhibiti kikomo</string>
+    <string name="widget_light_about">Kijani, njano au nyekundu: kidhibiti kikomo kinafanya kazi kiasi gani</string>
     <string name="song_access">DownBooster: wimbo unaisha lini?</string>
     <string name="undo">Tendua</string>
     <string name="tool_points">Nukta sahihi</string>

@@ -81,6 +81,7 @@ Nimm deine Stimme auf, wähle einen Effekt und spiele, speichere oder teile sie.
 Aufnahme fehlgeschlagen. Vielleicht nutzt eine andere App oder ein Anruf das Mikrofon.
 Aufnahmen bleiben in dieser App, je bis zu 3 Minuten, bis du sie löschst oder die App entfernst. Das Mikrofon ist nur während der Aufnahme an.
 Die kleine Kopie zeigt, wie es aussehen wird. Der Ein/Aus-Schalter bleibt immer oben.
+Halte eine Einstellung auf der Einstellungsseite gedrückt, um sie hier anzuheften.
 Normalerweise pausiert eine App, wenn eine andere startet. Hier gewählte Apps unterbrechen die anderen nicht mehr, sodass beide weiterspielen.
 Das wählt alle %1$d Apps. Manche spielen dann vielleicht nicht. Du kannst es rückgängig machen.
 Eine normale App darf das nicht ändern. Dazu braucht es einmal einen Computer per USB oder, wenn du magst, die kostenlose App Shizuku. Anwenden zeigt den Befehl.
@@ -129,7 +130,7 @@ Optional. Nur um zu sehen, welche App offen ist, wenn du Apps zum Verstärken w�
 Wähle bis zu drei Tasten. „Stopp“ schaltet DownBooster aus. Der Sleeptimer startet mit 30 Minuten, jeder weitere Tipp gibt 10 dazu. „Zu laut“ macht sofort 6 dB leiser. „Höre nichts“ schaltet Klare Stimmen an oder aus.
 Nur Platz für drei. Entferne zuerst eine.
 Sonst öffnet es die Klangleiste. Es gibt zwei Kacheln: eine schaltet die Verstärkung an und aus, die andere geht zur nächsten Voreinstellung. Füge sie über die Schnelleinstellungen deines Handys hinzu.
-Bei 0% haben die Widgets keinen Hintergrund. Es gibt drei Größen.
+Bei 0% haben die Widgets keinen Hintergrund. Es gibt drei Größen. Außerdem gibt es ein Licht: Es schätzt aus deinen Einstellungen, wie stark der Limiter arbeitet, und hört nicht mit.
 Schüttle das Handy ein paarmal kräftig. Um wieder zu hören, dreh lauter. Das und das Nächste gehen nur bei eingeschalteter Verstärkung, brauchen etwas Akku und pausieren auf manchen Handys bei ausgeschaltetem Bildschirm.
 Leg das Handy eine Sekunde auf das Display. Das Aufheben startet den Ton nicht wieder, damit nichts plötzlich laut wird.
 Drück beide Tasten kurz zusammen. Das ersetzt Wiedergabe oder Pause der Kurzbefehle oben. Längeres Halten bleibt bei Android.
@@ -231,7 +232,10 @@ Scann das mit der Kamera eines anderen Handys und kopiere den Text. Öffne dort 
 Diese Voreinstellung ist zu lang für einen QR-Code. Du kannst sie als Text teilen.
 Der Import liest Dateien von DownBooster, GraphicEQ-Kurven und Filterlisten von Equalizer APO und AutoEq.
 Tippe eine Voreinstellung an, um sie zu nutzen.\n\nHalte sie, um sie zu hören. Lass los und dein Klang ist zurück.\n\nDie drei Punkte daneben haben alles andere, wie Favoriten, Teilen und Ordner.\n\nDie Suche findet Namen, Notizen und Ordner und auch Wörter für den Klang: bass, tief, warm, klar, hell, weich, dünn oder leise.\n\nVoreinstellungen für Orte und Situationen sind Ausgangspunkte. Sie sind nicht auf deinem Handy gemessen.
-Eine Szene ist ein Klang mit Namen. Regeln können den Klang selbst ändern, aber nur bei eingeschalteter Verstärkung. Ist sie aus, bewirkt hier nichts etwas.
+Eine Szene ist ein Klang mit Namen. Regeln können den Klang bei eingeschalteter Verstärkung selbst ändern. Wenn du es unten erlaubst, schalten sie sie auch ein.
+Die Verstärkung startet, wenn eine Regel mit Szene beginnt, und endet mit dieser Regel. Solange sie wartet, bleibt eine Benachrichtigung stehen. Schaltest du die Verstärkung selbst aus, startet dieselbe Regel sie erst beim nächsten Mal wieder.
+Verbinde dein Handy zuerst mit dem Auto. Dann kannst du es hier auswählen.
+Sobald sich dieses Gerät verbindet, startet die Verstärkung mit der Szene fürs Auto und größeren Bedienelementen. Sie endet, wenn das Gerät weg ist.
 Seit dem App-Start hat nichts den Klang von selbst geändert.
 Du hast den Klang selbst geändert, also bleibt er so
 Die Verstärkung, die du zuletzt bei dieser Lautstärke genutzt hast
@@ -242,7 +246,7 @@ Die Verstärkung ist niedriger als in der Szene, wegen der höchsten Verstärkun
 Android hat die Änderung einer Lautstärke nicht zugelassen. Der Grund kann „Bitte nicht stören“ sein.
 Etwas lauter, mit klarerem Bass und Stimmen über dem Straßenlärm. Wähle sie vor der Fahrt.
 Hebt leise Sprache an und senkt Grollen, für weit entfernt aufgenommene Vorträge und Unterricht.
-Gleicht die Vorlesestimme aus und mildert scharfe Töne, für langes Zuhören.
+Gleicht die Vorlesestimme aus und mildert scharfe Töne, für langes Zuhören. Startet auch einen Sleeptimer von 30 Minuten, falls noch keiner läuft.
 Keine Verstärkung, damit leise und laute Stellen so verschieden bleiben wie aufgenommen.
 Mehr Bass und etwas Verstärkung. Die Verstärkung kann nicht über +6 dB, bis du eine andere Szene wählst oder die Verstärkung ausschaltest. Wie laut das ist, hängt trotzdem vom Lautsprecher ab, halte also etwas Abstand.
 Macht sehr leise Stimmen leichter hörbar. Plötzliche laute Töne werden gebremst, aber nicht ganz, also starte mit niedriger Lautstärke.

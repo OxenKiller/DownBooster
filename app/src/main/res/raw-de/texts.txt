@@ -78,6 +78,9 @@ Verstärkung pausiert
 Einschalten
 Stopp
 Verstärkung merken
+Angeheftete Einstellungen
+An Seite „Verstärkung“ heften
+Loslösen
 Bassintensität
 Vibrationsstärke
 Schwarz und Rot
@@ -118,6 +121,7 @@ Befehl kopiert
 Für Apps ohne eigene Auswahl.
 App hinzufügen
 Läuft gerade
+Wie überall
 Klangleiste zeigen
 Lautstärketasten
 Klangleiste mit den Lautstärketasten öffnen
@@ -697,6 +701,10 @@ Flüstern
 Hörgeräte
 Regeln
 Klang nach App, Gerät oder Uhrzeit ändern
+Wartet auf eine Regel
+Regeln dürfen die Verstärkung einschalten
+Automodus einrichten
+Was ist %1$s?
 Alle Regeln sind pausiert
 Jetzt: %1$s
 Alle Regeln pausieren

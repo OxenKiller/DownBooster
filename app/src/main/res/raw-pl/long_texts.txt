@@ -81,6 +81,7 @@ Nagraj głos, wybierz efekt, a potem odtwórz, zapisz lub udostępnij. Działa z
 Nagrywanie nie powiodło się. Mikrofonu może używać inna aplikacja lub połączenie.
 Nagrania zostają w tej aplikacji, do 3 minut każde, dopóki ich nie usuniesz lub nie odinstalujesz aplikacji. Mikrofon działa tylko podczas nagrywania.
 Mała kopia pokazuje, jak to będzie wyglądać. Włącznik zawsze zostaje u góry.
+Przytrzymaj ustawienie na stronie ustawień, aby je tu przypiąć.
 Zwykle jedna aplikacja milknie, gdy zaczyna grać inna. Wybrane tu aplikacje nie przerywają już innym, więc obie grają dalej.
 To wybierze wszystkie aplikacje: %1$d. Niektóre mogą odmówić odtwarzania. Możesz to cofnąć.
 Zwykła aplikacja nie może tego zmienić. Trzeba raz podłączyć komputer przez USB albo, jeśli wolisz, użyć darmowej aplikacji Shizuku. Zastosuj pokaże polecenie.
@@ -129,7 +130,7 @@ Opcjonalne. Tylko po to, by widzieć otwartą aplikację, gdy wybierasz aplikacj
 Wybierz do trzech przycisków. „Zatrzymaj” wyłącza DownBooster. Wyłącznik czasowy zaczyna od 30 minut, a każde kolejne dotknięcie dodaje 10. „Za głośno” od razu ścisza o 6 dB. „Nie słyszę” włącza lub wyłącza Wyraźne głosy.
 Mieszczą się tylko trzy. Najpierw usuń jeden.
 W przeciwnym razie otwiera panel dźwięku. Są dwa kafelki: jeden włącza i wyłącza wzmocnienie, drugi przechodzi do następnego presetu. Dodaj je, edytując szybkie ustawienia telefonu.
-Przy 0% widżety nie mają tła. Są trzy rozmiary.
+Przy 0% widżety nie mają tła. Są trzy rozmiary. Jest też kontrolka: szacuje na podstawie ustawień, jak mocno pracuje limiter, i niczego nie słucha.
 Potrząśnij mocno telefonem kilka razy. Aby znów słyszeć, podgłośnij. To i następne działa tylko przy włączonym wzmocnieniu, zużywa trochę baterii, a na niektórych telefonach nie działa przy wyłączonym ekranie.
 Połóż telefon na ekranie na sekundę. Po podniesieniu dźwięk nie wraca sam, aby nic nie zagrało nagle głośno.
 Naciśnij na chwilę oba przyciski naraz. Zastępuje to odtwarzanie i pauzę ze skrótów powyżej. Dłuższe przytrzymanie należy do Androida.
@@ -231,7 +232,10 @@ Zeskanuj to aparatem innego telefonu i skopiuj tekst. W DownBooster na tamtym ot
 Ten preset jest za długi na kod QR. Możesz udostępnić go jako tekst.
 Import czyta pliki DownBooster, krzywe GraphicEQ i listy filtrów z Equalizer APO i AutoEq.
 Dotknij presetu, aby go użyć.\n\nPrzytrzymaj, aby go usłyszeć. Puść, a wróci twój dźwięk.\n\nTrzy kropki przy presecie mają całą resztę, np. ulubione, udostępnianie i foldery.\n\nWyszukiwanie znajduje nazwy, notatki i foldery, a także słowa opisujące brzmienie: bas, głęboki, ciepły, wyraźny, jasny, miękki, cienki lub cichy.\n\nPresety dla miejsc i sytuacji to punkt wyjścia. Nie były mierzone na twoim telefonie.
-Scena to dźwięk z nazwą. Reguły mogą same zmieniać dźwięk, ale tylko przy włączonym wzmocnieniu. Gdy jest wyłączone, nic tutaj nie działa.
+Scena to dźwięk z nazwą. Reguły mogą same zmieniać dźwięk przy włączonym wzmocnieniu. Jeśli pozwolisz na to poniżej, będą je też włączać.
+Wzmocnienie włącza się, gdy zaczyna się reguła ze sceną, i wyłącza, gdy ta reguła się kończy. Podczas czekania pozostaje powiadomienie. Jeśli samodzielnie wyłączysz wzmocnienie, ta sama reguła włączy je dopiero następnym razem.
+Najpierw połącz telefon z samochodem. Potem będzie można go tu wybrać.
+Gdy to urządzenie się połączy, wzmocnienie włącza się ze sceną do samochodu i większymi przyciskami. Wyłącza się, gdy urządzenie się rozłączy.
 Od uruchomienia aplikacji nic samo nie zmieniło dźwięku.
 Dźwięk zmieniony ręcznie, więc tak zostaje
 Wzmocnienie użyte ostatnio przy tej głośności
@@ -242,7 +246,7 @@ Wzmocnienie jest niższe niż w scenie z powodu najwyższego wzmocnienia, na kt�
 Android nie pozwolił zmienić jednej z głośności. Powodem może być tryb Nie przeszkadzać.
 Trochę głośniej, z wyraźniejszym basem i głosami ponad szum drogi. Wybierz przed jazdą.
 Podbija cichą mowę i ścisza dudnienie, do wykładów i lekcji nagranych z daleka.
-Wyrównuje głos lektora i łagodzi ostre dźwięki, do długiego słuchania.
+Wyrównuje głos lektora i łagodzi ostre dźwięki, do długiego słuchania. Uruchamia też wyłącznik czasowy na 30 minut, chyba że jakiś już działa.
 Bez wzmocnienia, więc ciche i głośne fragmenty różnią się tak, jak je nagrano.
 Więcej basu i trochę wzmocnienia. Wzmocnienie nie przekroczy +6 dB, aż wybierzesz inną scenę lub wyłączysz wzmocnienie. Jak głośno to jest, nadal zależy od głośnika, więc zachowaj odległość.
 Ułatwia słyszenie bardzo cichych głosów. Nagłe głośne dźwięki są hamowane, ale nie całkowicie, więc zacznij od małej głośności.

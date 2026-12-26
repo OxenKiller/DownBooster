@@ -54,6 +54,8 @@
     <string name="widget_small_about">Включает и выключает усиление</string>
     <string name="widget_large">DownBooster, большой</string>
     <string name="widget_large_about">Усиление, пресеты и быстрая помощь</string>
+    <string name="widget_light">DownBooster, индикатор лимитера</string>
+    <string name="widget_light_about">Зелёный, жёлтый или красный: насколько сильно работает лимитер</string>
     <string name="song_access">DownBooster: когда кончится песня?</string>
     <string name="undo">Отменить</string>
     <string name="tool_points">Точные точки</string>

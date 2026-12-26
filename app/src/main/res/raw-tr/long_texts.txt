@@ -81,6 +81,7 @@ Sesinizi kaydedin, bir efekt seçin, sonra dinleyin, saklayın veya paylaşın. 
 Kayıt başarısız oldu. Mikrofonu başka bir uygulama veya arama kullanıyor olabilir.
 Kayıtlar, siz silene veya uygulamayı kaldırana kadar bu uygulamada kalır; her biri en çok 3 dakikadır. Mikrofon yalnızca kayıt sırasında açıktır.
 Küçük kopya nasıl görüneceğini gösterir. Açma/kapama düğmesi her zaman üstte kalır.
+Bir ayarı buraya sabitlemek için Ayarlar sayfasında basılı tutun.
 Normalde biri başlayınca diğer uygulama duraklar. Burada seçilen uygulamalar artık diğerlerini kesmez, ikisi de çalmaya devam eder.
 Bu, %1$d uygulamanın tümünü seçer. Bazıları çalmayı reddedebilir. Geri alabilirsiniz.
 Normal bir uygulamanın bunu değiştirmesine izin verilmez. Bir kez USB ile bağlanan bir bilgisayar ya da isterseniz ücretsiz Shizuku uygulaması gerekir. Uygula komutu gösterir.
@@ -129,7 +130,7 @@ Hangi uygulamanın açık olduğunu bilmek için DownBooster'ın kullanım eriş
 En fazla üç düğme seçin. “Durdur” DownBooster'ı kapatır. Uyku zamanlayıcısı 30 dakikayla başlar, her dokunuş 10 dakika ekler. “Çok yüksek” sesi hemen 6 dB kısar. “Duyamıyorum” Net sesler'i açar veya kapatır.
 Yalnızca üç tanesine yer var. Önce birini kaldırın.
 Yoksa ses panelini açar. İki kutucuk var: biri güçlendirmeyi açıp kapatır, diğeri sonraki hazır ayara geçer. Telefonun hızlı ayarlarını düzenleyerek ekleyin.
-%0'da widget'ların arka planı olmaz. Üç boyut vardır.
+%0'da widget'ların arka planı olmaz. Üç boyut vardır. Bir de ışık vardır: ayarlarınıza bakarak sınırlayıcının ne kadar çalıştığını tahmin eder, hiçbir şey dinlemez.
 Telefonu birkaç kez sertçe sallayın. Tekrar duymak için sesi açın. Bu ve sonraki yalnızca güçlendirme açıkken çalışır, biraz pil kullanır ve bazı telefonlarda ekran kapalıyken durur.
 Telefonu bir saniyeliğine ekranı üstüne koyun. Kaldırınca ses yeniden başlamaz; böylece birden yüksek ses çıkmaz.
 İki tuşa birlikte kısa süre basın. Bu, yukarıdaki kısayollardaki oynat veya duraklatın yerini alır. Daha uzun basmak Android'e kalır.
@@ -231,7 +232,10 @@ Bunu başka bir telefonun kamerasıyla tarayıp metni kopyalayın. Oradaki DownB
 Bu hazır ayar QR kod için çok uzun. Metin olarak paylaşabilirsiniz.
 İçe aktarma; DownBooster dosyalarını, GraphicEQ eğrilerini ve Equalizer APO ile AutoEq filtre listelerini okur.
 Kullanmak için bir hazır ayara dokunun.\n\nDinlemek için basılı tutun. Bırakınca kendi sesiniz geri gelir.\n\nHazır ayarın yanındaki üç noktada favoriler, paylaşma ve klasörler gibi her şey vardır.\n\nArama; adları, notları, klasörleri ve sesi anlatan sözcükleri bulur: bas, derin, sıcak, net, parlak, yumuşak, hafif veya sessiz.\n\nYerler ve durumlar için hazır ayarlar birer başlangıç noktasıdır. Telefonunuzda ölçülmemiştir.
-Sahne, adı olan bir sestir. Kurallar sesi kendiliğinden değiştirebilir, ama yalnızca güçlendirme açıkken. Kapalıyken buradaki hiçbir şey bir şey yapmaz.
+Sahne, adı olan bir sestir. Kurallar, güçlendirme açıkken sesi kendiliğinden değiştirebilir. Aşağıda izin verirseniz güçlendirmeyi de açarlar.
+Güçlendirme, sahnesi olan bir kural başladığında açılır ve o kural bitince kapanır. Beklerken bir bildirim kalır. Güçlendirmeyi siz kapatırsanız aynı kural onu ancak bir sonraki sefer yeniden açar.
+Önce telefonunuzu arabaya bağlayın. Sonra burada seçilebilir.
+Bu cihaz her bağlandığında güçlendirme, araba sahnesi ve daha büyük denetimlerle açılır. Cihazın bağlantısı kesilince kapanır.
 Uygulama başladığından beri hiçbir şey sesi kendiliğinden değiştirmedi.
 Sesi kendiniz değiştirdiniz, bu yüzden öyle kalıyor
 Bu ses düzeyinde son kullandığınız güçlendirme
@@ -242,7 +246,7 @@ Bu sahne silinsin mi? Onu kullanan kurallar da silinir.
 Android ses düzeylerinden birinin değişmesine izin vermedi. Nedeni Rahatsız Etmeyin olabilir.
 Biraz daha yüksek; yol gürültüsünün üstünde daha net bas ve vokal. Yola çıkmadan önce seçin.
 Uzaktan kaydedilmiş konuşma ve dersler için kısık konuşmayı yükseltir, gümbürtüyü kısar.
-Uzun dinleme için okuyanın sesini dengeler ve keskin sesleri yumuşatır.
+Uzun dinleme için okuyanın sesini dengeler ve keskin sesleri yumuşatır. Çalışan bir uyku zamanlayıcısı yoksa 30 dakikalık bir tane de başlatır.
 Güçlendirme yok; kısık ve yüksek bölümler kaydedildiği kadar farklı kalır.
 Daha fazla bas ve biraz güçlendirme. Başka bir sahne seçene veya güçlendirmeyi kapatana kadar güçlendirme +6 dB'nin üstüne çıkamaz. Bunun ne kadar yüksek olduğu yine hoparlörünüze bağlıdır, bu yüzden ondan biraz uzak durun.
 Çok kısık sesleri duymayı kolaylaştırır. Ani yüksek sesler tutulur ama tamamen değil, bu yüzden düşük sesle başlayın.

@@ -78,6 +78,9 @@ Wzmocnienie wstrzymane
 Włącz
 Zatrzymaj
 Pamiętaj wzmocnienie
+Przypięte ustawienia
+Przypnij do strony Wzmocnienie
+Odepnij
 Siła basów
 Siła wibracji
 Czarno-czerwony
@@ -118,6 +121,7 @@ Skopiowano polecenie
 Dla aplikacji bez własnego wyboru.
 Dodaj aplikację
 Teraz odtwarzane
+Jak wszędzie
 Pokaż panel
 Przyciski głośności
 Otwieraj ten panel przyciskami głośności
@@ -697,6 +701,10 @@ Szept
 Aparaty słuchowe
 Reguły
 Zmieniaj dźwięk wg aplikacji, urządzenia lub pory
+Czeka na regułę
+Reguły mogą włączać wzmocnienie
+Skonfiguruj tryb samochodowy
+Czym jest %1$s?
 Wszystkie reguły są wstrzymane
 Teraz: %1$s
 Wstrzymaj wszystkie reguły

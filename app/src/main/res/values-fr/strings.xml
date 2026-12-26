@@ -54,6 +54,8 @@
     <string name="widget_small_about">Active et désactive l\'amplification</string>
     <string name="widget_large">DownBooster, grand</string>
     <string name="widget_large_about">Amplification, préréglages et aide rapide</string>
+    <string name="widget_light">DownBooster, voyant du limiteur</string>
+    <string name="widget_light_about">Vert, jaune ou rouge : à quel point le limiteur travaille</string>
     <string name="song_access">DownBooster : quand finit le morceau ?</string>
     <string name="undo">Annuler</string>
     <string name="tool_points">Points précis</string>

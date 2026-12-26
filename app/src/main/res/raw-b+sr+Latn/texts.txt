@@ -78,6 +78,9 @@ Pojačanje je pauzirano
 Uključi
 Zaustavi
 Zapamti moje pojačanje
+Zakačena podešavanja
+Zakači na stranicu Pojačanje
+Otkači
 Jačina basa
 Jačina vibracije
 Crna i crvena
@@ -118,6 +121,7 @@ Komanda je kopirana
 Za aplikacije bez sopstvenog izbora.
 Dodaj aplikaciju
 Sada svira
+Kao svuda
 Prikaži panel
 Tasteri za jačinu
 Otvori ovaj panel tasterima za jačinu
@@ -697,6 +701,10 @@ Klasična muzika
 Slušni aparati
 Pravila
 Menjaj zvuk po aplikaciji, uređaju ili vremenu
+Čeka pravilo
+Pravila smeju da uključe pojačivač
+Podesi režim za auto
+Šta je %1$s?
 Sva pravila su pauzirana
 Sada: %1$s
 Pauziraj sva pravila

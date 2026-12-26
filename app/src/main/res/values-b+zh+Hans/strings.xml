@@ -54,6 +54,8 @@
     <string name="widget_small_about">开启和关闭增强</string>
     <string name="widget_large">DownBooster（大）</string>
     <string name="widget_large_about">增强、预设和快速帮助</string>
+    <string name="widget_light">DownBooster 限幅器指示灯</string>
+    <string name="widget_light_about">绿、黄或红：限幅器的工作强度</string>
     <string name="song_access">DownBooster：歌曲何时结束？</string>
     <string name="undo">撤消</string>
     <string name="tool_points">精确控制点</string>

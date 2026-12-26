@@ -54,6 +54,8 @@
     <string name="widget_small_about">বুস্ট চালু ও বন্ধ করে</string>
     <string name="widget_large">DownBooster, বড়</string>
     <string name="widget_large_about">বুস্ট, প্রিসেট ও চটজলদি সাহায্য</string>
+    <string name="widget_light">DownBooster, লিমিটারের আলো</string>
+    <string name="widget_light_about">সবুজ, হলুদ বা লাল: লিমিটার কতটা কাজ করছে</string>
     <string name="song_access">DownBooster: গান কখন শেষ হয়?</string>
     <string name="undo">আগের অবস্থা</string>
     <string name="tool_points">নিখুঁত বিন্দু</string>

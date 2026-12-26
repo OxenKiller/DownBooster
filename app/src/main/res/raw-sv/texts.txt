@@ -78,6 +78,9 @@ Förstärkningen är pausad
 Slå på
 Stoppa
 Kom ihåg min förstärkning
+Fästa inställningar
+Fäst på sidan Förstärkning
+Lossa
 Basens styrka
 Vibrationsstyrka
 Svart och rött
@@ -118,6 +121,7 @@ Kommandot har kopierats
 För appar utan eget val.
 Lägg till en app
 Spelas nu
+Som överallt
 Visa panelen
 Volymknappar
 Öppna panelen med volymknapparna
@@ -697,6 +701,10 @@ Viskning
 Hörapparater
 Regler
 Ändra ljudet efter app, enhet eller tid
+Väntar på en regel
+Regler får slå på förstärkaren
+Ställ in billäge
+Vad är %1$s?
 Alla regler är pausade
 Nu: %1$s
 Pausa alla regler

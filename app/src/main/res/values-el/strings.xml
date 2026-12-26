@@ -54,6 +54,8 @@
     <string name="widget_small_about">Ενεργοποιεί και απενεργοποιεί την ενίσχυση</string>
     <string name="widget_large">DownBooster, μεγάλο</string>
     <string name="widget_large_about">Ενίσχυση, προεπιλογές και γρήγορη βοήθεια</string>
+    <string name="widget_light">DownBooster, φως περιοριστή</string>
+    <string name="widget_light_about">Πράσινο, κίτρινο ή κόκκινο: πόσο δουλεύει ο περιοριστής</string>
     <string name="song_access">DownBooster: πότε τελειώνει το τραγούδι;</string>
     <string name="undo">Αναίρεση</string>
     <string name="tool_points">Σημεία ακριβείας</string>

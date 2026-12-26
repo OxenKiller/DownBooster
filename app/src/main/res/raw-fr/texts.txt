@@ -78,6 +78,9 @@ Amplification en pause
 Activer
 Arrêter
 Mémoriser mon amplification
+Réglages épinglés
+Épingler à la page Amplification
+Désépingler
 Intensité des basses
 Force des vibrations
 Noir et rouge
@@ -118,6 +121,7 @@ Commande copiée
 Pour les applis sans choix propre.
 Ajouter une appli
 En cours de lecture
+Comme partout
 Afficher le panneau
 Touches de volume
 Ouvrir ce panneau avec les touches de volume
@@ -697,6 +701,10 @@ Chuchotement
 Appareils auditifs
 Règles
 Changer le son selon l'appli, l'appareil ou l'heure
+En attente d'une règle
+Les règles peuvent activer l'amplification
+Configurer le mode voiture
+Qu'est-ce que %1$s ?
 Toutes les règles sont en pause
 Maintenant : %1$s
 Suspendre toutes les règles

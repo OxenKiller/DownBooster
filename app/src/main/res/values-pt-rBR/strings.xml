@@ -54,6 +54,8 @@
     <string name="widget_small_about">Liga e desliga o reforço</string>
     <string name="widget_large">DownBooster, grande</string>
     <string name="widget_large_about">Reforço, predefinições e ajuda rápida</string>
+    <string name="widget_light">DownBooster, luz do limitador</string>
+    <string name="widget_light_about">Verde, amarelo ou vermelho: quanto o limitador trabalha</string>
     <string name="song_access">DownBooster: quando a música acaba?</string>
     <string name="undo">Desfazer</string>
     <string name="tool_points">Pontos precisos</string>

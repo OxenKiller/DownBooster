@@ -54,6 +54,8 @@
     <string name="widget_small_about">Włącza i wyłącza wzmocnienie</string>
     <string name="widget_large">DownBooster, duży</string>
     <string name="widget_large_about">Wzmocnienie, presety i szybka pomoc</string>
+    <string name="widget_light">DownBooster, kontrolka limitera</string>
+    <string name="widget_light_about">Zielony, żółty lub czerwony: jak mocno pracuje limiter</string>
     <string name="song_access">DownBooster: kiedy kończy się utwór?</string>
     <string name="undo">Cofnij</string>
     <string name="tool_points">Precyzyjne punkty</string>

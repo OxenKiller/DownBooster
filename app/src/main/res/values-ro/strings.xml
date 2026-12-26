@@ -54,6 +54,8 @@
     <string name="widget_small_about">Pornește și oprește amplificarea</string>
     <string name="widget_large">DownBooster, mare</string>
     <string name="widget_large_about">Amplificare, presetări și ajutor rapid</string>
+    <string name="widget_light">DownBooster, lumina limitatorului</string>
+    <string name="widget_light_about">Verde, galben sau roșu: cât de mult lucrează limitatorul</string>
     <string name="song_access">DownBooster: când se termină piesa?</string>
     <string name="undo">Anulează</string>
     <string name="tool_points">Puncte precise</string>

@@ -78,6 +78,9 @@ Forsterkning på pause
 Slå på
 Stopp
 Husk forsterkningen min
+Festede innstillinger
+Fest til siden Forsterk
+Løsne
 Basstyrke
 Vibrasjonsstyrke
 Svart og rødt
@@ -118,6 +121,7 @@ Kommandoen er kopiert
 For apper uten et eget valg.
 Legg til en app
 Spiller nå
+Som overalt ellers
 Vis panelet
 Volumknapper
 Åpne dette panelet med volumknappene
@@ -697,6 +701,10 @@ Hvisking
 Høreapparater
 Regler
 Endre lyden etter app, enhet eller tid
+Venter på en regel
+Regler kan slå på forsterkeren
+Sett opp bilmodus
+Hva er %1$s?
 Alle regler er på pause
 Nå: %1$s
 Sett alle regler på pause

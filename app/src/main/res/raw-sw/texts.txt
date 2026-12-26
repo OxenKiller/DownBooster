@@ -78,6 +78,9 @@ Ongezeko limesitishwa
 Washa
 Simamisha
 Kumbuka kiwango changu
+Mipangilio iliyobandikwa
+Bandika kwenye ukurasa wa Kuongeza sauti
+Bandua
 Nguvu ya besi
 Nguvu ya mtetemo
 Nyeusi na nyekundu
@@ -118,6 +121,7 @@ Amri imenakiliwa
 Kwa programu zisizo na chaguo lake.
 Ongeza programu
 Inacheza sasa
+Kama kila mahali
 Onyesha paneli
 Vitufe vya sauti
 Fungua paneli hii kwa vitufe vya sauti
@@ -697,6 +701,10 @@ Mnong'ono
 Visaidizi vya kusikia
 Kanuni
 Badilisha sauti kwa programu, kifaa au saa
+Inasubiri kanuni
+Kanuni zinaweza kuwasha kiongeza sauti
+Weka hali ya gari
+%1$s ni nini?
 Kanuni zote zimesitishwa
 Sasa: %1$s
 Sitisha kanuni zote

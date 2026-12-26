@@ -78,6 +78,9 @@ Forstærkning på pause
 Slå til
 Stop
 Husk min forstærkning
+Fastgjorte indstillinger
+Fastgør til siden Forstærk
+Frigør
 Basstyrke
 Vibrationsstyrke
 Sort og rød
@@ -118,6 +121,7 @@ Kommandoen er kopieret
 For apps uden deres eget valg.
 Tilføj en app
 Afspiller nu
+Som alle andre steder
 Vis panelet
 Lydstyrkeknapper
 Åbn dette panel med lydstyrkeknapperne
@@ -697,6 +701,10 @@ Hvisken
 Høreapparater
 Regler
 Skift lyden efter app, enhed eller tidspunkt
+Venter på en regel
+Regler må slå forstærkeren til
+Konfigurer biltilstand
+Hvad er %1$s?
 Alle regler er på pause
 Nu: %1$s
 Sæt alle regler på pause

@@ -81,6 +81,7 @@ Graba tu voz, elige un efecto y luego reprodúcela, guárdala o compártela. Fun
 No se pudo grabar. Otra app o una llamada puede estar usando el micrófono.
 Las grabaciones se quedan en esta app, hasta 3 minutos cada una, hasta que las elimines o quites la app. El micrófono solo está activo mientras grabas.
 La copia pequeña muestra cómo quedará. El interruptor siempre queda arriba.
+Mantén pulsado un ajuste en la página de ajustes para fijarlo aquí.
 Normalmente una app se detiene cuando otra empieza. Las apps elegidas aquí ya no interrumpen a las demás, así que ambas siguen sonando.
 Esto elige las %1$d apps. Algunas pueden negarse a sonar. Puedes deshacerlo.
 Una app normal no puede cambiar esto. Hace falta conectar una vez un ordenador por USB o, si lo prefieres, la app gratuita Shizuku. Aplicar muestra el comando.
@@ -129,7 +130,7 @@ Opcional. Solo para ver qué app está abierta cuando eliges apps para reforzar,
 Elige hasta tres botones. Detener apaga DownBooster. El apagado automático empieza con 30 minutos y cada toque más suma 10. «Muy alto» lo baja 6 dB al instante. «No se oye» activa o desactiva Voces claras.
 Solo caben tres. Quita uno primero.
 Si no, abre el panel de sonido. Hay dos mosaicos: uno activa y desactiva el refuerzo y el otro pasa al siguiente preajuste. Añádelos editando los ajustes rápidos de tu teléfono.
-Al 0% los widgets no tienen fondo. Hay tres tamaños.
+Al 0% los widgets no tienen fondo. Hay tres tamaños. También hay una luz: calcula a partir de tus ajustes cuánto trabaja el limitador y no escucha nada.
 Agita el teléfono con fuerza unas veces. Para volver a oírlo, sube el volumen. Esta opción y la siguiente solo funcionan con el refuerzo activado, gastan un poco de batería y en algunos teléfonos se detienen con la pantalla apagada.
 Deja el teléfono sobre la pantalla un segundo. Al levantarlo el sonido no vuelve solo, para que nada suene fuerte de golpe.
 Pulsa ambas teclas a la vez un momento. Sustituye a reproducir o pausar de los atajos de arriba. Si las mantienes más tiempo, actúa Android.
@@ -231,7 +232,10 @@ Escanea esto con la cámara de otro teléfono y copia el texto. En DownBooster d
 Este preajuste es demasiado largo para un código QR. Puedes compartirlo como texto.
 Importar lee archivos de DownBooster, curvas GraphicEQ y listas de filtros de Equalizer APO y AutoEq.
 Toca un preajuste para usarlo.\n\nMantenlo para oírlo. Suéltalo y vuelve tu sonido.\n\nLos tres puntos junto a un preajuste tienen todo lo demás, como favoritos, compartir y carpetas.\n\nLa búsqueda encuentra nombres, notas y carpetas, y también palabras para el sonido: graves, profundo, cálido, claro, brillante, suave, fino o bajito.\n\nLos preajustes de lugares y situaciones son puntos de partida. No están medidos en tu teléfono.
-Una escena es un sonido con nombre. Las reglas pueden cambiar el sonido solas, pero solo con el refuerzo activado. Con él apagado, nada de aquí hace nada.
+Una escena es un sonido con nombre. Las reglas pueden cambiar el sonido solas mientras el refuerzo está activado. Si lo permites abajo, también lo activan.
+El refuerzo se activa cuando empieza una regla con una escena y se apaga cuando esa regla termina. Mientras espera, queda una notificación. Si apagas tú el refuerzo, la misma regla no lo vuelve a activar hasta la próxima vez.
+Primero conecta el teléfono al coche. Después podrás elegirlo aquí.
+Cada vez que se conecta este dispositivo, el refuerzo se activa con la escena del coche y controles más grandes. Se apaga cuando el dispositivo se desconecta.
 Nada ha cambiado el sonido por sí solo desde que se inició la app.
 Cambiaste el sonido tú, así que se queda así
 El refuerzo que usaste la última vez a este volumen
@@ -242,7 +246,7 @@ El refuerzo es menor que en la escena por el refuerzo máximo que permites ahora
 Android no dejó cambiar uno de los volúmenes. La causa puede ser No molestar.
 Un poco más fuerte, con graves y voces más claros sobre el ruido de la carretera. Elígela antes de conducir.
 Sube el habla suave y baja el retumbo, para charlas y clases grabadas desde lejos.
-Iguala la voz del lector y suaviza los sonidos agudos, para escuchar mucho rato.
+Iguala la voz del lector y suaviza los sonidos agudos, para escuchar mucho rato. También inicia un temporizador de apagado de 30 minutos, si no hay otro en marcha.
 Sin refuerzo, para que las partes suaves y fuertes sigan tan distintas como se grabaron.
 Más graves y un poco de refuerzo. El refuerzo no puede pasar de +6 dB hasta que elijas otra escena o apagues el refuerzo. Lo fuerte que sea depende aún de tu altavoz, así que mantén cierta distancia.
 Hace más fáciles de oír las voces muy bajas. Los ruidos fuertes repentinos se frenan, pero no del todo, así que empieza con un volumen bajo.

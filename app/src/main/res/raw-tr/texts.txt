@@ -78,6 +78,9 @@ Güçlendirme duraklatıldı
 Aç
 Durdur
 Güçlendirmemi hatırla
+Sabitlenen ayarlar
+Güçlendirme sayfasına sabitle
+Sabitlemeyi kaldır
 Bas yoğunluğu
 Titreşim gücü
 Siyah ve kırmızı
@@ -118,6 +121,7 @@ Komut kopyalandı
 Kendi seçimi olmayan uygulamalar için.
 Uygulama ekle
 Şimdi çalıyor
+Her yerdeki gibi
 Paneli göster
 Ses tuşları
 Bu paneli ses tuşlarıyla aç
@@ -697,6 +701,10 @@ Fısıltı
 İşitme cihazı
 Kurallar
 Sesi uygulama, cihaz veya saate göre değiştir
+Bir kural bekleniyor
+Kurallar güçlendirmeyi açabilir
+Araba modunu ayarla
+%1$s nedir?
 Tüm kurallar duraklatıldı
 Şimdi: %1$s
 Tüm kuralları duraklat

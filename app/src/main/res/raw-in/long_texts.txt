@@ -81,6 +81,7 @@ Rekam suara Anda, pilih efek, lalu putar, simpan, atau bagikan. Berfungsi untuk 
 Perekaman gagal. Mungkin aplikasi lain atau panggilan sedang memakai mikrofon.
 Rekaman tetap di aplikasi ini, masing-masing sampai 3 menit, sampai Anda menghapusnya atau mencopot aplikasi. Mikrofon hanya aktif saat Anda merekam.
 Salinan kecil menunjukkan hasilnya. Sakelar utama selalu berada di atas.
+Tahan sebuah pengaturan di halaman Pengaturan untuk menyematkannya di sini.
 Biasanya satu aplikasi berhenti saat yang lain mulai. Aplikasi yang dipilih di sini tidak lagi menyela yang lain, jadi keduanya terus memutar.
 Ini memilih semua %1$d aplikasi. Beberapa mungkin menolak memutar. Anda bisa membatalkannya.
 Aplikasi biasa tidak boleh mengubah ini. Perlu komputer yang dihubungkan sekali lewat USB, atau aplikasi gratis Shizuku jika Anda mau. Terapkan akan menampilkan perintahnya.
@@ -129,7 +130,7 @@ Sembunyikan detail hanya berfungsi jika ponsel Anda menyembunyikan notifikasi pr
 Pilih sampai tiga tombol. Berhenti mematikan DownBooster. Timer tidur mulai dengan 30 menit, dan tiap ketukan berikutnya menambah 10. Terlalu keras langsung memelankan 6 dB. Tak terdengar mengaktifkan atau mematikan Suara jelas.
 Hanya muat tiga. Hapus satu dulu.
 Jika tidak, ini membuka panel suara. Ada dua ubin: satu mengaktifkan dan mematikan penguatan, satu lagi pindah ke preset berikutnya. Tambahkan dengan mengedit setelan cepat ponsel Anda.
-Pada 0% widget tidak punya latar. Ada tiga ukuran.
+Pada 0% widget tidak punya latar. Ada tiga ukuran. Ada juga lampu: lampu ini memperkirakan dari pengaturan Anda seberapa keras limiter bekerja, dan tidak mendengarkan apa pun.
 Goyangkan ponsel dengan kuat beberapa kali. Untuk mendengar lagi, naikkan volume. Ini dan yang berikutnya hanya berfungsi saat penguat aktif, memakai sedikit baterai, dan di sebagian ponsel berhenti saat layar mati.
 Letakkan ponsel dengan layar di bawah selama satu detik. Mengangkatnya tidak memulai suara lagi, agar tidak ada yang tiba-tiba keras.
 Tekan kedua tombol bersamaan sebentar. Ini menggantikan putar atau jeda dari pintasan di atas. Menahannya lebih lama tetap untuk Android.
@@ -231,7 +232,10 @@ Pindai ini dengan kamera ponsel lain dan salin teksnya. Di DownBooster pada pons
 Preset ini terlalu panjang untuk kode QR. Anda bisa membagikannya sebagai teks.
 Impor membaca file dari DownBooster, kurva GraphicEQ, dan daftar filter dari Equalizer APO dan AutoEq.
 Ketuk preset untuk memakainya.\n\nTahan untuk mendengarnya. Lepaskan dan suara Anda sendiri kembali.\n\nTiga titik di samping preset berisi semua yang lain, seperti favorit, berbagi, dan folder.\n\nPencarian menemukan nama, catatan, dan folder, juga kata untuk suara: bass, dalam, hangat, jelas, cerah, lembut, tipis, atau pelan.\n\nPreset untuk tempat dan situasi adalah titik awal. Preset itu tidak diukur pada ponsel Anda.
-Skenario adalah suara yang diberi nama. Aturan bisa mengubah suara dengan sendirinya, tetapi hanya saat penguat aktif. Saat penguat mati, tidak ada apa pun di sini yang bekerja.
+Skenario adalah suara yang diberi nama. Aturan bisa mengubah suara dengan sendirinya saat penguat aktif. Jika Anda mengizinkannya di bawah, aturan juga mengaktifkannya.
+Penguat aktif saat aturan dengan skenario dimulai, dan berhenti saat aturan itu berakhir. Selama menunggu, sebuah notifikasi tetap tampil. Jika Anda sendiri mematikan penguat, aturan yang sama baru mengaktifkannya lagi lain kali.
+Hubungkan ponsel ke mobil dulu. Setelah itu mobil bisa dipilih di sini.
+Setiap kali perangkat ini terhubung, penguat aktif dengan skenario untuk mobil dan kontrol yang lebih besar. Penguat berhenti saat perangkat terputus.
 Tidak ada yang mengubah suara dengan sendirinya sejak aplikasi dimulai.
 Anda mengubah suaranya sendiri, jadi tetap begitu
 Penguatan yang terakhir Anda pakai pada volume ini
@@ -242,7 +246,7 @@ Penguatan lebih rendah daripada di skenario, karena batas penguatan tertinggi ya
 Android tidak mengizinkan salah satu volume diubah. Penyebabnya bisa mode Jangan Ganggu.
 Sedikit lebih keras, dengan bass dan vokal lebih jelas di atas bising jalan. Pilih sebelum mengemudi.
 Mengangkat ucapan pelan dan menurunkan gemuruh, untuk ceramah dan pelajaran yang direkam dari jauh.
-Meratakan suara pembaca dan melunakkan suara tajam, untuk didengar lama.
+Meratakan suara pembaca dan melunakkan suara tajam, untuk didengar lama. Juga memulai timer tidur 30 menit, kecuali sudah ada yang berjalan.
 Tanpa penguatan, sehingga bagian pelan dan keras tetap berbeda seperti saat direkam.
 Bass lebih banyak dan sedikit penguatan. Penguatan tidak bisa melewati +6 dB sampai Anda memilih skenario lain atau mematikan penguat. Seberapa keras itu tetap tergantung speaker Anda, jadi jaga jarak darinya.
 Membuat suara yang sangat pelan lebih mudah didengar. Suara keras mendadak ditahan, tetapi tidak sepenuhnya, jadi mulailah dengan volume rendah.

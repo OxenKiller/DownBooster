@@ -54,6 +54,8 @@
     <string name="widget_small_about">เปิดและปิดการเร่งเสียง</string>
     <string name="widget_large">DownBooster ขนาดใหญ่</string>
     <string name="widget_large_about">เร่งเสียง ค่าสำเร็จรูป และตัวช่วยด่วน</string>
+    <string name="widget_light">DownBooster ไฟลิมิตเตอร์</string>
+    <string name="widget_light_about">เขียว เหลือง หรือแดง: ลิมิตเตอร์ทำงานหนักแค่ไหน</string>
     <string name="song_access">DownBooster: เพลงจบเมื่อไร</string>
     <string name="undo">เลิกทำ</string>
     <string name="tool_points">จุดแบบละเอียด</string>

@@ -54,6 +54,8 @@
     <string name="widget_small_about">ブーストをオン／オフ</string>
     <string name="widget_large">DownBooster（大）</string>
     <string name="widget_large_about">ブースト、プリセット、クイックヘルプ</string>
+    <string name="widget_light">DownBooster リミッターランプ</string>
+    <string name="widget_light_about">緑・黄・赤：リミッターの働き具合</string>
     <string name="song_access">DownBooster：曲はいつ終わる？</string>
     <string name="undo">元に戻す</string>
     <string name="tool_points">精密ポイント</string>

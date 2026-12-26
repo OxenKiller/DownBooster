@@ -54,6 +54,8 @@
     <string name="widget_small_about">Uključuje i isključuje pojačanje</string>
     <string name="widget_large">DownBooster, veliki</string>
     <string name="widget_large_about">Pojačanje, gotova podešavanja i brza pomoć</string>
+    <string name="widget_light">DownBooster, svetlo limitera</string>
+    <string name="widget_light_about">Zeleno, žuto ili crveno: koliko limiter radi</string>
     <string name="song_access">DownBooster: kada se pesma završava?</string>
     <string name="undo">Opozovi</string>
     <string name="tool_points">Precizne tačke</string>

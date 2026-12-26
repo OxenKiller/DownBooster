@@ -81,6 +81,7 @@ Enregistrez votre voix, choisissez un effet, puis écoutez, enregistrez ou parta
 Échec de l'enregistrement. Une autre appli ou un appel utilise peut-être le micro.
 Les enregistrements restent dans cette appli, 3 minutes maximum chacun, jusqu'à ce que vous les supprimiez ou retiriez l'appli. Le micro n'est actif que pendant l'enregistrement.
 La petite copie montre le résultat. L'interrupteur reste toujours en haut.
+Maintenez un réglage sur la page des réglages pour l'épingler ici.
 Normalement, une appli se met en pause quand une autre démarre. Les applis choisies ici n'interrompent plus les autres : les deux continuent.
 Cela choisit les %1$d applis. Certaines peuvent refuser de jouer. Vous pouvez annuler ce choix.
 Une appli normale n'a pas le droit de changer cela. Il faut un ordinateur connecté une fois en USB, ou l'appli gratuite Shizuku si vous préférez. Appliquer affiche la commande.
@@ -129,7 +130,7 @@ Masquer les détails ne fonctionne que si votre téléphone cache les notificati
 Choisissez jusqu'à trois boutons. Arrêter désactive DownBooster. La minuterie d'arrêt démarre à 30 minutes et chaque nouvelle touche en ajoute 10. Trop fort baisse aussitôt de 6 dB. J'entends mal active ou désactive Voix claires.
 Il n'y a de place que pour trois. Retirez-en un d'abord.
 Sinon, il ouvre le panneau de son. Il y a deux tuiles : l'une active et désactive l'amplification, l'autre passe au préréglage suivant. Ajoutez-les en modifiant les réglages rapides du téléphone.
-À 0% les widgets n'ont pas de fond. Il y a trois tailles.
+À 0% les widgets n'ont pas de fond. Il y a trois tailles. Il y a aussi un voyant : il estime d'après vos réglages à quel point le limiteur travaille, et n'écoute rien.
 Secouez fermement le téléphone plusieurs fois. Pour réentendre, montez le volume. Ce geste et le suivant ne fonctionnent que si l'amplification est active, consomment un peu de batterie et, sur certains téléphones, s'arrêtent quand l'écran est éteint.
 Posez le téléphone une seconde sur son écran. Le reprendre ne relance pas le son, pour que rien ne soit soudain fort.
 Appuyez un instant sur les deux touches à la fois. Cela remplace lecture ou pause des raccourcis ci-dessus. Les maintenir plus longtemps reste réservé à Android.
@@ -231,7 +232,10 @@ Scannez ceci avec l'appareil photo d'un autre téléphone et copiez le texte. Da
 Ce préréglage est trop long pour un code QR. Vous pouvez le partager en texte.
 L'import lit les fichiers de DownBooster, les courbes GraphicEQ et les listes de filtres d'Equalizer APO et AutoEq.
 Touchez un préréglage pour l'utiliser.\n\nMaintenez-le pour l'écouter. Relâchez et votre son revient.\n\nLes trois points à côté d'un préréglage donnent tout le reste, comme les favoris, le partage et les dossiers.\n\nLa recherche trouve les noms, notes et dossiers, et aussi des mots pour le son : basses, profond, chaud, clair, brillant, doux, léger ou calme.\n\nLes préréglages de lieux et situations sont des points de départ. Ils ne sont pas mesurés sur votre téléphone.
-Une scène est un son avec un nom. Les règles peuvent changer le son toutes seules, mais seulement quand l'amplification est active. Sinon, rien ici ne fait quoi que ce soit.
+Une scène est un son avec un nom. Les règles peuvent changer le son toutes seules quand l'amplification est active. Si vous l'autorisez ci-dessous, elles peuvent aussi l'activer.
+L'amplification démarre quand une règle avec une scène commence, et s'arrête quand cette règle se termine. Pendant l'attente, une notification reste affichée. Si vous désactivez vous-même l'amplification, la même règle ne la relancera que la prochaine fois.
+Connectez d'abord votre téléphone à la voiture. Vous pourrez ensuite la choisir ici.
+Chaque fois que cet appareil se connecte, l'amplification démarre avec la scène pour la voiture et des commandes plus grandes. Elle s'arrête quand l'appareil est déconnecté.
 Rien n'a changé le son tout seul depuis le démarrage de l'appli.
 Vous avez changé le son vous-même, il reste donc ainsi
 L'amplification utilisée la dernière fois à ce volume
@@ -242,7 +246,7 @@ L'amplification est plus basse que dans la scène, à cause du maximum que vous 
 Android n'a pas permis de changer l'un des volumes. Ne pas déranger peut en être la cause.
 Un peu plus fort, avec des basses et des voix plus nettes malgré le bruit de la route. Choisissez-la avant de conduire.
 Relève les paroles faibles et baisse le grondement, pour des conférences et cours enregistrés de loin.
-Égalise la voix du lecteur et adoucit les sons agressifs, pour écouter longtemps.
+Égalise la voix du lecteur et adoucit les sons agressifs, pour écouter longtemps. Lance aussi une minuterie de sommeil de 30 minutes, sauf si une autre est en cours.
 Sans amplification, pour que les passages faibles et forts restent aussi différents qu'à l'enregistrement.
 Plus de basses et un peu d'amplification. L'amplification ne peut pas dépasser +6 dB tant que vous n'avez pas choisi une autre scène ou désactivé l'amplification. Le volume réel dépend encore de votre haut-parleur, gardez donc vos distances.
 Rend les voix très faibles plus audibles. Les sons forts soudains sont retenus, mais pas complètement, commencez donc à faible volume.

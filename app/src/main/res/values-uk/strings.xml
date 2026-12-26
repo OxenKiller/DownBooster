@@ -54,6 +54,8 @@
     <string name="widget_small_about">Вмикає й вимикає підсилення</string>
     <string name="widget_large">DownBooster, великий</string>
     <string name="widget_large_about">Підсилення, пресети та швидка допомога</string>
+    <string name="widget_light">DownBooster, індикатор лімітера</string>
+    <string name="widget_light_about">Зелений, жовтий або червоний: наскільки сильно працює лімітер</string>
     <string name="song_access">DownBooster: коли закінчиться пісня?</string>
     <string name="undo">Скасувати</string>
     <string name="tool_points">Точні точки</string>

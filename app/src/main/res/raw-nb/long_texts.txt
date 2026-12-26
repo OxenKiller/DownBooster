@@ -81,6 +81,7 @@ Ta opp stemmen din, velg en effekt, og spill av, lagre eller del. Det virker på
 Opptaket mislyktes. En annen app eller en samtale bruker kanskje mikrofonen.
 Opptak blir i denne appen, opptil 3 minutter hver, til du sletter dem eller fjerner appen. Mikrofonen er bare på mens du tar opp.
 Den lille kopien viser hvordan det blir seende ut. Av/på-bryteren blir alltid øverst.
+Hold inne en innstilling på Innstillinger-siden for å feste den her.
 Vanligvis tar én app pause når en annen starter. Apper som er valgt her, avbryter ikke lenger de andre, så begge fortsetter å spille.
 Dette velger alle %1$d apper. Noen vil kanskje ikke spille. Du kan angre det.
 En vanlig app får ikke endre dette. Det krever en datamaskin som kobles til én gang med USB, eller gratisappen Shizuku hvis du heller vil det. Bruk nå viser kommandoen.
@@ -129,7 +130,7 @@ Skjul detaljene virker bare hvis telefonen skjuler private varsler på låseskje
 Velg opptil tre knapper. Stopp slår av DownBooster. Innsovningstimeren starter på 30 minutter, og hvert nye trykk legger til 10. For høyt gjør det 6 dB lavere med en gang. Hører ikke slår Tydelige stemmer av eller på.
 Det er bare plass til tre. Fjern én først.
 Ellers åpnes lydpanelet. Det finnes to fliser: én slår forsterkningen av og på, den andre går til neste forvalg. Legg dem til ved å redigere telefonens hurtiginnstillinger.
-Ved 0 % har modulene ingen bakgrunn. Det finnes tre størrelser.
+Ved 0 % har modulene ingen bakgrunn. Det finnes tre størrelser. Det finnes også et lys: Det anslår ut fra innstillingene dine hvor hardt limiteren jobber, og lytter ikke.
 Rist telefonen bestemt noen ganger. Skru opp volumet for å høre igjen. Denne og den neste virker bare mens forsterkeren er på, bruker litt batteri, og stopper på noen telefoner når skjermen er av.
 Legg telefonen på skjermen i et sekund. Lyden starter ikke igjen når du løfter den, så ingenting plutselig blir høyt.
 Trykk begge knappene samtidig et øyeblikk. Dette erstatter spill av eller pause i snarveiene over. Holder du dem lenger, er det fortsatt Android som styrer.
@@ -231,7 +232,10 @@ Skann denne med kameraet på en annen telefon og kopier teksten. Åpne Forvalg i
 Dette forvalget er for langt for en QR-kode. Du kan dele det som tekst.
 Import leser filer fra DownBooster, GraphicEQ-kurver og filterlister fra Equalizer APO og AutoEq.
 Trykk på et forvalg for å bruke det.\n\nHold på det for å høre det. Slipp, så er din egen lyd tilbake.\n\nDe tre prikkene ved et forvalg har alt annet, som favoritter, deling og mapper.\n\nSøket finner navn, merknader og mapper, og også ord for klangen: bass, dyp, varm, tydelig, lys, myk, tynn eller stille.\n\nForvalg for steder og situasjoner er utgangspunkter. De er ikke målt på din telefon.
-En scene er en lyd med et navn. Regler kan endre lyden av seg selv, men bare mens forsterkeren er på. Når den er av, gjør ingenting her noe.
+En scene er en lyd med et navn. Regler kan endre lyden av seg selv mens forsterkeren er på. Hvis du tillater det nedenfor, slår de den også på.
+Forsterkeren starter når en regel med en scene begynner, og stopper når den regelen slutter. Mens den venter, blir et varsel stående. Slår du av forsterkeren selv, starter samme regel den først igjen neste gang.
+Koble først telefonen til bilen. Deretter kan den velges her.
+Hver gang denne enheten kobles til, starter forsterkeren med scenen for bil og større knapper. Den stopper når enheten er borte.
 Ingenting har endret lyden av seg selv siden appen startet.
 Du endret lyden selv, så den blir slik
 Forsterkningen du brukte sist ved dette volumet
@@ -242,7 +246,7 @@ Forsterkningen er lavere enn i scenen, på grunn av den største forsterkningen 
 Android tillot ikke at et av volumene ble endret. Ikke forstyrr kan være årsaken.
 Litt høyere, med tydeligere bass og stemmer over veistøyen. Velg den før du kjører.
 Løfter svak tale og demper rumling, for foredrag og leksjoner tatt opp på lang avstand.
-Jevner ut oppleserens stemme og demper skarpe lyder, for lang lytting.
+Jevner ut oppleserens stemme og demper skarpe lyder, for lang lytting. Starter også en innsovningstimer på 30 minutter, med mindre en allerede går.
 Ingen forsterkning, så svake og høye partier forblir så forskjellige som de ble tatt opp.
 Mer bass og litt forsterkning. Forsterkningen kan ikke gå over +6 dB før du velger en annen scene eller slår av forsterkeren. Hvor høyt det er, avhenger fortsatt av høyttaleren, så hold litt avstand til den.
 Gjør veldig svake stemmer lettere å høre. Plutselige høye lyder holdes igjen, men ikke helt, så start med lavt volum.

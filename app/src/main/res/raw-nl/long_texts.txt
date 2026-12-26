@@ -81,6 +81,7 @@ Neem je stem op, kies een effect en speel, bewaar of deel hem. Het werkt met opn
 Opnemen mislukt. Misschien gebruikt een andere app of een gesprek de microfoon.
 Opnamen blijven in deze app, elk maximaal 3 minuten, tot je ze verwijdert of de app verwijdert. De microfoon staat alleen aan tijdens het opnemen.
 De kleine kopie toont hoe het eruit zal zien. De aan/uit-schakelaar blijft altijd bovenaan.
+Houd een instelling op de pagina Instellingen ingedrukt om die hier vast te zetten.
 Normaal pauzeert een app als een andere begint. Apps die je hier kiest onderbreken de andere niet meer, dus beide blijven spelen.
 Dit kiest alle %1$d apps. Sommige weigeren misschien te spelen. Je kunt het ongedaan maken.
 Een gewone app mag dit niet veranderen. Er is één keer een computer via USB nodig, of de gratis app Shizuku als je dat liever hebt. Toepassen toont de opdracht.
@@ -129,7 +130,7 @@ Optioneel. Alleen om te zien welke app open is als je apps kiest om te versterke
 Kies tot drie knoppen. “Stoppen” zet DownBooster uit. De slaaptimer begint met 30 minuten en elke tik erbij voegt 10 toe. “Te hard” maakt het meteen 6 dB zachter. “Hoor niets” zet Heldere stemmen aan of uit.
 Er is maar plaats voor drie. Haal er eerst een weg.
 Anders opent het het geluidspaneel. Er zijn twee tegels: de ene zet de versterking aan en uit, de andere gaat naar de volgende preset. Voeg ze toe via de snelle instellingen van je telefoon.
-Bij 0% hebben de widgets geen achtergrond. Er zijn drie formaten.
+Bij 0% hebben de widgets geen achtergrond. Er zijn drie formaten. Er is ook een lampje: dat schat op basis van je instellingen hoe hard de limiter werkt en luistert niet mee.
 Schud de telefoon een paar keer stevig. Zet het volume hoger om weer te horen. Dit en het volgende werken alleen als de versterking aan staat, gebruiken wat batterij en stoppen op sommige telefoons als het scherm uit is.
 Leg de telefoon een seconde op het scherm. Oppakken start het geluid niet opnieuw, zodat niets ineens hard klinkt.
 Druk beide knoppen even samen in. Dit vervangt afspelen of pauzeren van de snelkoppelingen hierboven. Langer vasthouden blijft van Android.
@@ -231,7 +232,10 @@ Scan dit met de camera van een andere telefoon en kopieer de tekst. Open daar in
 Deze preset is te lang voor een QR-code. Je kunt hem als tekst delen.
 Importeren leest bestanden van DownBooster, GraphicEQ-curves en filterlijsten van Equalizer APO en AutoEq.
 Tik op een preset om hem te gebruiken.\n\nHoud vast om hem te horen. Laat los en je eigen geluid is terug.\n\nDe drie puntjes naast een preset bieden al het andere, zoals favorieten, delen en mappen.\n\nZoeken vindt namen, notities en mappen, en ook woorden voor de klank: bas, diep, warm, helder, fris, zacht, dun of stil.\n\nPresets voor plekken en situaties zijn beginpunten. Ze zijn niet op jouw telefoon gemeten.
-Een scène is een geluid met een naam. Regels kunnen het geluid zelf wijzigen, maar alleen als de versterking aan is. Staat die uit, dan doet hier niets iets.
+Een scène is een geluid met een naam. Regels kunnen het geluid zelf wijzigen als de versterking aan is. Als je het hieronder toestaat, zetten ze die ook aan.
+De versterking start als een regel met een scène begint en stopt als die regel eindigt. Tijdens het wachten blijft er een melding staan. Zet je de versterking zelf uit, dan zet dezelfde regel die pas de volgende keer weer aan.
+Verbind je telefoon eerst met de auto. Daarna kun je die hier kiezen.
+Telkens als dit apparaat verbinding maakt, start de versterking met de scène voor de auto en grotere knoppen. Die stopt als het apparaat weg is.
 Sinds de app startte heeft niets het geluid vanzelf gewijzigd.
 Je wijzigde het geluid zelf, dus het blijft zo
 De versterking die je de vorige keer bij dit volume gebruikte
@@ -242,7 +246,7 @@ De versterking is lager dan in de scène, door de hoogste versterking die je nu 
 Android stond niet toe dat een van de volumes veranderde. Niet storen kan de reden zijn.
 Iets harder, met duidelijkere bas en stemmen boven het weggeluid. Kies dit voordat je gaat rijden.
 Tilt zachte spraak op en zet gerommel zachter, voor lezingen en lessen die van ver zijn opgenomen.
-Maakt de stem van de voorlezer gelijkmatig en verzacht scherpe geluiden, om lang te luisteren.
+Maakt de stem van de voorlezer gelijkmatig en verzacht scherpe geluiden, om lang te luisteren. Start ook een slaaptimer van 30 minuten, tenzij er al een loopt.
 Geen versterking, zodat zachte en harde stukken zo verschillend blijven als opgenomen.
 Meer bas en een beetje versterking. De versterking kan niet boven +6 dB tot je een andere scène kiest of de versterking uitzet. Hoe hard dat is hangt nog van je luidspreker af, dus houd wat afstand.
 Maakt heel zachte stemmen beter hoorbaar. Plotselinge harde geluiden worden geremd, maar niet helemaal, dus begin met een laag volume.

@@ -54,6 +54,8 @@
     <string name="widget_small_about">Attiva e disattiva l\'amplificazione</string>
     <string name="widget_large">DownBooster, grande</string>
     <string name="widget_large_about">Amplificazione, preset e aiuto rapido</string>
+    <string name="widget_light">DownBooster, luce del limitatore</string>
+    <string name="widget_light_about">Verde, giallo o rosso: quanto lavora il limitatore</string>
     <string name="song_access">DownBooster: quando finisce il brano?</string>
     <string name="undo">Annulla</string>
     <string name="tool_points">Punti precisi</string>

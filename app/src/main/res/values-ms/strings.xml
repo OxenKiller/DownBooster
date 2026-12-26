@@ -54,6 +54,8 @@
     <string name="widget_small_about">Menghidupkan dan mematikan penguatan</string>
     <string name="widget_large">DownBooster, besar</string>
     <string name="widget_large_about">Penguatan, pratetap dan bantuan pantas</string>
+    <string name="widget_light">DownBooster, lampu pengehad</string>
+    <string name="widget_light_about">Hijau, kuning atau merah: sekuat mana pengehad bekerja</string>
     <string name="song_access">DownBooster: bila lagu habis?</string>
     <string name="undo">Buat asal</string>
     <string name="tool_points">Titik tepat</string>

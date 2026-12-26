@@ -81,6 +81,7 @@ Snimite glas, izaberite efekat, pa ga pustite, sačuvajte ili podelite. Radi na 
 Snimanje nije uspelo. Mikrofon možda koristi druga aplikacija ili poziv.
 Snimci ostaju u ovoj aplikaciji, do 3 minuta svaki, dok ih ne izbrišete ili ne uklonite aplikaciju. Mikrofon je uključen samo dok snimate.
 Mala kopija pokazuje kako će izgledati. Prekidač za uključivanje uvek ostaje na vrhu.
+Držite podešavanje na stranici Podešavanja da biste ga zakačili ovde.
 Obično se jedna aplikacija pauzira kada druga počne. Ovde izabrane više ne prekidaju ostale, pa obe nastavljaju da sviraju.
 Ovo bira sve aplikacije (%1$d). Neke će možda odbiti da sviraju. Možete da opozovete.
 Obična aplikacija ne sme ovo da menja. Potreban je računar jednom povezan preko USB-a ili, ako više volite, besplatna aplikacija Shizuku. Primeni prikazuje komandu.
@@ -129,7 +130,7 @@ Nije obavezno. Samo da se vidi koja je aplikacija otvorena kad birate aplikacije
 Izaberite do tri dugmeta. „Zaustavi“ isključuje DownBooster. Tajmer za spavanje počinje sa 30 minuta i svaki sledeći dodir dodaje 10. „Preglasno“ odmah utišava za 6 dB. „Ne čujem“ uključuje ili isključuje „Jasni glasovi“.
 Ima mesta samo za tri. Prvo uklonite jedno.
 Inače otvara panel zvuka. Postoje dve pločice: jedna uključuje i isključuje pojačanje, druga prelazi na sledeće gotovo podešavanje. Dodajte ih uređivanjem brzih podešavanja telefona.
-Na 0% vidžeti nemaju pozadinu. Postoje tri veličine.
+Na 0% vidžeti nemaju pozadinu. Postoje tri veličine. Postoji i svetlo: ono iz vaših podešavanja procenjuje koliko limiter radi i ništa ne sluša.
 Snažno protresite telefon nekoliko puta. Da biste opet čuli, pojačajte jačinu. Ovo i sledeće rade samo dok je pojačivač uključen, troše malo baterije i na nekim telefonima staju kad je ekran isključen.
 Položite telefon na ekran na sekundu. Podizanje ne vraća zvuk, da ništa ne bi iznenada zagrmelo.
 Pritisnite oba tastera zajedno na trenutak. Ovo zamenjuje puštanje ili pauzu iz prečica iznad. Duže držanje ostaje Android-u.
@@ -231,7 +232,10 @@ Skenirajte ovo kamerom drugog telefona i kopirajte tekst. U tamošnjem DownBoost
 Ovo podešavanje je predugačko za QR kod. Možete ga podeliti kao tekst.
 Uvoz čita datoteke iz DownBooster-a, GraphicEQ krive i liste filtera iz Equalizer APO i AutoEq.
 Dodirnite podešavanje da ga koristite.\n\nDržite ga da ga čujete. Pustite i vaš zvuk se vraća.\n\nTri tačke pored podešavanja imaju sve ostalo, kao omiljene, deljenje i fascikle.\n\nPretraga nalazi imena, beleške i fascikle, a i reči za zvuk: bas, duboko, toplo, jasno, svetlo, meko, tanko ili tiho.\n\nPodešavanja za mesta i situacije su polazne tačke. Nisu izmerena na vašem telefonu.
-Scena je zvuk sa imenom. Pravila mogu sama da menjaju zvuk, ali samo dok je pojačivač uključen. Kad je isključen, ništa ovde ne radi ništa.
+Scena je zvuk sa imenom. Pravila mogu sama da menjaju zvuk dok je pojačivač uključen. Ako to dozvolite ispod, mogu i da ga uključe.
+Pojačivač se uključuje kad počne pravilo sa scenom, a isključuje kad se to pravilo završi. Dok čeka, obaveštenje ostaje. Ako sami isključite pojačivač, isto pravilo ga ponovo uključuje tek sledeći put.
+Prvo povežite telefon sa automobilom. Zatim ga možete izabrati ovde.
+Kad god se ovaj uređaj poveže, pojačivač se uključuje sa scenom za auto i većim kontrolama. Isključuje se kad uređaja više nema.
 Ništa nije samo promenilo zvuk od pokretanja aplikacije.
 Sami ste promenili zvuk, pa ostaje tako
 Pojačanje koje ste poslednji put koristili na ovoj jačini
@@ -242,7 +246,7 @@ Pojačanje je manje nego u sceni, zbog najvećeg pojačanja koje sada dozvoljava
 Android nije dozvolio da se promeni jedna od jačina. Razlog može biti režim Ne uznemiravaj.
 Malo glasnije, sa jasnijim basom i glasovima iznad buke puta. Izaberite pre vožnje.
 Ističe tih govor i utišava tutnjavu, za govore i časove snimljene izdaleka.
-Ujednačava glas čitača i ublažava oštre zvuke, za dugo slušanje.
+Ujednačava glas čitača i ublažava oštre zvuke, za dugo slušanje. Pokreće i tajmer za spavanje od 30 minuta, osim ako neki već radi.
 Bez pojačanja, da tihi i glasni delovi ostanu različiti koliko su i snimljeni.
 Više basa i malo pojačanja. Pojačanje ne može iznad +6 dB dok ne izaberete drugu scenu ili ne isključite pojačivač. Koliko je to glasno i dalje zavisi od vašeg zvučnika, zato budite na izvesnom rastojanju od njega.
 Veoma tihe glasove čini lakšim za slušanje. Iznenadni glasni zvuci se zadržavaju, ali ne potpuno, zato počnite sa malom jačinom.

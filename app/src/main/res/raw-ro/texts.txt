@@ -78,6 +78,9 @@ Amplificare în pauză
 Pornește
 Oprește
 Ține minte amplificarea
+Setări fixate
+Fixează pe pagina Amplificare
+Anulează fixarea
 Intensitatea basului
 Puterea vibrației
 Negru și roșu
@@ -118,6 +121,7 @@ Comandă copiată
 Pentru aplicațiile fără o alegere proprie.
 Adaugă o aplicație
 Se redă acum
+Ca peste tot
 Arată panoul
 Butoane de volum
 Deschide acest panou cu butoanele de volum
@@ -697,6 +701,10 @@ Petrecere
 Aparate auditive
 Reguli
 Schimbă sunetul după aplicație, dispozitiv sau oră
+Așteaptă o regulă
+Regulile pot porni amplificarea
+Configurează modul pentru mașină
+Ce este %1$s?
 Toate regulile sunt în pauză
 Acum: %1$s
 Pune toate regulile pe pauză

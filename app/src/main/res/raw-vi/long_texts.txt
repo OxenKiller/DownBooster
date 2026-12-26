@@ -81,6 +81,7 @@ Ghi giọng của bạn, chọn hiệu ứng, rồi phát, lưu hoặc chia sẻ
 Ghi âm không thành công. Có thể ứng dụng khác hoặc cuộc gọi đang dùng micrô.
 Bản ghi nằm trong ứng dụng này, mỗi bản tối đa 3 phút, cho đến khi bạn xóa chúng hoặc gỡ ứng dụng. Micrô chỉ bật khi bạn ghi âm.
 Bản thu nhỏ cho thấy trang sẽ trông thế nào. Công tắc bật/tắt luôn ở trên cùng.
+Giữ một cài đặt trên trang Cài đặt để ghim vào đây.
 Bình thường một ứng dụng tạm dừng khi ứng dụng khác bắt đầu. Ứng dụng được chọn ở đây không còn ngắt ứng dụng khác nên cả hai cùng phát.
 Thao tác này chọn cả %1$d ứng dụng. Một số có thể không chịu phát. Bạn có thể hoàn tác.
 Ứng dụng thường không được phép thay đổi mục này. Cần kết nối máy tính một lần qua USB, hoặc dùng ứng dụng miễn phí Shizuku nếu bạn thích. Áp dụng sẽ hiện lệnh.
@@ -129,7 +130,7 @@ Không bắt buộc. Chỉ để biết ứng dụng nào đang mở khi bạn c
 Chọn tối đa ba nút. “Dừng” tắt DownBooster. Hẹn giờ tắt bắt đầu với 30 phút, mỗi lần chạm thêm 10 phút. “To quá” làm nhỏ ngay 6 dB. “Nghe không rõ” bật hoặc tắt Giọng nói rõ.
 Chỉ đủ chỗ cho ba nút. Hãy bỏ một nút trước.
 Nếu không, nó mở bảng âm thanh. Có hai ô: một ô bật và tắt khuếch đại, ô kia chuyển sang mẫu tiếp theo. Thêm chúng bằng cách chỉnh sửa cài đặt nhanh của điện thoại.
-Ở 0% tiện ích không có nền. Có ba kích thước.
+Ở 0% tiện ích không có nền. Có ba kích thước. Ngoài ra có một đèn: nó ước tính từ cài đặt của bạn xem bộ giới hạn hoạt động mạnh đến đâu và không nghe gì cả.
 Lắc mạnh điện thoại vài lần. Để nghe lại, hãy vặn to âm lượng. Mục này và mục tiếp theo chỉ hoạt động khi khuếch đại đang bật, tốn một chút pin, và trên một số điện thoại sẽ dừng khi màn hình tắt.
 Úp điện thoại xuống trong một giây. Nhấc lên không làm âm thanh phát lại, để không có gì đột ngột to.
 Bấm cả hai phím cùng lúc một lát. Việc này thay cho phát hoặc tạm dừng của lối tắt ở trên. Giữ lâu hơn thì vẫn do Android xử lý.
@@ -231,7 +232,10 @@ Quét mã này bằng camera của điện thoại khác và sao chép văn bả
 Mẫu này quá dài cho mã QR. Bạn có thể chia sẻ dạng văn bản.
 Chức năng nhập đọc tệp từ DownBooster, đường cong GraphicEQ, và danh sách bộ lọc từ Equalizer APO và AutoEq.
 Chạm một mẫu để dùng.\n\nGiữ để nghe thử. Thả tay là âm thanh của bạn trở lại.\n\nBa chấm cạnh mỗi mẫu có mọi thứ còn lại, như yêu thích, chia sẻ và thư mục.\n\nTìm kiếm tìm theo tên, ghi chú và thư mục, cũng như từ mô tả âm thanh: trầm, sâu, ấm, rõ, sáng, êm, mỏng hoặc yên.\n\nMẫu cho nơi chốn và tình huống là điểm khởi đầu. Chúng không được đo trên điện thoại của bạn.
-Ngữ cảnh là một âm thanh có tên. Quy tắc có thể tự đổi âm thanh, nhưng chỉ khi khuếch đại đang bật. Khi tắt, không gì ở đây có tác dụng.
+Ngữ cảnh là một âm thanh có tên. Quy tắc có thể tự đổi âm thanh khi khuếch đại đang bật. Nếu bạn cho phép bên dưới, quy tắc cũng có thể bật khuếch đại.
+Khuếch đại bật khi một quy tắc có ngữ cảnh bắt đầu và tắt khi quy tắc đó kết thúc. Trong lúc chờ, một thông báo sẽ được giữ lại. Nếu bạn tự tắt khuếch đại, cùng quy tắc đó chỉ bật lại vào lần sau.
+Hãy kết nối điện thoại với ô tô trước. Sau đó bạn có thể chọn ở đây.
+Mỗi khi thiết bị này kết nối, khuếch đại bật với ngữ cảnh cho ô tô và các nút lớn hơn. Khuếch đại tắt khi thiết bị ngắt kết nối.
 Chưa có gì tự đổi âm thanh kể từ khi ứng dụng khởi động.
 Bạn đã tự đổi âm thanh, nên nó giữ nguyên như vậy
 Mức khuếch đại bạn dùng lần trước ở âm lượng này
@@ -242,7 +246,7 @@ Khuếch đại thấp hơn trong ngữ cảnh, do mức khuếch đại cao nh�
 Android không cho đổi một trong các âm lượng. Không làm phiền có thể là lý do.
 To hơn một chút, âm trầm và giọng rõ hơn giữa tiếng ồn đường. Hãy chọn trước khi lái xe.
 Nâng lời nói nhỏ và hạ tiếng rền, cho bài nói và bài học ghi âm từ xa.
-Làm đều giọng người đọc và dịu âm chói, để nghe lâu.
+Làm đều giọng người đọc và dịu âm chói, để nghe lâu. Cũng bắt đầu hẹn giờ ngủ 30 phút, trừ khi đã có hẹn giờ đang chạy.
 Không khuếch đại, nên đoạn nhỏ và to vẫn khác nhau như khi ghi âm.
 Thêm trầm và khuếch đại một chút. Khuếch đại không thể vượt +6 dB cho đến khi bạn chọn ngữ cảnh khác hoặc tắt khuếch đại. To đến đâu vẫn tùy loa, nên hãy giữ khoảng cách với loa.
 Giúp nghe giọng rất nhỏ dễ hơn. Âm to đột ngột được kìm lại, nhưng không hoàn toàn, nên hãy bắt đầu ở âm lượng thấp.

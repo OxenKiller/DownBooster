@@ -54,6 +54,8 @@
     <string name="widget_small_about">מפעיל ומכבה את ההגברה</string>
     <string name="widget_large">‏DownBooster, גדול</string>
     <string name="widget_large_about">הגברה, הגדרות מוכנות ועזרה מהירה</string>
+    <string name="widget_light">‏DownBooster, נורית המגביל</string>
+    <string name="widget_light_about">ירוק, צהוב או אדום: כמה המגביל עובד</string>
     <string name="song_access">‏DownBooster: מתי השיר נגמר?</string>
     <string name="undo">ביטול</string>
     <string name="tool_points">נקודות מדויקות</string>

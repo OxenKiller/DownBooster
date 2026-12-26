@@ -54,6 +54,8 @@
     <string name="widget_small_about">Kuchaytirishni yoqadi va oʻchiradi</string>
     <string name="widget_large">DownBooster, katta</string>
     <string name="widget_large_about">Kuchaytirish, sozlamalar, tezkor yordam</string>
+    <string name="widget_light">DownBooster, cheklagich chirogʻi</string>
+    <string name="widget_light_about">Yashil, sariq yoki qizil: cheklagich qanchalik ishlayapti</string>
     <string name="song_access">DownBooster: qoʻshiq qachon tugaydi?</string>
     <string name="undo">Bekor qilish</string>
     <string name="tool_points">Aniq nuqtalar</string>

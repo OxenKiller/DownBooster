@@ -78,6 +78,9 @@ Erősítés szüneteltetve
 Bekapcsolás
 Leállítás
 Erősítés megjegyzése
+Kitűzött beállítások
+Kitűzés az Erősítés oldalra
+Kitűzés megszüntetése
 Basszus ereje
 Rezgés erőssége
 Fekete és piros
@@ -118,6 +121,7 @@ Parancs másolva
 Azokhoz, amelyekhez nem választottál semmit.
 Alkalmazás hozzáadása
 Most szól
+Mint mindenhol
 Panel megjelenítése
 Hangerőgombok
 Panel megnyitása a hangerőgombokkal
@@ -697,6 +701,10 @@ Suttogás
 Hallókészülék
 Szabályok
 Hang váltása app, eszköz vagy idő szerint
+Szabályra vár
+A szabályok bekapcsolhatják az erősítőt
+Autós mód beállítása
+Mi az a(z) %1$s?
 Minden szabály szünetel
 Most: %1$s
 Minden szabály szüneteltetése

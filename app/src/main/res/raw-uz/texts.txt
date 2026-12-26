@@ -78,6 +78,9 @@ Kuchaytirish pauzada
 Yoqish
 Toʻxtatish
 Kuchaytirishni eslab qolish
+Qadalgan sozlamalar
+Kuchaytirish sahifasiga qadash
+Qadashni bekor qilish
 Bas kuchliligi
 Tebranish kuchi
 Qora va qizil
@@ -118,6 +121,7 @@ Buyruq nusxalandi
 Oʻz tanlovi yoʻq ilovalar uchun.
 Ilova qoʻshish
 Hozir ijro etilmoqda
+Hamma joydagidek
 Panelni koʻrsatish
 Tovush tugmalari
 Bu panelni tovush tugmalari bilan ochish
@@ -697,6 +701,10 @@ Shivirlash
 Eshitish apparati
 Qoidalar
 Tovushni ilova, qurilma yoki vaqtga qarab oʻzgartirish
+Qoida kutilmoqda
+Qoidalar kuchaytirgichni yoqishi mumkin
+Avtomobil rejimini sozlash
+%1$s nima?
 Barcha qoidalar pauzada
 Hozir: %1$s
 Barcha qoidalarni pauza qilish

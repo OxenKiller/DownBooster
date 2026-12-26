@@ -54,6 +54,8 @@
     <string name="widget_small_about">بوسٹ کو آن اور آف کرتا ہے</string>
     <string name="widget_large">‏DownBooster، بڑا</string>
     <string name="widget_large_about">بوسٹ، پری سیٹس اور فوری مدد</string>
+    <string name="widget_light">‏DownBooster، لمیٹر کی بتی</string>
+    <string name="widget_light_about">سبز، پیلا یا سرخ: لمیٹر کتنا کام کر رہا ہے</string>
     <string name="song_access">‏DownBooster: گانا کب ختم ہو گا؟</string>
     <string name="undo">کالعدم کریں</string>
     <string name="tool_points">درست پوائنٹس</string>

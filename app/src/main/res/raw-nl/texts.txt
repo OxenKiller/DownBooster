@@ -78,6 +78,9 @@ Versterking gepauzeerd
 Aanzetten
 Stoppen
 Mijn versterking onthouden
+Vastgezette instellingen
+Vastzetten op pagina Versterking
+Losmaken
 Sterkte van de bas
 Trilsterkte
 Zwart en rood
@@ -118,6 +121,7 @@ Opdracht gekopieerd
 Voor apps zonder eigen keuze.
 App toevoegen
 Speelt nu
+Zoals overal
 Paneel tonen
 Volumeknoppen
 Dit paneel openen met de volumeknoppen
@@ -697,6 +701,10 @@ Fluisteren
 Hoorapparaten
 Regels
 Geluid wijzigen per app, apparaat of tijd
+Wacht op een regel
+Regels mogen de versterking aanzetten
+Automodus instellen
+Wat is %1$s?
 Alle regels zijn gepauzeerd
 Nu: %1$s
 Alle regels pauzeren
