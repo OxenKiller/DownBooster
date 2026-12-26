@@ -76,4 +76,16 @@ The scale is a simplified Speech Intelligibility Index. It is not the share of w
   sounds also crackle a little more often, in 2.4% of moments instead of 0.4%. This was not heard on real Bluetooth headphones yet.
 - At a normal volume nothing changes. **Clearer at low volume** on the Equalizer page switches it off for a plain boost.
 
+## Tight bass
+
+Recorded from an Android 17 emulator at +6 dB: a 60 Hz drum hit twice a second, with **Tight bass** at 100% compared with 0%.
+
+| Part of the drum | Change |
+|---|---|
+| The hit, first 0.05 s | +0.3 dB |
+| The body, 0.1 to 0.2 s | -2.9 dB |
+| The tail, 0.25 to 0.4 s | -2.1 dB |
+
+A loud beat became 0.9 dB quieter as a whole, without crackle.
+
 [tools/sound_test.py](../tools/sound_test.py) repeats the main checks on an emulator: boost, equalizer, balance and low volume.
