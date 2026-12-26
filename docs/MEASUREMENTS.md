@@ -33,4 +33,22 @@ The equalizer was set to +6, +5, +3, +1, 0, 0, +1, +3, +5 and +6 dB for its ten 
 settings. Small phone speakers can hardly play the lowest notes at all. The notes were also quiet: loud music leaves less room,
 so the limiter holds a high boost back instead of letting it crackle. The **Test** tab measures your own phone's speaker.
 
+## Loud music and voices
+
+Quiet notes say little about strong boosts, where the limiter has to work. For version 4.9 its settings were compared with those
+of 4.8 on 12 pieces of music, film and speech that were not used to choose them. This was calculated from Android's published
+code for the effect; the loudness of recordings from an Android 17 emulator agreed with it within 0.1 dB.
+
+| At +12 dB | 4.8 | 4.9 |
+|---|---|---|
+| Headphones: how much louder | +6.4 dB | +6.2 dB |
+| Headphones: bass compared with voices | -4.0 dB | -1.9 dB |
+| Headphones: moments with audible crackle | 6.2% | 5.6% |
+| Phone speaker: how much louder (above about 350 Hz) | +8.3 dB | +8.7 dB |
+| Phone speaker: moments with audible crackle | 6.5% | 5.2% |
+| Speech with clear voices: how much louder | +3.7 dB | +7.6 dB |
+
+Music that is already loud can't become 12 dB louder, as there is no room for it. "Audible" is an estimate from how the ear hides
+soft sounds behind louder ones.
+
 [tools/sound_test.py](../tools/sound_test.py) repeats the main checks on an emulator: boost, equalizer and balance.
