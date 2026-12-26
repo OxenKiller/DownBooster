@@ -5,6 +5,7 @@ De virtualizer hoor je het best met een koptelefoon. Telefoonluidsprekers zijn t
 %1$s werkt niet: deze telefoon weigerde het.
 %1$s werkt niet: een andere audio-app heeft de controle overgenomen. Sluit die app en zet DownBooster uit en weer aan.
 Maakt de versterking of equalizer geen verschil, kies dan Geavanceerd. Android kan de andere methode dempen terwijl een muziekapp zijn eigen equalizer gebruikt. Als je dit wijzigt, gaat de versterking terug naar 0 dB.
+De twee methoden delen een gewone versterking, dus die is luider en kraakt minder. Meldt een muziek-app eigen effecten, dan doet Geavanceerd alles, omdat Android de andere kan dempen. Wordt het zachter, kies dan Geavanceerd. Als je dit wijzigt, gaat de versterking terug naar 0 dB.
 Soms negeert Android de versterking zonder dat aan deze app te melden. Klinkt het niet harder, dan kan DownBooster een andere methode gebruiken.
 Meet hoe hard je luidspreker echt klinkt, met en zonder versterking. Je muziek wordt gepauzeerd en er klinkt ongeveer 15 seconden een gelijkmatige bromtoon op het huidige mediavolume. Houd de telefoon stil in een rustige kamer en bedek de luidspreker en microfoon niet.
 Vergelijken. De bromtoon wisselt ongeveer 15 seconden tussen origineel en versterkt.

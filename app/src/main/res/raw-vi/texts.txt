@@ -32,6 +32,7 @@ Phương thức khuếch đại
 Tự động
 Tiêu chuẩn (LoudnessEnhancer)
 Nâng cao (DynamicsProcessing)
+Kết hợp
 Đang dùng: %1$s.
 Bạn có nghe thấy khuếch đại không?
 Có

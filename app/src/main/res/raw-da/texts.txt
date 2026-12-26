@@ -32,6 +32,7 @@ Forstærkningsmetode
 Automatisk
 Standard (LoudnessEnhancer)
 Avanceret (DynamicsProcessing)
+Kombineret
 I brug: %1$s.
 Kan du høre forstærkningen?
 Ja

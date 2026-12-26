@@ -495,9 +495,9 @@ open class MainActivity : ExtrasPage() {
             ) { say(Engine.entries[it].label) }
             val engineNote = note(boosting, R.string.engine_hint)
             update(boosting) {
-                val hint = say(R.string.engine_hint)
+                val hint = say(if (Booster.engine == Engine.BOTH) R.string.engine_both_hint else R.string.engine_hint)
                 engineNote.put(Booster.activeEngine?.let {
-                    hint + " " + say(R.string.engine_now, say(it.label))
+                    hint + " " + say(R.string.engine_now, say(if (Booster.sharing) Engine.BOTH.label else it.label))
                 } ?: hint)
             }
         }

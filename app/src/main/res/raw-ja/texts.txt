@@ -32,6 +32,7 @@ Bluetooth
 自動
 標準 (LoudnessEnhancer)
 高度 (DynamicsProcessing)
+組み合わせ
 使用中：%1$s
 ブーストは聞こえますか？
 はい

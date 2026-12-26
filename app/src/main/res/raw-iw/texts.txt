@@ -32,6 +32,7 @@ Bluetooth
 אוטומטי
 רגיל (LoudnessEnhancer)
 מתקדם (DynamicsProcessing)
+משולב
 בשימוש: %1$s.
 ההגברה נשמעת?
 כן

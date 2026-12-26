@@ -104,6 +104,8 @@ object Booster {
             val found = appEffects.values.fold(effects.problems.toMap()) { all, fx -> all + fx.problems }
             return if (silenced(effects.engine)) mapOf(Kind.BOOST to Problem.BLOCKED) + found else found
         }
+    /** Whether [Engine.BOTH] really shares the boost now. */
+    val sharing get() = effects.shared
     val activeEngine get() = effects.engine ?: Engine.DYNAMICS.takeIf { on && perApp }
     /** See [Effects.finalCurve]. Null while nothing is changed. */
     val finalCurve get() = if (!on || bypassed) null else (appEffects.values + effects).firstNotNullOfOrNull { it.finalCurve }
@@ -125,7 +127,7 @@ object Booster {
     private var blocked = false
     private val boot get() = Settings.Global.getInt(context.contentResolver, Settings.Global.BOOT_COUNT, 0).toString()
     private val effects = Effects(onProblem = ::changed)
-    private val sessions by lazy { AppSessions(context, ::sessionsChanged) }
+    private val sessions by lazy { AppSessions(context, ::announced, ::sessionsChanged) }
     private val others by lazy {
         OtherEqualizer({ sessions.known.filter { (session, app) -> app != context.packageName && appEffects[session]?.separateTone != true } }, ::changed)
     }
@@ -804,6 +806,13 @@ object Booster {
         emptyMap()
     }
 
+    /** [Engine.BOTH] depends on what others do. */
+    private fun announced() {
+        if (!on || perApp || engine != Engine.BOTH || effects.shared != sessions.othersAnnounced) return
+        apply(stayPaused = true)
+        changed()
+    }
+
     private fun sessionsChanged() {
         if (on && perApp) {
             applyToApps(onlyNew = true)
@@ -874,7 +883,13 @@ object Booster {
     /** Whether a global effect of this kind may do nothing. Newer Android never suspends DynamicsProcessing. */
     private fun silenced(engine: Engine?) = blocked && (engine == Engine.LOUDNESS || (engine != null && Build.VERSION.SDK_INT < 33))
 
-    private val globalEngine get() = if (blocked && engine == Engine.AUTO) Engine.DYNAMICS else engine
+    private val globalEngine
+        get() = when (engine) {
+            Engine.AUTO -> if (blocked) Engine.DYNAMICS else engine
+            // Android would silence one of the two, and most of the boost with it.
+            Engine.BOTH -> if (blocked) Engine.DYNAMICS else if (sessions.othersAnnounced) Engine.AUTO else engine
+            else -> engine
+        }
 
     private fun bypassAll(on: Boolean) {
         effects.bypass(on)

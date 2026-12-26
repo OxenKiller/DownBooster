@@ -5,6 +5,7 @@ Virtualizator quloqchinda eng aniq eshitiladi. Telefon karnaylari sub-bas uchun 
 %1$s ishlamayapti: bu telefon uni rad etdi.
 %1$s ishlamayapti: boshqaruvni boshqa audio ilova egallagan. Oʻsha ilovani yoping, keyin DownBoosterni oʻchirib yoqing.
 Kuchaytirish yoki ekvalayzer farq qilmasa, Kengaytirilgan usulni tanlang. Musiqa ilovasi oʻz ekvalayzeridan foydalanayotganda Android boshqa usulni oʻchirib qoʻyishi mumkin. Buni oʻzgartirish kuchaytirishni 0 dB ga qaytaradi.
+Oddiy kuchaytirishni ikki usul bo‘lishadi, shuning uchun u balandroq va kamroq chirsillaydi. Musiqa ilovasi o‘z effektlari haqida xabar bersa, hammasini Kengaytirilgan bajaradi, chunki Android boshqasini o‘chirib qo‘yishi mumkin. Ovoz pasaysa, Kengaytirilgan usulini tanlang. Buni o‘zgartirish kuchaytirishni 0 dB ga qaytaradi.
 Android baʼzan kuchaytirishni ilovaga aytmasdan eʼtiborsiz qoldiradi. Tovush balandroq boʻlmasa, DownBooster boshqa usuldan foydalanishi mumkin.
 Karnayingiz aslida qanchalik baland ekanini kuchaytirgich bilan va usiz oʻlchaydi. Musiqangizni pauza qilib, hozirgi media tovushida taxminan 15 soniya bir xil gʻoʻngʻillash ijro etadi. Telefonni sokin xonada qimirlatmay tuting, karnay va mikrofonni yopmang.
 Taqqoslanmoqda. Gʻoʻngʻillash taxminan 15 soniya davomida asl va kuchaytirilgan holat orasida almashadi.

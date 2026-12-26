@@ -83,6 +83,14 @@ data class Holding(
             Range(160f, 6.8f, 24f, -9f, 2f, 7f), Range(800f, 5.1f, 20f, -7.5f, 2f, 8f),
             Range(3200f, 3.4f, 15.5f, -9.2f, 2f, 8f), Range(20000f, 1.7f, 12f, -7.3f, 2f, 8f),
         )
+        /** For a boost that [Engine.BOTH] shares: the peaks are tamed already, so these only level what is left. */
+        private val SHARED_RANGES = listOf(
+            Range(160f, 7f, 10f, -14f, 5.3f, 5.5f), Range(800f, 5.3f, 8.3f, -13.4f, 5.3f, 1f),
+            Range(3200f, 3.5f, 6.5f, -13.5f, 5.3f, 1f), Range(20000f, 1.8f, 5f, -16.7f, 5.3f, 1f),
+        )
+        private const val SHARED_RELEASE_MS = 50f
+        private const val SHARED_LIMIT_DB = -9f
+        private const val SHARED_WHOLE_FROM_DB = 12f
         private const val STYLED_RELEASE_MS = 25f
         private const val GENTLE_LIMIT_DB = -11.5f
         private const val LOUD_LIMIT_DB = -8f
@@ -132,8 +140,12 @@ data class Holding(
         private val SHARP_DB = listOf(-17f, -21f, -23f)
         private const val SHARPER_DB = 5f
 
-        /** [speaker] is whether the phone's own speaker plays it. */
-        fun of(sound: Sound, speaker: Boolean, volume: Volume): Holding {
+        /** Whether [Engine.BOTH] is any better: every other way to hold back was made for DynamicsProcessing alone. */
+        fun shareable(sound: Sound) = sound.leveling == Leveling.OFF && sound.boost > 0 &&
+            sound.shape.run { limiting == Limiting.NORMAL && attack == 0 && release == 0 }
+
+        /** [speaker] is whether the phone's own speaker plays it, and [shared] whether LoudnessEnhancer does a part of the boost. */
+        fun of(sound: Sound, speaker: Boolean, volume: Volume, shared: Boolean = false): Holding {
             // It reacts to average loudness, so it needs this much room to keep short peaks from
             // crackling. Untouched sound skips it.
             val on = sound.copy(boost = maxOf(0f, sound.boost), shape = sound.shape.audible) != Sound(eqOn = sound.eqOn)
@@ -142,14 +154,14 @@ data class Holding(
             val attack = if (shape.attack > 0) shape.attack.toFloat() else limiting.attack
             val release = if (shape.release > 0) shape.release.toFloat() else limiting.release
             val normal = Limiting.NORMAL
-            val plain = styled(sound)
+            val plain = styled(sound) || shared
             // In steps, as each change is sent to the effect.
             val moving = MOVING[sound.leveling]
             val before = if (volume.after) 0f else volume.db
             val later = if (moving == null) 0f else halves((before + minOf(sound.boost, moving.boost)).coerceAtLeast(LOWEST_DB))
             val fits = if (volume.after) maxOf(LIFT_AFTER * ((12 - sound.boost) / 6).coerceIn(0f, 1f), roomFor(moving, sound.boost)) else 1f
             val more = if (moving == null) 0f else halves(minOf(moving.lift, -volume.db * LIFT_PER_DB) * fits)
-            val ranges = ranges(sound, speaker, volume).map {
+            val ranges = ranges(sound, speaker, volume, shared).map {
                 // The limiter would hardly be heard, as these act before it.
                 val near = it.threshold > NEAR_LIMITER_DB
                 if (plain) it.copy(silence = it.silence + later) else it.copy(
@@ -161,6 +173,10 @@ data class Holding(
             }
             val quick = if (shape.attack > 0) attack else attack / LIMITER_FASTER
             val limit = LIMIT_DB[sound.leveling] ?: if (speaker) LIMIT_SPEAKER_DB else LIMIT_HEADPHONES_DB
+            if (shared) {
+                val much = sharing(sound.boost)
+                return Holding(on, ranges, quick, towards(release, SHARED_RELEASE_MS, much), normal.ratio, towards(limit, SHARED_LIMIT_DB, much))
+            }
             if (plain) return Holding(on, ranges, normal.attack / LIMITER_FASTER, towards(release, STYLED_RELEASE_MS, whole(sound.boost)), normal.ratio, towards(limit, if (limiting == Limiting.LOUD) LOUD_LIMIT_DB else GENTLE_LIMIT_DB, whole(sound.boost)))
             return Holding(on, ranges, quick, release, limiting.ratio, limit + limiting.shiftDb)
         }
@@ -174,15 +190,17 @@ data class Holding(
 
         private fun whole(boost: Float) = (boost / WHOLE_FROM_DB).coerceIn(0f, 1f)
 
+        private fun sharing(boost: Float) = (boost / SHARED_WHOLE_FROM_DB).coerceIn(0f, 1f)
+
         private fun towards(from: Float, to: Float, much: Float) = from + (to - from) * much
 
         private const val NEAR_LIMITER_DB = -17f
         private const val SLOWEST_MS = 5000f
 
-        private fun ranges(sound: Sound, speaker: Boolean, volume: Volume): List<Range> {
+        private fun ranges(sound: Sound, speaker: Boolean, volume: Volume, shared: Boolean): List<Range> {
             val shape = sound.shape
             val all = when (sound.leveling) {
-                Leveling.OFF -> clearer(style(sound, if (speaker) SPEAKER_RANGES else withBass(sound.bass + sound.subBass)), sound.boost, volume)
+                Leveling.OFF -> clearer(style(sound, shared, if (speaker) SPEAKER_RANGES else withBass(sound.bass + sound.subBass)), sound.boost, volume)
                 Leveling.VOICES, Leveling.SPEECH -> VOICE_RANGES
                 Leveling.VOICES_LIGHT -> LIGHT_RANGES
                 Leveling.VOICES_STRONG -> STRONG_RANGES
@@ -194,10 +212,15 @@ data class Holding(
             return listOf(bass) + all.subList(1, 3) + softer(all[3], shape.soften)
         }
 
-        private fun style(sound: Sound, usual: List<Range>): List<Range> {
-            if (!styled(sound)) return usual
-            val much = whole(sound.boost)
-            return usual.zip(if (sound.shape.limiting == Limiting.LOUD) LOUD_RANGES else GENTLE_RANGES) { a, b ->
+        private fun style(sound: Sound, shared: Boolean, usual: List<Range>): List<Range> {
+            if (!shared && !styled(sound)) return usual
+            val much = if (shared) sharing(sound.boost) else whole(sound.boost)
+            val wanted = when {
+                shared -> SHARED_RANGES
+                sound.shape.limiting == Limiting.LOUD -> LOUD_RANGES
+                else -> GENTLE_RANGES
+            }
+            return usual.zip(wanted) { a, b ->
                 a.copy(
                     attack = towards(a.attack, b.attack, much), release = towards(a.release, b.release, much),
                     threshold = towards(a.threshold, b.threshold, much), ratio = towards(a.ratio, b.ratio, much), lift = b.lift * much,

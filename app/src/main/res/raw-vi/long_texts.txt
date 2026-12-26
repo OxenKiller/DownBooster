@@ -5,6 +5,7 @@ Bộ tạo âm vòm nghe rõ nhất bằng tai nghe. Loa điện thoại quá nh
 %1$s không hoạt động: điện thoại này đã từ chối.
 %1$s không hoạt động: một ứng dụng âm thanh khác đã giành quyền điều khiển. Hãy đóng ứng dụng đó, rồi tắt và bật lại DownBooster.
 Nếu khuếch đại hoặc bộ chỉnh âm không có tác dụng, hãy chọn Nâng cao. Android có thể làm phương thức kia mất tác dụng khi ứng dụng nhạc dùng bộ chỉnh âm riêng. Thay đổi mục này sẽ đưa mức khuếch đại về 0 dB.
+Hai cách chia nhau mức tăng âm đơn giản, nên âm thanh to hơn và ít rè hơn. Nếu ứng dụng nhạc báo có hiệu ứng riêng, Nâng cao sẽ làm tất cả, vì Android có thể tắt tiếng cách kia. Nếu âm thanh nhỏ đi, hãy chọn Nâng cao. Thay đổi mục này sẽ đưa mức tăng về 0 dB.
 Đôi khi Android bỏ qua khuếch đại mà không báo cho ứng dụng này. Nếu âm thanh không to hơn, DownBooster có thể dùng phương thức khác.
 Đo độ to thực tế của loa khi có và không có khuếch đại. Nhạc sẽ tạm dừng và một tiếng ù đều phát khoảng 15 giây ở âm lượng hiện tại. Để yên điện thoại trong phòng yên tĩnh, đừng che loa hoặc micrô.
 Đang so sánh. Tiếng ù sẽ chuyển qua lại giữa gốc và khuếch đại trong khoảng 15 giây.

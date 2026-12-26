@@ -5,6 +5,7 @@ El virtualizador se nota más con auriculares. Los altavoces del teléfono son d
 %1$s no funciona: este teléfono lo ha rechazado.
 %1$s no funciona: otra app de audio tomó el control. Cierra esa app y luego desactiva y activa DownBooster.
 Si el refuerzo o el ecualizador no se notan, elige Avanzado. Android puede silenciar el otro método mientras una app de música usa su propio ecualizador. Al cambiarlo, el refuerzo vuelve a 0 dB.
+Los dos métodos se reparten un aumento simple, así suena más fuerte y crepita menos. Si una app de música anuncia efectos propios, Avanzado lo hace todo, porque Android puede silenciar el otro. Si suena más bajo, elige Avanzado. Cambiar esto devuelve el aumento a 0 dB.
 A veces Android ignora el refuerzo sin avisar a esta app. Si no suena más fuerte, DownBooster puede usar otro método.
 Mide lo fuerte que suena de verdad tu altavoz, con y sin refuerzo. Pausa tu música y reproduce un zumbido constante durante unos 15 segundos al volumen multimedia actual. Deja el teléfono quieto en una habitación silenciosa y no tapes el altavoz ni el micrófono.
 Comparando. El zumbido alternará entre original y reforzado durante unos 15 segundos.

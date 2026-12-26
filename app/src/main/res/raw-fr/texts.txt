@@ -32,6 +32,7 @@ Méthode d'amplification
 Automatique
 Standard (LoudnessEnhancer)
 Avancée (DynamicsProcessing)
+Combinée
 Utilisée : %1$s.
 Entendez-vous l'amplification ?
 Oui

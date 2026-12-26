@@ -32,6 +32,7 @@ Bluetooth
 Аутоматски
 Стандардни (LoudnessEnhancer)
 Напредни (DynamicsProcessing)
+Комбиновани
 Користи се: %1$s.
 Да ли чујете појачање?
 Да

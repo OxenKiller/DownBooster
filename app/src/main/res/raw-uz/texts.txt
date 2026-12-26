@@ -32,6 +32,7 @@ Kuchaytirish usuli
 Avtomatik
 Oddiy (LoudnessEnhancer)
 Kengaytirilgan (DynamicsProcessing)
+Birlashgan
 Ishlatilmoqda: %1$s.
 Tovush kuchayganini eshityapsizmi?
 Ha

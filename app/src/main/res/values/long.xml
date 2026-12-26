@@ -9,6 +9,7 @@
     <string name="effect_failed">%1$s isn\'t working: this phone refused it.</string>
     <string name="effect_taken">%1$s isn\'t working: another audio app has taken control. Close that app, then turn DownBooster off and on.</string>
     <string name="engine_hint">If the boost or equalizer makes no difference, choose Advanced. Android can silence the other method while a music app uses its own equalizer. Changing this sets the boost back to 0 dB.</string>
+    <string name="engine_both_hint">The two methods share a plain boost, so it gets louder and crackles less. If a music app reports effects of its own, Advanced does it all, because Android can silence the other one. If it gets quieter, choose Advanced. Changing this sets the boost back to 0 dB.</string>
     <string name="audible_message">Android sometimes ignores the boost without telling this app. If it sounds no louder, DownBooster can use another method.</string>
     <string name="check_hint">Measures how loud your speaker really is, with and without the booster. It pauses your music and plays a steady hum for about 15 seconds at your current media volume. Keep the phone still in a quiet room, and don\'t cover the speaker or microphone.</string>
     <string name="check_comparing">Comparing. The hum will switch between original and boosted for about 15 seconds.</string>

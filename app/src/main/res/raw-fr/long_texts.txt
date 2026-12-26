@@ -5,6 +5,7 @@ Le virtualiseur s'entend mieux au casque. Les haut-parleurs de téléphone sont 
 %1$s ne fonctionne pas : ce téléphone l'a refusé.
 %1$s ne fonctionne pas : une autre appli audio a pris le contrôle. Fermez-la, puis désactivez et réactivez DownBooster.
 Si l'amplification ou l'égaliseur ne change rien, choisissez Avancée. Android peut couper l'autre méthode quand une appli de musique utilise son propre égaliseur. Ce changement remet l'amplification à 0 dB.
+Les deux méthodes se partagent une amplification simple : elle est plus forte et grésille moins. Si une appli de musique annonce ses propres effets, Avancée fait tout, car Android peut couper l’autre. Si le son baisse, choisissez Avancée. Changer ce réglage remet l’amplification à 0 dB.
 Android ignore parfois l'amplification sans prévenir cette appli. Si le son n'est pas plus fort, DownBooster peut utiliser une autre méthode.
 Mesure le volume réel de votre haut-parleur, avec et sans amplification. Le test met votre musique en pause et joue un bourdonnement continu pendant environ 15 secondes au volume multimédia actuel. Laissez le téléphone immobile dans une pièce calme, sans couvrir le haut-parleur ni le micro.
 Comparaison en cours. Le bourdonnement alterne entre original et amplifié pendant environ 15 secondes.

@@ -29,7 +29,7 @@ object Report {
             |
             |**DownBooster $version**
             |- On: ${Booster.on}, output: ${Booster.output}
-            |- Boost method: ${Booster.engine}, in use: ${Booster.activeEngine ?: "none"}
+            |- Boost method: ${Booster.engine}, in use: ${Booster.activeEngine ?: "none"}${if (Booster.sharing) ", shared" else ""}
             |- Boost: ${sound.boost} dB of ${Booster.maxBoost} dB
             |- Equalizer: ${sound.eq.ifEmpty { "flat" }}, bands (Hz): ${Booster.eqBands?.hz ?: "none"}
             |- Equalizer page on: ${sound.eqOn}, bass: ${sound.bass}%, sub-bass: ${sound.subBass}%, virtualizer: ${sound.surround}%, quiet and loud: ${sound.leveling}

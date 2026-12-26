@@ -32,6 +32,7 @@ Metode penguatan
 Otomatis
 Standar (LoudnessEnhancer)
 Lanjutan (DynamicsProcessing)
+Gabungan
 Dipakai: %1$s.
 Apakah penguatannya terdengar?
 Ya

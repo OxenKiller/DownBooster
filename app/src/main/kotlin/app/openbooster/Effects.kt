@@ -34,7 +34,9 @@ enum class Problem(val text: Int) {
 
 /** Which effect does the boosting. */
 enum class Engine(val label: Int) {
-    AUTO(R.string.automatic), LOUDNESS(R.string.loudness_enhancer), DYNAMICS(R.string.dynamics_processing)
+    AUTO(R.string.automatic), LOUDNESS(R.string.loudness_enhancer), DYNAMICS(R.string.dynamics_processing),
+    /** A plain boost is shared: LoudnessEnhancer catches sudden peaks, DynamicsProcessing does the rest. */
+    BOTH(R.string.engine_both),
 }
 
 /**
@@ -60,6 +62,12 @@ class Effects(private val session: Int = 0, private val onProblem: () -> Unit) {
     private var toneRefused = false
     /** The phone can't boost with DynamicsProcessing, so automatic mode uses LoudnessEnhancer. */
     private var dynamicsRefused = false
+    /** Takes over [fastDb] of a plain boost: unlike DynamicsProcessing, it reacts to every single peak. See [Engine.BOTH]. */
+    private var fast: LoudnessEnhancer? = null
+    private var fastDb = 0f
+    private var fastRefused = false
+    /** Repeats the last [apply]. */
+    private var again = {}
     private var fineBands = emptyList<FineBand>()
     /** The frame length that [fineBands] are for. */
     private var frameMs = 0f
@@ -70,6 +78,9 @@ class Effects(private val session: Int = 0, private val onProblem: () -> Unit) {
     private var hz = emptyList<Float>()
     private var speaker = true
     private var volume = Volume()
+
+    /** Whether two effects share the boost now. */
+    val shared get() = fastDb > 0
 
     /** Whether we use Android's separate equalizer or bass boost, and not only DynamicsProcessing. */
     val separateTone get() = active[Kind.EQUALIZER] is Equalizer || active[Kind.BASS] is BassBoost
@@ -90,6 +101,7 @@ class Effects(private val session: Int = 0, private val onProblem: () -> Unit) {
      * [speaker] is whether the phone's own speaker plays it.
      */
     fun apply(wanted: Sound, engine: Engine, bassDb: Int, hz: List<Float>, speaker: Boolean, volume: Volume) {
+        again = { apply(wanted, engine, bassDb, hz, speaker, volume) }
         this.speaker = speaker
         this.volume = volume
         val sound = wanted.inUse
@@ -99,8 +111,16 @@ class Effects(private val session: Int = 0, private val onProblem: () -> Unit) {
         shape = sound.shape
         eased = shape.easedDb(sound.boost)
 
+        // What one of the two gives up goes first, so that it never gets louder than wanted in between.
+        val part = if (engine == Engine.BOTH && !fastRefused && !dynamicsRefused && Holding.shareable(sound)) sound.boost * FAST_PART else 0f
+        if (part < fastDb) hurry(part)
+        fastDb = part
         // Always on, even at 0 dB, so an unsupported phone is noticed straight away.
         use(Kind.BOOST, true) { boost(sound, engine) }
+        if (part > 0 && !(active[Kind.BOOST] is DynamicsProcessing && hurry(part))) { // Also after a pause, which switched it off.
+            hurry(0f)
+            use(Kind.BOOST, true) { boost(sound, engine) }
+        }
         // DynamicsProcessing does the rest as well. Beside LoudnessEnhancer it gets an effect of its
         // own. That matters because Android silently suspends global Equalizer, BassBoost and
         // LoudnessEnhancer effects while a music player has effects of its own.
@@ -123,6 +143,11 @@ class Effects(private val session: Int = 0, private val onProblem: () -> Unit) {
 
     /** Turns everything off without forgetting it, to hear the original sound. */
     fun bypass(on: Boolean) {
+        try {
+            fast?.enabled = !on
+        } catch (e: RuntimeException) {
+            Log.w(TAG, "Can't pause the fast part", e)
+        }
         active.values.forEach { it.enabled = !on }
     }
 
@@ -144,6 +169,8 @@ class Effects(private val session: Int = 0, private val onProblem: () -> Unit) {
     }
 
     fun release() {
+        hurry(0f)
+        fastRefused = false // Whoever took it may be gone the next time.
         active.values.forEach { it.release() }
         active.clear()
         problems.clear()
@@ -201,7 +228,7 @@ class Effects(private val session: Int = 0, private val onProblem: () -> Unit) {
 
     private fun boost(sound: Sound, engine: Engine) {
         val current = active[Kind.BOOST]
-        val loudness = engine == Engine.LOUDNESS || (engine == Engine.AUTO && dynamicsRefused)
+        val loudness = engine == Engine.LOUDNESS || (engine != Engine.DYNAMICS && dynamicsRefused)
         if (if (loudness) current is DynamicsProcessing else current is LoudnessEnhancer) drop(Kind.BOOST)
         if (loudness) return boostWithLoudness(sound.boost)
 
@@ -217,6 +244,38 @@ class Effects(private val session: Int = 0, private val onProblem: () -> Unit) {
         }
     }
 
+    /** Gives LoudnessEnhancer its part of the boost. False when the phone refuses, and then it is gone. */
+    private fun hurry(db: Float): Boolean {
+        fastDb = db
+        if (db > 0) try {
+            val fx = fast ?: LoudnessEnhancer(session).also { new ->
+                fast = new
+                new.setControlStatusListener { _, granted -> if (!granted && fast === new) handOver() }
+            }
+            val millibels = (db * 100).toInt()
+            fx.setTargetGain(millibels)
+            check(abs(fx.targetGain - millibels) < 1) { "Gain ignored" }
+            enable(fx)
+            return true
+        } catch (e: RuntimeException) {
+            Log.w(TAG, "No shared boost", e)
+            fastRefused = true
+            fastDb = 0f
+        }
+        fast?.release()
+        fast = null
+        return db == 0f
+    }
+
+    /** Another app took the fast part away, so the rest does it all. */
+    private fun handOver() {
+        val paused = active[Kind.BOOST]?.enabled == false
+        fastRefused = true
+        again()
+        if (paused) bypass(true)
+        onProblem()
+    }
+
     private fun boostWithLoudness(db: Float) {
         val fx = active[Kind.BOOST] as LoudnessEnhancer?
             ?: LoudnessEnhancer(session).also { keep(Kind.BOOST, it) }
@@ -228,7 +287,8 @@ class Effects(private val session: Int = 0, private val onProblem: () -> Unit) {
 
     /** Boost, equalizer, bass and limiter in one effect. */
     private fun useDynamics(sound: Sound, kind: Kind) {
-        val hold = Holding.of(sound, speaker, volume)
+        val hold = Holding.of(sound, speaker, volume, fastDb > 0)
+        val gain = sound.boost - fastDb
         // The number of ranges is fixed for as long as the effect exists.
         if (active[kind] is DynamicsProcessing && hold.ranges.size != askedRanges) drop(kind)
         // There is never more than one, so its state isn't kept per kind.
@@ -239,8 +299,8 @@ class Effects(private val session: Int = 0, private val onProblem: () -> Unit) {
             read = null
         }
         holding = hold
-        fx.setInputGainAllChannelsTo(sound.boost)
-        check(abs(fx.getInputGainByChannelIndex(0) - sound.boost) < 0.1f) { "Gain ignored" }
+        fx.setInputGainAllChannelsTo(gain)
+        check(abs(fx.getInputGainByChannelIndex(0) - gain) < 0.1f) { "Gain ignored" }
 
         val from = shapedFrom(sound)
         if (from == shapedFrom) return
@@ -313,7 +373,7 @@ class Effects(private val session: Int = 0, private val onProblem: () -> Unit) {
                 ranges, if (ranges) count else 0, // holds back each range by itself
                 false, 0, // second equalizer unused
                 true, // limiter
-            ).setPreferredFrameDuration(frameMs).setInputGainAllChannelsTo(sound.boost).setLimiterAllChannelsTo(hold.limiter(frameMs)).build()
+            ).setPreferredFrameDuration(frameMs).setInputGainAllChannelsTo(sound.boost - fastDb).setLimiterAllChannelsTo(hold.limiter(frameMs)).build()
             if (ranges) hold.ranges.forEachIndexed { i, range -> config.setMbcBandAllChannelsTo(i, range.band(hold.on)) }
             gains.forEachIndexed { channel, its ->
                 its.forEachIndexed { i, gain -> config.setPreEqBandByChannelIndex(channel, i, DynamicsProcessing.EqBand(true, fineBands[i].cutoff, gain)) }
@@ -464,6 +524,8 @@ class Effects(private val session: Int = 0, private val onProblem: () -> Unit) {
     }
 
     companion object {
+        /** How much of a shared boost LoudnessEnhancer gets. More would press music flat, less would let peaks through. */
+        const val FAST_PART = 2 / 3f
         private const val TAG = "OpenBooster"
         const val MAX_BASS_DB = 24
         /** Bass beyond this doesn't lift voices any further, or they would turn sharp. */

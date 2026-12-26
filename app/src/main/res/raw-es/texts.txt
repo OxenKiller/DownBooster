@@ -32,6 +32,7 @@ Método de refuerzo
 Automático
 Estándar (LoudnessEnhancer)
 Avanzado (DynamicsProcessing)
+Combinado
 En uso: %1$s.
 ¿Oyes el refuerzo?
 Sí

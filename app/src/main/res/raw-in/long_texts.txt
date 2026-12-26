@@ -5,6 +5,7 @@ Virtualizer paling jelas di headphone. Speaker ponsel terlalu kecil untuk memuta
 %1$s tidak berfungsi: ponsel ini menolaknya.
 %1$s tidak berfungsi: aplikasi audio lain mengambil kendali. Tutup aplikasi itu, lalu matikan dan nyalakan DownBooster.
 Jika penguatan atau ekualiser tidak berpengaruh, pilih Lanjutan. Android bisa membungkam metode lain saat aplikasi musik memakai ekualisernya sendiri. Mengubah ini mengembalikan penguatan ke 0 dB.
+Kedua metode berbagi penguatan biasa, jadi suara lebih keras dan lebih sedikit gemeretak. Jika aplikasi musik melaporkan efeknya sendiri, Lanjutan mengerjakan semuanya, karena Android dapat membisukan yang lain. Jika suara mengecil, pilih Lanjutan. Mengubah ini mengembalikan penguatan ke 0 dB.
 Terkadang Android mengabaikan penguatan tanpa memberi tahu aplikasi ini. Jika suara tidak lebih keras, DownBooster bisa memakai metode lain.
 Mengukur seberapa keras speaker sebenarnya, dengan dan tanpa penguatan. Musik dijeda dan dengung stabil diputar sekitar 15 detik pada volume media saat ini. Diamkan ponsel di ruangan yang tenang, dan jangan tutupi speaker atau mikrofon.
 Membandingkan. Dengung akan bergantian antara asli dan dikuatkan selama sekitar 15 detik.

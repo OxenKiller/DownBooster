@@ -5,6 +5,7 @@ Virtualizeren høres tydeligst i hovedtelefoner. Telefoners højttalere er for s
 %1$s virker ikke: Telefonen afviste det.
 %1$s virker ikke: En anden lydapp har overtaget styringen. Luk den app, og slå så DownBooster fra og til.
 Hvis forstærkningen eller equalizeren ikke gør nogen forskel, så vælg Avanceret. Android kan gøre den anden metode tavs, mens en musikapp bruger sin egen equalizer. Når du ændrer dette, går forstærkningen tilbage til 0 dB.
+De to metoder deles om en almindelig forstærkning, så den bliver højere og knitrer mindre. Hvis en musikapp melder om egne effekter, klarer Avanceret det hele, fordi Android kan gøre den anden tavs. Vælg Avanceret, hvis lyden bliver lavere. En ændring sætter forstærkningen tilbage til 0 dB.
 Android ignorerer nogle gange forstærkningen uden at fortælle appen det. Hvis lyden ikke er højere, kan DownBooster bruge en anden metode.
 Måler, hvor høj din højttaler egentlig er, med og uden forstærkeren. Musikken sættes på pause, og der afspilles en jævn brummen i cirka 15 sekunder ved den nuværende medielydstyrke. Hold telefonen stille i et stille rum, og dæk ikke højttaler eller mikrofon til.
 Sammenligner. Brummen skifter mellem original og forstærket i cirka 15 sekunder.

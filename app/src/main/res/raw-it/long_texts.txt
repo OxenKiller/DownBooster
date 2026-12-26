@@ -5,6 +5,7 @@ Il virtualizzatore si sente meglio in cuffia. Gli altoparlanti dei telefoni sono
 %1$s non funziona: questo telefono lo ha rifiutato.
 %1$s non funziona: un'altra app audio ha preso il controllo. Chiudila, poi disattiva e riattiva DownBooster.
 Se l'amplificazione o l'equalizzatore non cambia nulla, scegli Avanzato. Android può zittire l'altro metodo mentre un'app musicale usa il proprio equalizzatore. Cambiando metodo l'amplificazione torna a 0 dB.
+I due metodi si dividono un'amplificazione semplice, che così è più forte e gracchia meno. Se un'app di musica segnala effetti propri, Avanzato fa tutto, perché Android può silenziare l'altro. Se il volume cala, scegli Avanzato. Cambiando metodo l'amplificazione torna a 0 dB.
 A volte Android ignora l'amplificazione senza dirlo a questa app. Se il suono non è più forte, DownBooster può usare un altro metodo.
 Misura quanto è forte davvero l'altoparlante, con e senza amplificazione. Mette in pausa la musica e riproduce un ronzio costante per circa 15 secondi al volume attuale. Tieni fermo il telefono in una stanza silenziosa e non coprire altoparlante e microfono.
 Confronto in corso. Il ronzio passerà da originale ad amplificato per circa 15 secondi.

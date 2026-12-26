@@ -5,6 +5,7 @@ Wirtualizator najlepiej słychać w słuchawkach. Głośniki telefonów są za m
 Nie działa: %1$s. Telefon odrzucił ten efekt.
 Nie działa: %1$s. Kontrolę przejęła inna aplikacja audio. Zamknij ją, a potem wyłącz i włącz DownBooster.
 Jeśli wzmocnienie lub korektor nic nie zmienia, wybierz metodę zaawansowaną. Android może wyciszać tę drugą, gdy aplikacja muzyczna używa własnego korektora. Zmiana metody przywraca wzmocnienie do 0 dB.
+Obie metody dzielą się zwykłym wzmocnieniem, więc jest głośniejsze i mniej trzeszczy. Jeśli aplikacja muzyczna zgłosi własne efekty, wszystko robi Zaawansowana, bo Android może wyciszyć tę drugą. Jeśli dźwięk przycichnie, wybierz Zaawansowana. Zmiana przywraca wzmocnienie do 0 dB.
 Czasem Android ignoruje wzmocnienie i nie informuje o tym aplikacji. Jeśli dźwięk nie jest głośniejszy, DownBooster może użyć innej metody.
 Mierzy, jak głośno naprawdę gra głośnik, ze wzmocnieniem i bez. Wstrzyma muzykę i przez około 15 sekund będzie odtwarzać jednostajny dźwięk z obecną głośnością multimediów. Trzymaj telefon nieruchomo w cichym pomieszczeniu i nie zasłaniaj głośnika ani mikrofonu.
 Porównywanie. Dźwięk będzie przez około 15 sekund przełączać się między oryginalnym a wzmocnionym.

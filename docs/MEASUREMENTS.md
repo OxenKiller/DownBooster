@@ -74,6 +74,22 @@ Recorded from an Android 14 emulator at +12 dB, as if for the phone speaker, wit
 Gentle and Loud lift soft moments, so the loudness of speech moves about more than with Normal. A clip that is as loud as it can be
 gets quieter, because its peaks are held back. This was not judged by listeners yet.
 
+## The boost method: Combined
+
+**Settings > Boost > Boost method > Combined** shares a plain boost between two effects of Android: LoudnessEnhancer takes two thirds
+and catches every sudden peak, DynamicsProcessing does the rest. Same recordings as above, limiter on Normal:
+
+| Method | Louder by (speech / beat / song) | Samples cut off (speech / beat / song) |
+|---|---|---|
+| Standard (LoudnessEnhancer) | 7.2 / -1.8 / 4.4 dB | 0.000% / 0.008% / 0.002% |
+| Advanced (DynamicsProcessing) | 8.5 / -1.1 / 5.8 dB | 0.247% / 0.021% / 0.062% |
+| Combined | 8.8 / -1.6 / 5.4 dB | 0.020% / 0.003% / 0.003% |
+
+The loudness of speech moves about more than with Advanced, and speech in a noisy place is a little harder to follow. It is not the
+default, because Android can silence LoudnessEnhancer while a music app uses effects of its own. When an app announces that, Advanced
+takes over at once. An app that doesn't announce it, or did before DownBooster was running, can't be noticed: the boost is then much
+smaller. With the voice modes, or another limiter, Combined is the same as Advanced. This was not judged by listeners yet.
+
 ## Speech at a very low volume
 
 Android turns the volume down before the app's effects. The voice modes used to mistake soft consonants for noise there. Since 4.9

@@ -5,6 +5,7 @@ O virtualizador é mais perceptível em fones. Os alto-falantes de celular são 
 %1$s não está funcionando: este celular recusou.
 %1$s não está funcionando: outro app de áudio assumiu o controle. Feche esse app e depois desligue e ligue o DownBooster.
 Se o reforço ou o equalizador não fizer diferença, escolha Avançado. O Android pode silenciar o outro método enquanto um app de música usa o próprio equalizador. Mudar isto volta o reforço para 0 dB.
+Os dois métodos dividem um aumento simples, que fica mais alto e estala menos. Se um app de música informar efeitos próprios, o Avançado faz tudo, porque o Android pode silenciar o outro. Se o som ficar mais baixo, escolha Avançado. Mudar isto volta o aumento para 0 dB.
 Às vezes o Android ignora o reforço sem avisar este app. Se o som não ficar mais alto, o DownBooster pode usar outro método.
 Mede o volume real do alto-falante, com e sem o reforço. Pausa sua música e toca um zumbido constante por cerca de 15 segundos no volume de mídia atual. Deixe o celular parado em um lugar silencioso e não cubra o alto-falante nem o microfone.
 Comparando. O zumbido vai alternar entre original e com reforço por cerca de 15 segundos.

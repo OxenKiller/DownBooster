@@ -5,6 +5,7 @@ A virtualizáló fejhallgatón a legtisztább. A telefonok hangszórói túl kic
 %1$s nem működik: ez a telefon elutasította.
 %1$s nem működik: egy másik hangalkalmazás átvette az irányítást. Zárd be azt az alkalmazást, majd kapcsold ki és be a DownBoostert.
 Ha az erősítésnek vagy a hangszínszabályzónak nincs hatása, válaszd a Haladó módot. Az Android elnémíthatja a másik módot, amíg egy zenelejátszó a saját hangszínszabályzóját használja. A módosítás visszaállítja az erősítést 0 dB-re.
+A két módszer megosztozik az egyszerű erősítésen, így hangosabb és kevésbé recseg. Ha egy zenealkalmazás saját effekteket jelez, mindent a Haladó végez, mert az Android elnémíthatja a másikat. Ha halkabb lesz, válaszd a Haladó módszert. A váltás 0 dB-re állítja az erősítést.
 Az Android néha figyelmen kívül hagyja az erősítést anélkül, hogy jelezné. Ha nem hangosabb, a DownBooster más módot is használhat.
 Megméri, milyen hangos valójában a hangszóró erősítéssel és anélkül. Szünetelteti a zenét, és kb. 15 másodpercig egyenletes zúgást játszik le a jelenlegi médiahangerőn. Tartsd a telefont mozdulatlanul egy csendes szobában, és ne takard el a hangszórót vagy a mikrofont.
 Összehasonlítás. A zúgás kb. 15 másodpercig váltogat az eredeti és az erősített között.

@@ -32,6 +32,7 @@
 تلقائي
 قياسي (LoudnessEnhancer)
 متقدم (DynamicsProcessing)
+مدمج
 قيد الاستخدام: %1$s.
 هل تسمع التعزيز؟
 نعم

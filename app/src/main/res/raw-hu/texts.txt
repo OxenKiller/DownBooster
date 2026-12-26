@@ -32,6 +32,7 @@ Erősítés módja
 Automatikus
 Normál (LoudnessEnhancer)
 Haladó (DynamicsProcessing)
+Kombinált
 Használatban: %1$s.
 Hallod az erősítést?
 Igen

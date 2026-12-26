@@ -32,6 +32,7 @@ Verstärkungsmethode
 Automatisch
 Standard (LoudnessEnhancer)
 Erweitert (DynamicsProcessing)
+Kombiniert
 Aktiv: %1$s.
 Hörst du die Verstärkung?
 Ja

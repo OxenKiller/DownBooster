@@ -32,6 +32,7 @@ Versterkingsmethode
 Automatisch
 Standaard (LoudnessEnhancer)
 Geavanceerd (DynamicsProcessing)
+Gecombineerd
 In gebruik: %1$s.
 Hoor je de versterking?
 Ja

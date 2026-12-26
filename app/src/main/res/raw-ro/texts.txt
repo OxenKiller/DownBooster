@@ -32,6 +32,7 @@ Metodă de amplificare
 Automată
 Standard (LoudnessEnhancer)
 Avansată (DynamicsProcessing)
+Combinată
 În uz: %1$s.
 Auzi amplificarea?
 Da

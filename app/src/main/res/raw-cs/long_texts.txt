@@ -5,6 +5,7 @@ Virtualizér je nejzřetelnější ve sluchátkách. Reproduktory telefonů jsou
 Nefunguje: %1$s. Telefon tento efekt odmítl.
 Nefunguje: %1$s. Řízení převzala jiná zvuková aplikace. Zavřete ji a pak DownBooster vypněte a zapněte.
 Pokud zesílení nebo ekvalizér nic nemění, zvolte pokročilou metodu. Android může druhou metodu umlčet, když hudební aplikace používá vlastní ekvalizér. Změna vrátí zesílení na 0 dB.
+Obě metody si obyčejné zesílení rozdělí, takže je hlasitější a méně praská. Pokud hudební aplikace ohlásí vlastní efekty, udělá vše Pokročilá, protože Android může tu druhou umlčet. Pokud se zvuk ztiší, vyberte Pokročilá. Změna vrátí zesílení na 0 dB.
 Android někdy zesílení ignoruje, aniž by to aplikaci oznámil. Pokud zvuk není hlasitější, může DownBooster použít jinou metodu.
 Měří, jak hlasitý reproduktor skutečně je, se zesílením i bez něj. Pozastaví hudbu a asi 15 sekund přehrává stálý tón v aktuální hlasitosti médií. Nechte telefon v klidu v tiché místnosti a nezakrývejte reproduktor ani mikrofon.
 Porovnávání. Tón se bude asi 15 sekund střídat mezi originálem a zesíleným zvukem.

@@ -32,6 +32,7 @@
 自動
 標準 (LoudnessEnhancer)
 進階 (DynamicsProcessing)
+組合
 使用中：%1$s。
 聽得到增強效果嗎？
 聽得到

@@ -5,6 +5,7 @@ Der Virtualizer ist mit Kopfhörern am deutlichsten. Handylautsprecher sind zu k
 %1$s funktioniert nicht: Dieses Handy hat es abgelehnt.
 %1$s funktioniert nicht: Eine andere Audio-App hat die Kontrolle übernommen. Schließe sie und schalte DownBooster aus und wieder ein.
 Wenn Verstärkung oder Equalizer nichts bewirken, wähle Erweitert. Android kann die andere Methode stummschalten, solange eine Musik-App ihren eigenen Equalizer nutzt. Beim Wechsel geht die Verstärkung auf 0 dB zurück.
+Beide Methoden teilen sich eine einfache Verstärkung, dadurch wird sie lauter und knackt weniger. Meldet eine Musik-App eigene Effekte, übernimmt Erweitert alles, weil Android die andere stummschalten kann. Wird es leiser, wähle Erweitert. Eine Änderung setzt die Verstärkung auf 0 dB zurück.
 Android ignoriert die Verstärkung manchmal, ohne es dieser App zu sagen. Klingt es nicht lauter, kann DownBooster eine andere Methode nutzen.
 Misst, wie laut dein Lautsprecher wirklich ist, mit und ohne Verstärkung. Der Test pausiert deine Musik und spielt etwa 15 Sekunden lang einen gleichmäßigen Brummton in der aktuellen Medienlautstärke. Lass das Handy in einem ruhigen Raum still liegen und verdecke weder Lautsprecher noch Mikrofon.
 Vergleich läuft. Der Brummton wechselt etwa 15 Sekunden lang zwischen original und verstärkt.

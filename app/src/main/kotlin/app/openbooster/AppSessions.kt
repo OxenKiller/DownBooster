@@ -27,7 +27,7 @@ import java.util.concurrent.Executors
  * For all others, it is in the audio system's status report, which needs the DUMP permission that
  * a user can grant only from a computer.
  */
-class AppSessions(private val context: Context, private val onChange: () -> Unit) {
+class AppSessions(private val context: Context, private val onAnnounced: () -> Unit, private val onChange: () -> Unit) {
     /** Package name of each audio session that can be given effects. */
     var open = emptyMap<Int, String>()
         private set
@@ -37,6 +37,9 @@ class AppSessions(private val context: Context, private val onChange: () -> Unit
 
     /** Everything heard of so far, also while single apps are not boosted. */
     val known get() = open.ifEmpty { announced.toMap() }
+
+    /** Whether another app said that its sound can have effects. Android may silence most of ours for the whole phone then. */
+    val othersAnnounced get() = announced.values.any { it != context.packageName }
 
     private val audio = context.getSystemService(AudioManager::class.java)
     private val handler = Handler(Looper.getMainLooper())
@@ -64,6 +67,7 @@ class AppSessions(private val context: Context, private val onChange: () -> Unit
                 announced[session] = app
             }
             while (announced.size > MOST) announced.remove(announced.keys.first())
+            onAnnounced()
             refresh()
         }
     }

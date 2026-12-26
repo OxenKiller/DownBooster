@@ -132,7 +132,7 @@ refuses updates that are signed by anyone else.
 
 1. Play something, open DownBooster and turn on the switch at the top.
 2. Turn the dial slowly. 150% is +6 dB, and +10 dB sounds about twice as loud.
-3. No difference? Open **Settings > Boost** and choose the other method.
+3. No difference? Open **Settings > Boost** and choose another method.
 4. For the floating button, open **Settings > Floating controls**.
 
 ## Privacy
@@ -196,6 +196,7 @@ needed for anything else, except that playing apps at the same time needs one of
   don't run two booster apps at once.
 - Android can silence the **Standard** boost method while a music app uses effects of its own. The
   **Advanced (DynamicsProcessing)** method, which **Automatic** prefers, avoids that on most phones.
+  **Combined** uses both, and leaves it all to Advanced when a music app announces its effects.
 - Some phones accept an effect but ignore it. Some sound skips effects, and phone calls are not boosted.
 - On older Android versions, force-closing another equalizer while it runs can block every booster until
   the phone restarts. Seen on Android 9.

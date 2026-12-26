@@ -5,6 +5,7 @@ Sanallaştırıcı en iyi kulaklıkta duyulur. Telefon hoparlörleri alt baslar�
 %1$s çalışmıyor: bu telefon reddetti.
 %1$s çalışmıyor: denetimi başka bir ses uygulaması aldı. O uygulamayı kapatın, sonra DownBooster'ı kapatıp açın.
 Güçlendirme veya ekolayzer fark yaratmıyorsa Gelişmiş'i seçin. Bir müzik uygulaması kendi ekolayzerini kullanırken Android diğer yöntemi susturabilir. Bunu değiştirmek güçlendirmeyi 0 dB'ye döndürür.
+Basit bir güçlendirmeyi iki yöntem paylaşır; böylece ses daha yüksek olur ve daha az cızırdar. Bir müzik uygulaması kendi efektlerini bildirirse her şeyi Gelişmiş yapar, çünkü Android diğerini susturabilir. Ses azalırsa Gelişmiş seçeneğini seçin. Bunu değiştirmek güçlendirmeyi 0 dB yapar.
 Android bazen güçlendirmeyi bu uygulamaya bildirmeden yok sayar. Ses daha yüksek değilse DownBooster başka bir yöntem kullanabilir.
 Hoparlörünüzün güçlendirmeli ve güçlendirmesiz gerçekte ne kadar yüksek olduğunu ölçer. Müziğinizi duraklatır ve şu anki medya sesinde yaklaşık 15 saniye sabit bir uğultu çalar. Telefonu sessiz bir odada sabit tutun, hoparlörü ve mikrofonu kapatmayın.
 Karşılaştırılıyor. Uğultu yaklaşık 15 saniye boyunca orijinal ile güçlendirilmiş arasında geçiş yapacak.

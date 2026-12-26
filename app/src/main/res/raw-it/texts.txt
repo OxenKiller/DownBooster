@@ -32,6 +32,7 @@ Metodo di amplificazione
 Automatico
 Standard (LoudnessEnhancer)
 Avanzato (DynamicsProcessing)
+Combinato
 In uso: %1$s.
 Senti l'amplificazione?
 Sì

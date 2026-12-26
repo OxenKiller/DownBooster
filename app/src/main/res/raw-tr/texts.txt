@@ -32,6 +32,7 @@ Güçlendirme yöntemi
 Otomatik
 Standart (LoudnessEnhancer)
 Gelişmiş (DynamicsProcessing)
+Birleşik
 Kullanılan: %1$s.
 Güçlendirmeyi duyabiliyor musunuz?
 Evet

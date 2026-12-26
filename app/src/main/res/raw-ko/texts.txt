@@ -32,6 +32,7 @@
 자동
 표준 (LoudnessEnhancer)
 고급 (DynamicsProcessing)
+결합
 사용 중: %1$s
 증폭이 들리나요?
 예

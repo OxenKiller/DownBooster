@@ -32,6 +32,7 @@ Kaedah penguatan
 Automatik
 Standard (LoudnessEnhancer)
 Lanjutan (DynamicsProcessing)
+Gabungan
 Sedang digunakan: %1$s.
 Bolehkah anda mendengar penguatannya?
 Ya

@@ -83,6 +83,7 @@
     <string name="automatic">Automatic</string>
     <string name="loudness_enhancer">Standard (LoudnessEnhancer)</string>
     <string name="dynamics_processing">Advanced (DynamicsProcessing)</string>
+    <string name="engine_both">Combined</string>
     <string name="engine_now">In use: %1$s.</string>
     <string name="audible_title">Can you hear the boost?</string>
     <string name="audible_yes">Yes</string>

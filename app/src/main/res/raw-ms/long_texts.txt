@@ -5,6 +5,7 @@ Virtualizer paling jelas pada fon kepala. Pembesar suara telefon terlalu kecil u
 %1$s tidak berfungsi: telefon ini menolaknya.
 %1$s tidak berfungsi: apl audio lain telah mengambil alih kawalan. Tutup apl itu, kemudian matikan dan hidupkan semula DownBooster.
 Jika penguat atau ekualiser tiada kesan, pilih Lanjutan. Android boleh menyenyapkan kaedah yang satu lagi semasa apl muzik menggunakan ekualisernya sendiri. Mengubah ini menetapkan penguatan kembali ke 0 dB.
+Kedua-dua kaedah berkongsi penguatan biasa, jadi bunyi lebih kuat dan kurang berderak. Jika apl muzik melaporkan kesannya sendiri, Lanjutan melakukan semuanya, kerana Android boleh menyenyapkan yang satu lagi. Jika bunyi menjadi perlahan, pilih Lanjutan. Menukar ini menetapkan semula penguatan kepada 0 dB.
 Android kadangkala mengabaikan penguatan tanpa memberitahu apl ini. Jika bunyinya tidak lebih kuat, DownBooster boleh menggunakan kaedah lain.
 Mengukur kekuatan sebenar pembesar suara anda, dengan dan tanpa penguat. Ia menjeda muzik anda dan memainkan dengung tetap selama kira-kira 15 saat pada kelantangan media semasa. Pastikan telefon tidak bergerak di dalam bilik yang senyap, dan jangan tutup pembesar suara atau mikrofon.
 Sedang membandingkan. Dengung akan bertukar antara asal dan dikuatkan selama kira-kira 15 saat.

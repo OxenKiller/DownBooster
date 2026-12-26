@@ -5,6 +5,7 @@ Virtualizatorul se aude cel mai bine în căști. Difuzoarele telefoanelor sunt 
 %1$s nu funcționează: telefonul a refuzat.
 %1$s nu funcționează: altă aplicație audio a preluat controlul. Închide-o, apoi oprește și pornește DownBooster.
 Dacă amplificarea sau egalizatorul nu are efect, alege Avansată. Android poate anula cealaltă metodă cât timp o aplicație de muzică își folosește propriul egalizator. Schimbarea readuce amplificarea la 0 dB.
+Cele două metode împart o amplificare simplă, așa că e mai puternică și pârâie mai puțin. Dacă o aplicație de muzică anunță efecte proprii, Avansată face totul, pentru că Android o poate amuți pe cealaltă. Dacă sunetul scade, alegeți Avansată. Schimbarea readuce amplificarea la 0 dB.
 Uneori Android ignoră amplificarea fără să anunțe aplicația. Dacă sunetul nu e mai tare, DownBooster poate folosi altă metodă.
 Măsoară cât de tare este de fapt difuzorul, cu și fără amplificare. Pune muzica pe pauză și redă un zumzet constant timp de aproximativ 15 secunde la volumul media actual. Ține telefonul nemișcat într-o cameră liniștită și nu acoperi difuzorul sau microfonul.
 Se compară. Zumzetul va alterna între original și amplificat timp de aproximativ 15 secunde.

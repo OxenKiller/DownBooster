@@ -5,6 +5,7 @@ Virtualizer husikika vizuri zaidi kwenye vipokea sauti. Spika za simu ni ndogo m
 %1$s haifanyi kazi: simu hii imekataa.
 %1$s haifanyi kazi: programu nyingine ya sauti imechukua udhibiti. Funga programu hiyo, kisha zima na uwashe DownBooster.
 Kama kuongeza sauti au kisawazishi hakileti tofauti, chagua Ya juu. Android inaweza kunyamazisha njia nyingine wakati programu ya muziki inatumia kisawazishi chake. Kubadilisha hii kunarudisha kiwango hadi 0 dB.
+Njia zote mbili hugawana ukuzaji wa kawaida, hivyo sauti huwa kubwa zaidi na hukwaruza kidogo. Programu ya muziki ikitangaza madoido yake, Ya juu hufanya yote, kwa sababu Android inaweza kunyamazisha nyingine. Sauti ikipungua, chagua Ya juu. Kubadilisha hurudisha ukuzaji hadi 0 dB.
 Wakati mwingine Android hupuuza ongezeko la sauti bila kuiambia programu hii. Kama sauti haijaongezeka, DownBooster inaweza kutumia njia nyingine.
 Hupima sauti halisi ya spika yako, ikiongezwa na bila kuongezwa. Husitisha muziki wako na kucheza mvumo kwa takriban sekunde 15 kwa sauti ya media ya sasa. Weka simu bila kuisogeza katika chumba tulivu, na usifunike spika au maikrofoni.
 Inalinganisha. Mvumo utabadilika kati ya asili na iliyoongezwa kwa takriban sekunde 15.

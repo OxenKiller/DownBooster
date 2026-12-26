@@ -32,6 +32,7 @@ Método de reforço
 Automático
 Padrão (LoudnessEnhancer)
 Avançado (DynamicsProcessing)
+Combinado
 Em uso: %1$s.
 Você consegue ouvir o reforço?
 Sim

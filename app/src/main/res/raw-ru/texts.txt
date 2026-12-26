@@ -32,6 +32,7 @@ Bluetooth
 Автоматически
 Стандартный (LoudnessEnhancer)
 Расширенный (DynamicsProcessing)
+Совместный
 Используется: %1$s.
 Вы слышите усиление?
 Да

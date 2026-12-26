@@ -32,6 +32,7 @@ Metoda zesílení
 Automatická
 Standardní (LoudnessEnhancer)
 Pokročilá (DynamicsProcessing)
+Kombinovaná
 Používá se: %1$s.
 Slyšíte zesílení?
 Ano

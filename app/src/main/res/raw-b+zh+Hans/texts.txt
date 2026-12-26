@@ -32,6 +32,7 @@
 自动
 标准 (LoudnessEnhancer)
 高级 (DynamicsProcessing)
+组合
 正在使用：%1$s。
 能听到增强效果吗？
 能

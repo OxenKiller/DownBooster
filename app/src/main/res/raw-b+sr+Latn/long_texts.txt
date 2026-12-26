@@ -5,6 +5,7 @@ Virtuelizator se najjasnije čuje na slušalicama. Zvučnici telefona su premali
 %1$s ne radi: telefon je to odbio.
 %1$s ne radi: druga audio aplikacija je preuzela kontrolu. Zatvorite je, pa isključite i uključite DownBooster.
 Ako pojačanje ili ekvilajzer nemaju efekta, izaberite Napredni. Android može da utiša drugi način dok muzička aplikacija koristi svoj ekvilajzer. Promena vraća pojačanje na 0 dB.
+Dva metoda dele obično pojačanje, pa je glasnije i manje krči. Ako muzička aplikacija najavi sopstvene efekte, sve radi Napredni, jer Android može da utiša drugi. Ako postane tiše, izaberite Napredni. Promena vraća pojačanje na 0 dB.
 Android ponekad zanemari pojačanje, a da to ne javi aplikaciji. Ako nije glasnije, DownBooster može da koristi drugi način.
 Meri koliko je zvučnik zaista glasan, sa pojačanjem i bez njega. Pauzira muziku i oko 15 sekundi pušta ravnomerno zujanje na trenutnoj jačini medija. Držite telefon mirno u tihoj sobi i ne zaklanjajte zvučnik ni mikrofon.
 Poređenje. Zujanje će se oko 15 sekundi smenjivati između originala i pojačanog.

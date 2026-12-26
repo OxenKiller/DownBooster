@@ -32,6 +32,7 @@ Način pojačanja
 Automatski
 Standardni (LoudnessEnhancer)
 Napredni (DynamicsProcessing)
+Kombinovani
 Koristi se: %1$s.
 Da li čujete pojačanje?
 Da

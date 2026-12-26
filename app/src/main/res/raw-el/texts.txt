@@ -32,6 +32,7 @@ Bluetooth
 Αυτόματα
 Τυπική (LoudnessEnhancer)
 Προηγμένη (DynamicsProcessing)
+Συνδυασμός
 Σε χρήση: %1$s.
 Ακούς την ενίσχυση;
 Ναι
