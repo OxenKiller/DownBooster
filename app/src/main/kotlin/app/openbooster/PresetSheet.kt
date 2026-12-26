@@ -1,7 +1,6 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 package app.openbooster
 
-import android.app.Activity
 import android.app.Dialog
 import android.content.res.ColorStateList
 import android.graphics.Color
@@ -27,7 +26,7 @@ import android.widget.TextView
  * after another: a tap uses one, and holding plays it until the finger lets go. All else is in the menus.
  */
 class PresetSheet(
-    private val screen: Activity,
+    private val screen: PageActivity,
     private val bands: EqBands,
     /** The current curve. */
     private val shown: () -> List<Float>,
@@ -325,7 +324,7 @@ class PresetSheet(
             refresh()
         }
         item(R.string.preset_help) { dialogs.message(R.string.preset_help, R.string.preset_help_text) }
-        show()
+        screen.run { showHere() }
     }
 
     private fun enter(new: Mode) {

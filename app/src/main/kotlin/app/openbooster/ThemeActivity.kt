@@ -182,7 +182,7 @@ class ThemeActivity : BoostPage() {
                 recreate()
                 true
             }
-            menu.show()
+            menu.showHere()
         }
     }
 

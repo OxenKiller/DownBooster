@@ -49,8 +49,11 @@ android {
 
     buildFeatures { aidl = true }
 
-    // Only for tools that inspect Kotlin code; the app never reads them.
-    packaging { resources.excludes += listOf("kotlin/**", "META-INF/*.version", "META-INF/com/android/build/gradle/**") }
+    packaging {
+        // Only for tools that inspect Kotlin code; the app never reads them.
+        resources.excludes += listOf("kotlin/**", "META-INF/*.version", "META-INF/com/android/build/gradle/**")
+        dex.useLegacyPackaging = true // Compressed, for a smaller download.
+    }
 
     lint { warningsAsErrors = false; abortOnError = true }
 }

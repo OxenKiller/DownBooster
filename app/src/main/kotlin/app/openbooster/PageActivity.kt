@@ -132,8 +132,18 @@ abstract class PageActivity : Activity() {
         show()
     }
 
+    private var openMenu: PopupMenu? = null
+
+    /** Closes together with the screen, too. */
+    fun PopupMenu.showHere() {
+        if (isFinishing || isDestroyed) return
+        openMenu = this
+        show()
+    }
+
     override fun onDestroy() {
         handler.removeCallbacks(askForNotifications)
+        openMenu?.dismiss()
         dialogs.toList().forEach { it.dismiss() }
         super.onDestroy()
     }
@@ -265,7 +275,7 @@ abstract class PageActivity : Activity() {
                 set(options[it.itemId])
                 true
             }
-            menu.show()
+            menu.showHere()
         }
     }
 

@@ -237,6 +237,7 @@ enum class Theme(val label: Int, private val dark: Background, private val light
 
         fun apply(c: Context) {
             applyColors(c)
+            c.theme.applyStyle(R.style.Menus, true)
             if (Stillness.wanted()) c.theme.applyStyle(R.style.Still, true)
         }
 

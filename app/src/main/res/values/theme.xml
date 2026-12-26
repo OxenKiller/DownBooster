@@ -113,6 +113,13 @@
     <style name="Still">
         <item name="android:windowAnimationStyle">@style/StillMotion</item>
     </style>
+    <!-- A menu that fades out would still be there after its screen has closed. -->
+    <style name="Menu" parent="android:Widget.Material.PopupMenu">
+        <item name="android:popupExitTransition">@android:transition/no_transition</item>
+    </style>
+    <style name="Menus">
+        <item name="android:popupMenuStyle">@style/Menu</item>
+    </style>
     <style name="LizardTheme" parent="AmoledTheme">
         <item name="obTrack">#2A0A0A</item>
         <item name="obLine">#5A1414</item>
