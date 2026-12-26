@@ -284,7 +284,7 @@ abstract class EqPage : BoostPage() {
         val chosen = BooleanArray(hz.size) { it in now }
         Ask(this)
             .setTitle(say(title))
-            .setMultiChoiceItems(hz.map(::bandName).toTypedArray(), chosen) { _, i, on -> chosen[i] = on }
+            .setMultiChoiceItems(hz.map { Curves.band(this, it) }.toTypedArray(), chosen) { _, i, on -> chosen[i] = on }
             .setPositiveButton(android.R.string.ok) { _, _ -> done(chosen.indices.filter { chosen[it] }.toSet()) }
             .setNeutralButton(R.string.bands_none) { _, _ -> done(emptySet()) }
             .setNegativeButton(android.R.string.cancel, null)

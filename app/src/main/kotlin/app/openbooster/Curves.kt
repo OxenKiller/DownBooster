@@ -68,7 +68,7 @@ object Curves {
     /** The two ranges that change most, such as "Punch +6.0 dB, Sparkle −3.0 dB". */
     fun short(c: Context, eq: List<Float>, hz: List<Float>): String {
         val levels = Zone.entries.map { it to it.level(eq, hz) }.filter { abs(it.second) >= HEARD_DB }.sortedByDescending { abs(it.second) }
-        if (levels.isEmpty()) return c.say(R.string.curve_flat)
+        if (levels.isEmpty()) return single(c, eq, hz) ?: c.say(R.string.curve_flat)
         return levels.take(2).joinToString { (zone, db) -> c.say(zone.label) + " " + c.say(R.string.db, db) }
     }
 
@@ -87,7 +87,22 @@ object Curves {
             }
             c.say(R.string.explain_line, c.say(zone.label), c.say(much), c.say(if (db > 0) zone.more else zone.less))
         }
-        return if (lines.isEmpty()) c.say(R.string.explain_flat) else lines.joinToString("\n\n")
+        return if (lines.isEmpty()) single(c, eq, hz) ?: c.say(R.string.explain_flat) else lines.joinToString("\n\n")
+    }
+
+    /** The band that changes most, for a change too narrow to matter to a whole range. Null if the curve is flat. */
+    private fun single(c: Context, eq: List<Float>, hz: List<Float>): String? {
+        val most = eq.indices.maxByOrNull { abs(eq[it]) }?.takeIf { abs(eq[it]) >= HEARD_DB } ?: return null
+        return band(c, hz[most]) + " " + c.say(R.string.db, eq[most])
+    }
+
+    /** Without a needless ".0". */
+    fun plain(value: Float) = if (value % 1 == 0f) value.toInt().toString() else value.toString()
+
+    /** Such as "125 Hz, Punch". */
+    fun band(c: Context, hz: Float): String {
+        val place = if (hz >= 1000) c.say(R.string.khz, plain(hz / 1000)) else c.say(R.string.hz, plain(hz))
+        return c.say(R.string.band_name, place, c.say(Zone.of(hz).label))
     }
 
     /** What is unusually strong about the sound, or null. */

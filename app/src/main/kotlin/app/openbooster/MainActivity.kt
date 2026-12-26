@@ -657,7 +657,7 @@ open class MainActivity : ExtrasPage() {
         val band = eqView.selected
         val field = EditText(this).apply {
             inputType = InputType.TYPE_CLASS_NUMBER or InputType.TYPE_NUMBER_FLAG_DECIMAL or InputType.TYPE_NUMBER_FLAG_SIGNED
-            setText(short(shownEq()[band]))
+            setText(Curves.plain(shownEq()[band]))
             selectAll()
         }
         ask(R.string.type_gain, field) {

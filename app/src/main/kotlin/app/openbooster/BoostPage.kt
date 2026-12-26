@@ -339,17 +339,10 @@ abstract class BoostPage : PageActivity() {
         val hz = eqView.bands.hz[eqView.selected]
         bandText.put(say(
             R.string.setting,
-            bandName(hz),
+            Curves.band(this, hz),
             say(R.string.db, eq[eqView.selected]),
         ))
     }
-
-    /** Such as "125 Hz, Punch". */
-    protected fun bandName(hz: Float) = say(
-        R.string.band_name, if (hz >= 1000) say(R.string.khz, short(hz / 1000)) else say(R.string.hz, short(hz)), say(Zone.of(hz).label),
-    )
-
-    protected fun short(value: Float) = if (value % 1 == 0f) value.toInt().toString() else value.toString()
 
     fun db(value: Int) = say(R.string.db, value.toFloat())
 

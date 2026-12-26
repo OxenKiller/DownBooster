@@ -26,7 +26,7 @@ Uyku zamanlayıcısı
 Güçlendirme kapalı
 Güçlendirme %1$+.1f dB
 %1$s, %2$d dk sonra kapanır
-Kapat
+Güçlendirmeyi kapat
 Güçlendirme denetimleri
 Güçlendirme yöntemi
 Otomatik
@@ -153,7 +153,7 @@ Henüz kayıtlı deseniniz yok.
 Güçlendirme açıldığında
 Güçlendirme kapandığında
 Güçlendirme sınırına ulaştığında
-Kaydet
+Ses kaydet
 Kaydı durdur
 Efekt
 Yok
