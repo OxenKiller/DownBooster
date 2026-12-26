@@ -95,6 +95,7 @@ Možná nefunguje: %1$s. Android stále drží efekty z doby před zastavením t
 Přidejte je, odeberte nebo přesuňte. Bez tlačítka Zavřít panel zavřete klepnutím kamkoli mimo něj.
 Plovoucí tlačítko, panel zvuku, tlačítka hlasitosti
 Nahlásit problém, tipy, otázky, licence
+Pomoc při hluku, nízké hlasitosti a divném zvuku
 Počet pásem, uložené předvolby, import, kopírování
 Dokud je aplikace, kterou ovládáte, otevřená a hraje, tlačítka mění její vlastní hlasitost a hlasitost médií nechávají být. Na 100 % zvyšují hlasitost médií. Zesílení i „Vybírat aplikace k zesílení“ musí být zapnuté; nejlépe to funguje s přístupem k údajům o využití.
 První se otevře po spuštění aplikace. Zesílení a Nastavení zůstávají vždy.

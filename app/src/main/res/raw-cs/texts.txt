@@ -200,6 +200,7 @@ Plovoucí ovládání
 Vzhled
 Jazyk, motiv, rozložení stránky, vibrace
 Nápověda a informace
+Jasnější zvuk
 Další možnosti ekvalizéru
 Vybrat a seřadit
 Barva, světlo, textura, velikost, strana

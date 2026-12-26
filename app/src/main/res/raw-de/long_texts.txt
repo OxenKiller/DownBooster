@@ -95,6 +95,7 @@ Optional. Nur wenn du die App Shizuku nutzt: DownBooster kann sie dann um die vo
 Hinzufügen, entfernen oder verschieben. Ohne Schließen tippst du zum Schließen einfach neben die Leiste.
 Schwebende Taste, Klangleiste, Lautstärketasten
 Problem melden, Tipps, Fragen, Lizenz
+Hilfe bei Lärm, geringer Lautstärke und seltsamem Klang
 Anzahl der Bänder, Voreinstellungen, Import, Kopieren
 Solange eine von dir gesteuerte App offen ist und spielt, ändern die Tasten deren eigene Lautstärke und lassen die Medienlautstärke in Ruhe. Bei 100 % erhöhen sie die Medienlautstärke. Dafür müssen die Verstärkung und „Apps zum Verstärken wählen“ an sein; am besten geht es mit Nutzungsdatenzugriff.
 Der erste öffnet sich beim Start der App. Verstärkung und Einstellungen bleiben immer.

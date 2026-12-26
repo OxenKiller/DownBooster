@@ -200,6 +200,7 @@ Flydende styring
 Udseende
 Sprog, tema, sidelayout, vibration
 Hjælp og om
+Klarere lyd
 Flere equalizer-indstillinger
 Vælg og omarrangér
 Farve, lys, struktur, størrelse, side

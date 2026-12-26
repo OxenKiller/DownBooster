@@ -95,6 +95,7 @@ Không bắt buộc. Chỉ khi bạn dùng ứng dụng Shizuku: cho DownBooster
 Thêm, bỏ hoặc di chuyển chúng. Nếu không có nút Đóng, chạm bên ngoài bảng để đóng.
 Nút nổi, bảng âm thanh, phím âm lượng
 Báo cáo sự cố, mẹo, câu hỏi, giấy phép
+Trợ giúp khi ồn, âm lượng nhỏ và âm thanh lạ
 Số dải, mẫu đã lưu, nhập, sao chép
 Khi ứng dụng bạn điều khiển đang mở và phát, các phím đổi âm lượng riêng của nó và giữ nguyên âm lượng nội dung. Ở 100% chúng tăng âm lượng nội dung. Cần bật khuếch đại và "Chọn ứng dụng để khuếch đại", tốt nhất khi có quyền truy cập dữ liệu sử dụng.
 Thẻ đầu tiên mở khi bạn khởi động ứng dụng. Khuếch đại và Cài đặt luôn được giữ lại.

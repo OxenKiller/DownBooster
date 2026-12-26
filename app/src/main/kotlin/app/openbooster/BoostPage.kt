@@ -328,10 +328,10 @@ abstract class BoostPage : PageActivity() {
         val voices = findViewById<ViewGroup>(R.id.eq_voices)
         if (Effects.canClearVoices) {
             levelingChoice(voices.id)
-            button(voices.id, { say(R.string.noisy) }) { measureNoise() }
-            note(voices.id, R.string.noisy_about)
-            button(voices.id, { say(R.fraction.shape_title) }) { open(ShapeActivity::class.java) }
         }
+        // Not among the parts that the switch turns off: these work without the equalizer, or turn it on.
+        val help = group(R.id.eq_more, "eqClear", R.string.group_clear, R.drawable.ic_wave) { say(R.string.group_clear_about) }
+        whenOpen(help) { addHelp(help, some) }
 
         val name = findViewById<TextView>(R.id.eq_presets)
         val switch = findViewById<Switch>(R.id.eq_on)
@@ -359,6 +359,15 @@ abstract class BoostPage : PageActivity() {
             val eq = shownEq()
             name.put(Presets.now(this, PresetPlayer.coming ?: eq)?.name ?: say(R.string.preset_custom))
         }
+    }
+
+    private fun addHelp(card: Int, some: Boolean) {
+        if (some) button(card, { say(R.string.guided_open) }) { open(GuidedActivity::class.java) }
+        if (!Effects.canClearVoices) return
+        button(card, { say(R.string.noisy) }) { measureNoise() }
+        note(card, R.string.noisy_about)
+        clearerSwitch(card)
+        button(card, { say(R.fraction.shape_title) }) { open(ShapeActivity::class.java) }
     }
 
     protected fun bandCount(parent: Int) = choice(parent, R.string.eq_bands, Eq.COUNTS + 0, { Options.bands }, Booster::chooseBands) {

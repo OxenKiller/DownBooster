@@ -99,6 +99,7 @@
     <string name="panel_buttons_hint">Add, remove or move them. Without Close, tap anywhere outside the panel to close it.</string>
     <string name="group_panel_about">Floating button, sound panel, volume keys</string>
     <string name="group_help_about">Report an issue, tips, questions, license</string>
+    <string name="group_clear_about">Help for noise, low volume and odd sound</string>
     <string name="group_eq_more_about">Number of bands, saved presets, import, copy</string>
     <string name="key_app_hint" formatted="false">While an app you control is open and playing, the keys change its own volume and leave the media volume alone. At 100% they raise the media volume. Needs the booster and \"Choose apps to boost\" to be on, and works best with usage access.</string>
     <string name="tabs_hint">The first one opens when you start the app. Boost and Settings always stay.</string>

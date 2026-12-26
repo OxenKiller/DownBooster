@@ -18,10 +18,12 @@ import android.text.Spanned
 import android.text.style.StyleSpan
 import android.view.KeyEvent
 import android.view.View
+import android.view.ViewGroup
 import android.view.ViewStub
 import android.text.InputType
 import android.widget.Button
 import android.widget.EditText
+import android.widget.LinearLayout
 import android.widget.Switch
 import android.widget.TextView
 import android.widget.Toast
@@ -219,7 +221,10 @@ open class MainActivity : ExtrasPage() {
             val full = audio.getStreamMaxVolume(AudioManager.STREAM_MUSIC)
             for (id in QuickButtons.IDS) findViewById<View>(id)?.isSelected = loudnessIs(QuickButtons.percent(id), volume, full)
         }
-        findViewById<View>(R.id.customize).setOnClickListener { if (simple) Options.simple = false else openCustomize(Tab.BOOST) }
+        findViewById<Button>(R.id.customize).run { // Only shown in simple mode.
+            text = say(R.string.simple_leave)
+            setOnClickListener { Options.simple = false }
+        }
     }
 
     /** A big button to silence the party at once. */
@@ -357,7 +362,6 @@ open class MainActivity : ExtrasPage() {
         val switch = findViewById<Switch>(R.id.eq_on)
         switch.setOnClickListener { set(Booster.sound.copy(eqOn = switch.isChecked)) }
         switch.countEveryTap()
-        findViewById<View>(R.id.eq_customize).setOnClickListener { openCustomize(Tab.EQUALIZER) }
         eqView.onDraw = ::setEq
         click(R.id.band_previous) { selectBand(-1) }
         click(R.id.band_next) { selectBand(+1) }
@@ -373,7 +377,10 @@ open class MainActivity : ExtrasPage() {
 
     private fun addMore(more: Int) {
         val some = Booster.eqBands != null
-        if (some) correctionButton(more)
+        if (some) {
+            button(more, { say(R.string.curve_tools) }) { openTools() }
+            correctionButton(more)
+        }
         balance(more)
         Matched.attach(button(more, { say(R.string.matched) }) {})
         note(more, R.string.matched_hint)
@@ -414,9 +421,11 @@ open class MainActivity : ExtrasPage() {
         val page = R.id.page_check
         note(page, R.string.check_hint)
         button(page, { say(if (meter.running) R.string.check_stop else R.string.check_start) }) { toggleMeter() }
-        val now = level(page, R.string.check_now)
-        val original = level(page, R.string.check_original)
-        val boosted = level(page, R.string.check_boosted)
+        val levels = LinearLayout(this).apply { id = View.generateViewId(); orientation = LinearLayout.VERTICAL }
+        findViewById<ViewGroup>(page).addView(levels)
+        val now = level(levels.id, R.string.check_now)
+        val original = level(levels.id, R.string.check_original)
+        val boosted = level(levels.id, R.string.check_boosted)
         val verdict = note(page, R.string.check_idle)
         verdict.textSize = 18f
         verdict.setTextColor(themeColor(R.attr.obText))
@@ -425,6 +434,7 @@ open class MainActivity : ExtrasPage() {
         button(page, { say(R.fraction.tools_title) }) { open(ToolsActivity::class.java) }
         showMeter = {
             if (!Booster.on && meter.running) meter.stop()
+            levels.visibility = if (meter.running || meter.original != null) View.VISIBLE else View.GONE
             now(meter.now)
             original(meter.original)
             boosted(meter.boosted)

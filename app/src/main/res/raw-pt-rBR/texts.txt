@@ -200,6 +200,7 @@ Controles flutuantes
 Aparência
 Idioma, tema, layout da página, vibração
 Ajuda e sobre
+Som mais claro
 Mais opções do equalizador
 Escolher e reordenar
 Cor, luz, textura, tamanho, lado

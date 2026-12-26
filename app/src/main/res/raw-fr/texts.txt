@@ -200,6 +200,7 @@ Commandes flottantes
 Apparence
 Langue, thème, disposition, vibrations
 Aide et à propos
+Son plus clair
 Plus d'options d'égaliseur
 Choisir et réorganiser
 Couleur, lumière, texture, taille, côté

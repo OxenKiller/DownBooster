@@ -278,7 +278,7 @@ abstract class SafetyPage : EqPage() {
         }
         // On the Settings page it is the way back.
         (findViewById<View>(R.id.tab_boost).parent as View).visibility = if (simple && onBoost) View.GONE else View.VISIBLE
-        findViewById<Button>(R.id.customize).put(say(if (simple) R.string.simple_leave else R.fraction.customize))
+        findViewById<View>(R.id.customize).visibility = if (simple) View.VISIBLE else View.GONE
     }
 
     // Hearing

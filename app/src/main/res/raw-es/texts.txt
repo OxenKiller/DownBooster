@@ -200,6 +200,7 @@ Controles flotantes
 Aspecto y tacto
 Idioma, tema, orden de páginas, vibración
 Ayuda e información
+Sonido más claro
 Más opciones del ecualizador
 Elige y ordena
 Color, luz, textura, tamaño, lado

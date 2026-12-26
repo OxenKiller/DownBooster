@@ -200,6 +200,7 @@ Flytende kontroller
 Utseende
 Språk, tema, sideoppsett, vibrasjon
 Hjelp og om
+Klarere lyd
 Flere equalizer-valg
 Velg og endre rekkefølge
 Farge, lys, struktur, størrelse, side

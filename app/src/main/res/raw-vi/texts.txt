@@ -200,6 +200,7 @@ Chế độ im lặng, độ lớn mỗi bước
 Giao diện và cảm giác
 Ngôn ngữ, giao diện, bố cục, rung
 Trợ giúp và giới thiệu
+Âm thanh rõ hơn
 Thêm tùy chọn bộ chỉnh âm
 Chọn và sắp xếp
 Màu, ánh sáng, họa tiết, kích thước, bên

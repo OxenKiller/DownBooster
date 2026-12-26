@@ -95,6 +95,7 @@ Valfri. Bara om du använder appen Shizuku: låter DownBooster be den om ändrin
 Lägg till, ta bort eller flytta dem. Utan Stäng trycker du utanför panelen för att stänga den.
 Flytande knapp, ljudpanel, volymknappar
 Rapportera problem, tips, frågor, licens
+Hjälp vid buller, låg volym och konstigt ljud
 Antal band, sparade förinställningar, import, kopiering
 När en app du styr är öppen och spelar ändrar knapparna dess egen volym och låter medievolymen vara. Vid 100 % höjer de medievolymen. Förstärkningen och ”Välj appar att förstärka” måste vara på, och det fungerar bäst med användningsåtkomst.
 Den första öppnas när du startar appen. Förstärkning och Inställningar finns alltid kvar.

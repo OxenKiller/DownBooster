@@ -95,6 +95,7 @@ Facultatif. Uniquement si vous utilisez l'appli Shizuku : permet à DownBooster 
 Ajoutez-les, retirez-les ou déplacez-les. Sans Fermer, touchez n'importe où hors du panneau pour le fermer.
 Bouton flottant, panneau de son, touches de volume
 Signaler un problème, conseils, questions, licence
+Aide contre le bruit, le volume faible et un son étrange
 Nombre de bandes, préréglages enregistrés, importer, copier
 Quand une appli que vous contrôlez est ouverte et joue du son, les touches changent son propre volume sans toucher au volume multimédia. À 100 %, elles montent le volume multimédia. L'amplification et « Choisir les applis à amplifier » doivent être activées ; c'est mieux avec l'accès aux données d'utilisation.
 Le premier s'ouvre au démarrage de l'appli. Amplification et Paramètres restent toujours.

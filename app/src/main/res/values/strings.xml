@@ -310,6 +310,7 @@
     <string name="group_look">Look and feel</string>
     <string name="group_look_about">Language, theme, page layout, vibration</string>
     <string name="group_help">Help and about</string>
+    <string name="group_clear">Clearer sound</string>
     <string name="group_eq_more">More equalizer options</string>
     <string name="group_sliders_about">Choose and reorder</string>
     <string name="group_looks_about">Color, light, texture, size, side</string>

@@ -95,6 +95,7 @@ Ixtiyoriy. Faqat Shizuku ilovasidan foydalansangiz: DownBooster undan siz tanlag
 Qoʻshing, olib tashlang yoki koʻchiring. Yopish tugmasi boʻlmasa, panelni yopish uchun uning tashqarisiga bosing.
 Suzuvchi tugma, tovush paneli, tovush tugmalari
 Muammo haqida xabar, maslahatlar, savollar, litsenziya
+Shovqin, past ovoz va g‘alati tovush uchun yordam
 Chastotalar soni, saqlangan sozlamalar, import, nusxalash
 Siz boshqaradigan ilova ochiq va ijro etayotganda tugmalar uning oʻz tovushini oʻzgartiradi, media tovushiga tegmaydi. 100% ga yetganda media tovushini oshiradi. Kuchaytirgich va "Kuchaytiriladigan ilovalarni tanlash" yoniq boʻlishi kerak, foydalanish maʼlumotlariga ruxsat bilan eng yaxshi ishlaydi.
 Ilova ochilganda birinchisi ochiladi. Kuchaytirish va Sozlamalar doim qoladi.

@@ -95,6 +95,7 @@ Nem kötelező. Csak ha a Shizuku alkalmazást használod: a DownBooster ezen ke
 Add hozzá, távolítsd el vagy helyezd át őket. Bezárás gomb nélkül koppints a panelen kívülre a bezáráshoz.
 Lebegő gomb, hangpanel, hangerőgombok
 Hibajelentés, tippek, kérdések, licenc
+Segítség zajban, kis hangerőnél és furcsa hangzásnál
 Sávok száma, mentett hangzások, importálás, másolás
 Amíg egy általad vezérelt alkalmazás meg van nyitva és szól, a gombok annak hangerejét állítják, a médiahangerőt nem. 100% esetén a médiahangerőt emelik. Kell hozzá a bekapcsolt erősítő és az „Erősítendő alkalmazások”, és használati hozzáféréssel működik a legjobban.
 Az első nyílik meg induláskor. Az Erősítés és a Beállítások mindig megmarad.

@@ -95,6 +95,7 @@ Opcional. Só se você usa o app Shizuku: deixa o DownBooster pedir a ele as mud
 Adicione, remova ou mova. Sem Fechar, toque em qualquer lugar fora do painel para fechá-lo.
 Botão flutuante, painel de som, teclas de volume
 Relatar um problema, dicas, perguntas, licença
+Ajuda com ruído, volume baixo e som estranho
 Número de bandas, predefinições salvas, importar, copiar
 Enquanto um app que você controla está aberto e tocando, as teclas mudam o volume dele e não mexem no volume de mídia. Em 100%, aumentam o volume de mídia. Exige o reforço e "Escolher apps para reforçar" ligados e funciona melhor com o acesso ao uso.
 A primeira abre quando você inicia o app. Reforço e Configurações sempre ficam.

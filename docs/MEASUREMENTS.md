@@ -117,7 +117,7 @@ The scale is a simplified Speech Intelligibility Index. It is not the share of w
 
 ## Words in a noisy place
 
-**Noisy here? Adjust to it** on the Equalizer page measures the room and suggests one of these. Calculated, not tested with
+**Noisy here? Adjust to it** (Equalizer > Clearer sound) measures the room and suggests one of these. Calculated, not tested with
 listeners, for normal speech from a phone speaker at full volume. The scale is the same as above:
 
 | Noise around you | No help | With the suggestion |

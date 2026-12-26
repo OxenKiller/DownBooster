@@ -86,7 +86,7 @@
                 <LinearLayout android:id="@+id/section_alarm" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
                 <LinearLayout android:id="@+id/section_presets" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
 
-                <Button android:id="@+id/customize" style="@style/Quick" android:layout_width="match_parent" android:layout_weight="0" android:layout_marginTop="24dp" android:background="?android:selectableItemBackground" android:text="@fraction/customize" android:textColor="?attr/obTextDim" />
+                <Button android:id="@+id/customize" style="@style/Quick" android:layout_width="match_parent" android:layout_weight="0" android:layout_marginTop="24dp" android:background="?android:selectableItemBackground" android:visibility="gone" android:textColor="?attr/obTextDim" />
             </LinearLayout>
 
             <!-- Made when it is first opened, so that the app starts faster. -->

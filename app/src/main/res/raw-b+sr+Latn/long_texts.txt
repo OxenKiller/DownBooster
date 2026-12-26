@@ -95,6 +95,7 @@ Opciono. Samo ako koristite aplikaciju Shizuku: omogućava DownBooster-u da od n
 Dodajte ih, uklonite ili pomerite. Bez dugmeta Zatvori, dodirnite bilo gde van panela da ga zatvorite.
 Plutajuće dugme, panel zvuka, tasteri za jačinu
 Prijava problema, saveti, pitanja, licenca
+Pomoć kod buke, male jačine i čudnog zvuka
 Broj opsega, sačuvana podešavanja, uvoz, kopiranje
 Dok je aplikacija kojom upravljate otvorena i svira, tasteri menjaju njenu jačinu, a ne jačinu medija. Na 100% pojačavaju medije. Potrebno je da su pojačivač i „Izaberi aplikacije za pojačanje“ uključeni, a najbolje radi sa pristupom korišćenju.
 Prva se otvara pri pokretanju aplikacije. Pojačanje i Podešavanja uvek ostaju.

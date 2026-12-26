@@ -200,6 +200,7 @@ Pływające sterowanie
 Wygląd
 Język, motyw, układ strony, wibracje
 Pomoc i informacje
+Wyraźniejszy dźwięk
 Więcej opcji korektora
 Wybierz i ułóż
 Kolor, światło, tekstura, rozmiar, strona

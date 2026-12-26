@@ -95,6 +95,7 @@ Valgfri. Bare hvis du bruker appen Shizuku: Lar DownBooster be den om endringene
 Legg til, fjern eller flytt dem. Uten Lukk trykker du utenfor panelet for å lukke det.
 Flytende knapp, lydpanel, volumknapper
 Rapporter et problem, tips, spørsmål, lisens
+Hjelp ved støy, lavt volum og rar lyd
 Antall bånd, lagrede forvalg, import, kopiering
 Mens en app du styrer er åpen og spiller, endrer knappene appens eget volum og lar medievolumet være. Ved 100% skrur de opp medievolumet. Krever at forsterkeren og "Velg apper som skal forsterkes" er på, og virker best med tilgang til bruksdata.
 Den første åpnes når du starter appen. Forsterk og Innstillinger blir alltid.

@@ -200,6 +200,7 @@ Comenzi flotante
 Aspect
 Limbă, temă, aranjarea paginii, vibrație
 Ajutor și despre
+Sunet mai clar
 Mai multe opțiuni de egalizator
 Alege și reordonează
 Culoare, lumină, textură, mărime, parte

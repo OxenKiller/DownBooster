@@ -6,6 +6,7 @@ Clearer at a low volume.
 - New boost method: Combined
 - New: "Noisy here?" suggests the clearest setting for the room
 - Headphones: fuller bass with strong boosts
+- Tidier pages
 - Smaller download
 - Fixed: an app with its own preset kept bass that you had switched off
 

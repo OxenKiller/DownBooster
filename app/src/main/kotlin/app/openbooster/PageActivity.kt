@@ -361,11 +361,18 @@ abstract class PageActivity : Activity() {
         choice(parent, R.string.shape_level_title, Leveling.entries.indices.toList(), { Booster.sound.leveling.ordinal },
             { set(Booster.sound.leveled(Leveling.entries[it])) }) { say(Leveling.entries[it].label) }
         val about = note(parent, Booster.sound.leveling.about)
-        val clearer = listOf(toggle(parent, R.string.shape_clearer, { Comfort.clearer }) { Comfort.clearer = it }, note(parent, R.string.shape_clearer_about))
         update(parent) {
             val leveling = Booster.sound.leveling
             about.put(say(leveling.about))
-            for (view in clearer) view.visibility = if (leveling == Leveling.OFF) View.VISIBLE else View.GONE // The others do it anyway.
+            about.visibility = if (leveling == Leveling.OFF) View.GONE else View.VISIBLE // Nothing to explain.
+        }
+    }
+
+    protected fun clearerSwitch(parent: Int) {
+        val clearer = listOf(toggle(parent, R.string.shape_clearer, { Comfort.clearer }) { Comfort.clearer = it }, note(parent, R.string.shape_clearer_about))
+        update(parent) {
+            // Whatever evens out the sound does it anyway.
+            for (view in clearer) view.visibility = if (Booster.sound.inUse.leveling == Leveling.OFF) View.VISIBLE else View.GONE
         }
     }
 

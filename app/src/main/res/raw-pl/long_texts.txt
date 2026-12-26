@@ -95,6 +95,7 @@ Może nie działać: %1$s. Android nadal trzyma efekty sprzed zatrzymania tej ap
 Dodawaj, usuwaj lub przenoś. Bez przycisku Zamknij dotknij gdziekolwiek poza panelem, aby go zamknąć.
 Pływający przycisk, panel dźwięku, przyciski głośności
 Zgłoś problem, wskazówki, pytania, licencja
+Pomoc przy hałasie, małej głośności i dziwnym dźwięku
 Liczba pasm, zapisane presety, import, kopiowanie
 Gdy sterowana przez ciebie aplikacja jest otwarta i gra, przyciski zmieniają jej głośność i nie ruszają głośności multimediów. Przy 100% zwiększają głośność multimediów. Wymaga włączenia wzmocnienia i „Wybieraj aplikacje do wzmocnienia”, a najlepiej działa z dostępem do danych o użyciu.
 Pierwsza otwiera się po uruchomieniu aplikacji. Wzmocnienie i Ustawienia zawsze zostają.

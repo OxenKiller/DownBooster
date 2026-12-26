@@ -200,6 +200,7 @@ Kontrol mengambang
 Tampilan
 Bahasa, tema, tata letak, getaran
 Bantuan dan tentang
+Suara lebih jelas
 Opsi ekualiser lainnya
 Pilih dan urutkan
 Warna, cahaya, tekstur, ukuran, sisi

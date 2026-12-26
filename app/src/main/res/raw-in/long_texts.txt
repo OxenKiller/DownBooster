@@ -95,6 +95,7 @@ Opsional. Hanya jika Anda memakai aplikasi Shizuku: DownBooster bisa memintanya 
 Tambah, hapus, atau pindahkan. Tanpa Tutup, ketuk di mana saja di luar panel untuk menutupnya.
 Tombol mengambang, panel suara, tombol volume
 Laporkan masalah, tips, pertanyaan, lisensi
+Bantuan untuk bising, volume rendah, dan suara aneh
 Jumlah pita, preset tersimpan, impor, salin
 Saat aplikasi yang Anda kontrol terbuka dan memutar suara, tombol mengubah volumenya sendiri dan membiarkan volume media. Pada 100% tombol menaikkan volume media. Penguatan dan "Pilih aplikasi yang dikuatkan" harus aktif, dan paling baik dengan akses penggunaan.
 Yang pertama terbuka saat aplikasi dimulai. Penguat dan Setelan selalu ada.

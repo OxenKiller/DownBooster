@@ -95,6 +95,7 @@ Valgfri. Kun hvis du bruger appen Shizuku: Lader DownBooster bede den om de ænd
 Tilføj, fjern eller flyt dem. Uden Luk kan du trykke uden for panelet for at lukke det.
 Flydende knap, lydpanel, lydstyrkeknapper
 Rapportér et problem, tips, spørgsmål, licens
+Hjælp ved støj, lav lydstyrke og mærkelig lyd
 Antal bånd, gemte forvalg, import, kopiering
 Mens en app, du styrer, er åben og afspiller, ændrer knapperne dens egen lydstyrke og lader medielydstyrken være. Ved 100% skruer de op for medielydstyrken. Kræver, at forstærkeren og "Vælg apps, der skal forstærkes" er slået til, og virker bedst med adgang til brugsdata.
 Den første åbnes, når du starter appen. Forstærk og Indstillinger bliver altid.

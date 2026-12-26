@@ -95,6 +95,7 @@ Facoltativa. Solo se usi l'app Shizuku: permette a DownBooster di chiederle le m
 Aggiungili, rimuovili o spostali. Senza Chiudi, tocca fuori dal pannello per chiuderlo.
 Pulsante mobile, pannello audio, tasti volume
 Segnala un problema, consigli, domande, licenza
+Aiuto per rumore, volume basso e suono strano
 Numero di bande, preset salvati, importa, copia
 Mentre un'app che controlli è aperta e in riproduzione, i tasti cambiano il suo volume e lasciano stare quello multimediale. Al 100% alzano il volume multimediale. Servono l'amplificazione e "Scegli le app da amplificare" attivi, e funziona meglio con l'accesso ai dati di utilizzo.
 La prima si apre all'avvio dell'app. Amplifica e Impostazioni restano sempre.

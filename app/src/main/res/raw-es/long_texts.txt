@@ -95,6 +95,7 @@ Es posible que %1$s no funcione: Android retiene efectos de antes de que se cerr
 Añádelos, quítalos o muévelos. Sin Cerrar, toca fuera del panel para cerrarlo.
 Botón flotante, panel de sonido, teclas de volumen
 Informar de un problema, consejos, preguntas, licencia
+Ayuda con ruido, volumen bajo o sonido raro
 Número de bandas, preajustes guardados, importar, copiar
 Mientras una app que controlas está abierta y suena, las teclas cambian su propio volumen y no el multimedia. Al 100% suben el volumen multimedia. Requiere el refuerzo y "Elegir qué apps reforzar" activados, y funciona mejor con acceso de uso.
 La primera se abre al iniciar la app. Refuerzo y Ajustes siempre se quedan.

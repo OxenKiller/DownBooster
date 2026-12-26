@@ -95,6 +95,7 @@ Pilihan. Hanya jika anda menggunakan apl Shizuku: membolehkan DownBooster memint
 Tambah, alih keluar atau alihkannya. Tanpa Tutup, ketik di mana-mana di luar panel untuk menutupnya.
 Butang terapung, panel bunyi, kekunci kelantangan
 Laporkan isu, petua, soalan, lesen
+Bantuan untuk bising, kelantangan rendah dan bunyi pelik
 Bilangan jalur, pratetap disimpan, import, salin
 Semasa apl yang anda kawal terbuka dan bermain, kekunci mengubah kelantangannya sendiri dan tidak menyentuh kelantangan media. Pada 100%, ia menaikkan kelantangan media. Memerlukan penguat dan "Pilih apl untuk dikuatkan" dihidupkan, dan paling baik dengan akses penggunaan.
 Yang pertama dibuka apabila anda memulakan apl. Penguat dan Tetapan sentiasa kekal.

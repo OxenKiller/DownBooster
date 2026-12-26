@@ -89,19 +89,17 @@ abstract class EqPage : BoostPage() {
         part.removeView(ears)
         part.addView(ears, 0)
 
-        val tools = row(part)
-        val undo = small(tools, R.fraction.undo) { restore(EqHistory.undo()) }
-        val redo = small(tools, R.string.redo) { restore(EqHistory.redo()) }
-        small(tools, R.string.curve_tools) { openTools() }.apply { (layoutParams as LinearLayout.LayoutParams).weight = 1.8f }
+        // Below everything that is tapped again and again, as it comes and goes.
+        val page = findViewById<ViewGroup>(R.id.page_eq)
+        val steps = row(page)
+        val undo = small(steps, R.fraction.undo) { restore(EqHistory.undo()) }
+        val redo = small(steps, R.string.redo) { restore(EqHistory.redo()) }
+        page.removeView(steps)
+        page.addView(steps, page.indexOfChild(findViewById(R.id.eq_voices)))
         val comparing = button(part.id, { compared?.let { say(R.string.compared_with, it.first) }.orEmpty() }, { Booster.sound.eqOn }) { comparedMenu() }
         val warning = note(part.id, R.string.warn_jump)
         warning.accessibilityLiveRegion = View.ACCESSIBILITY_LIVE_REGION_POLITE
-        // Right below the curve and its buttons, and usable while the equalizer is off, which it can turn on.
-        val page = findViewById<ViewGroup>(R.id.page_eq)
-        val guided = button(page.id, { say(R.string.guided_open) }) { open(GuidedActivity::class.java) }
-        page.removeView(guided)
-        page.addView(guided, page.indexOfChild(findViewById(R.id.eq_voices)))
-        guided.visibility = if (Booster.eqBands == null) View.GONE else View.VISIBLE
+        warning.setOnClickListener { openTools() } // It names one of them.
 
         updates += update@{
             val bands = Booster.eqBands ?: return@update
@@ -116,6 +114,7 @@ abstract class EqPage : BoostPage() {
             undo.isEnabled = sound.eqOn && EqHistory.canUndo
             redo.isEnabled = sound.eqOn && EqHistory.canRedo
             for (step in listOf(undo, redo)) step.alpha = if (step.isEnabled) 1f else 0.4f
+            steps.visibility = if (undo.isEnabled || redo.isEnabled) View.VISIBLE else View.GONE
             ears.visibility = if (split) View.VISIBLE else View.GONE
             left.isSelected = !editsRight
             right.isSelected = editsRight
@@ -192,7 +191,7 @@ abstract class EqPage : BoostPage() {
             .showHere()
     }
 
-    private fun openTools() = menu(R.string.curve_tools, listOfNotNull(
+    protected fun openTools() = menu(R.string.curve_tools, listOfNotNull(
         R.string.tool_explain to ::explain,
         R.string.tool_compare to { chooseCurve(R.string.tool_compare) { name, eq -> compared = name to eq; show() } },
         R.string.tool_recent to ::chooseRecent,

@@ -200,6 +200,7 @@ Lebegő vezérlők
 Megjelenés
 Nyelv, téma, elrendezés, rezgés
 Súgó és névjegy
+Tisztább hang
 További hangszínbeállítások
 Kiválasztás és átrendezés
 Szín, fény, textúra, méret, oldal

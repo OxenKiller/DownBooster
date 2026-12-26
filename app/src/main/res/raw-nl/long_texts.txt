@@ -95,6 +95,7 @@ Optioneel. Alleen als je de app Shizuku gebruikt: laat DownBooster die vragen om
 Voeg toe, verwijder of verplaats ze. Zonder Sluiten tik je ergens buiten het paneel om het te sluiten.
 Zwevende knop, geluidspaneel, volumeknoppen
 Probleem melden, tips, vragen, licentie
+Hulp bij lawaai, laag volume en vreemd geluid
 Aantal banden, opgeslagen presets, importeren, kopiëren
 Terwijl een app die je bedient open is en speelt, veranderen de knoppen het volume van die app en blijft het mediavolume gelijk. Bij 100% verhogen ze het mediavolume. Hiervoor moeten de versterking en "Apps kiezen om te versterken" aan staan, en het werkt het best met toegang tot gebruiksgegevens.
 De eerste opent als je de app start. Versterking en Instellingen blijven altijd.

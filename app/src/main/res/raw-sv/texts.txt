@@ -200,6 +200,7 @@ Flytande kontroller
 Utseende
 Språk, tema, sidlayout, vibration
 Hjälp och om
+Klarare ljud
 Fler equalizeralternativ
 Välj och ordna
 Färg, ljus, struktur, storlek, sida

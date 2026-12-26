@@ -200,6 +200,7 @@ Kayan denetimler
 Görünüm
 Dil, tema, sayfa düzeni, titreşim
 Yardım ve hakkında
+Daha net ses
 Diğer ekolayzer seçenekleri
 Seç ve sırala
 Renk, ışık, doku, boyut, taraf

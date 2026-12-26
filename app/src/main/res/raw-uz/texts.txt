@@ -200,6 +200,7 @@ Suzuvchi boshqaruv
 Koʻrinish
 Til, mavzu, sahifa joylashuvi, tebranish
 Yordam va ilova haqida
+Tiniqroq ovoz
 Boshqa ekvalayzer sozlamalari
 Tanlash va tartiblash
 Rang, nur, tekstura, oʻlcham, tomon

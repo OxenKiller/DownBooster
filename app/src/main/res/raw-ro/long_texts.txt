@@ -95,6 +95,7 @@ Opțional. Doar dacă folosești aplicația Shizuku: DownBooster îi poate cere 
 Adaugă-le, elimină-le sau mută-le. Fără Închide, atinge oriunde în afara panoului pentru a-l închide.
 Buton flotant, panou de sunet, butoane de volum
 Raportează o problemă, sfaturi, întrebări, licență
+Ajutor la zgomot, volum mic și sunet ciudat
 Număr de benzi, presetări salvate, import, copiere
 Cât timp o aplicație pe care o controlezi e deschisă și redă, butoanele îi schimbă volumul propriu și nu ating volumul media. La 100% ridică volumul media. Amplificarea și „Alege aplicațiile de amplificat” trebuie să fie pornite; merge cel mai bine cu acces la utilizare.
 Prima se deschide la pornirea aplicației. Amplificare și Setări rămân mereu.

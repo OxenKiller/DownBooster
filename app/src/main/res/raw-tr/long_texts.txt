@@ -95,6 +95,7 @@ Telefonu USB hata ayıklama ile bir bilgisayara bağlayıp bunu orada çalışt�
 Ekleyin, kaldırın veya taşıyın. Kapat düğmesi yoksa paneli kapatmak için dışında bir yere dokunun.
 Kayan düğme, ses paneli, ses tuşları
 Sorun bildir, ipuçları, sorular, lisans
+Gürültü, düşük ses ve tuhaf ses için yardım
 Bant sayısı, kayıtlı ayarlar, içe aktarma, kopyalama
 Yönettiğiniz bir uygulama açıkken ve çalarken tuşlar onun sesini değiştirir, medya sesine dokunmaz. %100'de medya sesini yükseltir. Güçlendirmenin ve "Güçlendirilecek uygulamaları seç" ayarının açık olması gerekir; en iyi kullanım erişimiyle çalışır.
 İlki uygulamayı başlattığınızda açılır. Güçlendirme ve Ayarlar her zaman kalır.
