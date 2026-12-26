@@ -204,8 +204,8 @@ En fil indeholder farverne og billederne til drejeknapper og spektrum. En fil me
 Det erstatter det tema, du selv har lavet.
 Appikon, firben
 Startskærmen skal måske bruge et øjeblik. Hvis du selv har lagt ikonet der, skal du måske lægge det der igen.
-Bor under siden Forstærk og går derhen, hvor din forstærkning er. Det sover, mens forstærkeren er slået fra, og beskytter ørerne, når forstærkningen er meget høj. Det danser også som billede af spektret og sidder på lydpanelet. Hvert tema har sit eget firben.
-Alle billeder følger musikken, som den er før forstærkningen. “Top og gennemsnit”, “Viser”, “Vulkan” og “Dansende firben” viser, hvor høj den er, de andre dens dybe og høje toner.
+Bor under siden Forstærk og går derhen, hvor din forstærkning er. Det sover, mens forstærkeren er slået fra, og beskytter ørerne, når forstærkningen er meget høj. Hvert tema har sit eget firben.
+Alle billeder følger musikken, som den er før forstærkningen.
 Til serier, hvor tale kommer først
 Til spil: mindre rumlen, mere af det område, hvor fodtrin ligger
 Til regn og andre lyde at falde i søvn til, uden hvisen
@@ -213,7 +213,6 @@ Afslappet, når intet skal overdøves
 Fjerner noget af koppens hule lyd
 Giver klarhed tilbage, når højttaleren er dækket
 Giver klarhed tilbage, som et cover tager
-Op ad, med en lillebitte højttaler i loftet
 Intet fundet. Prøv et andet ord, fx bas, varm, klar eller blød.
 Slå forstærkeren til først. Så kan du høre et forvalg uden at vælge det.
 Sæt også bas, virtualizer og Tydelige stemmer, som de er nu
@@ -421,8 +420,6 @@ Et kort stykke musik lavet af appen afspilles igen og igen. Alle versioner er om
 Hver hovedtelefon eller højttaler har sin egen lyd. Sammenlign to af dem her. Du hører deres equalizer, bas og dybbas på det, der er forbundet nu, ikke selve hovedtelefonerne.
 Kun én enhed har sin egen lyd indtil videre. Forbind en anden, og ændr dens lyd.
 %1$s: bas %2$d%%, dybbas %3$d%%, surround %4$d%%
-En jævn lyd til afslapning, med timer
-Kun til velvære. Det er ikke en behandling mod søvnproblemer, ringen for ørerne eller andet. Hold den lav. Den stopper, når du forlader skærmen, og toner ud, når tiden er gået.
 Den udgang, der bruges, og hvad Android fortæller om den
 Den normale frekvens hører til telefonens hovedudgang. Android fortæller ikke apps, med hvilken frekvens eller kvalitet Bluetooth reelt sender.
 Vælg den del, du vil beholde. Den gemmes som en ny optagelse, og originalen bliver.

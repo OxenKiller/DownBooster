@@ -475,31 +475,18 @@ Estilo dos dials
 Padrão
 Anel fino
 Néon
-Lagarto enrolado
-Tubo brilhante
 Imagem do espectro
 Barras
 Onda
 Pontos
-Lâmpada de lava
-Cidade à noite
-Sonar
 Pico e média
 Ponteiro
-Vulcão
-Lagarto dançante
-Orquestra de lagartos
-Panela fervendo
-Chefão
-Clima
-SILÊNCIO
 Pico
 Média
 Música
 Fala, filmes e jogos
 Lugares e situações
 Efeitos sonoros
-Só por diversão
 Podcast
 Fala mais clara, menos ronco
 Audiolivro
@@ -529,20 +516,6 @@ Quarto ao lado
 Como se a música tocasse atrás de uma parede
 Debaixo d'água
 Como se você estivesse debaixo d'água
-Volume de pai
-"Abaixa isso!"
-Biblioteca
-Shhh.
-Elevador
-Mercúrio
-Vênus
-Terra
-Marte
-Júpiter
-Saturno
-Urano
-Netuno
-Inventado. Ninguém ouviu música lá.
 Sem ícone
 Fones
 Alto-falante
@@ -568,7 +541,6 @@ Para fones
 Minha ordem
 Último uso
 Favoritas
-Predefinição do dia
 Minhas predefinições
 Arquivados
 Mais sobre %1$s
@@ -893,12 +865,6 @@ Segundo
 Tocar o primeiro
 Tocar o segundo
 %1$s: equalizador desligado
-Ruído suave
-Tipo
-Profundo, como vento distante
-Uniforme, como chuva
-Brilhante, como cachoeira
-Parar após
 Para onde vai o som
 Tocando em: %1$s
 Taxa de amostragem usual do Android: %1$s

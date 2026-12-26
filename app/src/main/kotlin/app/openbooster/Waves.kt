@@ -1,7 +1,6 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 package app.openbooster
 
-import java.util.Random
 import kotlin.math.abs
 import kotlin.math.exp
 import kotlin.math.ln
@@ -104,52 +103,6 @@ class SideWave(private val left: Boolean, private val right: Boolean) : Wave {
     private companion object {
         const val NOTE = RATE * 45 / 100
         val HZ = listOf(523.25, 659.25, 783.99)
-    }
-}
-
-enum class Noise(val label: Int) {
-    SOFT(R.string.tools_noise_soft), RAIN(R.string.tools_noise_rain), HISS(R.string.tools_noise_hiss)
-}
-
-/** Steady noise that is different on both sides. */
-class NoiseWave(@Volatile var kind: Noise, @Volatile override var levelDb: Float) : Leveled {
-    /** Counts down to silence, or null to go on. In samples. */
-    @Volatile var left: Long? = null
-    override val fadeInMs get() = 2000
-    private val level = Smooth()
-    private val random = Random()
-    private val sides = List(2) { FloatArray(5) }
-    private val parts = FloatArray(Noise.entries.size)
-    private val mix = List(Noise.entries.size) { Smooth(if (it == kind.ordinal) 1f else 0f) }
-
-    override fun fill(out: FloatArray): Boolean {
-        val target = amplitude(levelDb)
-        for (i in out.indices step 2) {
-            val remaining = left
-            val ending = if (remaining == null) 1f else (remaining - i / 2).coerceIn(0, FADE).toFloat() / FADE
-            val volume = level.next(target) * ending * ending
-            for (n in mix.indices) parts[n] = mix[n].next(if (n == kind.ordinal) 1f else 0f)
-            for (side in 0..1) {
-                val s = sides[side]
-                val white = random.nextFloat() * 2 - 1
-                // Three slow followers of the noise add up to equal energy in every octave.
-                s[0] = 0.99765f * s[0] + white * 0.0990460f
-                s[1] = 0.96300f * s[1] + white * 0.2965164f
-                s[2] = 0.57000f * s[2] + white * 1.0526913f
-                val pink = s[0] + s[1] + s[2] + white * 0.1848f
-                s[3] += 0.02f * (white - s[3]) // Deep noise, without what is too deep to hear.
-                s[4] += 0.003f * (s[3] - s[4])
-                val deep = s[3] - s[4]
-                out[i + side] = (deep * 5f * parts[0] + pink * 0.18f * parts[1] + white * 0.35f * parts[2]).coerceIn(-1f, 1f) * volume
-            }
-        }
-        val remaining = left ?: return true
-        left = remaining - out.size / 2
-        return remaining > out.size / 2
-    }
-
-    private companion object {
-        const val FADE = 20L * RATE
     }
 }
 

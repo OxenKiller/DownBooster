@@ -33,7 +33,7 @@ object Looks {
         get() = KnobStyle.entries.find { it.name == text("knob") } ?: KnobStyle.PLAIN
         set(value) = save { putString("knob", value.name) }
     var spectrum: SpectrumStyle
-        get() = SpectrumStyle.entries.find { it.name == text("spectrum") && it.available } ?: SpectrumStyle.BARS
+        get() = SpectrumStyle.entries.find { it.name == text("spectrum") } ?: SpectrumStyle.BARS
         set(value) = save { putString("spectrum", value.name) }
     var lizard by switch(false)
 

@@ -475,31 +475,18 @@ Mtindo wa vidhibiti vya duara
 Kawaida
 Pete nyembamba
 Neon
-Mjusi aliyejikunja
-Mrija unaong'aa
 Picha ya masafa
 Pau
 Wimbi
 Nukta
-Taa ya lava
-Jiji usiku
-Sona
 Kilele na wastani
 Sindano
-Volkano
-Mjusi anayecheza dansi
-Okestra ya mijusi
-Sufuria inayochemka
-Pambano na bosi
-Hali ya hewa
-KIMYA
 Kilele
 Wastani
 Muziki
 Maongezi, filamu na michezo
 Mahali na hali
 Madoido ya sauti
-Kwa kujifurahisha tu
 Podikasti
 Maongezi wazi, ngurumo kidogo
 Kitabu cha sauti
@@ -529,20 +516,6 @@ Chumba cha jirani
 Kana kwamba muziki unacheza nyuma ya ukuta
 Chini ya maji
 Kana kwamba uko chini ya maji
-Sauti ya Baba
-"Punguza hiyo!"
-Mkutubi
-Shhh.
-Lifti
-Zebaki
-Zuhura
-Dunia
-Mirihi
-Mshtarii
-Zohali
-Uranus
-Neptuni
-Imebuniwa. Hakuna aliyesikia muziki huko.
 Hakuna aikoni
 Vipokea sauti
 Spika
@@ -568,7 +541,6 @@ Kwa vipokea sauti
 Mpangilio wangu
 Za karibuni
 Vipendwa
-Mpangilio wa leo
 Mipangilio yangu
 Kumbukumbu
 Zaidi kwa %1$s
@@ -893,12 +865,6 @@ Ya pili
 Cheza ya kwanza
 Cheza ya pili
 %1$s: kisawazishi kimezimwa
-Sauti laini ya mvumo
-Aina
-Nzito, kama upepo wa mbali
-Sawia, kama mvua
-Angavu, kama maporomoko ya maji
-Simamisha baada ya
 Sauti inakokwenda
 Inacheza kwenye: %1$s
 Kiwango cha kawaida cha sampuli cha Android: %1$s

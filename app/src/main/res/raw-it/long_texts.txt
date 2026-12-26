@@ -204,8 +204,8 @@ Un file contiene i colori e le immagini di manopole e spettro. Un file con color
 Sostituisce il tema che hai creato.
 Icona, lucertola
 La schermata Home può metterci un attimo. Se avevi messo lì l'icona, forse dovrai rimetterla.
-Vive sotto la pagina Amplifica e cammina fino al tuo livello di amplificazione. Dorme quando l'amplificazione è spenta e si protegge le orecchie quando è molto alta. Balla anche come immagine dello spettro e sta sul pannello audio. Ogni tema ha la sua lucertola.
-Tutte le immagini seguono la musica com'è prima dell'amplificazione. «Picco e media», «Lancetta», «Vulcano» e «Lucertola ballerina» ne mostrano il volume, le altre le note basse e alte.
+Vive sotto la pagina Amplifica e cammina fino al tuo livello di amplificazione. Dorme quando l'amplificazione è spenta e si protegge le orecchie quando è molto alta. Ogni tema ha la sua lucertola.
+Tutte le immagini seguono la musica com'è prima dell'amplificazione.
 Per guardare serie TV, prima il parlato
 Per i giochi: meno rombo, più della zona dei passi
 Per la pioggia e altri suoni per addormentarsi, senza fruscio
@@ -213,7 +213,6 @@ Rilassato, quando non c'è nulla da coprire
 Toglie un po' del suono vuoto della tazza
 Ridà chiarezza quando l'altoparlante è coperto
 Ridà la chiarezza che una custodia toglie
-Si sale, con un altoparlante minuscolo sul soffitto
 Niente trovato. Prova un'altra parola, come bassi, caldo, chiaro o morbido.
 Prima attiva l'amplificazione. Poi potrai ascoltare un preset senza sceglierlo.
 Imposta anche bassi, virtualizzatore e Voci chiare come sono ora
@@ -421,8 +420,6 @@ Un breve brano creato da questa app suona in continuazione. Tutte le versioni ha
 Ogni cuffia o altoparlante ha il suo suono. Confrontane due qui. Senti il loro equalizzatore, bassi e sub-bassi su ciò che è collegato ora, non le cuffie stesse.
 Finora un solo dispositivo ha un suono proprio. Collegane un altro e cambia il suo suono.
 %1$s: bassi %2$d%%, sub-bassi %3$d%%, surround %4$d%%
-Un suono uniforme per rilassarsi, con timer
-Solo per comfort. Non è una cura per disturbi del sonno, acufeni o altro. Tieni il volume basso. Si ferma quando lasci la schermata e sfuma allo scadere del tempo.
 L'uscita in uso e cosa ne dice Android
 La frequenza abituale è quella dell'uscita principale del telefono. Android non dice alle app a quale frequenza o qualità trasmette davvero il Bluetooth.
 Scegli la parte da tenere. Viene salvata come nuova registrazione, e l'originale resta.

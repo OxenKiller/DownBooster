@@ -8,7 +8,6 @@
         <item name="obLine">#00000000</item>
         <item name="obText">#E2E2E2</item>
         <item name="obTextDim">#A0A0A0</item>
-        <item name="obDark">true</item>
         <item name="android:windowBackground">#000000</item>
         <item name="android:statusBarColor">#000000</item>
         <item name="android:navigationBarColor">#000000</item>
@@ -30,7 +29,6 @@
         <item name="obLine">#333333</item>
         <item name="obText">#E2E2E2</item>
         <item name="obTextDim">#A0A0A0</item>
-        <item name="obDark">true</item>
         <item name="android:windowBackground">#000000</item>
         <item name="android:statusBarColor">#000000</item>
         <item name="android:navigationBarColor">#000000</item>
@@ -52,7 +50,6 @@
         <item name="obLine">#00000000</item>
         <item name="obText">#E8E8E8</item>
         <item name="obTextDim">#B4B4B4</item>
-        <item name="obDark">true</item>
         <item name="android:windowBackground">#1C1C1E</item>
         <item name="android:statusBarColor">#1C1C1E</item>
         <item name="android:navigationBarColor">#1C1C1E</item>
@@ -74,7 +71,6 @@
         <item name="obLine">#00000000</item>
         <item name="obText">#DEE6F7</item>
         <item name="obTextDim">#9DABC8</item>
-        <item name="obDark">true</item>
         <item name="android:windowBackground">#070B18</item>
         <item name="android:statusBarColor">#070B18</item>
         <item name="android:navigationBarColor">#070B18</item>
@@ -96,7 +92,6 @@
         <item name="obLine">#00000000</item>
         <item name="obText">#DDEDE4</item>
         <item name="obTextDim">#9CB5A8</item>
-        <item name="obDark">true</item>
         <item name="android:windowBackground">#06100B</item>
         <item name="android:statusBarColor">#06100B</item>
         <item name="android:navigationBarColor">#06100B</item>
@@ -118,7 +113,6 @@
         <item name="obLine">#00000000</item>
         <item name="obText">#EFE2F5</item>
         <item name="obTextDim">#B8A3C4</item>
-        <item name="obDark">true</item>
         <item name="android:windowBackground">#110816</item>
         <item name="android:statusBarColor">#110816</item>
         <item name="android:navigationBarColor">#110816</item>
@@ -140,7 +134,6 @@
         <item name="obLine">#00000000</item>
         <item name="obText">#F1E6DD</item>
         <item name="obTextDim">#BDAA9B</item>
-        <item name="obDark">true</item>
         <item name="android:windowBackground">#120C08</item>
         <item name="android:statusBarColor">#120C08</item>
         <item name="android:navigationBarColor">#120C08</item>
@@ -162,7 +155,6 @@
         <item name="obLine">#00000000</item>
         <item name="obText">#1A1A1A</item>
         <item name="obTextDim">#565656</item>
-        <item name="obDark">false</item>
         <item name="android:windowBackground">#F6F6F7</item>
         <item name="android:statusBarColor">#F6F6F7</item>
         <item name="android:navigationBarColor">#F6F6F7</item>
@@ -184,7 +176,6 @@
         <item name="obLine">#00000000</item>
         <item name="obText">#2A2318</item>
         <item name="obTextDim">#655A47</item>
-        <item name="obDark">false</item>
         <item name="android:windowBackground">#FBF5E9</item>
         <item name="android:statusBarColor">#FBF5E9</item>
         <item name="android:navigationBarColor">#FBF5E9</item>
@@ -206,7 +197,6 @@
         <item name="obLine">#00000000</item>
         <item name="obText">#E8E8E8</item>
         <item name="obTextDim">#B4B4B4</item>
-        <item name="obDark">true</item>
         <item name="android:windowBackground">#1C1C1E</item>
         <item name="android:statusBarColor">#1C1C1E</item>
         <item name="android:navigationBarColor">#1C1C1E</item>
@@ -228,7 +218,6 @@
         <item name="obLine">#00000000</item>
         <item name="obText">#1A1A1A</item>
         <item name="obTextDim">#565656</item>
-        <item name="obDark">false</item>
         <item name="android:windowBackground">#F6F6F7</item>
         <item name="android:statusBarColor">#F6F6F7</item>
         <item name="android:navigationBarColor">#F6F6F7</item>
@@ -250,7 +239,6 @@
         <item name="obLine">@color/own_line</item>
         <item name="obText">@color/own_text</item>
         <item name="obTextDim">@color/own_text_dim</item>
-        <item name="obDark">true</item>
         <item name="android:windowBackground">@color/own_background</item>
         <item name="android:statusBarColor">@color/own_background</item>
         <item name="android:navigationBarColor">@color/own_background</item>
@@ -272,7 +260,6 @@
         <item name="obLine">@color/own_line</item>
         <item name="obText">@color/own_text</item>
         <item name="obTextDim">@color/own_text_dim</item>
-        <item name="obDark">false</item>
         <item name="android:windowBackground">@color/own_background</item>
         <item name="android:statusBarColor">@color/own_background</item>
         <item name="android:navigationBarColor">@color/own_background</item>

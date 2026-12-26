@@ -475,31 +475,18 @@ Kadran stili
 Standart
 İnce halka
 Neon
-Kıvrılmış kertenkele
-Parlayan tüp
 Spektrum görüntüsü
 Çubuklar
 Dalga
 Noktalar
-Lav lambası
-Gece şehir
-Sonar
 Tepe ve ortalama
 İbre
-Yanardağ
-Dans eden kertenkele
-Kertenkele orkestrası
-Kaynayan tencere
-Bölüm sonu canavarı
-Hava durumu
-SESSİZLİK
 Tepe
 Ortalama
 Müzik
 Konuşma, film ve oyun
 Yerler ve durumlar
 Ses efektleri
-Sırf eğlence
 Podcast
 Daha net konuşma, daha az gümbürtü
 Sesli kitap
@@ -529,20 +516,6 @@ Yan oda
 Müzik duvarın arkasında çalıyormuş gibi
 Su altı
 Suyun altındaymışsınız gibi
-Baba sesi
-"Kıs şunu!"
-Kütüphaneci
-Şşşt.
-Asansör
-Merkür
-Venüs
-Dünya
-Mars
-Jüpiter
-Satürn
-Uranüs
-Neptün
-Uydurma. Orada kimse müzik duymadı.
 Simgesiz
 Kulaklık
 Hoparlör
@@ -568,7 +541,6 @@ Kulaklık için
 Benim sıram
 Son kullanılan
 Favoriler
-Günün hazır ayarı
 Hazır ayarlarım
 Arşiv
 %1$s için diğer seçenekler
@@ -893,12 +865,6 @@ Birinci
 Birinciyi oynat
 İkinciyi oynat
 %1$s: ekolayzer kapalı
-Yumuşak gürültü
-Tür
-Derin, uzaktaki rüzgâr gibi
-Dengeli, yağmur gibi
-Parlak, şelale gibi
-Şu süre sonunda dur
 Ses nereye gidiyor
 Şurada çalıyor: %1$s
 Android'in olağan örnekleme hızı: %1$s

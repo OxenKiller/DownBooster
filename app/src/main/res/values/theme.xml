@@ -14,7 +14,6 @@
     <attr name="obTrack" format="color" />
     <attr name="obLine" format="color" />
     <attr name="obOnAccent" format="color" />
-    <attr name="obDark" format="boolean" />
 
     <!-- What the system shows while the app starts; Theme.kt applies the chosen one. -->
     <style name="AppTheme" parent="BlackTheme" />

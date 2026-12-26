@@ -475,31 +475,18 @@ Stilul cadranelor
 Standard
 Inel subțire
 Neon
-Șopârlă încolăcită
-Tub luminos
 Imaginea spectrului
 Bare
 Val
 Puncte
-Lampă cu lavă
-Oraș noaptea
-Sonar
 Vârf și medie
 Ac
-Vulcan
-Șopârla dansatoare
-Orchestra șopârlelor
-Oală în clocot
-Lupta cu șeful
-Vremea
-TĂCERE
 Vârf
 Medie
 Muzică
 Vorbire, filme și jocuri
 Locuri și situații
 Efecte sonore
-Doar de distracție
 Podcast
 Vorbire mai clară, mai puțin huruit
 Carte audio
@@ -529,20 +516,6 @@ Camera de alături
 Ca și cum muzica s-ar auzi de după un perete
 Sub apă
 Ca și cum ai fi sub apă
-Volumul tatei
-„Dă mai încet!”
-Bibliotecar
-Șșșt.
-Lift
-Mercur
-Venus
-Pământ
-Marte
-Jupiter
-Saturn
-Uranus
-Neptun
-Inventat. Nimeni n-a auzit muzică acolo.
 Fără pictogramă
 Căști
 Difuzor
@@ -568,7 +541,6 @@ Pentru căști
 Ordinea mea
 Ultima folosire
 Favorite
-Presetarea zilei
 Presetările mele
 Arhivă
 Mai multe pentru %1$s
@@ -893,12 +865,6 @@ Al doilea
 Redă primul
 Redă al doilea
 %1$s: egalizator oprit
-Zgomot moale
-Tip
-Grav, ca vântul în depărtare
-Egal, ca ploaia
-Luminos, ca o cascadă
-Oprește după
 Unde ajunge sunetul
 Redare pe: %1$s
 Rata de eșantionare obișnuită a Android: %1$s

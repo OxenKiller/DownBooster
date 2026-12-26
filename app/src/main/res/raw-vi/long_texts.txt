@@ -204,8 +204,8 @@ Tệp chứa màu và hình cho núm và phổ âm. Tệp có màu làm che mấ
 Việc này thay giao diện bạn tự tạo.
 Biểu tượng, thằn lằn
 Màn hình chính có thể cần một lúc. Nếu bạn tự đặt biểu tượng ở đó, có thể phải đặt lại.
-Sống bên dưới trang Khuếch đại và đi đến chỗ mức khuếch đại của bạn. Nó ngủ khi khuếch đại tắt, và che tai khi khuếch đại rất cao. Nó còn nhảy múa làm hình phổ âm và ngồi trên bảng âm thanh. Mỗi giao diện có một chú thằn lằn riêng.
-Mọi hình đều theo nhạc như trước khi khuếch đại. “Đỉnh và trung bình”, “Kim”, “Núi lửa” và “Thằn lằn nhảy múa” cho thấy độ to, các hình khác cho thấy nốt trầm và cao.
+Sống bên dưới trang Khuếch đại và đi đến chỗ mức khuếch đại của bạn. Nó ngủ khi khuếch đại tắt, và che tai khi khuếch đại rất cao. Mỗi giao diện có một chú thằn lằn riêng.
+Mọi hình đều theo nhạc như trước khi khuếch đại.
 Để xem chương trình TV, ưu tiên lời nói
 Cho game: bớt rền, rõ hơn dải có tiếng bước chân
 Cho tiếng mưa và âm thanh dễ ngủ, không bị xì
@@ -213,7 +213,6 @@ Thư thái, khi không cần át đi thứ gì
 Bớt đi phần tiếng rỗng của cái cốc
 Lấy lại độ rõ khi loa bị che
 Lấy lại độ rõ mà ốp làm mất
-Đang đi lên, với chiếc loa tí hon trên trần
 Không tìm thấy gì. Thử từ khác, ví dụ trầm, ấm, rõ hoặc êm.
 Hãy bật khuếch đại trước. Sau đó bạn có thể nghe mẫu mà không cần chọn.
 Đặt cả âm trầm, âm vòm và Giọng nói rõ như hiện tại
@@ -421,8 +420,6 @@ Một đoạn nhạc ngắn do ứng dụng tạo phát lặp lại. Mọi phiê
 Mỗi tai nghe hoặc loa giữ âm thanh riêng. So sánh hai cái ở đây. Bạn nghe bộ chỉnh âm, âm trầm và siêu trầm của chúng trên thiết bị đang kết nối, không phải chính tai nghe đó.
 Mới chỉ có một thiết bị có âm thanh riêng. Hãy kết nối thiết bị khác và đổi âm thanh của nó.
 %1$s: trầm %2$d%%, siêu trầm %3$d%%, âm vòm %4$d%%
-Âm đều để thư giãn, có hẹn giờ
-Chỉ để dễ chịu. Đây không phải cách điều trị mất ngủ, ù tai hay bất cứ điều gì khác. Giữ âm nhỏ. Nó dừng khi bạn rời màn hình này, và nhỏ dần khi hết giờ.
 Đầu ra đang dùng và những gì Android cho biết về nó
 Tần số thường dùng thuộc đầu ra chính của điện thoại. Android không cho ứng dụng biết Bluetooth thực sự gửi ở tần số hay chất lượng nào.
 Chọn phần muốn giữ. Nó được lưu thành bản ghi mới, bản gốc vẫn còn.

@@ -475,31 +475,18 @@ Stil točkića
 Standardni
 Tanak prsten
 Neon
-Sklupčani gušter
-Svetleća cev
 Slika spektra
 Trake
 Talas
 Tačke
-Lava lampa
-Grad noću
-Sonar
 Vrh i prosek
 Kazaljka
-Vulkan
-Gušter plesač
-Orkestar guštera
-Lonac koji vri
-Borba s bosom
-Vreme
-TIŠINA
 Vrh
 Prosek
 Muzika
 Govor, filmovi i igre
 Mesta i situacije
 Zvučni efekti
-Samo za zabavu
 Podkast
 Jasniji govor, manje tutnjave
 Audio-knjiga
@@ -529,20 +516,6 @@ Susedna soba
 Kao da muzika svira iza zida
 Pod vodom
 Kao da ste pod vodom
-Tatina jačina
-„Smanji to!“
-Bibliotekar
-Pssst.
-Lift
-Merkur
-Venera
-Zemlja
-Mars
-Jupiter
-Saturn
-Uran
-Neptun
-Izmišljeno. Tamo niko nije čuo muziku.
 Bez ikone
 Slušalice
 Zvučnik
@@ -568,7 +541,6 @@ Za slušalice
 Moj redosled
 Nedavno korišćena
 Omiljena
-Podešavanje dana
 Moja podešavanja
 Arhiva
 Još za: %1$s
@@ -893,12 +865,6 @@ Drugi
 Pusti prvi
 Pusti drugi
 %1$s: ekvilajzer isključen
-Mek šum
-Vrsta
-Duboko, kao daleki vetar
-Ravnomerno, kao kiša
-Svetlo, kao vodopad
-Zaustavi posle
 Kuda ide zvuk
 Svira na: %1$s
 Uobičajena frekvencija uzorkovanja Android-a: %1$s

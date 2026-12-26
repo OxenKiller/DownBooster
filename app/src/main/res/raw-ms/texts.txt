@@ -475,31 +475,18 @@ Gaya dail
 Standard
 Gelang nipis
 Neon
-Cicak bergelung
-Tiub bercahaya
 Gambar spektrum
 Bar
 Gelombang
 Titik
-Lampu lava
-Bandar waktu malam
-Sonar
 Puncak dan purata
 Jarum
-Gunung berapi
-Cicak menari
-Orkestra cicak
-Periuk mendidih
-Lawan bos
-Cuaca
-SUNYI
 Puncak
 Purata
 Muzik
 Pertuturan, filem dan permainan
 Tempat dan situasi
 Kesan bunyi
-Sekadar suka-suka
 Podcast
 Pertuturan lebih jelas, kurang gemuruh
 Buku audio
@@ -529,20 +516,6 @@ Bilik sebelah
 Seolah-olah muzik dimainkan di sebalik dinding
 Dalam air
 Seolah-olah anda di dalam air
-Kelantangan Ayah
-"Perlahankan tu!"
-Pustakawan
-Syyy.
-Lif
-Utarid
-Zuhrah
-Bumi
-Marikh
-Musytari
-Zuhal
-Uranus
-Neptun
-Rekaan semata. Belum ada orang dengar muzik di sana.
 Tiada ikon
 Fon kepala
 Pembesar suara
@@ -568,7 +541,6 @@ Untuk fon kepala
 Susunan saya
 Terakhir diguna
 Kegemaran
-Pratetap hari ini
 Pratetap saya
 Arkib
 Lagi untuk %1$s
@@ -893,12 +865,6 @@ Kedua
 Main yang pertama
 Main yang kedua
 %1$s: ekualiser mati
-Desir lembut
-Jenis
-Dalam, seperti angin jauh
-Sekata, seperti hujan
-Cerah, seperti air terjun
-Berhenti selepas
 Ke mana bunyi pergi
 Dimainkan pada: %1$s
 Kadar sampel biasa Android: %1$s

@@ -475,31 +475,18 @@ Styl pokręteł
 Standardowy
 Cienki pierścień
 Neon
-Zwinięta jaszczurka
-Świecąca rurka
 Obraz widma
 Słupki
 Fala
 Kropki
-Lampa lawa
-Miasto nocą
-Sonar
 Szczyt i średnia
 Wskazówka
-Wulkan
-Tańcząca jaszczurka
-Orkiestra jaszczurek
-Wrzący garnek
-Walka z bossem
-Pogoda
-CISZA
 Szczyt
 Średnia
 Muzyka
 Mowa, filmy i gry
 Miejsca i sytuacje
 Efekty dźwiękowe
-Dla zabawy
 Podcast
 Wyraźniejsza mowa, mniej dudnienia
 Audiobook
@@ -529,20 +516,6 @@ Pokój obok
 Jakby muzyka grała za ścianą
 Pod wodą
 Jak pod wodą
-Głośność dla taty
-„Ścisz to!”
-Bibliotekarz
-Ćśśś.
-Winda
-Merkury
-Wenus
-Ziemia
-Mars
-Jowisz
-Saturn
-Uran
-Neptun
-Zmyślone. Nikt tam nie słyszał muzyki.
 Bez ikony
 Słuchawki
 Głośnik
@@ -568,7 +541,6 @@ Do słuchawek
 Moja kolejność
 Ostatnio użyte
 Ulubione
-Preset dnia
 Moje presety
 Archiwum
 Więcej: %1$s
@@ -893,12 +865,6 @@ Drugie
 Odtwórz pierwsze
 Odtwórz drugie
 %1$s: korektor wyłączony
-Miękki szum
-Rodzaj
-Głęboki, jak daleki wiatr
-Równy, jak deszcz
-Jasny, jak wodospad
-Zatrzymaj po
 Dokąd idzie dźwięk
 Gra na: %1$s
 Zwykła częstotliwość próbkowania Androida: %1$s

@@ -204,8 +204,8 @@ Un fichier contient les couleurs et les images des cadrans et du spectre. Un fic
 Ceci remplace le thème que vous avez créé.
 Icône, lézard
 L'écran d'accueil peut avoir besoin d'un moment. Si vous y aviez placé l'icône vous-même, il faudra peut-être la replacer.
-Vit sous la page Amplification et marche jusqu'à votre niveau d'amplification. Il dort quand l'amplification est désactivée et protège ses oreilles quand elle est très haute. Il danse aussi comme image du spectre et se pose sur le panneau de son. Chaque thème a son propre lézard.
-Toutes les images suivent la musique telle qu'elle est avant l'amplification. « Crête et moyenne », « Aiguille », « Volcan » et « Lézard danseur » montrent son volume, les autres ses graves et ses aigus.
+Vit sous la page Amplification et marche jusqu'à votre niveau d'amplification. Il dort quand l'amplification est désactivée et protège ses oreilles quand elle est très haute. Chaque thème a son propre lézard.
+Toutes les images suivent la musique telle qu'elle est avant l'amplification.
 Pour regarder des séries, la parole d'abord
 Pour les jeux : moins de grondement, plus de la zone des bruits de pas
 Pour la pluie et autres sons pour s'endormir, sans le sifflement
@@ -213,7 +213,6 @@ Détendu, quand il n'y a rien à couvrir
 Retire un peu du son creux de la tasse
 Redonne de la clarté quand le haut-parleur est couvert
 Redonne la clarté qu'une coque enlève
-Ça monte, avec un minuscule haut-parleur au plafond
 Rien trouvé. Essayez un autre mot, comme basses, chaud, clair ou doux.
 Activez d'abord l'amplification. Vous pourrez alors écouter un préréglage sans le choisir.
 Régler aussi basses, virtualiseur et Voix claires comme maintenant
@@ -421,8 +420,6 @@ Un court morceau créé par cette appli joue en boucle. Toutes les versions ont 
 Chaque casque ou enceinte garde son propre son. Comparez-en deux ici. Vous entendez leur égaliseur, basses et infrabasses sur l'appareil connecté, pas les casques eux-mêmes.
 Un seul appareil a son propre son pour l'instant. Connectez-en un autre et changez son son.
 %1$s : basses %2$d%%, infrabasses %3$d%%, surround %4$d%%
-Un son régulier pour se détendre, avec minuterie
-Seulement pour le confort. Ce n'est pas un traitement des troubles du sommeil, des acouphènes ni d'autre chose. Gardez un volume bas. Il s'arrête quand vous quittez cet écran et s'estompe à la fin du temps.
 La sortie utilisée et ce qu'Android en dit
 La fréquence habituelle est celle de la sortie principale du téléphone. Android n'indique pas aux applis à quelle fréquence ou qualité le Bluetooth transmet vraiment.
 Choisissez la partie à garder. Elle est enregistrée comme nouvel enregistrement, et l'original reste.

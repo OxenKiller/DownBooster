@@ -17,7 +17,7 @@ import kotlin.math.sin
 class Lizard(context: Context, skin: Int? = null) {
     /** [step] moves the legs and the tail, [tongue] and [bow] go from 0 to 1. */
     class Mood(
-        var asleep: Boolean = false, var muffs: Boolean = false, val headphones: Boolean = false,
+        var asleep: Boolean = false, var muffs: Boolean = false,
         var step: Float = 0f, var tongue: Float = 0f, var bow: Float = 0f,
     )
 
@@ -125,11 +125,11 @@ class Lizard(context: Context, skin: Int? = null) {
             fill(0xFF000000.toInt())
             canvas.drawCircle(105.5f, 27f, 1.9f, paint)
         }
-        if (mood.muffs || mood.headphones) {
-            stroke(if (mood.muffs) 3.5f else 2.2f, plain)
+        if (mood.muffs) {
+            stroke(3.5f, plain)
             canvas.drawArc(87f, 13f, 105f, 41f, 180f, 180f, false, paint)
             fill(plain)
-            if (mood.muffs) canvas.drawRoundRect(82f, 23f, 93f, 38f, 4f, 4f, paint) else canvas.drawCircle(88f, 30f, 5f, paint)
+            canvas.drawRoundRect(82f, 23f, 93f, 38f, 4f, 4f, paint)
         }
         canvas.restore()
     }
@@ -158,11 +158,11 @@ class Lizard(context: Context, skin: Int? = null) {
  * ear protection above the warning level, and likes to be tapped.
  */
 @SuppressLint("ViewConstructor") // Made in code only.
-class LizardView(context: Context, private val high: Int = 64, private val music: Boolean = false) : View(context) {
+class LizardView(context: Context, private val high: Int = 64) : View(context) {
     private val lizard = Lizard(context)
-    private val mood = Lizard.Mood(asleep = true, headphones = music)
+    private val mood = Lizard.Mood(asleep = true)
     /** What it leaves behind after the theme was changed. */
-    private val oldSkin = shownIn?.takeIf { !music && it != lizard.accent && !Stillness.wanted() }?.let { Lizard(context, it) }
+    private val oldSkin = shownIn?.takeIf { it != lizard.accent && !Stillness.wanted() }?.let { Lizard(context, it) }
     private val oldMood = Lizard.Mood(asleep = true)
     private var shed = 0f
     private var shedding: ValueAnimator? = null
@@ -175,7 +175,7 @@ class LizardView(context: Context, private val high: Int = 64, private val music
 
     init {
         contentDescription = context.say(R.string.lizard)
-        if (!music) shownIn = lizard.accent // The panel can have colors of its own.
+        shownIn = lizard.accent
         isFocusable = true
         setOnClickListener {
             if (Stillness.wanted()) return@setOnClickListener

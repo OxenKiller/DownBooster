@@ -475,31 +475,18 @@ Stijl van de draaiknoppen
 Standaard
 Dunne ring
 Neon
-Opgerolde hagedis
-Lichtbuis
 Beeld van het spectrum
 Balken
 Golf
 Stippen
-Lavalamp
-Stad bij nacht
-Sonar
 Piek en gemiddelde
 Naald
-Vulkaan
-Dansende hagedis
-Hagedissenorkest
-Kokende pan
-Eindbaas
-Weer
-STILTE
 Piek
 Gemiddelde
 Muziek
 Spraak, films en spellen
 Plekken en situaties
 Geluidseffecten
-Gewoon voor de lol
 Podcast
 Duidelijkere spraak, minder gerommel
 Luisterboek
@@ -529,20 +516,6 @@ Kamer hiernaast
 Alsof de muziek achter een muur speelt
 Onder water
 Alsof je onder water bent
-Papavolume
-"Zet dat zachter!"
-Bibliotheek
-Sssst.
-Lift
-Mercurius
-Venus
-Aarde
-Mars
-Jupiter
-Saturnus
-Uranus
-Neptunus
-Verzonnen. Niemand heeft daar ooit muziek gehoord.
 Geen pictogram
 Koptelefoon
 Luidspreker
@@ -568,7 +541,6 @@ Voor koptelefoons
 Mijn volgorde
 Laatst gebruikt
 Favorieten
-Preset van de dag
 Mijn presets
 Archief
 Meer voor %1$s
@@ -893,12 +865,6 @@ Tweede
 De eerste afspelen
 De tweede afspelen
 %1$s: equalizer uit
-Zachte ruis
-Soort
-Diep, als verre wind
-Gelijkmatig, als regen
-Helder, als een waterval
-Stoppen na
 Waar het geluid heen gaat
 Speelt op: %1$s
 Gebruikelijke samplefrequentie van Android: %1$s

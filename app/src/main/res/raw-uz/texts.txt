@@ -475,31 +475,18 @@ Regulyatorlar uslubi
 Oddiy
 Ingichka halqa
 Neon
-Gʻujanak kaltakesak
-Yonuvchi naycha
 Spektr rasmi
 Ustunlar
 Toʻlqin
 Nuqtalar
-Lava chirogʻi
-Tungi shahar
-Sonar
 Choʻqqi va oʻrtacha
 Strelka
-Vulqon
-Raqsga tushayotgan kaltakesak
-Kaltakesaklar orkestri
-Qaynayotgan qozon
-Bosh dushman
-Ob-havo
-SUKUNAT
 Choʻqqi
 Oʻrtacha
 Musiqa
 Nutq, film va oʻyinlar
 Joylar va vaziyatlar
 Tovush effektlari
-Shunchaki qiziq uchun
 Podkast
 Aniqroq nutq, kamroq guvillash
 Audiokitob
@@ -529,20 +516,6 @@ Qoʻshni xona
 Musiqa devor ortida chalinayotgandek
 Suv ostida
 Suv ostida turgandek
-Dada ovozi
-"Pasaytiring shuni!"
-Kutubxonachi
-Tsss.
-Lift
-Merkuriy
-Venera
-Yer
-Mars
-Yupiter
-Saturn
-Uran
-Neptun
-Toʻqib chiqarilgan. U yerda hech kim musiqa eshitmagan.
 Belgisiz
 Quloqchin
 Karnay
@@ -568,7 +541,6 @@ Quloqchinlar uchun
 Mening tartibim
 Oxirgi ishlatilgan
 Sevimlilar
-Kun sozlamasi
 Sozlamalarim
 Arxiv
 %1$s uchun boshqa amallar
@@ -893,12 +865,6 @@ Ikkinchi
 Birinchisini ijro etish
 Ikkinchisini ijro etish
 %1$s: ekvalayzer oʻchiq
-Mayin shovqin
-Turi
-Chuqur, uzoqdagi shamoldek
-Bir tekis, yomgʻirdek
-Jarangdor, sharsharadek
-Toʻxtash vaqti
 Tovush qayerga ketadi
 Ijro joyi: %1$s
 Androidning odatiy diskretlash chastotasi: %1$s

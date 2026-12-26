@@ -191,12 +191,10 @@ class PresetSheet(
         val (favorites, others) = all.partition { it.details.favorite }
         val (own, ours) = others.partition { it.own }
         add("favorites", screen.say(R.string.preset_favorites), favorites)
-        if (Presets.daily && !ownOnly) Presets.ofTheDay(screen)?.let { add("daily", screen.say(R.string.preset_daily), listOf(it)) }
         val folders = own.groupBy { it.details.folder }
         add("own", screen.say(R.string.preset_mine), folders[""].orEmpty())
         for (folder in folders.keys.filter { it.isNotEmpty() }.sortedBy { it.lowercase() }) add("folder:$folder", folder, folders.getValue(folder))
-        // Jokes stay closed until somebody wants them.
-        for (shelf in Shelf.entries) add(shelf.name, screen.say(shelf.label), ours.filter { it.shelf == shelf }, open = shelf != Shelf.FUN)
+        for (shelf in Shelf.entries) add(shelf.name, screen.say(shelf.label), ours.filter { it.shelf == shelf })
         add("archive", screen.say(R.string.preset_archive), archived, open = false)
         return rows
     }
@@ -319,10 +317,6 @@ class PresetSheet(
             refresh()
         }
         item(R.string.preset_fade, Presets.fade) { Presets.fade = !Presets.fade }
-        item(R.string.preset_daily, Presets.daily) {
-            Presets.daily = !Presets.daily
-            refresh()
-        }
         item(R.string.preset_help) { dialogs.message(R.string.preset_help, R.string.preset_help_text) }
         screen.run { showHere() }
     }

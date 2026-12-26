@@ -7,7 +7,6 @@ enum class Shelf(val label: Int) {
     LISTENING(R.string.preset_shelf_listening),
     PLACES(R.string.preset_shelf_places),
     EFFECTS(R.string.preset_shelf_effects),
-    FUN(R.string.preset_shelf_fun),
 }
 
 /** Our own preset. [key] is how its details are saved, so it must never change. */
@@ -39,18 +38,6 @@ class Ready(val key: String, val shelf: Shelf, val name: Int, val about: Int, pr
             Ready("old_radio", Shelf.EFFECTS, R.string.preset_old_radio, R.string.preset_old_radio_about, -15, -15, -6, 3, 5, -4, -15, -15),
             Ready("next_room", Shelf.EFFECTS, R.string.preset_next_room, R.string.preset_next_room_about, 1, 2, 0, -5, -11, -15, -15, -15),
             Ready("underwater", Shelf.EFFECTS, R.string.preset_underwater, R.string.preset_underwater_about, 0, 1, 2, -9, -15, -15, -15, -15),
-
-            Ready("dad", Shelf.FUN, R.string.preset_dad, R.string.preset_dad_about, -9, -8, -7, -6, -6, -8, -10, -10),
-            Ready("librarian", Shelf.FUN, R.string.preset_librarian, R.string.preset_librarian_about, -15, -14, -13, -12, -12, -12, -14, -15),
-            Ready("elevator", Shelf.FUN, R.string.preset_elevator, R.string.preset_elevator_about, -12, -7, 0, 2, 1, -3, -8, -12),
-            Ready("mercury", Shelf.FUN, R.string.preset_mercury, R.string.preset_planet_about, -6, -5, -3, 0, 2, 4, 5, 5),
-            Ready("venus", Shelf.FUN, R.string.preset_venus, R.string.preset_planet_about, 2, 4, 4, 2, 0, -3, -6, -8),
-            Ready("earth", Shelf.FUN, R.string.preset_earth, R.string.preset_planet_about, 1, 1, 0, 0, 1, 1, 0, 1),
-            Ready("mars", Shelf.FUN, R.string.preset_mars, R.string.preset_planet_about, -3, 0, 2, 1, -2, -5, -8, -10),
-            Ready("jupiter", Shelf.FUN, R.string.preset_jupiter, R.string.preset_planet_about, 7, 6, 3, 0, -1, -1, 0, 1),
-            Ready("saturn", Shelf.FUN, R.string.preset_saturn, R.string.preset_planet_about, 4, 2, -2, 2, -2, 2, 4, 3),
-            Ready("uranus", Shelf.FUN, R.string.preset_uranus, R.string.preset_planet_about, 0, -3, 3, -3, 3, -3, 3, 0),
-            Ready("neptune", Shelf.FUN, R.string.preset_neptune, R.string.preset_planet_about, 5, 3, 0, -3, -4, -4, -3, -1),
         )
     }
 }

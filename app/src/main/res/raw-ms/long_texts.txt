@@ -204,8 +204,8 @@ Satu fail menyimpan warna serta gambar untuk dail dan spektrum. Fail dengan warn
 Ini menggantikan tema yang anda buat sendiri.
 Ikon apl, cicak
 Skrin utama mungkin perlu masa sekejap. Jika anda sendiri meletakkan ikon di situ, anda mungkin perlu meletakkannya semula.
-Tinggal di bawah halaman Penguat dan berjalan ke tempat penguatan anda. Ia tidur semasa penguat mati, dan melindungi telinganya apabila penguatan sangat tinggi. Ia juga menari sebagai gambar spektrum dan duduk di panel bunyi. Setiap tema ada cicaknya sendiri.
-Semua gambar mengikut muzik sebagaimana sebelum dikuatkan. "Puncak dan purata", "Jarum", "Gunung berapi" dan "Cicak menari" menunjukkan sekuat mana, yang lain menunjukkan not rendah dan tingginya.
+Tinggal di bawah halaman Penguat dan berjalan ke tempat penguatan anda. Ia tidur semasa penguat mati, dan melindungi telinganya apabila penguatan sangat tinggi. Setiap tema ada cicaknya sendiri.
+Semua gambar mengikut muzik sebagaimana sebelum dikuatkan.
 Untuk menonton rancangan TV, pertuturan diutamakan
 Untuk permainan: kurang gemuruh, lebih banyak julat bunyi tapak kaki
 Untuk hujan dan bunyi lain pengantar tidur, tanpa desis
@@ -213,7 +213,6 @@ Santai, apabila tiada apa perlu ditenggelamkan
 Kurangkan sedikit bunyi kosong daripada cawan
 Kembalikan kejelasan apabila pembesar suara tertutup
 Kembalikan kejelasan yang hilang kerana sarung
-Naik ke atas, dengan pembesar suara kecil di siling
 Tiada ditemui. Cuba perkataan lain, seperti bes, hangat, jelas atau lembut.
 Hidupkan penguat dahulu. Kemudian anda boleh dengar pratetap tanpa memilihnya.
 Tetapkan juga bes, virtualizer dan Suara jelas seperti sekarang
@@ -421,8 +420,6 @@ Sekeping muzik pendek buatan apl ini dimainkan berulang kali. Semua versi lebih 
 Setiap fon kepala atau pembesar suara menyimpan bunyi sendiri. Bandingkan dua di sini. Anda dengar ekualiser, bes dan sub-bes mereka pada apa yang disambungkan sekarang, bukan fon kepala itu sendiri.
 Setakat ini hanya satu peranti ada bunyi sendiri. Sambungkan yang lain dan ubah bunyinya.
 %1$s: bes %2$d%%, sub-bes %3$d%%, surround %4$d%%
-Bunyi tetap untuk berehat, dengan pemasa
-Untuk keselesaan sahaja. Ia bukan rawatan untuk masalah tidur, telinga berdesing atau apa-apa lagi. Pasang perlahan. Ia berhenti apabila anda keluar dari skrin ini, dan pudar apabila masa tamat.
 Output yang digunakan dan apa Android beritahu tentangnya
 Kadar biasa milik output utama telefon. Android tidak memberitahu apl pada kadar atau kualiti apa Bluetooth sebenarnya menghantar.
 Pilih bahagian untuk disimpan. Ia disimpan sebagai rakaman baharu, dan yang asal kekal.

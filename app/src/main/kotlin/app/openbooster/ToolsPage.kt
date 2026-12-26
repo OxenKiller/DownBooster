@@ -9,7 +9,7 @@ import kotlin.math.roundToInt
 /** What the cards with sound tools share. Each kind of tool has a file of its own; [ToolsActivity] puts them together. */
 abstract class ToolsPage : SoundActivity() {
     /** What can play besides a [SoundTest]. */
-    protected enum class Play { TONE, HEARING, EYE, PLAIN, PRESET, FIRST, SECOND, CLIP_BEFORE, CLIP_AFTER, NOISE }
+    protected enum class Play { TONE, HEARING, EYE, PLAIN, PRESET, FIRST, SECOND, CLIP_BEFORE, CLIP_AFTER }
 
     protected val sample = Sample()
 

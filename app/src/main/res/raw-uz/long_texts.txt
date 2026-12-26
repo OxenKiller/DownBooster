@@ -204,8 +204,8 @@ Faylda ranglar hamda regulyator va spektr rasmlari boʻladi. Ranglari biror nars
 Bu oʻzingiz yaratgan mavzu oʻrnini egallaydi.
 Ilova belgisi, kaltakesak
 Bosh ekranga biroz vaqt kerak boʻlishi mumkin. Belgini u yerga oʻzingiz qoʻygan boʻlsangiz, qayta qoʻyishingiz kerak boʻlishi mumkin.
-Kuchaytirish sahifasi ostida yashaydi va kuchaytirishingiz turgan joyga yuradi. Kuchaytirgich oʻchiqligida uxlaydi, kuchaytirish juda baland boʻlsa quloqlarini asraydi. U spektr rasmi sifatida raqsga ham tushadi va tovush panelida ham oʻtiradi. Har bir mavzuning oʻz kaltakesagi bor.
-Barcha rasmlar musiqaga uning kuchaytirishdan oldingi holicha ergashadi. “Choʻqqi va oʻrtacha”, “Strelka”, “Vulqon” va “Raqsga tushayotgan kaltakesak” qanchalik balandligini, qolganlari past va yuqori notalarni koʻrsatadi.
+Kuchaytirish sahifasi ostida yashaydi va kuchaytirishingiz turgan joyga yuradi. Kuchaytirgich oʻchiqligida uxlaydi, kuchaytirish juda baland boʻlsa quloqlarini asraydi. Har bir mavzuning oʻz kaltakesagi bor.
+Barcha rasmlar musiqaga uning kuchaytirishdan oldingi holicha ergashadi.
 Serial koʻrish uchun, nutq birinchi oʻrinda
 Oʻyinlar uchun: kamroq guvillash, qadamlar diapazoni kuchliroq
 Yomgʻir va uyquga ketish uchun boshqa tovushlarga, vishillashsiz
@@ -213,7 +213,6 @@ Bosib ketadigan narsa yoʻqligida, xotirjam
 Stakanning boʻsh jarangini biroz kamaytiradi
 Karnay yopilganda tiniqlikni qaytaradi
 Gʻilof olib qoʻygan tiniqlikni qaytaradi
-Yuqoriga chiqyapmiz, shiftda mittigina karnay
 Hech narsa topilmadi. Bas, iliq, aniq yoki mayin kabi boshqa soʻzni sinang.
 Avval kuchaytirgichni yoqing. Keyin sozlamani tanlamasdan tinglashingiz mumkin.
 Bas, virtualizator va Aniq ovozlarni ham hozirgidek qilish
@@ -421,8 +420,6 @@ Shu ilova yaratgan qisqa musiqa qayta-qayta chalinadi. Barcha variantlar taxmina
 Har bir quloqchin yoki karnay oʻz tovushini saqlaydi. Bu yerda ikkitasini taqqoslang. Siz quloqchinlarning oʻzini emas, ularning ekvalayzer, bas va sub-basini hozir ulangan qurilmada eshitasiz.
 Hozircha faqat bitta qurilmaning oʻz tovushi bor. Boshqasini ulab, tovushini oʻzgartiring.
 %1$s: bas %2$d%%, sub-bas %3$d%%, surround %4$d%%
-Dam olish uchun bir tekis tovush, taymer bilan
-Faqat qulaylik uchun. Bu uyqu muammolari, quloq shangʻillashi yoki boshqa narsani davolash emas. Past ovozda qoʻying. Bu ekrandan chiqsangiz toʻxtaydi, vaqt tugaganda asta soʻnadi.
 Ishlatilayotgan chiqish va u haqda Android aytadiganlar
 Odatiy chastota telefonning asosiy chiqishiga tegishli. Android ilovalarga Bluetooth aslida qanday chastota yoki sifatda uzatishini aytmaydi.
 Qoldiriladigan qismni tanlang. U yangi yozuv sifatida saqlanadi, asli ham qoladi.

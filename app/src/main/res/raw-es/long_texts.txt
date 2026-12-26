@@ -204,8 +204,8 @@ Un archivo contiene los colores y las imágenes de diales y espectro. No se acep
 Esto sustituye el tema que creaste.
 Icono, lagarto
 La pantalla de inicio puede tardar un momento. Si colocaste el icono a mano, quizá tengas que colocarlo de nuevo.
-Vive bajo la página de refuerzo y camina hasta donde está tu refuerzo. Duerme con el refuerzo apagado y se protege los oídos cuando está muy alto. También baila como imagen del espectro y se sienta en el panel de sonido. Cada tema tiene su propio lagarto.
-Todas las imágenes siguen la música tal como es antes del refuerzo. «Pico y media», «Aguja», «Volcán» y «Lagarto bailarín» muestran lo fuerte que suena; las demás, sus notas graves y agudas.
+Vive bajo la página de refuerzo y camina hasta donde está tu refuerzo. Duerme con el refuerzo apagado y se protege los oídos cuando está muy alto. Cada tema tiene su propio lagarto.
+Todas las imágenes siguen la música tal como es antes del refuerzo.
 Para ver series, la voz va primero
 Para juegos: menos retumbo, más de la zona de los pasos
 Para lluvia y otros sonidos para dormir, sin siseo
@@ -213,7 +213,6 @@ Relajado, cuando no hay que tapar nada
 Quita parte del sonido hueco del vaso
 Devuelve claridad cuando el altavoz está tapado
 Devuelve la claridad que quita una funda
-Subiendo, con un altavoz diminuto en el techo
 No se encontró nada. Prueba otra palabra, como graves, cálido, claro o suave.
 Activa primero el refuerzo. Luego podrás oír un preajuste sin elegirlo.
 Cambiar también graves, virtualizador y Voces claras como están ahora
@@ -421,8 +420,6 @@ Una pieza corta creada por esta app suena una y otra vez. Todas las versiones so
 Cada auricular o altavoz guarda su propio sonido. Compara dos aquí. Oyes su ecualizador, graves y subgraves en lo que está conectado ahora, no los auriculares en sí.
 Solo un dispositivo tiene sonido propio por ahora. Conecta otro y cambia su sonido.
 %1$s: graves %2$d%%, subgraves %3$d%%, surround %4$d%%
-Un sonido constante para relajarte, con temporizador
-Solo para estar a gusto. No es un tratamiento para problemas de sueño, pitidos en los oídos ni nada más. Mantenlo bajo. Para al salir de esta pantalla y se desvanece al acabar el tiempo.
 La salida en uso y lo que Android dice de ella
 La frecuencia habitual es la de la salida principal del teléfono. Android no dice a las apps con qué frecuencia o calidad envía realmente el Bluetooth.
 Elige la parte que conservar. Se guarda como grabación nueva y la original se queda.

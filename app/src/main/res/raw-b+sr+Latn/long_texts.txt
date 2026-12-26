@@ -204,8 +204,8 @@ Datoteka sadrži boje i slike za točkiće i spektar. Datoteka sa bojama koje bi
 Ovo zamenjuje temu koju ste sami napravili.
 Ikona aplikacije, gušter
 Početnom ekranu može trebati trenutak. Ako ste ikonu tamo sami postavili, možda ćete morati ponovo.
-Živi ispod stranice „Pojačanje“ i šeta do vašeg nivoa pojačanja. Spava dok je pojačivač isključen i čuva uši kad je pojačanje veoma veliko. Takođe pleše kao slika spektra i sedi na panelu zvuka. Svaka tema ima svog guštera.
-Sve slike prate muziku kakva je pre pojačanja. „Vrh i prosek“, „Kazaljka“, „Vulkan“ i „Gušter plesač“ pokazuju koliko je glasna, a ostale njene duboke i visoke note.
+Živi ispod stranice „Pojačanje“ i šeta do vašeg nivoa pojačanja. Spava dok je pojačivač isključen i čuva uši kad je pojačanje veoma veliko. Svaka tema ima svog guštera.
+Sve slike prate muziku kakva je pre pojačanja.
 Za gledanje TV serija, govor je na prvom mestu
 Za igre: manje tutnjave, više opsega u kome su koraci
 Za kišu i druge zvuke za uspavljivanje, bez šištanja
@@ -213,7 +213,6 @@ Opušteno, kad ništa ne treba nadjačati
 Uklanja deo šupljeg zvuka šolje
 Vraća jasnoću kad je zvučnik pokriven
 Vraća jasnoću koju maska oduzima
-Idemo gore, sa sićušnim zvučnikom na plafonu
 Ništa nije pronađeno. Probajte drugu reč, kao bas, toplo, jasno ili meko.
 Prvo uključite pojačivač. Tada možete čuti podešavanje, a da ga ne izaberete.
 Postavi i bas, virtuelizator i „Jasni glasovi“ kako su sada
@@ -421,8 +420,6 @@ Kratko muzičko delo koje je napravila ova aplikacija svira iznova i iznova. Sve
 Svaka slušalica ili zvučnik čuva svoj zvuk. Ovde uporedite dva. Čujete njihov ekvilajzer, bas i duboki bas na onome što je sada povezano, a ne same slušalice.
 Zasad samo jedan uređaj ima svoj zvuk. Povežite drugi i promenite mu zvuk.
 %1$s: bas %2$d%%, duboki bas %3$d%%, saraund %4$d%%
-Ujednačen zvuk za opuštanje, sa tajmerom
-Samo za ugodnost. Nije lek za probleme sa spavanjem, zujanje u ušima ili bilo šta drugo. Neka bude tiho. Staje kad napustite ovaj ekran i utihne kad vreme istekne.
 Izlaz koji se koristi i šta Android kaže o njemu
 Uobičajena frekvencija pripada glavnom izlazu telefona. Android ne govori aplikacijama kojom frekvencijom ili kvalitetom Bluetooth stvarno šalje.
 Izaberite deo koji ostaje. Čuva se kao novi snimak, a original ostaje.

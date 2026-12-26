@@ -475,31 +475,18 @@ Gaya putaran
 Standar
 Cincin tipis
 Neon
-Kadal melingkar
-Tabung menyala
 Gambar spektrum
 Bilah
 Gelombang
 Titik
-Lampu lava
-Kota di malam hari
-Sonar
 Puncak dan rata-rata
 Jarum
-Gunung api
-Kadal menari
-Orkestra kadal
-Panci mendidih
-Lawan bos
-Cuaca
-SUNYI
 Puncak
 Rata-rata
 Musik
 Ucapan, film, dan gim
 Tempat dan situasi
 Efek suara
-Hanya untuk seru-seruan
 Podcast
 Ucapan lebih jelas, gemuruh berkurang
 Buku audio
@@ -529,20 +516,6 @@ Kamar sebelah
 Seakan musik diputar di balik dinding
 Bawah air
 Seakan Anda berada di dalam air
-Volume Ayah
-"Kecilkan itu!"
-Pustakawan
-Ssst.
-Lift
-Merkurius
-Venus
-Bumi
-Mars
-Jupiter
-Saturnus
-Uranus
-Neptunus
-Karangan belaka. Belum ada yang mendengar musik di sana.
 Tanpa ikon
 Headphone
 Speaker
@@ -568,7 +541,6 @@ Untuk headphone
 Urutan saya
 Terakhir dipakai
 Favorit
-Preset hari ini
 Preset saya
 Arsip
 Lainnya untuk %1$s
@@ -893,12 +865,6 @@ Kedua
 Putar yang pertama
 Putar yang kedua
 %1$s: ekualiser nonaktif
-Desau lembut
-Jenis
-Dalam, seperti angin di kejauhan
-Rata, seperti hujan
-Cerah, seperti air terjun
-Berhenti setelah
 Ke mana suara mengalir
 Diputar di: %1$s
 Sample rate biasa Android: %1$s

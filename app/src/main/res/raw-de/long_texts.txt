@@ -204,8 +204,8 @@ Eine Datei enthält die Farben und die Bilder für Drehregler und Spektrum. Eine
 Das ersetzt das Design, das du selbst erstellt hast.
 App-Symbol, Echse
 Der Startbildschirm braucht vielleicht einen Moment. Wenn du das Symbol selbst dort abgelegt hast, musst du es eventuell neu ablegen.
-Wohnt unter der Seite Verstärkung und läuft dorthin, wo deine Verstärkung ist. Sie schläft, während die Verstärkung aus ist, und schützt ihre Ohren bei sehr hoher Verstärkung. Sie tanzt auch als Bild des Spektrums und sitzt auf der Klangleiste. Jedes Design hat seine eigene Echse.
-Alle Bilder folgen der Musik, wie sie vor der Verstärkung ist. „Spitze und Mittelwert“, „Nadel“, „Vulkan“ und „Tanzende Echse“ zeigen, wie laut sie ist, die anderen ihre tiefen und hohen Töne.
+Wohnt unter der Seite Verstärkung und läuft dorthin, wo deine Verstärkung ist. Sie schläft, während die Verstärkung aus ist, und schützt ihre Ohren bei sehr hoher Verstärkung. Jedes Design hat seine eigene Echse.
+Alle Bilder folgen der Musik, wie sie vor der Verstärkung ist.
 Für Serien, Sprache steht vorne
 Für Spiele: weniger Grollen, mehr vom Bereich der Schritte
 Für Regen und andere Klänge zum Einschlafen, ohne Zischen
@@ -213,7 +213,6 @@ Entspannt, wenn nichts übertönt werden muss
 Nimmt etwas vom hohlen Klang der Tasse
 Bringt Klarheit zurück bei verdecktem Lautsprecher
 Bringt Klarheit zurück, die eine Hülle nimmt
-Es geht aufwärts, mit winzigem Lautsprecher in der Decke
 Nichts gefunden. Versuch ein anderes Wort, z. B. Bass, warm, klar oder weich.
 Schalte zuerst die Verstärkung ein. Dann kannst du eine Voreinstellung hören, ohne sie zu wählen.
 Auch Bass, Virtualizer und Klare Stimmen wie jetzt einstellen
@@ -421,8 +420,6 @@ Ein kurzes Musikstück dieser App läuft immer wieder. Alle Versionen sind etwa 
 Jeder Kopfhörer oder Lautsprecher behält seinen Klang. Vergleiche hier zwei. Du hörst Equalizer, Bass und Subbass auf dem, was gerade verbunden ist, nicht die Kopfhörer selbst.
 Bisher hat nur ein Gerät eigenen Klang. Verbinde ein anderes und ändere seinen Klang.
 %1$s: Bass %2$d%%, Subbass %3$d%%, Surround %4$d%%
-Ein gleichmäßiger Klang zum Entspannen, mit Timer
-Nur zum Wohlfühlen. Es ist keine Behandlung für Schlafprobleme, Ohrgeräusche oder sonst etwas. Halt es leise. Es stoppt, wenn du diese Seite verlässt, und wird ausgeblendet, wenn die Zeit um ist.
 Der genutzte Ausgang und was Android darüber sagt
 Die übliche Rate gehört zum Hauptausgang des Handys. Android sagt Apps nicht, mit welcher Rate oder Qualität Bluetooth wirklich sendet.
 Wähle den Teil, der bleiben soll. Er wird als neue Aufnahme gespeichert, und das Original bleibt.

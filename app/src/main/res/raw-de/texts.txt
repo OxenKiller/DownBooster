@@ -475,31 +475,18 @@ Stil der Drehregler
 Standard
 Dünner Ring
 Neon
-Eingerollte Echse
-Leuchtröhre
 Bild des Spektrums
 Balken
 Welle
 Punkte
-Lavalampe
-Stadt bei Nacht
-Sonar
 Spitze und Mittelwert
 Nadel
-Vulkan
-Tanzende Echse
-Echsenorchester
-Kochender Topf
-Endgegner
-Wetter
-STILLE
 Spitze
 Mittelwert
 Musik
 Sprache, Filme und Spiele
 Orte und Situationen
 Soundeffekte
-Nur zum Spaß
 Podcast
 Klarere Sprache, weniger Grollen
 Hörbuch
@@ -529,20 +516,6 @@ Nebenzimmer
 Als liefe die Musik hinter einer Wand
 Unter Wasser
 Als wärst du unter Wasser
-Papa-Lautstärke
-„Mach mal leiser!“
-Bibliothek
-Psst.
-Aufzug
-Merkur
-Venus
-Erde
-Mars
-Jupiter
-Saturn
-Uranus
-Neptun
-Erfunden. Dort hat noch niemand Musik gehört.
 Kein Symbol
 Kopfhörer
 Lautsprecher
@@ -568,7 +541,6 @@ Für Kopfhörer
 Eigene Folge
 Zuletzt genutzt
 Favoriten
-Voreinstellung des Tages
 Meine Voreinstellungen
 Archiv
 Mehr zu %1$s
@@ -893,12 +865,6 @@ Zweite
 Erste abspielen
 Zweite abspielen
 %1$s: Equalizer aus
-Sanftes Rauschen
-Art
-Tief, wie ferner Wind
-Gleichmäßig, wie Regen
-Hell, wie ein Wasserfall
-Stoppen nach
 Wohin der Ton geht
 Wiedergabe über: %1$s
 Übliche Abtastrate von Android: %1$s

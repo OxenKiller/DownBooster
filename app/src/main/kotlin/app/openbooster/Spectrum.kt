@@ -170,11 +170,8 @@ class SpectrumView(context: Context, attrs: AttributeSet?) : View(context, attrs
 
     override fun onDraw(canvas: Canvas) {
         val slot = width / BARS.toFloat()
-        val moving = glide()
-        // Some pictures move by themselves, but only while there is something to hear.
-        val alive = style.alive && !calm && !example && (average > SpectrumPainter.SILENT || drawn.any { it > 0 })
-        if (moving || alive) postInvalidateOnAnimation()
-        if (painter != null) return painter.draw(canvas, width.toFloat(), height.toFloat(), drawn, drawnPeak, drawnAverage, SystemClock.uptimeMillis())
+        if (glide()) postInvalidateOnAnimation()
+        if (painter != null) return painter.draw(canvas, width.toFloat(), height.toFloat(), drawn, drawnPeak, drawnAverage)
         drawn.forEachIndexed { i, h ->
             canvas.drawRect(i * slot + slot * 0.15f, height * (1 - h) - 2, (i + 1) * slot - slot * 0.15f, height.toFloat(), paint)
         }

@@ -41,7 +41,6 @@ class ToolsActivity : ToolsMusic() {
         card("clips", R.string.tools_clips, R.drawable.ic_microphone, R.string.tools_clips_about, ::addClips)
         card("delay", R.string.tools_delay, R.drawable.ic_timer, R.string.tools_delay_about, ::addDelay)
         card("listen", R.string.tools_listen, R.drawable.ic_saved, R.string.tools_listen_about, ::addListen)
-        card("noise", R.string.tools_noise, R.drawable.ic_wave, R.string.tools_noise_about, ::addNoise)
         card("output", R.string.tools_output, R.drawable.ic_volume, R.string.tools_output_about, ::addOutput)
     }
 
@@ -110,33 +109,6 @@ class ToolsActivity : ToolsMusic() {
         handler.post(tick)
         handler.removeCallbacks(waterDone)
         if (mode == Tone.WATER) handler.postDelayed(waterDone, WATER_MS)
-    }
-
-    // Soft noise
-
-    private var noiseKind = Noise.SOFT
-    private var minutes = 15
-    private var noise: NoiseWave? = null
-
-    private fun addNoise(card: Int) {
-        note(card, R.string.tools_noise_hint)
-        playButton(card, Play.NOISE, R.string.tools_start) {
-            val wave = NoiseWave(noiseKind, levelDb)
-            if (minutes > 0) wave.left = minutes * 60L * SoundOut.RATE
-            noise = wave
-            play(Play.NOISE, wave)
-        }
-        choice(card, R.string.tools_noise_kind, Noise.entries.indices.toList(), { noiseKind.ordinal }, {
-            noiseKind = Noise.entries[it]
-            noise?.kind = noiseKind
-            show()
-        }) { say(Noise.entries[it].label) }
-        choice(card, R.string.tools_noise_timer, listOf(5, 15, 30, 60, 0), { minutes }, {
-            minutes = it
-            noise?.left = if (it > 0) it * 60L * SoundOut.RATE else null
-            show()
-        }) { if (it > 0) say(R.string.minutes, it) else say(R.fraction.off) }
-        loudness(card)
     }
 
     // What Android tells about the output

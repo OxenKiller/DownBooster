@@ -475,31 +475,18 @@ Stile delle manopole
 Standard
 Anello sottile
 Neon
-Lucertola arrotolata
-Tubo luminoso
 Immagine dello spettro
 Barre
 Onda
 Punti
-Lampada lava
-Città di notte
-Sonar
 Picco e media
 Lancetta
-Vulcano
-Lucertola ballerina
-Orchestra di lucertole
-Pentola che bolle
-Scontro col boss
-Meteo
-SILENZIO
 Picco
 Media
 Musica
 Parlato, film e giochi
 Luoghi e situazioni
 Effetti sonori
-Per divertimento
 Podcast
 Parlato più chiaro, meno rombo
 Audiolibro
@@ -529,20 +516,6 @@ Stanza accanto
 Come se la musica suonasse dietro un muro
 Sott'acqua
 Come quando si è sott'acqua
-Volume da papà
-«Abbassa quella roba!»
-Biblioteca
-Ssst.
-Ascensore
-Mercurio
-Venere
-Terra
-Marte
-Giove
-Saturno
-Urano
-Nettuno
-Inventato. Lì nessuno ha mai sentito musica.
 Nessuna icona
 Cuffie
 Altoparlante
@@ -568,7 +541,6 @@ Per cuffie
 Il mio ordine
 Ultimo uso
 Preferiti
-Preset del giorno
 I miei preset
 Archivio
 Altro per %1$s
@@ -893,12 +865,6 @@ Secondo
 Riproduci il primo
 Riproduci il secondo
 %1$s: equalizzatore spento
-Rumore morbido
-Tipo
-Grave, come vento lontano
-Uniforme, come la pioggia
-Brillante, come una cascata
-Ferma dopo
 Dove va il suono
 In riproduzione su: %1$s
 Frequenza di campionamento abituale di Android: %1$s

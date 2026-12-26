@@ -475,31 +475,18 @@ Rattarnas stil
 Standard
 Tunn ring
 Neon
-Hoprullad ödla
-Glödande rör
 Spektrumets bild
 Staplar
 Våg
 Prickar
-Lavalampa
-Stad på natten
-Ekolod
 Topp och medel
 Visare
-Vulkan
-Dansande ödla
-Ödleorkester
-Kokande gryta
-Bosstrid
-Väder
-TYSTNAD
 Topp
 Medel
 Musik
 Tal, filmer och spel
 Platser och situationer
 Ljudeffekter
-Bara på skoj
 Podd
 Tydligare tal, mindre muller
 Ljudbok
@@ -529,20 +516,6 @@ Rummet intill
 Som om musiken spelades bakom en vägg
 Under vattnet
 Som om du var under vattnet
-Pappavolym
-”Sänk det där!”
-Bibliotekarie
-Schhh.
-Hiss
-Merkurius
-Venus
-Jorden
-Mars
-Jupiter
-Saturnus
-Uranus
-Neptunus
-Påhittat. Ingen har hört musik där.
 Ingen ikon
 Hörlurar
 Högtalare
@@ -568,7 +541,6 @@ För hörlurar
 Min ordning
 Senast använda
 Favoriter
-Dagens förinställning
 Mina förinställningar
 Arkiv
 Mer för %1$s
@@ -893,12 +865,6 @@ Andra
 Spela den första
 Spela den andra
 %1$s: equalizer av
-Mjukt brus
-Typ
-Djupt, som vind på avstånd
-Jämnt, som regn
-Ljust, som ett vattenfall
-Stoppa efter
 Vart ljudet går
 Spelas på: %1$s
 Androids vanliga samplingsfrekvens: %1$s

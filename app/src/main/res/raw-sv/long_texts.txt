@@ -204,8 +204,8 @@ En fil innehåller färgerna och bilderna för rattar och spektrum. En fil med f
 Det här ersätter temat du gjort själv.
 Appikon, ödla
 Hemskärmen kan behöva en stund. Om du själv lade ikonen där kan du behöva lägga dit den igen.
-Bor nedanför sidan Förstärkning och går dit din förstärkning är. Den sover när förstärkaren är av och skyddar öronen när förstärkningen är mycket hög. Den dansar också som spektrumbild och sitter på ljudpanelen. Varje tema har en egen ödla.
-Alla bilder följer musiken så som den är före förstärkningen. ”Topp och medel”, ”Visare”, ”Vulkan” och ”Dansande ödla” visar hur starkt det är, de andra de djupa och höga tonerna.
+Bor nedanför sidan Förstärkning och går dit din förstärkning är. Den sover när förstärkaren är av och skyddar öronen när förstärkningen är mycket hög. Varje tema har en egen ödla.
+Alla bilder följer musiken så som den är före förstärkningen.
 För tv-program, talet går först
 För spel: mindre muller, mer av området där stegen hörs
 För regn och andra ljud att somna till, utan väset
@@ -213,7 +213,6 @@ Avslappnat, när inget behöver överröstas
 Tar bort en del av koppens ihåliga klang
 Ger tillbaka klarheten när högtalaren är täckt
 Ger tillbaka klarheten som ett skal tar bort
-På väg upp, med en pytteliten högtalare i taket
 Inget hittades. Prova ett annat ord, som bas, varm, tydlig eller mjuk.
 Slå på förstärkaren först. Sedan kan du höra en förinställning utan att välja den.
 Ställ även in bas, virtualizer och Tydliga röster som de är nu
@@ -421,8 +420,6 @@ Ett kort musikstycke gjort av appen spelas om och om igen. Alla versioner är un
 Varje par hörlurar och varje högtalare har sitt eget ljud. Jämför två av dem här. Du hör deras equalizer, bas och subbas på det som är anslutet nu, inte själva hörlurarna.
 Bara en enhet har ett eget ljud än. Anslut en till och ändra dess ljud.
 %1$s: bas %2$d%%, subbas %3$d%%, surround %4$d%%
-Ett jämnt ljud att koppla av till, med timer
-Bara för välbefinnandet. Det är ingen behandling av sömnproblem, öronsus eller något annat. Håll det tyst. Det slutar när du lämnar skärmen och tonar ut när tiden är slut.
 Utgången som används och vad Android berättar om den
 Den vanliga frekvensen hör till telefonens huvudutgång. Android talar inte om för appar med vilken frekvens eller kvalitet Bluetooth faktiskt sänder.
 Välj delen du vill behålla. Den sparas som en ny inspelning och originalet finns kvar.

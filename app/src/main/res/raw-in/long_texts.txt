@@ -204,8 +204,8 @@ Sebuah file memuat warna serta gambar untuk putaran dan spektrum. File dengan wa
 Ini mengganti tema yang Anda buat sendiri.
 Ikon aplikasi, kadal
 Layar beranda mungkin perlu waktu sebentar. Jika Anda menaruh ikonnya sendiri di sana, mungkin Anda perlu menaruhnya lagi.
-Tinggal di bawah halaman Penguat dan berjalan ke posisi penguatan Anda. Ia tidur saat penguat mati, dan melindungi telinganya saat penguatan sangat tinggi. Ia juga menari sebagai gambar spektrum dan duduk di panel suara. Setiap tema punya kadalnya sendiri.
-Semua gambar mengikuti musik sebagaimana sebelum dikuatkan. "Puncak dan rata-rata", "Jarum", "Gunung api", dan "Kadal menari" menunjukkan seberapa keras, yang lain menunjukkan nada rendah dan tingginya.
+Tinggal di bawah halaman Penguat dan berjalan ke posisi penguatan Anda. Ia tidur saat penguat mati, dan melindungi telinganya saat penguatan sangat tinggi. Setiap tema punya kadalnya sendiri.
+Semua gambar mengikuti musik sebagaimana sebelum dikuatkan.
 Untuk menonton acara TV, ucapan diutamakan
 Untuk gim: gemuruh dikurangi, rentang suara langkah diperbanyak
 Untuk hujan dan suara pengantar tidur lain, tanpa desis
@@ -213,7 +213,6 @@ Santai, saat tidak ada yang perlu dikalahkan
 Mengurangi sebagian suara kopong dari gelas
 Mengembalikan kejernihan saat speaker tertutup
 Mengembalikan kejernihan yang hilang karena casing
-Naik ke atas, dengan speaker mungil di langit-langit
 Tidak ditemukan. Coba kata lain, seperti bass, hangat, jelas, atau lembut.
 Aktifkan penguat dulu. Lalu Anda bisa mendengar preset tanpa memilihnya.
 Juga atur bass, virtualizer, dan Suara jelas seperti sekarang
@@ -421,8 +420,6 @@ Sepotong musik pendek buatan aplikasi ini diputar berulang-ulang. Semua versi ki
 Tiap headphone atau speaker menyimpan suaranya sendiri. Bandingkan dua di sini. Anda mendengar ekualiser, bass, dan sub-bass mereka pada perangkat yang sedang tersambung, bukan headphone itu sendiri.
 Sejauh ini hanya satu perangkat yang punya suara sendiri. Sambungkan perangkat lain dan ubah suaranya.
 %1$s: bass %2$d%%, sub-bass %3$d%%, surround %4$d%%
-Suara tetap untuk bersantai, dengan timer
-Hanya untuk kenyamanan. Ini bukan pengobatan untuk masalah tidur, telinga berdenging, atau apa pun. Putar dengan pelan. Suara berhenti saat Anda meninggalkan layar ini, dan memudar saat waktunya habis.
 Keluaran yang dipakai dan keterangan Android tentangnya
 Sample rate biasa adalah milik keluaran utama ponsel. Android tidak memberi tahu aplikasi pada rate atau kualitas berapa Bluetooth sebenarnya mengirim.
 Pilih bagian yang dipertahankan. Bagian itu disimpan sebagai rekaman baru, dan yang asli tetap ada.

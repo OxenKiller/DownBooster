@@ -475,31 +475,18 @@ Drejeknappernes stil
 Standard
 Tynd ring
 Neon
-Sammenrullet firben
-Lysstofrør
 Billede af spektret
 Søjler
 Bølge
 Prikker
-Lavalampe
-By om natten
-Sonar
 Top og gennemsnit
 Viser
-Vulkan
-Dansende firben
-Firbenorkester
-Kogende gryde
-Bosskamp
-Vejr
-STILHED
 Top
 Gennemsnit
 Musik
 Tale, film og spil
 Steder og situationer
 Lydeffekter
-Bare for sjov
 Podcast
 Tydeligere tale, mindre rumlen
 Lydbog
@@ -529,20 +516,6 @@ Naboværelset
 Som om musikken spillede bag en væg
 Under vand
 Som om du var under vand
-Far-lydstyrke
-"Skru ned for det dér!"
-Bibliotek
-Schhh.
-Elevator
-Merkur
-Venus
-Jorden
-Mars
-Jupiter
-Saturn
-Uranus
-Neptun
-Opdigtet. Ingen har hørt musik der.
 Intet ikon
 Hovedtelefoner
 Højttaler
@@ -568,7 +541,6 @@ Til hovedtelefoner
 Min rækkefølge
 Sidst brugt
 Favoritter
-Dagens forvalg
 Mine forvalg
 Arkiv
 Mere for %1$s
@@ -893,12 +865,6 @@ Anden
 Afspil den første
 Afspil den anden
 %1$s: equalizer fra
-Blød støj
-Type
-Dyb, som fjern vind
-Jævn, som regn
-Lys, som et vandfald
-Stop efter
 Hvor lyden går hen
 Afspiller på: %1$s
 Androids normale samplingfrekvens: %1$s

@@ -204,8 +204,8 @@ Egy fájl tartalmazza a színeket, valamint a tárcsák és a spektrum képeit. 
 Ez lecseréli a saját készítésű témádat.
 Appikon, gyík
 A kezdőképernyőnek kellhet egy kis idő. Ha te tetted oda az ikont, lehet, hogy újra ki kell tenned.
-Az Erősítés oldal alján lakik, és odasétál, ahol az erősítés áll. Alszik, ha az erősítő ki van kapcsolva, és védi a fülét, ha nagyon nagy az erősítés. Spektrumképként táncol is, és a hangpanelen is üldögél. Minden témának saját gyíkja van.
-Minden kép az erősítés előtti zenét követi. A „Csúcs és átlag”, a „Mutató”, a „Vulkán” és a „Táncoló gyík” a hangosságot mutatja, a többi a mély és magas hangokat.
+Az Erősítés oldal alján lakik, és odasétál, ahol az erősítés áll. Alszik, ha az erősítő ki van kapcsolva, és védi a fülét, ha nagyon nagy az erősítés. Minden témának saját gyíkja van.
+Minden kép az erősítés előtti zenét követi.
 Tévéműsorokhoz, a beszéd az első
 Játékokhoz: kevesebb dübörgés, több a léptek tartományából
 Esőhöz és más elalvós hangokhoz, sziszegés nélkül
@@ -213,7 +213,6 @@ Laza, amikor semmit sem kell túlharsogni
 Elvesz valamit a bögre üreges hangjából
 Visszaadja a tisztaságot, ha a hangszóró takarva van
 Visszaadja, amit a tok elvesz a tisztaságból
-Felfelé, egy apró hangszóróval a mennyezetben
 Nincs találat. Próbálj más szót, például basszus, meleg, tiszta vagy lágy.
 Előbb kapcsold be az erősítőt. Utána kiválasztás nélkül is meghallgathatsz egy hangzást.
 Állítsa be a basszust, a virtualizálót és a Tiszta beszédet is a mostani szerint
@@ -421,8 +420,6 @@ Az app által készített rövid zene szól újra meg újra. Minden változat na
 Minden fejhallgatónak és hangszórónak saját hangja van. Itt kettőt vethetsz össze. A hangszínszabályzójukat, basszusukat és mélybasszusukat a most csatlakoztatott eszközön hallod, nem magukat a fejhallgatókat.
 Eddig csak egy eszköznek van saját hangja. Csatlakoztass még egyet, és módosítsd a hangját.
 %1$s: basszus %2$d%%, mélybasszus %3$d%%, térhatás %4$d%%
-Egyenletes hang a pihenéshez, időzítővel
-Csak a kényelmedért van. Nem kezelés alvászavarra, fülzúgásra vagy bármi másra. Hallgasd halkan. Leáll, ha elhagyod ezt a képernyőt, és elhalkul, amikor lejár az idő.
 A használt kimenet, és amit az Android elárul róla
 A szokásos frekvencia a telefon fő kimenetéé. Az Android nem árulja el az appoknak, milyen frekvenciával vagy minőségben küld valójában a Bluetooth.
 Válaszd ki a megtartandó részt. Új felvételként mentődik, az eredeti megmarad.

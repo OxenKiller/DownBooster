@@ -204,8 +204,8 @@ Un fișier conține culorile și imaginile pentru cadrane și spectru. Un fișie
 Asta înlocuiește tema pe care ai creat-o.
 Pictogramă, șopârlă
 Ecranul principal poate avea nevoie de o clipă. Dacă ai pus tu pictograma acolo, poate trebuie să o pui din nou.
-Trăiește sub pagina Amplificare și merge până la nivelul amplificării. Doarme când amplificarea e oprită și își ferește urechile când e foarte mare. Dansează și ca imagine a spectrului și stă pe panoul de sunet. Fiecare temă are șopârla ei.
-Toate imaginile urmează muzica așa cum e înainte de amplificare. „Vârf și medie”, „Ac”, „Vulcan” și „Șopârla dansatoare” arată cât de tare e, celelalte notele joase și înalte.
+Trăiește sub pagina Amplificare și merge până la nivelul amplificării. Doarme când amplificarea e oprită și își ferește urechile când e foarte mare. Fiecare temă are șopârla ei.
+Toate imaginile urmează muzica așa cum e înainte de amplificare.
 Pentru seriale TV, vorbirea pe primul loc
 Pentru jocuri: mai puțin huruit, mai mult din zona pașilor
 Pentru ploaie și alte sunete de adormit, fără șuierat
@@ -213,7 +213,6 @@ Relaxat, când nu trebuie acoperit nimic
 Ia o parte din sunetul gol al cănii
 Readuce claritatea când difuzorul e acoperit
 Readuce claritatea pe care o ia husa
-Urcăm, cu un difuzor micuț în tavan
 Nimic găsit. Încearcă alt cuvânt, ca bas, cald, clar sau moale.
 Pornește întâi amplificarea. Apoi poți asculta o presetare fără să o alegi.
 Setează și basul, virtualizatorul și Voci clare ca acum
@@ -421,8 +420,6 @@ O scurtă piesă făcută de aplicație se reia mereu. Toate variantele au cam a
 Fiecare cască sau boxă își păstrează sunetul. Compară două aici. Auzi egalizatorul, basul și sub-basul lor pe ce e conectat acum, nu căștile în sine.
 Deocamdată doar un dispozitiv are sunet propriu. Conectează altul și schimbă-i sunetul.
 %1$s: bas %2$d%%, sub-bas %3$d%%, surround %4$d%%
-Un sunet constant de relaxare, cu temporizator
-Doar pentru confort. Nu este un tratament pentru probleme de somn, țiuit în urechi sau altceva. Ține-l încet. Se oprește când ieși de pe ecran și se stinge treptat când expiră timpul.
 Ieșirea folosită și ce spune Android despre ea
 Rata obișnuită ține de ieșirea principală a telefonului. Android nu spune aplicațiilor la ce rată sau calitate transmite de fapt Bluetooth.
 Alege partea de păstrat. Se salvează ca înregistrare nouă, iar originalul rămâne.

@@ -204,8 +204,8 @@ Faili hubeba rangi na picha za vidhibiti na masafa. Faili yenye rangi zinazoweza
 Hii inabadilisha mandhari uliyounda mwenyewe.
 Aikoni ya programu, mjusi
 Skrini ya mwanzo inaweza kuhitaji muda kidogo. Ikiwa uliweka aikoni hapo mwenyewe, huenda ukalazimika kuiweka tena.
-Anaishi chini ya ukurasa wa Kuongeza sauti na kutembea hadi ongezeko lako lilipo. Analala kiongeza sauti kikiwa kimezimwa, na analinda masikio yake ongezeko likiwa juu sana. Pia anacheza dansi kama picha ya masafa na anakaa kwenye paneli ya sauti. Kila mandhari yana mjusi wake.
-Picha zote hufuata muziki ulivyo kabla ya ongezeko. "Kilele na wastani", "Sindano", "Volkano" na "Mjusi anayecheza dansi" zinaonyesha ukubwa wa sauti, nyingine noti zake nzito na za juu.
+Anaishi chini ya ukurasa wa Kuongeza sauti na kutembea hadi ongezeko lako lilipo. Analala kiongeza sauti kikiwa kimezimwa, na analinda masikio yake ongezeko likiwa juu sana. Kila mandhari yana mjusi wake.
+Picha zote hufuata muziki ulivyo kabla ya ongezeko.
 Kwa kutazama vipindi vya TV, maongezi kwanza
 Kwa michezo: ngurumo kidogo, masafa zaidi ya hatua za miguu
 Kwa mvua na sauti nyingine za kulalia, bila mzomeo
@@ -213,7 +213,6 @@ Tulivu, pasipo na kitu cha kuzima
 Huondoa sehemu ya sauti tupu ya kikombe
 Hurudisha uwazi spika ikiwa imefunikwa
 Hurudisha uwazi unaoondolewa na kava
-Tunapanda juu, na spika ndogo kwenye dari
 Hakuna kilichopatikana. Jaribu neno lingine, kama besi, joto, wazi au laini.
 Washa kiongeza sauti kwanza. Kisha unaweza kusikia mpangilio bila kuuchagua.
 Weka pia besi, virtualizer na Maneno wazi kama yalivyo sasa
@@ -421,8 +420,6 @@ Kipande kifupi cha muziki kilichotengenezwa na programu hii kinacheza tena na te
 Kila kipokea sauti au spika huhifadhi sauti yake. Linganisha viwili hapa. Unasikia kisawazishi, besi na besi nzito vyake kwenye kilichounganishwa sasa, si vipokea sauti vyenyewe.
 Hadi sasa ni kifaa kimoja tu chenye sauti yake. Unganisha kingine na ubadilishe sauti yake.
 %1$s: besi %2$d%%, besi nzito %3$d%%, surround %4$d%%
-Sauti thabiti ya kupumzikia, yenye kipima muda
-Ni kwa starehe tu. Si tiba ya matatizo ya usingizi, mlio masikioni au kitu kingine chochote. Iweke kwa sauti ndogo. Inasimama unapoondoka kwenye skrini hii, na kufifia muda unapoisha.
 Njia ya kutoa inayotumika na Android inasema nini kuihusu
 Kiwango cha kawaida ni cha njia kuu ya kutoa ya simu. Android haiambii programu ni kwa kiwango au ubora gani Bluetooth inatuma kweli.
 Chagua sehemu ya kubakisha. Inahifadhiwa kama rekodi mpya, na ya asili inabaki.

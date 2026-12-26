@@ -649,24 +649,12 @@
     <string name="knob_plain">Standard</string>
     <string name="knob_minimal">Thin ring</string>
     <string name="knob_neon">Neon</string>
-    <string name="knob_lizard">Curled lizard</string>
-    <string name="knob_tube">Glowing tube</string>
     <string name="spectrum_style">Picture of the spectrum</string>
     <string name="spectrum_bars">Bars</string>
     <string name="spectrum_wave">Wave</string>
     <string name="spectrum_dots">Dots</string>
-    <string name="spectrum_lava">Lava lamp</string>
-    <string name="spectrum_skyline">City at night</string>
-    <string name="spectrum_sonar">Sonar</string>
     <string name="spectrum_levels">Peak and average</string>
     <string name="spectrum_needle">Needle</string>
-    <string name="spectrum_volcano">Volcano</string>
-    <string name="spectrum_lizard">Dancing lizard</string>
-    <string name="spectrum_orchestra">Lizard orchestra</string>
-    <string name="spectrum_pot">Boiling pot</string>
-    <string name="spectrum_boss">Boss fight</string>
-    <string name="spectrum_weather">Weather</string>
-    <string name="boss_name">SILENCE</string>
     <string name="level_peak">Peak</string>
     <string name="level_average">Average</string>
     <!-- Fun -->
@@ -674,7 +662,6 @@
     <string name="preset_shelf_listening">Speech, films and games</string>
     <string name="preset_shelf_places">Places and situations</string>
     <string name="preset_shelf_effects">Sound effects</string>
-    <string name="preset_shelf_fun">Just for fun</string>
     <string name="preset_podcast">Podcast</string>
     <string name="preset_podcast_about">Clearer speech, less rumble</string>
     <string name="preset_audiobook">Audiobook</string>
@@ -704,20 +691,6 @@
     <string name="preset_next_room_about">As if the music played behind a wall</string>
     <string name="preset_underwater">Underwater</string>
     <string name="preset_underwater_about">As if you were under water</string>
-    <string name="preset_dad">Dad volume</string>
-    <string name="preset_dad_about">\"Turn that down!\"</string>
-    <string name="preset_librarian">Librarian</string>
-    <string name="preset_librarian_about">Shhh.</string>
-    <string name="preset_elevator">Elevator</string>
-    <string name="preset_mercury">Mercury</string>
-    <string name="preset_venus">Venus</string>
-    <string name="preset_earth">Earth</string>
-    <string name="preset_mars">Mars</string>
-    <string name="preset_jupiter">Jupiter</string>
-    <string name="preset_saturn">Saturn</string>
-    <string name="preset_uranus">Uranus</string>
-    <string name="preset_neptune">Neptune</string>
-    <string name="preset_planet_about">Made up. Nobody has heard music there.</string>
     <string name="preset_icon_none">No icon</string>
     <string name="preset_icon_headphones">Headphones</string>
     <string name="preset_icon_speaker">Speaker</string>
@@ -743,7 +716,6 @@
     <string name="preset_sort_mine">My order</string>
     <string name="preset_sort_used">Last used</string>
     <string name="preset_favorites">Favorites</string>
-    <string name="preset_daily">Preset of the day</string>
     <string name="preset_mine">My presets</string>
     <string name="preset_archive">Archive</string>
     <item type="fraction" format="string" name="preset_search">Search a name or a sound, like warm</item>
@@ -1120,12 +1092,6 @@
     <string name="tools_compare_play_first">Play the first</string>
     <string name="tools_compare_play_second">Play the second</string>
     <string name="tools_compare_off">%1$s: equalizer off</string>
-    <string name="tools_noise">Soft noise</string>
-    <string name="tools_noise_kind">Kind</string>
-    <string name="tools_noise_soft">Deep, like distant wind</string>
-    <string name="tools_noise_rain">Even, like rain</string>
-    <string name="tools_noise_hiss">Bright, like a waterfall</string>
-    <string name="tools_noise_timer">Stop after</string>
     <string name="tools_output">Where sound goes</string>
     <string name="tools_output_now">Playing on: %1$s</string>
     <string name="tools_output_rate">Android\'s usual sample rate: %1$s</string>

@@ -475,31 +475,18 @@ Estilo de los diales
 Estándar
 Anillo fino
 Neón
-Lagarto enroscado
-Tubo luminoso
 Imagen del espectro
 Barras
 Onda
 Puntos
-Lámpara de lava
-Ciudad de noche
-Sonar
 Pico y media
 Aguja
-Volcán
-Lagarto bailarín
-Orquesta de lagartos
-Olla hirviendo
-Jefe final
-El tiempo
-SILENCIO
 Pico
 Media
 Música
 Voz, películas y juegos
 Lugares y situaciones
 Efectos de sonido
-Por diversión
 Pódcast
 Voz más clara, menos retumbo
 Audiolibro
@@ -529,20 +516,6 @@ Otro cuarto
 Como si la música sonara tras una pared
 Bajo el agua
 Como si estuvieras bajo el agua
-Volumen de papá
-«¡Baja eso!»
-Biblioteca
-Shhh.
-Ascensor
-Mercurio
-Venus
-Tierra
-Marte
-Júpiter
-Saturno
-Urano
-Neptuno
-Inventado. Allí nadie ha oído música.
 Sin icono
 Auriculares
 Altavoz
@@ -568,7 +541,6 @@ Para auriculares
 Mi orden
 Último usado
 Favoritos
-Preajuste del día
 Mis preajustes
 Archivo
 Más sobre %1$s
@@ -893,12 +865,6 @@ Segundo
 Oír el primero
 Oír el segundo
 %1$s: ecualizador desactivado
-Ruido suave
-Tipo
-Profundo, como viento lejano
-Parejo, como lluvia
-Brillante, como una cascada
-Parar después de
 Adónde va el sonido
 Sonando en: %1$s
 Frecuencia de muestreo habitual de Android: %1$s

@@ -37,7 +37,7 @@ accounts, no paywalls, and no internet permission.
 
 **Equalizer**
 - 5, 10, 15 or 31 bands, or your phone's own
-- 54 presets with search, folders, notes and favorites. Blend two, hear one while you hold it, or share yours as a QR code
+- 43 presets with search, folders, notes and favorites. Blend two, hear one while you hold it, or share yours as a QR code
 - Headphone correction from AutoEq as its own layer, exact points, and separate curves for each ear
 - "Too boomy" or "too sharp"? The app fixes it with you step by step
 - Fine-tuning: warmer or brighter, less hiss and rumble, softer sharp sounds, even loudness, width

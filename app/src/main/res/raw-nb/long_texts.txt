@@ -204,8 +204,8 @@ En fil inneholder fargene og bildene for dreieknapper og spektrum. En fil med fa
 Dette erstatter temaet du har laget selv.
 Appikon, øgle
 Startskjermen kan trenge et øyeblikk. Hvis du la ikonet der selv, må du kanskje legge det dit på nytt.
-Bor nedenfor siden Forsterk og går dit forsterkningen din er. Den sover mens forsterkeren er av, og verner ørene når forsterkningen er veldig høy. Den danser også som spektrumbilde og sitter på lydpanelet. Hvert tema har sin egen øgle.
-Alle bildene følger musikken slik den er før forsterkningen. «Topp og snitt», «Viser», «Vulkan» og «Dansende øgle» viser hvor høyt det er, de andre de dype og lyse tonene.
+Bor nedenfor siden Forsterk og går dit forsterkningen din er. Den sover mens forsterkeren er av, og verner ørene når forsterkningen er veldig høy. Hvert tema har sin egen øgle.
+Alle bildene følger musikken slik den er før forsterkningen.
 For TV-programmer, talen kommer først
 For spill: mindre rumling, mer av området der skrittene høres
 For regn og andre lyder å sovne til, uten fresingen
@@ -213,7 +213,6 @@ Avslappet, når ingenting må overdøves
 Tar bort noe av den hule klangen fra koppen
 Gir tilbake klarheten når høyttaleren er dekket
 Gir tilbake klarheten et deksel tar bort
-På vei opp, med en bitte liten høyttaler i taket
 Fant ingenting. Prøv et annet ord, som bass, varm, tydelig eller myk.
 Slå på forsterkeren først. Da kan du høre et forvalg uten å velge det.
 Still også inn bass, virtualizer og Tydelige stemmer slik de er nå
@@ -421,8 +420,6 @@ Et kort musikkstykke laget av appen spilles om og om igjen. Alle versjoner er om
 Hver hodetelefon og høyttaler har sin egen lyd. Sammenlign to av dem her. Du hører equalizeren, bassen og dypbassen deres på det som er koblet til nå, ikke selve hodetelefonene.
 Bare én enhet har sin egen lyd så langt. Koble til en til og endre lyden på den.
 %1$s: bass %2$d%%, dypbass %3$d%%, surround %4$d%%
-En jevn lyd å slappe av til, med timer
-Bare for velvære. Det er ikke en behandling mot søvnproblemer, øresus eller noe annet. Hold det lavt. Den stopper når du går ut av denne skjermen, og tones ut når tiden er ute.
 Utgangen som er i bruk, og hva Android forteller om den
 Den vanlige frekvensen hører til telefonens hovedutgang. Android forteller ikke apper med hvilken frekvens eller kvalitet Bluetooth egentlig sender.
 Velg delen du vil beholde. Den lagres som et nytt opptak, og originalen blir.

@@ -475,31 +475,18 @@ Tárcsák stílusa
 Normál
 Vékony gyűrű
 Neon
-Összekunkorodott gyík
-Izzó cső
 Spektrum képe
 Sávok
 Hullám
 Pontok
-Lávalámpa
-Város éjjel
-Szonár
 Csúcs és átlag
 Mutató
-Vulkán
-Táncoló gyík
-Gyíkzenekar
-Fortyogó fazék
-Főellenség
-Időjárás
-CSEND
 Csúcs
 Átlag
 Zene
 Beszéd, filmek és játékok
 Helyek és helyzetek
 Hangeffektek
-Csak a móka kedvéért
 Podcast
 Tisztább beszéd, kevesebb dübörgés
 Hangoskönyv
@@ -529,20 +516,6 @@ Szomszéd szoba
 Mintha fal mögött szólna a zene
 Víz alatt
 Mintha a víz alatt lennél
-Apa-hangerő
-„Halkítsd le azt!”
-Könyvtáros
-Pszt.
-Lift
-Merkúr
-Vénusz
-Föld
-Mars
-Jupiter
-Szaturnusz
-Uránusz
-Neptunusz
-Kitalált. Ott még senki nem hallott zenét.
 Nincs ikon
 Fejhallgató
 Hangszóró
@@ -568,7 +541,6 @@ Fejhallgatóhoz
 Saját sorrend
 Utoljára használt
 Kedvencek
-A nap hangzása
 Saját hangzásaim
 Archívum
 Több ehhez: %1$s
@@ -893,12 +865,6 @@ Második
 Az első lejátszása
 A második lejátszása
 %1$s: hangszínszabályzó ki
-Lágy zaj
-Fajta
-Mély, mint a távoli szél
-Egyenletes, mint az eső
-Fényes, mint a vízesés
-Leállás ennyi után
 Hová megy a hang
 Itt szól: %1$s
 Az Android szokásos mintavételi frekvenciája: %1$s

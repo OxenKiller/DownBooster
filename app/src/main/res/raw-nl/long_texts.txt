@@ -204,8 +204,8 @@ Een bestand bevat de kleuren en de beelden voor draaiknoppen en spectrum. Een be
 Dit vervangt het thema dat je zelf maakte.
 App-pictogram, hagedis
 Het startscherm heeft misschien even nodig. Als je het pictogram daar zelf neerzette, moet je het misschien opnieuw plaatsen.
-Woont onder de pagina Versterking en loopt naar waar je versterking staat. Hij slaapt als de versterking uit is en beschermt zijn oren als de versterking heel hoog is. Hij danst ook als spectrumbeeld en zit op het geluidspaneel. Elk thema heeft een eigen hagedis.
-Alle beelden volgen de muziek zoals die vóór de versterking is. “Piek en gemiddelde”, “Naald”, “Vulkaan” en “Dansende hagedis” tonen hoe luid ze is, de andere de lage en hoge tonen.
+Woont onder de pagina Versterking en loopt naar waar je versterking staat. Hij slaapt als de versterking uit is en beschermt zijn oren als de versterking heel hoog is. Elk thema heeft een eigen hagedis.
+Alle beelden volgen de muziek zoals die vóór de versterking is.
 Voor series, spraak komt eerst
 Voor spellen: minder gerommel, meer van het gebied van voetstappen
 Voor regen en andere geluiden om bij in te slapen, zonder gesis
@@ -213,7 +213,6 @@ Ontspannen, als niets overstemd hoeft te worden
 Haalt wat van de holle klank van het kopje weg
 Geeft helderheid terug als de luidspreker bedekt is
 Geeft helderheid terug die een hoesje wegneemt
-Omhoog, met een piepklein luidsprekertje in het plafond
 Niets gevonden. Probeer een ander woord, zoals bas, warm, helder of zacht.
 Zet eerst de versterking aan. Dan kun je een preset horen zonder hem te kiezen.
 Ook bas, virtualizer en Heldere stemmen zetten zoals nu
@@ -421,8 +420,6 @@ Een kort muziekstuk van deze app speelt steeds opnieuw. Alle versies zijn ongeve
 Elke koptelefoon of luidspreker houdt zijn eigen geluid. Vergelijk er hier twee. Je hoort de equalizer, bas en subbas op wat nu verbonden is, niet de koptelefoon zelf.
 Tot nu toe heeft maar één apparaat een eigen geluid. Verbind een ander en wijzig het geluid ervan.
 %1$s: bas %2$d%%, subbas %3$d%%, surround %4$d%%
-Een gelijkmatig geluid om te ontspannen, met timer
-Alleen voor je comfort. Het is geen behandeling voor slaapproblemen, oorsuizen of iets anders. Houd het zacht. Het stopt als je dit scherm verlaat en vervaagt als de tijd om is.
 De uitgang in gebruik en wat Android erover vertelt
 De gebruikelijke frequentie hoort bij de hoofduitgang van de telefoon. Android vertelt apps niet met welke frequentie of kwaliteit Bluetooth echt verzendt.
 Kies het deel dat je wilt houden. Het wordt als nieuwe opname opgeslagen en het origineel blijft.

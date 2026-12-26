@@ -204,8 +204,8 @@ Um arquivo guarda as cores e as imagens dos dials e do espectro. Um arquivo com 
 Isto substitui o tema que você criou.
 Ícone, lagarto
 A tela inicial pode precisar de um instante. Se você mesmo colocou o ícone lá, talvez precise colocá-lo de novo.
-Mora abaixo da página Reforço e anda até onde está seu reforço. Dorme com o reforço desligado e protege os ouvidos quando ele está muito alto. Também dança como imagem do espectro e senta no painel de som. Cada tema tem seu próprio lagarto.
-Todas as imagens seguem a música como ela é antes do reforço. "Pico e média", "Ponteiro", "Vulcão" e "Lagarto dançante" mostram o quão alta ela está; as outras, as notas graves e agudas.
+Mora abaixo da página Reforço e anda até onde está seu reforço. Dorme com o reforço desligado e protege os ouvidos quando ele está muito alto. Cada tema tem seu próprio lagarto.
+Todas as imagens seguem a música como ela é antes do reforço.
 Para ver séries, a fala vem primeiro
 Para jogos: menos ronco, mais da faixa dos passos
 Para chuva e outros sons de dormir, sem o chiado
@@ -213,7 +213,6 @@ Relaxado, quando não há nada para encobrir
 Tira um pouco do som oco do copo
 Devolve a clareza quando o alto-falante está coberto
 Devolve a clareza que a capa tira
-Subindo, com um alto-falante minúsculo no teto
 Nada encontrado. Tente outra palavra, como graves, quente, claro ou suave.
 Ligue o reforço primeiro. Depois você pode ouvir uma predefinição sem escolhê-la.
 Ajustar também graves, virtualizador e Vozes claras como estão agora
@@ -421,8 +420,6 @@ Um trecho curto de música criado por este app toca várias vezes. Todas as vers
 Cada fone ou alto-falante guarda o próprio som. Compare dois aqui. Você ouve o equalizador, os graves e os subgraves deles no que está conectado agora, não os fones em si.
 Só um dispositivo tem som próprio por enquanto. Conecte outro e mude o som dele.
 %1$s: graves %2$d%%, subgraves %3$d%%, surround %4$d%%
-Um som constante para relaxar, com timer
-Só para conforto. Não é tratamento para problemas de sono, zumbido no ouvido nem nada mais. Deixe baixo. Para quando você sai desta tela e some aos poucos quando o tempo acaba.
 A saída em uso e o que o Android diz sobre ela
 A taxa usual é a da saída principal do celular. O Android não diz aos apps com que taxa ou qualidade o Bluetooth realmente envia.
 Escolha a parte a manter. Ela é salva como uma nova gravação, e a original fica.

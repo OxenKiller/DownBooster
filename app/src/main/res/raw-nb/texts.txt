@@ -475,31 +475,18 @@ Stil på dreieknappene
 Standard
 Tynn ring
 Neon
-Sammenkrøllet øgle
-Glødende rør
 Bildet av spekteret
 Søyler
 Bølge
 Prikker
-Lavalampe
-By om natten
-Ekkolodd
 Topp og snitt
 Viser
-Vulkan
-Dansende øgle
-Øgleorkester
-Kokende gryte
-Sjefskamp
-Vær
-STILLHET
 Topp
 Snitt
 Musikk
 Tale, film og spill
 Steder og situasjoner
 Lydeffekter
-Bare for moro skyld
 Podkast
 Tydeligere tale, mindre rumling
 Lydbok
@@ -529,20 +516,6 @@ Naborommet
 Som om musikken spilte bak en vegg
 Under vann
 Som om du var under vann
-Pappavolum
-«Skru ned det der!»
-Bibliotekar
-Hysj.
-Heis
-Merkur
-Venus
-Jorden
-Mars
-Jupiter
-Saturn
-Uranus
-Neptun
-Oppdiktet. Ingen har hørt musikk der.
 Ingen ikon
 Hodetelefoner
 Høyttaler
@@ -568,7 +541,6 @@ For hodetelefoner
 Min rekkefølge
 Sist brukt
 Favoritter
-Dagens forvalg
 Mine forvalg
 Arkiv
 Mer for %1$s
@@ -893,12 +865,6 @@ Andre
 Spill den første
 Spill den andre
 %1$s: equalizer av
-Mykt sus
-Type
-Dypt, som vind langt borte
-Jevnt, som regn
-Lyst, som en foss
-Stopp etter
 Hvor lyden går
 Spiller på: %1$s
 Androids vanlige samplingsfrekvens: %1$s

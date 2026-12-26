@@ -4,7 +4,6 @@ package app.openbooster
 import android.content.Context
 import android.content.SharedPreferences
 import android.os.LocaleList
-import java.time.LocalDate
 import org.json.JSONException
 import org.json.JSONObject
 
@@ -119,7 +118,6 @@ object Presets {
         }
         match = saved.getBoolean("match", false)
         fade = saved.getBoolean("fade", false)
-        daily = saved.getBoolean("daily", false)
         order = Order.entries.find { it.name == saved.getString("order", null) } ?: Order.MINE
         turned = saved.getString("turned", null)?.split("\n")?.toSet().orEmpty()
     }
@@ -134,9 +132,6 @@ object Presets {
     /** Go from one preset to the next gradually. */
     var fade = false
         set(value) { field = value; save { putBoolean("fade", value) } }
-    /** Suggest one of ours each day. */
-    var daily = false
-        set(value) { field = value; save { putBoolean("daily", value) } }
     var order = Order.MINE
         set(value) { field = value; save { putString("order", value.name) } }
     /** Headings that the user opened or closed, against how they are at first. */
@@ -201,10 +196,6 @@ object Presets {
         Order.NAME -> presets.sortedBy { it.name.lowercase() }
         Order.USED -> presets.sortedByDescending { it.details.used }
     }
-
-    /** The same one all day. Never a joke or an effect. */
-    fun ofTheDay(c: Context): Preset? = all(c).filter { it.shelf == Shelf.MUSIC || it.shelf == Shelf.LISTENING }
-        .let { if (it.isEmpty()) null else it[(LocalDate.now().toEpochDay() * 17 % it.size).toInt()] }
 
     val folders get() = Booster.savedCurves.keys.map { details(OWN + it).folder }.filter { it.isNotEmpty() }.distinct().sortedBy { it.lowercase() }
 

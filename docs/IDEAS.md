@@ -2,7 +2,7 @@
 
 What became of each idea collected for version 4.7: **313 built** by version 4.8, 3 partly, 2 prepared but not started, 7 not possible or not sensible.
 
-Version 4.9 took 27 of them out again, because they were jokes or not needed. They are marked below.
+Version 4.9 took 44 of them out again, because they were jokes or not needed. They are marked below.
 
 **Built** means that it is in the app or in this repository. It doesn't mean that it was tried on many phones:
 [FEATURES.md](../FEATURES.md) says how things were tested.
@@ -187,10 +187,10 @@ Version 4.9 took 27 of them out again, because they were jokes or not needed. Th
 - 161: Cassette, vinyl and boombox themes
 - 162: VU meter with a moving needle
 - 163: Knob click sounds (removed in 4.9)
-- 164: Lizard that nods to the beat
+- 164: Lizard that nods to the beat (removed in 4.9)
 - 165: Hidden retro pixel theme
 - 166: Confetti on your 100th preset change (removed in 4.9)
-- 167: Preset of the day
+- 167: Preset of the day (removed in 4.9)
 - 168: Tiny synth that plays through your EQ (removed in 4.9)
 - 169: Vibration patterns that follow the bass
 - 170: Credits page with a playable melody (removed in 4.9)
@@ -200,7 +200,7 @@ Version 4.9 took 27 of them out again, because they were jokes or not needed. Th
 - 175: Parents: a child profile with its own maximum and PIN
 - 176: Older users: setup that asks "Can you hear this clearly?" and adjusts
 - 177: One-sided hearing: guide to Android's mono setting, plus balance
-- 178: Tinnitus: soft background noise with a timer (comfort, not treatment)
+- 178: Tinnitus: soft background noise with a timer (comfort, not treatment) (removed in 4.9)
 - 179: Gamers: footsteps preset
 - 180: Students: lecture scene with clear voices and less room rumble
 - 181: Per-app start volume, so a loud app never surprises you
@@ -224,7 +224,7 @@ Version 4.9 took 27 of them out again, because they were jokes or not needed. Th
 - 203: Whisper mode: capped volume and soft dark colors
 - 204: Knob that resists more above 12 dB, using stronger vibration
 - 205: Tiny lizard that falls asleep with the sleep timer
-- 206: Boost weather: calm, breezy, stormy, matching limiter strain
+- 206: Boost weather: calm, breezy, stormy, matching limiter strain (removed in 4.9)
 - 207: "Grandpa's radio" scene
 - 208: Party scene with safe limits and a big mute button
 - 209: Birthday theme once a year (removed in 4.9)
@@ -251,12 +251,12 @@ Version 4.9 took 27 of them out again, because they were jokes or not needed. Th
 - 230: Lock screen button to hide the current preset's name
 - 231: Knob that squeaks when it needs "oil" (removed in 4.9)
 - 232: Lizard wearing headphones when Bluetooth connects
-- 233: "Dad volume" preset: quieter than you wanted
+- 233: "Dad volume" preset: quieter than you wanted (removed in 4.9)
 - 234: Dramatic drum roll before Max (removed in 4.9)
-- 235: Fake tube amp warm-up glow
+- 235: Fake tube amp warm-up glow (removed in 4.9)
 - 236: Fortune cookie messages in the About page (removed in 4.9)
 - 237: Lizard collection, one for each theme
-- 238: Meter that turns into a tiny city skyline
+- 238: Meter that turns into a tiny city skyline (removed in 4.9)
 - 239: Pirate English translation (removed in 4.9)
 - 240: Credits that scroll like a film (removed in 4.9)
 - 241: Hold any preset to hear it, release to go back
@@ -280,12 +280,12 @@ Version 4.9 took 27 of them out again, because they were jokes or not needed. Th
 - 259: Custom labels for the quick boost buttons
 - 260: Choose your own quick boost values
 - 261: Lizard sheds its skin when you change themes
-- 262: Knob that spins like a record while music plays
-- 263: Boss battle health bar as the limiter meter
-- 264: Submarine sonar visualizer
+- 262: Knob that spins like a record while music plays (removed in 4.9)
+- 263: Boss battle health bar as the limiter meter (removed in 4.9)
+- 264: Submarine sonar visualizer (removed in 4.9)
 - 265: "Neighbor alert" sign at Max (removed in 4.9)
 - 266: Loading screen that never appears because the app is too fast (removed in 4.9)
-- 267: Preset named after each planet
+- 267: Preset named after each planet (removed in 4.9)
 - 268: Haiku mode for error messages, with the real reason below (removed in 4.9)
 - 269: Snow (removed in 4.9)
 - 270: Lizard's tail as the boost dial's pointer
@@ -313,11 +313,11 @@ Version 4.9 took 27 of them out again, because they were jokes or not needed. Th
 - 292: Choose the action for tapping the notification
 - 293: Optional confirmation before turning off
 - 294: Move presets between folders in bulk
-- 295: Tiny DJ lizard on the panel
+- 295: Tiny DJ lizard on the panel (removed in 4.9)
 - 296: Disco ball at exactly 100% (removed in 4.9)
-- 297: "Librarian" preset that shushes you above 0 dB
+- 297: "Librarian" preset that shushes you above 0 dB (removed in 4.9)
 - 298: Fireworks at midnight on New Year's (removed in 4.9)
-- 299: Volcano meter that erupts when the limiter works hard
+- 299: Volcano meter that erupts when the limiter works hard (removed in 4.9)
 - 300: A small gold lizard for finding every easter egg (removed in 4.9)
 - 301: Quiet-passage boost: lifts soft music while leaving loud parts alone
 - 302: Bass follows volume: a little more when quiet, less when loud
@@ -339,8 +339,8 @@ Version 4.9 took 27 of them out again, because they were jokes or not needed. Th
 - 318: Choose decimal places for dB values
 - 319: Quick theme switch from the panel
 - 320: Collapse or expand all cards at once (removed in 4.9, as the search opens them all)
-- 321: Lizard orchestra, one per EQ band
+- 321: Lizard orchestra, one per EQ band (removed in 4.9)
 - 322: Knob made of cheese (removed in 4.9)
-- 323: "Elevator" preset
-- 324: Meter as a pot boiling over
+- 323: "Elevator" preset (removed in 4.9)
+- 324: Meter as a pot boiling over (removed in 4.9)
 - 325: Lizard bows when you turn the app off

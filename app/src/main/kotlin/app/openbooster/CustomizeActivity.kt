@@ -41,7 +41,7 @@ class CustomizeActivity : BoostPage() {
         toggle(parts, R.string.section_player, { Options.playerBar }) { Options.playerBar = it }
         toggle(parts, R.string.spectrum, ::spectrumOn, ::setSpectrum)
         note(parts, R.string.spectrum_hint)
-        val pictures = SpectrumStyle.entries.filter { it.available }
+        val pictures = SpectrumStyle.entries
         choice(parts, R.string.spectrum_style, pictures.indices.toList(), { pictures.indexOf(Looks.spectrum) }, {
             Looks.spectrum = pictures[it]
             recreate()

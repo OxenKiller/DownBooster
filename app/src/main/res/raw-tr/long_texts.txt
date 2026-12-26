@@ -204,8 +204,8 @@ Dosyada renkler ile kadran ve spektrum görüntüleri bulunur. Renkleri bir şey
 Bu işlem kendi yaptığınız temanın yerine geçer.
 Uygulama simgesi, kertenkele
 Ana ekranın biraz zamana ihtiyacı olabilir. Simgeyi oraya kendiniz koyduysanız yeniden koymanız gerekebilir.
-Güçlendirme sayfasının altında yaşar ve güçlendirmenizin olduğu yere yürür. Güçlendirme kapalıyken uyur, güçlendirme çok yüksekken kulaklarını korur. Spektrum görüntüsü olarak dans da eder, ses panelinde de oturur. Her temanın kendi kertenkelesi vardır.
-Tüm görüntüler müziği güçlendirmeden önceki haliyle izler. “Tepe ve ortalama”, “İbre”, “Yanardağ” ve “Dans eden kertenkele” ne kadar yüksek olduğunu, diğerleri kalın ve ince notalarını gösterir.
+Güçlendirme sayfasının altında yaşar ve güçlendirmenizin olduğu yere yürür. Güçlendirme kapalıyken uyur, güçlendirme çok yüksekken kulaklarını korur. Her temanın kendi kertenkelesi vardır.
+Tüm görüntüler müziği güçlendirmeden önceki haliyle izler.
 Dizi izlerken konuşma öne gelir
 Oyunlar için: daha az gümbürtü, ayak seslerinin aralığı daha güçlü
 Yağmur ve uykuya dalarken dinlenen diğer sesler için, tıslamasız
@@ -213,7 +213,6 @@ Bastırılacak bir şey yokken, rahat
 Bardağın boş tınısının bir kısmını alır
 Hoparlör kapalıyken netliği geri getirir
 Kılıfın götürdüğü netliği geri getirir
-Yukarı çıkıyor, tavanda minicik bir hoparlörle
 Bir şey bulunamadı. Bas, sıcak, net veya yumuşak gibi başka bir sözcük deneyin.
 Önce güçlendirmeyi açın. Sonra bir hazır ayarı seçmeden dinleyebilirsiniz.
 Bas, sanallaştırıcı ve Net sesler'i de şimdiki gibi ayarla
@@ -421,8 +420,6 @@ Bu uygulamanın yaptığı kısa bir müzik tekrar tekrar çalar. Tüm sürümle
 Her kulaklık veya hoparlör kendi sesini saklar. Burada ikisini karşılaştırın. Kulaklıkların kendisini değil, onların ekolayzer, bas ve alt bas ayarlarını şu an bağlı olanda duyarsınız.
 Şimdilik yalnızca bir cihazın kendi sesi var. Başka bir cihaz bağlayıp sesini değiştirin.
 %1$s: bas %%%2$d, alt bas %%%3$d, surround %%%4$d
-Rahatlamak için sabit bir ses, zamanlayıcılı
-Yalnızca rahatlık içindir. Uyku sorunları, kulak çınlaması veya başka bir şey için tedavi değildir. Sesi kısık tutun. Bu ekrandan çıkınca durur, süre dolunca yavaşça kesilir.
 Kullanılan çıkış ve Android'in onun hakkında söyledikleri
 Olağan hız telefonun ana çıkışına aittir. Android, Bluetooth'un gerçekte hangi hız veya kaliteyle gönderdiğini uygulamalara söylemez.
 Tutulacak bölümü seçin. Yeni bir kayıt olarak saklanır, orijinal de kalır.

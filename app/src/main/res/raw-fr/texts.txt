@@ -475,31 +475,18 @@ Style des cadrans
 Standard
 Anneau fin
 Néon
-Lézard enroulé
-Tube lumineux
 Image du spectre
 Barres
 Vague
 Points
-Lampe à lave
-Ville la nuit
-Sonar
 Crête et moyenne
 Aiguille
-Volcan
-Lézard danseur
-Orchestre de lézards
-Marmite
-Combat de boss
-Météo
-SILENCE
 Crête
 Moyenne
 Musique
 Paroles, films et jeux
 Lieux et situations
 Effets sonores
-Pour rire
 Podcast
 Paroles plus nettes, moins de grondement
 Livre audio
@@ -529,20 +516,6 @@ Pièce voisine
 Comme si la musique jouait derrière un mur
 Sous l'eau
 Comme si vous étiez sous l'eau
-Volume de papa
-« Baisse ça ! »
-Bibliothécaire
-Chut.
-Ascenseur
-Mercure
-Vénus
-Terre
-Mars
-Jupiter
-Saturne
-Uranus
-Neptune
-Inventé. Personne n'y a jamais entendu de musique.
 Aucune icône
 Casque
 Haut-parleur
@@ -568,7 +541,6 @@ Pour casque
 Mon ordre
 Dernier usage
 Favoris
-Préréglage du jour
 Mes préréglages
 Archives
 Plus pour %1$s
@@ -893,12 +865,6 @@ Second
 Jouer le premier
 Jouer le second
 %1$s : égaliseur désactivé
-Bruit doux
-Type
-Grave, comme un vent lointain
-Régulier, comme la pluie
-Clair, comme une cascade
-Arrêter après
 Où va le son
 Lecture sur : %1$s
 Fréquence d'échantillonnage habituelle d'Android : %1$s

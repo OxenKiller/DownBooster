@@ -204,8 +204,8 @@ Plik zawiera kolory i obrazy pokręteł i widma. Plik z kolorami, które coś by
 To zastąpi motyw, który masz jako własny.
 Ikona, jaszczurka
 Ekran główny może potrzebować chwili. Jeśli ikona była tam umieszczona ręcznie, może trzeba ją dodać od nowa.
-Mieszka pod stroną Wzmocnienie i idzie tam, gdzie jest twoje wzmocnienie. Śpi, gdy wzmocnienie jest wyłączone, i chroni uszy, gdy jest bardzo wysokie. Tańczy też jako obraz widma i siedzi na panelu dźwięku. Każdy motyw ma własną jaszczurkę.
-Wszystkie obrazy śledzą muzykę taką, jaka jest przed wzmocnieniem. „Szczyt i średnia”, „Wskazówka”, „Wulkan” i „Tańcząca jaszczurka” pokazują, jak jest głośna, pozostałe jej niskie i wysokie nuty.
+Mieszka pod stroną Wzmocnienie i idzie tam, gdzie jest twoje wzmocnienie. Śpi, gdy wzmocnienie jest wyłączone, i chroni uszy, gdy jest bardzo wysokie. Każdy motyw ma własną jaszczurkę.
+Wszystkie obrazy śledzą muzykę taką, jaka jest przed wzmocnieniem.
 Do seriali, mowa na pierwszym miejscu
 Do gier: mniej dudnienia, więcej zakresu kroków
 Do deszczu i innych dźwięków do snu, bez syku
@@ -213,7 +213,6 @@ Na luzie, gdy nie trzeba niczego zagłuszać
 Usuwa część pustego brzmienia kubka
 Przywraca wyraźność, gdy głośnik jest zakryty
 Przywraca wyraźność, którą zabiera etui
-Jazda w górę z maleńkim głośnikiem w suficie
 Nic nie znaleziono. Spróbuj innego słowa, np. bas, ciepły, wyraźny lub miękki.
 Najpierw włącz wzmocnienie. Potem posłuchasz presetu bez wybierania go.
 Ustaw też basy, wirtualizator i Wyraźne głosy, jak teraz
@@ -421,8 +420,6 @@ Krótki utwór stworzony przez aplikację gra w kółko. Wszystkie wersje są mn
 Każde słuchawki i głośnik mają własny dźwięk. Porównaj tu dwa. Słyszysz ich korektor, basy i subbas na tym, co jest teraz podłączone, a nie same słuchawki.
 Na razie tylko jedno urządzenie ma własny dźwięk. Podłącz inne i zmień jego dźwięk.
 %1$s: basy %2$d%%, subbas %3$d%%, surround %4$d%%
-Stały dźwięk do relaksu, z wyłącznikiem czasowym
-Tylko dla komfortu. To nie leczenie problemów ze snem, szumów usznych ani niczego innego. Słuchaj cicho. Kończy się po opuszczeniu ekranu i wycisza, gdy czas minie.
 Używane wyjście i co mówi o nim Android
 Zwykła częstotliwość dotyczy głównego wyjścia telefonu. Android nie mówi aplikacjom, z jaką częstotliwością i jakością naprawdę wysyła Bluetooth.
 Wybierz część do zachowania. Zapisze się jako nowe nagranie, a oryginał zostanie.

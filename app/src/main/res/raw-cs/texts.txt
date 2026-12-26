@@ -475,31 +475,18 @@ Styl ovladačů
 Standardní
 Tenký prstenec
 Neon
-Stočený ještěr
-Zářící trubice
 Obraz spektra
 Lišty
 Vlna
 Tečky
-Lávová lampa
-Noční město
-Sonar
 Špička a průměr
 Ručička
-Sopka
-Tančící ještěr
-Ještěří orchestr
-Vroucí hrnec
-Souboj s bossem
-Počasí
-TICHO
 Špička
 Průměr
 Hudba
 Řeč, filmy a hry
 Místa a situace
 Zvukové efekty
-Jen pro zábavu
 Podcast
 Jasnější řeč, méně dunění
 Audiokniha
@@ -529,20 +516,6 @@ Vedlejší pokoj
 Jako by hudba hrála za zdí
 Pod vodou
 Jako byste byli pod vodou
-Tátova hlasitost
-„Ztlum to!“
-Knihovník
-Pšššt.
-Výtah
-Merkur
-Venuše
-Země
-Mars
-Jupiter
-Saturn
-Uran
-Neptun
-Vymyšlené. Hudbu tam nikdo neslyšel.
 Bez ikony
 Sluchátka
 Reproduktor
@@ -568,7 +541,6 @@ Pro sluchátka
 Moje pořadí
 Naposledy použité
 Oblíbené
-Předvolba dne
 Moje předvolby
 Archiv
 Více: %1$s
@@ -893,12 +865,6 @@ Druhý
 Přehrát první
 Přehrát druhý
 %1$s: ekvalizér vypnutý
-Jemný šum
-Druh
-Hluboký, jako vzdálený vítr
-Vyrovnaný, jako déšť
-Jasný, jako vodopád
-Zastavit po
 Kam jde zvuk
 Hraje na: %1$s
 Obvyklá vzorkovací frekvence Androidu: %1$s

@@ -204,8 +204,8 @@ Soubor obsahuje barvy a obrazy pro ovladače a spektrum. Soubor s barvami, kter�
 Tím se nahradí motiv, který jste si vytvořili.
 Ikona aplikace, ještěr
 Domovské obrazovce to může chvíli trvat. Pokud jste si tam ikonu umístili sami, možná ji budete muset umístit znovu.
-Bydlí pod stránkou Zesílení a chodí tam, kde je vaše zesílení. Spí, když je zesílení vypnuté, a chrání si uši, když je zesílení velmi vysoké. Také tančí jako obraz spektra a sedí na panelu zvuku. Každý motiv má vlastního ještěra.
-Všechny obrazy sledují hudbu před zesílením. „Špička a průměr“, „Ručička“, „Sopka“ a „Tančící ještěr“ ukazují, jak je hlasitá, ostatní její hluboké a vysoké tóny.
+Bydlí pod stránkou Zesílení a chodí tam, kde je vaše zesílení. Spí, když je zesílení vypnuté, a chrání si uši, když je zesílení velmi vysoké. Každý motiv má vlastního ještěra.
+Všechny obrazy sledují hudbu před zesílením.
 Na seriály, řeč je na prvním místě
 Na hry: méně dunění, víc oblasti, kde jsou kroky
 Na déšť a jiné zvuky k usínání, bez syčení
@@ -213,7 +213,6 @@ Uvolněné, když není třeba nic přehlušit
 Ubere trochu dutého zvuku hrnku
 Vrátí zřetelnost, když je reproduktor zakrytý
 Vrátí zřetelnost, kterou bere obal
-Jedeme nahoru, s maličkým reproduktorem ve stropě
 Nic nenalezeno. Zkuste jiné slovo, třeba bas, teplé, čisté nebo měkké.
 Nejdřív zapněte zesílení. Pak si předvolbu poslechnete, aniž ji zvolíte.
 Nastavit i basy, virtualizér a „Jasné hlasy“ podle současného stavu
@@ -421,8 +420,6 @@ Stále dokola hraje krátká skladba vytvořená touto aplikací. Všechny verze
 Každá sluchátka a reproduktor mají vlastní zvuk. Tady porovnáte dva. Slyšíte jejich ekvalizér, basy a hluboké basy na tom, co je teď připojeno, ne samotná sluchátka.
 Vlastní zvuk má zatím jen jedno zařízení. Připojte další a změňte jeho zvuk.
 %1$s: basy %2$d %%, hluboké basy %3$d %%, prostorový zvuk %4$d %%
-Stálý zvuk k odpočinku, s časovačem
-Jen pro pohodu. Neléčí potíže se spánkem, pískání v uších ani nic jiného. Nechte ho potichu. Zastaví se, když obrazovku opustíte, a po uplynutí času ztichne.
 Používaný výstup a co o něm říká Android
 Obvyklá frekvence patří hlavnímu výstupu telefonu. Android aplikacím nesděluje, s jakou frekvencí a kvalitou Bluetooth skutečně vysílá.
 Vyberte část, kterou chcete ponechat. Uloží se jako nová nahrávka a originál zůstane.
