@@ -102,7 +102,7 @@ abstract class ToolsMusic : ToolsMeasure() {
         RuleDevices.title(this, place)
 
     private fun soundOf(place: String) =
-        if (place == Booster.place) Booster.sound else Sound.load(saved, place, Output.valueOf(place.substringBefore(':')))
+        if (place == Booster.place) Booster.sound else Booster.soundOf(place)
 
     /** The tone of [sound] without what depends on how loud it is, or on left and right. */
     private fun follow(sound: Sound): (Float) -> Float {

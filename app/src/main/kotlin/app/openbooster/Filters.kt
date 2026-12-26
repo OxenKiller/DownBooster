@@ -71,6 +71,7 @@ data class Filters(val preamp: Float = 0f, val list: List<Filter> = emptyList())
 
     companion object {
         const val MAX = 40
+        private const val LONGEST_LINE = 400
         private val PREAMP = Regex("""^\s*Preamp\s*:\s*([-+]?[\d.,]+)\s*dB.*""", RegexOption.IGNORE_CASE)
         private val LINE = Regex("""^\s*Filter\s*\d*\s*:\s*(.+)$""", RegexOption.IGNORE_CASE)
         private val FILTER = Regex(
@@ -83,7 +84,7 @@ data class Filters(val preamp: Float = 0f, val list: List<Filter> = emptyList())
             var unread = 0
             val list = mutableListOf<Filter>()
             for (raw in text.lineSequence()) {
-                val line = raw.replace('−', '-')
+                val line = raw.take(LONGEST_LINE).replace('−', '-') // Searching a longer one could take hours.
                 PREAMP.matchEntire(line)?.let { preamp = number(it.groupValues[1])?.coerceIn(-Filter.MAX_DB, 0f) ?: 0f }
                 val rest = LINE.matchEntire(line)?.groupValues?.get(1)?.trim() ?: continue
                 if (rest.startsWith("OFF", ignoreCase = true) || rest.startsWith("ON None", ignoreCase = true)) continue

@@ -440,7 +440,10 @@ class PresetSheet(
         if (at > 3) list.setSelection(at - 1) // With the one before, to show that there is more above.
     }
 
-    fun dismiss() = sheet.dismiss()
+    fun dismiss() {
+        dialogs.close() // At once: what is set for the end of the sheet comes later, when the screen may be gone.
+        sheet.dismiss()
+    }
 
     private companion object {
         const val HEAR_MS = 5000L

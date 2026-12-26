@@ -184,5 +184,10 @@ class KeyService : AccessibilityService() {
         /** The service while Android has it switched on. */
         var running: KeyService? = null
             private set
+
+        /** Switches the service off when nothing needs it any more. */
+        fun endUnused() {
+            if (!Options.keyPanel && !Options.keyShortcuts && Controls.keyBoth == QuickAction.NONE) running?.disableSelf()
+        }
     }
 }

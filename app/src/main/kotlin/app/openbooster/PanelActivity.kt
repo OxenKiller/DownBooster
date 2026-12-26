@@ -108,7 +108,7 @@ class PanelActivity : PageActivity() {
     private fun withKeys(on: Boolean, change: () -> Unit) {
         if (!on) {
             change()
-            if (!Options.keyPanel && !Options.keyShortcuts && Controls.keyBoth == QuickAction.NONE) KeyService.running?.disableSelf()
+            KeyService.endUnused()
             return
         }
         if (KeyService.running != null) return change()

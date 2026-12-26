@@ -423,14 +423,14 @@ open class MainActivity : ExtrasPage() {
         if ((meter.room ?: 0f) < Meter.SILENCE) return say(R.string.check_silent)
         if (meter.tooNoisy) return say(R.string.check_noisy)
         val gain = after - before
-        val set = Booster.sound.boost
-        if (meter.running && gain >= set / 2) Safety.methodWorks() // Later the method may be another one.
+        val set = meter.boost
+        if (meter.justDone && gain >= set / 2) Safety.methodWorks() // Later the method may be another one.
         val result = say(R.string.check_result, say(R.string.db, gain), say(R.string.db, set))
         return result + "\n" + say(
             when {
                 gain >= set / 2 -> R.string.check_works
                 gain >= 1.5f -> R.string.check_partly
-                Booster.activeEngine == Engine.LOUDNESS -> R.string.check_switch
+                meter.method == Engine.LOUDNESS -> R.string.check_switch
                 else -> R.string.check_nothing
             }
         )
@@ -592,6 +592,7 @@ open class MainActivity : ExtrasPage() {
             .setMessage(say(R.string.song_access_why))
             .setPositiveButton(R.string.go_on) { _, _ -> openSetting(Settings.ACTION_NOTIFICATION_LISTENER_SETTINGS) }
             .setNegativeButton(R.string.not_now) { _, _ -> Options.timerSong = false }
+            .setOnCancelListener { Options.timerSong = false }
             .setOnDismissListener { show() } // Puts the switch back.
             .showHere()
     }

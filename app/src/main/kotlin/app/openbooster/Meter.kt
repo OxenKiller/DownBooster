@@ -36,6 +36,15 @@ class Meter(context: Context, private val onUpdate: () -> Unit) {
     var failed = false
         private set
 
+    /** What was measured, as both can be changed afterwards. */
+    var boost = 0f
+        private set
+    var method: Engine? = null
+        private set
+    /** True only while [onUpdate] tells about a new result. */
+    var justDone = false
+        private set
+
     private val handler = Handler(Looper.getMainLooper())
     private val microphone = Microphone(context)
     /** It ends early when, for example, a call comes in. */
@@ -63,8 +72,13 @@ class Meter(context: Context, private val onUpdate: () -> Unit) {
                 Booster.compare(!Booster.bypassed)
                 handler.postDelayed(this, FLIP_MS)
             } else {
+                // Another boost or method in the middle of it would make the result wrong.
+                val same = Booster.sound.boost == boost && Booster.activeEngine == method
                 stop() // The microphone, too.
+                if (!same) boosteds.clear() // No result, so it can be started again.
+                justDone = same
                 onUpdate()
+                justDone = false
             }
         }
     }
@@ -77,6 +91,8 @@ class Meter(context: Context, private val onUpdate: () -> Unit) {
         }
         wasPaused = Booster.bypassed
         Booster.compare(false)
+        boost = Booster.sound.boost
+        method = Booster.activeEngine
         rooms.clear()
         originals.clear()
         boosteds.clear()

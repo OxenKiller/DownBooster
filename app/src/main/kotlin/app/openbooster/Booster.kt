@@ -320,12 +320,15 @@ object Booster {
     /** Whether [app] announced a player of its own that it hasn't closed yet. */
     fun hasPlayer(app: String) = sessions.known.containsValue(app)
 
+    /** What is saved for [place]. Its name can come from a file that somebody else made. */
+    fun soundOf(place: String) =
+        Sound.load(prefs, place, Output.entries.find { it.name == place.substringBefore(':') } ?: Output.SPEAKER)
+
     /** Gives the device [to] the sound of [from], but not its boost. */
     fun copySound(from: String, to: String) {
         saveSound()
-        fun of(place: String) = Sound.load(prefs, place, Output.entries.find { it.name == place.substringBefore(':') } ?: Output.SPEAKER)
         // The headphone correction belongs to the headphones and not to the sound.
-        of(from).run { copy(layers = layers.copy(correction = of(to).layers.correction)) }.save(prefs, to)
+        soundOf(from).run { copy(layers = layers.copy(correction = soundOf(to).layers.correction)) }.save(prefs, to)
         if (to == place) giveBack() else changed()
     }
 
