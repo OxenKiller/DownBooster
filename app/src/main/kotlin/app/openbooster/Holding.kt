@@ -9,15 +9,12 @@ import android.media.audiofx.DynamicsProcessing
  */
 data class Range(
     val end: Float, val attack: Float, val release: Float, val threshold: Float, val ratio: Float = 6f, val lift: Float = 0f,
+    /** Below this it is only noise, which shouldn't be lifted. */
+    val silence: Float = -65f,
 ) {
     fun band(on: Boolean) = DynamicsProcessing.MbcBand(
-        on, end, attack, release, ratio, threshold, 6f, if (lift > 0) SILENCE_DB else -90f, if (lift > 0) 2f else 1f, 0f, lift,
+        on, end, attack, release, ratio, threshold, 6f, if (lift > 0) silence else -90f, if (lift > 0) 2f else 1f, 0f, lift,
     )
-
-    private companion object {
-        /** Below this it is only noise, which shouldn't be lifted. */
-        const val SILENCE_DB = -65f
-    }
 }
 
 /** What reacts to loudness: the [ranges] and the limiter after them. */
@@ -81,13 +78,13 @@ data class Holding(
             val normal = Limiting.NORMAL
             // In steps, as each change is sent to the effect.
             val later = Math.round(sound.boost.coerceIn(0f, LET_THROUGH[sound.leveling] ?: 0f) * 2) / 2f
-            val ranges = ranges(sound.leveling, shape, speaker).map {
+            val ranges = ranges(sound, speaker).map {
                 // The limiter would hardly be heard, as these act before it.
                 val near = it.threshold > NEAR_LIMITER_DB
                 it.copy(
                     attack = it.attack * attack / normal.attack,
                     release = if (release == normal.release) it.release else (it.release * release / normal.release).coerceAtMost(SLOWEST_MS),
-                    threshold = it.threshold + if (near) limiting.shiftDb else later,
+                    threshold = it.threshold + if (near) limiting.shiftDb else later, silence = it.silence + later,
                 )
             }
             return Holding(on, ranges, attack, release, limiting.ratio, limiting.shiftDb)
@@ -96,9 +93,10 @@ data class Holding(
         private const val NEAR_LIMITER_DB = -17f
         private const val SLOWEST_MS = 5000f
 
-        private fun ranges(leveling: Leveling, shape: Shape, speaker: Boolean): List<Range> {
-            val all = when (leveling) {
-                Leveling.OFF -> if (speaker) SPEAKER_RANGES else RANGES
+        private fun ranges(sound: Sound, speaker: Boolean): List<Range> {
+            val shape = sound.shape
+            val all = when (sound.leveling) {
+                Leveling.OFF -> if (speaker) SPEAKER_RANGES else withBass(sound.bass + sound.subBass)
                 Leveling.VOICES, Leveling.SPEECH -> VOICE_RANGES
                 Leveling.VOICES_LIGHT -> LIGHT_RANGES
                 Leveling.VOICES_STRONG -> STRONG_RANGES
@@ -109,6 +107,10 @@ data class Holding(
             val bass = tighter(all[0].copy(end = shape.bassHz * 4 / 3f), shape.tight / 100f)
             return listOf(bass) + all.subList(1, 3) + softer(all[3], shape.soften)
         }
+
+        /** Who turns up the bass gets more room for it, or much of it would be held back again. [percent] is of both kinds together. */
+        private fun withBass(percent: Int) =
+            RANGES.mapIndexed { i, range -> if (i == 0) range.copy(threshold = range.threshold + minOf(percent, 100) / 25 * 0.375f) else range }
 
         /** Lets the hit through and then holds back the tail, which is what sounds boomy. */
         private fun tighter(bass: Range, much: Float): Range {

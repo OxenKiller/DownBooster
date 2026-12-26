@@ -842,7 +842,8 @@ object Booster {
         val choice = choiceFor(app)
         // While comparing with the original, that has no preset either.
         val eq = if (matched) null else choice.preset?.let(Presets::curve)
-        fun Sound.with(eq: List<Float>?) = if (eq == null) this else copy(eq = eq, eqOn = true)
+        // Bass and the rest stay off when they are switched off.
+        fun Sound.with(eq: List<Float>?) = if (eq == null) this else inUse.copy(eq = eq)
         return when {
             choice.boost -> heard.run { copy(boost = boost + choice.volumeDb) }.with(eq)
             choice.volume < 100 || eq != null -> Sound(boost = choice.volumeDb, balance = heard.balance).with(eq)
