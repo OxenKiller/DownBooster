@@ -13,6 +13,7 @@ import android.os.Bundle
 import android.service.quicksettings.TileService
 import android.util.Log
 import android.view.KeyEvent
+import android.view.Menu
 import android.view.WindowManager
 import android.widget.Toast
 
@@ -122,6 +123,8 @@ object TurnOff {
 /** A window without a page of its own, so that what is behind it stays in view. */
 abstract class SeeThroughActivity : Activity() {
     override fun attachBaseContext(base: Context) = super.attachBaseContext(Theme.base(Language.wrap(base)))
+
+    override fun onCreatePanelMenu(featureId: Int, menu: Menu) = false // See PageActivity.
 
     override fun onCreate(savedInstanceState: Bundle?) {
         Booster.init(this) // The theme depends on the settings.

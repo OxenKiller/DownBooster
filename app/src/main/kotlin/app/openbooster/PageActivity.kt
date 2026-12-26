@@ -25,6 +25,7 @@ import android.text.style.ForegroundColorSpan
 import android.util.Log
 import android.view.Gravity
 import android.view.KeyEvent
+import android.view.Menu
 import android.view.View
 import android.view.ViewGroup
 import android.view.WindowInsets
@@ -49,6 +50,9 @@ abstract class PageActivity : Activity() {
     protected val handler = Handler(Looper.getMainLooper())
     protected var started = false
         private set
+
+    /** There is no menu. Android 10 could open an empty one with a keyboard's Menu key, and then no app got any keys. */
+    override fun onCreatePanelMenu(featureId: Int, menu: Menu) = false
 
     /** Bring one control up to date each. */
     protected val updates = mutableListOf<() -> Unit>()

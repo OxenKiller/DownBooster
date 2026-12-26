@@ -179,7 +179,7 @@ def level(samples, rate, hz):
 
 
 def loudest_part(data, rate):
-    """The middle of the notes as (left, right), without the silence around them."""
+    """The middle of the notes as (left, right), without the silence around them. None when they were cut short."""
     samples = array.array("h", data[:len(data) // 4 * 4])
     if sys.byteorder == "big":
         samples.byteswap()
@@ -192,7 +192,7 @@ def loudest_part(data, rate):
     half = rate * MEASURE // 2 * 2
     part = samples[max(0, middle - half):middle + half]
     if heard[-1] - heard[0] < (MEASURE + 1) * 20 or len(part) < 2 * half:
-        stop("the notes were cut short, so this can't be measured")
+        return None
     return part[0::2], part[1::2]
 
 
@@ -202,11 +202,11 @@ def measure(phone, recording):
         sides = measure_once(phone, recording)
         if sides:
             return sides
-    stop("the sound was not steady. The computer may be too busy; run it again")
+    stop("the sound was not steady, or cut short. The computer may be too busy; run it again")
 
 
 def measure_once(phone, recording):
-    """The same, or None when the sound was not steady."""
+    """The same, or None when the sound was not steady or cut short."""
     rate, start = recording_format(recording)
     before = max(start, recording.stat().st_size)
     before += (start - before) % 4  # On a whole sample, or left and right are swapped.
@@ -218,7 +218,10 @@ def measure_once(phone, recording):
         file.seek(before)
         data = file.read()
     sides = []
-    for samples in loudest_part(data, rate):
+    both = loudest_part(data, rate)
+    if not both:  # The sound card of an emulator can fail for a moment.
+        return None
+    for samples in both:
         half = len(samples) // 2
         first, second = ([level(part, rate, hz) for hz in NOTES] for part in (samples[:half], samples[half:]))
         if any(abs(a - b) > STEADY_DB for a, b in zip(first, second)):
