@@ -83,10 +83,12 @@ data class Holding(
             val boost: Float,
             /** How much more is lifted at a low volume, in dB, where nothing can crackle and soft sounds are the first to get lost. */
             val lift: Float,
+            /** Up to this boost, half of [lift] still fits where the volume comes after the effects. */
+            val room: Float? = null,
         )
         private val MOVING = mapOf(
-            Leveling.VOICES_LIGHT to Moving(5f, 4f), Leveling.VOICES to Moving(7f, 9f), Leveling.SPEECH to Moving(7f, 9f),
-            Leveling.VOICES_STRONG to Moving(12f, 12f), Leveling.MOVIE to Moving(9f, 11f), Leveling.STEADY to Moving(6f, 4f),
+            Leveling.VOICES_LIGHT to Moving(5f, 4f), Leveling.VOICES to Moving(7f, 9f, 0f), Leveling.SPEECH to Moving(7f, 9f, 0f),
+            Leveling.VOICES_STRONG to Moving(12f, 12f, 3f), Leveling.MOVIE to Moving(9f, 11f, 0f), Leveling.STEADY to Moving(6f, 4f),
             Leveling.QUIET to Moving(0f, 6f),
         )
         private const val LIFT_PER_DB = 0.45f
@@ -114,7 +116,7 @@ data class Holding(
             val moving = MOVING[sound.leveling]
             val before = if (volume.after) 0f else volume.db
             val later = if (moving == null) 0f else halves((before + minOf(sound.boost, moving.boost)).coerceAtLeast(LOWEST_DB))
-            val fits = if (volume.after) LIFT_AFTER * ((12 - sound.boost) / 6).coerceIn(0f, 1f) else 1f
+            val fits = if (volume.after) maxOf(LIFT_AFTER * ((12 - sound.boost) / 6).coerceIn(0f, 1f), roomFor(moving, sound.boost)) else 1f
             val more = if (moving == null) 0f else halves(minOf(moving.lift, -volume.db * LIFT_PER_DB) * fits)
             val ranges = ranges(sound, speaker, volume).map {
                 // The limiter would hardly be heard, as these act before it.
@@ -128,6 +130,9 @@ data class Holding(
             }
             return Holding(on, ranges, attack, release, limiting.ratio, limiting.shiftDb)
         }
+
+        /** Beyond it, each dB of boost takes a tenth away. More would crackle. */
+        private fun roomFor(moving: Moving?, boost: Float) = moving?.room?.let { 0.5f - 0.1f * maxOf(0f, boost - it) } ?: 0f
 
         private const val NEAR_LIMITER_DB = -17f
         private const val SLOWEST_MS = 5000f

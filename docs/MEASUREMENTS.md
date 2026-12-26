@@ -74,6 +74,9 @@ The scale is a simplified Speech Intelligibility Index. It is not the share of w
 - The voice modes follow the volume only on the phone speaker and wired headphones. Most Bluetooth devices turn the volume down themselves, after the
   effects, and so does Android for apps that are boosted one by one. A plain boost gains less there: 0.38 became 0.47. Strong
   sounds also crackle a little more often, in 2.4% of moments instead of 0.4%. This was not heard on real Bluetooth headphones yet.
+- With small boosts there is room for more, so the voice modes lift more on Bluetooth, too. For speech that is about 35 dB loud
+  before the boost: Clear voices, strong 0.55 became 0.63 at +3 dB, and without a boost it went from 0.47 to 0.56, medium from 0.53 to 0.59 and Movies
+  from 0.48 to 0.56, with crackle in fewer than 1% of moments. A recording from the emulator had the calculated loudness within 0.1 dB.
 - At a normal volume nothing changes. **Clearer at low volume** on the Equalizer page switches it off for a plain boost.
 
 ## Words in a noisy place
