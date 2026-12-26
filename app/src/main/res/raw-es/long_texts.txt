@@ -202,19 +202,10 @@ Un tema para el modo claro y otro para el oscuro
 Elige una foto y tu tema propio tomará sus colores. La foto no se guarda.
 Un archivo contiene los colores y las imágenes de diales y espectro. No se acepta un archivo con colores que ocultarían algo.
 Esto sustituye el tema que creaste.
-Icono, lagarto, días especiales, imagen de inicio
+Icono, lagarto
 La pantalla de inicio puede tardar un momento. Si colocaste el icono a mano, quizá tengas que colocarlo de nuevo.
 Vive bajo la página de refuerzo y camina hasta donde está tu refuerzo. Duerme con el refuerzo apagado y se protege los oídos cuando está muy alto. También baila como imagen del espectro y se sienta en el panel de sonido. Cada tema tiene su propio lagarto.
-Unos segundos de nieve, murciélagos, corazones o confeti al abrir la app: en diciembre y principios de enero, a finales de octubre, el 14 de febrero y en Año Nuevo.
 Todas las imágenes siguen la música tal como es antes del refuerzo. «Pico y media», «Aguja», «Volcán» y «Lagarto bailarín» muestran lo fuerte que suena; las demás, sus notas graves y agudas.
-Muestra el refuerzo de 0 a 11 en vez de porcentaje. No suena más fuerte que antes.
-Los sonidos de tecla de tu teléfono, en cada paso. Mudos cuando lo está el teléfono.
-Se cuenta desde que activas esto y solo en este teléfono. Los tiempos son aproximados.
-Puede que pase algo al girar el dial exactamente al 100% o hasta arriba. No cambia nada del sonido.
-Pantalla de carga omitida. No había nada que cargar.
-Cuando un efecto no funciona, primero sale un poema corto. La razón real siempre está debajo.
-Todo está listo. Aquí no queda nada más que hacer.\n\nCierra esta app, pon algo que te encante y no mires los controles durante toda una canción.
-DownBooster\nHecho en ratos libres, gratis para todos.\n\nProtagonistas\nTres barras rojas\nUn lagarto\n\nCon la ayuda de\nAndroid, Kotlin y Shizuku\n\nY sobre todo\nTú y quien haya creado la música que vas a oír.\n\nNo se vio ningún anuncio al hacer esta app.
 Para ver series, la voz va primero
 Para juegos: menos retumbo, más de la zona de los pasos
 Para lluvia y otros sonidos para dormir, sin siseo
@@ -430,12 +421,6 @@ Una pieza corta creada por esta app suena una y otra vez. Todas las versiones so
 Cada auricular o altavoz guarda su propio sonido. Compara dos aquí. Oyes su ecualizador, graves y subgraves en lo que está conectado ahora, no los auriculares en sí.
 Solo un dispositivo tiene sonido propio por ahora. Conecta otro y cambia su sonido.
 %1$s: graves %2$d%%, subgraves %3$d%%, surround %4$d%%
-¿Qué parte de la música sonó más fuerte?
-Compara el original con la música cambiada y elige la parte que destaca más. Los graves profundos cuestan de oír en el altavoz de un teléfono, así que usa auriculares.
-Baja los graves o las voces para tocar encima
-Baja una parte de toda la música con el ecualizador, para que tú puedas tocarla o cantarla. Suena más baja pero no desaparece, porque otros instrumentos comparten la misma zona. Sigue así al salir, hasta que lo recuperes.
-El tono de afinación toca una nota. Casi toda la música usa un la de 440 Hz.
-Pulsa varias teclas a la vez para hacer acordes. Por Bluetooth suenan tarde.
 Un sonido constante para relajarte, con temporizador
 Solo para estar a gusto. No es un tratamiento para problemas de sueño, pitidos en los oídos ni nada más. Mantenlo bajo. Para al salir de esta pantalla y se desvanece al acabar el tiempo.
 La salida en uso y lo que Android dice de ella
@@ -447,7 +432,6 @@ Ningún teléfono necesita internet para esto. Sin cámara, puedes enviar el tex
 Escanea esto con la cámara del otro teléfono y copia el texto. En DownBooster de ese teléfono, elige «Ajustes desde texto» y pégalo.
 Has guardado demasiado para un código QR. Compártelo como texto, o usa «Guardar todos los ajustes» para un archivo.
 Ese texto no contiene ajustes de DownBooster.
-DownBooster cumple hoy un año más. Gracias por estar aquí.
 ¿Por qué no suena más fuerte?
 Algunos teléfonos ignoran el efecto que ofrece Android. En Ajustes, cambia el método a Avanzado y mide la diferencia en la página Prueba.
 ¿Por qué hay poca diferencia por encima de +12 dB?

@@ -202,19 +202,10 @@ Egy téma a világos, egy másik a sötét módhoz
 Válassz egy képet, és a saját témád átveszi a színeit. Maga a kép nem marad meg.
 Egy fájl tartalmazza a színeket, valamint a tárcsák és a spektrum képeit. Az olyan fájlt, amelynek színei eltakarnának valamit, az app nem fogadja el.
 Ez lecseréli a saját készítésű témádat.
-Appikon, gyík, különleges napok, indítókép
+Appikon, gyík
 A kezdőképernyőnek kellhet egy kis idő. Ha te tetted oda az ikont, lehet, hogy újra ki kell tenned.
 Az Erősítés oldal alján lakik, és odasétál, ahol az erősítés áll. Alszik, ha az erősítő ki van kapcsolva, és védi a fülét, ha nagyon nagy az erősítés. Spektrumképként táncol is, és a hangpanelen is üldögél. Minden témának saját gyíkja van.
-Pár másodpercnyi hó, denevér, szív vagy konfetti az app megnyitásakor: decemberben és január elején, október végén, február 14-én és újévkor.
 Minden kép az erősítés előtti zenét követi. A „Csúcs és átlag”, a „Mutató”, a „Vulkán” és a „Táncoló gyík” a hangosságot mutatja, a többi a mély és magas hangokat.
-Az erősítést százalék helyett 0-tól 11-ig mutatja. Nem lesz hangosabb, mint eddig.
-A telefon saját billentyűhangjai minden lépésnél. Néma, ha a telefon is az.
-A bekapcsolástól számolja, és csak ezen a telefonon. Az idők hozzávetőlegesek.
-Történhet valami, ha a tárcsát pontosan 100 százalékra vagy teljesen feltekered. A hangon semmit nem változtat.
-Betöltőképernyő kihagyva. Nem volt mit betölteni.
-Ha egy effekt nem működik, előbb egy rövid vers jön. A valódi ok mindig alatta olvasható.
-Minden be van állítva. Itt nincs több teendő.\n\nZárd be az appot, tegyél fel valamit, amit szeretsz, és egy teljes számig ne nézz a csúszkákra.
-DownBooster\nSzabadidőben készült, mindenkinek ingyen.\n\nSzereplők\nHárom piros sáv\nEgy gyík\n\nKözreműködött\nAndroid, Kotlin és Shizuku\n\nÉs mindenekelőtt\nTe, és aki a zenét alkotta, amit mindjárt hallani fogsz.\n\nAz app készítése közben egyetlen reklámot sem néztünk meg.
 Tévéműsorokhoz, a beszéd az első
 Játékokhoz: kevesebb dübörgés, több a léptek tartományából
 Esőhöz és más elalvós hangokhoz, sziszegés nélkül
@@ -430,12 +421,6 @@ Az app által készített rövid zene szól újra meg újra. Minden változat na
 Minden fejhallgatónak és hangszórónak saját hangja van. Itt kettőt vethetsz össze. A hangszínszabályzójukat, basszusukat és mélybasszusukat a most csatlakoztatott eszközön hallod, nem magukat a fejhallgatókat.
 Eddig csak egy eszköznek van saját hangja. Csatlakoztass még egyet, és módosítsd a hangját.
 %1$s: basszus %2$d%%, mélybasszus %3$d%%, térhatás %4$d%%
-A zene melyik része lett hangosabb?
-Vesd össze az eredetit a módosított zenével, majd válaszd ki a jobban kitűnő részt. A mélybasszust nehéz hallani a telefon hangszóróján, ezért használj fejhallgatót.
-Halkítsd a basszust vagy a beszédhangot az együtt játszáshoz
-A hangszínszabályzóval minden zene egy részét lehalkítja, hogy azt te játszhasd vagy énekelhesd. Halkabb lesz, de nem tűnik el, mert más hangszerek is ugyanabban a tartományban szólnak. Kilépés után is így marad, amíg vissza nem állítod.
-A hangolóhang egyetlen hangot ad. A legtöbb zene 440 Hz-es A-t használ.
-Akkordhoz nyomj le több billentyűt egyszerre. Bluetoothon késve szólnak.
 Egyenletes hang a pihenéshez, időzítővel
 Csak a kényelmedért van. Nem kezelés alvászavarra, fülzúgásra vagy bármi másra. Hallgasd halkan. Leáll, ha elhagyod ezt a képernyőt, és elhalkul, amikor lejár az idő.
 A használt kimenet, és amit az Android elárul róla
@@ -447,7 +432,6 @@ Ehhez egyik telefonnak sem kell internet. Kamera nélkül a szöveget úgy küld
 Olvasd be a másik telefon kamerájával, és másold ki a szöveget. Az ottani DownBoosterben válaszd a „Beállítások szövegből” pontot, és illeszd be.
 Túl sok mindent mentettél egy QR-kódhoz. Oszd meg szövegként, vagy fájlhoz használd a „Minden beállítás mentése” pontot.
 Ebben a szövegben nincsenek DownBooster-beállítások.
-A DownBooster ma egy évvel idősebb lett. Köszönjük, hogy itt vagy.
 Miért nem hangosabb?
 Egyes telefonok figyelmen kívül hagyják az Android effektjét. A Beállításokban válaszd a Haladó erősítési módot, majd a Teszt oldalon mérd meg a különbséget.
 Miért kicsi a különbség +12 dB fölött?

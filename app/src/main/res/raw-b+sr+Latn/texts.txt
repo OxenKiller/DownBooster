@@ -471,13 +471,10 @@ Gušter
 Spava
 Budan
 Čuva uši
-Posebni dani
-Kratka početna slika
 Stil točkića
 Standardni
 Tanak prsten
 Neon
-Sir
 Sklupčani gušter
 Svetleća cev
 Slika spektra
@@ -498,47 +495,6 @@ Vreme
 TIŠINA
 Vrh
 Prosek
-Zabava
-Ništa ovde nije neophodno
-Ide do 11
-%1$.1f od 11
-Zvuk klizača i točkića
-Klik
-Taster
-Meko
-Treba podmazati
-Statistika i nagrade
-Prikaži statistiku i nagrade
-Pojačivač uključen: %1$d h %2$d min
-Broj uključivanja: %1$d
-Kolačići sreće: %1$d
-Maženja guštera: %1$d
-Izbriši sve
-Nova nagrada: %1$s
-★ %1$s: %2$s
-☆ %1$s: %2$s
-Zdravo
-uključite pojačivač
-Stalni gost
-uključite ga 50 puta
-Jedan album
-ukupno jedan sat
-Dan i noć
-ukupno 24 sata
-Sladokusac
-otvorite 10 kolačića sreće
-Prijatelj guštera
-pomazite guštera 25 puta
-Konfete za novu nagradu
-Mala iznenađenja
-Komšije su obaveštene.
-Problemi kao haiku
-Otvori kolačić sreće
-Vaša sreća
-Idite da slušate
-Otvori moju muziku
-Nije pronađena aplikacija za muziku.
-Zasluge
 Muzika
 Govor, filmovi i igre
 Mesta i situacije
@@ -937,36 +893,6 @@ Drugi
 Pusti prvi
 Pusti drugi
 %1$s: ekvilajzer isključen
-Vežbanje sluha
-Pusti izmenjeno
-Duboki bas (%1$s)
-Gornji bas (%1$s)
-Sredina (%1$s)
-Prisutnost (%1$s)
-Visoki tonovi (%1$s)
-Tačno: %1$d od %2$d.
-Tačno!
-Bilo je: %1$s.
-Sledeće pitanje
-Sviraj uz muziku
-Manje basa
-Manje glasova
-Spremno. Pustite svoju muziku.
-Vrati moj ekvilajzer
-Metronom i ton za štimovanje
-Držite ritam i štimujte instrumente
-Pokreni metronom
-Otkucaja u minutu
-Otkucaja po taktu
-Pokreni ton za štimovanje
-Nota
-A je naštimovano na
-Mala klavijatura
-Odsvirajte par nota
-Zvuk
-Oktava
-Orgulje
-Trzana žica
 Mek šum
 Vrsta
 Duboko, kao daleki vetar
@@ -1001,7 +927,6 @@ Ovaj snimak je prekratak za skraćivanje.
 %1$.1f s
 Točkić pulsira uz muziku
 Vibriraj uz bas
-Pusti melodiju
 Stalno se vraćate ovoj krivi
 Prenos na drugi telefon QR kodom
 Podešavanja iz teksta
@@ -1079,30 +1004,6 @@ Svetlo
 Srednje
 Tamna
 Veoma tamno
-Efekat pozvan.\nSamo tišina odgovara.\nProbaj drugi put.
-Pesma bez krila:\ntelefon čvrsto drži vrata\ni ne kaže zašto.
-Bas htede da cveta.\nDruga aplikacija stiže prva\ni ubra cvet.
-Mirna voda, bez talasa.\nKlizač se miče, zvuk miruje.\nRed ispod: zašto.
-Pesma koju ste zaboravili uskoro će vas pronaći.
-Najbolja jačina je ona koju prestanete da primećujete.
-Neko blizu vas bi takođe voleo ovu pesmu. Prvo pitajte.
-I tišina između dve pesme je deo albuma.
-Komšije misle na vas. Malo utišajte.
-Danas je dobar dan da čujete album od početka do kraja.
-Više basa to neće rešiti. Ali može pomoći.
-Uskoro ćete preskočiti pesmu i zažaliti.
-Odmorite uši deset minuta. Daleko su vas donele.
-Gušter vam želi sve najbolje.
-Sledeća pesma je bolja od prethodne.
-Velike stvari počinju na 0 dB.
-Pevušićete pogrešne reči sa velikim samopouzdanjem.
-Stara omiljena pesma zvuči novo na drugim slušalicama.
-Ko pojača sve, ne čuje ništa. Ostavite malo tišine.
-Napunite slušalice večeras.
-Vaša srećna frekvencija je 440 Hz.
-Tihi instrument u pozadini vas čeka.
-Plešite kao da vas plutajuće dugme gleda.
-Ovaj kolačić nema kalorija ni pratilaca.
 Basovito|bas|bubi|udarno|bubnjevi
 Duboko|sab|nisko|tutnjava
 Toplo|prijatno|puno

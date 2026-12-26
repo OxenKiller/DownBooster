@@ -471,13 +471,10 @@ Cicak
 Tidur
 Jaga
 Melindungi telinganya
-Hari istimewa
-Gambar permulaan ringkas
 Gaya dail
 Standard
 Gelang nipis
 Neon
-Keju
 Cicak bergelung
 Tiub bercahaya
 Gambar spektrum
@@ -498,47 +495,6 @@ Cuaca
 SUNYI
 Puncak
 Purata
-Keseronokan
-Semua di sini tidak wajib
-Sampai 11
-%1$.1f daripada 11
-Bunyi peluncur dan dail
-Klik
-Kekunci
-Lembut
-Perlu minyak
-Statistik dan anugerah
-Tunjukkan statistik dan anugerah
-Penguat dihidupkan selama: %1$d j %2$d min
-Kali dihidupkan: %1$d
-Biskut nasib: %1$d
-Cicak dibelai: %1$d
-Padam semua
-Anugerah baharu: %1$s
-★ %1$s: %2$s
-☆ %1$s: %2$s
-Helo
-hidupkan penguat
-Tetamu tetap
-hidupkan 50 kali
-Satu album
-sejam kesemuanya
-Siang dan malam
-24 jam kesemuanya
-Kaki manisan
-buka 10 biskut nasib
-Kawan cicak
-belai cicak 25 kali
-Konfeti untuk anugerah baharu
-Kejutan kecil
-Jiran-jiran sudah dimaklumkan.
-Masalah sebagai haiku
-Buka biskut nasib
-Tilikan anda
-Pergi dengar
-Buka muzik saya
-Tiada apl muzik ditemui.
-Penghargaan
 Muzik
 Pertuturan, filem dan permainan
 Tempat dan situasi
@@ -937,36 +893,6 @@ Kedua
 Main yang pertama
 Main yang kedua
 %1$s: ekualiser mati
-Latihan telinga
-Main yang diubah
-Bes dalam (%1$s)
-Bes atas (%1$s)
-Tengah (%1$s)
-Presence (%1$s)
-Trebel (%1$s)
-%1$d daripada %2$d betul.
-Betul!
-Jawapannya %1$s.
-Soalan seterusnya
-Main bersama
-Kurang bes
-Kurang vokal
-Sedia. Mainkan muzik anda sekarang.
-Pulihkan ekualiser saya
-Metronom dan nada penalaan
-Jaga tempo dan tala alat muzik
-Mulakan metronom
-Degupan seminit
-Degupan setiap bar
-Mulakan nada penalaan
-Not
-A ditala kepada
-Papan kekunci kecil
-Mainkan beberapa not
-Bunyi
-Oktaf
-Organ
-Petikan
 Desir lembut
 Jenis
 Dalam, seperti angin jauh
@@ -1001,7 +927,6 @@ Rakaman ini terlalu pendek untuk dipotong.
 %1$.1f s
 Dail berdenyut mengikut muzik
 Bergetar mengikut bes
-Mainkan melodinya
 Anda asyik kembali kepada lengkung ini
 Pindah ke telefon lain dengan kod QR
 Tetapan daripada teks
@@ -1079,30 +1004,6 @@ Cahaya
 Sederhana
 Gelap
 Sangat gelap
-Kesan telah diseru.\nHanya sunyi menyahut.\nCuba cara lain.
-Lagu tanpa sayap:\ntelefon menggenggam pintu erat\ndan enggan beritahu sebabnya.
-Bes mahu mekar.\nApl lain datang dahulu\nlalu memetik bunganya.
-Air tenang, tanpa ombak.\nPeluncur bergerak, bunyi berehat.\nSebaris di bawah: sebabnya.
-Lagu yang anda lupa akan menemui anda tidak lama lagi.
-Kelantangan terbaik ialah yang anda tak perasan lagi.
-Orang di sebelah pun mungkin suka lagu ini. Tanya dahulu.
-Sunyi antara dua lagu pun sebahagian daripada album.
-Jiran anda teringatkan anda. Perlahankan sikit.
-Hari ini sesuai untuk mendengar satu album dari mula hingga habis.
-Tambah bes tak akan selesaikannya. Tapi mungkin membantu.
-Anda akan langkau sebuah lagu dan menyesal.
-Rehatkan telinga sepuluh minit. Ia sudah menemani anda jauh.
-Seekor cicak mendoakan yang baik untuk anda.
-Lagu seterusnya lebih sedap daripada yang sebelumnya.
-Perkara hebat bermula pada 0 dB.
-Anda akan menyanyi lirik yang salah dengan penuh yakin.
-Lagu lama kegemaran berbunyi baharu pada fon kepala lain.
-Yang menguatkan semuanya tak dengar apa-apa. Tinggalkan sedikit sunyi.
-Caj fon kepala anda malam ini.
-Frekuensi bertuah anda ialah 440 Hz.
-Alat muzik perlahan di belakang sedang menunggu anda.
-Menarilah seolah-olah butang terapung sedang melihat.
-Biskut ini tiada kalori dan tiada penjejak.
 Banyak bes|bes|berdentum|menghentam|dram
 Dalam|sub|rendah|gemuruh
 Hangat|selesa|penuh

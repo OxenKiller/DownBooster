@@ -202,19 +202,10 @@ Açık mod için bir tema, koyu mod için başka bir tema
 Bir resim seçin, kendi temanız onun renklerini alsın. Resmin kendisi saklanmaz.
 Dosyada renkler ile kadran ve spektrum görüntüleri bulunur. Renkleri bir şeyi görünmez yapacak bir dosya kabul edilmez.
 Bu işlem kendi yaptığınız temanın yerine geçer.
-Uygulama simgesi, kertenkele, özel günler, açılış resmi
+Uygulama simgesi, kertenkele
 Ana ekranın biraz zamana ihtiyacı olabilir. Simgeyi oraya kendiniz koyduysanız yeniden koymanız gerekebilir.
 Güçlendirme sayfasının altında yaşar ve güçlendirmenizin olduğu yere yürür. Güçlendirme kapalıyken uyur, güçlendirme çok yüksekken kulaklarını korur. Spektrum görüntüsü olarak dans da eder, ses panelinde de oturur. Her temanın kendi kertenkelesi vardır.
-Uygulama açılırken birkaç saniye kar, yarasa, kalp veya konfeti: aralıkta ve ocak başında, ekim sonunda, 14 Şubat'ta ve yılbaşında.
 Tüm görüntüler müziği güçlendirmeden önceki haliyle izler. “Tepe ve ortalama”, “İbre”, “Yanardağ” ve “Dans eden kertenkele” ne kadar yüksek olduğunu, diğerleri kalın ve ince notalarını gösterir.
-Güçlendirmeyi yüzde yerine 0-11 olarak gösterir. Ses eskisinden daha yüksek olmaz.
-Her adımda telefonunuzun kendi tuş sesi. Telefon sessizken o da sessizdir.
-Bunu açtığınız andan itibaren ve yalnızca bu telefonda sayılır. Süreler yaklaşıktır.
-Kadranı tam %100'e veya sonuna kadar çevirdiğinizde bir şey olabilir. Seste hiçbir şeyi değiştirmez.
-Yükleme ekranı atlandı. Yüklenecek bir şey yoktu.
-Bir efekt çalışmadığında önce kısa bir şiir gelir. Gerçek nedeni her zaman altındadır.
-Her şey ayarlandı. Burada yapılacak başka bir şey yok.\n\nBu uygulamayı kapatın, sevdiğiniz bir şey açın ve bir şarkı boyunca kaydırıcılara bakmayın.
-DownBooster\nBoş zamanlarda yapıldı, herkese ücretsiz.\n\nOyuncular\nÜç kırmızı çubuk\nBir kertenkele\n\nKatkıda bulunanlar\nAndroid, Kotlin ve Shizuku\n\nVe her şeyden önce\nSiz ve birazdan dinleyeceğiniz müziği yapanlar.\n\nBu uygulama yapılırken hiç reklam izlenmedi.
 Dizi izlerken konuşma öne gelir
 Oyunlar için: daha az gümbürtü, ayak seslerinin aralığı daha güçlü
 Yağmur ve uykuya dalarken dinlenen diğer sesler için, tıslamasız
@@ -430,12 +421,6 @@ Bu uygulamanın yaptığı kısa bir müzik tekrar tekrar çalar. Tüm sürümle
 Her kulaklık veya hoparlör kendi sesini saklar. Burada ikisini karşılaştırın. Kulaklıkların kendisini değil, onların ekolayzer, bas ve alt bas ayarlarını şu an bağlı olanda duyarsınız.
 Şimdilik yalnızca bir cihazın kendi sesi var. Başka bir cihaz bağlayıp sesini değiştirin.
 %1$s: bas %%%2$d, alt bas %%%3$d, surround %%%4$d
-Müziğin hangi bölümü yükseltildi?
-Orijinali değiştirilmiş müzikle karşılaştırın, sonra daha çok öne çıkan bölümü seçin. Derin bas telefon hoparlöründe zor duyulur, bu yüzden kulaklık kullanın.
-Eşlik etmek için bası veya vokalleri kısın
-Tüm müziklerin bir bölümünü ekolayzerle kısar; böylece onu kendiniz çalıp söyleyebilirsiniz. Kısılır ama kaybolmaz, çünkü başka çalgılar da aynı aralıkta. Siz geri getirene kadar, ekrandan çıksanız da açık kalır.
-Akort sesi tek bir nota çalar. Müziklerin çoğu 440 Hz'lik La kullanır.
-Akor için birkaç tuşa birlikte basın. Bluetooth sesi geç çalar.
 Rahatlamak için sabit bir ses, zamanlayıcılı
 Yalnızca rahatlık içindir. Uyku sorunları, kulak çınlaması veya başka bir şey için tedavi değildir. Sesi kısık tutun. Bu ekrandan çıkınca durur, süre dolunca yavaşça kesilir.
 Kullanılan çıkış ve Android'in onun hakkında söyledikleri
@@ -447,7 +432,6 @@ Bunun için iki telefonun da internete ihtiyacı yok. Kamera olmadan da metni is
 Bunu diğer telefonun kamerasıyla tarayıp metni kopyalayın. Oradaki DownBooster'da “Metinden ayarlar”ı seçip yapıştırın.
 QR kod için fazla şey kaydettiniz. Metin olarak paylaşın veya dosya için “Tüm ayarları kaydet”i kullanın.
 Bu metinde DownBooster ayarı yok.
-DownBooster bugün bir yaş daha büyüdü. Burada olduğunuz için teşekkürler.
 Neden daha yüksek değil?
 Bazı telefonlar Android'in sunduğu efekti yok sayar. Ayarlar'da güçlendirme yöntemini Gelişmiş yapın, sonra Test sayfasında farkı ölçün.
 +12 dB üzerinde neden az fark var?

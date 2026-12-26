@@ -471,13 +471,10 @@ Ještěr
 Spí
 Bdí
 Chrání si uši
-Zvláštní dny
-Krátký úvodní obrázek
 Styl ovladačů
 Standardní
 Tenký prstenec
 Neon
-Sýr
 Stočený ještěr
 Zářící trubice
 Obraz spektra
@@ -498,47 +495,6 @@ Počasí
 TICHO
 Špička
 Průměr
-Zábava
-Nic z toho není potřeba
-Jede až do 11
-%1$.1f z 11
-Zvuk posuvníků a ovladačů
-Cvaknutí
-Klávesa
-Jemný
-Chce namazat
-Statistiky a ocenění
-Zobrazovat statistiky a ocenění
-Zesílení zapnuté: %1$d h %2$d min
-Počet zapnutí: %1$d
-Sušenky štěstí: %1$d
-Pohlazení ještěra: %1$d
-Smazat vše
-Nové ocenění: %1$s
-★ %1$s: %2$s
-☆ %1$s: %2$s
-Nazdar
-zapněte zesílení
-Štamgast
-zapněte ho 50krát
-Jedno album
-celkem jedna hodina
-Den a noc
-celkem 24 hodin
-Mlsoun
-otevřete 10 sušenek štěstí
-Přítel ještěrů
-pohlaďte ještěra 25krát
-Konfety za nové ocenění
-Malá překvapení
-Sousedé byli informováni.
-Problémy jako haiku
-Otevřít sušenku štěstí
-Vaše věštba
-Jít poslouchat
-Otevřít mou hudbu
-Žádná hudební aplikace nenalezena.
-Titulky
 Hudba
 Řeč, filmy a hry
 Místa a situace
@@ -937,36 +893,6 @@ Druhý
 Přehrát první
 Přehrát druhý
 %1$s: ekvalizér vypnutý
-Trénink sluchu
-Přehrát změněnou verzi
-Hluboké basy (%1$s)
-Horní basy (%1$s)
-Středy (%1$s)
-Prezence (%1$s)
-Výšky (%1$s)
-Správně %1$d z %2$d.
-Správně!
-Bylo to %1$s.
-Další otázka
-Hraní s hudbou
-Méně basů
-Méně hlasů
-Hotovo. Pusťte si hudbu.
-Vrátit můj ekvalizér
-Metronom a ladicí tón
-Držet rytmus a ladit nástroje
-Spustit metronom
-Úderů za minutu
-Dob v taktu
-Spustit ladicí tón
-Tón
-A je naladěno na
-Malá klaviatura
-Zahrajte si pár tónů
-Zvuk
-Oktáva
-Varhany
-Drnkaná struna
 Jemný šum
 Druh
 Hluboký, jako vzdálený vítr
@@ -1001,7 +927,6 @@ Nahrávka je na zkrácení příliš krátká.
 %1$.1f s
 Ovladač pulzuje s hudbou
 Vibrovat s basy
-Přehrát melodii
 K této křivce se stále vracíte
 Přenést do jiného telefonu QR kódem
 Nastavení z textu
@@ -1079,30 +1004,6 @@ Světlo
 Střední
 Tmavý
 Velmi tmavé
-Efekt byl vyzván.\nOdpovědělo jen ticho.\nZkuste to jinak.
-Píseň bez křídel:\ntelefon drží dveře\na neřekne proč.
-Basy měly kvést.\nJiná appka přišla dřív\na utrhla květ.
-Hladina bez vln.\nPosuvník jede, zvuk spí.\nŘádek pod tím: proč.
-Zapomenutá píseň si vás brzy najde.
-Nejlepší hlasitost je ta, kterou přestanete vnímat.
-Někomu poblíž by se ta píseň taky líbila. Nejdřív se zeptejte.
-I ticho mezi dvěma skladbami patří k albu.
-Sousedé na vás myslí. Trochu to ztlumte.
-Dnes je dobrý den poslechnout si album od začátku do konce.
-Víc basů to nevyřeší. Ale může to pomoct.
-Brzy přeskočíte píseň a budete toho litovat.
-Dopřejte uším deset minut klidu. Donesly vás daleko.
-Ještěr vám přeje vše dobré.
-Další písnička je lepší než ta předchozí.
-Velké věci začínají na 0 dB.
-S velkou jistotou budete broukat špatná slova.
-Stará oblíbená zní v jiných sluchátkách nově.
-Kdo zesiluje vše, neslyší nic. Nechte trochu ticha.
-Dnes večer si nabijte sluchátka.
-Vaše šťastná frekvence je 440 Hz.
-Tichý nástroj vzadu na vás čekal.
-Tančete, jako by se plovoucí tlačítko dívalo.
-Tato sušenka neobsahuje kalorie ani sledovací prvky.
 Basové|bas|dunivé|úderné|bicí
 Hluboké|sub|nízké|dunění
 Teplé|útulné|plné

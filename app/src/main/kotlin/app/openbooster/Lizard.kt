@@ -17,12 +17,11 @@ import kotlin.math.sin
 class Lizard(context: Context, skin: Int? = null) {
     /** [step] moves the legs and the tail, [tongue] and [bow] go from 0 to 1. */
     class Mood(
-        var asleep: Boolean = false, var muffs: Boolean = false, val headphones: Boolean = false, val hat: Boolean = false,
+        var asleep: Boolean = false, var muffs: Boolean = false, val headphones: Boolean = false,
         var step: Float = 0f, var tongue: Float = 0f, var bow: Float = 0f,
     )
 
-    /** Golden for those who have every award. */
-    val accent = skin ?: if (Stats.complete) 0xFFD4A017.toInt() else context.themeColor(R.attr.obAccent)
+    val accent = skin ?: context.themeColor(R.attr.obAccent)
     private val plain = context.themeColor(R.attr.obText)
     private val back = context.themeColor(R.attr.obBackground)
     private val paint = Paint(Paint.ANTI_ALIAS_FLAG).apply { strokeCap = Paint.Cap.ROUND; strokeJoin = Paint.Join.ROUND }
@@ -131,17 +130,6 @@ class Lizard(context: Context, skin: Int? = null) {
             canvas.drawArc(87f, 13f, 105f, 41f, 180f, 180f, false, paint)
             fill(plain)
             if (mood.muffs) canvas.drawRoundRect(82f, 23f, 93f, 38f, 4f, 4f, paint) else canvas.drawCircle(88f, 30f, 5f, paint)
-        } else if (mood.hat) {
-            fill(0xFFD32F2F.toInt())
-            tail.rewind()
-            tail.moveTo(90f, 21f)
-            tail.lineTo(110f, 21f)
-            tail.lineTo(88f, 5f)
-            tail.close()
-            canvas.drawPath(tail, paint)
-            fill(0xFFFFFFFF.toInt())
-            canvas.drawRoundRect(88f, 19f, 112f, 23.5f, 2f, 2f, paint)
-            canvas.drawCircle(88f, 5f, 3.5f, paint)
         }
         canvas.restore()
     }
@@ -172,7 +160,7 @@ class Lizard(context: Context, skin: Int? = null) {
 @SuppressLint("ViewConstructor") // Made in code only.
 class LizardView(context: Context, private val high: Int = 64, private val music: Boolean = false) : View(context) {
     private val lizard = Lizard(context)
-    private val mood = Lizard.Mood(asleep = true, headphones = music, hat = Looks.seasons && Season.now() == Season.WINTER)
+    private val mood = Lizard.Mood(asleep = true, headphones = music)
     /** What it leaves behind after the theme was changed. */
     private val oldSkin = shownIn?.takeIf { !music && it != lizard.accent && !Stillness.wanted() }?.let { Lizard(context, it) }
     private val oldMood = Lizard.Mood(asleep = true)
@@ -190,7 +178,6 @@ class LizardView(context: Context, private val high: Int = 64, private val music
         if (!music) shownIn = lizard.accent // The panel can have colors of its own.
         isFocusable = true
         setOnClickListener {
-            Stats.add(Stats.Count.PATS)
             if (Stillness.wanted()) return@setOnClickListener
             lick?.cancel()
             lick = ValueAnimator.ofFloat(0f, 1f, 0f, 1f, 0f).setDuration(500).apply {

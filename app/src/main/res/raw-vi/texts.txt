@@ -471,13 +471,10 @@ Thằn lằn
 Đang ngủ
 Đang thức
 Đang che tai
-Ngày đặc biệt
-Hình mở đầu ngắn
 Kiểu núm xoay
 Tiêu chuẩn
 Vòng mảnh
 Neon
-Phô mai
 Thằn lằn cuộn tròn
 Ống phát sáng
 Hình của phổ âm
@@ -498,47 +495,6 @@ Thời tiết
 TĨNH LẶNG
 Đỉnh
 Trung bình
-Cho vui
-Ở đây không có gì bắt buộc
-Lên tới 11
-%1$.1f trên 11
-Tiếng của thanh trượt và núm
-Tách
-Phím
-Êm
-Cần tra dầu
-Thống kê và giải thưởng
-Hiện thống kê và giải thưởng
-Khuếch đại đã bật: %1$d giờ %2$d phút
-Số lần bật: %1$d
-Bánh quy may mắn: %1$d
-Số lần vuốt thằn lằn: %1$d
-Xóa tất cả
-Giải mới: %1$s
-★ %1$s: %2$s
-☆ %1$s: %2$s
-Xin chào
-bật khuếch đại
-Khách quen
-bật 50 lần
-Một album
-tổng cộng một giờ
-Ngày và đêm
-tổng cộng 24 giờ
-Hảo ngọt
-mở 10 bánh quy may mắn
-Bạn của thằn lằn
-vuốt thằn lằn 25 lần
-Hoa giấy khi có giải mới
-Bất ngờ nho nhỏ
-Hàng xóm đã được thông báo.
-Sự cố dạng thơ haiku
-Mở bánh quy may mắn
-Vận may của bạn
-Đi nghe thôi
-Mở nhạc của tôi
-Không tìm thấy ứng dụng nhạc.
-Ghi công
 Âm nhạc
 Lời nói, phim và game
 Nơi chốn và tình huống
@@ -937,36 +893,6 @@ Thứ hai
 Phát bản thứ nhất
 Phát bản thứ hai
 %1$s: tắt bộ chỉnh âm
-Luyện tai
-Phát bản đã đổi
-Trầm sâu (%1$s)
-Trầm trên (%1$s)
-Giữa (%1$s)
-Hiện diện (%1$s)
-Âm bổng (%1$s)
-Đúng %1$d/%2$d.
-Đúng!
-Đáp án là %1$s.
-Câu tiếp
-Chơi theo
-Bớt âm trầm
-Bớt giọng
-Sẵn sàng. Giờ hãy phát nhạc.
-Trả bộ chỉnh âm của tôi lại
-Máy gõ nhịp và âm chuẩn
-Giữ nhịp và lên dây nhạc cụ
-Bật máy gõ nhịp
-Số phách mỗi phút
-Số phách mỗi ô nhịp
-Phát âm chuẩn
-Nốt
-Nốt A lên ở
-Bàn phím nhỏ
-Chơi vài nốt
-Âm thanh
-Quãng tám
-Organ
-Gảy
 Tiếng ồn êm
 Loại
 Trầm, như gió xa
@@ -1001,7 +927,6 @@ Bản ghi này ngắn quá, không cắt được.
 %1$.1f s
 Núm xoay đập theo nhạc
 Rung theo âm trầm
-Phát giai điệu
 Bạn cứ quay lại với đường cong này
 Chuyển sang điện thoại khác bằng mã QR
 Cài đặt từ văn bản
@@ -1079,30 +1004,6 @@ Rất sáng
 Vừa
 Tối
 Rất tối
-Hiệu ứng được gọi.\nChỉ im lặng đáp lời.\nHãy thử cách khác.
-Bài ca không cánh:\nđiện thoại giữ chặt cửa\nchẳng nói vì sao.
-Âm trầm chực nở.\nỨng dụng khác đến trước\nhái mất bông hoa.
-Nước lặng, không sóng.\nThanh trượt đi, tiếng ngủ.\nDòng dưới: vì sao.
-Một bài hát bạn đã quên sắp tìm đến bạn.
-Âm lượng tốt nhất là âm lượng bạn không còn để ý.
-Người gần bạn cũng sẽ thích bài này. Hỏi trước nhé.
-Khoảng lặng giữa hai bài cũng là một phần của album.
-Hàng xóm đang nghĩ đến bạn. Vặn nhỏ lại chút nhé.
-Hôm nay là ngày đẹp để nghe trọn một album từ đầu đến cuối.
-Thêm âm trầm không giải quyết được. Nhưng có thể đỡ.
-Bạn sắp bỏ qua một bài rồi sẽ tiếc.
-Cho tai nghỉ mười phút. Chúng đã đưa bạn đi xa.
-Một chú thằn lằn chúc bạn bình an.
-Bài tiếp theo hay hơn bài trước.
-Điều lớn lao bắt đầu từ 0 dB.
-Bạn sẽ ngân nga sai lời một cách đầy tự tin.
-Bài yêu thích cũ nghe mới lạ trên tai nghe khác.
-Ai khuếch đại mọi thứ sẽ chẳng nghe được gì. Hãy chừa chút yên tĩnh.
-Tối nay nhớ sạc tai nghe.
-Tần số may mắn của bạn là 440 Hz.
-Nhạc cụ thầm lặng phía sau vẫn đang chờ bạn.
-Hãy nhảy như thể nút nổi đang nhìn.
-Bánh quy này không có calo và không có trình theo dõi.
 Nhiều trầm|trầm|ù|chắc|trống
 Sâu|siêu trầm|thấp|rền
 Ấm|ấm cúng|đầy đặn

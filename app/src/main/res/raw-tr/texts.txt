@@ -471,13 +471,10 @@ Kertenkele
 Uyuyor
 Uyanık
 Kulaklarını koruyor
-Özel günler
-Kısa açılış resmi
 Kadran stili
 Standart
 İnce halka
 Neon
-Peynir
 Kıvrılmış kertenkele
 Parlayan tüp
 Spektrum görüntüsü
@@ -498,47 +495,6 @@ Hava durumu
 SESSİZLİK
 Tepe
 Ortalama
-Eğlence
-Buradakilerin hiçbiri şart değil
-11'e kadar
-11 üzerinden %1$.1f
-Kaydırıcı ve kadran sesi
-Tık
-Tuş
-Yumuşak
-Yağ ister
-İstatistikler ve ödüller
-İstatistikleri ve ödülleri göster
-Güçlendirme açık kaldı: %1$d sa %2$d dk
-Açılma sayısı: %1$d
-Şans kurabiyesi: %1$d
-Kertenkele okşandı: %1$d
-Hepsini sil
-Yeni ödül: %1$s
-★ %1$s: %2$s
-☆ %1$s: %2$s
-Merhaba
-güçlendirmeyi açın
-Müdavim
-50 kez açın
-Bir albüm
-toplam bir saat
-Gündüz ve gece
-toplam 24 saat
-Tatlı düşkünü
-10 şans kurabiyesi açın
-Kertenkele dostu
-kertenkeleyi 25 kez okşayın
-Yeni ödülde konfeti
-Küçük sürprizler
-Komşular bilgilendirildi.
-Sorunlar haiku olarak
-Bir şans kurabiyesi aç
-Falınız
-Hadi dinleyin
-Müziğimi aç
-Müzik uygulaması bulunamadı.
-Emeği geçenler
 Müzik
 Konuşma, film ve oyun
 Yerler ve durumlar
@@ -937,36 +893,6 @@ Birinci
 Birinciyi oynat
 İkinciyi oynat
 %1$s: ekolayzer kapalı
-Kulak eğitimi
-Değiştirilmişi oynat
-Derin bas (%1$s)
-Üst bas (%1$s)
-Orta (%1$s)
-Canlılık (%1$s)
-Tiz (%1$s)
-%2$d sorudan %1$d doğru.
-Doğru!
-Cevap %1$s idi.
-Sonraki soru
-Eşlik et
-Daha az bas
-Daha az vokal
-Hazır. Şimdi müziğinizi çalın.
-Ekolayzerimi geri getir
-Metronom ve akort sesi
-Tempo tutun ve çalgı akort edin
-Metronomu başlat
-Dakikadaki vuruş
-Ölçüdeki vuruş
-Akort sesini başlat
-Nota
-La akordu
-Küçük klavye
-Birkaç nota çalın
-Ses
-Oktav
-Org
-Tel çekme
 Yumuşak gürültü
 Tür
 Derin, uzaktaki rüzgâr gibi
@@ -1001,7 +927,6 @@ Bu kayıt kırpmak için çok kısa.
 %1$.1f s
 Kadran müzikle birlikte atar
 Basla birlikte titre
-Melodiyi çal
 Bu eğriye dönüp duruyorsunuz
 QR kodla başka telefona taşı
 Metinden ayarlar
@@ -1079,30 +1004,6 @@ Işık
 Orta
 Koyu
 Çok koyu
-Efekt çağrıldı.\nYalnız sessizlik geldi.\nBaşka yol dene.
-Kanatsız bir şarkı:\ntelefon kapıyı tutmuş,\nnedenini söylemez.
-Bas açacaktı.\nBaşka uygulama gelip\nçiçeği kopardı.
-Durgun su, dalga yok.\nKaydırıcı oynar, ses uyur.\nAltta bir satır: neden.
-Unuttuğunuz bir şarkı sizi bulmak üzere.
-En iyi ses düzeyi, fark etmeyi bıraktığınızdır.
-Yakınınızdaki biri de bu şarkıyı severdi. Önce sorun.
-İki şarkı arasındaki sessizlik de albümün parçasıdır.
-Komşularınız sizi düşünüyor. Biraz kısın.
-Bugün bir albümü baştan sona dinlemek için güzel bir gün.
-Daha fazla bas çözmeyecek. Ama yardımı olabilir.
-Birazdan bir şarkıyı atlayıp pişman olacaksınız.
-Kulaklarınızı on dakika dinlendirin. Sizi uzaklara taşıdılar.
-Bir kertenkele size iyilikler diliyor.
-Sıradaki şarkı öncekinden daha güzel.
-Büyük işler 0 dB'de başlar.
-Yanlış sözleri büyük bir özgüvenle mırıldanacaksınız.
-Eski bir favori, başka kulaklıkta yeni gibi gelir.
-Her şeyi güçlendiren hiçbir şey duymaz. Biraz sessizlik bırakın.
-Bu gece kulaklığınızı şarj edin.
-Şanslı frekansınız 440 Hz.
-Arkadaki sessiz çalgı sizi bekliyordu.
-Kayan düğme izliyormuş gibi dans edin.
-Bu kurabiyede kalori de izleyici de yoktur.
 Bol bas|bas|uğultulu|vurucu|davul
 Derin|alt|düşük|gümbürtü
 Sıcak|samimi|dolgun

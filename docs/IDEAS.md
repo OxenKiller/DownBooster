@@ -2,6 +2,8 @@
 
 What became of each idea collected for version 4.7: **313 built** by version 4.8, 3 partly, 2 prepared but not started, 7 not possible or not sensible.
 
+Version 4.9 took 27 of them out again, because they were jokes or not needed. They are marked below.
+
 **Built** means that it is in the app or in this repository. It doesn't mean that it was tried on many phones:
 [FEATURES.md](../FEATURES.md) says how things were tested.
 
@@ -79,9 +81,9 @@ What became of each idea collected for version 4.7: **313 built** by version 4.8
 - 49: Theme that follows your wallpaper colors
 - 50: Pulse the knob with the beat
 - 51: Theme sharing as a file
-- 52: Seasonal themes
-- 53: "This one goes to 11" easter egg at max boost
-- 54: Local-only stats: hours boosted, favorite preset
+- 52: Seasonal themes (removed in 4.9)
+- 53: "This one goes to 11" easter egg at max boost (removed in 4.9)
+- 54: Local-only stats: hours boosted, favorite preset (removed in 4.9)
 - 55: Tiny achievements, off by default
 - 56: Custom floating button shape
 - 57: Startup animation, off by default so launch stays fast
@@ -124,7 +126,7 @@ What became of each idea collected for version 4.7: **313 built** by version 4.8
 - 98: Volume limits by time of day
 - 99: Notes on presets
 - 100: Sort presets by last used
-- 101: Sound quiz: guess which band was boosted
+- 101: Sound quiz: guess which band was boosted (removed in 4.9)
 - 102: Tone generator with sweeps
 - 103: Speaker water-clearing tone (results vary)
 - 104: Subwoofer test with falling notes
@@ -184,17 +186,17 @@ What became of each idea collected for version 4.7: **313 built** by version 4.8
 - 159: List which effects this phone supports
 - 161: Cassette, vinyl and boombox themes
 - 162: VU meter with a moving needle
-- 163: Knob click sounds
+- 163: Knob click sounds (removed in 4.9)
 - 164: Lizard that nods to the beat
 - 165: Hidden retro pixel theme
-- 166: Confetti on your 100th preset change
+- 166: Confetti on your 100th preset change (removed in 4.9)
 - 167: Preset of the day
-- 168: Tiny synth that plays through your EQ
+- 168: Tiny synth that plays through your EQ (removed in 4.9)
 - 169: Vibration patterns that follow the bass
-- 170: Credits page with a playable melody
-- 171: Musicians: metronome that plays through the boost
-- 172: Musicians: reference tone for tuning, 432 to 446 Hz
-- 173: Musicians: cut the bass or voice range to practice along
+- 170: Credits page with a playable melody (removed in 4.9)
+- 171: Musicians: metronome that plays through the boost (removed in 4.9)
+- 172: Musicians: reference tone for tuning, 432 to 446 Hz (removed in 4.9)
+- 173: Musicians: cut the bass or voice range to practice along (removed in 4.9)
 - 175: Parents: a child profile with its own maximum and PIN
 - 176: Older users: setup that asks "Can you hear this clearly?" and adjusts
 - 177: One-sided hearing: guide to Android's mono setting, plus balance
@@ -225,8 +227,8 @@ What became of each idea collected for version 4.7: **313 built** by version 4.8
 - 206: Boost weather: calm, breezy, stormy, matching limiter strain
 - 207: "Grandpa's radio" scene
 - 208: Party scene with safe limits and a big mute button
-- 209: Birthday theme once a year
-- 210: An empty page that just says "It sounds good. Go listen."
+- 209: Birthday theme once a year (removed in 4.9)
+- 210: An empty page that just says "It sounds good. Go listen." (removed in 4.9)
 - 211: Preview a preset on a built-in sample, with no music app needed
 - 212: Import presets from other equalizer apps' files, where the format is open
 - 213: Choose which settings a preset changes: EQ only, or bass and voices too
@@ -247,16 +249,16 @@ What became of each idea collected for version 4.7: **313 built** by version 4.8
 - 228: Copy a theme from a screenshot's colors
 - 229: Separate light and dark themes that switch with the phone
 - 230: Lock screen button to hide the current preset's name
-- 231: Knob that squeaks when it needs "oil"
+- 231: Knob that squeaks when it needs "oil" (removed in 4.9)
 - 232: Lizard wearing headphones when Bluetooth connects
 - 233: "Dad volume" preset: quieter than you wanted
-- 234: Dramatic drum roll before Max
+- 234: Dramatic drum roll before Max (removed in 4.9)
 - 235: Fake tube amp warm-up glow
-- 236: Fortune cookie messages in the About page
+- 236: Fortune cookie messages in the About page (removed in 4.9)
 - 237: Lizard collection, one for each theme
 - 238: Meter that turns into a tiny city skyline
-- 239: Pirate English translation
-- 240: Credits that scroll like a film
+- 239: Pirate English translation (removed in 4.9)
+- 240: Credits that scroll like a film (removed in 4.9)
 - 241: Hold any preset to hear it, release to go back
 - 242: Match loudness between presets, so the louder one doesn't seem better just for being loud
 - 243: Learn from your changes: offer to save an EQ you keep recreating
@@ -281,11 +283,11 @@ What became of each idea collected for version 4.7: **313 built** by version 4.8
 - 262: Knob that spins like a record while music plays
 - 263: Boss battle health bar as the limiter meter
 - 264: Submarine sonar visualizer
-- 265: "Neighbor alert" sign at Max
-- 266: Loading screen that never appears because the app is too fast
+- 265: "Neighbor alert" sign at Max (removed in 4.9)
+- 266: Loading screen that never appears because the app is too fast (removed in 4.9)
 - 267: Preset named after each planet
-- 268: Haiku mode for error messages, with the real reason below
-- 269: Snow
+- 268: Haiku mode for error messages, with the real reason below (removed in 4.9)
+- 269: Snow (removed in 4.9)
 - 270: Lizard's tail as the boost dial's pointer
 - 271: Hearing-aid scene: gentle limits and speech focus for connected hearing aids
 - 272: Mark a preset as "speaker only" or "headphones only"
@@ -312,11 +314,11 @@ What became of each idea collected for version 4.7: **313 built** by version 4.8
 - 293: Optional confirmation before turning off
 - 294: Move presets between folders in bulk
 - 295: Tiny DJ lizard on the panel
-- 296: Disco ball at exactly 100%
+- 296: Disco ball at exactly 100% (removed in 4.9)
 - 297: "Librarian" preset that shushes you above 0 dB
-- 298: Fireworks at midnight on New Year's
+- 298: Fireworks at midnight on New Year's (removed in 4.9)
 - 299: Volcano meter that erupts when the limiter works hard
-- 300: A small gold lizard for finding every easter egg
+- 300: A small gold lizard for finding every easter egg (removed in 4.9)
 - 301: Quiet-passage boost: lifts soft music while leaving loud parts alone
 - 302: Bass follows volume: a little more when quiet, less when loud
 - 303: Fatigue check: suggests softer treble after long listening
@@ -338,7 +340,7 @@ What became of each idea collected for version 4.7: **313 built** by version 4.8
 - 319: Quick theme switch from the panel
 - 320: Collapse or expand all cards at once (removed in 4.9, as the search opens them all)
 - 321: Lizard orchestra, one per EQ band
-- 322: Knob made of cheese
+- 322: Knob made of cheese (removed in 4.9)
 - 323: "Elevator" preset
 - 324: Meter as a pot boiling over
 - 325: Lizard bows when you turn the app off

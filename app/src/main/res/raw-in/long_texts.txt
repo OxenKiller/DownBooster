@@ -202,19 +202,10 @@ Satu tema untuk mode terang, satu lagi untuk mode gelap
 Pilih gambar, dan tema Anda sendiri mendapat warnanya. Gambarnya sendiri tidak disimpan.
 Sebuah file memuat warna serta gambar untuk putaran dan spektrum. File dengan warna yang akan membuat sesuatu tidak terlihat tidak diterima.
 Ini mengganti tema yang Anda buat sendiri.
-Ikon aplikasi, kadal, hari istimewa, gambar pembuka
+Ikon aplikasi, kadal
 Layar beranda mungkin perlu waktu sebentar. Jika Anda menaruh ikonnya sendiri di sana, mungkin Anda perlu menaruhnya lagi.
 Tinggal di bawah halaman Penguat dan berjalan ke posisi penguatan Anda. Ia tidur saat penguat mati, dan melindungi telinganya saat penguatan sangat tinggi. Ia juga menari sebagai gambar spektrum dan duduk di panel suara. Setiap tema punya kadalnya sendiri.
-Beberapa detik salju, kelelawar, hati, atau konfeti saat aplikasi dibuka: pada Desember dan awal Januari, akhir Oktober, 14 Februari, dan Tahun Baru.
 Semua gambar mengikuti musik sebagaimana sebelum dikuatkan. "Puncak dan rata-rata", "Jarum", "Gunung api", dan "Kadal menari" menunjukkan seberapa keras, yang lain menunjukkan nada rendah dan tingginya.
-Menampilkan penguatan sebagai 0 sampai 11, bukan persen. Suaranya tidak lebih keras dari sebelumnya.
-Suara tombol bawaan ponsel Anda, untuk setiap langkah. Diam saat ponsel diam.
-Dihitung sejak Anda mengaktifkan ini, dan hanya di ponsel ini. Waktunya perkiraan.
-Sesuatu mungkin terjadi saat Anda memutar tepat ke 100% atau sampai mentok. Suaranya tidak berubah sama sekali.
-Layar pemuatan dilewati. Tidak ada yang perlu dimuat.
-Saat efek tidak berfungsi, sebuah puisi pendek muncul dulu. Alasan sebenarnya selalu ada di bawahnya.
-Semua sudah beres. Tidak ada lagi yang perlu dilakukan di sini.\n\nTutup aplikasi ini, putar sesuatu yang Anda suka, dan jangan lihat penggeser selama satu lagu penuh.
-DownBooster\nDibuat di waktu luang, gratis untuk semua.\n\nDibintangi oleh\nTiga bilah merah\nSeekor kadal\n\nDengan bantuan\nAndroid, Kotlin, dan Shizuku\n\nDan yang terutama\nAnda, serta siapa pun pembuat musik yang akan Anda dengar.\n\nTidak ada iklan yang ditonton dalam pembuatan aplikasi ini.
 Untuk menonton acara TV, ucapan diutamakan
 Untuk gim: gemuruh dikurangi, rentang suara langkah diperbanyak
 Untuk hujan dan suara pengantar tidur lain, tanpa desis
@@ -430,12 +421,6 @@ Sepotong musik pendek buatan aplikasi ini diputar berulang-ulang. Semua versi ki
 Tiap headphone atau speaker menyimpan suaranya sendiri. Bandingkan dua di sini. Anda mendengar ekualiser, bass, dan sub-bass mereka pada perangkat yang sedang tersambung, bukan headphone itu sendiri.
 Sejauh ini hanya satu perangkat yang punya suara sendiri. Sambungkan perangkat lain dan ubah suaranya.
 %1$s: bass %2$d%%, sub-bass %3$d%%, surround %4$d%%
-Bagian mana dari musik yang dibuat lebih keras?
-Bandingkan musik asli dengan yang diubah, lalu pilih bagian yang lebih menonjol. Bass dalam sulit didengar di speaker ponsel, jadi pakai headphone.
-Turunkan bass atau vokal untuk main bersama
-Menurunkan satu bagian dari semua musik dengan ekualiser, agar Anda bisa memainkan atau menyanyikannya sendiri. Bagian itu jadi lebih pelan tetapi tidak hilang, karena instrumen lain berbagi rentang yang sama. Ini tetap aktif saat Anda keluar, sampai Anda mengembalikannya.
-Nada stem memainkan satu nada. Kebanyakan musik memakai A 440 Hz.
-Tekan beberapa tuts sekaligus untuk akor. Bluetooth memutarnya terlambat.
 Suara tetap untuk bersantai, dengan timer
 Hanya untuk kenyamanan. Ini bukan pengobatan untuk masalah tidur, telinga berdenging, atau apa pun. Putar dengan pelan. Suara berhenti saat Anda meninggalkan layar ini, dan memudar saat waktunya habis.
 Keluaran yang dipakai dan keterangan Android tentangnya
@@ -447,7 +432,6 @@ Kedua ponsel tidak memerlukan internet untuk ini. Tanpa kamera, Anda bisa mengir
 Pindai ini dengan kamera ponsel yang lain dan salin teksnya. Di DownBooster pada ponsel itu, pilih “Setelan dari teks” lalu tempel.
 Simpanan Anda terlalu banyak untuk kode QR. Bagikan sebagai teks, atau gunakan “Simpan semua setelan” untuk membuat file.
 Teks itu tidak berisi setelan dari DownBooster.
-DownBooster genap setahun lebih tua hari ini. Terima kasih sudah ada di sini.
 Mengapa tidak lebih keras?
 Beberapa ponsel mengabaikan efek yang ditawarkan Android. Di Setelan, ubah metode penguatan ke Lanjutan, lalu ukur perbedaannya di halaman Tes.
 Mengapa di atas +12 dB hampir tidak berbeda?

@@ -202,19 +202,10 @@ Satu tema untuk mod cerah, satu lagi untuk mod gelap
 Pilih gambar, dan tema anda sendiri mendapat warnanya. Gambar itu sendiri tidak disimpan.
 Satu fail menyimpan warna serta gambar untuk dail dan spektrum. Fail dengan warna yang akan menyembunyikan sesuatu tidak diterima.
 Ini menggantikan tema yang anda buat sendiri.
-Ikon apl, cicak, hari istimewa, gambar permulaan
+Ikon apl, cicak
 Skrin utama mungkin perlu masa sekejap. Jika anda sendiri meletakkan ikon di situ, anda mungkin perlu meletakkannya semula.
 Tinggal di bawah halaman Penguat dan berjalan ke tempat penguatan anda. Ia tidur semasa penguat mati, dan melindungi telinganya apabila penguatan sangat tinggi. Ia juga menari sebagai gambar spektrum dan duduk di panel bunyi. Setiap tema ada cicaknya sendiri.
-Beberapa saat salji, kelawar, hati atau konfeti apabila apl dibuka: pada Disember dan awal Januari, hujung Oktober, pada 14 Februari dan Tahun Baharu.
 Semua gambar mengikut muzik sebagaimana sebelum dikuatkan. "Puncak dan purata", "Jarum", "Gunung berapi" dan "Cicak menari" menunjukkan sekuat mana, yang lain menunjukkan not rendah dan tingginya.
-Menunjukkan penguatan sebagai 0 hingga 11, bukan peratus. Bunyinya tidak lebih kuat daripada dahulu.
-Bunyi kekunci telefon anda sendiri, untuk setiap langkah. Senyap apabila telefon senyap.
-Dikira dari saat anda menghidupkannya, dan hanya pada telefon ini. Masanya anggaran.
-Sesuatu mungkin berlaku apabila anda pusing dail tepat ke 100% atau habis ke atas. Ia tidak mengubah apa-apa pada bunyi.
-Skrin pemuatan dilangkau. Tiada apa untuk dimuatkan.
-Apabila kesan tidak berfungsi, sajak pendek muncul dahulu. Sebab sebenar sentiasa di bawahnya.
-Semuanya sudah sedia. Tiada apa lagi perlu dibuat di sini.\n\nTutup apl ini, pasang sesuatu yang anda suka, dan jangan pandang peluncur sepanjang satu lagu.
-DownBooster\nDibuat pada masa lapang, percuma untuk semua.\n\nDibintangi oleh\nTiga bar merah\nSeekor cicak\n\nDengan bantuan\nAndroid, Kotlin dan Shizuku\n\nDan yang paling utama\nAnda, dan sesiapa yang mencipta muzik yang akan anda dengar.\n\nTiada iklan ditonton dalam penghasilan apl ini.
 Untuk menonton rancangan TV, pertuturan diutamakan
 Untuk permainan: kurang gemuruh, lebih banyak julat bunyi tapak kaki
 Untuk hujan dan bunyi lain pengantar tidur, tanpa desis
@@ -430,12 +421,6 @@ Sekeping muzik pendek buatan apl ini dimainkan berulang kali. Semua versi lebih 
 Setiap fon kepala atau pembesar suara menyimpan bunyi sendiri. Bandingkan dua di sini. Anda dengar ekualiser, bes dan sub-bes mereka pada apa yang disambungkan sekarang, bukan fon kepala itu sendiri.
 Setakat ini hanya satu peranti ada bunyi sendiri. Sambungkan yang lain dan ubah bunyinya.
 %1$s: bes %2$d%%, sub-bes %3$d%%, surround %4$d%%
-Bahagian muzik mana yang dikuatkan?
-Bandingkan muzik asal dengan yang diubah, kemudian pilih bahagian yang lebih menonjol. Bes dalam sukar didengar pada pembesar suara telefon, jadi guna fon kepala.
-Turunkan bes atau vokal untuk main bersama
-Menurunkan satu bahagian semua muzik dengan ekualiser, supaya anda boleh main atau nyanyikannya sendiri. Ia jadi lebih perlahan tetapi tidak hilang, kerana alat muzik lain berkongsi julat sama. Ini kekal hidup apabila anda keluar, sehingga anda pulihkannya.
-Nada penalaan memainkan satu not. Kebanyakan muzik guna A 440 Hz.
-Tekan beberapa kekunci serentak untuk kord. Bluetooth memainkannya lewat.
 Bunyi tetap untuk berehat, dengan pemasa
 Untuk keselesaan sahaja. Ia bukan rawatan untuk masalah tidur, telinga berdesing atau apa-apa lagi. Pasang perlahan. Ia berhenti apabila anda keluar dari skrin ini, dan pudar apabila masa tamat.
 Output yang digunakan dan apa Android beritahu tentangnya
@@ -447,7 +432,6 @@ Kedua-dua telefon tidak perlukan internet untuk ini. Tanpa kamera, anda boleh ha
 Imbas ini dengan kamera telefon yang satu lagi dan salin teksnya. Dalam DownBooster di sana, pilih “Tetapan daripada teks” dan tampalkannya.
 Simpanan anda terlalu banyak untuk kod QR. Kongsi sebagai teks, atau guna “Simpan semua tetapan” untuk fail.
 Teks itu tiada tetapan daripada DownBooster di dalamnya.
-DownBooster genap setahun lebih tua hari ini. Terima kasih kerana berada di sini.
 Mengapa tidak lebih kuat?
 Sesetengah telefon mengabaikan kesan yang disediakan Android. Dalam Tetapan, tukar kaedah penguatan kepada Lanjutan, kemudian gunakan halaman Ujian untuk mengukur perbezaannya.
 Mengapa perbezaannya kecil melebihi +12 dB?

@@ -202,19 +202,10 @@ Jedna tema za svetli režim, druga za tamni
 Izaberite sliku i vaša tema dobija njene boje. Sama slika se ne čuva.
 Datoteka sadrži boje i slike za točkiće i spektar. Datoteka sa bojama koje bi nešto sakrile ne prihvata se.
 Ovo zamenjuje temu koju ste sami napravili.
-Ikona aplikacije, gušter, posebni dani, početna slika
+Ikona aplikacije, gušter
 Početnom ekranu može trebati trenutak. Ako ste ikonu tamo sami postavili, možda ćete morati ponovo.
 Živi ispod stranice „Pojačanje“ i šeta do vašeg nivoa pojačanja. Spava dok je pojačivač isključen i čuva uši kad je pojačanje veoma veliko. Takođe pleše kao slika spektra i sedi na panelu zvuka. Svaka tema ima svog guštera.
-Nekoliko sekundi snega, slepih miševa, srca ili konfeta kad se aplikacija otvori: u decembru i početkom januara, krajem oktobra, 14. februara i za Novu godinu.
 Sve slike prate muziku kakva je pre pojačanja. „Vrh i prosek“, „Kazaljka“, „Vulkan“ i „Gušter plesač“ pokazuju koliko je glasna, a ostale njene duboke i visoke note.
-Prikazuje pojačanje od 0 do 11 umesto procenata. Nije ništa glasnije nego pre.
-Zvuci tastera vašeg telefona, za svaki korak. Tiho kad je i telefon tih.
-Broji se od trenutka kad ovo uključite, i samo na ovom telefonu. Vremena su približna.
-Nešto se može desiti kad okrenete točkić tačno na 100% ili do kraja. To ništa ne menja na zvuku.
-Ekran za učitavanje preskočen. Nije bilo šta da se učita.
-Kad efekat ne radi, prvo stiže kratka pesma. Pravi razlog je uvek ispod nje.
-Sve je podešeno. Ovde više nema šta da se radi.\n\nZatvorite aplikaciju, pustite nešto što volite i ne gledajte klizače celu jednu pesmu.
-DownBooster\nNapravljeno u slobodno vreme, besplatno za sve.\n\nUloge\nTri crvene trake\nJedan gušter\n\nUz pomoć\nAndroid, Kotlin i Shizuku\n\nA iznad svega\nVi i oni koji su napravili muziku koju ćete uskoro čuti.\n\nNijedna reklama nije gledana tokom izrade ove aplikacije.
 Za gledanje TV serija, govor je na prvom mestu
 Za igre: manje tutnjave, više opsega u kome su koraci
 Za kišu i druge zvuke za uspavljivanje, bez šištanja
@@ -430,12 +421,6 @@ Kratko muzičko delo koje je napravila ova aplikacija svira iznova i iznova. Sve
 Svaka slušalica ili zvučnik čuva svoj zvuk. Ovde uporedite dva. Čujete njihov ekvilajzer, bas i duboki bas na onome što je sada povezano, a ne same slušalice.
 Zasad samo jedan uređaj ima svoj zvuk. Povežite drugi i promenite mu zvuk.
 %1$s: bas %2$d%%, duboki bas %3$d%%, saraund %4$d%%
-Koji deo muzike je pojačan?
-Uporedite original sa izmenjenom muzikom, pa izaberite deo koji se više ističe. Duboki bas se teško čuje na zvučniku telefona, zato koristite slušalice.
-Utišajte bas ili glasove i svirajte uz muziku
-Ekvilajzerom utišava jedan deo svake muzike, da biste ga sami svirali ili pevali. Postaje tiši, ali ne nestaje, jer drugi instrumenti dele isti opseg. Ostaje uključeno kad izađete, dok ne vratite.
-Ton za štimovanje svira jednu notu. Većina muzike koristi A od 440 Hz.
-Pritisnite više dirki odjednom za akorde. Bluetooth ih pušta kasno.
 Ujednačen zvuk za opuštanje, sa tajmerom
 Samo za ugodnost. Nije lek za probleme sa spavanjem, zujanje u ušima ili bilo šta drugo. Neka bude tiho. Staje kad napustite ovaj ekran i utihne kad vreme istekne.
 Izlaz koji se koristi i šta Android kaže o njemu
@@ -447,7 +432,6 @@ Nijednom telefonu za ovo ne treba internet. Bez kamere možete poslati tekst kak
 Skenirajte ovo kamerom drugog telefona i kopirajte tekst. U tamošnjem DownBooster-u izaberite „Podešavanja iz teksta“ i nalepite ga.
 Sačuvali ste previše za QR kod. Podelite kao tekst ili koristite „Sačuvaj sva podešavanja“ za datoteku.
 U tom tekstu nema podešavanja iz DownBooster-a.
-DownBooster je danas godinu dana stariji. Hvala što ste tu.
 Zašto nije glasnije?
 Neki telefoni zanemaruju efekat koji Android nudi. U Podešavanjima promenite način pojačanja u Napredni, pa na stranici Test izmerite razliku.
 Zašto je razlika preko +12 dB mala?

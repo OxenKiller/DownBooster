@@ -202,19 +202,10 @@ Un thème pour le mode clair, un autre pour le mode sombre
 Choisissez une image et votre thème prend ses couleurs. L'image elle-même n'est pas conservée.
 Un fichier contient les couleurs et les images des cadrans et du spectre. Un fichier dont les couleurs cacheraient quelque chose n'est pas accepté.
 Ceci remplace le thème que vous avez créé.
-Icône, lézard, jours spéciaux, image de démarrage
+Icône, lézard
 L'écran d'accueil peut avoir besoin d'un moment. Si vous y aviez placé l'icône vous-même, il faudra peut-être la replacer.
 Vit sous la page Amplification et marche jusqu'à votre niveau d'amplification. Il dort quand l'amplification est désactivée et protège ses oreilles quand elle est très haute. Il danse aussi comme image du spectre et se pose sur le panneau de son. Chaque thème a son propre lézard.
-Quelques secondes de neige, chauves-souris, cœurs ou confettis à l'ouverture de l'appli : en décembre et début janvier, fin octobre, le 14 février et au Nouvel An.
 Toutes les images suivent la musique telle qu'elle est avant l'amplification. « Crête et moyenne », « Aiguille », « Volcan » et « Lézard danseur » montrent son volume, les autres ses graves et ses aigus.
-Affiche l'amplification de 0 à 11 au lieu du pourcentage. Ce n'est pas plus fort qu'avant.
-Les sons de touche de votre téléphone, à chaque cran. Muet quand le téléphone l'est.
-Compté à partir du moment où vous l'activez, et seulement sur ce téléphone. Les durées sont approximatives.
-Il peut se passer quelque chose quand vous tournez le cadran pile sur 100% ou tout en haut. Cela ne change rien au son.
-Écran de chargement ignoré. Il n'y avait rien à charger.
-Quand un effet ne marche pas, un petit poème vient d'abord. La vraie raison est toujours en dessous.
-Tout est réglé. Il n'y a plus rien à faire ici.\n\nFermez l'appli, mettez un morceau que vous aimez et ne regardez pas les curseurs pendant toute la chanson.
-DownBooster\nFait pendant le temps libre, gratuit pour tous.\n\nAvec\nTrois barres rouges\nUn lézard\n\nGrâce à\nAndroid, Kotlin et Shizuku\n\nEt surtout\nVous, et les créateurs de la musique que vous allez écouter.\n\nAucune pub n'a été regardée pour créer cette appli.
 Pour regarder des séries, la parole d'abord
 Pour les jeux : moins de grondement, plus de la zone des bruits de pas
 Pour la pluie et autres sons pour s'endormir, sans le sifflement
@@ -430,12 +421,6 @@ Un court morceau créé par cette appli joue en boucle. Toutes les versions ont 
 Chaque casque ou enceinte garde son propre son. Comparez-en deux ici. Vous entendez leur égaliseur, basses et infrabasses sur l'appareil connecté, pas les casques eux-mêmes.
 Un seul appareil a son propre son pour l'instant. Connectez-en un autre et changez son son.
 %1$s : basses %2$d%%, infrabasses %3$d%%, surround %4$d%%
-Quelle partie de la musique a été amplifiée ?
-Comparez l'original à la musique modifiée, puis choisissez la partie qui ressort plus. Les basses profondes sont dures à entendre sur un haut-parleur de téléphone, utilisez un casque.
-Baisser les basses ou les voix pour jouer dessus
-Baisse une partie de toute la musique avec l'égaliseur, pour la jouer ou la chanter vous-même. Elle devient plus faible sans disparaître, car d'autres instruments partagent la même zone. Cela reste actif quand vous partez, jusqu'à ce que vous le remettiez.
-Le diapason joue une note. La plupart de la musique utilise un la de 440 Hz.
-Appuyez sur plusieurs touches à la fois pour des accords. Le Bluetooth les joue en retard.
 Un son régulier pour se détendre, avec minuterie
 Seulement pour le confort. Ce n'est pas un traitement des troubles du sommeil, des acouphènes ni d'autre chose. Gardez un volume bas. Il s'arrête quand vous quittez cet écran et s'estompe à la fin du temps.
 La sortie utilisée et ce qu'Android en dit
@@ -447,7 +432,6 @@ Aucun des deux téléphones n'a besoin d'internet pour cela. Sans appareil photo
 Scannez ceci avec l'appareil photo de l'autre téléphone et copiez le texte. Dans son DownBooster, choisissez « Paramètres depuis un texte » et collez-le.
 Vous avez trop de choses enregistrées pour un code QR. Partagez-les en texte, ou utilisez « Sauvegarder tous les paramètres » pour un fichier.
 Ce texte ne contient aucun paramètre de DownBooster.
-DownBooster a un an de plus aujourd'hui. Merci d'être là.
 Pourquoi le son n'est-il pas plus fort ?
 Certains téléphones ignorent l'effet qu'offre Android. Dans Paramètres, passez la méthode d'amplification sur Avancée, puis mesurez la différence sur la page Test.
 Pourquoi si peu de différence au-dessus de +12 dB ?

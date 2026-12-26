@@ -471,13 +471,10 @@ Disc vinil
 Adormită
 Trează
 Își ferește urechile
-Zile speciale
-Scurtă imagine de pornire
 Stilul cadranelor
 Standard
 Inel subțire
 Neon
-Brânză
 Șopârlă încolăcită
 Tub luminos
 Imaginea spectrului
@@ -498,47 +495,6 @@ Vremea
 TĂCERE
 Vârf
 Medie
-Distracție
-Nimic de aici nu e necesar
-Merge până la 11
-%1$.1f din 11
-Sunetul glisoarelor și cadranelor
-Clic
-Tastă
-Moale
-Scârțâit
-Statistici și premii
-Arată statisticile și premiile
-Amplificare pornită: %1$d h %2$d min
-Porniri: %1$d
-Prăjituri cu noroc: %1$d
-Șopârla mângâiată: %1$d
-Șterge tot
-Premiu nou: %1$s
-★ %1$s: %2$s
-☆ %1$s: %2$s
-Salut
-pornește amplificarea
-Client fidel
-pornește-o de 50 de ori
-Un album
-o oră în total
-Zi și noapte
-24 de ore în total
-Poftă de dulce
-deschide 10 prăjituri cu noroc
-Prieten cu șopârla
-mângâie șopârla de 25 de ori
-Confetti la un premiu nou
-Mici surprize
-Vecinii au fost informați.
-Problemele în haiku
-Deschide o prăjitură cu noroc
-Norocul tău
-Mergi și ascultă
-Deschide muzica mea
-Nu s-a găsit nicio aplicație de muzică.
-Credite
 Muzică
 Vorbire, filme și jocuri
 Locuri și situații
@@ -937,36 +893,6 @@ Al doilea
 Redă primul
 Redă al doilea
 %1$s: egalizator oprit
-Antrenarea auzului
-Redă varianta schimbată
-Bas profund (%1$s)
-Bas de sus (%1$s)
-Medii (%1$s)
-Prezență (%1$s)
-Înalte (%1$s)
-%1$d din %2$d corecte.
-Corect!
-Era %1$s.
-Următoarea întrebare
-Cântă alături
-Mai puțin bas
-Mai puține voci
-Gata. Pornește muzica.
-Pune la loc egalizatorul meu
-Metronom și ton de acordaj
-Ține ritmul și acordează instrumente
-Pornește metronomul
-Bătăi pe minut
-Bătăi pe măsură
-Pornește tonul de acordaj
-Notă
-Nota La e acordată la
-Claviatură mică
-Cântă câteva note
-Sunet
-Octavă
-Orgă
-Coardă ciupită
 Zgomot moale
 Tip
 Grav, ca vântul în depărtare
@@ -1001,7 +927,6 @@ Până la
 %1$.1f s
 Cadranul pulsează odată cu muzica
 Vibrează odată cu basul
-Redă melodia
 Revii mereu la curba aceasta
 Mută pe alt telefon cu cod QR
 Setări din text
@@ -1079,30 +1004,6 @@ Lumină
 Mediu
 Întunecată
 Foarte închis
-Efectul fu chemat.\nDoar liniștea răspunse.\nÎncearcă altfel.
-Cântec fără aripi:\ntelefonul ține ușa strâns\nși nu spune de ce.
-Basul voia să-nflorească.\nAltă aplicație a trecut\nși a cules floarea.
-Apă lină, fără val.\nGlisorul merge, sunetul doarme.\nUn rând spune de ce.
-O melodie uitată e pe cale să te găsească.
-Cel mai bun volum e cel pe care nu-l mai observi.
-Și cineva de lângă tine ar vrea piesa asta. Întreabă mai întâi.
-Și liniștea dintre două piese face parte din album.
-Vecinii se gândesc la tine. Dă puțin mai încet.
-Azi e o zi bună să asculți un album de la cap la coadă.
-Mai mult bas nu rezolvă. Dar poate ajuta.
-În curând vei sări o piesă și vei regreta.
-Odihnește-ți urechile zece minute. Te-au dus departe.
-O șopârlă îți vrea binele.
-Următoarea piesă e mai bună decât cea dinainte.
-Lucrurile mari încep la 0 dB.
-Vei fredona cuvintele greșite cu multă încredere.
-O piesă veche dragă sună nou în alte căști.
-Cine amplifică totul nu aude nimic. Lasă puțină liniște.
-Încarcă-ți căștile în seara asta.
-Frecvența ta norocoasă este 440 Hz.
-Instrumentul discret din spate te aștepta.
-Dansează ca și cum butonul flotant te-ar privi.
-Prăjitura asta nu conține calorii și nici trackere.
 Cu bas|bas|bubuitor|cu impact|tobe
 Profund|jos|sub|huruit
 Cald|intim|plin

@@ -35,7 +35,7 @@ fun interface Wave {
  * [onEnd] runs once it is really silent, and gets whether that was because something failed.
  */
 class SoundOut(context: Context, private val rate: Int = RATE, content: Int = AudioAttributes.CONTENT_TYPE_MUSIC, private val onEnd: (Boolean) -> Unit = {}) {
-    private class Run(@Volatile var wanted: Wave?, val quick: Boolean, val device: AudioDeviceInfo?) {
+    private class Run(@Volatile var wanted: Wave?, val device: AudioDeviceInfo?) {
         /** Too late for another sound. Changes, like [wanted], only while locked. */
         var closed = false
     }
@@ -70,20 +70,20 @@ class SoundOut(context: Context, private val rate: Int = RATE, content: Int = Au
 
     /**
      * Plays [wave] instead of whatever this played before. Returns false when the phone doesn't allow it now.
-     * [quick] answers faster, but Android may leave out effects. [device] is where to play instead of the usual output.
+     * [device] is where to play instead of the usual output.
      */
-    fun play(wave: Wave, quick: Boolean = false, device: AudioDeviceInfo? = null): Boolean {
+    fun play(wave: Wave, device: AudioDeviceInfo? = null): Boolean {
         Comfort.wake()
         if (!quietOthers()) return false
         val old = run
         if (old != null) synchronized(old) {
-            val same = !old.closed && old.quick == quick && old.device?.id == device?.id
+            val same = !old.closed && old.device?.id == device?.id
             old.wanted = if (same) wave else null
             if (same) return true
         } else {
             context.registerReceiver(unplugged, IntentFilter(AudioManager.ACTION_AUDIO_BECOMING_NOISY))
         }
-        val new = Run(wave, quick, device)
+        val new = Run(wave, device)
         run = new
         thread(name = "sound") {
             val failed = work(new)
@@ -116,9 +116,9 @@ class SoundOut(context: Context, private val rate: Int = RATE, content: Int = Au
                 .setChannelMask(AudioFormat.CHANNEL_OUT_STEREO).build()
             val least = AudioTrack.getMinBufferSize(rate, AudioFormat.CHANNEL_OUT_STEREO, AudioFormat.ENCODING_PCM_FLOAT)
             track = AudioTrack.Builder().setAudioAttributes(attributes).setAudioFormat(format)
-                .setBufferSizeInBytes(if (run.quick) maxOf(least, FRAME) else maxOf(least, rate / 5 * FRAME))
+                .setBufferSizeInBytes(maxOf(least, rate / 5 * FRAME))
                 // Power saving takes the same path as music players, which is where effects are applied.
-                .setPerformanceMode(if (run.quick) AudioTrack.PERFORMANCE_MODE_LOW_LATENCY else AudioTrack.PERFORMANCE_MODE_POWER_SAVING)
+                .setPerformanceMode(AudioTrack.PERFORMANCE_MODE_POWER_SAVING)
                 .build()
             check(track.state == AudioTrack.STATE_INITIALIZED) { "No audio track" }
             if (run.device != null) check(track.setPreferredDevice(run.device)) { "Output refused" }

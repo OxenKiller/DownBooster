@@ -168,7 +168,6 @@ class KnobView(context: Context, attrs: AttributeSet?) : Level(context, attrs) {
         value = target
         onTurn(target)
         Vibes.turned(context, if (target > heavyFrom) 1f else target / max.toFloat())
-        KnobSound.turned(context)
     }
 
     override fun onInitializeAccessibilityNodeInfo(info: AccessibilityNodeInfo) {

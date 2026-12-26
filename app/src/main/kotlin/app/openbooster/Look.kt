@@ -17,12 +17,11 @@ import java.util.Locale
 object Language {
     const val SYSTEM = ""
     /** A code that no language has. As a kind of English, it would be shown on every phone that isn't set to American English. */
-    private const val PIRATE = "qaa"
 
     private val TAGS = listOf(
         "en", "es", "pt-BR", "fr", "de", "it", "ru", "uk", "pl", "nl", "tr", "id", "vi", "ar", "fa", "he", "hi",
         "zh-Hans", "zh-Hant", "ja", "ko", "ro", "cs", "sv", "el", "th", "bn", "ur",
-        "ms", "sw", "hu", "bg", "sr", "sr-Latn", "da", "nb", "uz", "ne", PIRATE,
+        "ms", "sw", "hu", "bg", "sr", "sr-Latn", "da", "nb", "uz", "ne",
     )
 
     /** How many entries [ALL] has, known without the slow part. */
@@ -86,7 +85,7 @@ object Language {
     }
 
     /** Each language in its own words. */
-    fun name(tag: String): String = if (tag == PIRATE) "Pirate English" else Locale.forLanguageTag(tag).let { l ->
+    fun name(tag: String): String = Locale.forLanguageTag(tag).let { l ->
         val name = if (l.script.isEmpty() && l.country.isEmpty()) l.getDisplayLanguage(l) else l.getDisplayName(l)
         name.replaceFirstChar { it.titlecase(l) }
     }

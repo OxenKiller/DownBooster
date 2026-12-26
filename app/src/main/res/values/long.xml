@@ -206,19 +206,10 @@
     <string name="theme_picture_hint">Choose a picture, and your own theme gets its colors. The picture itself isn\'t kept.</string>
     <string name="theme_file_hint">A file holds the colors and the pictures for dials and spectrum. A file with colors that would hide something isn\'t accepted.</string>
     <string name="theme_replace">This replaces the theme you made yourself.</string>
-    <string name="touches_about">App icon, lizard, special days, start picture</string>
+    <string name="touches_about">App icon and lizard</string>
     <string name="app_icon_hint">The home screen may need a moment. If you placed the icon there yourself, you may have to place it again.</string>
     <string name="lizard_hint">Lives below the Boost page and walks to where your boost is. It sleeps while the booster is off, and protects its ears when the boost is very high. It also dances as a picture of the spectrum and sits on the sound panel. Each theme has a lizard of its own.</string>
-    <string name="seasons_hint">A few seconds of snow, bats, hearts or confetti when the app opens: in December and early January, late October, on 14 February and at New Year.</string>
     <string name="spectrum_style_hint">All pictures follow the music as it is before the boost. \"Peak and average\", \"Needle\", \"Volcano\" and \"Dancing lizard\" show how loud it is, the others its deep and high notes.</string>
-    <string name="eleven_hint">Shows the boost as 0 to 11 instead of percent. It gets no louder than before.</string>
-    <string name="knob_sound_hint">Your phone\'s own key sounds, for every step. Silent when the phone is.</string>
-    <string name="stats_hint">Counted from the moment you turn this on, and only on this phone. The times are approximate.</string>
-    <string name="surprises_hint">Something may happen when you turn the dial to exactly 100% or all the way up. It changes nothing about the sound.</string>
-    <string name="loading_joke">Loading screen skipped. There was nothing to load.</string>
-    <string name="haiku_hint">When an effect doesn\'t work, a short poem comes first. The real reason is always below it.</string>
-    <string name="go_listen_text">Everything is set. There is nothing more to do here.\n\nClose this app, put on something you love, and don\'t look at the sliders for a whole song.</string>
-    <string name="credits_text">DownBooster\nMade in spare time, free for everyone.\n\nStarring\nThree red bars\nOne lizard\n\nWith help from\nAndroid, Kotlin and Shizuku\n\nAnd above all\nYou, and whoever made the music you are about to hear.\n\nNo ads were watched in the making of this app.</string>
     <string name="preset_tv_about">For watching TV shows, speech comes first</string>
     <string name="preset_footsteps_about">For games: less rumble, more of the range where steps are</string>
     <string name="preset_rain_about">For rain and other sounds to fall asleep to, without the hiss</string>
@@ -434,12 +425,6 @@
     <string name="tools_compare_hint">Each headphone or speaker keeps its own sound. Compare two of them here. You hear their equalizer, bass and sub-bass on what is connected now, not the headphones themselves.</string>
     <string name="tools_compare_none">Only one device has a sound of its own so far. Connect another one and change its sound.</string>
     <string name="tools_compare_line">%1$s: bass %2$d%%, sub-bass %3$d%%, surround %4$d%%</string>
-    <string name="tools_quiz_about">Which part of the music was made louder?</string>
-    <string name="tools_quiz_hint">Compare the original with the changed music, then choose the part that stands out more. Deep bass is hard to hear on a phone\'s speaker, so use headphones.</string>
-    <string name="tools_practice_about">Turn down the bass or the voices to play along</string>
-    <string name="tools_practice_hint">Turns down one part of all music with the equalizer, so that you can play or sing it yourself. It gets quieter but doesn\'t disappear, because other instruments share the same range. This stays on when you leave, until you put it back.</string>
-    <string name="tools_tuning_hint">The tuning tone plays one note. Most music uses an A of 440 Hz.</string>
-    <string name="tools_synth_hint">Press several keys at once for chords. Bluetooth plays them late.</string>
     <string name="tools_noise_about">A steady sound to relax to, with a timer</string>
     <string name="tools_noise_hint">Only for comfort. It is not a treatment for sleep problems, ringing in the ears or anything else. Keep it quiet. It stops when you leave this screen, and fades out when the time is up.</string>
     <string name="tools_output_about">The output in use and what Android tells about it</string>
@@ -451,7 +436,6 @@
     <string name="move_scan">Scan this with the camera of the other phone and copy the text. In DownBooster there, choose “Settings from text” and paste it.</string>
     <string name="move_long">You have saved too much for a QR code. Share it as text, or use “Save all settings” for a file.</string>
     <string name="move_wrong">That text has no settings from DownBooster in it.</string>
-    <string name="birthday">DownBooster is a year older today. Thank you for being here.</string>
     <string-array name="faq">
         <item>Why is it no louder?</item>
         <item>Some phones ignore the effect Android offers. In Settings, change the boost method to Advanced, then use the Test page to measure the difference.</item>

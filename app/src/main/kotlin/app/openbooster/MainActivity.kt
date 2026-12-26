@@ -281,7 +281,6 @@ open class MainActivity : ExtrasPage() {
      */
     private fun released() {
         askIfAudible()
-        surprise()
     }
 
     private fun askIfAudible() {
@@ -598,7 +597,6 @@ open class MainActivity : ExtrasPage() {
             }
         }
 
-        addFun()
     }
 
     private fun askReset() = RuleGuard.ask(this) {
@@ -785,7 +783,7 @@ open class MainActivity : ExtrasPage() {
         showDevice()
         if (wantedTabs.none { it.button == tab } && visited?.button != tab) openTab(wantedTabs.first().button) // Hidden just now.
         findViewById<TextView>(R.id.problems).apply {
-            put(problemInWords())
+            put(BoosterService.problemText(this@MainActivity))
             visibility = if (Booster.problems.isEmpty()) View.GONE else View.VISIBLE
         }
         val other = Booster.otherEqualizer

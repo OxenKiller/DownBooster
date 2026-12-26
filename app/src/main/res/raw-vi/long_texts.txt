@@ -202,19 +202,10 @@ Một giao diện cho chế độ sáng, một cho chế độ tối
 Chọn một bức ảnh, giao diện của bạn sẽ lấy màu của nó. Bản thân bức ảnh không được giữ lại.
 Tệp chứa màu và hình cho núm và phổ âm. Tệp có màu làm che mất thứ gì đó sẽ không được chấp nhận.
 Việc này thay giao diện bạn tự tạo.
-Biểu tượng, thằn lằn, ngày đặc biệt, hình mở đầu
+Biểu tượng, thằn lằn
 Màn hình chính có thể cần một lúc. Nếu bạn tự đặt biểu tượng ở đó, có thể phải đặt lại.
 Sống bên dưới trang Khuếch đại và đi đến chỗ mức khuếch đại của bạn. Nó ngủ khi khuếch đại tắt, và che tai khi khuếch đại rất cao. Nó còn nhảy múa làm hình phổ âm và ngồi trên bảng âm thanh. Mỗi giao diện có một chú thằn lằn riêng.
-Vài giây tuyết, dơi, tim hoặc hoa giấy khi mở ứng dụng: trong tháng 12 và đầu tháng 1, cuối tháng 10, ngày 14 tháng 2 và dịp Năm mới.
 Mọi hình đều theo nhạc như trước khi khuếch đại. “Đỉnh và trung bình”, “Kim”, “Núi lửa” và “Thằn lằn nhảy múa” cho thấy độ to, các hình khác cho thấy nốt trầm và cao.
-Hiện khuếch đại từ 0 đến 11 thay cho phần trăm. Không to hơn trước đâu.
-Tiếng phím của chính điện thoại, cho mỗi bước. Im lặng khi điện thoại im lặng.
-Tính từ lúc bạn bật mục này, và chỉ trên điện thoại này. Thời gian là gần đúng.
-Có thể có điều gì đó xảy ra khi bạn vặn núm đúng 100% hoặc hết cỡ. Nó không thay đổi gì về âm thanh.
-Đã bỏ qua màn hình tải. Chẳng có gì để tải.
-Khi một hiệu ứng không hoạt động, một bài thơ ngắn hiện trước. Lý do thật luôn ở bên dưới.
-Mọi thứ đã xong. Ở đây không còn gì phải làm nữa.\n\nĐóng ứng dụng này, mở thứ bạn yêu thích, và đừng nhìn thanh trượt suốt cả một bài.
-DownBooster\nLàm trong thời gian rảnh, miễn phí cho mọi người.\n\nDiễn viên\nBa vạch đỏ\nMột chú thằn lằn\n\nVới sự giúp đỡ của\nAndroid, Kotlin và Shizuku\n\nVà trên hết\nBạn, và những người làm ra bản nhạc bạn sắp nghe.\n\nKhông quảng cáo nào được xem trong quá trình làm ứng dụng này.
 Để xem chương trình TV, ưu tiên lời nói
 Cho game: bớt rền, rõ hơn dải có tiếng bước chân
 Cho tiếng mưa và âm thanh dễ ngủ, không bị xì
@@ -430,12 +421,6 @@ Một đoạn nhạc ngắn do ứng dụng tạo phát lặp lại. Mọi phiê
 Mỗi tai nghe hoặc loa giữ âm thanh riêng. So sánh hai cái ở đây. Bạn nghe bộ chỉnh âm, âm trầm và siêu trầm của chúng trên thiết bị đang kết nối, không phải chính tai nghe đó.
 Mới chỉ có một thiết bị có âm thanh riêng. Hãy kết nối thiết bị khác và đổi âm thanh của nó.
 %1$s: trầm %2$d%%, siêu trầm %3$d%%, âm vòm %4$d%%
-Phần nào của bản nhạc được làm to hơn?
-So bản gốc với bản đã đổi, rồi chọn phần nổi lên hơn. Trầm sâu khó nghe trên loa điện thoại, nên hãy dùng tai nghe.
-Giảm âm trầm hoặc giọng để chơi theo
-Dùng bộ chỉnh âm hạ một phần của mọi bản nhạc, để bạn tự chơi hoặc hát phần đó. Phần đó nhỏ đi nhưng không mất, vì nhạc cụ khác dùng chung dải. Nó vẫn bật khi bạn rời đi, cho đến khi bạn trả lại.
-Âm chuẩn phát một nốt. Đa số nhạc dùng A ở 440 Hz.
-Bấm nhiều phím cùng lúc để tạo hợp âm. Bluetooth phát bị trễ.
 Âm đều để thư giãn, có hẹn giờ
 Chỉ để dễ chịu. Đây không phải cách điều trị mất ngủ, ù tai hay bất cứ điều gì khác. Giữ âm nhỏ. Nó dừng khi bạn rời màn hình này, và nhỏ dần khi hết giờ.
 Đầu ra đang dùng và những gì Android cho biết về nó
@@ -447,7 +432,6 @@ Cả hai điện thoại đều không cần internet cho việc này. Không c�
 Quét mã này bằng camera của điện thoại kia và sao chép văn bản. Trong DownBooster ở máy đó, chọn “Cài đặt từ văn bản” và dán vào.
 Bạn đã lưu quá nhiều cho một mã QR. Hãy chia sẻ dạng văn bản, hoặc dùng “Lưu mọi cài đặt” để tạo tệp.
 Văn bản đó không có cài đặt nào của DownBooster.
-Hôm nay DownBooster thêm một tuổi. Cảm ơn bạn đã ở đây.
 Vì sao không to hơn?
 Một số điện thoại bỏ qua hiệu ứng của Android. Trong Cài đặt, đổi phương thức khuếch đại sang Nâng cao, rồi dùng trang Kiểm tra để đo sự khác biệt.
 Vì sao trên +12 dB ít khác biệt?

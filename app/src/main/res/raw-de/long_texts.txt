@@ -202,19 +202,10 @@ Ein Design für den hellen Modus, ein anderes für den dunklen
 Wähle ein Bild, und dein eigenes Design bekommt seine Farben. Das Bild selbst wird nicht behalten.
 Eine Datei enthält die Farben und die Bilder für Drehregler und Spektrum. Eine Datei mit Farben, die etwas verstecken würden, wird nicht angenommen.
 Das ersetzt das Design, das du selbst erstellt hast.
-App-Symbol, Echse, besondere Tage, Startbild
+App-Symbol, Echse
 Der Startbildschirm braucht vielleicht einen Moment. Wenn du das Symbol selbst dort abgelegt hast, musst du es eventuell neu ablegen.
 Wohnt unter der Seite Verstärkung und läuft dorthin, wo deine Verstärkung ist. Sie schläft, während die Verstärkung aus ist, und schützt ihre Ohren bei sehr hoher Verstärkung. Sie tanzt auch als Bild des Spektrums und sitzt auf der Klangleiste. Jedes Design hat seine eigene Echse.
-Ein paar Sekunden Schnee, Fledermäuse, Herzen oder Konfetti beim Öffnen der App: im Dezember und Anfang Januar, Ende Oktober, am 14. Februar und an Neujahr.
 Alle Bilder folgen der Musik, wie sie vor der Verstärkung ist. „Spitze und Mittelwert“, „Nadel“, „Vulkan“ und „Tanzende Echse“ zeigen, wie laut sie ist, die anderen ihre tiefen und hohen Töne.
-Zeigt die Verstärkung als 0 bis 11 statt in Prozent. Lauter als vorher wird es nicht.
-Die Tastentöne deines Handys, bei jedem Schritt. Still, wenn das Handy still ist.
-Gezählt ab dem Einschalten, und nur auf diesem Handy. Die Zeiten sind ungefähr.
-Vielleicht passiert etwas, wenn du den Drehregler auf genau 100% oder ganz nach oben drehst. Am Klang ändert es nichts.
-Ladebildschirm übersprungen. Es gab nichts zu laden.
-Wenn ein Effekt nicht geht, kommt zuerst ein kurzes Gedicht. Der wahre Grund steht immer darunter.
-Alles ist eingestellt. Hier gibt es nichts mehr zu tun.\n\nSchließ die App, leg etwas auf, das du liebst, und schau ein ganzes Lied lang nicht auf die Regler.
-DownBooster\nIn der Freizeit gemacht, für alle kostenlos.\n\nIn den Hauptrollen\nDrei rote Balken\nEine Echse\n\nMit Hilfe von\nAndroid, Kotlin und Shizuku\n\nUnd vor allem\nDu, und wer die Musik gemacht hat, die du gleich hörst.\n\nBei der Entstehung dieser App wurde keine Werbung angesehen.
 Für Serien, Sprache steht vorne
 Für Spiele: weniger Grollen, mehr vom Bereich der Schritte
 Für Regen und andere Klänge zum Einschlafen, ohne Zischen
@@ -430,12 +421,6 @@ Ein kurzes Musikstück dieser App läuft immer wieder. Alle Versionen sind etwa 
 Jeder Kopfhörer oder Lautsprecher behält seinen Klang. Vergleiche hier zwei. Du hörst Equalizer, Bass und Subbass auf dem, was gerade verbunden ist, nicht die Kopfhörer selbst.
 Bisher hat nur ein Gerät eigenen Klang. Verbinde ein anderes und ändere seinen Klang.
 %1$s: Bass %2$d%%, Subbass %3$d%%, Surround %4$d%%
-Welcher Teil der Musik wurde lauter?
-Vergleiche das Original mit der geänderten Musik und wähle den Teil, der stärker hervortritt. Tiefer Bass ist auf Handylautsprechern schwer zu hören, nutz also Kopfhörer.
-Bass oder Stimmen leiser drehen und mitspielen
-Macht mit dem Equalizer einen Teil aller Musik leiser, damit du ihn selbst spielen oder singen kannst. Er wird leiser, verschwindet aber nicht, weil andere Instrumente im selben Bereich liegen. Das bleibt an, wenn du gehst, bis du es zurücksetzt.
-Der Stimmton spielt einen Ton. Die meiste Musik nutzt ein A mit 440 Hz.
-Drück mehrere Tasten zugleich für Akkorde. Bluetooth spielt sie verspätet.
 Ein gleichmäßiger Klang zum Entspannen, mit Timer
 Nur zum Wohlfühlen. Es ist keine Behandlung für Schlafprobleme, Ohrgeräusche oder sonst etwas. Halt es leise. Es stoppt, wenn du diese Seite verlässt, und wird ausgeblendet, wenn die Zeit um ist.
 Der genutzte Ausgang und was Android darüber sagt
@@ -447,7 +432,6 @@ Keines der Handys braucht dafür Internet. Ohne Kamera kannst du den Text auf je
 Scann das mit der Kamera des anderen Handys und kopiere den Text. Wähle dort in DownBooster „Einstellungen aus Text“ und füge ihn ein.
 Du hast zu viel für einen QR-Code gespeichert. Teile es als Text oder nutz „Alle Einstellungen speichern“ für eine Datei.
 In diesem Text sind keine Einstellungen von DownBooster.
-DownBooster ist heute ein Jahr älter geworden. Schön, dass du da bist.
 Warum ist es nicht lauter?
 Manche Handys ignorieren den Effekt, den Android anbietet. Stelle in den Einstellungen die Verstärkungsmethode auf Erweitert und miss den Unterschied auf der Seite Test.
 Warum ändert sich über +12 dB so wenig?

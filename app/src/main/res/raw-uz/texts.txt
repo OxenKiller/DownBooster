@@ -471,13 +471,10 @@ Kaltakesak
 Uxlayapti
 Uygʻoq
 Quloqlarini asrayapti
-Maxsus kunlar
-Qisqa boshlanish rasmi
 Regulyatorlar uslubi
 Oddiy
 Ingichka halqa
 Neon
-Pishloq
 Gʻujanak kaltakesak
 Yonuvchi naycha
 Spektr rasmi
@@ -498,47 +495,6 @@ Ob-havo
 SUKUNAT
 Choʻqqi
 Oʻrtacha
-Koʻngilochar
-Bu yerdagi hech narsa shart emas
-11 gacha
-11 dan %1$.1f
-Slayder va regulyator tovushi
-Chiq
-Klavish
-Mayin
-Moylash kerak
-Statistika va mukofotlar
-Statistika va mukofotlarni koʻrsatish
-Kuchaytirgich yoqiq turdi: %1$d soat %2$d daq
-Yoqilgan marta: %1$d
-Omad pechenyesi: %1$d
-Kaltakesak silandi: %1$d
-Hammasini oʻchirish
-Yangi mukofot: %1$s
-★ %1$s: %2$s
-☆ %1$s: %2$s
-Salom
-kuchaytirgichni yoqing
-Doimiy mehmon
-50 marta yoqing
-Bir albom
-jami bir soat
-Kun va tun
-jami 24 soat
-Shirinxoʻr
-10 ta omad pechenyesini oching
-Kaltakesak doʻsti
-kaltakesakni 25 marta silang
-Yangi mukofotga konfetti
-Kichik kutilmagan sovgʻalar
-Qoʻshnilar xabardor qilindi.
-Muammolar xokku shaklida
-Omad pechenyesini ochish
-Sizning omadingiz
-Borib tinglang
-Musiqamni ochish
-Musiqa ilovasi topilmadi.
-Mualliflar
 Musiqa
 Nutq, film va oʻyinlar
 Joylar va vaziyatlar
@@ -937,36 +893,6 @@ Ikkinchi
 Birinchisini ijro etish
 Ikkinchisini ijro etish
 %1$s: ekvalayzer oʻchiq
-Quloqni mashq qildirish
-Oʻzgartirilganini ijro etish
-Chuqur bas (%1$s)
-Yuqori bas (%1$s)
-Oʻrta (%1$s)
-Yaqinlik (%1$s)
-Yuqori tovushlar (%1$s)
-%2$d tadan %1$d tasi toʻgʻri.
-Toʻgʻri!
-Javob: %1$s.
-Keyingi savol
-Joʻr boʻlish
-Bas kamroq
-Ovoz kamroq
-Tayyor. Endi musiqangizni qoʻying.
-Ekvalayzerimni qaytarish
-Metronom va sozlash toni
-Ritm saqlang va cholgʻu sozlang
-Metronomni boshlash
-Daqiqadagi zarblar
-Taktdagi zarblar
-Sozlash tonini boshlash
-Nota
-Lya sozlanishi
-Kichik klaviatura
-Bir necha nota chaling
-Tovush
-Oktava
-Organ
-Chertma tor
 Mayin shovqin
 Turi
 Chuqur, uzoqdagi shamoldek
@@ -1001,7 +927,6 @@ Bu yozuv qirqish uchun juda qisqa.
 %1$.1f s
 Regulyator musiqa bilan birga urib turadi
 Basga mos tebranish
-Kuyni chalish
 Siz bu egri chiziqqa qayta-qayta qaytasiz
 QR kod bilan boshqa telefonga koʻchirish
 Matndan sozlamalar
@@ -1079,30 +1004,6 @@ Nur
 Oʻrtacha
 Qorongʻi
 Juda qorongʻi
-Effekt chaqirildi.\nFaqat sukut javob berdi.\nBoshqa yoʻlni sinang.
-Qanotsiz qoʻshiq:\ntelefon eshikni mahkam tutar,\nsababini aytmas.
-Bas gullamoqchi edi.\nBoshqa ilova avval kelib,\ngulni uzib ketdi.
-Tinch suv, toʻlqin yoʻq.\nSlayder surilar, tovush uxlar.\nPastdagi satrda: sababi.
-Unutgan qoʻshigʻingiz sizni topay deb turibdi.
-Eng yaxshi tovush balandligi: sezmay qoʻyganingiz.
-Yoningizdagi kimgadir ham bu qoʻshiq yoqardi. Avval soʻrang.
-Ikki qoʻshiq orasidagi sukut ham albomning bir qismi.
-Qoʻshnilaringiz sizni eslayapti. Biroz pasaytiring.
-Bugun albomni boshidan oxirigacha tinglash uchun yaxshi kun.
-Koʻproq bas buni hal qilmaydi. Lekin yordam berishi mumkin.
-Tez orada bir qoʻshiqni oʻtkazib yuborib, afsuslanasiz.
-Quloqlaringizni oʻn daqiqa dam oldiring. Ular sizni uzoqqa olib keldi.
-Bir kaltakesak sizga yaxshilik tilaydi.
-Keyingi qoʻshiq oldingisidan yaxshiroq.
-Buyuk ishlar 0 dB dan boshlanadi.
-Notoʻgʻri soʻzlarni katta ishonch bilan xirgoyi qilasiz.
-Eski sevimli qoʻshiq boshqa quloqchinda yangidek eshitiladi.
-Hammasini kuchaytirgan hech narsa eshitmaydi. Biroz sukut qoldiring.
-Bugun kechqurun quloqchinni quvvatlang.
-Omadli chastotangiz: 440 Hz.
-Orqadagi past ovozli cholgʻu sizni kutayotgan edi.
-Suzuvchi tugma qarab turgandek raqsga tushing.
-Bu pechenyeda kaloriya ham, kuzatuvchi ham yoʻq.
 Basli|bas|gumburlovchi|zarbli|nogʻora
 Chuqur|sub|past|guvillash
 Iliq|shinam|toʻla

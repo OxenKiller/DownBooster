@@ -471,13 +471,10 @@ Lagarto
 Dormindo
 Acordado
 Protegendo os ouvidos
-Dias especiais
-Imagem curta de abertura
 Estilo dos dials
 Padrão
 Anel fino
 Néon
-Queijo
 Lagarto enrolado
 Tubo brilhante
 Imagem do espectro
@@ -498,47 +495,6 @@ Clima
 SILÊNCIO
 Pico
 Média
-Diversão
-Nada aqui é necessário
-Vai até 11
-%1$.1f de 11
-Som dos controles e dials
-Clique
-Tecla
-Suave
-Falta óleo
-Estatísticas e prêmios
-Mostrar estatísticas e prêmios
-Reforço ligado por: %1$d h %2$d min
-Vezes ligado: %1$d
-Biscoitos da sorte: %1$d
-Carinhos no lagarto: %1$d
-Excluir tudo
-Novo prêmio: %1$s
-★ %1$s: %2$s
-☆ %1$s: %2$s
-Olá
-ligue o reforço
-Cliente fiel
-ligue 50 vezes
-Um álbum
-uma hora no total
-Dia e noite
-24 horas no total
-Formiguinha
-abra 10 biscoitos da sorte
-Amizade com lagarto
-faça carinho no lagarto 25 vezes
-Confete por um novo prêmio
-Pequenas surpresas
-Os vizinhos foram avisados.
-Problemas em forma de haicai
-Abrir um biscoito da sorte
-Sua sorte
-Vá ouvir
-Abrir minha música
-Nenhum app de música foi encontrado.
-Créditos
 Música
 Fala, filmes e jogos
 Lugares e situações
@@ -937,36 +893,6 @@ Segundo
 Tocar o primeiro
 Tocar o segundo
 %1$s: equalizador desligado
-Treino de ouvido
-Tocar o alterado
-Graves profundos (%1$s)
-Graves altos (%1$s)
-Médios (%1$s)
-Presença (%1$s)
-Agudos (%1$s)
-%1$d de %2$d certas.
-Certo!
-Era %1$s.
-Próxima pergunta
-Tocar junto
-Menos graves
-Menos vozes
-Pronto. Toque sua música agora.
-Restaurar meu equalizador
-Metrônomo e tom de afinação
-Marque o tempo e afine instrumentos
-Iniciar o metrônomo
-Batidas por minuto
-Batidas por compasso
-Iniciar o tom de afinação
-Nota
-O lá está afinado em
-Teclado pequeno
-Toque algumas notas
-Som
-Oitava
-Órgão
-Dedilhado
 Ruído suave
 Tipo
 Profundo, como vento distante
@@ -1001,7 +927,6 @@ Esta gravação é curta demais para cortar.
 %1$.1f s
 O dial pulsa com a música
 Vibrar com os graves
-Tocar a melodia
 Você sempre volta a esta curva
 Passar para outro celular por QR code
 Configurações de um texto
@@ -1079,30 +1004,6 @@ Luz
 Médio
 Escuro
 Muito escuro
-O efeito chamou.\nSó o silêncio respondeu.\nTente outro caminho.
-Canção sem asas:\no celular segura a porta\ne não diz por quê.
-O grave ia florir.\nOutro app chegou antes\ne colheu a flor.
-Água parada, sem onda.\nO controle anda, o som repousa.\nLogo abaixo: o porquê.
-Uma música que você tinha esquecido está prestes a encontrar você.
-O melhor volume é aquele que você para de notar.
-Alguém perto de você também gostaria desta música. Pergunte antes.
-O silêncio entre duas músicas também faz parte do álbum.
-Seus vizinhos pensam em você. Abaixe um pouco.
-Hoje é um bom dia para ouvir um álbum do começo ao fim.
-Mais grave não resolve. Mas pode ajudar.
-Em breve você vai pular uma música e se arrepender.
-Descanse os ouvidos por dez minutos. Eles levaram você longe.
-Um lagarto lhe deseja tudo de bom.
-A próxima música é melhor que a anterior.
-Grandes coisas começam em 0 dB.
-Você vai cantarolar a letra errada com muita confiança.
-Um velho favorito soa novo em outros fones.
-Quem reforça tudo não ouve nada. Deixe um pouco de silêncio.
-Carregue seus fones hoje à noite.
-Sua frequência da sorte é 440 Hz.
-O instrumento quietinho lá no fundo estava esperando por você.
-Dance como se o botão flutuante estivesse olhando.
-Este biscoito não tem calorias nem rastreadores.
 Com graves|graves|estrondo|impacto|bateria
 Profundo|sub|grave|ronco
 Quente|aconchegante|cheio

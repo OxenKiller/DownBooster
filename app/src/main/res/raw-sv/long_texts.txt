@@ -202,19 +202,10 @@ Ett tema för ljust läge, ett annat för mörkt
 Välj en bild så får ditt eget tema dess färger. Själva bilden sparas inte.
 En fil innehåller färgerna och bilderna för rattar och spektrum. En fil med färger som skulle dölja något godtas inte.
 Det här ersätter temat du gjort själv.
-Appikon, ödla, speciella dagar, startbild
+Appikon, ödla
 Hemskärmen kan behöva en stund. Om du själv lade ikonen där kan du behöva lägga dit den igen.
 Bor nedanför sidan Förstärkning och går dit din förstärkning är. Den sover när förstärkaren är av och skyddar öronen när förstärkningen är mycket hög. Den dansar också som spektrumbild och sitter på ljudpanelen. Varje tema har en egen ödla.
-Några sekunder med snö, fladdermöss, hjärtan eller konfetti när appen öppnas: i december och början av januari, i slutet av oktober, den 14 februari och vid nyår.
 Alla bilder följer musiken så som den är före förstärkningen. ”Topp och medel”, ”Visare”, ”Vulkan” och ”Dansande ödla” visar hur starkt det är, de andra de djupa och höga tonerna.
-Visar förstärkningen som 0 till 11 i stället för procent. Det blir inte starkare än förut.
-Telefonens egna knappljud, för varje steg. Tyst när telefonen är det.
-Räknas från det att du slår på detta, och bara på den här telefonen. Tiderna är ungefärliga.
-Något kan hända när du vrider ratten till exakt 100 % eller ända upp. Det ändrar ingenting i ljudet.
-Laddningsskärmen hoppades över. Det fanns inget att ladda.
-När en effekt inte fungerar kommer först en kort dikt. Den riktiga orsaken står alltid under.
-Allt är klart. Det finns inget mer att göra här.\n\nStäng appen, sätt på något du älskar och titta inte på reglagen under en hel låt.
-DownBooster\nGjord på fritiden, gratis för alla.\n\nI rollerna\nTre röda staplar\nEn ödla\n\nMed hjälp av\nAndroid, Kotlin och Shizuku\n\nOch framför allt\nDu, och den som gjort musiken du snart får höra.\n\nIngen reklam tittades på när appen gjordes.
 För tv-program, talet går först
 För spel: mindre muller, mer av området där stegen hörs
 För regn och andra ljud att somna till, utan väset
@@ -430,12 +421,6 @@ Ett kort musikstycke gjort av appen spelas om och om igen. Alla versioner är un
 Varje par hörlurar och varje högtalare har sitt eget ljud. Jämför två av dem här. Du hör deras equalizer, bas och subbas på det som är anslutet nu, inte själva hörlurarna.
 Bara en enhet har ett eget ljud än. Anslut en till och ändra dess ljud.
 %1$s: bas %2$d%%, subbas %3$d%%, surround %4$d%%
-Vilken del av musiken gjordes starkare?
-Jämför originalet med den ändrade musiken och välj sedan delen som framträder mer. Djupbas är svår att höra i en telefonhögtalare, så använd hörlurar.
-Sänk basen eller rösterna för att spela med
-Sänker en del av all musik med equalizern, så att du kan spela eller sjunga den själv. Den blir tystare men försvinner inte, eftersom andra instrument delar samma område. Det här ligger kvar när du går härifrån, tills du återställer det.
-Stämtonen spelar en enda ton. Det mesta av all musik har A på 440 Hz.
-Tryck på flera tangenter samtidigt för ackord. Bluetooth spelar dem sent.
 Ett jämnt ljud att koppla av till, med timer
 Bara för välbefinnandet. Det är ingen behandling av sömnproblem, öronsus eller något annat. Håll det tyst. Det slutar när du lämnar skärmen och tonar ut när tiden är slut.
 Utgången som används och vad Android berättar om den
@@ -447,7 +432,6 @@ Ingen av telefonerna behöver internet för detta. Utan kameran kan du skicka te
 Skanna den här med kameran på den andra telefonen och kopiera texten. Välj ”Inställningar från text” i DownBooster där och klistra in den.
 Du har sparat för mycket för en QR-kod. Dela det som text, eller använd ”Spara alla inställningar” för att få en fil.
 Den texten har inga inställningar från DownBooster.
-DownBooster blir ett år äldre i dag. Tack för att du är här.
 Varför låter det inte högre?
 Vissa telefoner ignorerar effekten som Android erbjuder. Ändra förstärkningsmetoden till Avancerad i Inställningar och mät sedan skillnaden på sidan Test.
 Varför är skillnaden liten över +12 dB?

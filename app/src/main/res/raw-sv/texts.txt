@@ -471,13 +471,10 @@ Vinylskiva
 Sover
 Vaken
 Skyddar öronen
-Speciella dagar
-Kort startbild
 Rattarnas stil
 Standard
 Tunn ring
 Neon
-Ost
 Hoprullad ödla
 Glödande rör
 Spektrumets bild
@@ -498,47 +495,6 @@ Väder
 TYSTNAD
 Topp
 Medel
-Skoj
-Inget här behövs
-Går till 11
-%1$.1f av 11
-Ljud för reglage och rattar
-Klick
-Tangent
-Mjukt
-Behöver olja
-Statistik och utmärkelser
-Visa statistik och utmärkelser
-Förstärkaren har varit på: %1$d h %2$d min
-Antal gånger påslagen: %1$d
-Lyckokakor: %1$d
-Ödlan klappad: %1$d
-Ta bort allt
-Ny utmärkelse: %1$s
-★ %1$s: %2$s
-☆ %1$s: %2$s
-Hej
-slå på förstärkaren
-Stamgäst
-slå på den 50 gånger
-Ett album
-en timme totalt
-Dag och natt
-24 timmar totalt
-Gottegris
-öppna 10 lyckokakor
-Ödlevän
-klappa ödlan 25 gånger
-Konfetti vid ny utmärkelse
-Små överraskningar
-Grannarna har informerats.
-Problem som haiku
-Öppna en lyckokaka
-Din spådom
-Gå och lyssna
-Öppna min musik
-Ingen musikapp hittades.
-Medverkande
 Musik
 Tal, filmer och spel
 Platser och situationer
@@ -937,36 +893,6 @@ Andra
 Spela den första
 Spela den andra
 %1$s: equalizer av
-Gehörsträning
-Spela den ändrade
-Djupbas (%1$s)
-Övre bas (%1$s)
-Mellanregister (%1$s)
-Närvaro (%1$s)
-Diskant (%1$s)
-%1$d av %2$d rätt.
-Rätt!
-Det var %1$s.
-Nästa fråga
-Spela med
-Mindre bas
-Mindre röster
-Klart. Spela din musik nu.
-Återställ min equalizer
-Metronom och stämton
-Håll takten och stäm instrument
-Starta metronomen
-Slag per minut
-Slag per takt
-Starta stämtonen
-Ton
-A är stämt till
-Litet klaviatur
-Spela några toner
-Klang
-Oktav
-Orgel
-Knäppt
 Mjukt brus
 Typ
 Djupt, som vind på avstånd
@@ -1001,7 +927,6 @@ Inspelningen är för kort att korta.
 %1$.1f s
 Ratten pulserar med musiken
 Vibrera med basen
-Spela melodin
 Du återvänder ofta till den här kurvan
 Flytta till en annan telefon med QR-kod
 Inställningar från text
@@ -1079,30 +1004,6 @@ Ljus
 Mellan
 Mörkt
 Mycket mörkt
-Effekten kallades.\nBara tystnaden svarade.\nPröva en annan väg.
-En sång utan vingar:\ntelefonen håller dörren hårt\noch säger inte varför.
-Basen skulle blomma.\nEn annan app kom förbi först\noch plockade blomman.
-Stilla vatten, ingen våg.\nReglaget rör sig, ljudet vilar.\nEn rad nedanför: varför.
-En sång du glömt är på väg att hitta dig.
-Den bästa volymen är den du slutar lägga märke till.
-Någon nära dig skulle också gilla den här låten. Fråga först.
-Tystnaden mellan två låtar hör också till albumet.
-Dina grannar tänker på dig. Sänk lite.
-I dag är en bra dag att höra ett album från början till slut.
-Mer bas löser det inte. Men det kan hjälpa.
-Snart hoppar du över en låt och ångrar dig.
-Vila öronen i tio minuter. De har burit dig långt.
-En ödla önskar dig allt gott.
-Nästa låt är bättre än den förra.
-Stora ting börjar vid 0 dB.
-Du kommer att nynna fel ord med stort självförtroende.
-En gammal favorit låter ny i andra hörlurar.
-Den som förstärker allt hör ingenting. Lämna lite tystnad.
-Ladda hörlurarna i kväll.
-Din lyckofrekvens är 440 Hz.
-Det tysta instrumentet längst bak har väntat på dig.
-Dansa som om den flytande knappen tittade på.
-Den här kakan innehåller inga kalorier och inga spårare.
 Basigt|bas|dunkande|slagkraftigt|trummor
 Djupt|sub|låg|muller
 Varmt|mysigt|fylligt

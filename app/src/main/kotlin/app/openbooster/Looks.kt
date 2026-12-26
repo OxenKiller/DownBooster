@@ -15,7 +15,6 @@ object Looks {
 
     fun init(c: Context) {
         prefs = lookPrefs(c.applicationContext)
-        if (stats) Stats.start()
     }
 
     // Easier to see and use
@@ -36,21 +35,10 @@ object Looks {
     var spectrum: SpectrumStyle
         get() = SpectrumStyle.entries.find { it.name == text("spectrum") && it.available } ?: SpectrumStyle.BARS
         set(value) = save { putString("spectrum", value.name) }
-    var intro by switch(false)
-    var seasons by switch(false)
     var lizard by switch(false)
 
-    // Fun
-    var eleven by switch(false)
-    var stats by switch(false)
-    var confetti by switch(false)
-    var surprises by switch(false)
-    /** Problems are told in a poem first. */
-    var haiku by switch(false)
     var pulse by switch(false)
     var bassVibration by switch(false)
-    /** 0 is none, then one of [KnobSound]. */
-    var knobSound by number(0)
 
     /** The tab to open first, or null for the first in the row. */
     var firstTab: Tab?
@@ -63,13 +51,8 @@ object Looks {
     private val BUILT_WITH = listOf("sharp", "safeMeters", "oneHanded", "size", "columns", "knob", "spectrum", "lizard")
 
     fun text(key: String): String? = prefs.getString(key, null)
-    fun count(key: String) = prefs.getLong(key, 0)
-
-    /** For what is only counted. Nobody has to be told, and telling would start the next count. */
-    fun keep(change: SharedPreferences.Editor.() -> Unit) = prefs.edit().apply(change).apply()
-
     private fun save(change: SharedPreferences.Editor.() -> Unit) {
-        keep(change)
+        prefs.edit().apply(change).apply()
         Booster.refresh()
     }
 
@@ -98,6 +81,6 @@ private fun Context.fitting(text: String) = if (Looks.decimals) text else text.r
 fun Context.boostTexts(db: Float): Pair<String, String> {
     val level = fitting(say(R.string.db, db))
     val part = db / Booster.maxBoost
-    val percent = if (Looks.eleven) say(R.string.of_eleven, part * 11).replace(NOTHING_AFTER, "") else say(R.string.percent, 100 + Math.round(part * 100))
+    val percent = say(R.string.percent, 100 + Math.round(part * 100))
     return if (Looks.percentFirst) percent to level else level to percent
 }

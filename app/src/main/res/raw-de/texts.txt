@@ -471,13 +471,10 @@ Echse
 Schläft
 Wach
 Schützt ihre Ohren
-Besondere Tage
-Kurzes Startbild
 Stil der Drehregler
 Standard
 Dünner Ring
 Neon
-Käse
 Eingerollte Echse
 Leuchtröhre
 Bild des Spektrums
@@ -498,47 +495,6 @@ Wetter
 STILLE
 Spitze
 Mittelwert
-Spaß
-Nichts hiervon ist nötig
-Geht bis 11
-%1$.1f von 11
-Klang der Regler
-Klick
-Taste
-Sanft
-Braucht Öl
-Statistik und Auszeichnungen
-Statistik und Auszeichnungen zeigen
-Verstärkung war an: %1$d h %2$d Min.
-Eingeschaltet: %1$d-mal
-Glückskekse: %1$d
-Echse gestreichelt: %1$d
-Alles löschen
-Neue Auszeichnung: %1$s
-★ %1$s: %2$s
-☆ %1$s: %2$s
-Hallo
-die Verstärkung einschalten
-Stammgast
-50-mal einschalten
-Ein Album
-insgesamt eine Stunde
-Tag und Nacht
-insgesamt 24 Stunden
-Naschkatze
-10 Glückskekse öffnen
-Echsenfreund
-die Echse 25-mal streicheln
-Konfetti bei neuer Auszeichnung
-Kleine Überraschungen
-Die Nachbarn wurden informiert.
-Probleme als Haiku
-Glückskeks öffnen
-Dein Glückskeks
-Geh Musik hören
-Meine Musik öffnen
-Keine Musik-App gefunden.
-Mitwirkende
 Musik
 Sprache, Filme und Spiele
 Orte und Situationen
@@ -937,36 +893,6 @@ Zweite
 Erste abspielen
 Zweite abspielen
 %1$s: Equalizer aus
-Gehörtraining
-Geänderte abspielen
-Tiefer Bass (%1$s)
-Oberer Bass (%1$s)
-Mitten (%1$s)
-Präsenz (%1$s)
-Höhen (%1$s)
-%1$d von %2$d richtig.
-Richtig!
-Es war %1$s.
-Nächste Frage
-Mitspielen
-Weniger Bass
-Weniger Stimmen
-Fertig. Spiel jetzt deine Musik ab.
-Meinen Equalizer zurücksetzen
-Metronom und Stimmton
-Takt halten und Instrumente stimmen
-Metronom starten
-Schläge pro Minute
-Schläge pro Takt
-Stimmton starten
-Ton
-A ist gestimmt auf
-Kleine Tastatur
-Spiel ein paar Töne
-Klang
-Oktave
-Orgel
-Gezupft
 Sanftes Rauschen
 Art
 Tief, wie ferner Wind
@@ -1001,7 +927,6 @@ Diese Aufnahme ist zu kurz zum Kürzen.
 %1$.1f s
 Der Drehregler pulsiert mit der Musik
 Mit dem Bass vibrieren
-Melodie abspielen
 Du kommst immer wieder auf diese Kurve zurück
 Per QR-Code auf ein anderes Handy umziehen
 Einstellungen aus Text
@@ -1079,30 +1004,6 @@ Licht
 Mittel
 Dunkel
 Sehr dunkel
-Der Effekt gerufen.\nNur die Stille gab Antwort.\nVersuch's anders.
-Ein Lied ohne Flügel:\ndas Handy hält die Tür zu\nund sagt nicht warum.
-Der Bass wollt' blühen.\nEine andre App kam früher\nund pflückte die Blüte.
-Stilles Wasser, ruhig.\nDer Regler geht, der Ton ruht.\nDarunter: warum.
-Ein vergessenes Lied wird dich bald wiederfinden.
-Die beste Lautstärke ist die, die du nicht mehr bemerkst.
-Jemand in deiner Nähe würde dieses Lied auch mögen. Frag erst.
-Die Stille zwischen zwei Liedern gehört auch zum Album.
-Deine Nachbarn denken an dich. Dreh etwas leiser.
-Heute ist ein guter Tag, ein Album von Anfang bis Ende zu hören.
-Mehr Bass löst es nicht. Aber er kann helfen.
-Du wirst bald ein Lied überspringen und es bereuen.
-Gönn deinen Ohren zehn Minuten Ruhe. Sie haben dich weit gebracht.
-Eine Echse wünscht dir alles Gute.
-Das nächste Lied ist besser als das davor.
-Große Dinge beginnen bei 0 dB.
-Du wirst mit großer Überzeugung den falschen Text summen.
-Ein alter Favorit klingt auf anderen Kopfhörern neu.
-Wer alles verstärkt, hört nichts. Lass etwas Stille.
-Lade heute Nacht deine Kopfhörer.
-Deine Glücksfrequenz ist 440 Hz.
-Das leise Instrument ganz hinten hat auf dich gewartet.
-Tanz, als würde die schwebende Taste zusehen.
-Dieser Keks enthält keine Kalorien und keine Tracker.
 Basslastig|bass|dröhnend|wumms|schlagzeug
 Tief|subbass|grollen|tiefton
 Warm|gemütlich|voll

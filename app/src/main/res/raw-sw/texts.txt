@@ -471,13 +471,10 @@ Mjusi
 Amelala
 Yuko macho
 Analinda masikio yake
-Siku maalum
-Picha fupi ya kuanzia
 Mtindo wa vidhibiti vya duara
 Kawaida
 Pete nyembamba
 Neon
-Jibini
 Mjusi aliyejikunja
 Mrija unaong'aa
 Picha ya masafa
@@ -498,47 +495,6 @@ Hali ya hewa
 KIMYA
 Kilele
 Wastani
-Burudani
-Hakuna cha lazima hapa
-Inafika 11
-%1$.1f kati ya 11
-Sauti ya vitelezi na vidhibiti
-Mbofyo
-Kibonye
-Laini
-Inahitaji mafuta
-Takwimu na tuzo
-Onyesha takwimu na tuzo
-Kiongeza sauti kimewaka: saa %1$d dk %2$d
-Mara ilizowashwa: %1$d
-Biskuti za bahati: %1$d
-Mjusi alipapaswa: %1$d
-Futa yote
-Tuzo mpya: %1$s
-★ %1$s: %2$s
-☆ %1$s: %2$s
-Habari
-washa kiongeza sauti
-Mgeni wa kawaida
-iwashe mara 50
-Albamu moja
-saa moja kwa jumla
-Mchana na usiku
-saa 24 kwa jumla
-Mpenda vitamu
-fungua biskuti 10 za bahati
-Rafiki wa mjusi
-mpapase mjusi mara 25
-Vikaratasi vya sherehe kwa tuzo mpya
-Mambo madogo ya kushtukiza
-Majirani wamearifiwa.
-Matatizo kama haiku
-Fungua biskuti ya bahati
-Bahati yako
-Nenda usikilize
-Fungua muziki wangu
-Hakuna programu ya muziki iliyopatikana.
-Shukrani
 Muziki
 Maongezi, filamu na michezo
 Mahali na hali
@@ -937,36 +893,6 @@ Ya pili
 Cheza ya kwanza
 Cheza ya pili
 %1$s: kisawazishi kimezimwa
-Mafunzo ya sikio
-Cheza iliyobadilishwa
-Besi nzito (%1$s)
-Besi ya juu (%1$s)
-Kati (%1$s)
-Uwepo (%1$s)
-Sauti za juu (%1$s)
-%1$d kati ya %2$d sahihi.
-Sahihi!
-Ilikuwa %1$s.
-Swali linalofuata
-Cheza pamoja
-Punguza besi
-Punguza waimbaji
-Tayari. Cheza muziki wako sasa.
-Rudisha kisawazishi changu
-Metronomu na mlio wa kurekebisha ala
-Shika mdundo na urekebishe ala
-Anzisha metronomu
-Mapigo kwa dakika
-Mapigo kwa kila kipimo
-Anzisha mlio wa kurekebisha
-Noti
-A imewekwa kuwa
-Kinanda kidogo
-Cheza noti chache
-Sauti
-Oktavu
-Ogani
-Uzi uliopigwa
 Sauti laini ya mvumo
 Aina
 Nzito, kama upepo wa mbali
@@ -1001,7 +927,6 @@ Rekodi hii ni fupi mno kupunguzwa.
 s %1$.1f
 Kidhibiti cha duara kinadunda kwa muziki
 Tetema kwa besi
-Cheza wimbo
 Unaendelea kurudi kwenye mchoro huu
 Hamia simu nyingine kwa msimbo wa QR
 Mipangilio kutoka maandishi
@@ -1079,30 +1004,6 @@ Mwanga
 Wastani
 Nyeusi
 Nyeusi sana
-Madoido yaliitwa.\nKimya tu kilijibu.\nJaribu njia nyingine.
-Wimbo bila mabawa:\nsimu inashika mlango kwa nguvu\nna haisemi kwa nini.
-Besi ilitaka kuchanua.\nProgramu nyingine iliwahi\nikachuma ua.
-Maji tulivu, hakuna wimbi.\nKitelezi chasogea, sauti yapumzika.\nMstari mmoja chini: sababu.
-Wimbo uliousahau unakaribia kukupata.
-Sauti bora ni ile unayoacha kuitambua.
-Mtu aliye karibu angependa wimbo huu pia. Uliza kwanza.
-Kimya kati ya nyimbo mbili pia ni sehemu ya albamu.
-Majirani wanakufikiria. Punguza kidogo.
-Leo ni siku nzuri ya kusikia albamu tangu mwanzo hadi mwisho.
-Besi zaidi haitatatua. Lakini huenda ikasaidia.
-Hivi karibuni utaruka wimbo na kujuta.
-Pumzisha masikio dakika kumi. Yamekubeba mbali.
-Mjusi anakutakia heri.
-Wimbo unaofuata ni bora kuliko uliotangulia.
-Mambo makuu huanzia dB 0.
-Utaimba maneno yasiyo sahihi kwa kujiamini sana.
-Wimbo wa zamani uupendao husikika mpya kwenye vipokea sauti vingine.
-Anayeongeza kila kitu hasikii chochote. Acha utulivu kidogo.
-Chaji vipokea sauti vyako usiku huu.
-Masafa yako ya bahati ni 440 Hz.
-Ala tulivu ya nyuma imekuwa ikikusubiri.
-Cheza dansi kana kwamba kitufe kinachoelea kinatazama.
-Biskuti hii haina kalori wala vifuatiliaji.
 Besi nyingi|besi|mvumo|kishindo|ngoma
 Nzito|sub|chini|ngurumo
 Joto|starehe|kamili

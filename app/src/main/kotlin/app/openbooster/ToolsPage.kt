@@ -9,7 +9,7 @@ import kotlin.math.roundToInt
 /** What the cards with sound tools share. Each kind of tool has a file of its own; [ToolsActivity] puts them together. */
 abstract class ToolsPage : SoundActivity() {
     /** What can play besides a [SoundTest]. */
-    protected enum class Play { TONE, HEARING, EYE, PLAIN, PRESET, FIRST, SECOND, QUIZ_PLAIN, QUIZ_CHANGED, CLIP_BEFORE, CLIP_AFTER, METRONOME, TUNING, SYNTH, NOISE }
+    protected enum class Play { TONE, HEARING, EYE, PLAIN, PRESET, FIRST, SECOND, CLIP_BEFORE, CLIP_AFTER, NOISE }
 
     protected val sample = Sample()
 
@@ -83,7 +83,7 @@ abstract class ToolsPage : SoundActivity() {
             val some = points.isNotEmpty() && bands != null
             for (v in listOf(view, use, save)) v.visibility = if (some) View.VISIBLE else View.GONE
             undo.visibility = if (before?.first == Booster.place) View.VISIBLE else View.GONE
-            if (some && bands != null) {
+            if (some) {
                 if (view.bands.hz != bands.hz) view.bands = bands
                 view.gains = gains(bands)
                 view.contentDescription = Eq.format(view.gains, bands)

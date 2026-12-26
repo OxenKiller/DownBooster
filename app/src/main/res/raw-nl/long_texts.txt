@@ -202,19 +202,10 @@ Een thema voor de lichte modus, een ander voor de donkere
 Kies een afbeelding en je eigen thema krijgt de kleuren ervan. De afbeelding zelf wordt niet bewaard.
 Een bestand bevat de kleuren en de beelden voor draaiknoppen en spectrum. Een bestand met kleuren die iets zouden verbergen wordt niet geaccepteerd.
 Dit vervangt het thema dat je zelf maakte.
-App-pictogram, hagedis, speciale dagen, startbeeld
+App-pictogram, hagedis
 Het startscherm heeft misschien even nodig. Als je het pictogram daar zelf neerzette, moet je het misschien opnieuw plaatsen.
 Woont onder de pagina Versterking en loopt naar waar je versterking staat. Hij slaapt als de versterking uit is en beschermt zijn oren als de versterking heel hoog is. Hij danst ook als spectrumbeeld en zit op het geluidspaneel. Elk thema heeft een eigen hagedis.
-Een paar seconden sneeuw, vleermuizen, hartjes of confetti als de app opent: in december en begin januari, eind oktober, op 14 februari en met oud en nieuw.
 Alle beelden volgen de muziek zoals die vóór de versterking is. “Piek en gemiddelde”, “Naald”, “Vulkaan” en “Dansende hagedis” tonen hoe luid ze is, de andere de lage en hoge tonen.
-Toont de versterking als 0 tot 11 in plaats van procenten. Harder dan eerst wordt het niet.
-De toetsgeluiden van je telefoon, bij elke stap. Stil als de telefoon stil is.
-Geteld vanaf het moment dat je dit aanzet, en alleen op deze telefoon. De tijden zijn bij benadering.
-Er kan iets gebeuren als je de draaiknop op precies 100% of helemaal open draait. Aan het geluid verandert niets.
-Laadscherm overgeslagen. Er viel niets te laden.
-Als een effect niet werkt, komt eerst een kort gedicht. De echte reden staat er altijd onder.
-Alles is ingesteld. Hier is niets meer te doen.\n\nSluit deze app, zet iets op waar je van houdt en kijk een heel nummer lang niet naar de schuiven.
-DownBooster\nGemaakt in de vrije tijd, gratis voor iedereen.\n\nMet in de hoofdrol\nDrie rode balken\nEén hagedis\n\nMet hulp van\nAndroid, Kotlin en Shizuku\n\nEn bovenal\nJij, en wie de muziek maakte die je zo gaat horen.\n\nBij het maken van deze app zijn geen advertenties bekeken.
 Voor series, spraak komt eerst
 Voor spellen: minder gerommel, meer van het gebied van voetstappen
 Voor regen en andere geluiden om bij in te slapen, zonder gesis
@@ -430,12 +421,6 @@ Een kort muziekstuk van deze app speelt steeds opnieuw. Alle versies zijn ongeve
 Elke koptelefoon of luidspreker houdt zijn eigen geluid. Vergelijk er hier twee. Je hoort de equalizer, bas en subbas op wat nu verbonden is, niet de koptelefoon zelf.
 Tot nu toe heeft maar één apparaat een eigen geluid. Verbind een ander en wijzig het geluid ervan.
 %1$s: bas %2$d%%, subbas %3$d%%, surround %4$d%%
-Welk deel van de muziek is harder gemaakt?
-Vergelijk het origineel met de veranderde muziek en kies het deel dat meer opvalt. Diepe bas is slecht te horen op een telefoonluidspreker, gebruik dus een koptelefoon.
-Bas of stemmen zachter om mee te spelen
-Zet met de equalizer één deel van alle muziek zachter, zodat je het zelf kunt spelen of zingen. Het wordt zachter maar verdwijnt niet, want andere instrumenten delen hetzelfde gebied. Dit blijft aan als je weggaat, tot je het terugzet.
-De stemtoon speelt één noot. De meeste muziek gebruikt een A van 440 Hz.
-Druk meerdere toetsen tegelijk in voor akkoorden. Bluetooth speelt ze vertraagd.
 Een gelijkmatig geluid om te ontspannen, met timer
 Alleen voor je comfort. Het is geen behandeling voor slaapproblemen, oorsuizen of iets anders. Houd het zacht. Het stopt als je dit scherm verlaat en vervaagt als de tijd om is.
 De uitgang in gebruik en wat Android erover vertelt
@@ -447,7 +432,6 @@ Geen van beide telefoons heeft hiervoor internet nodig. Zonder camera kun je de 
 Scan dit met de camera van de andere telefoon en kopieer de tekst. Kies daar in DownBooster “Instellingen uit tekst” en plak hem.
 Je hebt te veel opgeslagen voor een QR-code. Deel het als tekst, of gebruik “Alle instellingen opslaan” voor een bestand.
 Die tekst bevat geen instellingen van DownBooster.
-DownBooster is vandaag een jaar ouder. Fijn dat je er bent.
 Waarom klinkt het niet harder?
 Sommige telefoons negeren het effect dat Android biedt. Zet in Instellingen de versterkingsmethode op Geavanceerd en meet het verschil op de pagina Test.
 Waarom is er boven +12 dB weinig verschil?

@@ -2,8 +2,6 @@
 package app.openbooster
 
 import java.util.Random
-import java.util.concurrent.ConcurrentHashMap
-import java.util.concurrent.CopyOnWriteArrayList
 import kotlin.math.abs
 import kotlin.math.exp
 import kotlin.math.ln
@@ -109,28 +107,6 @@ class SideWave(private val left: Boolean, private val right: Boolean) : Wave {
     }
 }
 
-/** A note with overtones, so that small speakers can play it too. */
-class TuningWave(@Volatile var hz: Float, @Volatile override var levelDb: Float) : Leveled {
-    override val fadeInMs get() = 300
-    private val level = Smooth()
-    private var phase = 0.0
-    private var now = hz.toDouble()
-
-    override fun fill(out: FloatArray): Boolean {
-        val target = amplitude(levelDb)
-        for (i in out.indices step 2) {
-            now += (hz - now) * 0.002
-            phase = (phase + now / RATE) % 1.0
-            var sum = 0.0
-            for (n in 1..5) sum += sin(2 * PI * phase * n) / (n * n)
-            val sample = (sum * level.next(target) * 0.8).toFloat()
-            out[i] = sample
-            out[i + 1] = sample
-        }
-        return true
-    }
-}
-
 enum class Noise(val label: Int) {
     SOFT(R.string.tools_noise_soft), RAIN(R.string.tools_noise_rain), HISS(R.string.tools_noise_hiss)
 }
@@ -174,98 +150,6 @@ class NoiseWave(@Volatile var kind: Noise, @Volatile override var levelDb: Float
 
     private companion object {
         const val FADE = 20L * RATE
-    }
-}
-
-/** Clicks that count a beat. */
-class MetronomeWave(@Volatile var tempo: Int, @Volatile var beats: Int, @Volatile override var levelDb: Float) : Leveled {
-    private var beat = -1
-    private var since = 0
-    /** Samples until the next click. The first comes after the fade-in. */
-    private var wait = RATE / 5.0
-
-    override fun fill(out: FloatArray): Boolean {
-        val volume = amplitude(levelDb)
-        for (i in out.indices step 2) {
-            if (wait <= 0) {
-                beat = (beat + 1) % beats
-                since = 0
-                wait += RATE * 60.0 / tempo
-            }
-            wait--
-            if (beat >= 0 && since < RATE / 5) {
-                val t = since / RATE.toFloat()
-                val hz = if (beat == 0 && beats > 1) 1500 else 1000
-                val sample = (sin(2 * PI * hz * t)).toFloat() * minOf(1f, t / 0.002f) * exp(-t * 45) * volume
-                out[i] = sample
-                out[i + 1] = sample
-            }
-            since++
-        }
-        return true
-    }
-}
-
-enum class Voicing(val label: Int) {
-    SOFT(R.string.sound_soft), ORGAN(R.string.tools_synth_organ), PLUCK(R.string.tools_synth_pluck)
-}
-
-/** A small instrument. [press] and [release] may be called at any time. */
-class SynthWave : Wave {
-    private class Key(val hz: Double, val voicing: Voicing) {
-        @Volatile var held = true
-        var age = 0
-        var loud = 0f
-        var phase = 0.0
-    }
-
-    @Volatile var voicing = Voicing.SOFT
-    private val keys = ConcurrentHashMap<Int, Key>()
-    private val sounding = CopyOnWriteArrayList<Key>()
-
-    /** [note] counts half tones, with 69 for the A of 440 Hz. */
-    fun press(note: Int) {
-        val key = Key(440 * 2.0.pow((note - 69) / 12.0), voicing)
-        keys.put(note, key)?.held = false
-        sounding += key
-        if (sounding.size > MOST) sounding.first().held = false
-    }
-
-    fun release(note: Int) {
-        keys.remove(note)?.held = false
-    }
-
-    fun releaseAll() = keys.keys.toList().forEach(::release)
-
-    override fun fill(out: FloatArray): Boolean {
-        for (key in sounding) {
-            val pluck = key.voicing == Voicing.PLUCK
-            for (i in out.indices step 2) {
-                val t = key.age++ / RATE.toFloat()
-                val goal = if (!key.held) 0f else if (pluck) exp(-t * 3) else 1f
-                key.loud += (goal - key.loud) * if (!key.held) 0.0006f else if (pluck) 0.01f else 0.002f
-                key.phase = (key.phase + key.hz / RATE) % 1.0
-                val sample = (tone(key, t) * key.loud).toFloat() * 0.09f
-                out[i] += sample
-                out[i + 1] += sample
-            }
-            if (key.loud < 0.0005f && key.age > RATE / 10) sounding -= key
-        }
-        for (i in out.indices) out[i] = out[i] / (1 + abs(out[i])) // Many keys at once stay soft.
-        return true
-    }
-
-    private fun tone(key: Key, t: Float): Double {
-        fun part(n: Int) = sin(2 * PI * key.phase * n)
-        return when (key.voicing) {
-            Voicing.SOFT -> part(1) + 0.25 * part(2) + 0.1 * part(3)
-            Voicing.ORGAN -> 0.7 * (part(1) + 0.6 * part(2) + 0.4 * part(4) + 0.2 * part(6))
-            Voicing.PLUCK -> part(1) + exp(-t * 6.0) * (0.7 * part(2) + 0.5 * part(3)) + exp(-t * 12.0) * 0.4 * part(5)
-        }
-    }
-
-    private companion object {
-        const val MOST = 10
     }
 }
 

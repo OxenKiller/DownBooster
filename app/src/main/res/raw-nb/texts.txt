@@ -471,13 +471,10 @@ Vinylplate
 Sover
 Våken
 Verner ørene
-Spesielle dager
-Kort startbilde
 Stil på dreieknappene
 Standard
 Tynn ring
 Neon
-Ost
 Sammenkrøllet øgle
 Glødende rør
 Bildet av spekteret
@@ -498,47 +495,6 @@ Vær
 STILLHET
 Topp
 Snitt
-Moro
-Ingenting her er nødvendig
-Går til 11
-%1$.1f av 11
-Lyd fra glidebrytere og dreieknapper
-Klikk
-Tast
-Myk
-Trenger olje
-Statistikk og utmerkelser
-Vis statistikk og utmerkelser
-Forsterkeren har vært på: %1$d t %2$d min
-Antall ganger slått på: %1$d
-Lykkekaker: %1$d
-Øglen klappet: %1$d
-Slett alt
-Ny utmerkelse: %1$s
-★ %1$s: %2$s
-☆ %1$s: %2$s
-Hei
-slå på forsterkeren
-Stamgjest
-slå den på 50 ganger
-Ett album
-én time til sammen
-Dag og natt
-24 timer til sammen
-Søttann
-åpne 10 lykkekaker
-Øglevenn
-klapp øglen 25 ganger
-Konfetti ved ny utmerkelse
-Små overraskelser
-Naboene er informert.
-Problemer som haiku
-Åpne en lykkekake
-Din spådom
-Gå og lytt
-Åpne musikken min
-Fant ingen musikkapp.
-Medvirkende
 Musikk
 Tale, film og spill
 Steder og situasjoner
@@ -937,36 +893,6 @@ Andre
 Spill den første
 Spill den andre
 %1$s: equalizer av
-Øretrening
-Spill den endrede
-Dyp bass (%1$s)
-Øvre bass (%1$s)
-Mellomtone (%1$s)
-Nærvær (%1$s)
-Diskant (%1$s)
-%1$d av %2$d riktige.
-Riktig!
-Det var %1$s.
-Neste spørsmål
-Spill med
-Mindre bass
-Mindre stemmer
-Klart. Spill musikken din nå.
-Sett tilbake equalizeren min
-Metronom og stemmetone
-Hold takten og stem instrumenter
-Start metronomen
-Slag per minutt
-Slag per takt
-Start stemmetonen
-Tone
-A er stemt til
-Lite klaviatur
-Spill noen toner
-Klang
-Oktav
-Orgel
-Klimpret
 Mykt sus
 Type
 Dypt, som vind langt borte
@@ -1001,7 +927,6 @@ Opptaket er for kort til å kuttes.
 %1$.1f s
 Dreieknappen pulserer med musikken
 Vibrer med bassen
-Spill melodien
 Du kommer stadig tilbake til denne kurven
 Flytt til en annen telefon med QR-kode
 Innstillinger fra tekst
@@ -1079,30 +1004,6 @@ Lys
 Middels
 Mørkt
 Veldig mørkt
-Effekten ble kalt.\nBare stillheten svarte.\nPrøv en annen vei.
-En sang uten vinger:\ntelefonen holder døren hardt\nog vil ikke si hvorfor.
-Bassen skulle blomstre.\nEn annen app kom først forbi\nog plukket blomsten.
-Stille vann, ingen bølge.\nBryteren glir, lyden hviler.\nEn linje under: hvorfor.
-En sang du hadde glemt, er i ferd med å finne deg.
-Det beste volumet er det du slutter å legge merke til.
-Noen i nærheten ville også likt denne sangen. Spør først.
-Stillheten mellom to sanger hører også med til albumet.
-Naboene tenker på deg. Skru litt ned.
-I dag er en god dag til å høre et album fra start til slutt.
-Mer bass løser det ikke. Men det kan hjelpe.
-Snart hopper du over en sang og angrer.
-Hvil ørene i ti minutter. De har båret deg langt.
-En øgle ønsker deg alt godt.
-Neste sang er bedre enn den forrige.
-Store ting begynner ved 0 dB.
-Du kommer til å nynne feil ord med stor selvtillit.
-En gammel favoritt høres ny ut i andre hodetelefoner.
-Den som forsterker alt, hører ingenting. La det være litt stille.
-Lad hodetelefonene i kveld.
-Din lykkefrekvens er 440 Hz.
-Det stille instrumentet bakerst har ventet på deg.
-Dans som om den flytende knappen så på.
-Denne kaken inneholder ingen kalorier og ingen sporere.
 Basstungt|bass|dundrende|trøkk|trommer
 Dypt|sub|lav|rumling
 Varmt|koselig|fyldig

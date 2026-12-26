@@ -471,13 +471,10 @@ Lucertola
 Addormentata
 Sveglia
 Si protegge le orecchie
-Giorni speciali
-Breve immagine di avvio
 Stile delle manopole
 Standard
 Anello sottile
 Neon
-Formaggio
 Lucertola arrotolata
 Tubo luminoso
 Immagine dello spettro
@@ -498,47 +495,6 @@ Meteo
 SILENZIO
 Picco
 Media
-Divertimento
-Niente qui è necessario
-Arriva a 11
-%1$.1f su 11
-Suono di cursori e manopole
-Clic
-Tasto
-Morbido
-Cigolio
-Statistiche e premi
-Mostra statistiche e premi
-Amplificazione accesa: %1$d h %2$d min
-Volte attivata: %1$d
-Biscotti della fortuna: %1$d
-Lucertola accarezzata: %1$d
-Elimina tutto
-Nuovo premio: %1$s
-★ %1$s: %2$s
-☆ %1$s: %2$s
-Ciao
-attiva l'amplificazione
-Cliente fisso
-attivala 50 volte
-Un album
-un'ora in tutto
-Giorno e notte
-24 ore in tutto
-Golosità
-apri 10 biscotti della fortuna
-Amicizia lucertolina
-accarezza la lucertola 25 volte
-Coriandoli per un nuovo premio
-Piccole sorprese
-I vicini sono stati informati.
-Problemi in haiku
-Apri un biscotto della fortuna
-La tua fortuna
-Vai ad ascoltare
-Apri la mia musica
-Nessuna app musicale trovata.
-Crediti
 Musica
 Parlato, film e giochi
 Luoghi e situazioni
@@ -937,36 +893,6 @@ Secondo
 Riproduci il primo
 Riproduci il secondo
 %1$s: equalizzatore spento
-Allena l'orecchio
-Riproduci quello modificato
-Bassi profondi (%1$s)
-Bassi alti (%1$s)
-Medi (%1$s)
-Presenza (%1$s)
-Alti (%1$s)
-%1$d risposte giuste su %2$d.
-Giusto!
-Era %1$s.
-Prossima domanda
-Suona insieme
-Meno bassi
-Meno voci
-Tutto pronto. Fai partire la musica.
-Rimetti il mio equalizzatore
-Metronomo e diapason
-Tieni il tempo e accorda strumenti
-Avvia il metronomo
-Battiti al minuto
-Battiti per battuta
-Avvia il tono di accordatura
-Nota
-Il La è accordato a
-Piccola tastiera
-Suona qualche nota
-Suono
-Ottava
-Organo
-Pizzicato
 Rumore morbido
 Tipo
 Grave, come vento lontano
@@ -1001,7 +927,6 @@ La registrazione è troppo breve per tagliarla.
 %1$.1f s
 La manopola pulsa con la musica
 Vibra con i bassi
-Suona la melodia
 Torni spesso a questa curva
 Passa a un altro telefono con codice QR
 Impostazioni da testo
@@ -1079,30 +1004,6 @@ Luce
 Medio
 Scuro
 Molto scuro
-L'effetto fu chiamato.\nSolo il silenzio rispose.\nProva un'altra via.
-Canzone senz'ali:\nil telefono stringe la porta\ne non dice perché.
-Il basso stava fiorendo.\nPassò prima un'altra app\ne colse il fiore.
-Acqua ferma, senza onde.\nIl cursore va, il suono riposa.\nSotto, una riga dice perché.
-Una canzone dimenticata sta per ritrovarti.
-Il volume migliore è quello che non noti più.
-Anche a chi ti sta vicino piacerebbe questo brano. Prima chiedi.
-Anche il silenzio tra due brani fa parte dell'album.
-I vicini ti pensano. Abbassa un po'.
-Oggi è il giorno giusto per ascoltare un album dall'inizio alla fine.
-Più bassi non risolveranno. Ma possono aiutare.
-Presto salterai un brano e te ne pentirai.
-Riposa le orecchie per dieci minuti. Ti hanno portato lontano.
-Una lucertola ti augura ogni bene.
-Il prossimo brano è migliore del precedente.
-Le grandi cose cominciano a 0 dB.
-Canterai le parole sbagliate con grande sicurezza.
-Un vecchio preferito suona nuovo con altre cuffie.
-Chi amplifica tutto non sente nulla. Lascia un po' di quiete.
-Stasera ricarica le cuffie.
-La tua frequenza fortunata è 440 Hz.
-Lo strumento discreto in fondo ti stava aspettando.
-Balla come se il pulsante mobile ti guardasse.
-Questo biscotto non contiene calorie né tracciatori.
 Corposo|bassi|rimbombante|d'impatto|batteria
 Profondo|grave|sub|rombo
 Caldo|accogliente|pieno

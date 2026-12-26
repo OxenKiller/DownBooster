@@ -202,19 +202,10 @@ Yorugʻ rejimga bir mavzu, qorongʻi rejimga boshqasi
 Rasm tanlang, oʻz mavzuingiz uning ranglarini oladi. Rasmning oʻzi saqlanmaydi.
 Faylda ranglar hamda regulyator va spektr rasmlari boʻladi. Ranglari biror narsani koʻrinmas qiladigan fayl qabul qilinmaydi.
 Bu oʻzingiz yaratgan mavzu oʻrnini egallaydi.
-Ilova belgisi, kaltakesak, maxsus kunlar, boshlanish rasmi
+Ilova belgisi, kaltakesak
 Bosh ekranga biroz vaqt kerak boʻlishi mumkin. Belgini u yerga oʻzingiz qoʻygan boʻlsangiz, qayta qoʻyishingiz kerak boʻlishi mumkin.
 Kuchaytirish sahifasi ostida yashaydi va kuchaytirishingiz turgan joyga yuradi. Kuchaytirgich oʻchiqligida uxlaydi, kuchaytirish juda baland boʻlsa quloqlarini asraydi. U spektr rasmi sifatida raqsga ham tushadi va tovush panelida ham oʻtiradi. Har bir mavzuning oʻz kaltakesagi bor.
-Ilova ochilganda bir necha soniya qor, koʻrshapalaklar, yuraklar yoki konfetti: dekabr va yanvar boshida, oktyabr oxirida, 14-fevralda va Yangi yilda.
 Barcha rasmlar musiqaga uning kuchaytirishdan oldingi holicha ergashadi. “Choʻqqi va oʻrtacha”, “Strelka”, “Vulqon” va “Raqsga tushayotgan kaltakesak” qanchalik balandligini, qolganlari past va yuqori notalarni koʻrsatadi.
-Kuchaytirishni foiz oʻrniga 0 dan 11 gacha koʻrsatadi. Tovush avvalgidan balandlashmaydi.
-Har bir qadamda telefoningizning oʻz klavish tovushi. Telefon ovozsiz boʻlsa, u ham jim.
-Buni yoqqaningizdan boshlab va faqat shu telefonda hisoblanadi. Vaqtlar taxminiy.
-Regulyatorni aynan 100% ga yoki oxirigacha burganingizda nimadir boʻlishi mumkin. Bu tovushda hech narsani oʻzgartirmaydi.
-Yuklanish ekrani oʻtkazib yuborildi. Yuklaydigan narsa yoʻq edi.
-Effekt ishlamasa, avval qisqa sheʼr chiqadi. Haqiqiy sabab doim uning ostida.
-Hammasi sozlandi. Bu yerda boshqa qiladigan ish yoʻq.\n\nBu ilovani yoping, oʻzingiz yoqtirgan narsani qoʻying va butun bir qoʻshiq davomida slayderlarga qaramang.
-DownBooster\nBoʻsh vaqtda yaratilgan, hamma uchun bepul.\n\nRollarda\nUchta qizil ustun\nBitta kaltakesak\n\nKoʻmak berganlar\nAndroid, Kotlin va Shizuku\n\nVa eng avvalo\nSiz hamda hozir eshitadigan musiqangizni yaratganlar.\n\nBu ilovani yaratishda hech qanday reklama koʻrilmadi.
 Serial koʻrish uchun, nutq birinchi oʻrinda
 Oʻyinlar uchun: kamroq guvillash, qadamlar diapazoni kuchliroq
 Yomgʻir va uyquga ketish uchun boshqa tovushlarga, vishillashsiz
@@ -430,12 +421,6 @@ Shu ilova yaratgan qisqa musiqa qayta-qayta chalinadi. Barcha variantlar taxmina
 Har bir quloqchin yoki karnay oʻz tovushini saqlaydi. Bu yerda ikkitasini taqqoslang. Siz quloqchinlarning oʻzini emas, ularning ekvalayzer, bas va sub-basini hozir ulangan qurilmada eshitasiz.
 Hozircha faqat bitta qurilmaning oʻz tovushi bor. Boshqasini ulab, tovushini oʻzgartiring.
 %1$s: bas %2$d%%, sub-bas %3$d%%, surround %4$d%%
-Musiqaning qaysi qismi balandlatildi?
-Asl va oʻzgartirilgan musiqani taqqoslang, keyin koʻproq ajralib turgan qismni tanlang. Chuqur bas telefon karnayida yaxshi eshitilmaydi, shuning uchun quloqchin ishlating.
-Joʻr boʻlish uchun bas yoki ovozlarni pasaytiring
-Har qanday musiqaning bir qismini ekvalayzer bilan pasaytiradi, shunda uni oʻzingiz chalishingiz yoki aytishingiz mumkin. U pastlaydi, lekin yoʻqolmaydi, chunki boshqa cholgʻular ham shu diapazonda. Qaytarmaguningizcha chiqib ketsangiz ham yoqiq qoladi.
-Sozlash toni bitta nota chaladi. Koʻp musiqada Lya 440 Hz.
-Akkord uchun bir nechta klavishni birga bosing. Bluetooth ularni kech chaladi.
 Dam olish uchun bir tekis tovush, taymer bilan
 Faqat qulaylik uchun. Bu uyqu muammolari, quloq shangʻillashi yoki boshqa narsani davolash emas. Past ovozda qoʻying. Bu ekrandan chiqsangiz toʻxtaydi, vaqt tugaganda asta soʻnadi.
 Ishlatilayotgan chiqish va u haqda Android aytadiganlar
@@ -447,7 +432,6 @@ Buning uchun ikkala telefonga ham internet kerak emas. Kamerasiz ham matnni ista
 Buni boshqa telefon kamerasi bilan skanerlab, matnni nusxalang. U yerdagi DownBooster-da “Matndan sozlamalar”ni tanlab, matnni qoʻying.
 QR kod uchun juda koʻp narsa saqlagansiz. Matn qilib ulashing yoki fayl uchun “Barcha sozlamalarni saqlash”dan foydalaning.
 Bu matnda DownBooster sozlamalari yoʻq.
-DownBooster bugun yana bir yoshga toʻldi. Shu yerda ekaningiz uchun rahmat.
 Nega tovush balandroq emas?
 Baʼzi telefonlar Android taklif qiladigan effektni eʼtiborsiz qoldiradi. Sozlamalarda kuchaytirish usulini Kengaytirilganga oʻzgartiring, keyin Sinov sahifasida farqni oʻlchang.
 Nega +12 dB dan yuqorida farq kam?

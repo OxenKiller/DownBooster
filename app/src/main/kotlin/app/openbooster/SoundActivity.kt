@@ -30,7 +30,7 @@ abstract class SoundActivity : PageActivity() {
     /** Waits for the microphone permission. */
     private var waiting: SoundTest? = null
 
-    protected fun play(what: Any, wave: Wave, quick: Boolean = false) {
+    protected fun play(what: Any, wave: Wave) {
         if (silentVolume()) return
         asked++
         next = null
@@ -38,7 +38,7 @@ abstract class SoundActivity : PageActivity() {
         test?.stop()
         bypass()
         this.wave = wave
-        if (out.play(wave, quick)) sounding = what else {
+        if (out.play(wave)) sounding = what else {
             toast(R.string.tools_failed)
             settle()
         }

@@ -471,13 +471,10 @@ Lézard
 Endormi
 Réveillé
 Protège ses oreilles
-Jours spéciaux
-Courte image de démarrage
 Style des cadrans
 Standard
 Anneau fin
 Néon
-Fromage
 Lézard enroulé
 Tube lumineux
 Image du spectre
@@ -498,47 +495,6 @@ Météo
 SILENCE
 Crête
 Moyenne
-Amusement
-Rien ici n'est indispensable
-Monte jusqu'à 11
-%1$.1f sur 11
-Son des curseurs et cadrans
-Clic
-Touche
-Doux
-Grince
-Statistiques et trophées
-Afficher statistiques et trophées
-Amplification active : %1$d h %2$d min
-Nombre d'activations : %1$d
-Biscuits chinois : %1$d
-Lézard caressé : %1$d
-Tout supprimer
-Nouveau trophée : %1$s
-★ %1$s: %2$s
-☆ %1$s: %2$s
-Bonjour
-activer l'amplification
-Fidèle client
-l'activer 50 fois
-Un album
-une heure en tout
-Jour et nuit
-24 heures en tout
-Bec sucré
-ouvrir 10 biscuits chinois
-Ami des lézards
-caresser le lézard 25 fois
-Confettis pour un nouveau trophée
-Petites surprises
-Les voisins ont été prévenus.
-Problèmes en haïku
-Ouvrir un biscuit chinois
-Votre message
-Allez écouter
-Ouvrir ma musique
-Aucune appli de musique trouvée.
-Crédits
 Musique
 Paroles, films et jeux
 Lieux et situations
@@ -937,36 +893,6 @@ Second
 Jouer le premier
 Jouer le second
 %1$s : égaliseur désactivé
-Entraînement de l'oreille
-Jouer la version modifiée
-Basses profondes (%1$s)
-Hautes basses (%1$s)
-Médiums (%1$s)
-Présence (%1$s)
-Aigus (%1$s)
-%1$d bonnes réponses sur %2$d.
-Exact !
-C'était %1$s.
-Question suivante
-Accompagner
-Moins de basses
-Moins de voix
-Prêt. Lancez votre musique.
-Remettre mon égaliseur
-Métronome et diapason
-Garder le tempo et accorder des instruments
-Lancer le métronome
-Battements par minute
-Temps par mesure
-Lancer le diapason
-Note
-Le la est accordé à
-Petit clavier
-Jouer quelques notes
-Son
-Octave
-Orgue
-Corde pincée
 Bruit doux
 Type
 Grave, comme un vent lointain
@@ -1001,7 +927,6 @@ Cet enregistrement est trop court pour être coupé.
 %1$.1f s
 Le cadran pulse avec la musique
 Vibrer avec les basses
-Jouer la mélodie
 Vous revenez souvent à cette courbe
 Passer sur un autre téléphone par code QR
 Paramètres depuis un texte
@@ -1079,30 +1004,6 @@ Lumière
 Moyen
 Sombre
 Très foncé
-L'effet fut appelé.\nSeul le silence a répondu.\nEssayez autrement.
-Chanson sans ailes :\nle téléphone tient la porte\net ne dit pas pourquoi.
-La basse allait fleurir.\nUne autre appli est passée\net a cueilli la fleur.
-Eau calme, sans vague.\nLe curseur bouge, le son dort.\nUne ligne dit pourquoi.
-Une chanson oubliée est sur le point de vous retrouver.
-Le meilleur volume est celui qu'on ne remarque plus.
-Quelqu'un près de vous aimerait aussi ce morceau. Demandez d'abord.
-Le silence entre deux morceaux fait aussi partie de l'album.
-Vos voisins pensent à vous. Baissez un peu.
-C'est un bon jour pour écouter un album du début à la fin.
-Plus de basses ne réglera rien. Mais ça peut aider.
-Vous passerez bientôt un morceau et le regretterez.
-Reposez vos oreilles dix minutes. Elles vous ont mené loin.
-Un lézard vous veut du bien.
-Le prochain morceau est meilleur que le précédent.
-Les grandes choses commencent à 0 dB.
-Vous chanterez les mauvaises paroles avec une grande assurance.
-Un vieux favori sonne neuf sur un autre casque.
-Qui amplifie tout n'entend rien. Laissez un peu de calme.
-Chargez votre casque ce soir.
-Votre fréquence porte-bonheur est 440 Hz.
-L'instrument discret au fond vous attendait.
-Dansez comme si le bouton flottant vous regardait.
-Ce biscuit ne contient ni calories ni traqueurs.
 Basses|bass|boum|percutant|batterie
 Profond|grave|sub|grondement
 Chaud|douillet|plein

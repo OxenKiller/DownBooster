@@ -71,7 +71,7 @@ accounts, no paywalls, and no internet permission.
 
 **Extras**
 - "Why is there no sound?" looks for the reason and leads you to the fix
-- Sound tools: tone generator, left and right check, Bluetooth delay, rattle finder, speaker tuning, metronome, tuner note, a quiz and more
+- Sound tools: tone generator, left and right check, Bluetooth delay, rattle finder, speaker tuning, hearing comparison and more
 - Save all settings to a file, with a password if you like, or move them to a new phone by QR code
 - Sleep timer that fades the boost out gently and can let the song finish, remembered boost, volume step size, and media that goes quiet with the phone
 - Vibration pattern maker, and a voice changer with effects of your own for recordings made in the app
@@ -90,7 +90,7 @@ Tiếng Việt · 简体中文 · 繁體中文
 That covers an official language in 225 of the world's 257 countries and territories (counted with Unicode CLDR data).
 
 The app follows your phone, or choose one in **Settings > Look and feel**. Every language is built in, so
-nothing is looked up or sent. There is also Pirate English. The translations were made with AI and native speakers have not checked
+nothing is looked up or sent. The translations were made with AI and native speakers have not checked
 them yet: [corrections](#contribute) are very welcome.
 
 [FEATURES.md](FEATURES.md) says how the main features were tested, and [docs/IDEAS.md](docs/IDEAS.md) what became of 325 ideas.

@@ -14,8 +14,6 @@ import android.os.Handler
 import android.os.Looper
 import android.os.SystemClock
 import android.provider.Settings
-import android.util.Log
-import org.json.JSONArray
 import org.json.JSONException
 import org.json.JSONObject
 
@@ -181,6 +179,7 @@ object Booster {
             output = now
             rawDevice = name
         }
+        EndedPractice.putBack(context, prefs)
         loadSound()
         unplug.listen(context)
         audio.registerAudioDeviceCallback(deviceCallback, handler)

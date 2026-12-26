@@ -41,10 +41,6 @@ class ToolsActivity : ToolsMusic() {
         card("clips", R.string.tools_clips, R.drawable.ic_microphone, R.string.tools_clips_about, ::addClips)
         card("delay", R.string.tools_delay, R.drawable.ic_timer, R.string.tools_delay_about, ::addDelay)
         card("listen", R.string.tools_listen, R.drawable.ic_saved, R.string.tools_listen_about, ::addListen)
-        card("quiz", R.string.tools_quiz, R.drawable.ic_help, R.string.tools_quiz_about, ::addQuiz)
-        card("practice", R.string.tools_practice, R.drawable.ic_media, R.string.tools_practice_about, ::addPractice)
-        card("metronome", R.string.tools_metronome, R.drawable.ic_timer, R.string.tools_metronome_about, ::addMetronome)
-        card("synth", R.string.tools_synth, R.drawable.ic_keys, R.string.tools_synth_about, ::addSynth)
         card("noise", R.string.tools_noise, R.drawable.ic_wave, R.string.tools_noise_about, ::addNoise)
         card("output", R.string.tools_output, R.drawable.ic_volume, R.string.tools_output_about, ::addOutput)
     }

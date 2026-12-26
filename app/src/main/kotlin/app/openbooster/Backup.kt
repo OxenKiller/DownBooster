@@ -79,7 +79,7 @@ object Backup {
     private fun part(file: String, key: String) = when {
         file == "scenes" -> Part.OTHER // Each has a sound saved like that of a device, which must stay with its name.
         file == "presets" -> Part.PRESETS
-        file == "tools" -> Part.SOUND // The equalizer from before practising, for each device.
+        file == "tools" -> Part.SOUND // The equalizer from before practising in 4.8, for each device. See [EndedPractice].
         key.startsWith("sound.") || key.startsWith("boost.") || key in SOUND_KEYS -> Part.SOUND
         key in PRESET_KEYS -> Part.PRESETS
         key in APP_KEYS -> Part.APPS

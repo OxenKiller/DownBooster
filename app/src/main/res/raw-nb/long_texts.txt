@@ -202,19 +202,10 @@ Ett tema for lys modus, et annet for mørk
 Velg et bilde, så får ditt eget tema fargene fra det. Selve bildet lagres ikke.
 En fil inneholder fargene og bildene for dreieknapper og spektrum. En fil med farger som ville skjult noe, godtas ikke.
 Dette erstatter temaet du har laget selv.
-Appikon, øgle, spesielle dager, startbilde
+Appikon, øgle
 Startskjermen kan trenge et øyeblikk. Hvis du la ikonet der selv, må du kanskje legge det dit på nytt.
 Bor nedenfor siden Forsterk og går dit forsterkningen din er. Den sover mens forsterkeren er av, og verner ørene når forsterkningen er veldig høy. Den danser også som spektrumbilde og sitter på lydpanelet. Hvert tema har sin egen øgle.
-Noen sekunder med snø, flaggermus, hjerter eller konfetti når appen åpnes: i desember og tidlig i januar, sent i oktober, 14. februar og ved nyttår.
 Alle bildene følger musikken slik den er før forsterkningen. «Topp og snitt», «Viser», «Vulkan» og «Dansende øgle» viser hvor høyt det er, de andre de dype og lyse tonene.
-Viser forsterkningen som 0 til 11 i stedet for prosent. Det blir ikke høyere enn før.
-Telefonens egne tastelyder, for hvert trinn. Stille når telefonen er det.
-Telles fra du slår på dette, og bare på denne telefonen. Tidene er omtrentlige.
-Noe kan skje når du vrir knappen til nøyaktig 100 % eller helt opp. Det endrer ingenting ved lyden.
-Lasteskjermen hoppet over. Det var ingenting å laste.
-Når en effekt ikke virker, kommer et lite dikt først. Den egentlige årsaken står alltid under.
-Alt er klart. Det er ikke mer å gjøre her.\n\nLukk appen, sett på noe du elsker, og ikke se på glidebryterne en hel sang.
-DownBooster\nLaget på fritiden, gratis for alle.\n\nI rollene\nTre røde søyler\nÉn øgle\n\nMed hjelp fra\nAndroid, Kotlin og Shizuku\n\nOg fremfor alt\nDeg, og den som laget musikken du snart skal høre.\n\nIngen reklame ble sett under arbeidet med denne appen.
 For TV-programmer, talen kommer først
 For spill: mindre rumling, mer av området der skrittene høres
 For regn og andre lyder å sovne til, uten fresingen
@@ -430,12 +421,6 @@ Et kort musikkstykke laget av appen spilles om og om igjen. Alle versjoner er om
 Hver hodetelefon og høyttaler har sin egen lyd. Sammenlign to av dem her. Du hører equalizeren, bassen og dypbassen deres på det som er koblet til nå, ikke selve hodetelefonene.
 Bare én enhet har sin egen lyd så langt. Koble til en til og endre lyden på den.
 %1$s: bass %2$d%%, dypbass %3$d%%, surround %4$d%%
-Hvilken del av musikken ble gjort høyere?
-Sammenlign originalen med den endrede musikken, og velg så delen som skiller seg mer ut. Dyp bass er vanskelig å høre på en telefonhøyttaler, så bruk hodetelefoner.
-Skru ned bassen eller stemmene for å spille med
-Skrur ned én del av all musikk med equalizeren, så du kan spille eller synge den selv. Den blir svakere, men forsvinner ikke, fordi andre instrumenter deler samme område. Dette blir stående når du går ut, til du setter det tilbake.
-Stemmetonen spiller én tone. Det meste av musikken bruker en A på 440 Hz.
-Trykk flere tangenter samtidig for akkorder. Bluetooth spiller dem sent.
 En jevn lyd å slappe av til, med timer
 Bare for velvære. Det er ikke en behandling mot søvnproblemer, øresus eller noe annet. Hold det lavt. Den stopper når du går ut av denne skjermen, og tones ut når tiden er ute.
 Utgangen som er i bruk, og hva Android forteller om den
@@ -447,7 +432,6 @@ Ingen av telefonene trenger internett til dette. Uten kameraet kan du sende teks
 Skann denne med kameraet på den andre telefonen og kopier teksten. Velg «Innstillinger fra tekst» i DownBooster der og lim den inn.
 Du har lagret for mye til en QR-kode. Del det som tekst, eller bruk «Lagre alle innstillinger» for å få en fil.
 Den teksten har ingen innstillinger fra DownBooster.
-DownBooster blir ett år eldre i dag. Takk for at du er her.
 Hvorfor er det ikke høyere?
 Noen telefoner ignorerer effekten Android tilbyr. Bytt forsterkningsmetode til Avansert i Innstillinger, og bruk så siden Test for å måle forskjellen.
 Hvorfor er det liten forskjell over +12 dB?

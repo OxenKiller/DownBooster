@@ -42,7 +42,7 @@ object Catalog {
 
     /** Switches that need a permission, a warning or another choice first. */
     private val NEED_MORE = setOf(
-        "loud_ask", "floating", "key_panel", "key_shortcuts", "key_app", "spectrum", "per_app", "boost_others", "timer_song", "stats",
+        "loud_ask", "floating", "key_panel", "key_shortcuts", "key_app", "spectrum", "per_app", "boost_others", "timer_song",
         "float_per_app", "bass_vibration", "pulse", "shake",
     )
 
@@ -51,7 +51,7 @@ object Catalog {
         "volume_step" to listOf(1, 2, 3, 5), "vibration" to (0..3).toList(), "control_size" to (0..2).toList(), "eq_bands" to Eq.COUNTS + 0,
         "eq_size" to (0..2).toList(), "shape_rest_after" to Comfort.REST_AFTER, "listen" to listOf(0, 30, 60, 90, 120),
         "idle" to (0..2).toList(), "idle_after" to listOf(10, 20, 30, 60), "float_idle" to listOf(100, 60, 40, 20),
-        "panel_time" to listOf(0, 2, 4, 8, 15, 30), "knob_sound" to KnobSound.LABELS.indices.toList(), "look_color" to (0..7).toList(),
+        "panel_time" to listOf(0, 2, 4, 8, 15, 30), "look_color" to (0..7).toList(),
         "look_light" to (0..2).toList(), "look_texture" to (0..3).toList(), "look_size" to (0..2).toList(), "look_side" to (0..2).toList(),
     )
 
@@ -115,18 +115,7 @@ object Catalog {
         switch("pulse", R.string.pulse, R.string.beat_hint, false, { Looks.pulse }) { Looks.pulse = it },
         switch("bass_vibration", R.string.bass_vibration, R.string.beat_hint, false, { Looks.bassVibration }) { Looks.bassVibration = it },
         switch("lizard", R.string.lizard, R.string.lizard_hint, false, { Looks.lizard }) { Looks.lizard = it },
-        switch("seasons", R.string.seasons, R.string.seasons_hint, false, { Looks.seasons }) { Looks.seasons = it },
-        switch("intro", R.string.intro, null, false, { Looks.intro }) { Looks.intro = it },
-        Setting("eleven", R.string.eleven, R.string.eleven_hint, false, { Looks.eleven }, { c, on -> Looks.eleven = on; BoosterWidget.refresh(c) }, onOff, listOf(false, true)),
-        level("knob_sound", R.string.knob_sound, R.string.knob_sound_hint, 0, { Looks.knobSound }, { Looks.knobSound = it }) { say(KnobSound.LABELS.getOrElse(it) { R.fraction.off }) },
-        switch("confetti", R.string.confetti, null, false, { Looks.confetti }) { Looks.confetti = it },
         switch("timer_song", R.string.timer_song, R.string.timer_song_hint, false, { Options.timerSong }) { Options.timerSong = it },
-        switch("haiku", R.string.haiku, R.string.haiku_hint, false, { Looks.haiku }) { Looks.haiku = it },
-        switch("surprises", R.string.surprises, R.string.surprises_hint, false, { Looks.surprises }) { Looks.surprises = it },
-        switch("stats", R.string.stats, R.string.stats_hint, false, { Looks.stats }) {
-            if (it) Stats.start() else Stats.stop()
-            Looks.stats = it
-        },
         switch("confirm_off", R.string.confirm_off, R.string.confirm_off_hint, false, { Controls.confirmOff }) { Controls.confirmOff = it },
         Setting("float_shape", R.string.float_shape, null, FloatShape.CIRCLE, { Controls.floatShape }, { _, value -> Controls.floatShape = value }, { say(it.label) }, FloatShape.entries),
         level("float_idle", R.string.float_idle, null, 60, { Controls.floatIdle }, { Controls.floatIdle = it }) { if (it == 100) say(R.string.float_no_fade) else say(R.string.percent, it) },

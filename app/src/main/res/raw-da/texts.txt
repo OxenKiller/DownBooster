@@ -471,13 +471,10 @@ Firben
 Sover
 Vågen
 Beskytter ørerne
-Særlige dage
-Kort startbillede
 Drejeknappernes stil
 Standard
 Tynd ring
 Neon
-Ost
 Sammenrullet firben
 Lysstofrør
 Billede af spektret
@@ -498,47 +495,6 @@ Vejr
 STILHED
 Top
 Gennemsnit
-Sjov
-Intet her er nødvendigt
-Går til 11
-%1$.1f af 11
-Lyd fra skydere og drejeknapper
-Klik
-Tast
-Blød
-Mangler olie
-Statistik og priser
-Vis statistik og priser
-Forstærker tændt: %1$d t %2$d min
-Gange tændt: %1$d
-Lykkekager: %1$d
-Firben aet: %1$d
-Slet alt
-Ny pris: %1$s
-★ %1$s: %2$s
-☆ %1$s: %2$s
-Hej
-slå forstærkeren til
-Stamgæst
-slå den til 50 gange
-Ét album
-en time i alt
-Dag og nat
-24 timer i alt
-Slikmund
-åbn 10 lykkekager
-Firbenets ven
-ae firbenet 25 gange
-Konfetti ved en ny pris
-Små overraskelser
-Naboerne er blevet orienteret.
-Problemer som haiku
-Åbn en lykkekage
-Din lykkekage
-Lyt nu
-Åbn min musik
-Ingen musikapp fundet.
-Rulletekster
 Musik
 Tale, film og spil
 Steder og situationer
@@ -937,36 +893,6 @@ Anden
 Afspil den første
 Afspil den anden
 %1$s: equalizer fra
-Øretræning
-Afspil den ændrede
-Dyb bas (%1$s)
-Øvre bas (%1$s)
-Mellemtone (%1$s)
-Nærvær (%1$s)
-Diskant (%1$s)
-%1$d af %2$d rigtige.
-Rigtigt!
-Det var %1$s.
-Næste spørgsmål
-Spil med
-Mindre bas
-Mindre stemmer
-Klar. Afspil din musik nu.
-Sæt min equalizer tilbage
-Metronom og stemmetone
-Hold takten og stem instrumenter
-Start metronomen
-Slag i minuttet
-Slag pr. takt
-Start stemmetonen
-Tone
-A er stemt til
-Lille klaviatur
-Spil et par toner
-Klang
-Oktav
-Orgel
-Knipset
 Blød støj
 Type
 Dyb, som fjern vind
@@ -1001,7 +927,6 @@ Optagelsen er for kort til at klippe til.
 %1$.1f s
 Drejeknappen pulserer med musikken
 Vibrér med bassen
-Spil melodien
 Du vender tit tilbage til denne kurve
 Flyt til en anden telefon med QR-kode
 Indstillinger fra tekst
@@ -1079,30 +1004,6 @@ Lys
 Mellem
 Mørkt
 Meget mørk
-Effekten kaldt på.\nKun stilheden svarede.\nPrøv en anden vej.
-Sang uden vinger:\ntelefonen holder fast\nog siger ej hvorfor.
-Bassen ville gro.\nEn anden app kom først forbi\nog plukkede den.
-Stille vand, ro.\nSkyderen går, lyden hviler.\nNedenfor: hvorfor.
-En glemt sang finder dig snart.
-Den bedste lydstyrke er den, du holder op med at lægge mærke til.
-En i nærheden ville også kunne lide denne sang. Spørg først.
-Stilheden mellem to sange hører også til albummet.
-Dine naboer tænker på dig. Skru lidt ned.
-I dag er en god dag til at høre et album fra start til slut.
-Mere bas løser det ikke. Men det kan hjælpe.
-Du springer snart en sang over og fortryder det.
-Giv ørerne ti minutters ro. De har båret dig langt.
-Et firben ønsker dig alt godt.
-Den næste sang er bedre end den forrige.
-Store ting begynder ved 0 dB.
-Du kommer til at nynne de forkerte ord med stor selvtillid.
-En gammel favorit lyder ny i andre hovedtelefoner.
-Den, der forstærker alt, hører intet. Lad noget være stille.
-Oplad dine hovedtelefoner i nat.
-Din lykkefrekvens er 440 Hz.
-Det stille instrument bagest har ventet på dig.
-Dans, som om den flydende knap så på.
-Denne kage indeholder ingen kalorier og ingen trackere.
 Basrig|bas|rungende|slagkraft|trommer
 Dyb|sub|lav|rumlen
 Varm|hyggelig|fyldig

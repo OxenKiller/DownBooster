@@ -471,13 +471,10 @@ Gyík
 Alszik
 Ébren
 Védi a fülét
-Különleges napok
-Rövid indítókép
 Tárcsák stílusa
 Normál
 Vékony gyűrű
 Neon
-Sajt
 Összekunkorodott gyík
 Izzó cső
 Spektrum képe
@@ -498,47 +495,6 @@ Időjárás
 CSEND
 Csúcs
 Átlag
-Móka
-Itt semmi sem kötelező
-11-ig megy
-%1$.1f a 11-ből
-Csúszkák és tárcsák hangja
-Kattanás
-Billentyű
-Lágy
-Olajozni kéne
-Statisztika és díjak
-Statisztika és díjak mutatása
-Az erősítő ennyit volt bekapcsolva: %1$d ó %2$d perc
-Bekapcsolások száma: %1$d
-Szerencsesütik: %1$d
-Gyíksimogatások: %1$d
-Minden törlése
-Új díj: %1$s
-★ %1$s: %2$s
-☆ %1$s: %2$s
-Helló
-kapcsold be az erősítőt
-Törzsvendég
-kapcsold be 50-szer
-Egy album
-összesen egy óra
-Nappal és éjjel
-összesen 24 óra
-Édesszájú
-nyiss ki 10 szerencsesütit
-Gyíkbarát
-simogasd meg a gyíkot 25-ször
-Konfetti új díjnál
-Apró meglepetések
-A szomszédok értesítve.
-Hibák haiku formában
-Szerencsesüti kinyitása
-A jóslatod
-Irány hallgatni
-Zenéim megnyitása
-Nem található zenelejátszó app.
-Stáblista
 Zene
 Beszéd, filmek és játékok
 Helyek és helyzetek
@@ -937,36 +893,6 @@ Második
 Az első lejátszása
 A második lejátszása
 %1$s: hangszínszabályzó ki
-Hallásedzés
-Módosított lejátszása
-Mélybasszus (%1$s)
-Felső basszus (%1$s)
-Közép (%1$s)
-Jelenlét (%1$s)
-Magas (%1$s)
-%2$d közül %1$d jó.
-Helyes!
-Ez volt: %1$s.
-Következő kérdés
-Együtt játszás
-Kevesebb basszus
-Kevesebb beszédhang
-Kész. Indítsd el a zenéd.
-Hangszínszabályzóm visszaállítása
-Metronóm és hangolóhang
-Tempótartás és hangszerhangolás
-Metronóm indítása
-Ütés percenként
-Ütés ütemenként
-Hangolóhang indítása
-Hang
-Az A hangolása
-Kis billentyűzet
-Játssz néhány hangot
-Hangzás
-Oktáv
-Orgona
-Pengetett
 Lágy zaj
 Fajta
 Mély, mint a távoli szél
@@ -1001,7 +927,6 @@ Ez a felvétel túl rövid a vágáshoz.
 %1$.1f s
 A tárcsa a zenére lüktet
 Rezgés a basszusra
-Dallam lejátszása
 Újra meg újra visszatérsz ehhez a görbéhez
 Átköltözés másik telefonra QR-kóddal
 Beállítások szövegből
@@ -1079,30 +1004,6 @@ Fény
 Közepes
 Sötét
 Nagyon sötét
-Hívtuk az effektet.\nCsak a csend felelt.\nPróbálj más utat.
-Szárnyatlan dal:\na telefon fogja az ajtót,\ns nem mondja, miért.
-A basszus nyílni készült.\nMás app járt erre előbb,\ns leszakította.
-Állóvíz, nincs hullám.\nA csúszka mozdul, a hang pihen.\nAlatta egy sor: miért.
-Egy elfeledett dal mindjárt rád talál.
-A legjobb hangerő az, amit már észre sem veszel.
-Valakinek a közeledben is tetszene ez a dal. Előbb kérdezd meg.
-Két dal közt a csend is az album része.
-A szomszédok gondolnak rád. Vedd kicsit halkabbra.
-A mai nap jó arra, hogy egy albumot végighallgass.
-A több basszus nem oldja meg. De segíthet.
-Hamarosan átugrasz egy dalt, és megbánod.
-Pihentesd a füled tíz percig. Messzire elvitt már.
-Egy gyík minden jót kíván neked.
-A következő dal jobb, mint az előző.
-A nagy dolgok 0 dB-nél kezdődnek.
-Nagy magabiztossággal dúdolsz majd rossz szöveget.
-Egy régi kedvenc másik fejhallgatón újnak hat.
-Aki mindent felerősít, semmit sem hall. Hagyj egy kis csendet.
-Töltsd fel ma este a fejhallgatód.
-A szerencsefrekvenciád 440 Hz.
-A háttérben a halk hangszer már várt rád.
-Táncolj, mintha a lebegő gomb nézne.
-Ebben a sütiben nincs kalória és nincs nyomkövető.
 Basszusos|bass|döngő|ütős|dobok|basszus
 Mély|szub|alacsony|dübörgés
 Meleg|otthonos|telt

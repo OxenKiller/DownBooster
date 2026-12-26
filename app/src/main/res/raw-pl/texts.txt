@@ -471,13 +471,10 @@ Jaszczurka
 Śpi
 Nie śpi
 Chroni uszy
-Specjalne dni
-Krótki obraz na start
 Styl pokręteł
 Standardowy
 Cienki pierścień
 Neon
-Ser
 Zwinięta jaszczurka
 Świecąca rurka
 Obraz widma
@@ -498,47 +495,6 @@ Pogoda
 CISZA
 Szczyt
 Średnia
-Zabawa
-Nic z tego nie jest potrzebne
-Aż do 11
-%1$.1f na 11
-Dźwięk suwaków i pokręteł
-Klik
-Klawisz
-Miękki
-Skrzypi
-Statystyki i nagrody
-Pokaż statystyki i nagrody
-Wzmocnienie włączone: %1$d h %2$d min
-Liczba włączeń: %1$d
-Ciasteczka z wróżbą: %1$d
-Głaskania jaszczurki: %1$d
-Usuń wszystko
-Nowa nagroda: %1$s
-★ %1$s: %2$s
-☆ %1$s: %2$s
-Cześć
-włącz wzmocnienie
-Stały bywalec
-włącz 50 razy
-Jeden album
-łącznie godzina
-Dzień i noc
-łącznie 24 godziny
-Łasuch
-otwórz 10 ciasteczek z wróżbą
-W przyjaźni z jaszczurką
-pogłaszcz jaszczurkę 25 razy
-Konfetti za nową nagrodę
-Małe niespodzianki
-Sąsiedzi zostali powiadomieni.
-Problemy jako haiku
-Otwórz ciasteczko z wróżbą
-Twoja wróżba
-Idź słuchać
-Otwórz moją muzykę
-Nie znaleziono aplikacji muzycznej.
-Autorzy
 Muzyka
 Mowa, filmy i gry
 Miejsca i sytuacje
@@ -937,36 +893,6 @@ Drugie
 Odtwórz pierwsze
 Odtwórz drugie
 %1$s: korektor wyłączony
-Trening słuchu
-Odtwórz zmienione
-Głęboki bas (%1$s)
-Wyższy bas (%1$s)
-Środek (%1$s)
-Obecność (%1$s)
-Soprany (%1$s)
-Dobrze: %1$d z %2$d.
-Dobrze!
-To było: %1$s.
-Następne pytanie
-Graj razem
-Mniej basu
-Mniej głosów
-Gotowe. Włącz teraz swoją muzykę.
-Przywróć mój korektor
-Metronom i ton do strojenia
-Trzymaj rytm i strój instrumenty
-Włącz metronom
-Uderzeń na minutę
-Uderzeń w takcie
-Włącz ton do strojenia
-Dźwięk
-A nastrojone na
-Mała klawiatura
-Zagraj kilka nut
-Brzmienie
-Oktawa
-Organy
-Szarpane
 Miękki szum
 Rodzaj
 Głęboki, jak daleki wiatr
@@ -1001,7 +927,6 @@ To nagranie jest za krótkie, by je przyciąć.
 %1$.1f s
 Pokrętło pulsuje w rytm muzyki
 Wibruj w rytm basu
-Zagraj melodię
 Ciągle wracasz do tej krzywej
 Przenieś na inny telefon kodem QR
 Ustawienia z tekstu
@@ -1079,30 +1004,6 @@ Bardzo jasny
 Średni
 Ciemny
 Bardzo ciemny
-Efekt zawołał.\nOdpowiedziała cisza.\nSpróbuj inaczej.
-Pieśń bez skrzydeł:\ntelefon mocno trzyma drzwi\ni nie mówi czemu.
-Bas miał zakwitnąć.\nInna aplikacja przyszła\ni zerwała kwiat.
-Spokojna woda.\nSuwak rusza, dźwięk drzemie.\nNiżej jest powód.
-Zapomniana piosenka zaraz cię odnajdzie.
-Najlepsza głośność to ta, której nie zauważasz.
-Komuś obok też spodobałaby się ta piosenka. Najpierw zapytaj.
-Cisza między utworami też należy do albumu.
-Sąsiedzi o tobie myślą. Trochę przycisz.
-To dobry dzień, by posłuchać albumu od początku do końca.
-Więcej basu tego nie rozwiąże. Ale może pomóc.
-Wkrótce pominiesz piosenkę i tego pożałujesz.
-Daj uszom odpocząć dziesięć minut. Daleko cię zaniosły.
-Jaszczurka życzy ci dobrze.
-Następna piosenka będzie lepsza od poprzedniej.
-Wielkie rzeczy zaczynają się od 0 dB.
-Z wielką pewnością zanucisz złe słowa.
-Stary ulubieniec brzmi jak nowy na innych słuchawkach.
-Kto wzmacnia wszystko, nie słyszy nic. Zostaw trochę ciszy.
-Naładuj dziś słuchawki.
-Twoja szczęśliwa częstotliwość to 440 Hz.
-Cichy instrument w tle czeka na ciebie.
-Tańcz, jakby patrzył pływający przycisk.
-To ciasteczko nie ma kalorii ani trackerów.
 Basowy|bas|dudniący|mocny|perkusja
 Głęboki|sub|niski|dudnienie
 Ciepły|przytulny|pełny

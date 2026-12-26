@@ -202,19 +202,10 @@ Et tema til lys tilstand, et andet til mørk tilstand
 Vælg et billede, og dit eget tema får dets farver. Selve billedet gemmes ikke.
 En fil indeholder farverne og billederne til drejeknapper og spektrum. En fil med farver, der ville skjule noget, accepteres ikke.
 Det erstatter det tema, du selv har lavet.
-Appikon, firben, særlige dage, startbillede
+Appikon, firben
 Startskærmen skal måske bruge et øjeblik. Hvis du selv har lagt ikonet der, skal du måske lægge det der igen.
 Bor under siden Forstærk og går derhen, hvor din forstærkning er. Det sover, mens forstærkeren er slået fra, og beskytter ørerne, når forstærkningen er meget høj. Det danser også som billede af spektret og sidder på lydpanelet. Hvert tema har sit eget firben.
-Et par sekunders sne, flagermus, hjerter eller konfetti, når appen åbner: i december og start januar, sidst i oktober, den 14. februar og til nytår.
 Alle billeder følger musikken, som den er før forstærkningen. “Top og gennemsnit”, “Viser”, “Vulkan” og “Dansende firben” viser, hvor høj den er, de andre dens dybe og høje toner.
-Viser forstærkningen som 0 til 11 i stedet for procent. Den bliver ikke højere end før.
-Din telefons egne tastelyde, for hvert trin. Tavs, når telefonen er det.
-Tælles fra du slår dette til, og kun på denne telefon. Tiderne er cirkatal.
-Der sker måske noget, når du drejer knappen til præcis 100% eller helt i bund. Det ændrer intet ved lyden.
-Indlæsningsskærm sprunget over. Der var intet at indlæse.
-Når en effekt ikke virker, kommer der først et kort digt. Den rigtige årsag står altid nedenunder.
-Alt er indstillet. Der er ikke mere at gøre her.\n\nLuk appen, sæt noget på, du elsker, og kig ikke på skyderne i en hel sang.
-DownBooster\nLavet i fritiden, gratis for alle.\n\nMed i hovedrollerne\nTre røde søjler\nÉt firben\n\nMed hjælp fra\nAndroid, Kotlin og Shizuku\n\nOg frem for alt\nDig, og hvem der end lavede den musik, du skal til at høre.\n\nIngen reklamer blev set under tilblivelsen af denne app.
 Til serier, hvor tale kommer først
 Til spil: mindre rumlen, mere af det område, hvor fodtrin ligger
 Til regn og andre lyde at falde i søvn til, uden hvisen
@@ -430,12 +421,6 @@ Et kort stykke musik lavet af appen afspilles igen og igen. Alle versioner er om
 Hver hovedtelefon eller højttaler har sin egen lyd. Sammenlign to af dem her. Du hører deres equalizer, bas og dybbas på det, der er forbundet nu, ikke selve hovedtelefonerne.
 Kun én enhed har sin egen lyd indtil videre. Forbind en anden, og ændr dens lyd.
 %1$s: bas %2$d%%, dybbas %3$d%%, surround %4$d%%
-Hvilken del af musikken blev gjort højere?
-Sammenlign originalen med den ændrede musik, og vælg den del, der træder mere frem. Dyb bas er svær at høre på en telefonhøjttaler, så brug hovedtelefoner.
-Skru ned for bas eller stemmer for at spille med
-Skruer ned for en del af al musik med equalizeren, så du selv kan spille eller synge den. Den bliver lavere, men forsvinder ikke, fordi andre instrumenter deler samme område. Det bliver ved, når du går, indtil du sætter det tilbage.
-Stemmetonen spiller én tone. Det meste musik bruger et A på 440 Hz.
-Tryk på flere tangenter samtidig for akkorder. Bluetooth spiller dem forsinket.
 En jævn lyd til afslapning, med timer
 Kun til velvære. Det er ikke en behandling mod søvnproblemer, ringen for ørerne eller andet. Hold den lav. Den stopper, når du forlader skærmen, og toner ud, når tiden er gået.
 Den udgang, der bruges, og hvad Android fortæller om den
@@ -447,7 +432,6 @@ Ingen af telefonerne behøver internet til dette. Uden kameraet kan du sende tek
 Scan dette med kameraet på den anden telefon, og kopiér teksten. Vælg “Indstillinger fra tekst” i DownBooster dér, og sæt den ind.
 Du har gemt for meget til en QR-kode. Del det som tekst, eller brug “Gem alle indstillinger” til en fil.
 Teksten har ingen indstillinger fra DownBooster.
-DownBooster er blevet et år ældre i dag. Tak, fordi du er her.
 Hvorfor er lyden ikke højere?
 Nogle telefoner ignorerer den effekt, Android tilbyder. Skift forstærkningsmetoden til Avanceret under Indstillinger, og brug så siden Test til at måle forskellen.
 Hvorfor er der kun lille forskel over +12 dB?

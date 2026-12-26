@@ -1,11 +1,7 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 package app.openbooster
 
-import android.app.AlertDialog
-import android.content.ActivityNotFoundException
-import android.content.Intent
 import android.os.Bundle
-import android.view.Gravity
 import android.view.KeyEvent
 import android.view.KeyboardShortcutGroup
 import android.view.KeyboardShortcutInfo
@@ -13,13 +9,9 @@ import android.view.Menu
 import android.view.MotionEvent
 import android.view.View
 import android.view.ViewGroup
-import android.view.animation.LinearInterpolator
 import android.widget.LinearLayout
-import android.widget.TextView
-import android.widget.Toast
-import kotlin.random.Random
 
-/** What the main screen has for easier use, for looks and for fun. None of it exists until it is turned on or its card is opened. */
+/** What the main screen has for easier use and for looks. None of it exists until it is turned on or its card is opened. */
 abstract class ExtrasPage : SafetyPage() {
     /** The id of the button of the open tab. */
     protected var tab = 0
@@ -29,15 +21,6 @@ abstract class ExtrasPage : SafetyPage() {
     override fun onPostCreate(savedInstanceState: Bundle?) {
         super.onPostCreate(savedInstanceState)
         if (Looks.lizard) addLizard()
-        if (savedInstanceState != null) return
-        if (Looks.intro) Overlay.intro(this)
-        if (Looks.seasons) Overlay.season(this)
-        if (Looks.surprises && Random.nextInt(8) == 0) toast(R.string.loading_joke)
-    }
-
-    override fun onStart() {
-        super.onStart()
-        if (Looks.stats) tellAwards()
     }
 
     private fun addLizard() {
@@ -136,119 +119,5 @@ abstract class ExtrasPage : SafetyPage() {
             Looks.decimals = it
             BoosterWidget.refresh(this)
         }
-    }
-
-    protected fun addFun() {
-        val card = group(R.id.page_settings, "fun", R.string.fun_title, R.drawable.ic_fun) { say(R.string.fun_about) }
-        whenOpen(card) {
-            toggle(card, R.string.eleven, { Looks.eleven }) {
-                Looks.eleven = it
-                BoosterWidget.refresh(this)
-            }
-            note(card, R.string.eleven_hint)
-            choice(card, R.string.knob_sound, KnobSound.LABELS.indices.toList(), { Looks.knobSound }, {
-                Looks.knobSound = it
-                KnobSound.turned(this) // To try it.
-            }) { say(KnobSound.LABELS.getOrElse(it) { R.fraction.off }) }
-            note(card, R.string.knob_sound_hint)
-            toggle(card, R.string.stats, { Looks.stats }) {
-                if (it) Stats.start() else Stats.stop()
-                Looks.stats = it
-            }
-            note(card, R.string.stats_hint)
-            button(card, { say(R.string.stats_show) }, { Looks.stats }) { showStats() }
-            toggle(card, R.string.confetti, { Looks.confetti }) {
-                Looks.confetti = it
-                if (it) Overlay.confetti(this)
-            }
-            toggle(card, R.string.surprises, { Looks.surprises }) { Looks.surprises = it }
-            note(card, R.string.surprises_hint)
-            toggle(card, R.string.haiku, { Looks.haiku }) { Looks.haiku = it }
-            note(card, R.string.haiku_hint)
-            button(card, { say(R.string.cookie) }) { openCookie() }
-            button(card, { say(R.string.go_listen) }) { goListen() }
-            button(card, { say(R.string.credits) }) { rollCredits() }
-        }
-    }
-
-    private fun showStats() {
-        Stats.count()
-        tellAwards()
-        val minutes = Stats.count(Stats.Count.SECONDS) / 60
-        val lines = listOf(
-            say(R.string.stats_time, minutes / 60, minutes % 60),
-            say(R.string.stats_starts, Stats.count(Stats.Count.STARTS)),
-            say(R.string.stats_cookies, Stats.count(Stats.Count.COOKIES)),
-            say(R.string.stats_pats, Stats.count(Stats.Count.PATS)),
-        )
-        val awards = Stats.Award.entries.map {
-            say(if (it.earned) R.string.award_line else R.string.award_open_line, say(it.label), say(it.about))
-        }
-        Ask(this)
-            .setTitle(R.string.stats)
-            .setMessage(lines.joinToString("\n") + "\n\n" + awards.joinToString("\n"))
-            .setPositiveButton(android.R.string.ok, null)
-            .setNeutralButton(R.string.stats_forget) { _, _ -> Stats.forget() }
-            .showHere()
-    }
-
-    private fun tellAwards() {
-        val new = Stats.fresh().ifEmpty { return }
-        Toast.makeText(this, say(R.string.award_new, new.joinToString { say(it.label) }), Toast.LENGTH_LONG).show()
-        if (Looks.confetti) Overlay.confetti(this)
-    }
-
-    /** Like at the end of a film. */
-    private fun rollCredits() {
-        val dialog = Ask(this).setTitle(R.string.credits).setMessage(say(R.string.credits_text))
-            .setPositiveButton(android.R.string.ok, null)
-            .setNeutralButton(R.string.credits_melody, null)
-            .setOnDismissListener { SillySound.MELODY.stop() }
-            .showHere() ?: return
-        // Set here, or the button would close the credits.
-        dialog.getButton(AlertDialog.BUTTON_NEUTRAL).setOnClickListener { SillySound.MELODY.play(this) }
-        val text = dialog.findViewById<TextView>(android.R.id.message) ?: return
-        text.gravity = Gravity.CENTER_HORIZONTAL
-        if (Stillness.wanted()) return
-        text.post {
-            text.translationY = text.height.toFloat()
-            text.animate().translationY(0f).setDuration(9000).setInterpolator(LinearInterpolator()).start()
-        }
-    }
-
-    private var surprised: Float? = null
-
-    /** Called when the boost was changed with the dial. Each surprise needs a new way there. */
-    protected fun surprise() {
-        val boost = Booster.sound.boost
-        if (boost == surprised) return
-        surprised = boost
-        if (!Looks.surprises || !Booster.on) return
-        if (boost == Booster.maxBoost.toFloat()) {
-            SillySound.DRUMS.play(this)
-            toast(R.string.neighbors)
-        } else if (boost == 0f) Overlay.disco(this)
-    }
-
-    private fun openCookie() {
-        Stats.add(Stats.Count.COOKIES)
-        message(R.string.cookie_title, list(R.array.cookies).random())
-        if (Looks.stats) tellAwards()
-    }
-
-    /** The best page of the app is the one that sends people away from it. */
-    private fun goListen() {
-        Ask(this)
-            .setTitle(R.string.go_listen)
-            .setMessage(say(R.string.go_listen_text))
-            .setPositiveButton(R.string.listen_open) { _, _ ->
-                try {
-                    startActivity(Intent.makeMainSelectorActivity(Intent.ACTION_MAIN, Intent.CATEGORY_APP_MUSIC).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
-                } catch (e: ActivityNotFoundException) {
-                    toast(R.string.listen_missing)
-                }
-            }
-            .setNegativeButton(android.R.string.ok, null)
-            .showHere()
     }
 }

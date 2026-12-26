@@ -3,7 +3,6 @@ package app.openbooster
 
 import android.accessibilityservice.AccessibilityService
 import android.app.KeyguardManager
-import android.content.Context
 import android.content.res.Configuration
 import android.hardware.camera2.CameraManager
 import android.media.AudioManager

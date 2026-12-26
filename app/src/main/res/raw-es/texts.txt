@@ -471,13 +471,10 @@ Lagarto
 Dormido
 Despierto
 Cuidando sus oídos
-Días especiales
-Breve imagen de inicio
 Estilo de los diales
 Estándar
 Anillo fino
 Neón
-Queso
 Lagarto enroscado
 Tubo luminoso
 Imagen del espectro
@@ -498,47 +495,6 @@ El tiempo
 SILENCIO
 Pico
 Media
-Diversión
-Nada de esto es necesario
-Llega hasta 11
-%1$.1f de 11
-Sonido de controles y diales
-Clic
-Tecla
-Suave
-Falta aceite
-Estadísticas y premios
-Mostrar estadísticas y premios
-Refuerzo encendido: %1$d h %2$d min
-Veces activado: %1$d
-Galletas de la suerte: %1$d
-Mimos al lagarto: %1$d
-Borrar todo
-Nuevo premio: %1$s
-★ %1$s: %2$s
-☆ %1$s: %2$s
-Hola
-activa el refuerzo
-Cliente habitual
-actívalo 50 veces
-Un álbum
-una hora en total
-Día y noche
-24 horas en total
-Goloso
-abre 10 galletas de la suerte
-Amistad lagartija
-acaricia al lagarto 25 veces
-Confeti por un premio nuevo
-Pequeñas sorpresas
-Los vecinos han sido informados.
-Problemas en forma de haiku
-Abrir una galleta de la suerte
-Tu suerte
-Ve a escuchar
-Abrir mi música
-No se encontró ninguna app de música.
-Créditos
 Música
 Voz, películas y juegos
 Lugares y situaciones
@@ -937,36 +893,6 @@ Segundo
 Oír el primero
 Oír el segundo
 %1$s: ecualizador desactivado
-Entrenar el oído
-Oír el cambiado
-Graves profundos (%1$s)
-Graves altos (%1$s)
-Medios (%1$s)
-Presencia (%1$s)
-Agudos (%1$s)
-%1$d de %2$d aciertos.
-¡Correcto!
-Era %1$s.
-Siguiente pregunta
-Tocar encima
-Menos graves
-Menos voces
-Listo. Pon tu música ahora.
-Recuperar mi ecualizador
-Metrónomo y tono de afinación
-Marca el compás y afina instrumentos
-Iniciar el metrónomo
-Pulsos por minuto
-Pulsos por compás
-Iniciar el tono de afinación
-Nota
-El la está afinado a
-Teclado pequeño
-Toca unas notas
-Sonido
-Octava
-Órgano
-Pulsada
 Ruido suave
 Tipo
 Profundo, como viento lejano
@@ -1001,7 +927,6 @@ La grabación es muy corta para recortarla.
 %1$.1f s
 El dial late con la música
 Vibrar con los graves
-Tocar la melodía
 Siempre vuelves a esta curva
 Pasar a otro teléfono con código QR
 Ajustes desde texto
@@ -1079,30 +1004,6 @@ Luz
 Mediano
 Oscuro
 Muy oscuro
-El efecto llamó.\nSolo respondió el silencio.\nPrueba otro camino.
-Canción sin alas:\nel teléfono sujeta la puerta\ny no dice por qué.
-El grave iba a florecer.\nOtra app llegó antes\ny cortó la flor.
-Agua quieta, sin olas.\nEl control se mueve, el sonido duerme.\nAbajo está el porqué.
-Una canción que habías olvidado está a punto de encontrarte.
-El mejor volumen es el que dejas de notar.
-A alguien cerca de ti también le gustaría esta canción. Pregunta antes.
-El silencio entre dos canciones también es parte del álbum.
-Tus vecinos piensan en ti. Baja un poco.
-Hoy es un buen día para oír un álbum de principio a fin.
-Más graves no lo arreglarán. Pero quizá ayuden.
-Pronto saltarás una canción y te arrepentirás.
-Descansa los oídos diez minutos. Te han llevado muy lejos.
-Un lagarto te desea lo mejor.
-La próxima canción es mejor que la anterior.
-Las grandes cosas empiezan en 0 dB.
-Tararearás la letra equivocada con gran seguridad.
-Un viejo favorito suena nuevo en otros auriculares.
-Quien lo refuerza todo no oye nada. Deja algo de silencio.
-Carga tus auriculares esta noche.
-Tu frecuencia de la suerte es 440 Hz.
-El instrumento callado del fondo te estaba esperando.
-Baila como si el botón flotante estuviera mirando.
-Esta galleta no tiene calorías ni rastreadores.
 Con graves|graves|retumbante|pegada|batería
 Profundo|sub|grave|retumbo
 Cálido|acogedor|lleno

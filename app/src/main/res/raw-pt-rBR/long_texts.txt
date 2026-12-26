@@ -202,19 +202,10 @@ Um tema para o modo claro, outro para o escuro
 Escolha uma imagem e seu tema próprio pega as cores dela. A imagem em si não é guardada.
 Um arquivo guarda as cores e as imagens dos dials e do espectro. Um arquivo com cores que esconderiam algo não é aceito.
 Isto substitui o tema que você criou.
-Ícone, lagarto, dias especiais, imagem de abertura
+Ícone, lagarto
 A tela inicial pode precisar de um instante. Se você mesmo colocou o ícone lá, talvez precise colocá-lo de novo.
 Mora abaixo da página Reforço e anda até onde está seu reforço. Dorme com o reforço desligado e protege os ouvidos quando ele está muito alto. Também dança como imagem do espectro e senta no painel de som. Cada tema tem seu próprio lagarto.
-Alguns segundos de neve, morcegos, corações ou confete quando o app abre: em dezembro e início de janeiro, fim de outubro, em 14 de fevereiro e no Ano-Novo.
 Todas as imagens seguem a música como ela é antes do reforço. "Pico e média", "Ponteiro", "Vulcão" e "Lagarto dançante" mostram o quão alta ela está; as outras, as notas graves e agudas.
-Mostra o reforço de 0 a 11 em vez de porcentagem. Não fica mais alto que antes.
-Os sons de tecla do seu celular, em cada passo. Mudos quando o celular está.
-Contado a partir de quando você liga isto, e só neste celular. Os tempos são aproximados.
-Algo pode acontecer quando você gira o dial até exatamente 100% ou até o topo. Não muda nada no som.
-Tela de carregamento pulada. Não havia nada para carregar.
-Quando um efeito não funciona, um poeminha aparece primeiro. O motivo real vem sempre embaixo.
-Tudo está pronto. Não há mais nada a fazer aqui.\n\nFeche este app, coloque algo que você ama e não olhe os controles por uma música inteira.
-DownBooster\nFeito nas horas vagas, grátis para todos.\n\nEstrelando\nTrês barras vermelhas\nUm lagarto\n\nCom a ajuda de\nAndroid, Kotlin e Shizuku\n\nE acima de tudo\nVocê, e quem fez a música que você vai ouvir.\n\nNenhum anúncio foi assistido na criação deste app.
 Para ver séries, a fala vem primeiro
 Para jogos: menos ronco, mais da faixa dos passos
 Para chuva e outros sons de dormir, sem o chiado
@@ -430,12 +421,6 @@ Um trecho curto de música criado por este app toca várias vezes. Todas as vers
 Cada fone ou alto-falante guarda o próprio som. Compare dois aqui. Você ouve o equalizador, os graves e os subgraves deles no que está conectado agora, não os fones em si.
 Só um dispositivo tem som próprio por enquanto. Conecte outro e mude o som dele.
 %1$s: graves %2$d%%, subgraves %3$d%%, surround %4$d%%
-Que parte da música ficou mais alta?
-Compare o original com a música alterada e escolha a parte que se destaca mais. Graves profundos são difíceis de ouvir no alto-falante do celular, então use fones.
-Baixe os graves ou as vozes para tocar junto
-Baixa uma parte de toda a música com o equalizador, para você tocar ou cantar. Ela fica mais baixa mas não some, porque outros instrumentos usam a mesma faixa. Isso continua ligado ao sair, até você restaurar.
-O tom de afinação toca uma nota. A maioria das músicas usa o lá de 440 Hz.
-Aperte várias teclas juntas para acordes. No Bluetooth elas saem atrasadas.
 Um som constante para relaxar, com timer
 Só para conforto. Não é tratamento para problemas de sono, zumbido no ouvido nem nada mais. Deixe baixo. Para quando você sai desta tela e some aos poucos quando o tempo acaba.
 A saída em uso e o que o Android diz sobre ela
@@ -447,7 +432,6 @@ Nenhum dos celulares precisa de internet para isso. Sem a câmera, você pode en
 Escaneie isto com a câmera do outro celular e copie o texto. No DownBooster desse celular, escolha "Configurações de um texto" e cole.
 Você salvou coisas demais para um QR code. Compartilhe como texto ou use "Salvar todas as configurações" para um arquivo.
 Esse texto não tem configurações do DownBooster.
-O DownBooster está um ano mais velho hoje. Obrigado por estar aqui.
 Por que não fica mais alto?
 Alguns celulares ignoram o efeito que o Android oferece. Em Configurações, mude o método de reforço para Avançado e use a página Teste para medir a diferença.
 Por que há pouca diferença acima de +12 dB?

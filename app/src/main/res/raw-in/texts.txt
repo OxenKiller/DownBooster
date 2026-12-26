@@ -471,13 +471,10 @@ Kadal
 Tidur
 Bangun
 Melindungi telinganya
-Hari istimewa
-Gambar pembuka singkat
 Gaya putaran
 Standar
 Cincin tipis
 Neon
-Keju
 Kadal melingkar
 Tabung menyala
 Gambar spektrum
@@ -498,47 +495,6 @@ Cuaca
 SUNYI
 Puncak
 Rata-rata
-Seru-seruan
-Semua di sini tidak wajib
-Sampai angka 11
-%1$.1f dari 11
-Suara penggeser dan putaran
-Klik
-Tuts
-Lembut
-Kurang oli
-Statistik dan penghargaan
-Tampilkan statistik dan penghargaan
-Penguat aktif selama: %1$d j %2$d mnt
-Diaktifkan: %1$d kali
-Kue keberuntungan: %1$d
-Kadal dielus: %1$d
-Hapus semua
-Penghargaan baru: %1$s
-★ %1$s: %2$s
-☆ %1$s: %2$s
-Halo
-aktifkan penguat
-Pelanggan tetap
-aktifkan 50 kali
-Satu album
-total satu jam
-Siang dan malam
-total 24 jam
-Si penyuka manis
-buka 10 kue keberuntungan
-Sahabat kadal
-elus kadal 25 kali
-Konfeti untuk penghargaan baru
-Kejutan kecil
-Para tetangga sudah diberi tahu.
-Masalah sebagai haiku
-Buka kue keberuntungan
-Ramalan Anda
-Dengarkan sana
-Buka musik saya
-Aplikasi musik tidak ditemukan.
-Kredit
 Musik
 Ucapan, film, dan gim
 Tempat dan situasi
@@ -937,36 +893,6 @@ Kedua
 Putar yang pertama
 Putar yang kedua
 %1$s: ekualiser nonaktif
-Latihan telinga
-Putar yang diubah
-Bass dalam (%1$s)
-Bass atas (%1$s)
-Tengah (%1$s)
-Presence (%1$s)
-Treble (%1$s)
-%1$d dari %2$d benar.
-Benar!
-Jawabannya %1$s.
-Pertanyaan berikutnya
-Main bersama
-Kurangi bass
-Kurangi vokal
-Siap. Putar musik Anda sekarang.
-Kembalikan ekualiser saya
-Metronom dan nada stem
-Jaga tempo dan stem alat musik
-Mulai metronom
-Ketukan per menit
-Ketukan per birama
-Mulai nada stem
-Nada
-A disetel ke
-Keyboard kecil
-Mainkan beberapa nada
-Suara
-Oktaf
-Organ
-Petikan
 Desau lembut
 Jenis
 Dalam, seperti angin di kejauhan
@@ -1001,7 +927,6 @@ Rekaman ini terlalu pendek untuk dipangkas.
 %1$.1f s
 Putaran berdenyut mengikuti musik
 Getar mengikuti bass
-Mainkan melodinya
 Anda terus kembali ke kurva ini
 Pindah ke ponsel lain dengan kode QR
 Setelan dari teks
@@ -1079,30 +1004,6 @@ Cahaya
 Sedang
 Gelap
 Sangat gelap
-Efek sudah dipanggil.\nHanya sunyi yang menjawab.\nCoba cara lain.
-Lagu tanpa sayap:\nponsel menahan pintu erat\ndan tak mau bilang mengapa.
-Bass hendak mekar.\nAplikasi lain datang dulu\ndan memetik bunganya.
-Air tenang, tanpa riak.\nPenggeser bergerak, suara diam.\nSatu baris di bawah: sebabnya.
-Lagu yang Anda lupakan akan segera menemukan Anda.
-Volume terbaik adalah yang tak lagi Anda sadari.
-Orang di dekat Anda juga akan suka lagu ini. Tanya dulu.
-Hening di antara dua lagu juga bagian dari album.
-Tetangga memikirkan Anda. Kecilkan sedikit.
-Hari ini cocok untuk mendengar satu album dari awal sampai akhir.
-Menambah bass tidak akan menyelesaikannya. Tapi mungkin membantu.
-Anda akan melewati sebuah lagu lalu menyesal.
-Istirahatkan telinga sepuluh menit. Mereka sudah menemani Anda jauh.
-Seekor kadal mendoakan yang terbaik untuk Anda.
-Lagu berikutnya lebih bagus dari sebelumnya.
-Hal besar dimulai dari 0 dB.
-Anda akan menggumamkan lirik yang salah dengan sangat percaya diri.
-Lagu lama favorit terdengar baru di headphone lain.
-Yang menguatkan segalanya tak mendengar apa-apa. Sisakan sedikit hening.
-Isi daya headphone Anda malam ini.
-Frekuensi keberuntungan Anda 440 Hz.
-Instrumen pelan di belakang sudah menunggu Anda.
-Menarilah seakan tombol mengambang sedang menonton.
-Kue ini tanpa kalori dan tanpa pelacak.
 Banyak bass|bass|berdentum|menghentak|drum
 Dalam|sub|rendah|gemuruh
 Hangat|nyaman|penuh

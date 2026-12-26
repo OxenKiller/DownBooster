@@ -202,19 +202,10 @@ Jeden motiv pro světlý režim, druhý pro tmavý
 Vyberte obrázek a váš motiv převezme jeho barvy. Samotný obrázek se neuchovává.
 Soubor obsahuje barvy a obrazy pro ovladače a spektrum. Soubor s barvami, které by něco skryly, se nepřijme.
 Tím se nahradí motiv, který jste si vytvořili.
-Ikona aplikace, ještěr, zvláštní dny, úvodní obrázek
+Ikona aplikace, ještěr
 Domovské obrazovce to může chvíli trvat. Pokud jste si tam ikonu umístili sami, možná ji budete muset umístit znovu.
 Bydlí pod stránkou Zesílení a chodí tam, kde je vaše zesílení. Spí, když je zesílení vypnuté, a chrání si uši, když je zesílení velmi vysoké. Také tančí jako obraz spektra a sedí na panelu zvuku. Každý motiv má vlastního ještěra.
-Pár sekund sněhu, netopýrů, srdíček nebo konfet při otevření aplikace: v prosinci a začátkem ledna, koncem října, 14. února a na Nový rok.
 Všechny obrazy sledují hudbu před zesílením. „Špička a průměr“, „Ručička“, „Sopka“ a „Tančící ještěr“ ukazují, jak je hlasitá, ostatní její hluboké a vysoké tóny.
-Ukazuje zesílení jako 0 až 11 místo procent. Hlasitější to není.
-Vlastní zvuky kláves telefonu při každém kroku. Když telefon mlčí, mlčí i ony.
-Počítá se od chvíle, kdy to zapnete, a jen v tomto telefonu. Časy jsou přibližné.
-Něco se může stát, když otočíte ovladač přesně na 100 % nebo úplně nahoru. Na zvuku to nic nemění.
-Načítací obrazovka přeskočena. Nebylo co načítat.
-Když efekt nefunguje, nejdřív přijde krátká básnička. Skutečný důvod je vždy pod ní.
-Všechno je nastaveno. Víc tu není co dělat.\n\nZavřete aplikaci, pusťte si něco, co máte rádi, a celou jednu skladbu se na posuvníky nedívejte.
-DownBooster\nVytvořeno ve volném čase, zdarma pro všechny.\n\nHrají\nTři červené sloupce\nJeden ještěr\n\nS pomocí\nAndroid, Kotlin a Shizuku\n\nA především\nVy a ti, kdo stvořili hudbu, kterou se chystáte poslouchat.\n\nPři výrobě této aplikace nebyly sledovány žádné reklamy.
 Na seriály, řeč je na prvním místě
 Na hry: méně dunění, víc oblasti, kde jsou kroky
 Na déšť a jiné zvuky k usínání, bez syčení
@@ -430,12 +421,6 @@ Stále dokola hraje krátká skladba vytvořená touto aplikací. Všechny verze
 Každá sluchátka a reproduktor mají vlastní zvuk. Tady porovnáte dva. Slyšíte jejich ekvalizér, basy a hluboké basy na tom, co je teď připojeno, ne samotná sluchátka.
 Vlastní zvuk má zatím jen jedno zařízení. Připojte další a změňte jeho zvuk.
 %1$s: basy %2$d %%, hluboké basy %3$d %%, prostorový zvuk %4$d %%
-Která část hudby byla zesílena?
-Porovnejte originál se změněnou hudbou a vyberte část, která víc vystupuje. Hluboké basy jsou na reproduktoru telefonu špatně slyšet, použijte sluchátka.
-Ztlumte basy nebo hlasy a hrajte s hudbou
-Ekvalizérem ztiší jednu část veškeré hudby, abyste ji mohli hrát nebo zpívat sami. Ztiší se, ale nezmizí, protože stejnou oblast sdílejí i jiné nástroje. Zůstane to i po odchodu, dokud to nevrátíte.
-Ladicí tón hraje jeden tón. Většina hudby používá A o 440 Hz.
-Stiskem více kláves najednou zahrajete akordy. Bluetooth je hraje se zpožděním.
 Stálý zvuk k odpočinku, s časovačem
 Jen pro pohodu. Neléčí potíže se spánkem, pískání v uších ani nic jiného. Nechte ho potichu. Zastaví se, když obrazovku opustíte, a po uplynutí času ztichne.
 Používaný výstup a co o něm říká Android
@@ -447,7 +432,6 @@ Uložte ji jako předvolbu a najdete ji jedním klepnutím.
 Naskenujte fotoaparátem druhého telefonu a zkopírujte text. V tamním DownBooster zvolte „Nastavení z textu“ a vložte ho.
 Máte uloženo příliš mnoho na QR kód. Sdílejte to jako text, nebo použijte „Uložit všechna nastavení“ a vytvořte soubor.
 V tomto textu nejsou žádná nastavení z DownBooster.
-DownBooster je dnes o rok starší. Díky, že jste tu.
 Proč to není hlasitější?
 Některé telefony ignorují efekt, který Android nabízí. V Nastavení změňte metodu zesílení na pokročilou a pak na stránce Test změřte rozdíl.
 Proč je nad +12 dB malý rozdíl?

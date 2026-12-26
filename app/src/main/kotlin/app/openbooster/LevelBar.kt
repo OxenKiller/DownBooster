@@ -221,7 +221,6 @@ class LevelBar(context: Context, attrs: AttributeSet?, accent: Int?) : Level(con
         onSlide(target)
         if (target != felt) {
             Vibes.turned(context, (target - min) / (max - min).toFloat())
-            KnobSound.turned(context)
         }
         felt = target
     }

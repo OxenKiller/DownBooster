@@ -202,19 +202,10 @@ O temă pentru modul luminos, alta pentru cel întunecat
 Alege o imagine și tema ta îi ia culorile. Imaginea în sine nu e păstrată.
 Un fișier conține culorile și imaginile pentru cadrane și spectru. Un fișier cu culori care ar ascunde ceva nu e acceptat.
 Asta înlocuiește tema pe care ai creat-o.
-Pictogramă, șopârlă, zile speciale, imagine de pornire
+Pictogramă, șopârlă
 Ecranul principal poate avea nevoie de o clipă. Dacă ai pus tu pictograma acolo, poate trebuie să o pui din nou.
 Trăiește sub pagina Amplificare și merge până la nivelul amplificării. Doarme când amplificarea e oprită și își ferește urechile când e foarte mare. Dansează și ca imagine a spectrului și stă pe panoul de sunet. Fiecare temă are șopârla ei.
-Câteva secunde de ninsoare, lilieci, inimioare sau confetti când se deschide aplicația: în decembrie și început de ianuarie, la final de octombrie, pe 14 februarie și de Anul Nou.
 Toate imaginile urmează muzica așa cum e înainte de amplificare. „Vârf și medie”, „Ac”, „Vulcan” și „Șopârla dansatoare” arată cât de tare e, celelalte notele joase și înalte.
-Arată amplificarea de la 0 la 11 în loc de procente. Nu se aude mai tare decât înainte.
-Sunetele de taste ale telefonului tău, la fiecare pas. Mut când telefonul e mut.
-Se numără din momentul în care pornești asta și doar pe acest telefon. Timpii sunt aproximativi.
-Se poate întâmpla ceva când dai cadranul exact la 100% sau până sus. Nu schimbă nimic la sunet.
-Ecran de încărcare omis. Nu era nimic de încărcat.
-Când un efect nu funcționează, întâi vine o poezie scurtă. Motivul real e mereu dedesubt.
-Totul e gata. Nu mai e nimic de făcut aici.\n\nÎnchide aplicația, pune ceva ce iubești și nu te uita la glisoare o piesă întreagă.
-DownBooster\nFăcut în timpul liber, gratuit pentru toți.\n\nCu\nTrei bare roșii\nO șopârlă\n\nCu ajutorul\nAndroid, Kotlin și Shizuku\n\nȘi mai presus de toate\nTu și cei care au făcut muzica pe care o vei asculta.\n\nNicio reclamă nu a fost văzută la crearea acestei aplicații.
 Pentru seriale TV, vorbirea pe primul loc
 Pentru jocuri: mai puțin huruit, mai mult din zona pașilor
 Pentru ploaie și alte sunete de adormit, fără șuierat
@@ -430,12 +421,6 @@ O scurtă piesă făcută de aplicație se reia mereu. Toate variantele au cam a
 Fiecare cască sau boxă își păstrează sunetul. Compară două aici. Auzi egalizatorul, basul și sub-basul lor pe ce e conectat acum, nu căștile în sine.
 Deocamdată doar un dispozitiv are sunet propriu. Conectează altul și schimbă-i sunetul.
 %1$s: bas %2$d%%, sub-bas %3$d%%, surround %4$d%%
-Ce parte a muzicii a fost amplificată?
-Compară originalul cu muzica schimbată, apoi alege partea care iese mai mult în față. Basul profund se aude greu în difuzorul telefonului, deci folosește căști.
-Coboară basul sau vocile ca să cânți alături
-Coboară cu egalizatorul o parte din orice muzică, ca să o poți cânta tu. Devine mai încetă, dar nu dispare, pentru că alte instrumente împart aceeași zonă. Rămâne activ când ieși, până îl pui la loc.
-Tonul de acordaj redă o notă. Cea mai multă muzică folosește un La de 440 Hz.
-Apasă mai multe clape odată pentru acorduri. Bluetooth le redă cu întârziere.
 Un sunet constant de relaxare, cu temporizator
 Doar pentru confort. Nu este un tratament pentru probleme de somn, țiuit în urechi sau altceva. Ține-l încet. Se oprește când ieși de pe ecran și se stinge treptat când expiră timpul.
 Ieșirea folosită și ce spune Android despre ea
@@ -447,7 +432,6 @@ Niciunul dintre telefoane nu are nevoie de internet pentru asta. Fără cameră,
 Scanează asta cu camera celuilalt telefon și copiază textul. În DownBooster de acolo, alege „Setări din text” și lipește-l.
 Ai salvat prea mult pentru un cod QR. Distribuie-l ca text sau folosește „Salvează toate setările” pentru un fișier.
 Textul nu conține setări din DownBooster.
-DownBooster e azi cu un an mai mare. Mulțumim că ești aici.
 De ce nu e mai tare?
 Unele telefoane ignoră efectul oferit de Android. În Setări, schimbă metoda de amplificare la Avansată, apoi măsoară diferența pe pagina Test.
 De ce e o diferență mică peste +12 dB?

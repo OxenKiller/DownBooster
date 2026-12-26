@@ -18,7 +18,6 @@ from pathlib import Path
 
 RES = Path(__file__).parent.parent / "app/src/main/res"
 FOLDERS = {"zh-Hans": "b+zh+Hans", "zh-Hant": "b+zh+Hant", "pt-BR": "pt-rBR", "id": "in", "he": "iw", "sr-Latn": "b+sr+Latn"}
-PARTLY = {"values-qaa"}  # Pirate English. The rest is plain English on purpose.
 PLACE = re.compile(r"%(?:\d+\$)?[-+0-9.]*[a-zA-Z]|%%")
 RIGHT_TO_LEFT = {"ar", "fa", "he", "ur"}
 LEVEL = re.compile(r"[-+\u2212]?(?:\d+|%1\$[+]?[.]1f) dB")  # Would be scrambled between their words.
@@ -178,7 +177,7 @@ def check():
     folders = sorted(p.parent.name for p in RES.glob("values-*/strings.xml"))
     for folder in folders:
         texts = read(folder)[0]
-        missing = set() if folder in PARTLY else english.keys() - texts.keys()
+        missing = english.keys() - texts.keys()
         problems = [f"missing {n}" for n in missing] + [f"unknown {n}" for n in texts.keys() - english.keys()]
         for name in english.keys() & texts.keys():
             if not texts[name].strip():
@@ -191,7 +190,7 @@ def check():
             print(f"{folder}: {problem}")
         bad += len(problems)
     tags = {"en"} | {{v: k for k, v in FOLDERS.items()}.get(f[7:], f[7:]) for f in folders}
-    picker = (CODE / "Look.kt").read_text().split("val TAGS")[1].split("\n    )")[0].replace('PIRATE', '"qaa"')
+    picker = (CODE / "Look.kt").read_text().split("val TAGS")[1].split("\n    )")[0]
     system = re.findall('locale android:name="(.*?)"', (RES / "xml/locales.xml").read_text())
     for place, listed in (("Look.kt", set(re.findall('"(.*?)"', picker))), ("locales.xml", set(system))):
         for tag in sorted(tags ^ listed):

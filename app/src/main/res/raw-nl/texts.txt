@@ -471,13 +471,10 @@ Hagedis
 Slaapt
 Wakker
 Beschermt zijn oren
-Speciale dagen
-Kort startbeeld
 Stijl van de draaiknoppen
 Standaard
 Dunne ring
 Neon
-Kaas
 Opgerolde hagedis
 Lichtbuis
 Beeld van het spectrum
@@ -498,47 +495,6 @@ Weer
 STILTE
 Piek
 Gemiddelde
-Plezier
-Niets hiervan is nodig
-Gaat tot 11
-%1$.1f van 11
-Geluid van schuiven en knoppen
-Klik
-Toets
-Zacht
-Heeft olie nodig
-Statistieken en prijzen
-Statistieken en prijzen tonen
-Versterking aan geweest: %1$d u %2$d min
-Aantal keer aangezet: %1$d
-Gelukskoekjes: %1$d
-Hagedis geaaid: %1$d
-Alles verwijderen
-Nieuwe prijs: %1$s
-★ %1$s: %2$s
-☆ %1$s: %2$s
-Hallo
-de versterking aanzetten
-Vaste gast
-50 keer aanzetten
-Eén album
-in totaal één uur
-Dag en nacht
-in totaal 24 uur
-Zoetekauw
-10 gelukskoekjes openen
-Hagedissenvriend
-de hagedis 25 keer aaien
-Confetti bij een nieuwe prijs
-Kleine verrassingen
-De buren zijn op de hoogte gebracht.
-Problemen als haiku
-Een gelukskoekje openen
-Jouw gelukskoekje
-Ga luisteren
-Mijn muziek openen
-Geen muziekapp gevonden.
-Credits
 Muziek
 Spraak, films en spellen
 Plekken en situaties
@@ -937,36 +893,6 @@ Tweede
 De eerste afspelen
 De tweede afspelen
 %1$s: equalizer uit
-Oortraining
-De veranderde afspelen
-Diepe bas (%1$s)
-Hoge bas (%1$s)
-Midden (%1$s)
-Presence (%1$s)
-Hoge tonen (%1$s)
-%1$d van %2$d goed.
-Goed!
-Het was %1$s.
-Volgende vraag
-Meespelen
-Minder bas
-Minder stemmen
-Klaar. Speel nu je muziek af.
-Mijn equalizer terugzetten
-Metronoom en stemtoon
-Maat houden en instrumenten stemmen
-De metronoom starten
-Slagen per minuut
-Slagen per maat
-De stemtoon starten
-Noot
-A is gestemd op
-Klein klavier
-Speel een paar noten
-Klank
-Octaaf
-Orgel
-Getokkeld
 Zachte ruis
 Soort
 Diep, als verre wind
@@ -1001,7 +927,6 @@ Deze opname is te kort om in te korten.
 %1$.1f s
 De draaiknop klopt mee met de muziek
 Meetrillen met de bas
-De melodie spelen
 Je komt steeds terug bij deze curve
 Via QR-code naar een andere telefoon verhuizen
 Instellingen uit tekst
@@ -1079,30 +1004,6 @@ Licht
 Middel
 Donker
 Heel donker
-Het effect geroepen.\nAlleen stilte antwoordde.\nProbeer iets anders.
-Een lied zonder wiek:\nde telefoon houdt de deur\nen zegt niet waarom.
-De bas wou bloeien.\nEen andere app was eerst\nen plukte de bloem.
-Stil water, geen golf.\nDe schuif beweegt, klank rust uit.\nEronder: waarom.
-Een vergeten liedje vindt je binnenkort weer.
-Het beste volume is het volume dat je niet meer opmerkt.
-Iemand bij jou in de buurt zou dit liedje ook mooi vinden. Vraag het eerst.
-De stilte tussen twee liedjes hoort ook bij het album.
-Je buren denken aan je. Zet het iets zachter.
-Vandaag is een goede dag om een album van begin tot eind te horen.
-Meer bas lost het niet op. Maar het kan helpen.
-Je slaat straks een nummer over en krijgt er spijt van.
-Geef je oren tien minuten rust. Ze hebben je ver gebracht.
-Een hagedis wenst je het beste.
-Het volgende nummer is beter dan het vorige.
-Grote dingen beginnen bij 0 dB.
-Je gaat vol vertrouwen de verkeerde tekst neuriën.
-Een oude favoriet klinkt nieuw op een andere koptelefoon.
-Wie alles versterkt, hoort niets. Laat wat stilte over.
-Laad vannacht je koptelefoon op.
-Jouw geluksfrequentie is 440 Hz.
-Het stille instrument achterin heeft op je gewacht.
-Dans alsof de zwevende knop toekijkt.
-Dit koekje bevat geen calorieën en geen trackers.
 Basrijk|bas|dreunend|stevig|drums
 Diep|sub|laag|gerommel
 Warm|knus|vol

@@ -5,17 +5,14 @@ import android.content.Context
 import android.graphics.Canvas
 import android.graphics.Color
 import android.graphics.Paint
-import android.graphics.Path
 import android.graphics.RectF
-import android.media.AudioManager
-import android.os.SystemClock
 import kotlin.math.cos
 import kotlin.math.sin
 
 /** How a dial is drawn. The names are saved, so keep them. */
 enum class KnobStyle(val label: Int) {
     PLAIN(R.string.knob_plain), VINTAGE(R.string.preset_old_radio), MINIMAL(R.string.knob_minimal),
-    NEON(R.string.knob_neon), RECORD(R.string.icon_record), CHEESE(R.string.knob_cheese), TUBE(R.string.knob_tube), LIZARD(R.string.knob_lizard),
+    NEON(R.string.knob_neon), RECORD(R.string.icon_record), TUBE(R.string.knob_tube), LIZARD(R.string.knob_lizard),
 }
 
 /** Draws every [KnobStyle] but the plain one, which [KnobView] does itself. */
@@ -25,7 +22,6 @@ class KnobPainter(context: Context, private val style: KnobStyle) {
     private val plain = context.themeColor(R.attr.obText)
     private val dim = context.themeColor(R.attr.obTextDim)
     private val box = RectF()
-    private val wedge = Path()
 
     /** The color for the text in the middle. */
     var ink = plain
@@ -64,7 +60,6 @@ class KnobPainter(context: Context, private val style: KnobStyle) {
                 ring(0.7f, 0.015f, color)
             }
             KnobStyle.RECORD -> record(angle, part, color)
-            KnobStyle.CHEESE -> cheese(part, on)
             KnobStyle.TUBE -> tube(angle, part, on)
             KnobStyle.LIZARD -> curled(angle, part, color, on)
         }
@@ -134,25 +129,6 @@ class KnobPainter(context: Context, private val style: KnobStyle) {
         smallInk = 0xFFD9C6B4.toInt()
     }
 
-    private fun cheese(part: Float, on: Boolean) {
-        val (yellow, dark) = if (on) 0xFFF5C542.toInt() to 0xFFD39A22.toInt() else 0xFFBDB08A.toInt() to 0xFF968B6C.toInt()
-        disc(0.95f, track)
-        wedge.rewind()
-        wedge.moveTo(x, y)
-        around(0.95f)
-        wedge.arcTo(box, KnobView.START, KnobView.SWEEP * part)
-        wedge.close()
-        canvas.save()
-        canvas.clipPath(wedge)
-        disc(0.95f, yellow)
-        for ((turn, from, size) in HOLES) dot(turn, from, size, dark)
-        ring(0.93f, 0.04f, dark)
-        canvas.restore()
-        disc(0.52f, yellow)
-        ink = 0xFF2B1D10.toInt()
-        smallInk = ink
-    }
-
     private fun around(size: Float) = box.set(x - r * size, y - r * size, x + r * size, y + r * size)
 
     private fun disc(size: Float, color: Int) {
@@ -203,31 +179,5 @@ class KnobPainter(context: Context, private val style: KnobStyle) {
         val SIDES = listOf(-1, 1)
         /** Width and strength of each layer of light. */
         val GLOW = listOf(0.2f to 28, 0.14f to 46, 0.09f to 80)
-        /** Angle, distance from the middle and size. */
-        val HOLES = listOf(
-            Triple(150f, 0.7f, 0.1f), Triple(178f, 0.83f, 0.05f), Triple(205f, 0.68f, 0.08f), Triple(236f, 0.8f, 0.09f),
-            Triple(262f, 0.64f, 0.05f), Triple(288f, 0.76f, 0.11f), Triple(322f, 0.7f, 0.07f), Triple(345f, 0.84f, 0.05f),
-            Triple(372f, 0.7f, 0.1f), Triple(396f, 0.8f, 0.06f),
-        )
-    }
-}
-
-/** The phone's own key sounds, for every step of a control. Quiet, and never when the phone is silent. */
-object KnobSound {
-    val LABELS = listOf(R.fraction.off, R.string.sound_click, R.string.sound_key, R.string.sound_soft, R.string.sound_squeak)
-    private val EFFECTS = listOf(AudioManager.FX_KEY_CLICK, AudioManager.FX_KEYPRESS_STANDARD, AudioManager.FX_KEYPRESS_SPACEBAR)
-    private const val EVERY_MS = 60L
-    private const val VOLUME = 0.25f
-    private var last = 0L
-
-    fun turned(c: Context) {
-        val chosen = Looks.knobSound
-        if (chosen !in 1..LABELS.lastIndex) return
-        val now = SystemClock.uptimeMillis()
-        if (now - last < EVERY_MS) return
-        last = now
-        val effect = EFFECTS.getOrNull(chosen - 1) ?: return SillySound.SQUEAK.play(c)
-        val audio = c.getSystemService(AudioManager::class.java)
-        if (audio.ringerMode == AudioManager.RINGER_MODE_NORMAL) audio.playSoundEffect(effect, VOLUME)
     }
 }

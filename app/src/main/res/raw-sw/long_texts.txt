@@ -202,19 +202,10 @@ Mandhari moja kwa hali ya mwanga, nyingine kwa hali ya giza
 Chagua picha, na mandhari yako yanapata rangi zake. Picha yenyewe haihifadhiwi.
 Faili hubeba rangi na picha za vidhibiti na masafa. Faili yenye rangi zinazoweza kuficha kitu haikubaliwi.
 Hii inabadilisha mandhari uliyounda mwenyewe.
-Aikoni ya programu, mjusi, siku maalum, picha ya kuanzia
+Aikoni ya programu, mjusi
 Skrini ya mwanzo inaweza kuhitaji muda kidogo. Ikiwa uliweka aikoni hapo mwenyewe, huenda ukalazimika kuiweka tena.
 Anaishi chini ya ukurasa wa Kuongeza sauti na kutembea hadi ongezeko lako lilipo. Analala kiongeza sauti kikiwa kimezimwa, na analinda masikio yake ongezeko likiwa juu sana. Pia anacheza dansi kama picha ya masafa na anakaa kwenye paneli ya sauti. Kila mandhari yana mjusi wake.
-Sekunde chache za theluji, popo, mioyo au vikaratasi vya sherehe programu inapofunguka: mwezi Desemba na mapema Januari, mwishoni mwa Oktoba, tarehe 14 Februari na Mwaka Mpya.
 Picha zote hufuata muziki ulivyo kabla ya ongezeko. "Kilele na wastani", "Sindano", "Volkano" na "Mjusi anayecheza dansi" zinaonyesha ukubwa wa sauti, nyingine noti zake nzito na za juu.
-Inaonyesha ongezeko kama 0 hadi 11 badala ya asilimia. Sauti haiwi kubwa zaidi ya awali.
-Sauti za vibonye za simu yako, kwa kila hatua. Kimya simu inapokuwa kimya.
-Huhesabiwa tangu unapowasha hii, na kwenye simu hii tu. Nyakati ni za makadirio.
-Jambo linaweza kutokea ukizungusha kidhibiti hadi 100% kamili au hadi juu kabisa. Halibadilishi chochote kwenye sauti.
-Skrini ya kupakia imerukwa. Hakukuwa na cha kupakia.
-Madoido yasipofanya kazi, shairi fupi huja kwanza. Sababu halisi iko chini yake kila wakati.
-Kila kitu kiko tayari. Hakuna zaidi ya kufanya hapa.\n\nFunga programu hii, weka kitu unachokipenda, na usiangalie vitelezi kwa wimbo mzima.
-DownBooster\nImetengenezwa wakati wa ziada, bure kwa kila mtu.\n\nWaigizaji\nPau tatu nyekundu\nMjusi mmoja\n\nKwa msaada wa\nAndroid, Kotlin na Shizuku\n\nNa zaidi ya yote\nWewe, na yeyote aliyetunga muziki unaokaribia kuusikia.\n\nHakuna matangazo yaliyotazamwa katika kutengeneza programu hii.
 Kwa kutazama vipindi vya TV, maongezi kwanza
 Kwa michezo: ngurumo kidogo, masafa zaidi ya hatua za miguu
 Kwa mvua na sauti nyingine za kulalia, bila mzomeo
@@ -430,12 +421,6 @@ Kipande kifupi cha muziki kilichotengenezwa na programu hii kinacheza tena na te
 Kila kipokea sauti au spika huhifadhi sauti yake. Linganisha viwili hapa. Unasikia kisawazishi, besi na besi nzito vyake kwenye kilichounganishwa sasa, si vipokea sauti vyenyewe.
 Hadi sasa ni kifaa kimoja tu chenye sauti yake. Unganisha kingine na ubadilishe sauti yake.
 %1$s: besi %2$d%%, besi nzito %3$d%%, surround %4$d%%
-Ni sehemu gani ya muziki iliongezwa sauti?
-Linganisha muziki wa asili na uliobadilishwa, kisha uchague sehemu inayojitokeza zaidi. Besi nzito ni ngumu kusikia kwenye spika ya simu, hivyo tumia vipokea sauti.
-Punguza besi au waimbaji ili ucheze pamoja
-Inapunguza sehemu moja ya muziki wote kwa kisawazishi, ili uweze kuipiga au kuiimba mwenyewe. Inakuwa ndogo lakini haitoweki, kwa sababu ala nyingine zinatumia masafa hayohayo. Hii inabaki imewashwa ukiondoka, hadi uirudishe.
-Mlio wa kurekebisha unacheza noti moja. Muziki mwingi hutumia A ya Hz 440.
-Bonyeza vibonye kadhaa pamoja kupata kodi. Bluetooth huvicheza kwa kuchelewa.
 Sauti thabiti ya kupumzikia, yenye kipima muda
 Ni kwa starehe tu. Si tiba ya matatizo ya usingizi, mlio masikioni au kitu kingine chochote. Iweke kwa sauti ndogo. Inasimama unapoondoka kwenye skrini hii, na kufifia muda unapoisha.
 Njia ya kutoa inayotumika na Android inasema nini kuihusu
@@ -447,7 +432,6 @@ Hakuna simu kati ya hizo inayohitaji intaneti kwa hili. Bila kamera, unaweza kut
 Changanua hii kwa kamera ya simu ile nyingine na unakili maandishi. Katika DownBooster huko, chagua “Mipangilio kutoka maandishi” na uyabandike.
 Umehifadhi mengi mno kwa msimbo wa QR. Yashiriki kama maandishi, au tumia “Hifadhi mipangilio yote” kupata faili.
 Maandishi hayo hayana mipangilio ya DownBooster ndani yake.
-DownBooster imetimiza mwaka mmoja zaidi leo. Asante kwa kuwa hapa.
 Kwa nini sauti haijaongezeka?
 Baadhi ya simu hupuuza madoido ya Android. Katika Mipangilio, badilisha njia ya kuongeza sauti iwe Ya juu, kisha tumia ukurasa wa Jaribio kupima tofauti.
 Kwa nini tofauti ni ndogo zaidi ya +12 dB?

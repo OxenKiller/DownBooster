@@ -202,19 +202,10 @@ Jeden motyw dla trybu jasnego, inny dla ciemnego
 Wybierz zdjęcie, a twój motyw weźmie z niego kolory. Samo zdjęcie nie jest przechowywane.
 Plik zawiera kolory i obrazy pokręteł i widma. Plik z kolorami, które coś by ukryły, nie jest przyjmowany.
 To zastąpi motyw, który masz jako własny.
-Ikona, jaszczurka, specjalne dni, obraz na start
+Ikona, jaszczurka
 Ekran główny może potrzebować chwili. Jeśli ikona była tam umieszczona ręcznie, może trzeba ją dodać od nowa.
 Mieszka pod stroną Wzmocnienie i idzie tam, gdzie jest twoje wzmocnienie. Śpi, gdy wzmocnienie jest wyłączone, i chroni uszy, gdy jest bardzo wysokie. Tańczy też jako obraz widma i siedzi na panelu dźwięku. Każdy motyw ma własną jaszczurkę.
-Kilka sekund śniegu, nietoperzy, serc lub konfetti przy otwarciu aplikacji: w grudniu i na początku stycznia, pod koniec października, 14 lutego i w Nowy Rok.
 Wszystkie obrazy śledzą muzykę taką, jaka jest przed wzmocnieniem. „Szczyt i średnia”, „Wskazówka”, „Wulkan” i „Tańcząca jaszczurka” pokazują, jak jest głośna, pozostałe jej niskie i wysokie nuty.
-Pokazuje wzmocnienie od 0 do 11 zamiast procentów. Nie robi się głośniej niż przedtem.
-Dźwięki klawiszy twojego telefonu, przy każdym kroku. Ciche, gdy telefon jest cichy.
-Liczone od chwili włączenia i tylko na tym telefonie. Czasy są przybliżone.
-Coś może się zdarzyć, gdy ustawisz pokrętło dokładnie na 100% lub do samego końca. Nie zmienia to nic w dźwięku.
-Pominięto ekran ładowania. Nie było nic do załadowania.
-Gdy efekt nie działa, najpierw pojawia się krótki wiersz. Prawdziwy powód jest zawsze pod nim.
-Wszystko ustawione. Nic więcej nie trzeba tu robić.\n\nZamknij aplikację, włącz coś, co kochasz, i przez cały utwór nie patrz na suwaki.
-DownBooster\nRobiony po godzinach, darmowy dla wszystkich.\n\nW rolach głównych\nTrzy czerwone słupki\nJedna jaszczurka\n\nZ pomocą\nAndroid, Kotlin i Shizuku\n\nA przede wszystkim\nTy i twórcy muzyki, którą zaraz usłyszysz.\n\nPrzy tworzeniu tej aplikacji nie obejrzano żadnej reklamy.
 Do seriali, mowa na pierwszym miejscu
 Do gier: mniej dudnienia, więcej zakresu kroków
 Do deszczu i innych dźwięków do snu, bez syku
@@ -430,12 +421,6 @@ Krótki utwór stworzony przez aplikację gra w kółko. Wszystkie wersje są mn
 Każde słuchawki i głośnik mają własny dźwięk. Porównaj tu dwa. Słyszysz ich korektor, basy i subbas na tym, co jest teraz podłączone, a nie same słuchawki.
 Na razie tylko jedno urządzenie ma własny dźwięk. Podłącz inne i zmień jego dźwięk.
 %1$s: basy %2$d%%, subbas %3$d%%, surround %4$d%%
-Którą część muzyki pogłośniono?
-Porównaj oryginał ze zmienioną muzyką i wybierz część, która bardziej się wybija. Głęboki bas słabo słychać na głośniku telefonu, więc użyj słuchawek.
-Ścisz basy lub głosy, by grać razem
-Ścisza korektorem jedną część całej muzyki, aby można ją było samemu zagrać lub zaśpiewać. Robi się cichsza, ale nie znika, bo inne instrumenty grają w tym samym zakresie. Zostaje włączone po wyjściu, aż to przywrócisz.
-Ton do strojenia gra jeden dźwięk. Większość muzyki używa A 440 Hz.
-Naciśnij kilka klawiszy naraz, by zagrać akord. Przez Bluetooth słychać je z opóźnieniem.
 Stały dźwięk do relaksu, z wyłącznikiem czasowym
 Tylko dla komfortu. To nie leczenie problemów ze snem, szumów usznych ani niczego innego. Słuchaj cicho. Kończy się po opuszczeniu ekranu i wycisza, gdy czas minie.
 Używane wyjście i co mówi o nim Android
@@ -447,7 +432,6 @@ Zapisz to jako preset, a znajdziesz to jednym dotknięciem.
 Zeskanuj to aparatem drugiego telefonu i skopiuj tekst. W DownBooster na tamtym wybierz „Ustawienia z tekstu” i wklej go.
 Zapisanych rzeczy jest za dużo na kod QR. Udostępnij je jako tekst albo użyj „Zapisz wszystkie ustawienia”, by utworzyć plik.
 Ten tekst nie zawiera ustawień DownBooster.
-DownBooster jest dziś o rok starszy. Dziękujemy, że tu jesteś.
 Dlaczego nie jest głośniej?
 Niektóre telefony ignorują efekt oferowany przez Androida. W ustawieniach zmień metodę wzmocnienia na zaawansowaną i zmierz różnicę na stronie Test.
 Dlaczego powyżej +12 dB różnica jest mała?

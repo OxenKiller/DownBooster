@@ -644,14 +644,11 @@
     <string name="lizard_asleep">Asleep</string>
     <string name="lizard_awake">Awake</string>
     <string name="lizard_muffs">Protecting its ears</string>
-    <string name="seasons">Special days</string>
-    <string name="intro">Short start picture</string>
     <!-- Dials and spectrum -->
     <string name="knob_style">Style of the dials</string>
     <string name="knob_plain">Standard</string>
     <string name="knob_minimal">Thin ring</string>
     <string name="knob_neon">Neon</string>
-    <string name="knob_cheese">Cheese</string>
     <string name="knob_lizard">Curled lizard</string>
     <string name="knob_tube">Glowing tube</string>
     <string name="spectrum_style">Picture of the spectrum</string>
@@ -673,75 +670,6 @@
     <string name="level_peak">Peak</string>
     <string name="level_average">Average</string>
     <!-- Fun -->
-    <string name="fun_title">Fun</string>
-    <string name="fun_about">Nothing here is needed</string>
-    <string name="eleven">Goes to 11</string>
-    <string name="of_eleven">%1$.1f of 11</string>
-    <string name="knob_sound">Sound of sliders and dials</string>
-    <string name="sound_click">Click</string>
-    <string name="sound_key">Key</string>
-    <string name="sound_soft">Soft</string>
-    <string name="sound_squeak">Needs oil</string>
-    <string name="stats">Statistics and awards</string>
-    <string name="stats_show">Show statistics and awards</string>
-    <string name="stats_time">Booster switched on: %1$d h %2$d min</string>
-    <string name="stats_starts">Times turned on: %1$d</string>
-    <string name="stats_cookies">Fortune cookies: %1$d</string>
-    <string name="stats_pats">Lizard petted: %1$d</string>
-    <string name="stats_forget">Delete all</string>
-    <string name="award_new">New award: %1$s</string>
-    <string name="award_line">★ %1$s: %2$s</string>
-    <string name="award_open_line">☆ %1$s: %2$s</string>
-    <string name="award_first">Hello</string>
-    <string name="award_first_about">turn the booster on</string>
-    <string name="award_regular">Regular guest</string>
-    <string name="award_regular_about">turn it on 50 times</string>
-    <string name="award_hour">One album</string>
-    <string name="award_hour_about">one hour in all</string>
-    <string name="award_day">Day and night</string>
-    <string name="award_day_about">24 hours in all</string>
-    <string name="award_cookie">Sweet tooth</string>
-    <string name="award_cookie_about">open 10 fortune cookies</string>
-    <string name="award_friend">Lizard friend</string>
-    <string name="award_friend_about">pet the lizard 25 times</string>
-    <string name="confetti">Confetti for a new award</string>
-    <string name="surprises">Small surprises</string>
-    <string name="neighbors">The neighbors have been informed.</string>
-    <string name="haiku">Problems as haiku</string>
-    <string-array name="haikus">
-        <item>The effect was called.\nOnly silence made reply.\nTry another way.</item>
-        <item>A song without wings:\nthe phone holds the door tightly\nand will not say why.</item>
-        <item>Bass was meant to bloom.\nAnother app came by first\nand picked the flower.</item>
-        <item>Still water, no wave.\nThe slider moves, the sound rests.\nOne line below: why.</item>
-    </string-array>
-    <string name="cookie">Open a fortune cookie</string>
-    <string name="cookie_title">Your fortune</string>
-    <string-array name="cookies">
-        <item>A song you had forgotten is about to find you.</item>
-        <item>The best volume is the one you stop noticing.</item>
-        <item>Someone near you would like this song too. Ask first.</item>
-        <item>Silence between two songs is also part of the album.</item>
-        <item>Your neighbors think of you. Turn it down a little.</item>
-        <item>Today is a good day to hear an album from start to end.</item>
-        <item>More bass will not solve it. But it may help.</item>
-        <item>You will soon skip a song and regret it.</item>
-        <item>Rest your ears for ten minutes. They have carried you far.</item>
-        <item>A lizard wishes you well.</item>
-        <item>The next song is better than the one before.</item>
-        <item>Great things begin at 0 dB.</item>
-        <item>You will hum the wrong words with great confidence.</item>
-        <item>An old favorite sounds new on other headphones.</item>
-        <item>Whoever boosts everything hears nothing. Leave some quiet.</item>
-        <item>Charge your headphones tonight.</item>
-        <item>Your lucky frequency is 440 Hz.</item>
-        <item>The quiet instrument in the back has been waiting for you.</item>
-        <item>Dance as if the floating button were watching.</item>
-        <item>This cookie contains no calories and no trackers.</item>
-    </string-array>
-    <string name="go_listen">Go listen</string>
-    <string name="listen_open">Open my music</string>
-    <string name="listen_missing">No music app was found.</string>
-    <string name="credits">Credits</string>
     <string name="preset_shelf_music">Music</string>
     <string name="preset_shelf_listening">Speech, films and games</string>
     <string name="preset_shelf_places">Places and situations</string>
@@ -1192,36 +1120,6 @@
     <string name="tools_compare_play_first">Play the first</string>
     <string name="tools_compare_play_second">Play the second</string>
     <string name="tools_compare_off">%1$s: equalizer off</string>
-    <string name="tools_quiz">Ear training</string>
-    <string name="tools_quiz_changed">Play the changed one</string>
-    <string name="tools_quiz_1">Deep bass (%1$s)</string>
-    <string name="tools_quiz_2">Upper bass (%1$s)</string>
-    <string name="tools_quiz_3">Middle (%1$s)</string>
-    <string name="tools_quiz_4">Presence (%1$s)</string>
-    <string name="tools_quiz_5">Treble (%1$s)</string>
-    <string name="tools_quiz_score">%1$d of %2$d right.</string>
-    <string name="tools_quiz_right">Right!</string>
-    <string name="tools_quiz_wrong">It was %1$s.</string>
-    <string name="tools_quiz_next">Next question</string>
-    <string name="tools_practice">Play along</string>
-    <string name="tools_practice_bass">Less bass</string>
-    <string name="tools_practice_voices">Less voices</string>
-    <string name="tools_practice_on">Ready. Play your music now.</string>
-    <string name="tools_practice_back">Put my equalizer back</string>
-    <string name="tools_metronome">Metronome and tuning tone</string>
-    <string name="tools_metronome_about">Keep time and tune instruments</string>
-    <string name="tools_metronome_start">Start the metronome</string>
-    <string name="tools_tempo">Beats per minute</string>
-    <string name="tools_beats">Beats per bar</string>
-    <string name="tools_tuning_start">Start the tuning tone</string>
-    <string name="tools_note">Note</string>
-    <string name="tools_concert">A is tuned to</string>
-    <string name="tools_synth">Small keyboard</string>
-    <string name="tools_synth_about">Play a few notes</string>
-    <string name="tools_synth_sound">Sound</string>
-    <string name="tools_synth_octave">Octave</string>
-    <string name="tools_synth_organ">Organ</string>
-    <string name="tools_synth_pluck">Plucked</string>
     <string name="tools_noise">Soft noise</string>
     <string name="tools_noise_kind">Kind</string>
     <string name="tools_noise_soft">Deep, like distant wind</string>
@@ -1256,7 +1154,6 @@
     <string name="voice_seconds">%1$.1f s</string>
     <string name="pulse">The dial pulses with the music</string>
     <string name="bass_vibration">Vibrate with the bass</string>
-    <string name="credits_melody">Play the melody</string>
     <string name="curve_again">You keep coming back to this curve</string>
     <string name="move_phone">Move to another phone by QR code</string>
     <string name="move_paste">Settings from text</string>

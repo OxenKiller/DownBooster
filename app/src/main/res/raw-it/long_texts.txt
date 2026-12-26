@@ -202,19 +202,10 @@ Un tema per la modalità chiara, un altro per quella scura
 Scegli un'immagine e il tuo tema ne prende i colori. L'immagine non viene conservata.
 Un file contiene i colori e le immagini di manopole e spettro. Un file con colori che nasconderebbero qualcosa non viene accettato.
 Sostituisce il tema che hai creato.
-Icona, lucertola, giorni speciali, immagine di avvio
+Icona, lucertola
 La schermata Home può metterci un attimo. Se avevi messo lì l'icona, forse dovrai rimetterla.
 Vive sotto la pagina Amplifica e cammina fino al tuo livello di amplificazione. Dorme quando l'amplificazione è spenta e si protegge le orecchie quando è molto alta. Balla anche come immagine dello spettro e sta sul pannello audio. Ogni tema ha la sua lucertola.
-Qualche secondo di neve, pipistrelli, cuori o coriandoli all'apertura dell'app: a dicembre e inizio gennaio, a fine ottobre, il 14 febbraio e a Capodanno.
 Tutte le immagini seguono la musica com'è prima dell'amplificazione. «Picco e media», «Lancetta», «Vulcano» e «Lucertola ballerina» ne mostrano il volume, le altre le note basse e alte.
-Mostra l'amplificazione da 0 a 11 invece che in percentuale. Non diventa più forte di prima.
-I suoni dei tasti del tuo telefono, a ogni passo. Muto quando il telefono lo è.
-Contate da quando lo attivi, e solo su questo telefono. I tempi sono approssimativi.
-Può succedere qualcosa quando porti la manopola esattamente al 100% o al massimo. Il suono non cambia per niente.
-Schermata di caricamento saltata. Non c'era nulla da caricare.
-Quando un effetto non funziona, prima arriva una piccola poesia. Il vero motivo è sempre sotto.
-È tutto a posto. Qui non c'è altro da fare.\n\nChiudi l'app, metti qualcosa che ami e non guardare i cursori per un'intera canzone.
-DownBooster\nFatto nel tempo libero, gratis per tutti.\n\nCon\nTre barre rosse\nUna lucertola\n\nCon l'aiuto di\nAndroid, Kotlin e Shizuku\n\nE soprattutto\nTu, e chi ha fatto la musica che stai per ascoltare.\n\nNessuna pubblicità è stata guardata per realizzare questa app.
 Per guardare serie TV, prima il parlato
 Per i giochi: meno rombo, più della zona dei passi
 Per la pioggia e altri suoni per addormentarsi, senza fruscio
@@ -430,12 +421,6 @@ Un breve brano creato da questa app suona in continuazione. Tutte le versioni ha
 Ogni cuffia o altoparlante ha il suo suono. Confrontane due qui. Senti il loro equalizzatore, bassi e sub-bassi su ciò che è collegato ora, non le cuffie stesse.
 Finora un solo dispositivo ha un suono proprio. Collegane un altro e cambia il suo suono.
 %1$s: bassi %2$d%%, sub-bassi %3$d%%, surround %4$d%%
-Quale parte della musica è stata resa più forte?
-Confronta l'originale con la musica modificata, poi scegli la parte che spicca di più. I bassi profondi si sentono poco dall'altoparlante del telefono, quindi usa le cuffie.
-Abbassa bassi o voci per suonarci sopra
-Abbassa con l'equalizzatore una parte di tutta la musica, così puoi suonarla o cantarla tu. Diventa più debole ma non sparisce, perché altri strumenti condividono la stessa zona. Resta attivo quando esci, finché non lo rimetti a posto.
-Il tono di accordatura suona una nota. Quasi tutta la musica usa un La di 440 Hz.
-Premi più tasti insieme per gli accordi. Il Bluetooth li riproduce in ritardo.
 Un suono uniforme per rilassarsi, con timer
 Solo per comfort. Non è una cura per disturbi del sonno, acufeni o altro. Tieni il volume basso. Si ferma quando lasci la schermata e sfuma allo scadere del tempo.
 L'uscita in uso e cosa ne dice Android
@@ -447,7 +432,6 @@ Nessuno dei due telefoni ha bisogno di internet per questo. Senza fotocamera, pu
 Inquadra questo con la fotocamera dell'altro telefono e copia il testo. In DownBooster su quel telefono, scegli “Impostazioni da testo” e incollalo.
 Hai salvato troppo per un codice QR. Condividilo come testo, o usa “Salva tutte le impostazioni” per un file.
 Quel testo non contiene impostazioni di DownBooster.
-Oggi DownBooster ha un anno in più. Grazie di essere qui.
 Perché non è più forte?
 Alcuni telefoni ignorano l'effetto offerto da Android. In Impostazioni scegli il metodo Avanzato, poi misura la differenza nella pagina Test.
 Perché c'è poca differenza sopra +12 dB?

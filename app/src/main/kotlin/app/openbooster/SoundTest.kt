@@ -91,7 +91,7 @@ abstract class SoundTest(context: Context, protected val out: SoundOut, private 
 
     protected fun update() = onUpdate()
 
-    protected fun play(wave: Wave, device: AudioDeviceInfo? = null) = out.play(wave, device = device).also {
+    protected fun play(wave: Wave, device: AudioDeviceInfo? = null) = out.play(wave, device).also {
         if (!it) finish(State.FAILED)
     }
 

@@ -86,7 +86,7 @@ class ThemeActivity : BoostPage() {
 
     /** One theme while the phone is in light mode, another in dark mode. */
     private fun addPair(page: Int) {
-        val card = group(page, "themePair", R.string.pair, R.drawable.ic_look) { say(R.string.pair_about) }
+        val card = group(page, "themePair", R.string.pair, R.drawable.ic_p_moon) { say(R.string.pair_about) }
         toggle(card, R.string.pair_use, { Theme.paired(this) }) {
             Theme.pair(this, it)
             recreate()
@@ -101,7 +101,7 @@ class ThemeActivity : BoostPage() {
     }
 
     private fun addTouches(page: Int) {
-        val card = group(page, "touches", R.string.touches, R.drawable.ic_fun) { say(R.string.touches_about) }
+        val card = group(page, "touches", R.string.touches, R.drawable.ic_apps) { say(R.string.touches_about) }
         whenOpen(card) {
             choice(card, R.string.app_icon, AppIcon.entries.indices.toList(), { AppIcon.chosen(this).ordinal }, {
                 if (!AppIcon.choose(this, AppIcon.entries[it])) toast(R.string.app_icon_refused)
@@ -110,12 +110,6 @@ class ThemeActivity : BoostPage() {
             note(card, R.string.app_icon_hint)
             toggle(card, R.string.lizard, { Looks.lizard }) { Looks.lizard = it }
             note(card, R.string.lizard_hint)
-            toggle(card, R.string.seasons, { Looks.seasons }) { Looks.seasons = it }
-            note(card, R.string.seasons_hint)
-            toggle(card, R.string.intro, { Looks.intro }) {
-                Looks.intro = it
-                if (it) Overlay.intro(this)
-            }
         }
     }
 
