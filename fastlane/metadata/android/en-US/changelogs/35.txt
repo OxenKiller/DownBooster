@@ -1,13 +1,14 @@
 Clearer at a low volume.
 
-- A boost lifts soft sounds more when the media volume is low
-- Voice modes: speech gets much louder and sounds fuller
-- About half as much crackle at strong boosts
+- A boost lifts soft sounds more when the volume is low
+- Voice modes: louder, fuller speech
+- About half the crackle at strong boosts
 - New boost method: Combined
-- New: "Noisy here?" suggests the clearest setting for the room
-- Headphones: fuller bass with strong boosts
-- Tidier pages
-- Smaller download
-- Fixed: an app with its own preset kept bass that you had switched off
+- "Noisy here?" suggests a setting for the room
+- Fuller bass on headphones
+- Tidier pages, smaller download
+- Removed: voice changer, metronome, jokes
+- Fixed: tapping a preset did nothing
+- Fixed: presets of single apps kept bass you had switched off
 
-The voice modes are louder than before, so start lower.
+Voice modes are louder than before, so start lower.

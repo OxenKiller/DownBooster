@@ -19,7 +19,7 @@ missing. It doesn't claim to meet a standard such as WCAG, because nobody has ch
 - **TalkBack has not been tried by anybody who uses it.** A check found no controls without a name, but that
   doesn't show whether the app is pleasant, or even possible, to use without seeing it.
 - Switch Access, Voice Access, a keyboard and braille displays were not tried.
-- Moving parts by dragging in **Customize this page** and in the panel was not checked with a screen reader.
+- Moving parts by dragging in **Arrange the tabs and the Boost page** and in the panel was not checked with a screen reader.
 - The spectrum bars are only a picture, without a description of the sound.
 - There is no record of the ready-made themes being checked against a contrast standard.
 - The translations, including the names that a screen reader speaks, were not checked by native speakers.

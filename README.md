@@ -15,8 +15,8 @@ accounts, no paywalls, and no internet permission.
 <img src="docs/images/themes.png" alt="The Boost page in seven of the ready-made themes">
 
 <details>
-<summary>See it move (9 seconds, no sound)</summary>
-<p align="center"><img src="docs/images/demo.gif" width="270" alt="The boost is turned up to +6 dB, three equalizer presets are tried, and the sound panel opens"></p>
+<summary>See it move (10 seconds, no sound)</summary>
+<p align="center"><img src="docs/images/demo.gif" width="270" alt="The boost is turned up to +6 dB and three equalizer presets are tried"></p>
 </details>
 
 > **Start low.** High boost can damage your hearing and small speakers.
@@ -65,7 +65,7 @@ accounts, no paywalls, and no internet permission.
 - Optional gestures: shake to mute, or turn the phone over to pause
 
 **Make it yours**
-- 16 ready-made themes, 7 dials, 15 pictures of the music, 5 app icons, and any hex color for every part, the panel and the widget included
+- 16 ready-made themes, 4 dials, 6 pictures of the music, 5 app icons, and any hex color for every part, the panel and the widget included
 - Move, add or remove tabs, parts of the Boost and Equalizer pages, sliders and buttons, with a live preview. Pin the settings you use most to the Boost page
 - Simple mode with one dial and one switch, large controls, high contrast and less movement
 
@@ -171,7 +171,7 @@ permissions are asked for only when you turn on the feature that needs them.
 | Notification access | How long a song still plays, for a sleep timer that lets it finish. Reads no notifications (optional) |
 | Accessibility service | Receives the volume keys only. It cannot read the screen (optional) |
 
-- **The microphone** is on only while you run the loudness test or watch the spectrum bars, and stops when you leave the page.
+- **The microphone** is on only while you run the loudness test, a sound tool that listens or "Noisy here?", or watch the spectrum bars, and stops when you leave the page.
 - **Backups:** settings are left out of cloud backups and of copies to a new phone.
 - **Problem reports** are never sent by the app. It shows and copies the report, then opens an empty
   GitHub form in your browser. Nothing is in the link, so you decide whether to paste it.
@@ -206,9 +206,9 @@ needed for anything else, except that playing apps at the same time needs one of
 - **Stops by itself?** Samsung, Xiaomi, Huawei, Honor, OPPO, realme, vivo and others close apps to save battery.
   DownBooster notices, tells you once, and opens the setting that allows it. Find it later in
   **Settings > Help and about > Tips for this phone**.
-- Changing your voice live in calls or other apps is not possible without root.
 
-Tested on a Pixel 10a and on emulators with Android 9, 11, 13, 15 and 17, not yet on real phones of other makers.
+Version 4.9 was tested on emulators with Android 9, 16 and 17, not yet on a real phone. Earlier versions also ran on a
+Pixel 10a. Phones of other makers have not been tried.
 [Reports from other phones](https://github.com/OxenKiller/DownBooster/issues) are very welcome.
 
 ## Build

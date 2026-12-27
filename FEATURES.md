@@ -68,12 +68,12 @@ Status: **DONE** works, with a test or real-phone check as proof. **PARTLY** som
 | S3 | Themes: light, dark, system, black with red | DONE | Emulator 9 and 17: 16 ready-made themes in a drop-down, and any hex color for each part; colors that would hide something are refused |
 | S4 | 38 languages, and a button back to the phone's language | DONE | Emulator, Android 9 and 17: main pages opened in every language, right to left included; button tested both ways. Wording not checked by native speakers |
 | S4b | Warning when another equalizer changes the same sound | DONE | Emulator, Android 9 and 17: shown for Android's own equalizer, can be kept, gone when it is switched off |
-| S5 | Spectrum bars, off by default, explained first | DONE | Emulator 9 and 17: switched on, removed and moved in Customize this page; smooth at the full frame rate |
+| S5 | Spectrum bars, off by default, explained first | DONE | Emulator 9 and 17: switched on, removed and moved in Arrange the tabs and the Boost page; smooth at the full frame rate |
 | S6 | FAQ, license, permission list, phone tips | DONE | Phone |
 | S7 | Source code link and issue reports on GitHub | DONE | Emulator: Source code and Report issue open GitHub; address is OxenKiller/DownBooster |
 | S8 | Sleep timer | DONE | Emulator 9 and 17: set from its card, whose heading shows the time left |
 | S9 | Asks whether the boost is audible, switches method | DONE | Emulator, Android 9 and 13 |
-| S10 | Reset the app: delete everything saved and start again | DONE | Emulator, Android 9 and 17: booster on, settings, recording and language gone, new process, Cancel keeps all; 6 more resets with rapid taps |
+| S10 | Reset the app: delete everything saved and start again | DONE | Emulator, Android 9 and 17: booster on, settings and language gone, new process, Cancel keeps all; 6 more resets with rapid taps |
 
 ## 6. Rules
 
@@ -117,12 +117,7 @@ No feature may depend on Shizuku alone: each needs another way to work, and the 
 | N9 | Dual slider for the app's own volume | DONE | Emulator 17: appears below 100%, follows the app volume, left out when the app already has a slider |
 | N10 | Chosen apps play at the same time, originals restored | DONE | Emulator, measured: second app normally silences the first; with the setting both play; undo restores it. By computer command and by Shizuku |
 
-## 10. New D: limited
-
-| ID | Feature | Status | Proof |
-|---|---|---|---|
-
-## 11. New in 4.7
+## 10. New in 4.7
 
 All of these are new. "Emulator" is Android 17 and 9 where both are named; nothing here was tried on a real phone yet.
 [docs/IDEAS.md](docs/IDEAS.md) has the full list of ideas and what became of them.
