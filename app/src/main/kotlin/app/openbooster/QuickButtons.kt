@@ -78,7 +78,7 @@ object QuickButtons {
                 addView(percent)
                 addView(name)
             })
-            .setPositiveButton(screen.say(R.fraction.save)) { _, _ ->
+            .setPositiveButton(screen.say(R.string.save)) { _, _ ->
                 save(id, (percent.text.toString().toIntOrNull() ?: now).coerceIn(0, 200) to name.text.toString().trim())
             }
             .setNeutralButton(R.string.check_original) { _, _ -> save(id, null) }

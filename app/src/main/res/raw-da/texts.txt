@@ -12,6 +12,7 @@ Hør forstærket
 Medielydstyrke
 Mindre %1$s
 Mere %1$s
+Gem
 Navn
 Kopiér kurve
 Indsæt kurve
@@ -155,18 +156,10 @@ Du har ingen gemte mønstre endnu.
 Når forstærkeren slås til
 Når forstærkeren slås fra
 Når forstærkningen når sin grænse
+Stemmeforvrænger
 Optag
-Stop optagelse
-Effekt
-Robot
-Dyb
-Lys
-Ekko
-Lo-fi
-%1$s (%2$d:%3$02d)
-Afspil
+Del
 Optagelsen er gemt
-Stemmeforvrængeren skal bruge mikrofonen.
 Slet alle optagelser
 Det kan ikke fortrydes.
 Afspiller de vibrationsmønstre, du laver.
@@ -870,27 +863,7 @@ Afspiller på: %1$s
 Androids normale samplingfrekvens: %1$s
 Frekvenser, som denne udgang melder: %1$s
 Antal kanaler: %1$s
-Baglæns
-Anden effekt
 Sortér efter
-Nyeste først
-Ældste først
-Længste først
-Lav din egen effekt
-Lyt, mens du ændrer den
-Lyt til den øverste optagelse
-Stemmens højde
-Gammel telefon
-Gem som min effekt
-Skift en gemt effekt
-Slet en gemt effekt
-Omdøb eller klip til
-Klip til
-Fra
-Til
-Optagelsen er for kort til at klippe til.
-%1$s (klippet)
-%1$.1f s
 Drejeknappen pulserer med musikken
 Vibrér med bassen
 Du vender tit tilbage til denne kurve

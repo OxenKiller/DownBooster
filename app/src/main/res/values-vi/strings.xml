@@ -13,7 +13,6 @@
     <item type="fraction" format="string" name="band_down">Giảm dải</item>
     <item type="fraction" format="string" name="band_up">Tăng dải</item>
     <item type="fraction" format="string" name="presets">Mẫu có sẵn</item>
-    <item type="fraction" format="string" name="save">Lưu</item>
     <item type="fraction" format="string" name="quieter">Nhỏ hơn</item>
     <item type="fraction" format="string" name="louder">To hơn</item>
     <item type="fraction" format="string" name="widget_description">Đổi mức khuếch đại ngay từ màn hình chính</item>
@@ -33,8 +32,6 @@
     <item type="fraction" format="string" name="boost_others">Khuếch đại mọi ứng dụng khác</item>
     <item type="fraction" format="string" name="panel_title">Bảng âm thanh và phím âm lượng</item>
     <item type="fraction" format="string" name="vibe_title">Mẫu rung</item>
-    <item type="fraction" format="string" name="voice_title">Đổi giọng</item>
-    <item type="fraction" format="string" name="voice_share">Chia sẻ</item>
     <item type="fraction" format="string" name="customize">Tùy chỉnh trang này</item>
     <item type="fraction" format="string" name="together_title">Phát nhiều ứng dụng cùng lúc</item>
     <item type="fraction" format="string" name="add_app_plus">+ Thêm ứng dụng</item>

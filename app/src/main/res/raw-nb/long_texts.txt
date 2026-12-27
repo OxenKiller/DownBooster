@@ -42,7 +42,7 @@ Kildekoden er ikke publisert på nettet ennå.
 Bruker forsterkning og equalizer, og endrer medievolumet.
 Holder forsterkningen på mens du bruker andre apper.
 Valgfri. Viser styring av forsterkningen i et varsel.
-Valgfri. Bare for lydtesten, spektrumsøylene, støyen rundt deg og stemmeforvrengeren. Bare stemmeforvrengeren lagrer lyd, og bare når du trykker på Ta opp.
+Valgfri. Bare for lydtesten, spektrumsøylene og støyen rundt deg. Ingen lyd lagres.
 DownBooster har ikke internettillatelsen, så den kan ikke sende noe noe sted.
 Denne telefonen lar ikke apper vise flytende knapper.
 Samsung: Hvis forsterkningen høres feil ut eller ikke gjør noe, åpner du Innstillinger > Lyder og vibrasjon > Lydkvalitet og effekter. Slå av Dolby Atmos, og hvis det finnes en UHQ-oppskalering, setter du den til bare bit. Appen Sound Assistant kan også forstyrre.
@@ -78,9 +78,6 @@ Tegn på tidslinjen: Venstre til høyre er 2 sekunder. Denne telefonen kan bare 
 Denne telefonen har ingen vibrasjonsmotor, så mønstre kan tegnes, men ikke kjennes.
 Mønsteret er fullt. Det kan vare i 2 sekunder.
 Disse gjelder bare for DownBooster. De endrer ikke ringelyden din eller andre apper.
-Ta opp stemmen din, velg en effekt, og spill av, lagre eller del. Det virker på opptak som er gjort her, ikke i samtaler eller andre apper: Android lar ikke en app endre mikrofonen deres.
-Opptaket mislyktes. En annen app eller en samtale bruker kanskje mikrofonen.
-Opptak blir i denne appen, opptil 3 minutter hver, til du sletter dem eller fjerner appen. Mikrofonen er bare på mens du tar opp.
 Den lille kopien viser hvordan det blir seende ut. Av/på-bryteren blir alltid øverst.
 Hold inne en innstilling på Innstillinger-siden for å feste den her.
 Vanligvis tar én app pause når en annen starter. Apper som er valgt her, avbryter ikke lenger de andre, så begge fortsetter å spille.
@@ -270,7 +267,7 @@ Send en intent som broadcast i den andre appen:\n\nAction: %1$s\nPackage: %2$s\n
 Lag en ny nøkkel (den gamle slutter å virke)
 En kommando fra en annen app virket ikke: %1$s
 En annen app sendte en kommando med feil nøkkel. Den ble avvist.
-Volum per app, scener, regler, barnesikring, stemmeforvrenger
+Volum per app, scener, regler, barnesikring
 • Nye lydverktøy: finjuster lyden, rydd opp i grumsete eller fresende lyd steg for steg, egne kurver for hvert øre, presise punkter og hodetelefonkorreksjon.\n\n• Listen Forvalg har flere forvalg, søk, mapper og QR-koder til å dele dem.\n\n• Scener og regler endrer lyden etter app, enhet eller tid på døgnet. En barnesikring begrenser forsterkningen.\n\n• «Hvorfor er det ingen lyd?» i Innstillinger leter etter årsaken og leder deg til løsningen.\n\n• Siden Test kan finne noe som skrangler, måle Bluetooth-forsinkelse, tilpasse høyttaleren og mye mer.\n\n• Innsovningstimeren kan la sangen spille ferdig. Varselet, modulene, flisene og den flytende knappen kan mer.\n\n• Du kan søke i innstillingene. Hold på en for å se hva den gjør. En prikk markerer det du har endret.\n\n• Sikkerhetskopier kan ha passord, og appen tar vare på en kopi av innstillingene dine før hver oppdatering.\n\n• Nytt: enkel modus, enkelt oppsett, flere temaer, dreieknapper og spektrumbilder, og en øgle.
 Hold på en innstilling for å se hva den gjør. En prikk markerer det du har endret.
 Lagre, gjenopprette, se hva du har endret, tilbakestille
@@ -422,7 +419,6 @@ Bare én enhet har sin egen lyd så langt. Koble til en til og endre lyden på d
 %1$s: bass %2$d%%, dypbass %3$d%%, surround %4$d%%
 Utgangen som er i bruk, og hva Android forteller om den
 Den vanlige frekvensen hører til telefonens hovedutgang. Android forteller ikke apper med hvilken frekvens eller kvalitet Bluetooth egentlig sender.
-Velg delen du vil beholde. Den lagres som et nytt opptak, og originalen blir.
 Begge følger spekteret på siden Forsterk, så de trenger det og virker bare mens den siden er åpen.
 Lagre den som et forvalg, så finner du den igjen med ett trykk.
 Ingen av telefonene trenger internett til dette. Uten kameraet kan du sende teksten slik du vil.

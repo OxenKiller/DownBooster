@@ -13,7 +13,6 @@
     <item type="fraction" format="string" name="band_down">Punguza bendi</item>
     <item type="fraction" format="string" name="band_up">Ongeza bendi</item>
     <item type="fraction" format="string" name="presets">Mipangilio tayari</item>
-    <item type="fraction" format="string" name="save">Hifadhi</item>
     <item type="fraction" format="string" name="quieter">Punguza sauti</item>
     <item type="fraction" format="string" name="louder">Ongeza sauti</item>
     <item type="fraction" format="string" name="widget_description">Badilisha kiwango kutoka skrini ya kwanza</item>
@@ -33,8 +32,6 @@
     <item type="fraction" format="string" name="boost_others">Ongeza sauti ya programu nyingine zote</item>
     <item type="fraction" format="string" name="panel_title">Paneli ya sauti na vitufe vya sauti</item>
     <item type="fraction" format="string" name="vibe_title">Mifumo ya mtetemo</item>
-    <item type="fraction" format="string" name="voice_title">Kibadilisha sauti</item>
-    <item type="fraction" format="string" name="voice_share">Shiriki</item>
     <item type="fraction" format="string" name="customize">Badilisha ukurasa huu</item>
     <item type="fraction" format="string" name="together_title">Cheza programu kadhaa pamoja</item>
     <item type="fraction" format="string" name="add_app_plus">+ Ongeza programu</item>

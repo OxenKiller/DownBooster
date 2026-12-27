@@ -42,7 +42,7 @@ Der Quellcode ist noch nicht online veröffentlicht.
 Wendet Verstärkung und Equalizer an und ändert die Medienlautstärke.
 Hält die Verstärkung an, während du andere Apps nutzt.
 Optional. Zeigt die Verstärkungsregler in einer Benachrichtigung.
-Optional. Nur für Klangtest, Spektrumbalken, Umgebungslärm und Stimmverzerrer. Nur der Stimmverzerrer speichert Ton, und nur wenn du auf Aufnehmen tippst.
+Optional. Nur für Klangtest, Spektrumbalken und Umgebungslärm. Es wird kein Ton gespeichert.
 DownBooster hat keine Internetberechtigung und kann daher nichts irgendwohin senden.
 Dieses Handy erlaubt Apps keine schwebenden Tasten.
 Samsung: Wenn die Verstärkung falsch klingt oder nichts bewirkt, öffne Einstellungen > Töne und Vibration > Tonqualität und Effekte. Schalte Dolby Atmos aus und stelle einen UHQ-Upscaler, falls vorhanden, nur auf Bit-Hochskalierung. Auch die App Sound Assistant kann stören.
@@ -78,9 +78,6 @@ Zeichne auf der Zeitleiste: von links nach rechts sind es 2 Sekunden. Dieses Han
 Dieses Handy hat keinen Vibrationsmotor. Muster lassen sich zeichnen, aber nicht spüren.
 Das Muster ist voll. Es kann 2 Sekunden dauern.
 Diese gelten nur für DownBooster. Klingelton und andere Apps bleiben unverändert.
-Nimm deine Stimme auf, wähle einen Effekt und spiele, speichere oder teile sie. Das geht mit Aufnahmen von hier, nicht bei Anrufen oder in anderen Apps: Android lässt keine App deren Mikrofon ändern.
-Aufnahme fehlgeschlagen. Vielleicht nutzt eine andere App oder ein Anruf das Mikrofon.
-Aufnahmen bleiben in dieser App, je bis zu 3 Minuten, bis du sie löschst oder die App entfernst. Das Mikrofon ist nur während der Aufnahme an.
 Die kleine Kopie zeigt, wie es aussehen wird. Der Ein/Aus-Schalter bleibt immer oben.
 Halte eine Einstellung auf der Einstellungsseite gedrückt, um sie hier anzuheften.
 Normalerweise pausiert eine App, wenn eine andere startet. Hier gewählte Apps unterbrechen die anderen nicht mehr, sodass beide weiterspielen.
@@ -270,7 +267,7 @@ Sende in der anderen App einen Intent als Broadcast:\n\nAction: %1$s\nPackage: %
 Neuen Schlüssel erstellen (der alte gilt nicht mehr)
 Ein Befehl einer anderen App hat nicht funktioniert: %1$s
 Eine andere App hat einen Befehl mit falschem Schlüssel gesendet. Er wurde abgelehnt.
-Lautstärke pro App, Szenen, Regeln, Kindersicherung, Stimmverzerrer
+Lautstärke pro App, Szenen, Regeln, Kindersicherung
 • Neue Klangwerkzeuge: Klang fein einstellen, matschigen oder zischenden Klang Schritt für Schritt aufräumen, eigene Kurven für jedes Ohr, genaue Punkte und Kopfhörerkorrektur.\n\n• Die Liste der Voreinstellungen hat mehr Voreinstellungen, Suche, Ordner und QR-Codes zum Teilen.\n\n• Szenen und Regeln ändern den Klang nach App, Gerät oder Tageszeit. Eine Kindersicherung begrenzt die Verstärkung.\n\n• „Warum gibt es keinen Ton?“ in den Einstellungen sucht die Ursache und führt dich zur Lösung.\n\n• Die Seite Test kann ein Klappern finden, die Bluetooth-Verzögerung messen, den Lautsprecher abstimmen und vieles mehr.\n\n• Der Sleeptimer kann das Lied zu Ende laufen lassen. Benachrichtigung, Widgets, Kacheln und schwebende Taste können mehr.\n\n• Einstellungen sind durchsuchbar. Halte eine, um zu sehen, was sie tut. Ein Punkt markiert, was du geändert hast.\n\n• Sicherungen können ein Passwort haben, und die App behält vor jedem Update eine Kopie deiner Einstellungen.\n\n• Neu: einfacher Modus, einfache Einrichtung, mehr Designs, Drehregler und Spektrumbilder, und eine Echse.
 Halte eine Einstellung, um zu sehen, was sie tut. Ein Punkt markiert, was du geändert hast.
 Sichern, wiederherstellen, Änderungen ansehen, zurücksetzen
@@ -422,7 +419,6 @@ Bisher hat nur ein Gerät eigenen Klang. Verbinde ein anderes und ändere seinen
 %1$s: Bass %2$d%%, Subbass %3$d%%, Surround %4$d%%
 Der genutzte Ausgang und was Android darüber sagt
 Die übliche Rate gehört zum Hauptausgang des Handys. Android sagt Apps nicht, mit welcher Rate oder Qualität Bluetooth wirklich sendet.
-Wähle den Teil, der bleiben soll. Er wird als neue Aufnahme gespeichert, und das Original bleibt.
 Beide folgen dem Spektrum auf der Seite Verstärkung. Sie brauchen es also und gehen nur, während diese Seite offen ist.
 Speichere sie als Voreinstellung, dann findest du sie mit einem Tipp wieder.
 Keines der Handys braucht dafür Internet. Ohne Kamera kannst du den Text auf jedem beliebigen Weg senden.

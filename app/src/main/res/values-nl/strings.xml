@@ -13,7 +13,6 @@
     <item type="fraction" format="string" name="band_down">Band zachter</item>
     <item type="fraction" format="string" name="band_up">Band harder</item>
     <item type="fraction" format="string" name="presets">Presets</item>
-    <item type="fraction" format="string" name="save">Opslaan</item>
     <item type="fraction" format="string" name="quieter">Zachter</item>
     <item type="fraction" format="string" name="louder">Harder</item>
     <item type="fraction" format="string" name="widget_description">Verander de versterking vanaf je startscherm</item>
@@ -33,8 +32,6 @@
     <item type="fraction" format="string" name="boost_others">Alle andere apps versterken</item>
     <item type="fraction" format="string" name="panel_title">Geluidspaneel en volumeknoppen</item>
     <item type="fraction" format="string" name="vibe_title">Trilpatronen</item>
-    <item type="fraction" format="string" name="voice_title">Stemvervormer</item>
-    <item type="fraction" format="string" name="voice_share">Delen</item>
     <item type="fraction" format="string" name="customize">Deze pagina aanpassen</item>
     <item type="fraction" format="string" name="together_title">Meerdere apps tegelijk afspelen</item>
     <item type="fraction" format="string" name="add_app_plus">+ App toevoegen</item>

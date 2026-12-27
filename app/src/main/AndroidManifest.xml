@@ -9,7 +9,7 @@
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
     <!-- Optional, for the floating button only. Granted by the user in system settings. -->
     <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
-    <!-- Optional, for the loudness check, spectrum bars and voice changer. Asked for when the user starts one. -->
+    <!-- Optional, for the loudness check and spectrum bars. Asked for when the user starts one. -->
     <uses-permission android:name="android.permission.RECORD_AUDIO" />
     <!-- Optional, to find the audio session of every app. Android lets only a computer grant it. -->
     <uses-permission android:name="android.permission.DUMP" tools:ignore="ProtectedPermissions" />
@@ -139,15 +139,7 @@
         <activity android:name=".ShapeActivity" android:exported="false" android:label="@fraction/shape_title" />
         <activity android:name=".NoSoundActivity" android:exported="false" android:label="@fraction/no_sound" />
         <activity android:name=".ChangedActivity" android:exported="false" android:label="@fraction/changed_title" />
-        <activity android:name=".VoiceActivity" android:exported="false" android:label="@fraction/voice_title" />
         <activity android:name=".ToolsActivity" android:exported="false" android:label="@fraction/tools_title" />
-
-        <!-- Hands a recording to the app the user shares it with, and nothing else. -->
-        <provider
-            android:name=".ShareProvider"
-            android:authorities="${applicationId}.share"
-            android:exported="false"
-            android:grantUriPermissions="true" />
 
         <activity android:name=".ScenesActivity" android:exported="false" android:label="@fraction/rules_title" />
         <activity android:name=".RuleDevicesActivity" android:exported="false" android:label="@fraction/devices" />

@@ -13,7 +13,6 @@
     <item type="fraction" format="string" name="band_down">Ubrat pásmo</item>
     <item type="fraction" format="string" name="band_up">Přidat pásmo</item>
     <item type="fraction" format="string" name="presets">Předvolby</item>
-    <item type="fraction" format="string" name="save">Uložit</item>
     <item type="fraction" format="string" name="quieter">Tišeji</item>
     <item type="fraction" format="string" name="louder">Hlasitěji</item>
     <item type="fraction" format="string" name="widget_description">Měňte zesílení z domovské obrazovky</item>
@@ -33,8 +32,6 @@
     <item type="fraction" format="string" name="boost_others">Zesilovat všechny ostatní aplikace</item>
     <item type="fraction" format="string" name="panel_title">Panel zvuku a tlačítka hlasitosti</item>
     <item type="fraction" format="string" name="vibe_title">Vzory vibrací</item>
-    <item type="fraction" format="string" name="voice_title">Měnič hlasu</item>
-    <item type="fraction" format="string" name="voice_share">Sdílet</item>
     <item type="fraction" format="string" name="customize">Přizpůsobit tuto stránku</item>
     <item type="fraction" format="string" name="together_title">Přehrávat více aplikací najednou</item>
     <item type="fraction" format="string" name="add_app_plus">+ Přidat aplikaci</item>

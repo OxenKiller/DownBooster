@@ -13,7 +13,6 @@
     <item type="fraction" format="string" name="band_down">帯域を下げる</item>
     <item type="fraction" format="string" name="band_up">帯域を上げる</item>
     <item type="fraction" format="string" name="presets">プリセット</item>
-    <item type="fraction" format="string" name="save">保存</item>
     <item type="fraction" format="string" name="quieter">小さく</item>
     <item type="fraction" format="string" name="louder">大きく</item>
     <item type="fraction" format="string" name="widget_description">ホーム画面からブーストを変更</item>
@@ -33,8 +32,6 @@
     <item type="fraction" format="string" name="boost_others">他のすべてのアプリをブースト</item>
     <item type="fraction" format="string" name="panel_title">サウンドパネルと音量キー</item>
     <item type="fraction" format="string" name="vibe_title">振動パターン</item>
-    <item type="fraction" format="string" name="voice_title">ボイスチェンジャー</item>
-    <item type="fraction" format="string" name="voice_share">共有</item>
     <item type="fraction" format="string" name="customize">このページをカスタマイズ</item>
     <item type="fraction" format="string" name="together_title">複数のアプリを同時に再生</item>
     <item type="fraction" format="string" name="add_app_plus">+ アプリを追加</item>

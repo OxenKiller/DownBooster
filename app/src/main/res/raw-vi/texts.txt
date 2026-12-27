@@ -12,6 +12,7 @@ Nghe âm khuếch đại
 Âm lượng nội dung
 Giảm %1$s
 Tăng %1$s
+Lưu
 Tên
 Sao chép đường cong
 Dán đường cong
@@ -155,18 +156,10 @@ Bạn chưa lưu mẫu rung nào.
 Khi khuếch đại bật
 Khi khuếch đại tắt
 Khi khuếch đại chạm giới hạn
+Đổi giọng
 Ghi âm
-Dừng ghi
-Hiệu ứng
-Robot
-Trầm
-Cao
-Tiếng vang
-Lo-fi
-%1$s (%2$d:%3$02d)
-Phát
+Chia sẻ
 Đã lưu bản ghi
-Tính năng đổi giọng cần micrô.
 Xóa tất cả bản ghi
 Không thể hoàn tác việc này.
 Phát các mẫu rung bạn tạo.
@@ -870,27 +863,7 @@ Phát bản thứ hai
 Tần số lấy mẫu thường dùng của Android: %1$s
 Tần số mà đầu ra này báo: %1$s
 Số kênh: %1$s
-Phát ngược
-Hiệu ứng thứ hai
 Sắp xếp theo
-Mới nhất trước
-Cũ nhất trước
-Dài nhất trước
-Tạo hiệu ứng riêng
-Vừa chỉnh vừa nghe
-Nghe bản ghi trên cùng
-Độ cao giọng
-Điện thoại cổ
-Lưu thành hiệu ứng của tôi
-Sửa hiệu ứng đã lưu
-Xóa hiệu ứng đã lưu
-Đổi tên hoặc cắt
-Cắt
-Từ
-Đến
-Bản ghi này ngắn quá, không cắt được.
-%1$s (đã cắt)
-%1$.1f s
 Núm xoay đập theo nhạc
 Rung theo âm trầm
 Bạn cứ quay lại với đường cong này

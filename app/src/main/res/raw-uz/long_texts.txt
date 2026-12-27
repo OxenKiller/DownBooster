@@ -42,7 +42,7 @@ Dastur kodi hali internetda eʼlon qilinmagan.
 Kuchaytirish va ekvalayzerni qoʻllaydi, media tovushini oʻzgartiradi.
 Boshqa ilovalardan foydalanayotganingizda kuchaytirishni yoniq saqlaydi.
 Ixtiyoriy. Kuchaytirish boshqaruvini bildirishnomada koʻrsatadi.
-Ixtiyoriy. Faqat tovush sinovi, spektr ustunlari, atrofingizdagi shovqin va ovoz oʻzgartirgich uchun. Tovushni faqat ovoz oʻzgartirgich saqlaydi, u ham faqat “Yozib olish” bosilganda.
+Ixtiyoriy. Faqat tovush sinovi, spektr ustunlari va atrofingizdagi shovqin uchun. Hech qanday tovush saqlanmaydi.
 DownBoosterda internet ruxsati yoʻq, shuning uchun u hech qayerga hech narsa yubora olmaydi.
 Bu telefon ilovalarga suzuvchi tugma koʻrsatishga ruxsat bermaydi.
 Samsung: kuchaytirish notoʻgʻri eshitilsa yoki ishlamasa, Sozlamalar > Tovush va tebranish > Tovush sifati va effektlar boʻlimini oching. Dolby Atmos ni oʻchiring, UHQ yaxshilagich boʻlsa, uni faqat bit uchun sozlang. Sound Assistant ilovasi ham xalaqit berishi mumkin.
@@ -78,9 +78,6 @@ Vaqt chizigʻida chizing: chapdan oʻngga 2 soniya. Bu telefon faqat bir xil kuc
 Bu telefonda tebranish motori yoʻq, naqshlarni chizish mumkin, lekin sezib boʻlmaydi.
 Naqsh toʻldi. U 2 soniya davom etishi mumkin.
 Bular faqat DownBooster uchun. Jiringlash ohangi yoki boshqa ilovalarni oʻzgartirmaydi.
-Ovozingizni yozib oling, effekt tanlang, keyin ijro eting, saqlang yoki ulashing. Bu faqat shu yerda yozilgan ovozlarda ishlaydi, qoʻngʻiroqlarda yoki boshqa ilovalarda emas: Android ularning mikrofonini oʻzgartirishga ruxsat bermaydi.
-Yozib olish amalga oshmadi. Mikrofondan boshqa ilova yoki qoʻngʻiroq foydalanayotgan boʻlishi mumkin.
-Yozuvlar, har biri 3 daqiqagacha, siz ularni yoki ilovani oʻchirib tashlaguningizcha shu ilovada qoladi. Mikrofon faqat yozib olayotganda yoniq.
 Kichik nusxa qanday koʻrinishini koʻrsatadi. Yoqish tugmasi doim yuqorida qoladi.
 Bu yerga qadash uchun Sozlamalar sahifasida sozlamani bosib turing.
 Odatda biri boshlansa, boshqa ilova pauza boʻladi. Bu yerda tanlangan ilovalar boshqalarni toʻxtatmaydi, shuning uchun ikkalasi ham ijroni davom ettiradi.
@@ -270,7 +267,7 @@ Boshqa ilovada intent-ni broadcast sifatida yuboring:\n\nAction: %1$s\nPackage: 
 Yangi kalit yaratish (eskisi ishlamay qoladi)
 Boshqa ilovadan kelgan buyruq ishlamadi: %1$s
 Boshqa ilova notoʻgʻri kalit bilan buyruq yubordi. U rad etildi.
-Ilova boʻyicha tovush, sahnalar, qoidalar, bolalar qulfi, ovoz oʻzgartirgich
+Ilova boʻyicha tovush, sahnalar, qoidalar, bolalar qulfi
 • Yangi tovush vositalari: tovushni nozik sozlang, boʻgʻiq yoki vishillagan tovushni qadamma-qadam tozalang, har quloqqa alohida egri chiziq, aniq nuqtalar va quloqchin tuzatishi.\n\n• Tayyor sozlamalar roʻyxatida koʻproq sozlama, qidiruv, jildlar va ulashish uchun QR kodlar bor.\n\n• Sahnalar va qoidalar tovushni ilova, qurilma yoki vaqtga qarab oʻzgartiradi. Bolalar qulfi kuchaytirishni cheklaydi.\n\n• Sozlamalardagi “Nega tovush yoʻq?” sababni qidirib, yechimga olib boradi.\n\n• Sinov sahifasi diringlashni topadi, Bluetooth kechikishini oʻlchaydi, karnayni sozlaydi va yana koʻp narsa qiladi.\n\n• Uyqu taymeri qoʻshiq tugashini kutishi mumkin. Bildirishnoma, vidjetlar, plitkalar va suzuvchi tugma koʻproq ish qiladi.\n\n• Sozlamalardan qidirish mumkin. Nima qilishini koʻrish uchun bittasini bosib turing. Nuqta siz oʻzgartirganlarni belgilaydi.\n\n• Zaxiralarga parol qoʻyish mumkin va ilova har yangilanishdan oldin sozlamalaringiz nusxasini saqlaydi.\n\n• Yangi: oddiy rejim, oson sozlash, koʻproq mavzular, regulyator va spektr rasmlari hamda kaltakesak.
 Nima qilishini koʻrish uchun sozlamani bosib turing. Nuqta siz oʻzgartirganlarni belgilaydi.
 Saqlash, tiklash, oʻzgarganini koʻrish, asl holi
@@ -422,7 +419,6 @@ Hozircha faqat bitta qurilmaning oʻz tovushi bor. Boshqasini ulab, tovushini o�
 %1$s: bas %2$d%%, sub-bas %3$d%%, surround %4$d%%
 Ishlatilayotgan chiqish va u haqda Android aytadiganlar
 Odatiy chastota telefonning asosiy chiqishiga tegishli. Android ilovalarga Bluetooth aslida qanday chastota yoki sifatda uzatishini aytmaydi.
-Qoldiriladigan qismni tanlang. U yangi yozuv sifatida saqlanadi, asli ham qoladi.
 Ikkalasi ham Kuchaytirish sahifasidagi spektrga ergashadi, shuning uchun ularga u kerak va faqat shu sahifa ochiqligida ishlaydi.
 Uni tayyor sozlama qilib saqlang va bir bosishda qayta toping.
 Buning uchun ikkala telefonga ham internet kerak emas. Kamerasiz ham matnni istagan yoʻlingiz bilan yuborishingiz mumkin.

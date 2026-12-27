@@ -28,7 +28,7 @@ class VibrationActivity : PageActivity() {
         group.addView(canvas)
 
         buttons(group, R.string.vibe_none to { add('0') }, R.string.vibe_low to { add('1') }, R.string.vibe_mid to { add('2') }, R.string.vibe_high to { add('3') })
-        buttons(group, R.string.vibe_try to { Vibes.play(this, canvas.pattern) }, R.string.vibe_clear to ::clear, R.fraction.save to ::save)
+        buttons(group, R.string.vibe_try to { Vibes.play(this, canvas.pattern) }, R.string.vibe_clear to ::clear, R.string.save to ::save)
         button(page, { say(R.string.manage_vibes) }) { choose() }
 
         for (event in Vibes.Event.entries) button(page, {
@@ -73,7 +73,7 @@ class VibrationActivity : PageActivity() {
 
     private fun save() {
         if (canvas.pattern.all { it == '0' }) return toast(R.string.vibe_empty)
-        askName(R.fraction.save, R.string.save_hint) { Vibes.saved += it to canvas.pattern }
+        askName(R.string.save, R.string.save_hint) { Vibes.saved += it to canvas.pattern }
     }
 
     private fun choose() {

@@ -63,7 +63,7 @@ fun PageActivity.readText(title: Int, text: String) {
     Ask(this)
         .setTitle(title)
         .setMessage(text)
-        .setPositiveButton(say(R.fraction.voice_share)) { _, _ -> if (!shareText(text)) message(R.fraction.voice_share, say(R.string.no_share)) }
+        .setPositiveButton(say(R.string.voice_share)) { _, _ -> if (!shareText(text)) message(R.string.voice_share, say(R.string.no_share)) }
         .setNegativeButton(say(R.fraction.close), null)
         .showHere()
 }

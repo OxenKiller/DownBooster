@@ -2,7 +2,7 @@
 
 What became of each idea collected for version 4.7: **313 built** by version 4.8, 3 partly, 2 prepared but not started, 7 not possible or not sensible.
 
-Version 4.9 took 44 of them out again, because they were jokes or not needed. They are marked below.
+Version 4.9 took 50 of them out again, because they were jokes or not needed. They are marked below.
 
 **Built** means that it is in the app or in this repository. It doesn't mean that it was tried on many phones:
 [FEATURES.md](../FEATURES.md) says how things were tested.
@@ -172,12 +172,12 @@ Version 4.9 took 44 of them out again, because they were jokes or not needed. Th
 - 145: Scenes: save boost, EQ and volumes together
 - 146: Lock the panel layout
 - 147: Undo after an accidental large change
-- 148: Live preview while adjusting an effect
-- 149: Save your own voice effects
-- 150: Trim recordings
-- 151: Reverse playback
-- 152: Layer two effects
-- 153: Rename and sort recordings
+- 148: Live preview while adjusting an effect (removed in 4.9)
+- 149: Save your own voice effects (removed in 4.9)
+- 150: Trim recordings (removed in 4.9)
+- 151: Reverse playback (removed in 4.9)
+- 152: Layer two effects (removed in 4.9)
+- 153: Rename and sort recordings (removed in 4.9)
 - 154: Left/right channel check
 - 155: Bluetooth delay test
 - 156: Speaker rattle finder

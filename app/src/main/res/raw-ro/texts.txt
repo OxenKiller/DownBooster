@@ -12,6 +12,7 @@ Ascultă amplificat
 Volum media
 Mai puțin: %1$s
 Mai mult: %1$s
+Salvează
 Nume
 Copiază curba
 Lipește curba
@@ -155,18 +156,10 @@ Nu ai încă modele salvate.
 Când pornește amplificarea
 Când se oprește amplificarea
 Când amplificarea ajunge la limită
+Modificator de voce
 Înregistrează
-Oprește înregistrarea
-Efect
-Robot
-Gros
-Subțire
-Ecou
-Lo-fi
-%1$s (%2$d:%3$02d)
-Redă
+Distribuie
 Înregistrare salvată
-Modificatorul de voce are nevoie de microfon.
 Șterge toate înregistrările
 Acțiunea nu poate fi anulată.
 Redă modelele de vibrație pe care le faci.
@@ -870,27 +863,7 @@ Redare pe: %1$s
 Rata de eșantionare obișnuită a Android: %1$s
 Rate raportate de această ieșire: %1$s
 Numere de canale: %1$s
-Invers
-Al doilea efect
 Sortează după
-Cele mai noi întâi
-Cele mai vechi întâi
-Cele mai lungi întâi
-Creează propriul efect
-Ascultă-l în timp ce îl schimbi
-Ascultă prima înregistrare
-Înălțimea vocii
-Telefon de altădată
-Salvează ca efectul meu
-Schimbă un efect salvat
-Șterge un efect salvat
-Redenumește sau taie
-Taie
-De la
-Până la
-Înregistrarea e prea scurtă pentru a fi tăiată.
-%1$s (tăiată)
-%1$.1f s
 Cadranul pulsează odată cu muzica
 Vibrează odată cu basul
 Revii mereu la curba aceasta

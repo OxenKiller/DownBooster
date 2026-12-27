@@ -47,7 +47,7 @@ object QuickPresets {
             .setMultiChoiceItems(all.map { it.name }.toTypedArray(), BooleanArray(all.size) { all[it].id in keys }) { _, i, on ->
                 if (on) keys += all[i].id else keys -= all[i].id
             }
-            .setPositiveButton(screen.say(R.fraction.save)) { _, _ -> save(keys) }
+            .setPositiveButton(screen.say(R.string.save)) { _, _ -> save(keys) }
             .setNegativeButton(android.R.string.cancel, null)
         with(screen) { dialog.showHere() }
     }

@@ -12,6 +12,7 @@ Güçlendirilmişi dinle
 Medya sesi
 %1$s azalt
 %1$s artır
+Kaydet
 Ad
 Eğriyi kopyala
 Eğriyi yapıştır
@@ -155,18 +156,10 @@ Henüz kayıtlı deseniniz yok.
 Güçlendirme açıldığında
 Güçlendirme kapandığında
 Güçlendirme sınırına ulaştığında
+Ses değiştirici
 Ses kaydet
-Kaydı durdur
-Efekt
-Robot
-Kalın
-İnce
-Yankı
-Lo-fi
-%1$s (%2$d:%3$02d)
-Oynat
+Paylaş
 Kayıt saklandı
-Ses değiştirici için mikrofon gerekir.
 Tüm kayıtları sil
 Bu geri alınamaz.
 Oluşturduğunuz titreşim desenlerini çalar.
@@ -870,27 +863,7 @@ Ses nereye gidiyor
 Android'in olağan örnekleme hızı: %1$s
 Bu çıkışın bildirdiği hızlar: %1$s
 Kanal sayıları: %1$s
-Tersten
-İkinci efekt
 Sırala
-En yeni önce
-En eski önce
-En uzun önce
-Kendi efektinizi yapın
-Değiştirirken dinle
-En üstteki kaydı dinle
-Ses perdesi
-Eski telefon
-Efektim olarak kaydet
-Kayıtlı efekti değiştir
-Kayıtlı efekti sil
-Yeniden adlandır veya kırp
-Kırp
-Başlangıç
-Bitiş
-Bu kayıt kırpmak için çok kısa.
-%1$s (kırpılmış)
-%1$.1f s
 Kadran müzikle birlikte atar
 Basla birlikte titre
 Bu eğriye dönüp duruyorsunuz

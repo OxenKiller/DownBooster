@@ -42,7 +42,7 @@ Codul sursă nu este încă publicat online.
 Aplică amplificarea și egalizatorul și schimbă volumul media.
 Menține amplificarea pornită cât folosești alte aplicații.
 Opțional. Afișează comenzile de amplificare într-o notificare.
-Opțional. Doar pentru testul de sunet, barele de spectru, zgomotul din jurul tău și modificatorul de voce. Doar modificatorul de voce salvează sunet, și numai când apeși Înregistrează.
+Opțional. Doar pentru testul de sunet, barele de spectru și zgomotul din jurul tău. Nu se salvează niciun sunet.
 DownBooster nu are permisiunea pentru internet, deci nu poate trimite nimic nicăieri.
 Acest telefon nu permite aplicațiilor să afișeze butoane flotante.
 Samsung: dacă amplificarea sună greșit sau nu face nimic, deschide Setări > Sunete și vibrații > Calitate sunet și efecte. Oprește Dolby Atmos, iar dacă există un upscaler UHQ, setează-l doar pe creșterea biților. Și aplicația Sound Assistant poate interfera.
@@ -78,9 +78,6 @@ Desenează pe axa timpului: de la stânga la dreapta sunt 2 secunde. Acest telef
 Acest telefon nu are motor de vibrații, deci modelele pot fi desenate, dar nu simțite.
 Modelul e plin. Poate dura 2 secunde.
 Sunt doar pentru DownBooster. Nu schimbă soneria sau alte aplicații.
-Înregistrează-ți vocea, alege un efect, apoi redă, salvează sau distribuie. Funcționează cu înregistrările făcute aici, nu în apeluri sau în alte aplicații: Android nu permite unei aplicații să le schimbe microfonul.
-Înregistrarea a eșuat. Poate altă aplicație sau un apel folosește microfonul.
-Înregistrările rămân în această aplicație, până la 3 minute fiecare, până le ștergi sau elimini aplicația. Microfonul e pornit doar cât înregistrezi.
 Copia mică arată cum va fi. Comutatorul rămâne mereu sus.
 Ține apăsată o setare pe pagina de setări ca să o fixezi aici.
 De obicei o aplicație intră în pauză când pornește alta. Aplicațiile alese aici nu le mai întrerup pe celelalte, deci ambele continuă.
@@ -270,7 +267,7 @@ Permite unei aplicații de automatizare să controleze amplificarea. Doar aplica
 Fă o cheie nouă (cea veche nu mai merge)
 O comandă de la altă aplicație nu a mers: %1$s
 Altă aplicație a trimis o comandă cu cheie greșită. A fost refuzată.
-Volum pe aplicație, scene, reguli, blocare pentru copii, modificator de voce
+Volum pe aplicație, scene, reguli, blocare pentru copii
 • Unelte noi de sunet: reglează fin sunetul, curăță pas cu pas un sunet încărcat sau șuierător, curbe separate pentru fiecare ureche, puncte precise și corecție de căști.\n\n• Lista de presetări are mai multe presetări, căutare, dosare și coduri QR pentru distribuire.\n\n• Scenele și regulile schimbă sunetul după aplicație, dispozitiv sau oră. O blocare pentru copii limitează amplificarea.\n\n• „De ce nu se aude nimic?” din Setări caută motivul și te duce la soluție.\n\n• Pagina Test găsește un zdrăngănit, măsoară întârzierea Bluetooth, reglează difuzorul și multe altele.\n\n• Temporizatorul de somn poate lăsa piesa să se termine. Notificarea, widgeturile, casetele și butonul flotant fac mai multe.\n\n• Poți căuta în setări. Ține apăsată una ca să vezi ce face. Un punct marchează ce ai schimbat.\n\n• Copiile de rezervă pot avea parolă, iar aplicația păstrează o copie a setărilor înaintea fiecărei actualizări.\n\n• Nou: mod simplu, configurare ușoară, mai multe teme, cadrane și imagini de spectru, și o șopârlă.
 Ține apăsată o setare ca să vezi ce face. Un punct marchează ce ai schimbat.
 Salvează, restaurează, vezi schimbările, resetează
@@ -422,7 +419,6 @@ Deocamdată doar un dispozitiv are sunet propriu. Conectează altul și schimbă
 %1$s: bas %2$d%%, sub-bas %3$d%%, surround %4$d%%
 Ieșirea folosită și ce spune Android despre ea
 Rata obișnuită ține de ieșirea principală a telefonului. Android nu spune aplicațiilor la ce rată sau calitate transmite de fapt Bluetooth.
-Alege partea de păstrat. Se salvează ca înregistrare nouă, iar originalul rămâne.
 Ambele urmează spectrul de pe pagina Amplificare, deci au nevoie de el și funcționează doar cât e deschisă pagina aceea.
 Salveaz-o ca presetare și o găsești din nou cu o atingere.
 Niciunul dintre telefoane nu are nevoie de internet pentru asta. Fără cameră, poți trimite textul cum vrei.

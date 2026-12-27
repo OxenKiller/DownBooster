@@ -42,7 +42,7 @@ Kaynak kodu henüz internette yayımlanmadı.
 Güçlendirmeyi ve ekolayzeri uygular, medya sesini değiştirir.
 Siz başka uygulamalar kullanırken güçlendirmeyi açık tutar.
 İsteğe bağlı. Güçlendirme denetimlerini bir bildirimde gösterir.
-İsteğe bağlı. Yalnızca ses testi, spektrum çubukları, çevrenizdeki gürültü ve ses değiştirici için. Yalnızca ses değiştirici ses saklar, o da yalnızca Kaydet'e bastığınızda.
+İsteğe bağlı. Yalnızca ses testi, spektrum çubukları ve çevrenizdeki gürültü için. Hiçbir ses saklanmaz.
 DownBooster'ın internet izni yoktur, bu yüzden hiçbir yere hiçbir şey gönderemez.
 Bu telefon uygulamaların kayan düğme göstermesine izin vermiyor.
 Samsung: güçlendirme bozuk geliyorsa veya hiçbir şey yapmıyorsa Ayarlar > Sesler ve titreşim > Ses kalitesi ve efektler bölümünü açın. Dolby Atmos'u kapatın; UHQ yükseltici varsa yalnızca bit yükseltmeye ayarlayın. Sound Assistant uygulaması da karışabilir.
@@ -78,9 +78,6 @@ Zaman çizgisine çizin: soldan sağa 2 saniyedir. Bu telefon tek güçte titre�
 Bu telefonda titreşim motoru yok; desenler çizilebilir ama hissedilmez.
 Desen dolu. En çok 2 saniye sürebilir.
 Bunlar yalnızca DownBooster içindir. Zil sesinizi veya diğer uygulamaları değiştirmez.
-Sesinizi kaydedin, bir efekt seçin, sonra dinleyin, saklayın veya paylaşın. Burada yapılan kayıtlarda çalışır, aramalarda veya diğer uygulamalarda çalışmaz: Android bir uygulamanın onların mikrofonunu değiştirmesine izin vermez.
-Kayıt başarısız oldu. Mikrofonu başka bir uygulama veya arama kullanıyor olabilir.
-Kayıtlar, siz silene veya uygulamayı kaldırana kadar bu uygulamada kalır; her biri en çok 3 dakikadır. Mikrofon yalnızca kayıt sırasında açıktır.
 Küçük kopya nasıl görüneceğini gösterir. Açma/kapama düğmesi her zaman üstte kalır.
 Bir ayarı buraya sabitlemek için Ayarlar sayfasında basılı tutun.
 Normalde biri başlayınca diğer uygulama duraklar. Burada seçilen uygulamalar artık diğerlerini kesmez, ikisi de çalmaya devam eder.
@@ -270,7 +267,7 @@ Diğer uygulamada intent'i broadcast olarak gönderin:\n\nAction: %1$s\nPackage:
 Yeni anahtar oluştur (eskisi çalışmaz olur)
 Başka bir uygulamadan gelen komut çalışmadı: %1$s
 Başka bir uygulama yanlış anahtarla komut gönderdi. Reddedildi.
-Uygulama başına ses, sahneler, kurallar, çocuk kilidi, ses değiştirici
+Uygulama başına ses, sahneler, kurallar, çocuk kilidi
 • Yeni ses araçları: sese ince ayar yapın, boğuk veya tıslayan sesi adım adım temizleyin, her kulak için ayrı eğri, hassas noktalar ve kulaklık düzeltmesi.\n\n• Hazır ayarlar listesinde daha çok ayar, arama, klasörler ve paylaşmak için QR kodlar var.\n\n• Sahneler ve kurallar sesi uygulama, cihaz veya saate göre değiştirir. Çocuk kilidi güçlendirmeyi sınırlar.\n\n• Ayarlar'daki “Neden ses yok?” nedeni arar ve çözüme götürür.\n\n• Test sayfası zırıltı bulabilir, Bluetooth gecikmesini ölçebilir, hoparlörü ayarlayabilir ve çok daha fazlasını yapabilir.\n\n• Uyku zamanlayıcısı şarkının bitmesini bekleyebilir. Bildirim, widget'lar, kutucuklar ve kayan düğme artık daha fazlasını yapıyor.\n\n• Ayarlarda arama yapılabilir. Ne yaptığını görmek için birine basılı tutun. Nokta, değiştirdiklerinizi gösterir.\n\n• Yedeklere parola konabilir ve uygulama her güncellemeden önce ayarlarınızın bir kopyasını saklar.\n\n• Yeni: basit mod, kolay kurulum, daha çok tema, kadran ve spektrum görüntüsü ve bir kertenkele.
 Ne yaptığını görmek için bir ayara basılı tutun. Nokta, değiştirdiklerinizi gösterir.
 Kaydet, geri yükle, değişiklikleri gör, sıfırla
@@ -422,7 +419,6 @@ Her kulaklık veya hoparlör kendi sesini saklar. Burada ikisini karşılaştır
 %1$s: bas %%%2$d, alt bas %%%3$d, surround %%%4$d
 Kullanılan çıkış ve Android'in onun hakkında söyledikleri
 Olağan hız telefonun ana çıkışına aittir. Android, Bluetooth'un gerçekte hangi hız veya kaliteyle gönderdiğini uygulamalara söylemez.
-Tutulacak bölümü seçin. Yeni bir kayıt olarak saklanır, orijinal de kalır.
 İkisi de Güçlendirme sayfasındaki spektrumu izler; bu yüzden ona ihtiyaç duyar ve yalnızca o sayfa açıkken çalışır.
 Hazır ayar olarak kaydedin, tek dokunuşla yeniden bulun.
 Bunun için iki telefonun da internete ihtiyacı yok. Kamera olmadan da metni istediğiniz yolla gönderebilirsiniz.

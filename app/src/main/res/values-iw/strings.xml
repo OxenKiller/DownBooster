@@ -13,7 +13,6 @@
     <item type="fraction" format="string" name="band_down">הנמכת התחום</item>
     <item type="fraction" format="string" name="band_up">הגברת התחום</item>
     <item type="fraction" format="string" name="presets">הגדרות מוכנות</item>
-    <item type="fraction" format="string" name="save">שמירה</item>
     <item type="fraction" format="string" name="quieter">חלש יותר</item>
     <item type="fraction" format="string" name="louder">חזק יותר</item>
     <item type="fraction" format="string" name="widget_description">שינוי ההגברה ממסך הבית</item>
@@ -33,8 +32,6 @@
     <item type="fraction" format="string" name="boost_others">הגברת כל שאר האפליקציות</item>
     <item type="fraction" format="string" name="panel_title">לוח צליל ולחצני עוצמה</item>
     <item type="fraction" format="string" name="vibe_title">דפוסי רטט</item>
-    <item type="fraction" format="string" name="voice_title">משנה קול</item>
-    <item type="fraction" format="string" name="voice_share">שיתוף</item>
     <item type="fraction" format="string" name="customize">התאמה אישית של הדף</item>
     <item type="fraction" format="string" name="together_title">ניגון כמה אפליקציות יחד</item>
     <item type="fraction" format="string" name="add_app_plus">+ הוספת אפליקציה</item>

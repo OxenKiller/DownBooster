@@ -13,7 +13,6 @@
     <item type="fraction" format="string" name="band_down">Bandı kıs</item>
     <item type="fraction" format="string" name="band_up">Bandı aç</item>
     <item type="fraction" format="string" name="presets">Hazır ayarlar</item>
-    <item type="fraction" format="string" name="save">Kaydet</item>
     <item type="fraction" format="string" name="quieter">Daha sessiz</item>
     <item type="fraction" format="string" name="louder">Daha yüksek</item>
     <item type="fraction" format="string" name="widget_description">Güçlendirmeyi ana ekrandan değiştirin</item>
@@ -33,8 +32,6 @@
     <item type="fraction" format="string" name="boost_others">Diğer tüm uygulamaları güçlendir</item>
     <item type="fraction" format="string" name="panel_title">Ses paneli ve ses tuşları</item>
     <item type="fraction" format="string" name="vibe_title">Titreşim desenleri</item>
-    <item type="fraction" format="string" name="voice_title">Ses değiştirici</item>
-    <item type="fraction" format="string" name="voice_share">Paylaş</item>
     <item type="fraction" format="string" name="customize">Bu sayfayı özelleştir</item>
     <item type="fraction" format="string" name="together_title">Birden çok uygulamayı aynı anda çal</item>
     <item type="fraction" format="string" name="add_app_plus">+ Uygulama ekle</item>

@@ -13,7 +13,6 @@
     <item type="fraction" format="string" name="band_down">Bajar la banda</item>
     <item type="fraction" format="string" name="band_up">Subir la banda</item>
     <item type="fraction" format="string" name="presets">Preajustes</item>
-    <item type="fraction" format="string" name="save">Guardar</item>
     <item type="fraction" format="string" name="quieter">Más bajo</item>
     <item type="fraction" format="string" name="louder">Más fuerte</item>
     <item type="fraction" format="string" name="widget_description">Cambia el refuerzo desde la pantalla de inicio</item>
@@ -33,8 +32,6 @@
     <item type="fraction" format="string" name="boost_others">Reforzar las demás apps</item>
     <item type="fraction" format="string" name="panel_title">Panel de sonido y teclas de volumen</item>
     <item type="fraction" format="string" name="vibe_title">Patrones de vibración</item>
-    <item type="fraction" format="string" name="voice_title">Cambiador de voz</item>
-    <item type="fraction" format="string" name="voice_share">Enviar</item>
     <item type="fraction" format="string" name="customize">Personalizar esta página</item>
     <item type="fraction" format="string" name="together_title">Reproducir varias apps a la vez</item>
     <item type="fraction" format="string" name="add_app_plus">+ Añadir app</item>

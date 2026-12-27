@@ -544,7 +544,6 @@ open class MainActivity : ExtrasPage() {
             button(tools, { say(R.fraction.apps_title) }) { open(AppsActivity::class.java) }
             button(tools, { say(R.fraction.together_title) }) { open(TogetherActivity::class.java) }
             button(tools, { say(R.fraction.rules_title) }) { RuleGuard.ask(this) { open(ScenesActivity::class.java) } }
-            button(tools, { say(R.fraction.voice_title) }) { open(VoiceActivity::class.java) }
             // Usually they are on the Test page.
             val sounds = button(tools, { say(R.fraction.tools_title) }) { open(ToolsActivity::class.java) }
             update(tools) { sounds.visibility = if (Tab.CHECK in wantedTabs && !searching) View.GONE else View.VISIBLE }
@@ -742,6 +741,7 @@ open class MainActivity : ExtrasPage() {
         val intent = Intent(action).addCategory(Intent.CATEGORY_OPENABLE).setType(type)
         if (code == EXPORT) intent.putExtra(Intent.EXTRA_TITLE, "downbooster-presets.json")
         if (code == SAVE || code == SAVE_LOCKED) intent.putExtra(Intent.EXTRA_TITLE, "downbooster-settings.json")
+        if (code == RECORDINGS) intent.putExtra(Intent.EXTRA_TITLE, "downbooster-recordings.zip")
         try {
             startActivityForResult(intent, code)
         } catch (e: ActivityNotFoundException) {

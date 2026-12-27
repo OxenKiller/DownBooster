@@ -42,7 +42,7 @@ Kode sumber belum diterbitkan secara online.
 Menerapkan penguatan dan ekualiser, serta mengubah volume media.
 Menjaga penguatan tetap aktif saat Anda memakai aplikasi lain.
 Opsional. Menampilkan kontrol penguatan di notifikasi.
-Opsional. Hanya untuk tes suara, bilah spektrum, kebisingan di sekitar Anda, dan pengubah suara. Hanya pengubah suara yang menyimpan suara, dan hanya saat Anda menekan Rekam.
+Opsional. Hanya untuk tes suara, bilah spektrum, dan kebisingan di sekitar Anda. Tidak ada suara yang disimpan.
 DownBooster tidak punya izin internet, jadi tidak bisa mengirim apa pun ke mana pun.
 Ponsel ini tidak mengizinkan aplikasi menampilkan tombol mengambang.
 Samsung: jika penguatan terdengar aneh atau tidak berpengaruh, buka Pengaturan > Suara dan getaran > Kualitas suara dan efek. Matikan Dolby Atmos, dan jika ada UHQ upscaler, setel hanya ke peningkatan bit. Aplikasi Sound Assistant juga bisa mengganggu.
@@ -78,9 +78,6 @@ Gambar di garis waktu: kiri ke kanan adalah 2 detik. Ponsel ini hanya bergetar d
 Ponsel ini tidak punya motor getar, jadi pola bisa digambar tetapi tidak terasa.
 Pola sudah penuh. Lamanya bisa 2 detik.
 Ini hanya untuk DownBooster. Nada dering dan aplikasi lain tidak berubah.
-Rekam suara Anda, pilih efek, lalu putar, simpan, atau bagikan. Berfungsi untuk rekaman yang dibuat di sini, bukan di panggilan atau aplikasi lain: Android tidak mengizinkan aplikasi mengubah mikrofon mereka.
-Perekaman gagal. Mungkin aplikasi lain atau panggilan sedang memakai mikrofon.
-Rekaman tetap di aplikasi ini, masing-masing sampai 3 menit, sampai Anda menghapusnya atau mencopot aplikasi. Mikrofon hanya aktif saat Anda merekam.
 Salinan kecil menunjukkan hasilnya. Sakelar utama selalu berada di atas.
 Tahan sebuah pengaturan di halaman Pengaturan untuk menyematkannya di sini.
 Biasanya satu aplikasi berhenti saat yang lain mulai. Aplikasi yang dipilih di sini tidak lagi menyela yang lain, jadi keduanya terus memutar.
@@ -270,7 +267,7 @@ Di aplikasi lain, kirim intent sebagai broadcast:\n\nAction: %1$s\nPackage: %2$s
 Buat kunci baru (yang lama tidak berlaku lagi)
 Perintah dari aplikasi lain gagal: %1$s
 Aplikasi lain mengirim perintah dengan kunci yang salah. Perintah ditolak.
-Volume per aplikasi, skenario, aturan, kunci anak, pengubah suara
+Volume per aplikasi, skenario, aturan, kunci anak
 • Alat suara baru: setel suara dengan teliti, bersihkan suara keruh atau mendesis langkah demi langkah, kurva terpisah untuk tiap telinga, titik presisi, dan koreksi headphone.\n\n• Daftar Preset punya lebih banyak preset, pencarian, folder, dan kode QR untuk membagikannya.\n\n• Skenario dan aturan mengubah suara menurut aplikasi, perangkat, atau waktu. Kunci anak membatasi penguatan.\n\n• “Mengapa tidak ada suara?” di Setelan mencari penyebabnya dan menuntun Anda ke perbaikannya.\n\n• Halaman Tes bisa mencari bunyi getar, mengukur penundaan Bluetooth, menyetel speaker, dan banyak lagi.\n\n• Timer tidur bisa menunggu lagu selesai. Notifikasi, widget, ubin, dan tombol mengambang bisa berbuat lebih banyak.\n\n• Setelan bisa dicari. Tahan salah satu untuk melihat fungsinya. Titik menandai yang Anda ubah.\n\n• Cadangan bisa diberi kata sandi, dan aplikasi menyimpan salinan setelan Anda sebelum tiap pembaruan.\n\n• Baru: mode sederhana, pengaturan mudah, lebih banyak tema, putaran dan gambar spektrum, serta seekor kadal.
 Tahan setelan untuk melihat fungsinya. Titik menandai yang Anda ubah.
 Simpan, pulihkan, lihat perubahan, atur ulang
@@ -422,7 +419,6 @@ Sejauh ini hanya satu perangkat yang punya suara sendiri. Sambungkan perangkat l
 %1$s: bass %2$d%%, sub-bass %3$d%%, surround %4$d%%
 Keluaran yang dipakai dan keterangan Android tentangnya
 Sample rate biasa adalah milik keluaran utama ponsel. Android tidak memberi tahu aplikasi pada rate atau kualitas berapa Bluetooth sebenarnya mengirim.
-Pilih bagian yang dipertahankan. Bagian itu disimpan sebagai rekaman baru, dan yang asli tetap ada.
 Keduanya mengikuti spektrum di halaman Penguat, jadi memerlukannya dan hanya berfungsi saat halaman itu terbuka.
 Simpan sebagai preset, dan Anda bisa menemukannya lagi dengan satu ketukan.
 Kedua ponsel tidak memerlukan internet untuk ini. Tanpa kamera, Anda bisa mengirim teksnya dengan cara apa pun.

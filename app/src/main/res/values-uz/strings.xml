@@ -13,7 +13,6 @@
     <item type="fraction" format="string" name="band_down">Chastotani pasaytirish</item>
     <item type="fraction" format="string" name="band_up">Chastotani koʻtarish</item>
     <item type="fraction" format="string" name="presets">Tayyor sozlamalar</item>
-    <item type="fraction" format="string" name="save">Saqlash</item>
     <item type="fraction" format="string" name="quieter">Pastroq</item>
     <item type="fraction" format="string" name="louder">Balandroq</item>
     <item type="fraction" format="string" name="widget_description">Kuchaytirishni bosh ekrandan oʻzgartiring</item>
@@ -33,8 +32,6 @@
     <item type="fraction" format="string" name="boost_others">Qolgan barcha ilovalarni kuchaytirish</item>
     <item type="fraction" format="string" name="panel_title">Tovush paneli va tovush tugmalari</item>
     <item type="fraction" format="string" name="vibe_title">Tebranish naqshlari</item>
-    <item type="fraction" format="string" name="voice_title">Ovoz oʻzgartirgich</item>
-    <item type="fraction" format="string" name="voice_share">Ulashish</item>
     <item type="fraction" format="string" name="customize">Bu sahifani moslash</item>
     <item type="fraction" format="string" name="together_title">Bir nechta ilovani birga ijro etish</item>
     <item type="fraction" format="string" name="add_app_plus">+ Ilova qoʻshish</item>

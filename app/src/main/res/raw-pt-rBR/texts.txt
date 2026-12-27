@@ -12,6 +12,7 @@ Ouvir com reforço
 Volume de mídia
 Menos %1$s
 Mais %1$s
+Salvar
 Nome
 Copiar curva
 Colar curva
@@ -155,18 +156,10 @@ Você ainda não tem padrões salvos.
 Quando o reforço liga
 Quando o reforço desliga
 Quando o reforço chega ao limite
+Modificador de voz
 Gravar
-Parar gravação
-Efeito
-Robô
-Grave
-Aguda
-Eco
-Lo-fi
-%1$s (%2$d:%3$02d)
-Reproduzir
+Compartilhar
 Gravação salva
-O modificador de voz precisa do microfone.
 Excluir todas as gravações
 Isto não pode ser desfeito.
 Reproduz os padrões de vibração que você cria.
@@ -870,27 +863,7 @@ Tocando em: %1$s
 Taxa de amostragem usual do Android: %1$s
 Taxas que esta saída informa: %1$s
 Números de canais: %1$s
-Ao contrário
-Segundo efeito
 Ordenar por
-Mais recentes primeiro
-Mais antigas primeiro
-Mais longas primeiro
-Crie seu próprio efeito
-Ouvir enquanto muda
-Ouvir a gravação do topo
-Altura da voz
-Telefone antigo
-Salvar como meu efeito
-Mudar um efeito salvo
-Excluir um efeito salvo
-Renomear ou cortar
-Cortar
-De
-Até
-Esta gravação é curta demais para cortar.
-%1$s (cortada)
-%1$.1f s
 O dial pulsa com a música
 Vibrar com os graves
 Você sempre volta a esta curva

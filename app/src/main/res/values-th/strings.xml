@@ -13,7 +13,6 @@
     <item type="fraction" format="string" name="band_down">ลดย่านเสียง</item>
     <item type="fraction" format="string" name="band_up">เพิ่มย่านเสียง</item>
     <item type="fraction" format="string" name="presets">ค่าสำเร็จรูป</item>
-    <item type="fraction" format="string" name="save">บันทึก</item>
     <item type="fraction" format="string" name="quieter">เบาลง</item>
     <item type="fraction" format="string" name="louder">ดังขึ้น</item>
     <item type="fraction" format="string" name="widget_description">เปลี่ยนการเร่งเสียงจากหน้าจอหลัก</item>
@@ -33,8 +32,6 @@
     <item type="fraction" format="string" name="boost_others">เร่งเสียงแอปอื่นทั้งหมด</item>
     <item type="fraction" format="string" name="panel_title">แผงเสียงและปุ่มปรับระดับเสียง</item>
     <item type="fraction" format="string" name="vibe_title">รูปแบบการสั่น</item>
-    <item type="fraction" format="string" name="voice_title">ตัวเปลี่ยนเสียงพูด</item>
-    <item type="fraction" format="string" name="voice_share">แชร์</item>
     <item type="fraction" format="string" name="customize">ปรับแต่งหน้านี้</item>
     <item type="fraction" format="string" name="together_title">เล่นหลายแอปพร้อมกัน</item>
     <item type="fraction" format="string" name="add_app_plus">+ เพิ่มแอป</item>

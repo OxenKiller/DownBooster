@@ -13,7 +13,6 @@
     <item type="fraction" format="string" name="band_down">بینڈ کم کریں</item>
     <item type="fraction" format="string" name="band_up">بینڈ بڑھائیں</item>
     <item type="fraction" format="string" name="presets">پری سیٹس</item>
-    <item type="fraction" format="string" name="save">محفوظ کریں</item>
     <item type="fraction" format="string" name="quieter">آہستہ</item>
     <item type="fraction" format="string" name="louder">تیز</item>
     <item type="fraction" format="string" name="widget_description">ہوم اسکرین سے بوسٹ بدلیں</item>
@@ -33,8 +32,6 @@
     <item type="fraction" format="string" name="boost_others">باقی تمام ایپس بوسٹ کریں</item>
     <item type="fraction" format="string" name="panel_title">ساؤنڈ پینل اور والیوم بٹن</item>
     <item type="fraction" format="string" name="vibe_title">تھرتھراہٹ کے نمونے</item>
-    <item type="fraction" format="string" name="voice_title">آواز بدلیں</item>
-    <item type="fraction" format="string" name="voice_share">شیئر کریں</item>
     <item type="fraction" format="string" name="customize">یہ صفحہ اپنی مرضی سے بنائیں</item>
     <item type="fraction" format="string" name="together_title">ایک ساتھ کئی ایپس چلائیں</item>
     <item type="fraction" format="string" name="add_app_plus">+ ایپ شامل کریں</item>

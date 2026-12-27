@@ -13,7 +13,6 @@
     <item type="fraction" format="string" name="band_down">Smanji opseg</item>
     <item type="fraction" format="string" name="band_up">Pojačaj opseg</item>
     <item type="fraction" format="string" name="presets">Gotova podešavanja</item>
-    <item type="fraction" format="string" name="save">Sačuvaj</item>
     <item type="fraction" format="string" name="quieter">Tiše</item>
     <item type="fraction" format="string" name="louder">Glasnije</item>
     <item type="fraction" format="string" name="widget_description">Menjajte pojačanje sa početnog ekrana</item>
@@ -33,8 +32,6 @@
     <item type="fraction" format="string" name="boost_others">Pojačaj sve ostale aplikacije</item>
     <item type="fraction" format="string" name="panel_title">Panel zvuka i tasteri za jačinu</item>
     <item type="fraction" format="string" name="vibe_title">Obrasci vibracije</item>
-    <item type="fraction" format="string" name="voice_title">Menjač glasa</item>
-    <item type="fraction" format="string" name="voice_share">Podeli</item>
     <item type="fraction" format="string" name="customize">Prilagodi ovu stranicu</item>
     <item type="fraction" format="string" name="together_title">Više aplikacija istovremeno</item>
     <item type="fraction" format="string" name="add_app_plus">+ Dodaj aplikaciju</item>

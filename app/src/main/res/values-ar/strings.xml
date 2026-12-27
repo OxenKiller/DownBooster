@@ -13,7 +13,6 @@
     <item type="fraction" format="string" name="band_down">خفض النطاق</item>
     <item type="fraction" format="string" name="band_up">رفع النطاق</item>
     <item type="fraction" format="string" name="presets">الإعدادات المسبقة</item>
-    <item type="fraction" format="string" name="save">حفظ</item>
     <item type="fraction" format="string" name="quieter">أهدأ</item>
     <item type="fraction" format="string" name="louder">أعلى</item>
     <item type="fraction" format="string" name="widget_description">غيّر التعزيز من الشاشة الرئيسية</item>
@@ -33,8 +32,6 @@
     <item type="fraction" format="string" name="boost_others">تعزيز كل التطبيقات الأخرى</item>
     <item type="fraction" format="string" name="panel_title">لوحة الصوت وأزرار الصوت</item>
     <item type="fraction" format="string" name="vibe_title">أنماط الاهتزاز</item>
-    <item type="fraction" format="string" name="voice_title">مغيّر الصوت</item>
-    <item type="fraction" format="string" name="voice_share">مشاركة</item>
     <item type="fraction" format="string" name="customize">تخصيص هذه الصفحة</item>
     <item type="fraction" format="string" name="together_title">تشغيل عدة تطبيقات معًا</item>
     <item type="fraction" format="string" name="add_app_plus">+ إضافة تطبيق</item>

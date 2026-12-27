@@ -42,7 +42,7 @@ Kod źródłowy nie jest jeszcze opublikowany w internecie.
 Stosuje wzmocnienie i korektor oraz zmienia głośność multimediów.
 Utrzymuje wzmocnienie, gdy używasz innych aplikacji.
 Opcjonalne. Pokazuje sterowanie wzmocnieniem w powiadomieniu.
-Opcjonalne. Tylko do testu dźwięku, słupków widma, hałasu wokół ciebie i zmieniacza głosu. Dźwięk zapisuje tylko zmieniacz głosu i tylko wtedy, gdy naciśniesz Nagraj.
+Opcjonalne. Tylko do testu dźwięku, słupków widma i hałasu wokół ciebie. Żaden dźwięk nie jest zapisywany.
 DownBooster nie ma uprawnienia do internetu, więc nie może niczego nigdzie wysłać.
 Ten telefon nie pozwala aplikacjom na pływające przyciski.
 Samsung: jeśli wzmocnienie brzmi źle lub nic nie robi, otwórz Ustawienia > Dźwięk i wibracja > Jakość dźwięku i efekty. Wyłącz Dolby Atmos, a jeśli jest skalowanie UHQ, ustaw tylko skalowanie bitów. Aplikacja Sound Assistant też może przeszkadzać.
@@ -78,9 +78,6 @@ Rysuj na osi czasu: od lewej do prawej to 2 sekundy. Ten telefon wibruje tylko z
 Ten telefon nie ma silnika wibracji, więc wzory można rysować, ale nie poczuć.
 Wzór jest pełny. Może trwać 2 sekundy.
 Dotyczą tylko DownBooster. Nie zmieniają dzwonka ani innych aplikacji.
-Nagraj głos, wybierz efekt, a potem odtwórz, zapisz lub udostępnij. Działa z nagraniami zrobionymi tutaj, nie w rozmowach ani innych aplikacjach: Android nie pozwala aplikacji zmieniać ich mikrofonu.
-Nagrywanie nie powiodło się. Mikrofonu może używać inna aplikacja lub połączenie.
-Nagrania zostają w tej aplikacji, do 3 minut każde, dopóki ich nie usuniesz lub nie odinstalujesz aplikacji. Mikrofon działa tylko podczas nagrywania.
 Mała kopia pokazuje, jak to będzie wyglądać. Włącznik zawsze zostaje u góry.
 Przytrzymaj ustawienie na stronie ustawień, aby je tu przypiąć.
 Zwykle jedna aplikacja milknie, gdy zaczyna grać inna. Wybrane tu aplikacje nie przerywają już innym, więc obie grają dalej.
@@ -270,7 +267,7 @@ W drugiej aplikacji wyślij intent jako broadcast:\n\nAction: %1$s\nPackage: %2$
 Nowy klucz (stary przestanie działać)
 Polecenie z innej aplikacji nie zadziałało: %1$s
 Inna aplikacja wysłała polecenie ze złym kluczem. Odrzucono.
-Głośność aplikacji, sceny, reguły, blokada, głos
+Głośność aplikacji, sceny, reguły, blokada
 • Nowe narzędzia dźwięku: dostrajanie, czyszczenie mętnego lub syczącego dźwięku krok po kroku, osobne krzywe dla każdego ucha, precyzyjne punkty i korekcja słuchawek.\n\n• Lista presetów ma więcej presetów, wyszukiwanie, foldery i kody QR do udostępniania.\n\n• Sceny i reguły zmieniają dźwięk wg aplikacji, urządzenia lub pory dnia. Blokada rodzicielska ogranicza wzmocnienie.\n\n• „Dlaczego nie ma dźwięku?” w Ustawieniach szuka powodu i prowadzi do rozwiązania.\n\n• Strona Test potrafi znaleźć brzęczenie, zmierzyć opóźnienie Bluetooth, dostroić głośnik i dużo więcej.\n\n• Wyłącznik czasowy może poczekać na koniec utworu. Powiadomienie, widżety, kafelki i pływający przycisk potrafią więcej.\n\n• W ustawieniach można szukać. Przytrzymaj, by zobaczyć, co robi. Kropka oznacza twoje zmiany.\n\n• Kopie zapasowe mogą mieć hasło, a aplikacja przed każdą aktualizacją zachowuje kopię ustawień.\n\n• Nowość: tryb prosty, łatwa konfiguracja, więcej motywów, pokręteł i obrazów widma oraz jaszczurka.
 Przytrzymaj ustawienie, by zobaczyć, co robi. Kropka oznacza zmiany.
 Zapisz, przywróć, zobacz zmiany, zresetuj
@@ -422,7 +419,6 @@ Na razie tylko jedno urządzenie ma własny dźwięk. Podłącz inne i zmień je
 %1$s: basy %2$d%%, subbas %3$d%%, surround %4$d%%
 Używane wyjście i co mówi o nim Android
 Zwykła częstotliwość dotyczy głównego wyjścia telefonu. Android nie mówi aplikacjom, z jaką częstotliwością i jakością naprawdę wysyła Bluetooth.
-Wybierz część do zachowania. Zapisze się jako nowe nagranie, a oryginał zostanie.
 Oba śledzą widmo na stronie Wzmocnienie, więc go potrzebują i działają tylko, gdy ta strona jest otwarta.
 Zapisz to jako preset, a znajdziesz to jednym dotknięciem.
 Żaden telefon nie potrzebuje do tego internetu. Bez aparatu możesz wysłać tekst, jak chcesz.

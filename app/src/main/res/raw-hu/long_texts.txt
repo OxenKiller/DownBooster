@@ -42,7 +42,7 @@ A forráskód még nincs közzétéve az interneten.
 Alkalmazza az erősítést és a hangszínszabályzót, és módosítja a médiahangerőt.
 Bekapcsolva tartja az erősítést, amíg más alkalmazásokat használsz.
 Nem kötelező. Értesítésben mutatja az erősítés vezérlőit.
-Nem kötelező. Csak a hangteszthez, a spektrumsávokhoz, a környezeti zajhoz és a hangváltoztatóhoz. Csak a hangváltoztató ment hangot, és csak akkor, ha megnyomod a Felvétel gombot.
+Nem kötelező. Csak a hangteszthez, a spektrumsávokhoz és a környezeti zajhoz. Semmilyen hangot nem ment.
 A DownBoosternek nincs internetengedélye, ezért sehová sem tud semmit küldeni.
 Ez a telefon nem engedi az alkalmazásoknak a lebegő gombokat.
 Samsung: ha az erősítés rosszul szól vagy nincs hatása, nyisd meg: Beállítások > Hangok és rezgés > Hangminőség és effektusok. Kapcsold ki a Dolby Atmost, és ha van UHQ felskálázó, állítsd csak bitfelskálázásra. A Sound Assistant alkalmazás is zavarhatja.
@@ -78,9 +78,6 @@ Rajzolj az idővonalra: balról jobbra 2 másodperc. Ez a telefon csak egyféle 
 Ebben a telefonban nincs rezgőmotor, így a minták megrajzolhatók, de nem érezhetők.
 A minta megtelt. Legfeljebb 2 másodperces lehet.
 Ezek csak a DownBoosterre vonatkoznak. Nem módosítják a csengőhangot vagy más alkalmazásokat.
-Vedd fel a hangod, válassz effektet, majd játszd le, mentsd vagy oszd meg. Az itt készült felvételeken működik, hívásokon és más alkalmazásokban nem: az Android nem engedi, hogy egy alkalmazás módosítsa mások mikrofonját.
-A felvétel nem sikerült. Lehet, hogy egy másik alkalmazás vagy hívás használja a mikrofont.
-A felvételek ebben az alkalmazásban maradnak, egyenként legfeljebb 3 percesek, amíg nem törlöd őket vagy az alkalmazást. A mikrofon csak felvétel közben van bekapcsolva.
 A kis másolat mutatja, hogyan fog kinézni. A be- és kikapcsoló mindig felül marad.
 Tarts nyomva egy beállítást a Beállítások oldalon, hogy ide kitűzd.
 Általában az egyik alkalmazás szünetel, ha elindul egy másik. Az itt kiválasztottak nem szakítják meg a többit, így mindkettő szól tovább.
@@ -270,7 +267,7 @@ A másik appban küldj egy intentet broadcastként:\n\nAction: %1$s\nPackage: %2
 Új kulcs készítése (a régi nem működik tovább)
 Egy másik app parancsa nem sikerült: %1$s
 Egy másik app rossz kulccsal küldött parancsot. El lett utasítva.
-Hangerő appokként, jelenetek, szabályok, gyerekzár, hangváltoztató
+Hangerő appokként, jelenetek, szabályok, gyerekzár
 • Új hangeszközök: a hang finomhangolása, a tompa vagy sziszegő hang javítása lépésről lépésre, külön görbe mindkét fülre, pontos pontok és fejhallgató-korrekció.\n\n• A Hangzások listában több hangzás, keresés, mappák és megosztáshoz QR-kódok vannak.\n\n• A jelenetek és szabályok app, eszköz vagy napszak szerint módosítják a hangot. A gyerekzár korlátozza az erősítést.\n\n• A Beállítások „Miért nincs hang?” pontja megkeresi az okot, és elvezet a megoldáshoz.\n\n• A Teszt oldal megtalálhatja a zörgést, megméri a Bluetooth-késést, behangolja a hangszórót, és még sok mást tud.\n\n• Az elalvási időzítő megvárhatja a szám végét. Az értesítés, a modulok, a csempék és a lebegő gomb többet tud.\n\n• A beállításokban lehet keresni. Tartsd nyomva valamelyiket, és megtudod, mit csinál. Pont jelöli, amit módosítottál.\n\n• A biztonsági mentés lehet jelszavas, és az app minden frissítés előtt megőrzi a beállításaid másolatát.\n\n• Új: egyszerű mód, egyszerű beállítás, több téma, tárcsa és spektrumkép, valamint egy gyík.
 Tarts nyomva egy beállítást, és megtudod, mit csinál. Pont jelöli, amit módosítottál.
 Mentés, visszaállítás, módosítások, alaphelyzet
@@ -422,7 +419,6 @@ Eddig csak egy eszköznek van saját hangja. Csatlakoztass még egyet, és módo
 %1$s: basszus %2$d%%, mélybasszus %3$d%%, térhatás %4$d%%
 A használt kimenet, és amit az Android elárul róla
 A szokásos frekvencia a telefon fő kimenetéé. Az Android nem árulja el az appoknak, milyen frekvenciával vagy minőségben küld valójában a Bluetooth.
-Válaszd ki a megtartandó részt. Új felvételként mentődik, az eredeti megmarad.
 Mindkettő az Erősítés oldal spektrumát követi, ezért szükségük van rá, és csak akkor működnek, ha az az oldal nyitva van.
 Mentsd el hangzásként, és egy koppintással újra megtalálod.
 Ehhez egyik telefonnak sem kell internet. Kamera nélkül a szöveget úgy küldheted el, ahogy akarod.

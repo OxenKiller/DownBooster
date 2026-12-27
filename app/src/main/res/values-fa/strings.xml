@@ -13,7 +13,6 @@
     <item type="fraction" format="string" name="band_down">کم کردن باند</item>
     <item type="fraction" format="string" name="band_up">زیاد کردن باند</item>
     <item type="fraction" format="string" name="presets">پیش‌تنظیم‌ها</item>
-    <item type="fraction" format="string" name="save">ذخیره</item>
     <item type="fraction" format="string" name="quieter">آرام‌تر</item>
     <item type="fraction" format="string" name="louder">بلندتر</item>
     <item type="fraction" format="string" name="widget_description">تقویت را از صفحهٔ اصلی تغییر دهید</item>
@@ -33,8 +32,6 @@
     <item type="fraction" format="string" name="boost_others">تقویت همهٔ برنامه‌های دیگر</item>
     <item type="fraction" format="string" name="panel_title">پنل صدا و دکمه‌های صدا</item>
     <item type="fraction" format="string" name="vibe_title">الگوهای لرزش</item>
-    <item type="fraction" format="string" name="voice_title">تغییر صدا</item>
-    <item type="fraction" format="string" name="voice_share">هم‌رسانی</item>
     <item type="fraction" format="string" name="customize">شخصی‌سازی این صفحه</item>
     <item type="fraction" format="string" name="together_title">پخش هم‌زمان چند برنامه</item>
     <item type="fraction" format="string" name="add_app_plus">+ افزودن برنامه</item>

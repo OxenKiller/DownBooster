@@ -12,6 +12,7 @@ Dengar dikuatkan
 Kelantangan media
 Kurangkan %1$s
 Tambah %1$s
+Simpan
 Nama
 Salin lengkung
 Tampal lengkung
@@ -155,18 +156,10 @@ Anda belum menyimpan sebarang corak.
 Apabila penguat hidup
 Apabila penguat mati
 Apabila penguatan mencapai hadnya
+Penukar suara
 Rakam
-Henti merakam
-Kesan
-Robot
-Garau
-Nyaring
-Gema
-Lo-fi
-%1$s (%2$d:%3$02d)
-Main
+Kongsi
 Rakaman disimpan
-Penukar suara memerlukan mikrofon.
 Padam semua rakaman
 Ini tidak boleh dibuat asal.
 Memainkan corak getaran yang anda buat.
@@ -870,27 +863,7 @@ Dimainkan pada: %1$s
 Kadar sampel biasa Android: %1$s
 Kadar yang dilaporkan output ini: %1$s
 Bilangan saluran: %1$s
-Songsang
-Kesan kedua
 Isih mengikut
-Terbaharu dahulu
-Terlama dahulu
-Terpanjang dahulu
-Buat kesan sendiri
-Dengar sambil mengubahnya
-Dengar rakaman teratas
-Ketinggian suara
-Telefon lama
-Simpan sebagai kesan saya
-Ubah kesan disimpan
-Padam kesan disimpan
-Namakan semula atau potong
-Potong
-Dari
-Hingga
-Rakaman ini terlalu pendek untuk dipotong.
-%1$s (dipotong)
-%1$.1f s
 Dail berdenyut mengikut muzik
 Bergetar mengikut bes
 Anda asyik kembali kepada lengkung ini

@@ -42,7 +42,7 @@ De broncode staat nog niet online.
 Past de versterking en equalizer toe en verandert het mediavolume.
 Houdt de versterking aan terwijl je andere apps gebruikt.
 Optioneel. Toont de versterkingsknoppen in een melding.
-Optioneel. Alleen voor de geluidstest, de spectrumbalken, het lawaai om je heen en de stemvervormer. Alleen de stemvervormer slaat geluid op, en alleen als je op Opnemen drukt.
+Optioneel. Alleen voor de geluidstest, de spectrumbalken en het lawaai om je heen. Er wordt geen geluid opgeslagen.
 DownBooster heeft geen internetrechten en kan dus nergens iets naartoe sturen.
 Deze telefoon staat geen zwevende knoppen van apps toe.
 Samsung: klinkt de versterking verkeerd of doet hij niets, open dan Instellingen > Geluid en trillen > Geluidskwaliteit en effecten. Zet Dolby Atmos uit en zet een UHQ-upscaler, als die er is, alleen op bit-upscaling. De app Sound Assistant kan ook storen.
@@ -78,9 +78,6 @@ Teken op de tijdlijn: van links naar rechts is 2 seconden. Deze telefoon trilt m
 Deze telefoon heeft geen trilmotor, dus patronen kun je wel tekenen maar niet voelen.
 Het patroon is vol. Het kan 2 seconden duren.
 Deze zijn alleen voor DownBooster. Je beltoon en andere apps veranderen niet.
-Neem je stem op, kies een effect en speel, bewaar of deel hem. Het werkt met opnamen die je hier maakt, niet in gesprekken of andere apps: Android laat een app hun microfoon niet veranderen.
-Opnemen mislukt. Misschien gebruikt een andere app of een gesprek de microfoon.
-Opnamen blijven in deze app, elk maximaal 3 minuten, tot je ze verwijdert of de app verwijdert. De microfoon staat alleen aan tijdens het opnemen.
 De kleine kopie toont hoe het eruit zal zien. De aan/uit-schakelaar blijft altijd bovenaan.
 Houd een instelling op de pagina Instellingen ingedrukt om die hier vast te zetten.
 Normaal pauzeert een app als een andere begint. Apps die je hier kiest onderbreken de andere niet meer, dus beide blijven spelen.
@@ -270,7 +267,7 @@ Stuur in de andere app een intent als broadcast:\n\nAction: %1$s\nPackage: %2$s\
 Nieuwe sleutel maken (de oude werkt niet meer)
 Een opdracht van een andere app lukte niet: %1$s
 Een andere app stuurde een opdracht met een verkeerde sleutel. Die is geweigerd.
-Volume per app, scènes, regels, kinderslot, stemvervormer
+Volume per app, scènes, regels, kinderslot
 • Nieuwe geluidstools: het geluid fijnafstellen, modderig of sissend geluid stap voor stap opschonen, aparte curves per oor, precieze punten en koptelefooncorrectie.\n\n• De lijst met presets heeft meer presets, zoeken, mappen en QR-codes om ze te delen.\n\n• Scènes en regels wijzigen het geluid per app, apparaat of tijdstip. Een kinderslot begrenst de versterking.\n\n• “Waarom is er geen geluid?” in Instellingen zoekt de oorzaak en leidt je naar de oplossing.\n\n• De pagina Test kan een rammel vinden, Bluetooth-vertraging meten, de luidspreker afstemmen en veel meer.\n\n• De slaaptimer kan het nummer laten uitspelen. Melding, widgets, tegels en zwevende knop kunnen meer.\n\n• Instellingen zijn doorzoekbaar. Houd er een vast om te zien wat ze doet. Een stip markeert wat je wijzigde.\n\n• Back-ups kunnen een wachtwoord hebben, en de app bewaart vóór elke update een kopie van je instellingen.\n\n• Nieuw: eenvoudige modus, makkelijk instellen, meer thema's, draaiknoppen en spectrumbeelden, en een hagedis.
 Houd een instelling vast om te zien wat ze doet. Een stip markeert wat je wijzigde.
 Opslaan, herstellen, wijzigingen bekijken, resetten
@@ -422,7 +419,6 @@ Tot nu toe heeft maar één apparaat een eigen geluid. Verbind een ander en wijz
 %1$s: bas %2$d%%, subbas %3$d%%, surround %4$d%%
 De uitgang in gebruik en wat Android erover vertelt
 De gebruikelijke frequentie hoort bij de hoofduitgang van de telefoon. Android vertelt apps niet met welke frequentie of kwaliteit Bluetooth echt verzendt.
-Kies het deel dat je wilt houden. Het wordt als nieuwe opname opgeslagen en het origineel blijft.
 Beide volgen het spectrum op de pagina Versterking, dus ze hebben het nodig en werken alleen als die pagina open is.
 Sla hem op als preset, dan vind je hem met één tik terug.
 Geen van beide telefoons heeft hiervoor internet nodig. Zonder camera kun je de tekst sturen op elke manier die je wilt.

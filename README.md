@@ -74,7 +74,7 @@ accounts, no paywalls, and no internet permission.
 - Sound tools: tone generator, left and right check, Bluetooth delay, rattle finder, speaker tuning, hearing comparison and more
 - Save all settings to a file, with a password if you like, or move them to a new phone by QR code
 - Sleep timer that fades the boost out gently and can let the song finish, remembered boost, volume step size, and media that goes quiet with the phone
-- Vibration pattern maker, and a voice changer with effects of your own for recordings made in the app
+- Vibration pattern maker
 - A lizard. It does very little
 - Let chosen apps play at the same time
 - Optional bars that follow the music
@@ -163,7 +163,7 @@ permissions are asked for only when you turn on the feature that needs them.
 | `VIBRATE` | Vibration when you turn controls, and the pattern maker |
 | `POST_NOTIFICATIONS` | Show the boost controls (optional) |
 | `SYSTEM_ALERT_WINDOW` | Floating button and panel (optional) |
-| `RECORD_AUDIO` | Loudness check, noise around you, spectrum bars and voice changer (optional) |
+| `RECORD_AUDIO` | Loudness check, noise around you and spectrum bars (optional) |
 | `ACCESS_NOTIFICATION_POLICY` | Slide the ring or notification volume to silent (optional) |
 | `PACKAGE_USAGE_STATS` | See which app is in front, to boost single apps (optional) |
 | `DUMP` | Find the sound of every app, to boost single apps (optional, see below) |
@@ -171,9 +171,8 @@ permissions are asked for only when you turn on the feature that needs them.
 | Notification access | How long a song still plays, for a sleep timer that lets it finish. Reads no notifications (optional) |
 | Accessibility service | Receives the volume keys only. It cannot read the screen (optional) |
 
-- **Recordings** stay in the app until you share or delete them. The microphone is on only while you
-  record, run the loudness test or watch the spectrum bars, and stops when you leave the page.
-- **Backups:** settings and recordings are left out of cloud backups and of copies to a new phone.
+- **The microphone** is on only while you run the loudness test or watch the spectrum bars, and stops when you leave the page.
+- **Backups:** settings are left out of cloud backups and of copies to a new phone.
 - **Problem reports** are never sent by the app. It shows and copies the report, then opens an empty
   GitHub form in your browser. Nothing is in the link, so you decide whether to paste it.
 
@@ -190,7 +189,7 @@ needed for anything else, except that playing apps at the same time needs one of
 ## Problems and limits
 
 - **Something is stuck?** **Settings > Reset the app** makes it like newly installed, so there is no need to delete
-  and download it again. It also deletes your presets and recordings.
+  and download it again. It also deletes your presets.
 - **No difference, or odd sound?** Another equalizer may be running on the same sound. Many music
   apps, Spotify for example, open Android's own equalizer from their settings. Turn it off there, and
   don't run two booster apps at once.

@@ -12,6 +12,7 @@ Poslechnout zesílené
 Hlasitost médií
 Méně: %1$s
 Více: %1$s
+Uložit
 Název
 Kopírovat křivku
 Vložit křivku
@@ -155,18 +156,10 @@ Zatím nemáte uložené vzory.
 Když se zesílení zapne
 Když se zesílení vypne
 Když zesílení dosáhne limitu
+Měnič hlasu
 Nahrát
-Zastavit nahrávání
-Efekt
-Robot
-Hluboký
-Vysoký
-Ozvěna
-Lo-fi
-%1$s (%2$d:%3$02d)
-Přehrát
+Sdílet
 Nahrávka uložena
-Měnič hlasu potřebuje mikrofon.
 Smazat všechny nahrávky
 Tuto akci nelze vrátit.
 Přehrává vzory vibrací, které vytvoříte.
@@ -870,27 +863,7 @@ Hraje na: %1$s
 Obvyklá vzorkovací frekvence Androidu: %1$s
 Frekvence hlášené tímto výstupem: %1$s
 Počty kanálů: %1$s
-Pozpátku
-Druhý efekt
 Seřadit podle
-Od nejnovějších
-Od nejstarších
-Od nejdelších
-Vytvořte si vlastní efekt
-Poslouchat během úprav
-Poslouchat horní nahrávku
-Výška hlasu
-Starý telefon
-Uložit jako můj efekt
-Upravit uložený efekt
-Smazat uložený efekt
-Přejmenovat nebo zkrátit
-Zkrátit
-Od
-Do
-Nahrávka je na zkrácení příliš krátká.
-%1$s (zkráceno)
-%1$.1f s
 Ovladač pulzuje s hudbou
 Vibrovat s basy
 K této křivce se stále vracíte

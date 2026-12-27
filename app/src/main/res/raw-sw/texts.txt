@@ -12,6 +12,7 @@ Sikia iliyoongezwa
 Sauti ya media
 Punguza %1$s
 Ongeza %1$s
+Hifadhi
 Jina
 Nakili mchoro
 Bandika mchoro
@@ -155,18 +156,10 @@ Bado hujahifadhi mifumo yoyote.
 Kiongeza sauti kinapowashwa
 Kiongeza sauti kinapozimwa
 Kiwango kinapofika kikomo
+Kibadilisha sauti
 Rekodi
-Acha kurekodi
-Madoido
-Roboti
-Nzito
-Nyembamba
-Mwangwi
-Lo-fi
-%1$s (%2$d:%3$02d)
-Cheza
+Shiriki
 Rekodi imehifadhiwa
-Kibadilisha sauti kinahitaji maikrofoni.
 Futa rekodi zote
 Hii haiwezi kutenduliwa.
 Hucheza mifumo ya mtetemo unayotengeneza.
@@ -870,27 +863,7 @@ Inacheza kwenye: %1$s
 Kiwango cha kawaida cha sampuli cha Android: %1$s
 Viwango vinavyoripotiwa na njia hii ya kutoa: %1$s
 Idadi ya chaneli: %1$s
-Kinyume
-Madoido ya pili
 Panga kwa
-Mpya kwanza
-Za zamani kwanza
-Ndefu kwanza
-Unda madoido yako
-Isikilize unapoibadilisha
-Sikiliza rekodi ya juu
-Urefu wa sauti
-Simu ya zamani
-Hifadhi kama madoido yangu
-Badilisha madoido yaliyohifadhiwa
-Futa madoido yaliyohifadhiwa
-Badilisha jina au punguza
-Punguza
-Kuanzia
-Hadi
-Rekodi hii ni fupi mno kupunguzwa.
-%1$s (imepunguzwa)
-s %1$.1f
 Kidhibiti cha duara kinadunda kwa muziki
 Tetema kwa besi
 Unaendelea kurudi kwenye mchoro huu

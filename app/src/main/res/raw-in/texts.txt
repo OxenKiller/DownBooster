@@ -12,6 +12,7 @@ Dengar yang dikuatkan
 Volume media
 Kurangi %1$s
 Tambah %1$s
+Simpan
 Nama
 Salin kurva
 Tempel kurva
@@ -155,18 +156,10 @@ Anda belum punya pola tersimpan.
 Saat penguatan aktif
 Saat penguatan mati
 Saat penguatan mencapai batasnya
+Pengubah suara
 Rekam
-Hentikan rekaman
-Efek
-Robot
-Berat
-Tinggi
-Gema
-Lo-fi
-%1$s (%2$d:%3$02d)
-Putar
+Bagikan
 Rekaman disimpan
-Pengubah suara memerlukan mikrofon.
 Hapus semua rekaman
 Ini tidak bisa dibatalkan.
 Memutar pola getaran yang Anda buat.
@@ -870,27 +863,7 @@ Diputar di: %1$s
 Sample rate biasa Android: %1$s
 Sample rate yang dilaporkan keluaran ini: %1$s
 Jumlah kanal: %1$s
-Terbalik
-Efek kedua
 Urutkan menurut
-Terbaru dulu
-Terlama dulu
-Terpanjang dulu
-Buat efek sendiri
-Dengarkan sambil mengubahnya
-Dengarkan rekaman teratas
-Tinggi suara
-Telepon lawas
-Simpan sebagai efek saya
-Ubah efek tersimpan
-Hapus efek tersimpan
-Ganti nama atau pangkas
-Pangkas
-Dari
-Sampai
-Rekaman ini terlalu pendek untuk dipangkas.
-%1$s (dipangkas)
-%1$.1f s
 Putaran berdenyut mengikuti musik
 Getar mengikuti bass
 Anda terus kembali ke kurva ini

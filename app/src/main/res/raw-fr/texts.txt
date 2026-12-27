@@ -12,6 +12,7 @@ Désactivé pour %1$s
 Volume multimédia
 Moins de %1$s
 Plus de %1$s
+Enregistrer
 Nom
 Copier la courbe
 Coller la courbe
@@ -155,18 +156,10 @@ Vous n'avez pas encore de motifs enregistrés.
 Quand l'amplification s'active
 Quand l'amplification se désactive
 Quand l'amplification atteint sa limite
+Modificateur de voix
 Enregistrer le son
-Arrêter l'enregistrement
-Effet
-Robot
-Grave
-Aiguë
-Écho
-Lo-fi
-%1$s (%2$d:%3$02d)
-Lire
+Partager
 Enregistrement sauvegardé
-Le modificateur de voix a besoin du micro.
 Supprimer tous les enregistrements
 Cette action est irréversible.
 Joue les motifs de vibration que vous créez.
@@ -870,27 +863,7 @@ Lecture sur : %1$s
 Fréquence d'échantillonnage habituelle d'Android : %1$s
 Fréquences annoncées par cette sortie : %1$s
 Nombres de canaux : %1$s
-À l'envers
-Second effet
 Trier par
-Plus récents d'abord
-Plus anciens d'abord
-Plus longs d'abord
-Créer votre propre effet
-L'écouter pendant que vous le modifiez
-Écouter l'enregistrement du haut
-Hauteur de la voix
-Vieux téléphone
-Enregistrer comme mon effet
-Modifier un effet enregistré
-Supprimer un effet enregistré
-Renommer ou couper
-Couper
-De
-À
-Cet enregistrement est trop court pour être coupé.
-%1$s (coupé)
-%1$.1f s
 Le cadran pulse avec la musique
 Vibrer avec les basses
 Vous revenez souvent à cette courbe

@@ -42,7 +42,7 @@ El código fuente todavía no está publicado en internet.
 Aplica el refuerzo y el ecualizador, y cambia el volumen multimedia.
 Mantiene el refuerzo mientras usas otras apps.
 Opcional. Muestra los controles del refuerzo en una notificación.
-Opcional. Solo para la prueba de sonido, las barras de espectro, el ruido a tu alrededor y el cambiador de voz. Solo el cambiador de voz guarda sonido, y solo cuando pulsas Grabar.
+Opcional. Solo para la prueba de sonido, las barras de espectro y el ruido a tu alrededor. No se guarda ningún sonido.
 DownBooster no tiene permiso de internet, así que no puede enviar nada a ningún sitio.
 Este teléfono no permite botones flotantes.
 Samsung: si el refuerzo suena mal o no hace nada, abre Ajustes > Sonidos y vibración > Calidad de sonido y efectos. Desactiva Dolby Atmos y, si hay un escalador UHQ, ponlo solo en escalado de bits. La app Sound Assistant también puede interferir.
@@ -78,9 +78,6 @@ Dibuja en la línea de tiempo: de izquierda a derecha son 2 segundos. Este telé
 Este teléfono no tiene motor de vibración: puedes dibujar patrones, pero no sentirlos.
 El patrón está lleno. Puede durar 2 segundos.
 Son solo para DownBooster. No cambian tu tono de llamada ni otras apps.
-Graba tu voz, elige un efecto y luego reprodúcela, guárdala o compártela. Funciona con grabaciones hechas aquí, no en llamadas ni en otras apps: Android no deja que una app cambie su micrófono.
-No se pudo grabar. Otra app o una llamada puede estar usando el micrófono.
-Las grabaciones se quedan en esta app, hasta 3 minutos cada una, hasta que las elimines o quites la app. El micrófono solo está activo mientras grabas.
 La copia pequeña muestra cómo quedará. El interruptor siempre queda arriba.
 Mantén pulsado un ajuste en la página de ajustes para fijarlo aquí.
 Normalmente una app se detiene cuando otra empieza. Las apps elegidas aquí ya no interrumpen a las demás, así que ambas siguen sonando.
@@ -270,7 +267,7 @@ En la otra app, envía un intent como broadcast:\n\nAction: %1$s\nPackage: %2$s\
 Crear clave nueva (la antigua deja de servir)
 Una orden de otra app no funcionó: %1$s
 Otra app envió una orden con una clave errónea. Se rechazó.
-Volumen por app, escenas, reglas, bloqueo infantil, voz
+Volumen por app, escenas, reglas, bloqueo infantil
 • Nuevas herramientas de sonido: ajuste fino, limpieza paso a paso de sonido turbio o con siseo, curvas separadas para cada oído, puntos precisos y corrección de auriculares.\n\n• La lista de preajustes tiene más preajustes, búsqueda, carpetas y códigos QR para compartirlos.\n\n• Las escenas y reglas cambian el sonido según app, dispositivo u hora. Un bloqueo infantil limita el refuerzo.\n\n• «¿Por qué no hay sonido?», en Ajustes, busca la causa y te lleva a la solución.\n\n• La página de prueba puede buscar una vibración, medir el retardo de Bluetooth, ajustar el altavoz y mucho más.\n\n• El apagado automático puede esperar al final de la canción. La notificación, los widgets, los mosaicos y el botón flotante hacen más.\n\n• Se puede buscar en los ajustes. Mantén uno para ver qué hace. Un punto marca lo que cambiaste.\n\n• Las copias de seguridad pueden tener contraseña, y la app guarda una copia de tus ajustes antes de cada actualización.\n\n• Novedad: modo sencillo, configuración fácil, más temas, diales e imágenes del espectro, y un lagarto.
 Mantén un ajuste para ver qué hace. Un punto marca lo que cambiaste.
 Guardar, restaurar, ver cambios, restablecer
@@ -422,7 +419,6 @@ Solo un dispositivo tiene sonido propio por ahora. Conecta otro y cambia su soni
 %1$s: graves %2$d%%, subgraves %3$d%%, surround %4$d%%
 La salida en uso y lo que Android dice de ella
 La frecuencia habitual es la de la salida principal del teléfono. Android no dice a las apps con qué frecuencia o calidad envía realmente el Bluetooth.
-Elige la parte que conservar. Se guarda como grabación nueva y la original se queda.
 Ambos siguen el espectro de la página de refuerzo, así que lo necesitan y solo funcionan con esa página abierta.
 Guárdala como preajuste y la tendrás de nuevo con un toque.
 Ningún teléfono necesita internet para esto. Sin cámara, puedes enviar el texto como quieras.

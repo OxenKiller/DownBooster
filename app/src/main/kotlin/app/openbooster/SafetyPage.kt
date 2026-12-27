@@ -127,6 +127,20 @@ abstract class SafetyPage : EqPage() {
         whenOpen(safe) {
             button(safe, { say(R.string.backup_save) }) { askPassword() }
             button(safe, { say(R.string.backup_restore) }) { RuleGuard.ask(this) { pickFile(Intent.ACTION_OPEN_DOCUMENT, "*/*", RESTORE) } }
+            val recordings = OldRecordings(applicationContext)
+            if (recordings.exist) {
+                button(safe, { say(R.string.voice_title) + ": " + say(R.string.save) }) { pickFile(Intent.ACTION_CREATE_DOCUMENT, "application/zip", RECORDINGS) }
+                button(safe, { say(R.string.voice_delete_all) }, { recordings.exist }) {
+                    notice(R.string.voice_delete_all) {
+                        setMessage(say(R.string.voice_delete_sure))
+                        setPositiveButton(say(R.fraction.delete)) { _, _ ->
+                            recordings.delete()
+                            show()
+                        }
+                        setNegativeButton(android.R.string.cancel, null)
+                    }
+                }
+            }
             button(safe, { say(R.string.copies) }) { RuleGuard.ask(this) { chooseCopy() } }
             note(safe, R.string.copies_hint)
             button(safe, { say(R.string.move_phone) }) { withFile({ Backup.small(applicationContext) }, ::moveByCode) }
@@ -168,7 +182,7 @@ abstract class SafetyPage : EqPage() {
         val text = Report.withoutNames(crashes.joinToString("\n\n"))
         notice(R.string.crash_log) {
             setMessage(say(R.string.crash_hint) + "\n\n" + text)
-            setPositiveButton(say(R.fraction.voice_share)) { _, _ -> if (!shareText(text)) toast(R.string.no_share) }
+            setPositiveButton(say(R.string.voice_share)) { _, _ -> if (!shareText(text)) toast(R.string.no_share) }
             setNeutralButton(say(R.fraction.delete)) { _, _ -> Crashes.delete(this@SafetyPage) }
             setNegativeButton(say(R.fraction.close), null)
         }
@@ -376,6 +390,7 @@ abstract class SafetyPage : EqPage() {
             // Android may have closed the app while the user chose a place. Never save openly then what should be locked.
             SAVE_LOCKED -> if (secret.isEmpty()) toast(R.string.password_lost) else save(file, secret)
             SAVE -> save(file, "")
+            RECORDINGS -> withFile({ OldRecordings(applicationContext).save(file) }) { toast(R.string.voice_saved) }
             RESTORE -> withFile({ read(file).let { if (Backup.locked(it)) it to null else it to Backup.read(it) } }) { (text, found) ->
                 if (found == null) unlock(text) else chooseParts(found)
             }
@@ -470,6 +485,7 @@ abstract class SafetyPage : EqPage() {
         const val SAVE = 5
         const val SAVE_LOCKED = 7
         const val RESTORE = 6
+        const val RECORDINGS = 8
         /** In R.array.hearing_sides. */
         const val ONE_SIDE_ONLY = 3
     }

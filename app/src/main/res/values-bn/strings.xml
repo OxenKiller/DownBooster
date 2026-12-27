@@ -13,7 +13,6 @@
     <item type="fraction" format="string" name="band_down">ব্যান্ড কমান</item>
     <item type="fraction" format="string" name="band_up">ব্যান্ড বাড়ান</item>
     <item type="fraction" format="string" name="presets">প্রিসেট</item>
-    <item type="fraction" format="string" name="save">সেভ করুন</item>
     <item type="fraction" format="string" name="quieter">আস্তে</item>
     <item type="fraction" format="string" name="louder">জোরে</item>
     <item type="fraction" format="string" name="widget_description">হোম স্ক্রিন থেকেই বুস্ট বদলান</item>
@@ -33,8 +32,6 @@
     <item type="fraction" format="string" name="boost_others">বাকি সব অ্যাপ বুস্ট করুন</item>
     <item type="fraction" format="string" name="panel_title">সাউন্ড প্যানেল ও ভলিউম বোতাম</item>
     <item type="fraction" format="string" name="vibe_title">কম্পনের প্যাটার্ন</item>
-    <item type="fraction" format="string" name="voice_title">কণ্ঠ পরিবর্তক</item>
-    <item type="fraction" format="string" name="voice_share">শেয়ার করুন</item>
     <item type="fraction" format="string" name="customize">এই পাতা সাজান</item>
     <item type="fraction" format="string" name="together_title">একসঙ্গে কয়েকটি অ্যাপ চালান</item>
     <item type="fraction" format="string" name="add_app_plus">+ অ্যাপ যোগ করুন</item>

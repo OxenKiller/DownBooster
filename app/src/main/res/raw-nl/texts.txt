@@ -12,6 +12,7 @@ Versterkt horen
 Mediavolume
 Minder %1$s
 Meer %1$s
+Opslaan
 Naam
 Curve kopiëren
 Curve plakken
@@ -155,18 +156,10 @@ Je hebt nog geen opgeslagen patronen.
 Als de versterking aangaat
 Als de versterking uitgaat
 Als de versterking de grens bereikt
+Stemvervormer
 Opnemen
-Opname stoppen
-Effect
-Robot
-Laag
-Hoog
-Echo
-Lo-fi
-%1$s (%2$d:%3$02d)
-Afspelen
+Delen
 Opname opgeslagen
-De stemvervormer heeft de microfoon nodig.
 Alle opnamen verwijderen
 Dit kan niet ongedaan worden gemaakt.
 Speelt de trilpatronen die je maakt.
@@ -870,27 +863,7 @@ Speelt op: %1$s
 Gebruikelijke samplefrequentie van Android: %1$s
 Frequenties die deze uitgang meldt: %1$s
 Aantal kanalen: %1$s
-Achterstevoren
-Tweede effect
 Sorteren op
-Nieuwste eerst
-Oudste eerst
-Langste eerst
-Zelf een effect maken
-Meeluisteren terwijl je het aanpast
-De bovenste opname beluisteren
-Hoogte van de stem
-Oude telefoon
-Opslaan als mijn effect
-Een opgeslagen effect wijzigen
-Een opgeslagen effect verwijderen
-Hernoemen of inkorten
-Inkorten
-Van
-Tot
-Deze opname is te kort om in te korten.
-%1$s (ingekort)
-%1$.1f s
 De draaiknop klopt mee met de muziek
 Meetrillen met de bas
 Je komt steeds terug bij deze curve

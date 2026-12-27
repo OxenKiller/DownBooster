@@ -121,8 +121,6 @@ No feature may depend on Shizuku alone: each needs another way to work, and the 
 
 | ID | Feature | Status | Proof |
 |---|---|---|---|
-| N11 | Voice changer for recordings made in the app | DONE | Every effect measured; recording, play, save, share and delete on emulator |
-| N12 | Live voice change in other apps | BLOCKED | Android gives a normal app no way to replace another app's microphone sound; needs root or system access |
 
 ## 11. New in 4.7
 

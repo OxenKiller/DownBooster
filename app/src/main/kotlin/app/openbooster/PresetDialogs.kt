@@ -81,7 +81,7 @@ class PresetDialogs(private val screen: Activity, private val set: (Sound) -> Un
         setSelection(length())
     }
 
-    private fun type(title: Int, content: View, field: EditText, message: Int? = null, ok: Int = R.fraction.save, action: () -> Unit) {
+    private fun type(title: Int, content: View, field: EditText, message: Int? = null, ok: Int = R.string.save, action: () -> Unit) {
         ask(screen.say(title)) {
             setView(ScrollView(screen).apply { addView(content) })
             if (message != null) setMessage(screen.say(message))
@@ -107,7 +107,7 @@ class PresetDialogs(private val screen: Activity, private val set: (Sound) -> Un
             text = screen.say(R.string.preset_save_extras)
             minHeight = dp(48)
         }
-        type(R.fraction.save, column(name, row, more), name, R.string.save_hint) {
+        type(R.string.save, column(name, row, more), name, R.string.save_hint) {
             val chosen = PresetText.clean(name.text.toString())
             if (chosen.isNotEmpty()) Presets.put(chosen, curve, if (more.isChecked) Extras(Booster.sound) else null)
             changed()

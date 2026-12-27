@@ -12,6 +12,7 @@ Oír reforzado
 Volumen multimedia
 Menos: %1$s
 Más: %1$s
+Guardar
 Nombre
 Copiar curva
 Pegar curva
@@ -155,18 +156,10 @@ Aún no tienes patrones guardados.
 Al activar el refuerzo
 Al desactivar el refuerzo
 Al llegar al límite del refuerzo
+Cambiador de voz
 Grabar
-Detener la grabación
-Efecto
-Robot
-Grave
-Agudo
-Eco
-Lo-fi
-%1$s (%2$d:%3$02d)
-Oír
+Enviar
 Grabación guardada
-El cambiador de voz necesita el micrófono.
 Eliminar todas las grabaciones
 No se puede deshacer.
 Reproduce los patrones de vibración que creas.
@@ -870,27 +863,7 @@ Sonando en: %1$s
 Frecuencia de muestreo habitual de Android: %1$s
 Frecuencias que indica esta salida: %1$s
 Números de canales: %1$s
-Al revés
-Segundo efecto
 Ordenar por
-Más recientes primero
-Más antiguas primero
-Más largas primero
-Crea tu propio efecto
-Escucharlo mientras lo cambias
-Escuchar la grabación de arriba
-Tono de la voz
-Teléfono antiguo
-Guardar como mi efecto
-Cambiar un efecto guardado
-Eliminar un efecto guardado
-Renombrar o recortar
-Recortar
-Desde
-Hasta
-La grabación es muy corta para recortarla.
-%1$s (recortada)
-%1$.1f s
 El dial late con la música
 Vibrar con los graves
 Siempre vuelves a esta curva

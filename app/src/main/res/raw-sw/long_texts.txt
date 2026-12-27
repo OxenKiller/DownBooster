@@ -42,7 +42,7 @@ Msimbo wa programu bado haujachapishwa mtandaoni.
 Hutumia kiongeza sauti na kisawazishi, na hubadilisha sauti ya media.
 Huweka kiongeza sauti kikiwa kimewashwa unapotumia programu nyingine.
 Si lazima. Huonyesha vidhibiti vya sauti katika arifa.
-Si lazima. Kwa jaribio la sauti, pau za masafa, kelele zilizo karibu nawe na kibadilisha sauti pekee. Kibadilisha sauti pekee ndicho huhifadhi sauti, na ni pale tu unapobonyeza Rekodi.
+Si lazima. Kwa jaribio la sauti, pau za masafa na kelele zilizo karibu nawe pekee. Hakuna sauti inayohifadhiwa.
 DownBooster haina ruhusa ya intaneti, kwa hivyo haiwezi kutuma chochote popote.
 Simu hii hairuhusu programu kuonyesha vitufe vinavyoelea.
 Samsung: kama sauti si nzuri au hakuna tofauti, fungua Mipangilio > Sauti na mtetemo > Ubora na madoido ya sauti. Zima Dolby Atmos, na kama kuna kiboreshaji cha UHQ, kiweke cha biti pekee. Programu ya Sound Assistant pia inaweza kuingilia.
@@ -78,9 +78,6 @@ Chora kwenye mstari wa muda: kushoto hadi kulia ni sekunde 2. Simu hii hutetema 
 Simu hii haina mota ya mtetemo, kwa hivyo mifumo inaweza kuchorwa lakini haiwezi kuhisiwa.
 Mfumo umejaa. Unaweza kudumu sekunde 2.
 Hii ni kwa DownBooster pekee. Haibadilishi mlio wako wa simu au programu nyingine.
-Rekodi sauti yako, chagua madoido, kisha uicheze, uihifadhi au uishiriki. Hufanya kazi kwa rekodi zilizofanywa hapa, si kwenye simu au programu nyingine: Android hairuhusu programu kubadilisha maikrofoni yao.
-Kurekodi kumeshindikana. Huenda programu nyingine au simu inatumia maikrofoni.
-Rekodi hubaki katika programu hii, hadi dakika 3 kila moja, mpaka uzifute au uondoe programu. Maikrofoni huwashwa tu unaporekodi.
 Nakala ndogo huonyesha utakavyoonekana. Swichi ya kuwasha na kuzima hubaki juu daima.
 Shikilia mpangilio kwenye ukurasa wa Mipangilio ili kuubandika hapa.
 Kwa kawaida programu moja husitishwa nyingine inapoanza. Programu zilizochaguliwa hapa hazikatizi nyingine tena, kwa hivyo zote huendelea kucheza.
@@ -270,7 +267,7 @@ Katika programu nyingine, tuma intent kama broadcast:\n\nAction: %1$s\nPackage: 
 Tengeneza ufunguo mpya (wa zamani unaacha kufanya kazi)
 Amri kutoka programu nyingine haikufanya kazi: %1$s
 Programu nyingine ilituma amri yenye ufunguo usio sahihi. Ilikataliwa.
-Sauti kwa kila programu, mazingira, kanuni, kufuli ya watoto, kibadilisha sauti
+Sauti kwa kila programu, mazingira, kanuni, kufuli ya watoto
 • Zana mpya za sauti: rekebisha sauti kwa makini, safisha sauti yenye matope au mzomeo hatua kwa hatua, michoro tofauti kwa kila sikio, nukta sahihi na marekebisho ya vipokea sauti.\n\n• Orodha ya Mipangilio tayari ina mipangilio zaidi, utafutaji, folda na misimbo ya QR ya kuishiriki.\n\n• Mazingira na kanuni hubadilisha sauti kwa programu, kifaa au saa. Kufuli ya watoto huweka kikomo cha ongezeko.\n\n• “Kwa nini hakuna sauti?” katika Mipangilio hutafuta sababu na kukuongoza kwenye suluhisho.\n\n• Ukurasa wa Jaribio unaweza kutafuta mtetemeko, kupima ucheleweshaji wa Bluetooth, kurekebisha spika na mengine mengi.\n\n• Kipima muda cha kulala kinaweza kusubiri wimbo uishe. Arifa, wijeti, vigae na kitufe kinachoelea vinaweza kufanya zaidi.\n\n• Mipangilio inaweza kutafutwa. Shikilia mmoja kuona unachofanya. Nukta inaonyesha ulichobadilisha.\n\n• Nakala zinaweza kuwa na nenosiri, na programu huhifadhi nakala ya mipangilio yako kabla ya kila sasisho.\n\n• Mpya: hali rahisi, usanidi rahisi, mandhari zaidi, vidhibiti na picha za masafa, na mjusi.
 Shikilia mpangilio kuona unachofanya. Nukta inaonyesha ulichobadilisha.
 Hifadhi, rejesha, ona ulichobadilisha, weka upya
@@ -422,7 +419,6 @@ Hadi sasa ni kifaa kimoja tu chenye sauti yake. Unganisha kingine na ubadilishe 
 %1$s: besi %2$d%%, besi nzito %3$d%%, surround %4$d%%
 Njia ya kutoa inayotumika na Android inasema nini kuihusu
 Kiwango cha kawaida ni cha njia kuu ya kutoa ya simu. Android haiambii programu ni kwa kiwango au ubora gani Bluetooth inatuma kweli.
-Chagua sehemu ya kubakisha. Inahifadhiwa kama rekodi mpya, na ya asili inabaki.
 Zote mbili hufuata masafa kwenye ukurasa wa Kuongeza sauti, hivyo zinayahitaji na hufanya kazi tu ukurasa huo ukiwa wazi.
 Ihifadhi kama mpangilio tayari, na utaipata tena kwa mguso mmoja.
 Hakuna simu kati ya hizo inayohitaji intaneti kwa hili. Bila kamera, unaweza kutuma maandishi kwa njia yoyote unayopenda.

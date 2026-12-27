@@ -46,7 +46,7 @@
     <string name="why_audio">Applies the boost and equalizer, and changes the media volume.</string>
     <string name="why_service">Keeps the boost on while you use other apps.</string>
     <string name="why_notifications">Optional. Shows the boost controls in a notification.</string>
-    <string name="why_microphone">Optional. Only for the sound test, the spectrum bars, the noise around you and the voice changer. Only the voice changer saves sound, and only when you press Record.</string>
+    <string name="why_microphone">Optional. Only for the sound test, the spectrum bars and the noise around you. No sound is saved.</string>
     <string name="no_internet">DownBooster doesn\'t have the internet permission, so it can\'t send anything anywhere.</string>
     <string name="floating_unavailable">This phone doesn\'t allow apps to show floating buttons.</string>
     <string name="tip_samsung">Samsung: if the boost sounds wrong or does nothing, open Settings &gt; Sounds and vibration &gt; Sound quality and effects. Turn off Dolby Atmos, and if there is a UHQ upscaler, set it to bit upscaling only. The Sound Assistant app can also interfere.</string>
@@ -82,9 +82,6 @@
     <string name="vibe_missing">This phone has no vibration motor, so patterns can be drawn but not felt.</string>
     <string name="vibe_full">The pattern is full. It can last 2 seconds.</string>
     <string name="vibe_scope">These are only for DownBooster. They don\'t change your ringtone or other apps.</string>
-    <string name="voice_hint">Record your voice, choose an effect, then play, save or share it. It works on recordings made here, not on calls or in other apps: Android doesn\'t let an app change their microphone.</string>
-    <string name="voice_failed">Recording failed. Another app or a call may be using the microphone.</string>
-    <string name="voice_privacy">Recordings stay in this app, up to 3 minutes each, until you delete them or remove the app. The microphone is on only while you record.</string>
     <string name="customize_hint">The small copy shows how it will look. The on/off switch always stays at the top.</string>
     <string name="pin_hint">Hold a setting on the Settings page to pin it here.</string>
     <string name="together_hint">Normally one app pauses when another starts. Apps chosen here no longer interrupt the others, so both keep playing.</string>
@@ -274,7 +271,7 @@
     <string name="commands_new_key">Make a new key (the old one stops working)</string>
     <string name="command_failed">A command from another app did not work: %1$s</string>
     <string name="command_key_wrong">Another app sent a command with a wrong key. It was refused.</string>
-    <string name="group_tools_about">Volume per app, scenes, rules, child lock, voice changer</string>
+    <string name="group_tools_about">Volume per app, scenes, rules, child lock</string>
     <string name="whats_new_text">• New sound tools: fine-tune the sound, clean up muddy or hissing sound step by step, separate curves for each ear, precise points and headphone correction.\n\n• The Presets list has more presets, search, folders and QR codes to share them.\n\n• Scenes and rules change the sound by app, device or time of day. A child lock limits the boost.\n\n• “Why is there no sound?” in Settings looks for the reason and leads you to the fix.\n\n• The Test page can find a rattle, measure Bluetooth delay, tune the speaker and much more.\n\n• The sleep timer can let the song finish. The notification, widgets, tiles and floating button can do more.\n\n• Settings can be searched. Hold one to see what it does. A dot marks what you changed.\n\n• Backups can have a password, and the app keeps a copy of your settings before each update.\n\n• New: simple mode, easy setup, more themes, dials and pictures of the spectrum, and a lizard.</string>
     <string name="hold_hint">Hold a setting to see what it does. A dot marks what you changed.</string>
     <string name="group_safe_about">Save, restore, see what you changed, reset</string>
@@ -426,7 +423,6 @@
     <string name="tools_compare_line">%1$s: bass %2$d%%, sub-bass %3$d%%, surround %4$d%%</string>
     <string name="tools_output_about">The output in use and what Android tells about it</string>
     <string name="tools_output_hint">The usual rate belongs to the phone\'s main output. Android doesn\'t tell apps at which rate or quality Bluetooth really sends.</string>
-    <string name="voice_trim_hint">Choose the part to keep. It is saved as a new recording, and the original stays.</string>
     <string name="beat_hint">Both follow the spectrum on the Boost page, so they need it and only work while that page is open.</string>
     <string name="curve_again_about">Save it as a preset, and you find it again with one tap.</string>
     <string name="move_hint">Neither phone needs the internet for this. Without the camera, you can send the text any way you like.</string>

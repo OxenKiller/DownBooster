@@ -13,7 +13,6 @@
     <item type="fraction" format="string" name="band_down">Sänk bandet</item>
     <item type="fraction" format="string" name="band_up">Höj bandet</item>
     <item type="fraction" format="string" name="presets">Förinställningar</item>
-    <item type="fraction" format="string" name="save">Spara</item>
     <item type="fraction" format="string" name="quieter">Tystare</item>
     <item type="fraction" format="string" name="louder">Högre</item>
     <item type="fraction" format="string" name="widget_description">Ändra förstärkningen från startskärmen</item>
@@ -33,8 +32,6 @@
     <item type="fraction" format="string" name="boost_others">Förstärk alla andra appar</item>
     <item type="fraction" format="string" name="panel_title">Ljudpanel och volymknappar</item>
     <item type="fraction" format="string" name="vibe_title">Vibrationsmönster</item>
-    <item type="fraction" format="string" name="voice_title">Röstförvrängare</item>
-    <item type="fraction" format="string" name="voice_share">Dela</item>
     <item type="fraction" format="string" name="customize">Anpassa den här sidan</item>
     <item type="fraction" format="string" name="together_title">Spela flera appar samtidigt</item>
     <item type="fraction" format="string" name="add_app_plus">+ Lägg till en app</item>

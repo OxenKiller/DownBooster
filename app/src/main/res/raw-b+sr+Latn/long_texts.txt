@@ -42,7 +42,7 @@ Izvorni kod još nije objavljen na internetu.
 Primenjuje pojačanje i ekvilajzer i menja jačinu medija.
 Održava pojačanje uključenim dok koristite druge aplikacije.
 Opciono. Prikazuje kontrole pojačanja u obaveštenju.
-Opciono. Samo za test zvuka, trake spektra, buku oko vas i menjač glasa. Samo menjač glasa čuva zvuk, i to samo kada pritisnete Snimi.
+Opciono. Samo za test zvuka, trake spektra i buku oko vas. Zvuk se ne čuva.
 DownBooster nema dozvolu za internet, pa ništa nigde ne može da pošalje.
 Ovaj telefon ne dozvoljava plutajuću dugmad.
 Samsung: ako pojačanje zvuči loše ili nema efekta, otvorite Podešavanja > Zvukovi i vibracija > Kvalitet zvuka i efekti. Isključite Dolby Atmos, a ako postoji UHQ poboljšanje, postavite ga samo na bitove. Smetnju može da pravi i aplikacija Sound Assistant.
@@ -78,9 +78,6 @@ Crtajte po vremenskoj liniji: sleva nadesno su 2 sekunde. Ovaj telefon vibrira s
 Ovaj telefon nema motor za vibraciju, pa obrasci mogu da se crtaju, ali ne i da se osete.
 Obrazac je pun. Može da traje 2 sekunde.
 Ovo je samo za DownBooster. Ne menja melodiju zvona ni druge aplikacije.
-Snimite glas, izaberite efekat, pa ga pustite, sačuvajte ili podelite. Radi na snimcima napravljenim ovde, a ne u pozivima ni u drugim aplikacijama: Android ne dozvoljava aplikaciji da menja njihov mikrofon.
-Snimanje nije uspelo. Mikrofon možda koristi druga aplikacija ili poziv.
-Snimci ostaju u ovoj aplikaciji, do 3 minuta svaki, dok ih ne izbrišete ili ne uklonite aplikaciju. Mikrofon je uključen samo dok snimate.
 Mala kopija pokazuje kako će izgledati. Prekidač za uključivanje uvek ostaje na vrhu.
 Držite podešavanje na stranici Podešavanja da biste ga zakačili ovde.
 Obično se jedna aplikacija pauzira kada druga počne. Ovde izabrane više ne prekidaju ostale, pa obe nastavljaju da sviraju.
@@ -270,7 +267,7 @@ U drugoj aplikaciji pošaljite intent kao broadcast:\n\nAction: %1$s\nPackage: %
 Napravi novi ključ (stari prestaje da radi)
 Komanda iz druge aplikacije nije uspela: %1$s
 Druga aplikacija je poslala komandu sa pogrešnim ključem. Odbijena je.
-Jačina po aplikaciji, scene, pravila, dečja brava, menjač glasa
+Jačina po aplikaciji, scene, pravila, dečja brava
 • Novi alati za zvuk: fino podešavanje, čišćenje mutnog ili šištavog zvuka korak po korak, odvojene krive za svako uvo, precizne tačke i korekcija slušalica.\n\n• Lista „Gotova podešavanja“ ima više podešavanja, pretragu, fascikle i QR kodove za deljenje.\n\n• Scene i pravila menjaju zvuk po aplikaciji, uređaju ili dobu dana. Dečja brava ograničava pojačanje.\n\n• „Zašto nema zvuka?“ u Podešavanjima traži razlog i vodi vas do rešenja.\n\n• Stranica „Test“ može da nađe zvrjanje, izmeri Bluetooth kašnjenje, podesi zvučnik i još mnogo toga.\n\n• Tajmer za spavanje može da sačeka kraj pesme. Obaveštenje, vidžeti, pločice i plutajuće dugme mogu više.\n\n• Podešavanja mogu da se pretražuju. Držite neko da vidite šta radi. Tačka označava ono što ste promenili.\n\n• Rezervne kopije mogu imati lozinku, a aplikacija čuva kopiju podešavanja pre svakog ažuriranja.\n\n• Novo: jednostavan režim, lako podešavanje, više tema, točkića i slika spektra, i gušter.
 Držite podešavanje da vidite šta radi. Tačka označava ono što ste promenili.
 Čuvanje, vraćanje, pregled izmena, resetovanje
@@ -422,7 +419,6 @@ Zasad samo jedan uređaj ima svoj zvuk. Povežite drugi i promenite mu zvuk.
 %1$s: bas %2$d%%, duboki bas %3$d%%, saraund %4$d%%
 Izlaz koji se koristi i šta Android kaže o njemu
 Uobičajena frekvencija pripada glavnom izlazu telefona. Android ne govori aplikacijama kojom frekvencijom ili kvalitetom Bluetooth stvarno šalje.
-Izaberite deo koji ostaje. Čuva se kao novi snimak, a original ostaje.
 Oba prate spektar na stranici „Pojačanje“, pa im on treba i rade samo dok je ta stranica otvorena.
 Sačuvajte kao podešavanje i naći ćete ga jednim dodirom.
 Nijednom telefonu za ovo ne treba internet. Bez kamere možete poslati tekst kako god želite.

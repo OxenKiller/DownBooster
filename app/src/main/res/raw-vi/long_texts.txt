@@ -42,7 +42,7 @@ Mã nguồn chưa được đăng trên mạng.
 Áp dụng khuếch đại và bộ chỉnh âm, đồng thời đổi âm lượng nội dung.
 Giữ khuếch đại hoạt động khi bạn dùng ứng dụng khác.
 Không bắt buộc. Hiện điều khiển khuếch đại trong thông báo.
-Không bắt buộc. Chỉ dành cho kiểm tra âm thanh, thanh phổ âm, đo tiếng ồn quanh bạn và đổi giọng. Chỉ tính năng đổi giọng lưu âm thanh, và chỉ khi bạn nhấn Ghi âm.
+Không bắt buộc. Chỉ dành cho kiểm tra âm thanh, thanh phổ âm và đo tiếng ồn quanh bạn. Không lưu âm thanh nào.
 DownBooster không có quyền internet nên không thể gửi gì đi đâu.
 Điện thoại này không cho ứng dụng hiện nút nổi.
 Samsung: nếu khuếch đại nghe không đúng hoặc không có tác dụng, mở Cài đặt > Âm thanh và rung > Chất lượng âm thanh và hiệu ứng. Tắt Dolby Atmos, và nếu có bộ nâng cấp UHQ thì chỉ đặt nâng cấp bit. Ứng dụng Sound Assistant cũng có thể gây ảnh hưởng.
@@ -78,9 +78,6 @@ Vẽ trên dòng thời gian: từ trái sang phải là 2 giây. Điện thoạ
 Điện thoại này không có mô-tơ rung nên có thể vẽ mẫu nhưng không cảm nhận được.
 Mẫu đã đầy. Mẫu dài tối đa 2 giây.
 Chỉ dành cho DownBooster. Nhạc chuông và ứng dụng khác không thay đổi.
-Ghi giọng của bạn, chọn hiệu ứng, rồi phát, lưu hoặc chia sẻ. Dùng được với bản ghi tạo ở đây, không dùng trong cuộc gọi hay ứng dụng khác: Android không cho ứng dụng thay đổi micrô của chúng.
-Ghi âm không thành công. Có thể ứng dụng khác hoặc cuộc gọi đang dùng micrô.
-Bản ghi nằm trong ứng dụng này, mỗi bản tối đa 3 phút, cho đến khi bạn xóa chúng hoặc gỡ ứng dụng. Micrô chỉ bật khi bạn ghi âm.
 Bản thu nhỏ cho thấy trang sẽ trông thế nào. Công tắc bật/tắt luôn ở trên cùng.
 Giữ một cài đặt trên trang Cài đặt để ghim vào đây.
 Bình thường một ứng dụng tạm dừng khi ứng dụng khác bắt đầu. Ứng dụng được chọn ở đây không còn ngắt ứng dụng khác nên cả hai cùng phát.
@@ -270,7 +267,7 @@ Trong ứng dụng kia, gửi một intent dạng broadcast:\n\nAction: %1$s\nPa
 Tạo khóa mới (khóa cũ ngừng dùng được)
 Một lệnh từ ứng dụng khác không thực hiện được: %1$s
 Một ứng dụng khác gửi lệnh với khóa sai. Lệnh đã bị từ chối.
-Âm lượng từng ứng dụng, ngữ cảnh, quy tắc, khóa trẻ em, đổi giọng
+Âm lượng từng ứng dụng, ngữ cảnh, quy tắc, khóa trẻ em
 • Công cụ âm thanh mới: tinh chỉnh âm thanh, dọn tiếng đục hoặc xì từng bước, đường cong riêng cho mỗi tai, điểm chính xác và hiệu chỉnh tai nghe.\n\n• Danh sách mẫu có nhiều mẫu hơn, tìm kiếm, thư mục và mã QR để chia sẻ.\n\n• Ngữ cảnh và quy tắc đổi âm thanh theo ứng dụng, thiết bị hoặc giờ. Khóa trẻ em giới hạn khuếch đại.\n\n• “Sao không có tiếng?” trong Cài đặt tìm nguyên nhân và chỉ cách sửa.\n\n• Trang Kiểm tra có thể tìm tiếng rè rung, đo độ trễ Bluetooth, chỉnh loa và nhiều hơn nữa.\n\n• Hẹn giờ tắt có thể chờ hết bài. Thông báo, tiện ích, ô và nút nổi làm được nhiều hơn.\n\n• Có thể tìm trong Cài đặt. Giữ một mục để xem nó làm gì. Dấu chấm đánh dấu mục bạn đã đổi.\n\n• Bản sao lưu có thể đặt mật khẩu, và ứng dụng giữ bản sao cài đặt trước mỗi lần cập nhật.\n\n• Mới: chế độ đơn giản, thiết lập dễ, thêm giao diện, núm và hình phổ âm, và một chú thằn lằn.
 Giữ một cài đặt để xem nó làm gì. Dấu chấm đánh dấu mục bạn đã đổi.
 Lưu, khôi phục, xem mục đã đổi, đặt lại
@@ -422,7 +419,6 @@ Mới chỉ có một thiết bị có âm thanh riêng. Hãy kết nối thiế
 %1$s: trầm %2$d%%, siêu trầm %3$d%%, âm vòm %4$d%%
 Đầu ra đang dùng và những gì Android cho biết về nó
 Tần số thường dùng thuộc đầu ra chính của điện thoại. Android không cho ứng dụng biết Bluetooth thực sự gửi ở tần số hay chất lượng nào.
-Chọn phần muốn giữ. Nó được lưu thành bản ghi mới, bản gốc vẫn còn.
 Cả hai đi theo phổ âm trên trang Khuếch đại, nên cần có nó và chỉ hoạt động khi trang đó đang mở.
 Lưu nó thành mẫu, và bạn tìm lại chỉ bằng một chạm.
 Cả hai điện thoại đều không cần internet cho việc này. Không có camera, bạn có thể gửi văn bản theo cách nào tùy thích.

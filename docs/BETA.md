@@ -13,7 +13,7 @@ in other versions of Obtainium. Before the first one, use **Save all settings** 
 
 - **To stop,** turn that setting off again. You stay on the beta until a newer finished version comes out.
 - **Going back at once** means uninstalling the beta, because Android doesn't install an older version over a newer
-  one. That deletes your settings, presets and recordings, so export them first. A file of all settings from a beta may not suit an older version.
+  one. That deletes your settings and presets, so export them first. A file of all settings from a beta may not suit an older version.
 - A beta is signed with the same key as every release, so [check your download](../README.md#check-your-download) works the same way.
 - Expect mistakes. Start low, and [report](https://github.com/OxenKiller/DownBooster/issues) what you find, with the full version.
 

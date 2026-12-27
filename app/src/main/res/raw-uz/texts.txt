@@ -12,6 +12,7 @@ Kuchaytirilgan
 Media tovushi
 %1$s: kamaytirish
 %1$s: oshirish
+Saqlash
 Nomi
 Egri chiziqni nusxalash
 Egri chiziqni qoʻyish
@@ -155,18 +156,10 @@ Hali saqlangan naqshlar yoʻq.
 Kuchaytirgich yoqilganda
 Kuchaytirgich oʻchirilganda
 Kuchaytirish chegaraga yetganda
+Ovoz oʻzgartirgich
 Yozib olish
-Yozishni toʻxtatish
-Effekt
-Robot
-Yoʻgʻon
-Ingichka
-Aks sado
-Lo-fi
-%1$s (%2$d:%3$02d)
-Ijro etish
+Ulashish
 Yozuv saqlandi
-Ovoz oʻzgartirgichga mikrofon kerak.
 Barcha yozuvlarni oʻchirib tashlash
 Buni ortga qaytarib boʻlmaydi.
 Siz yaratgan tebranish naqshlarini ijro etadi.
@@ -870,27 +863,7 @@ Ijro joyi: %1$s
 Androidning odatiy diskretlash chastotasi: %1$s
 Bu chiqish bildirgan chastotalar: %1$s
 Kanallar soni: %1$s
-Teskari
-Ikkinchi effekt
 Saralash
-Avval yangilari
-Avval eskilari
-Avval uzunlari
-Oʻz effektingizni yarating
-Oʻzgartirayotganda tinglash
-Eng yuqoridagi yozuvni tinglash
-Ovoz balandligi toni
-Eski telefon
-Effektim sifatida saqlash
-Saqlangan effektni oʻzgartirish
-Saqlangan effektni oʻchirib tashlash
-Nomlash yoki qirqish
-Qirqish
-Boshi
-Oxiri
-Bu yozuv qirqish uchun juda qisqa.
-%1$s (qirqilgan)
-%1$.1f s
 Regulyator musiqa bilan birga urib turadi
 Basga mos tebranish
 Siz bu egri chiziqqa qayta-qayta qaytasiz

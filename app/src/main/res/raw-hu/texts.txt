@@ -12,6 +12,7 @@ Erősített hang
 Médiahangerő
 Kevesebb: %1$s
 Több: %1$s
+Mentés
 Név
 Görbe másolása
 Görbe beillesztése
@@ -155,18 +156,10 @@ Még nincsenek mentett mintáid.
 Amikor az erősítő bekapcsol
 Amikor az erősítő kikapcsol
 Amikor az erősítés eléri a határát
+Hangváltoztató
 Felvétel
-Felvétel leállítása
-Effekt
-Robot
-Mély
-Magas
-Visszhang
-Lo-fi
-%1$s (%2$d:%3$02d)
-Lejátszás
+Megosztás
 Felvétel mentve
-A hangváltoztatóhoz mikrofon kell.
 Összes felvétel törlése
 Ez nem vonható vissza.
 Lejátssza az általad készített rezgésmintákat.
@@ -870,27 +863,7 @@ Itt szól: %1$s
 Az Android szokásos mintavételi frekvenciája: %1$s
 A kimenet által jelzett frekvenciák: %1$s
 Csatornák száma: %1$s
-Visszafelé
-Második effekt
 Rendezés
-Legújabb elöl
-Legrégebbi elöl
-Leghosszabb elöl
-Készíts saját effektet
-Hallgasd, miközben módosítod
-A legfelső felvétel meghallgatása
-A beszédhang magassága
-Régi telefon
-Mentés saját effektként
-Mentett effekt módosítása
-Mentett effekt törlése
-Átnevezés vagy vágás
-Vágás
-Ettől
-Eddig
-Ez a felvétel túl rövid a vágáshoz.
-%1$s (vágott)
-%1$.1f s
 A tárcsa a zenére lüktet
 Rezgés a basszusra
 Újra meg újra visszatérsz ehhez a görbéhez

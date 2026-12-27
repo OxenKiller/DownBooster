@@ -13,7 +13,6 @@
     <item type="fraction" format="string" name="band_down">Μείωση ζώνης</item>
     <item type="fraction" format="string" name="band_up">Αύξηση ζώνης</item>
     <item type="fraction" format="string" name="presets">Προεπιλογές</item>
-    <item type="fraction" format="string" name="save">Αποθήκευση</item>
     <item type="fraction" format="string" name="quieter">Πιο σιγά</item>
     <item type="fraction" format="string" name="louder">Πιο δυνατά</item>
     <item type="fraction" format="string" name="widget_description">Άλλαξε την ενίσχυση από την αρχική οθόνη</item>
@@ -33,8 +32,6 @@
     <item type="fraction" format="string" name="boost_others">Ενίσχυση όλων των άλλων εφαρμογών</item>
     <item type="fraction" format="string" name="panel_title">Πίνακας ήχου και πλήκτρα έντασης</item>
     <item type="fraction" format="string" name="vibe_title">Μοτίβα δόνησης</item>
-    <item type="fraction" format="string" name="voice_title">Αλλαγή φωνής</item>
-    <item type="fraction" format="string" name="voice_share">Κοινοποίηση</item>
     <item type="fraction" format="string" name="customize">Προσαρμογή αυτής της σελίδας</item>
     <item type="fraction" format="string" name="together_title">Αναπαραγωγή πολλών εφαρμογών μαζί</item>
     <item type="fraction" format="string" name="add_app_plus">+ Προσθήκη εφαρμογής</item>

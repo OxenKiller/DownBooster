@@ -42,7 +42,7 @@ Le code source n'est pas encore publié en ligne.
 Applique l'amplification et l'égaliseur, et change le volume multimédia.
 Garde l'amplification active pendant que vous utilisez d'autres applis.
 Facultatif. Affiche les commandes d'amplification dans une notification.
-Facultatif. Uniquement pour le test sonore, les barres de spectre, le bruit autour de vous et le modificateur de voix. Seul le modificateur de voix enregistre du son, et seulement quand vous touchez Enregistrer.
+Facultatif. Uniquement pour le test sonore, les barres de spectre et le bruit autour de vous. Aucun son n'est enregistré.
 DownBooster n'a pas l'autorisation d'accès à Internet et ne peut donc rien envoyer nulle part.
 Ce téléphone n'autorise pas les boutons flottants.
 Samsung : si l'amplification sonne mal ou ne fait rien, ouvrez Paramètres > Sons et vibrations > Qualité audio et effets. Désactivez Dolby Atmos et, s'il y a une conversion UHQ, réglez-la sur les bits uniquement. L'appli Sound Assistant peut aussi interférer.
@@ -78,9 +78,6 @@ Dessinez sur la frise : de gauche à droite, 2 secondes. Ce téléphone ne vibre
 Ce téléphone n'a pas de vibreur : les motifs peuvent être dessinés, mais pas ressentis.
 Le motif est plein. Il peut durer 2 secondes.
 Uniquement pour DownBooster. Votre sonnerie et les autres applis ne changent pas.
-Enregistrez votre voix, choisissez un effet, puis écoutez, enregistrez ou partagez. Fonctionne avec les enregistrements faits ici, pas pendant les appels ni dans d'autres applis : Android ne laisse pas une appli modifier leur micro.
-Échec de l'enregistrement. Une autre appli ou un appel utilise peut-être le micro.
-Les enregistrements restent dans cette appli, 3 minutes maximum chacun, jusqu'à ce que vous les supprimiez ou retiriez l'appli. Le micro n'est actif que pendant l'enregistrement.
 La petite copie montre le résultat. L'interrupteur reste toujours en haut.
 Maintenez un réglage sur la page des réglages pour l'épingler ici.
 Normalement, une appli se met en pause quand une autre démarre. Les applis choisies ici n'interrompent plus les autres : les deux continuent.
@@ -270,7 +267,7 @@ Dans l'autre appli, envoyez un intent en broadcast :\n\nAction : %1$s\nPackage :
 Créer une nouvelle clé (l'ancienne ne marche plus)
 Une commande d'une autre appli a échoué : %1$s
 Une autre appli a envoyé une commande avec une mauvaise clé. Elle a été refusée.
-Volume par appli, scènes, règles, verrou enfant, modificateur de voix
+Volume par appli, scènes, règles, verrou enfant
 • Nouveaux outils : affinez le son, corrigez pas à pas un son brouillé ou sifflant, courbes séparées par oreille, points précis et correction du casque.\n\n• La liste des préréglages en a plus, avec recherche, dossiers et codes QR pour les partager.\n\n• Scènes et règles changent le son selon l'appli, l'appareil ou l'heure. Un verrou enfant limite l'amplification.\n\n• « Pourquoi aucun son ? » dans les Paramètres cherche la cause et vous guide vers la solution.\n\n• La page Test trouve un bruit parasite, mesure la latence Bluetooth, règle le haut-parleur et bien plus.\n\n• La minuterie peut laisser finir le morceau. Notification, widgets, tuiles et bouton flottant en font plus.\n\n• On peut chercher dans les paramètres. Maintenez-en un pour voir son rôle. Un point marque vos changements.\n\n• Les sauvegardes peuvent avoir un mot de passe, et l'appli garde une copie de vos paramètres avant chaque mise à jour.\n\n• Nouveau : mode simple, réglage facile, plus de thèmes, de cadrans et d'images du spectre, et un lézard.
 Maintenez un paramètre pour voir son rôle. Un point marque vos changements.
 Sauvegarder, restaurer, voir vos changements, réinitialiser
@@ -422,7 +419,6 @@ Un seul appareil a son propre son pour l'instant. Connectez-en un autre et chang
 %1$s : basses %2$d%%, infrabasses %3$d%%, surround %4$d%%
 La sortie utilisée et ce qu'Android en dit
 La fréquence habituelle est celle de la sortie principale du téléphone. Android n'indique pas aux applis à quelle fréquence ou qualité le Bluetooth transmet vraiment.
-Choisissez la partie à garder. Elle est enregistrée comme nouvel enregistrement, et l'original reste.
 Les deux suivent le spectre de la page Amplification : ils en ont besoin et ne fonctionnent que quand cette page est ouverte.
 Enregistrez-la comme préréglage et retrouvez-la d'une seule touche.
 Aucun des deux téléphones n'a besoin d'internet pour cela. Sans appareil photo, vous pouvez envoyer le texte comme vous voulez.

@@ -42,7 +42,7 @@ Kod sumber belum diterbitkan dalam talian.
 Menggunakan penguat dan ekualiser, serta mengubah kelantangan media.
 Mengekalkan penguat hidup semasa anda menggunakan apl lain.
 Pilihan. Memaparkan kawalan penguat dalam pemberitahuan.
-Pilihan. Hanya untuk ujian bunyi, bar spektrum, bising di sekeliling anda dan penukar suara. Hanya penukar suara menyimpan bunyi, dan hanya apabila anda menekan Rakam.
+Pilihan. Hanya untuk ujian bunyi, bar spektrum dan bising di sekeliling anda. Tiada bunyi disimpan.
 DownBooster tiada kebenaran internet, jadi ia tidak boleh menghantar apa-apa ke mana-mana.
 Telefon ini tidak membenarkan apl memaparkan butang terapung.
 Samsung: jika penguatan berbunyi pelik atau tiada kesan, buka Tetapan > Bunyi dan getaran > Kualiti dan kesan bunyi. Matikan Dolby Atmos, dan jika ada peningkat UHQ, tetapkannya kepada peningkatan bit sahaja. Apl Sound Assistant juga boleh mengganggu.
@@ -78,9 +78,6 @@ Lukis pada garis masa: kiri ke kanan ialah 2 saat. Telefon ini hanya boleh berge
 Telefon ini tiada motor getaran, jadi corak boleh dilukis tetapi tidak dirasai.
 Corak sudah penuh. Ia boleh bertahan 2 saat.
 Ini hanya untuk DownBooster. Ia tidak mengubah nada dering anda atau apl lain.
-Rakam suara anda, pilih kesan, kemudian main, simpan atau kongsi. Ia berfungsi pada rakaman yang dibuat di sini, bukan pada panggilan atau dalam apl lain: Android tidak membenarkan apl mengubah mikrofon apl lain.
-Rakaman gagal. Apl lain atau panggilan mungkin sedang menggunakan mikrofon.
-Rakaman kekal dalam apl ini, sehingga 3 minit setiap satu, sehingga anda memadamnya atau membuang apl. Mikrofon hanya hidup semasa anda merakam.
 Salinan kecil menunjukkan rupanya nanti. Suis hidup/mati sentiasa kekal di atas.
 Tahan satu tetapan pada halaman Tetapan untuk menyematnya di sini.
 Biasanya satu apl berhenti seketika apabila apl lain bermula. Apl yang dipilih di sini tidak lagi mengganggu yang lain, jadi kedua-duanya terus bermain.
@@ -270,7 +267,7 @@ Dalam apl lain, hantar intent sebagai broadcast:\n\nAction: %1$s\nPackage: %2$s\
 Buat kunci baharu (yang lama berhenti berfungsi)
 Perintah daripada apl lain tidak berjaya: %1$s
 Apl lain menghantar perintah dengan kunci yang salah. Ia ditolak.
-Kelantangan setiap apl, senario, peraturan, kunci kanak-kanak, penukar suara
+Kelantangan setiap apl, senario, peraturan, kunci kanak-kanak
 • Alat bunyi baharu: laras halus bunyi, bersihkan bunyi keruh atau berdesis langkah demi langkah, lengkung berasingan untuk setiap telinga, titik tepat dan pembetulan fon kepala.\n\n• Senarai Pratetap ada lebih banyak pratetap, carian, folder dan kod QR untuk berkongsinya.\n\n• Senario dan peraturan menukar bunyi mengikut apl, peranti atau masa. Kunci kanak-kanak mengehadkan penguatan.\n\n• “Kenapa tiada bunyi?” dalam Tetapan mencari sebabnya dan membawa anda kepada penyelesaian.\n\n• Halaman Ujian boleh mencari bunyi bergetar, mengukur lengah Bluetooth, menala pembesar suara dan banyak lagi.\n\n• Pemasa tidur boleh tunggu lagu habis. Pemberitahuan, widget, jubin dan butang terapung boleh buat lebih banyak.\n\n• Tetapan boleh dicari. Tahan satu untuk lihat fungsinya. Titik menandakan apa yang anda ubah.\n\n• Sandaran boleh ada kata laluan, dan apl menyimpan salinan tetapan anda sebelum setiap kemas kini.\n\n• Baharu: mod ringkas, persediaan mudah, lebih banyak tema, dail dan gambar spektrum, serta seekor cicak.
 Tahan tetapan untuk lihat fungsinya. Titik menandakan apa yang anda ubah.
 Simpan, pulihkan, lihat apa diubah, set semula
@@ -422,7 +419,6 @@ Setakat ini hanya satu peranti ada bunyi sendiri. Sambungkan yang lain dan ubah 
 %1$s: bes %2$d%%, sub-bes %3$d%%, surround %4$d%%
 Output yang digunakan dan apa Android beritahu tentangnya
 Kadar biasa milik output utama telefon. Android tidak memberitahu apl pada kadar atau kualiti apa Bluetooth sebenarnya menghantar.
-Pilih bahagian untuk disimpan. Ia disimpan sebagai rakaman baharu, dan yang asal kekal.
 Kedua-duanya mengikut spektrum di halaman Penguat, jadi ia memerlukannya dan hanya berfungsi semasa halaman itu terbuka.
 Simpan sebagai pratetap, dan anda menemuinya semula dengan satu ketikan.
 Kedua-dua telefon tidak perlukan internet untuk ini. Tanpa kamera, anda boleh hantar teks itu dengan apa-apa cara yang anda suka.

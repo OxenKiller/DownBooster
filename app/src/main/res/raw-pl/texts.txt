@@ -12,6 +12,7 @@ Słuchaj wzmocnionego
 Głośność multimediów
 Mniej: %1$s
 Więcej: %1$s
+Zapisz
 Nazwa
 Kopiuj krzywą
 Wklej krzywą
@@ -155,18 +156,10 @@ Nie masz jeszcze zapisanych wzorów.
 Gdy wzmocnienie się włącza
 Gdy wzmocnienie się wyłącza
 Gdy wzmocnienie osiąga limit
+Zmieniacz głosu
 Nagraj
-Zatrzymaj nagrywanie
-Efekt
-Robot
-Niski
-Wysoki
-Echo
-Lo-fi
-%1$s (%2$d:%3$02d)
-Odtwórz
+Udostępnij
 Zapisano nagranie
-Zmieniacz głosu wymaga mikrofonu.
 Usuń wszystkie nagrania
 Tego nie można cofnąć.
 Odtwarza wzory wibracji, które tworzysz.
@@ -870,27 +863,7 @@ Gra na: %1$s
 Zwykła częstotliwość próbkowania Androida: %1$s
 Częstotliwości zgłaszane przez to wyjście: %1$s
 Liczby kanałów: %1$s
-Od tyłu
-Drugi efekt
 Sortuj według
-Od najnowszych
-Od najstarszych
-Od najdłuższych
-Zrób własny efekt
-Słuchaj podczas zmian
-Posłuchaj nagrania z góry
-Wysokość głosu
-Stary telefon
-Zapisz jako mój efekt
-Zmień zapisany efekt
-Usuń zapisany efekt
-Zmień nazwę lub przytnij
-Przytnij
-Od
-Do
-To nagranie jest za krótkie, by je przyciąć.
-%1$s (przycięte)
-%1$.1f s
 Pokrętło pulsuje w rytm muzyki
 Wibruj w rytm basu
 Ciągle wracasz do tej krzywej

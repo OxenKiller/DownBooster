@@ -15,7 +15,12 @@ object Looks {
 
     fun init(c: Context) {
         prefs = lookPrefs(c.applicationContext)
+        val gone = prefs.all.keys.filter { it.startsWith("stat.") || it in GONE }
+        if (gone.isNotEmpty()) prefs.edit().apply { gone.forEach(::remove) }.apply()
     }
+
+    /** What version 4.8 saved for features that no longer exist. It could count how the app was used, and nothing else deletes that now. */
+    private val GONE = setOf("stats", "awards", "eleven", "intro", "seasons", "confetti", "surprises", "haiku", "knobSound")
 
     // Easier to see and use
     var sharp by switch(false)

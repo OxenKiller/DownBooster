@@ -13,7 +13,6 @@
     <item type="fraction" format="string" name="band_down">Band leiser</item>
     <item type="fraction" format="string" name="band_up">Band lauter</item>
     <item type="fraction" format="string" name="presets">Voreinstellungen</item>
-    <item type="fraction" format="string" name="save">Speichern</item>
     <item type="fraction" format="string" name="quieter">Leiser</item>
     <item type="fraction" format="string" name="louder">Lauter</item>
     <item type="fraction" format="string" name="widget_description">Ändere die Verstärkung vom Startbildschirm aus</item>
@@ -33,8 +32,6 @@
     <item type="fraction" format="string" name="boost_others">Alle anderen Apps verstärken</item>
     <item type="fraction" format="string" name="panel_title">Klangleiste und Lautstärketasten</item>
     <item type="fraction" format="string" name="vibe_title">Vibrationsmuster</item>
-    <item type="fraction" format="string" name="voice_title">Stimmverzerrer</item>
-    <item type="fraction" format="string" name="voice_share">Teilen</item>
     <item type="fraction" format="string" name="customize">Diese Seite anpassen</item>
     <item type="fraction" format="string" name="together_title">Mehrere Apps gleichzeitig abspielen</item>
     <item type="fraction" format="string" name="add_app_plus">+ App hinzufügen</item>

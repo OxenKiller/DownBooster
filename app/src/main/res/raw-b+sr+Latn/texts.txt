@@ -12,6 +12,7 @@ Isklj.: %1$s
 Jačina medija
 Manje: %1$s
 Više: %1$s
+Sačuvaj
 Ime
 Kopiraj krivu
 Nalepi krivu
@@ -155,18 +156,10 @@ Još nemate sačuvanih obrazaca.
 Kada se pojačivač uključi
 Kada se pojačivač isključi
 Kada pojačanje dostigne granicu
+Menjač glasa
 Snimi
-Zaustavi snimanje
-Efekat
-Robot
-Dubok
-Visok
-Eho
-Lo-fi
-%1$s (%2$d:%3$02d)
-Pusti
+Podeli
 Snimak je sačuvan
-Za menjač glasa je potreban mikrofon.
 Izbriši sve snimke
 Ovo ne može da se opozove.
 Pušta obrasce vibracije koje napravite.
@@ -870,27 +863,7 @@ Svira na: %1$s
 Uobičajena frekvencija uzorkovanja Android-a: %1$s
 Frekvencije koje ovaj izlaz prijavljuje: %1$s
 Broj kanala: %1$s
-Unazad
-Drugi efekat
 Poređaj po
-Prvo najnoviji
-Prvo najstariji
-Prvo najduži
-Napravite svoj efekat
-Slušajte dok ga menjate
-Slušajte gornji snimak
-Visina glasa
-Stari telefon
-Sačuvaj kao moj efekat
-Izmeni sačuvan efekat
-Izbriši sačuvan efekat
-Preimenuj ili skrati
-Skrati
-Od
-Do
-Ovaj snimak je prekratak za skraćivanje.
-%1$s (skraćeno)
-%1$.1f s
 Točkić pulsira uz muziku
 Vibriraj uz bas
 Stalno se vraćate ovoj krivi

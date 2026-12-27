@@ -42,7 +42,7 @@ O código-fonte ainda não foi publicado na internet.
 Aplica o reforço e o equalizador e muda o volume de mídia.
 Mantém o reforço ligado enquanto você usa outros apps.
 Opcional. Mostra os controles de reforço em uma notificação.
-Opcional. Só para o teste de som, as barras de espectro, o ruído ao seu redor e o modificador de voz. Só o modificador de voz salva som, e apenas quando você toca em Gravar.
+Opcional. Só para o teste de som, as barras de espectro e o ruído ao seu redor. Nenhum som é salvo.
 O DownBooster não tem a permissão de internet, então não pode enviar nada a lugar nenhum.
 Este celular não deixa os apps mostrarem botões flutuantes.
 Samsung: se o reforço soar errado ou não fizer nada, abra Configurações > Sons e vibração > Qualidade de som e efeitos. Desligue o Dolby Atmos e, se houver um amplificador UHQ, deixe apenas a ampliação de bits. O app Sound Assistant também pode interferir.
@@ -78,9 +78,6 @@ Desenhe na linha do tempo: da esquerda para a direita são 2 segundos. Este celu
 Este celular não tem motor de vibração, então os padrões podem ser desenhados, mas não sentidos.
 O padrão está cheio. Pode durar 2 segundos.
 Valem só para o DownBooster. Não mudam seu toque nem outros apps.
-Grave sua voz, escolha um efeito e depois ouça, salve ou compartilhe. Funciona com gravações feitas aqui, não em ligações nem em outros apps: o Android não deixa um app mudar o microfone deles.
-A gravação falhou. Outro app ou uma ligação pode estar usando o microfone.
-As gravações ficam neste app, com até 3 minutos cada, até você excluí-las ou remover o app. O microfone só fica ligado enquanto você grava.
 A cópia pequena mostra como vai ficar. O botão de ligar sempre fica no topo.
 Segure um ajuste na página de ajustes para fixá-lo aqui.
 Normalmente um app pausa quando outro começa. Os apps escolhidos aqui não interrompem mais os outros, então ambos continuam tocando.
@@ -270,7 +267,7 @@ No outro app, envie um intent como broadcast:\n\nAction: %1$s\nPackage: %2$s\nCl
 Criar nova chave (a antiga para de funcionar)
 Um comando de outro app não funcionou: %1$s
 Outro app enviou um comando com chave errada. Foi recusado.
-Volume por app, cenas, regras, bloqueio infantil, voz
+Volume por app, cenas, regras, bloqueio infantil
 • Novas ferramentas de som: ajuste fino, limpeza passo a passo de som abafado ou chiado, curvas separadas para cada ouvido, pontos precisos e correção dos fones.\n\n• A lista de predefinições tem mais predefinições, busca, pastas e QR codes para compartilhar.\n\n• Cenas e regras mudam o som por app, dispositivo ou hora. Um bloqueio infantil limita o reforço.\n\n• "Por que não há som?", nas Configurações, procura o motivo e leva você à solução.\n\n• A página Teste pode achar um chocalho, medir o atraso do Bluetooth, afinar o alto-falante e muito mais.\n\n• O timer pode deixar a música terminar. A notificação, os widgets, os blocos e o botão flutuante fazem mais.\n\n• Dá para buscar nas configurações. Segure uma para ver o que faz. Um ponto marca o que você mudou.\n\n• Backups podem ter senha, e o app guarda uma cópia das suas configurações antes de cada atualização.\n\n• Novidade: modo simples, ajuste fácil, mais temas, dials e imagens do espectro, e um lagarto.
 Segure uma opção para ver o que faz. Um ponto marca o que você mudou.
 Salvar, restaurar, ver mudanças, redefinir
@@ -422,7 +419,6 @@ Só um dispositivo tem som próprio por enquanto. Conecte outro e mude o som del
 %1$s: graves %2$d%%, subgraves %3$d%%, surround %4$d%%
 A saída em uso e o que o Android diz sobre ela
 A taxa usual é a da saída principal do celular. O Android não diz aos apps com que taxa ou qualidade o Bluetooth realmente envia.
-Escolha a parte a manter. Ela é salva como uma nova gravação, e a original fica.
 Os dois seguem o espectro na página Reforço, então precisam dele e só funcionam com essa página aberta.
 Salve como predefinição e encontre de novo com um toque.
 Nenhum dos celulares precisa de internet para isso. Sem a câmera, você pode enviar o texto como quiser.

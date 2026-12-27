@@ -42,7 +42,7 @@ Il codice sorgente non è ancora pubblicato online.
 Applica amplificazione ed equalizzatore e cambia il volume dei contenuti multimediali.
 Mantiene attiva l'amplificazione mentre usi altre app.
 Facoltativa. Mostra i comandi di amplificazione in una notifica.
-Facoltativa. Solo per il test audio, le barre dello spettro, il rumore intorno a te e il modificatore di voce. Solo il modificatore di voce salva audio, e solo quando tocchi Registra.
+Facoltativa. Solo per il test audio, le barre dello spettro e il rumore intorno a te. Nessun audio viene salvato.
 DownBooster non ha l'autorizzazione a Internet, quindi non può inviare nulla da nessuna parte.
 Questo telefono non consente alle app di mostrare pulsanti mobili.
 Samsung: se l'amplificazione suona male o non fa nulla, apri Impostazioni > Suoni e vibrazione > Qualità audio ed effetti. Disattiva Dolby Atmos e, se c'è un upscaler UHQ, impostalo solo sull'upscaling dei bit. Anche l'app Sound Assistant può interferire.
@@ -78,9 +78,6 @@ Disegna sulla linea del tempo: da sinistra a destra sono 2 secondi. Questo telef
 Questo telefono non ha un motore di vibrazione: gli schemi si possono disegnare ma non sentire.
 Lo schema è pieno. Può durare 2 secondi.
 Valgono solo per DownBooster. Non cambiano la suoneria né le altre app.
-Registra la tua voce, scegli un effetto, poi ascoltala, salvala o condividila. Funziona con le registrazioni fatte qui, non nelle chiamate o in altre app: Android non permette a un'app di modificare il loro microfono.
-Registrazione non riuscita. Forse un'altra app o una chiamata sta usando il microfono.
-Le registrazioni restano in questa app, fino a 3 minuti ciascuna, finché non le elimini o rimuovi l'app. Il microfono è attivo solo mentre registri.
 La piccola copia mostra come sarà. L'interruttore resta sempre in alto.
 Tieni premuta un'impostazione nella pagina Impostazioni per fissarla qui.
 Di solito un'app si mette in pausa quando ne parte un'altra. Le app scelte qui non interrompono più le altre, così continuano entrambe.
@@ -270,7 +267,7 @@ Nell'altra app, invia un intent come broadcast:\n\nAction: %1$s\nPackage: %2$s\n
 Crea una nuova chiave (la vecchia non funziona più)
 Un comando da un'altra app non ha funzionato: %1$s
 Un'altra app ha inviato un comando con una chiave errata. È stato rifiutato.
-Volume per app, scene, regole, blocco bambini, modificatore di voce
+Volume per app, scene, regole, blocco bambini
 • Nuovi strumenti audio: affina il suono, pulisci passo dopo passo un suono impastato o sibilante, curve separate per orecchio, punti precisi e correzione cuffie.\n\n• L'elenco dei preset ha più preset, ricerca, cartelle e codici QR per condividerli.\n\n• Scene e regole cambiano il suono in base ad app, dispositivo o ora. Un blocco bambini limita l'amplificazione.\n\n• “Perché non si sente nulla?” nelle Impostazioni cerca il motivo e ti guida alla soluzione.\n\n• La pagina Test trova vibrazioni, misura il ritardo Bluetooth, regola l'altoparlante e molto altro.\n\n• Il timer di spegnimento può far finire il brano. Notifica, widget, riquadri e pulsante mobile fanno di più.\n\n• Si può cercare nelle impostazioni. Tienine premuta una per sapere cosa fa. Un punto segna ciò che hai cambiato.\n\n• I backup possono avere una password, e l'app conserva una copia delle impostazioni prima di ogni aggiornamento.\n\n• Novità: modalità semplice, configurazione facile, più temi, manopole e immagini dello spettro, e una lucertola.
 Tieni premuta un'impostazione per sapere cosa fa. Un punto segna ciò che hai cambiato.
 Salva, ripristina, vedi le modifiche, azzera
@@ -422,7 +419,6 @@ Finora un solo dispositivo ha un suono proprio. Collegane un altro e cambia il s
 %1$s: bassi %2$d%%, sub-bassi %3$d%%, surround %4$d%%
 L'uscita in uso e cosa ne dice Android
 La frequenza abituale è quella dell'uscita principale del telefono. Android non dice alle app a quale frequenza o qualità trasmette davvero il Bluetooth.
-Scegli la parte da tenere. Viene salvata come nuova registrazione, e l'originale resta.
 Entrambi seguono lo spettro nella pagina Amplifica, quindi ne hanno bisogno e funzionano solo mentre quella pagina è aperta.
 Salvala come preset e la ritrovi con un tocco.
 Nessuno dei due telefoni ha bisogno di internet per questo. Senza fotocamera, puoi inviare il testo come preferisci.

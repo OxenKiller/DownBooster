@@ -12,6 +12,7 @@ Hör förstärkt
 Medievolym
 Mindre %1$s
 Mer %1$s
+Spara
 Namn
 Kopiera kurva
 Klistra in kurva
@@ -155,18 +156,10 @@ Du har inga sparade mönster än.
 När förstärkningen slås på
 När förstärkningen stängs av
 När förstärkningen når sin gräns
+Röstförvrängare
 Spela in
-Stoppa inspelningen
-Effekt
-Robot
-Mörk
-Ljus
-Eko
-Lo-fi
-%1$s (%2$d:%3$02d)
-Spela
+Dela
 Inspelningen har sparats
-Röstförvrängaren behöver mikrofonen.
 Ta bort alla inspelningar
 Det går inte att ångra.
 Spelar vibrationsmönstren du skapar.
@@ -870,27 +863,7 @@ Spelas på: %1$s
 Androids vanliga samplingsfrekvens: %1$s
 Frekvenser som den här utgången uppger: %1$s
 Antal kanaler: %1$s
-Baklänges
-Andra effekten
 Sortera efter
-Nyast först
-Äldst först
-Längst först
-Gör en egen effekt
-Lyssna medan du ändrar
-Lyssna på den översta inspelningen
-Röstens tonhöjd
-Gammal telefon
-Spara som min effekt
-Ändra en sparad effekt
-Ta bort en sparad effekt
-Byt namn eller korta
-Korta
-Från
-Till
-Inspelningen är för kort att korta.
-%1$s (kortad)
-%1$.1f s
 Ratten pulserar med musiken
 Vibrera med basen
 Du återvänder ofta till den här kurvan

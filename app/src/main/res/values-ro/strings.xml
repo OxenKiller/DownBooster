@@ -13,7 +13,6 @@
     <item type="fraction" format="string" name="band_down">Coboară banda</item>
     <item type="fraction" format="string" name="band_up">Ridică banda</item>
     <item type="fraction" format="string" name="presets">Presetări</item>
-    <item type="fraction" format="string" name="save">Salvează</item>
     <item type="fraction" format="string" name="quieter">Mai încet</item>
     <item type="fraction" format="string" name="louder">Mai tare</item>
     <item type="fraction" format="string" name="widget_description">Schimbă amplificarea din ecranul de pornire</item>
@@ -33,8 +32,6 @@
     <item type="fraction" format="string" name="boost_others">Amplifică toate celelalte aplicații</item>
     <item type="fraction" format="string" name="panel_title">Panou de sunet și butoane de volum</item>
     <item type="fraction" format="string" name="vibe_title">Modele de vibrație</item>
-    <item type="fraction" format="string" name="voice_title">Modificator de voce</item>
-    <item type="fraction" format="string" name="voice_share">Distribuie</item>
     <item type="fraction" format="string" name="customize">Personalizează pagina</item>
     <item type="fraction" format="string" name="together_title">Redă mai multe aplicații simultan</item>
     <item type="fraction" format="string" name="add_app_plus">+ Adaugă o aplicație</item>

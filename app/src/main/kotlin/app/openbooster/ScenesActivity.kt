@@ -130,7 +130,7 @@ class ScenesActivity : PageActivity() {
         val chosen = booleanArrayOf(true, true, true, false)
         Ask(this).setTitle(R.string.scene_parts)
             .setMultiChoiceItems(parts.map { say(it) }.toTypedArray(), chosen) { _, i, on -> chosen[i] = on }
-            .setPositiveButton(say(R.fraction.save)) { _, _ ->
+            .setPositiveButton(say(R.string.save)) { _, _ ->
                 if (chosen.none { it }) toast(R.string.scene_empty)
                 else {
                     Scenes.save(this, name.take(Scenes.MAX_NAME), chosen[0], chosen[1], chosen[2], chosen[3], id)

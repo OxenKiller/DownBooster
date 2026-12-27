@@ -42,7 +42,7 @@ Zdrojový kód zatím není zveřejněný na internetu.
 Používá zesílení a ekvalizér a mění hlasitost médií.
 Udržuje zesílení zapnuté, když používáte jiné aplikace.
 Volitelné. Zobrazuje ovládání zesílení v oznámení.
-Volitelné. Jen pro test zvuku, sloupce spektra, hluk kolem vás a měnič hlasu. Zvuk ukládá jen měnič hlasu, a to jen když stisknete Nahrát.
+Volitelné. Jen pro test zvuku, sloupce spektra a hluk kolem vás. Žádný zvuk se neukládá.
 DownBooster nemá oprávnění k internetu, takže nemůže nikam nic odeslat.
 Tento telefon nedovoluje aplikacím zobrazovat plovoucí tlačítka.
 Samsung: pokud zesílení zní špatně nebo nic nedělá, otevřete Nastavení > Zvuky a vibrace > Kvalita zvuku a efekty. Vypněte Dolby Atmos, a pokud je tam převod UHQ, nastavte jen zvýšení bitů. Vadit může i aplikace Sound Assistant.
@@ -78,9 +78,6 @@ Kreslete na časovou osu: zleva doprava jsou 2 sekundy. Tento telefon vibruje je
 Tento telefon nemá vibrační motor, takže vzory lze kreslit, ale ne cítit.
 Vzor je plný. Může trvat 2 sekundy.
 Platí jen pro DownBooster. Vyzvánění ani jiné aplikace nemění.
-Nahrajte svůj hlas, vyberte efekt a pak ho přehrajte, uložte nebo sdílejte. Funguje s nahrávkami pořízenými zde, ne v hovorech ani jiných aplikacích: Android nedovolí aplikaci měnit jejich mikrofon.
-Nahrávání selhalo. Mikrofon možná používá jiná aplikace nebo hovor.
-Nahrávky zůstávají v této aplikaci, každá až 3 minuty, dokud je nesmažete nebo aplikaci neodeberete. Mikrofon je zapnutý jen při nahrávání.
 Malá kopie ukazuje, jak to bude vypadat. Vypínač zůstává vždy nahoře.
 Podržte nastavení na stránce Nastavení a připněte ho sem.
 Obvykle se jedna aplikace pozastaví, když začne hrát druhá. Zde vybrané aplikace už ostatní nepřerušují, takže obě hrají dál.
@@ -270,7 +267,7 @@ V druhé aplikaci odešlete intent jako broadcast:\n\nAction: %1$s\nPackage: %2$
 Vytvořit nový klíč (starý přestane platit)
 Příkaz z jiné aplikace nefungoval: %1$s
 Jiná aplikace poslala příkaz se špatným klíčem. Byl odmítnut.
-Hlasitost aplikací, scény, pravidla, dětský zámek, měnič hlasu
+Hlasitost aplikací, scény, pravidla, dětský zámek
 • Nové zvukové nástroje: jemné doladění, postupné čištění zahuhlaného nebo syčivého zvuku, zvláštní křivky pro každé ucho, přesné body a korekce sluchátek.\n\n• Seznam Předvolby má víc předvoleb, hledání, složky a QR kódy ke sdílení.\n\n• Scény a pravidla mění zvuk podle aplikace, zařízení nebo denní doby. Dětský zámek omezuje zesílení.\n\n• „Proč není slyšet zvuk?“ v Nastavení hledá důvod a dovede vás k opravě.\n\n• Stránka Test umí najít drnčení, změřit zpoždění Bluetooth, vyladit reproduktor a mnohem víc.\n\n• Časovač vypnutí může nechat skladbu dohrát. Oznámení, widgety, dlaždice a plovoucí tlačítko umí víc.\n\n• V nastavení lze hledat. Podržením zjistíte, co dělá. Tečka značí, co jste změnili.\n\n• Zálohy mohou mít heslo a aplikace si před každou aktualizací uchová kopii nastavení.\n\n• Novinky: jednoduchý režim, snadné nastavení, víc motivů, ovladačů a obrazů spektra a ještěr.
 Podržením nastavení zjistíte, co dělá. Tečka značí, co jste změnili.
 Uložit, obnovit, zobrazit změny, resetovat
@@ -422,7 +419,6 @@ Vlastní zvuk má zatím jen jedno zařízení. Připojte další a změňte jeh
 %1$s: basy %2$d %%, hluboké basy %3$d %%, prostorový zvuk %4$d %%
 Používaný výstup a co o něm říká Android
 Obvyklá frekvence patří hlavnímu výstupu telefonu. Android aplikacím nesděluje, s jakou frekvencí a kvalitou Bluetooth skutečně vysílá.
-Vyberte část, kterou chcete ponechat. Uloží se jako nová nahrávka a originál zůstane.
 Obojí se řídí spektrem na stránce Zesílení, takže ho potřebují a fungují, jen když je ta stránka otevřená.
 Uložte ji jako předvolbu a najdete ji jedním klepnutím.
 Žádný z telefonů k tomu nepotřebuje internet. Bez fotoaparátu můžete text poslat, jak chcete.

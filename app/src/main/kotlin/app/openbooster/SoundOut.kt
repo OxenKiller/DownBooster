@@ -34,7 +34,7 @@ fun interface Wave {
  *
  * [onEnd] runs once it is really silent, and gets whether that was because something failed.
  */
-class SoundOut(context: Context, private val rate: Int = RATE, content: Int = AudioAttributes.CONTENT_TYPE_MUSIC, private val onEnd: (Boolean) -> Unit = {}) {
+class SoundOut(context: Context, private val onEnd: (Boolean) -> Unit = {}) {
     private class Run(@Volatile var wanted: Wave?, val device: AudioDeviceInfo?) {
         /** Too late for another sound. Changes, like [wanted], only while locked. */
         var closed = false
@@ -43,7 +43,7 @@ class SoundOut(context: Context, private val rate: Int = RATE, content: Int = Au
     private val context = context.applicationContext
     private val audio = context.getSystemService(AudioManager::class.java)
     private val handler = Handler(Looper.getMainLooper())
-    private val attributes = AudioAttributes.Builder().setUsage(AudioAttributes.USAGE_MEDIA).setContentType(content).build()
+    private val attributes = AudioAttributes.Builder().setUsage(AudioAttributes.USAGE_MEDIA).setContentType(AudioAttributes.CONTENT_TYPE_MUSIC).build()
     private val focus = AudioFocusRequest.Builder(AudioManager.AUDIOFOCUS_GAIN_TRANSIENT)
         .setAudioAttributes(attributes).setOnAudioFocusChangeListener { if (it < 0 && it != AudioManager.AUDIOFOCUS_LOSS_TRANSIENT_CAN_DUCK) stop() }.build()
     private val unplugged = object : BroadcastReceiver() {
@@ -112,18 +112,18 @@ class SoundOut(context: Context, private val rate: Int = RATE, content: Int = Au
     private fun work(run: Run): Boolean {
         var track: AudioTrack? = null
         try {
-            val format = AudioFormat.Builder().setSampleRate(rate).setEncoding(AudioFormat.ENCODING_PCM_FLOAT)
+            val format = AudioFormat.Builder().setSampleRate(RATE).setEncoding(AudioFormat.ENCODING_PCM_FLOAT)
                 .setChannelMask(AudioFormat.CHANNEL_OUT_STEREO).build()
-            val least = AudioTrack.getMinBufferSize(rate, AudioFormat.CHANNEL_OUT_STEREO, AudioFormat.ENCODING_PCM_FLOAT)
+            val least = AudioTrack.getMinBufferSize(RATE, AudioFormat.CHANNEL_OUT_STEREO, AudioFormat.ENCODING_PCM_FLOAT)
             track = AudioTrack.Builder().setAudioAttributes(attributes).setAudioFormat(format)
-                .setBufferSizeInBytes(maxOf(least, rate / 5 * FRAME))
+                .setBufferSizeInBytes(maxOf(least, RATE / 5 * FRAME))
                 // Power saving takes the same path as music players, which is where effects are applied.
                 .setPerformanceMode(AudioTrack.PERFORMANCE_MODE_POWER_SAVING)
                 .build()
             check(track.state == AudioTrack.STATE_INITIALIZED) { "No audio track" }
             if (run.device != null) check(track.setPreferredDevice(run.device)) { "Output refused" }
             Booster.testSoundPlaying(track.audioSessionId)
-            queuedNs = track.bufferSizeInFrames * 1_000_000_000L / rate
+            queuedNs = track.bufferSizeInFrames * 1_000_000_000L / RATE
             track.play()
             playAll(run, track)
             track.stop() // Lets the rest play out.
@@ -139,7 +139,7 @@ class SoundOut(context: Context, private val rate: Int = RATE, content: Int = Au
     }
 
     private fun playAll(run: Run, track: AudioTrack) {
-        val block = FloatArray(rate / 100 * 2)
+        val block = FloatArray(RATE / 100 * 2)
         var wave: Wave? = null
         var over = false
         var blocks = 0
@@ -158,7 +158,7 @@ class SoundOut(context: Context, private val rate: Int = RATE, content: Int = Au
             val stay = run.wanted === wave
             block.fill(0f)
             over = !wave.fill(block)
-            val step = if (stay) 1000f / (maxOf(1, wave.fadeInMs) * rate) else -1000f / (FADE_OUT_MS * rate)
+            val step = if (stay) 1000f / (maxOf(1, wave.fadeInMs) * RATE) else -1000f / (FADE_OUT_MS * RATE)
             for (i in block.indices step 2) {
                 faded = (faded + step).coerceIn(0f, 1f)
                 val gain = faded * faded * (3 - 2 * faded)

@@ -13,7 +13,6 @@
     <item type="fraction" format="string" name="band_down">Turunkan jalur</item>
     <item type="fraction" format="string" name="band_up">Naikkan jalur</item>
     <item type="fraction" format="string" name="presets">Pratetap</item>
-    <item type="fraction" format="string" name="save">Simpan</item>
     <item type="fraction" format="string" name="quieter">Lebih perlahan</item>
     <item type="fraction" format="string" name="louder">Lebih kuat</item>
     <item type="fraction" format="string" name="widget_description">Ubah penguatan dari skrin utama anda</item>
@@ -33,8 +32,6 @@
     <item type="fraction" format="string" name="boost_others">Kuatkan semua apl lain</item>
     <item type="fraction" format="string" name="panel_title">Panel bunyi dan kekunci kelantangan</item>
     <item type="fraction" format="string" name="vibe_title">Corak getaran</item>
-    <item type="fraction" format="string" name="voice_title">Penukar suara</item>
-    <item type="fraction" format="string" name="voice_share">Kongsi</item>
     <item type="fraction" format="string" name="customize">Sesuaikan halaman ini</item>
     <item type="fraction" format="string" name="together_title">Main beberapa apl serentak</item>
     <item type="fraction" format="string" name="add_app_plus">+ Tambah apl</item>

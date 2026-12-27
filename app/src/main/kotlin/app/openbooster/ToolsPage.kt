@@ -71,7 +71,7 @@ abstract class ToolsPage : SoundActivity() {
         val save = button(card, { say(R.fraction.save_preset) }) {
             val bands = Booster.eqBands ?: return@button toast(R.fraction.eq_missing)
             val gains = gains(bands)
-            askName(R.fraction.save, R.string.save_hint) {
+            askName(R.string.save, R.string.save_hint) {
                 val name = PresetText.clean(it)
                 Presets.init(this)
                 if (name.isNotEmpty()) Presets.put(name, gains, null)

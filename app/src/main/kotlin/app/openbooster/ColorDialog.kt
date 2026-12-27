@@ -42,7 +42,7 @@ class ColorDialog(private val screen: PageActivity, private val part: Part, priv
         val made = Ask(screen)
             .setTitle(part.label)
             .setView(body)
-            .setPositiveButton(screen.say(R.fraction.save)) { _, _ -> parse(field.text.toString())?.let(done) }
+            .setPositiveButton(screen.say(R.string.save)) { _, _ -> parse(field.text.toString())?.let(done) }
             .setNeutralButton(R.string.automatic) { _, _ -> done(null) }
             .setNegativeButton(android.R.string.cancel, null)
         dialog = with(screen) { made.showHere() } ?: return

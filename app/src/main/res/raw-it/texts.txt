@@ -12,6 +12,7 @@ Ascolta amplificato
 Volume contenuti multimediali
 Meno %1$s
 Più %1$s
+Salva
 Nome
 Copia curva
 Incolla curva
@@ -155,18 +156,10 @@ Non hai ancora schemi salvati.
 Quando l'amplificazione si attiva
 Quando l'amplificazione si disattiva
 Quando l'amplificazione arriva al limite
+Modificatore di voce
 Registra
-Ferma registrazione
-Effetto
-Robot
-Profonda
-Acuta
-Eco
-Lo-fi
-%1$s (%2$d:%3$02d)
-Riproduci
+Condividi
 Registrazione salvata
-Il modificatore di voce ha bisogno del microfono.
 Elimina tutte le registrazioni
 L'operazione non si può annullare.
 Riproduce gli schemi di vibrazione che crei.
@@ -870,27 +863,7 @@ In riproduzione su: %1$s
 Frequenza di campionamento abituale di Android: %1$s
 Frequenze indicate da questa uscita: %1$s
 Numeri di canali: %1$s
-Al contrario
-Secondo effetto
 Ordina per
-Prima le più recenti
-Prima le più vecchie
-Prima le più lunghe
-Crea il tuo effetto
-Ascoltalo mentre lo modifichi
-Ascolta la prima registrazione
-Altezza della voce
-Telefono antico
-Salva come mio effetto
-Modifica un effetto salvato
-Elimina un effetto salvato
-Rinomina o taglia
-Taglia
-Da
-A
-La registrazione è troppo breve per tagliarla.
-%1$s (tagliata)
-%1$.1f s
 La manopola pulsa con la musica
 Vibra con i bassi
 Torni spesso a questa curva

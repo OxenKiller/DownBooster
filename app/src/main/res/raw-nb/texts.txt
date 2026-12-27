@@ -12,6 +12,7 @@ Hør forsterket
 Medievolum
 Mindre %1$s
 Mer %1$s
+Lagre
 Navn
 Kopier kurve
 Lim inn kurve
@@ -155,18 +156,10 @@ Du har ingen lagrede mønstre ennå.
 Når forsterkeren slås på
 Når forsterkeren slås av
 Når forsterkningen når grensen
+Stemmeforvrenger
 Ta opp
-Stopp opptak
-Effekt
-Robot
-Dyp
-Lys
-Ekko
-Lo-fi
-%1$s (%2$d:%3$02d)
-Spill av
+Del
 Opptaket er lagret
-Stemmeforvrengeren trenger mikrofonen.
 Slett alle opptak
 Dette kan ikke angres.
 Spiller av vibrasjonsmønstrene du lager.
@@ -870,27 +863,7 @@ Spiller på: %1$s
 Androids vanlige samplingsfrekvens: %1$s
 Frekvenser denne utgangen oppgir: %1$s
 Antall kanaler: %1$s
-Baklengs
-Andre effekt
 Sorter etter
-Nyeste først
-Eldste først
-Lengste først
-Lag din egen effekt
-Lytt mens du endrer den
-Lytt til det øverste opptaket
-Stemmens tonehøyde
-Gammel telefon
-Lagre som min effekt
-Endre en lagret effekt
-Slett en lagret effekt
-Gi nytt navn eller kutt
-Kutt
-Fra
-Til
-Opptaket er for kort til å kuttes.
-%1$s (kuttet)
-%1$.1f s
 Dreieknappen pulserer med musikken
 Vibrer med bassen
 Du kommer stadig tilbake til denne kurven

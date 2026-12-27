@@ -12,6 +12,7 @@ Verstärkt hören
 Medienlautstärke
 Weniger %1$s
 Mehr %1$s
+Speichern
 Name
 Kurve kopieren
 Kurve einfügen
@@ -155,18 +156,10 @@ Du hast noch keine Muster gespeichert.
 Wenn die Verstärkung angeht
 Wenn die Verstärkung ausgeht
 Wenn die Verstärkung ihr Limit erreicht
+Stimmverzerrer
 Aufnehmen
-Aufnahme beenden
-Effekt
-Roboter
-Tief
-Hoch
-Echo
-Lo-Fi
-%1$s (%2$d:%3$02d)
-Abspielen
+Teilen
 Aufnahme gespeichert
-Der Stimmverzerrer braucht das Mikrofon.
 Alle Aufnahmen löschen
 Das lässt sich nicht rückgängig machen.
 Spielt die Vibrationsmuster, die du erstellst.
@@ -870,27 +863,7 @@ Wiedergabe über: %1$s
 Übliche Abtastrate von Android: %1$s
 Raten, die dieser Ausgang meldet: %1$s
 Anzahl der Kanäle: %1$s
-Rückwärts
-Zweiter Effekt
 Sortieren nach
-Neueste zuerst
-Älteste zuerst
-Längste zuerst
-Eigenen Effekt erstellen
-Beim Ändern mithören
-Oberste Aufnahme anhören
-Stimmhöhe
-Altes Telefon
-Als meinen Effekt speichern
-Gespeicherten Effekt ändern
-Gespeicherten Effekt löschen
-Umbenennen oder kürzen
-Kürzen
-Von
-Bis
-Diese Aufnahme ist zu kurz zum Kürzen.
-%1$s (gekürzt)
-%1$.1f s
 Der Drehregler pulsiert mit der Musik
 Mit dem Bass vibrieren
 Du kommst immer wieder auf diese Kurve zurück

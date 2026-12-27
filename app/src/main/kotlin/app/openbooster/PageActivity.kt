@@ -428,7 +428,7 @@ abstract class PageActivity : Activity() {
         Ask(this)
             .setTitle(title)
             .setView(box)
-            .setPositiveButton(say(R.fraction.save)) { _, _ -> action() }
+            .setPositiveButton(say(R.string.save)) { _, _ -> action() }
             .setNegativeButton(android.R.string.cancel, null)
             .apply { if (hint != null) setMessage(say(hint)) }
             .showHere { window?.setSoftInputMode(WindowManager.LayoutParams.SOFT_INPUT_STATE_ALWAYS_VISIBLE) }
