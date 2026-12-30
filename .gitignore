@@ -14,5 +14,6 @@ local.properties
 # Signing: never publish these
 keystore.properties
 *.jks
+*.jks.*
 *.keystore
 __pycache__/
